@@ -37,7 +37,12 @@ export default function AdminSidebar() {
         <>
             {/* Mobile Header */}
             <div className="lg:hidden flex items-center justify-between bg-slate-900 border-b border-slate-800 p-4 sticky top-0 z-50">
-                <span className="text-sm font-black text-white">ILTES Admin</span>
+                <div className="flex items-center gap-2">
+                    <div className="bg-white px-2 py-0.5 rounded-lg">
+                        <img src="/images/learncare-logo.png" alt="LearnCare Academy" className="h-7 w-auto object-contain" />
+                    </div>
+                    <span className="text-sm font-black text-white">Admin</span>
+                </div>
                 <button onClick={() => setIsOpen(!isOpen)} className="text-slate-400 hover:text-white">
                     {isOpen ? <X size={24} /> : <Menu size={24} />}
                 </button>
@@ -48,11 +53,13 @@ export default function AdminSidebar() {
                 fixed inset-y-0 left-0 z-40 w-64 bg-slate-900 border-r border-slate-800 transform transition-transform duration-300 ease-in-out flex flex-col
                 ${isOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}
             `}>
-                <div className="p-6 border-b border-slate-800 hidden lg:block">
-                    <span className="text-xl font-black text-white tracking-wider flex items-center gap-2">
-                        <span className="bg-teal-500 w-2 h-6 rounded-full inline-block"></span>
-                        ILTES Admin
-                    </span>
+                <div className="p-5 border-b border-slate-800 hidden lg:block">
+                    <Link href="/" className="flex items-center gap-2.5">
+                        <div className="bg-white px-2.5 py-1 rounded-xl">
+                            <img src="/images/learncare-logo.png" alt="LearnCare Academy" className="h-8 w-auto object-contain" />
+                        </div>
+                        <span className="text-base font-black text-white tracking-wider">Admin</span>
+                    </Link>
                 </div>
 
                 <div className="flex-1 overflow-y-auto py-6 px-4 space-y-1">

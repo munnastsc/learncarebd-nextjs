@@ -1,8 +1,9 @@
 'use client';
 
 import React, { createContext, useContext } from 'react';
+import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { Lock, Sparkles, LogOut, CreditCard } from 'lucide-react';
+import { Lock, Sparkles, CreditCard, ArrowLeft } from 'lucide-react';
 
 interface SubscriptionContextType {
     isSubscribed: boolean;
@@ -41,10 +42,53 @@ export default function SubscriptionGuard({
     const router = useRouter();
 
     const isTrial = !isSubscribed || hasExpired;
+    const hasFullNavbar = pathname === '/dashboard' || pathname === '/dashboard/spoken-english';
+
+    const SubpageBrandBar = () => {
+        if (hasFullNavbar) return null;
+        return (
+            <div className="bg-slate-950 text-white border-b border-slate-800 px-4 py-2">
+                <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-3">
+                    <Link href="/" className="flex items-center gap-2.5 group">
+                        <div className="bg-white px-2 py-0.5 rounded-lg shadow-xs flex items-center justify-center group-hover:scale-105 transition">
+                            <img
+                                src="/images/learncare-logo.png"
+                                alt="LearnCare Academy"
+                                className="h-7 w-auto object-contain"
+                            />
+                        </div>
+                        <span className="text-xs font-black tracking-wide text-slate-200 hidden sm:inline">
+                            LearnCare Academy
+                        </span>
+                    </Link>
+
+                    <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold">
+                        <Link href="/" className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white transition">
+                            হোম
+                        </Link>
+                        <Link href="/learn/foundations/sounds" className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-indigo-300 hover:text-white transition">
+                            Starter
+                        </Link>
+                        <Link href="/dashboard/spoken-english" className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-teal-300 hover:text-white transition">
+                            Spoken Hub
+                        </Link>
+                        <Link href="/dashboard" className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-violet-300 hover:text-white transition">
+                            IELTS Hub
+                        </Link>
+                    </div>
+                </div>
+            </div>
+        );
+    };
 
     // Allow access to the payment page without restriction
     if (pathname === '/dashboard/payment') {
-        return <>{children}</>;
+        return (
+            <>
+                <SubpageBrandBar />
+                {children}
+            </>
+        );
     }
 
     const handleLogout = async () => {
@@ -134,6 +178,7 @@ export default function SubscriptionGuard({
                     </button>
                 </div>
             )}
+            <SubpageBrandBar />
             {children}
         </SubscriptionContext.Provider>
     );

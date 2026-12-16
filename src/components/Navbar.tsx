@@ -41,15 +41,15 @@ export default function Navbar({ dark = false }: NavbarProps) {
         <nav className={`sticky top-0 z-40 backdrop-blur-xl border-b shadow-xs ${navBg}`}>
             <div className="mx-auto max-w-7xl px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
                 <Link href="/" className="flex items-center gap-2.5 flex-shrink-0 group">
-                    <div className="bg-white px-2 py-1 rounded-xl shadow-xs border border-slate-200/80 flex items-center justify-center group-hover:scale-105 transition">
+                    <div className="bg-white px-2.5 py-1 rounded-xl shadow-xs border border-slate-200/80 flex items-center justify-center group-hover:scale-105 transition">
                         <img
-                            src="https://learncarebd.com/wp-content/uploads/2025/12/Learncare-academy-1-scaled.png"
+                            src="/images/learncare-logo.png"
                             alt="LearnCare Academy"
-                            className="h-7 sm:h-8 w-auto object-contain"
+                            className="h-9 sm:h-10 w-auto object-contain"
                         />
                     </div>
                     <div className="hidden sm:block leading-tight">
-                        <p className={`text-xs font-black uppercase tracking-wider ${dark ? 'text-teal-400' : 'text-teal-700'}`}>
+                        <p className={`text-xs font-black uppercase tracking-wider ${dark ? 'text-teal-400' : 'text-blue-800'}`}>
                             LearnCare Academy
                         </p>
                         <p className={`text-[10px] font-medium ${dark ? 'text-slate-400' : 'text-slate-500'}`}>

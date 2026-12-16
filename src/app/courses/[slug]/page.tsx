@@ -9,6 +9,7 @@ import {
     Award, Layers, ArrowUpRight, ArrowLeft
 } from 'lucide-react';
 import { CourseItem, DEFAULT_HOMEPAGE_SETTINGS } from '../../../lib/homepageTypes';
+import Navbar from '../../../components/Navbar';
 
 export default function CourseDetailsPage() {
     const params = useParams();
@@ -73,25 +74,7 @@ export default function CourseDetailsPage() {
     if (courseData && courseData.htmlContent && courseData.htmlContent.trim() !== '') {
         return (
             <div className="min-h-screen bg-[#f8fafc] text-slate-900 flex flex-col justify-between">
-                {/* Header */}
-                <header className="border-b border-slate-200 bg-white/95 backdrop-blur-md px-6 py-3.5 sticky top-0 z-40 shadow-xs">
-                    <div className="max-w-6xl mx-auto flex items-center justify-between">
-                        <Link href="/" className="inline-flex items-center gap-2 text-xs font-bold text-slate-700 hover:text-teal-600 transition bg-slate-100 hover:bg-slate-200 px-3.5 py-1.5 rounded-xl">
-                            <ArrowLeft size={14} /> 🏠 হোম পেজ (Back to Home)
-                        </Link>
-                        <div className="flex items-center gap-3">
-                            <span className="font-bold text-xs text-slate-800 hidden sm:inline">{courseData.title}</span>
-                            <a 
-                                href="https://wa.me/8801714740430"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-1.5 text-xs font-black transition shadow-xs"
-                            >
-                                <Phone size={12} /> এখনই ভর্তি হোন (WhatsApp)
-                            </a>
-                        </div>
-                    </div>
-                </header>
+                <Navbar />
 
                 {/* Render Custom HTML */}
                 <main className="max-w-5xl mx-auto px-6 py-10 w-full">
@@ -112,17 +95,7 @@ export default function CourseDetailsPage() {
     if (slug === 'one-on-one-english-mentorship') {
         return (
             <div className="min-h-screen bg-[#f8fafc] text-slate-900 pb-20 relative overflow-hidden">
-                {/* Header */}
-                <div className="bg-white border-b border-slate-200 px-6 py-3 sticky top-0 z-30 shadow-xs">
-                    <div className="max-w-4xl mx-auto flex items-center justify-between">
-                        <Link href="/" className="inline-flex items-center gap-2 text-xs font-bold text-slate-700 hover:text-teal-600 transition bg-slate-100 px-3 py-1.5 rounded-xl">
-                            <ChevronLeft size={14} /> Back to Home
-                        </Link>
-                        <a href="https://wa.me/8801714740430" target="_blank" rel="noopener noreferrer" className="bg-teal-600 text-white px-3.5 py-1.5 rounded-xl text-xs font-bold hover:bg-teal-500 transition">
-                            WhatsApp: 01714740430
-                        </a>
-                    </div>
-                </div>
+                <Navbar />
 
                 <div className="max-w-4xl mx-auto px-6 pt-8 relative z-10">
                     <div className="bg-white border border-slate-200 rounded-3xl p-8 md:p-12 mb-8 shadow-sm">
@@ -177,16 +150,7 @@ export default function CourseDetailsPage() {
     if (slug === 'mastering-spoken-english-pronunciation-challenge-90-day-bootcamp') {
         return (
             <div className="min-h-screen bg-[#f8fafc] text-slate-900 pb-20">
-                <div className="bg-white border-b border-slate-200 px-6 py-3 sticky top-0 z-30 shadow-xs">
-                    <div className="max-w-4xl mx-auto flex items-center justify-between">
-                        <Link href="/" className="inline-flex items-center gap-2 text-xs font-bold text-slate-700 hover:text-teal-600 transition bg-slate-100 px-3 py-1.5 rounded-xl">
-                            <ChevronLeft size={14} /> Back to Home
-                        </Link>
-                        <a href="https://wa.me/8801714740430" target="_blank" rel="noopener noreferrer" className="bg-teal-600 text-white px-3.5 py-1.5 rounded-xl text-xs font-bold hover:bg-teal-500 transition">
-                            WhatsApp: 01714740430
-                        </a>
-                    </div>
-                </div>
+                <Navbar />
 
                 <div className="max-w-4xl mx-auto px-6 pt-8">
                     <div className="bg-white border border-slate-200 rounded-3xl p-8 md:p-12 mb-8 shadow-sm">
@@ -236,16 +200,7 @@ export default function CourseDetailsPage() {
     if (course) {
         return (
             <div className="min-h-screen bg-[#f8fafc] text-slate-900 pb-20">
-                <div className="bg-white border-b border-slate-200 px-6 py-3 sticky top-0 z-30 shadow-xs">
-                    <div className="max-w-4xl mx-auto flex items-center justify-between">
-                        <Link href="/" className="inline-flex items-center gap-2 text-xs font-bold text-slate-700 hover:text-teal-600 transition bg-slate-100 px-3 py-1.5 rounded-xl">
-                            <ChevronLeft size={14} /> Back to Home
-                        </Link>
-                        <a href="https://wa.me/8801714740430" target="_blank" rel="noopener noreferrer" className="bg-teal-600 text-white px-3.5 py-1.5 rounded-xl text-xs font-bold hover:bg-teal-500 transition">
-                            WhatsApp: 01714740430
-                        </a>
-                    </div>
-                </div>
+                <Navbar />
 
                 <div className="max-w-4xl mx-auto px-6 pt-8">
                     <div className="bg-white border border-slate-200 rounded-3xl p-8 md:p-12 mb-8 shadow-sm">

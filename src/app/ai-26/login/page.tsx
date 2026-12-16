@@ -36,9 +36,9 @@ function LoginForm() {
     return (
         <div className="min-h-screen bg-slate-900 flex items-center justify-center px-5">
             <div className="w-full max-w-sm">
-                <div className="flex justify-center mb-6">
-                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-indigo-600">
-                        <Lock size={24} className="text-white" />
+                <div className="flex justify-center mb-5">
+                    <div className="bg-white px-4 py-2.5 rounded-2xl shadow-lg">
+                        <img src="/images/learncare-logo.png" alt="LearnCare Academy" className="h-14 w-auto object-contain" />
                     </div>
                 </div>
                 <h1 className="text-2xl font-black text-white text-center mb-1">Admin Panel</h1>

@@ -26,9 +26,9 @@ export const metadata: Metadata = {
         siteName: 'LearnCare Academy',
         images: [
             {
-                url: 'https://learncarebd.com/wp-content/uploads/2025/12/Learncare-academy-1-scaled.png',
-                width: 1200,
-                height: 630,
+                url: '/images/learncare-logo.jpg',
+                width: 913,
+                height: 862,
                 alt: 'LearnCare Academy',
             },
         ],
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
         card: 'summary_large_image',
         title: 'LearnCare Academy - IELTS & Spoken English AI Platform',
         description: 'সহজ পদ্ধতিতে স্পোকেন ইংলিশ ও IELTS Band 7.5+ প্রস্তুতি।',
-        images: ['https://learncarebd.com/wp-content/uploads/2025/12/Learncare-academy-1-scaled.png'],
+        images: ['/images/learncare-logo.jpg'],
     },
 };
 

@@ -42,11 +42,11 @@ export default async function Footer() {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-14 border-b border-slate-800 pb-14">
                     <div className="lg:col-span-1 space-y-5">
                         <div className="flex items-center gap-3">
-                            <div className="bg-white px-2.5 py-1.5 rounded-xl shadow-md">
+                            <div className="bg-white px-3 py-2 rounded-2xl shadow-md">
                                 <img
-                                    src="https://learncarebd.com/wp-content/uploads/2025/12/Learncare-academy-1-scaled.png"
+                                    src="/images/learncare-logo.png"
                                     alt="LearnCare Academy"
-                                    className="h-8 w-auto object-contain"
+                                    className="h-12 w-auto object-contain"
                                 />
                             </div>
                         </div>

@@ -42,10 +42,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ id: s
                             ✏️ Edit Post in Admin
                         </Link>
                         <Link href="/" className="flex items-center gap-3 group">
-                            <div className="bg-white px-2 py-1 rounded-lg shadow-sm border border-white/20 flex items-center justify-center group-hover:scale-105 transition">
+                            <div className="bg-white px-2.5 py-1 rounded-lg shadow-sm border border-white/20 flex items-center justify-center group-hover:scale-105 transition">
                                 <img 
-                                    src="https://learncarebd.com/wp-content/uploads/2025/12/Learncare-academy-1-scaled.png" 
-                                    alt="LearnCareBD Logo" 
+                                    src="/images/learncare-logo.png" 
+                                    alt="LearnCare Academy" 
                                     className="h-8 w-auto object-contain"
                                 />
                             </div>

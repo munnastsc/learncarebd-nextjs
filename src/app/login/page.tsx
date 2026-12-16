@@ -60,8 +60,12 @@ function LoginForm() {
             <div className="w-full max-w-md relative z-10">
                 {/* Branding */}
                 <div className="flex flex-col items-center mb-8">
-                    <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-gradient-to-tr from-indigo-600 to-violet-500 shadow-lg shadow-indigo-500/30 mb-3 hover:scale-105 transition-transform">
-                        <GraduationCap size={32} className="text-white" />
+                    <div className="bg-white px-4 py-2.5 rounded-2xl shadow-lg shadow-indigo-500/20 mb-3 hover:scale-105 transition-transform">
+                        <img
+                            src="/images/learncare-logo.png"
+                            alt="LearnCare Academy"
+                            className="h-14 w-auto object-contain"
+                        />
                     </div>
                     <h1 className="text-3xl font-black text-white tracking-tight flex items-center gap-1.5">
                         LearnCareBD AI <Sparkles size={18} className="text-yellow-400 fill-yellow-400" />

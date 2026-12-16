@@ -9,6 +9,9 @@ export default function NotFound() {
             <div className="absolute bottom-1/4 -right-20 w-80 h-80 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none" />
 
             <div className="max-w-md w-full text-center relative z-10">
+                <div className="inline-block bg-white px-4 py-2 rounded-2xl shadow-lg mb-5">
+                    <img src="/images/learncare-logo.png" alt="LearnCare Academy" className="h-10 w-auto object-contain" />
+                </div>
                 <span className="text-8xl sm:text-9xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-indigo-400 block mb-2 select-none">
                     404
                 </span>
