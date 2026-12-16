@@ -151,7 +151,7 @@ export const DEFAULT_HOMEPAGE_SETTINGS: HomepageSettings = {
                 id: 'oxford3000-mastery',
                 title: 'Oxford 3000™ Vocabulary Mastery: IPA & Live Strategy Sessions',
                 subtitle: 'আন্তর্জাতিক ব্রিটিশ ফনেটিক্স (IPA) ও বাস্তব ব্যবহারের মাধ্যমে বহুল ব্যবহৃত ৩০০০ শব্দ আয়ত্ত করার কোর্স।',
-                image: 'https://learncarebd.com/wp-content/uploads/2026/01/Untitled-1280-x-720-px-768x432.png',
+                image: '/images/oxford-vocabulary.png',
                 price: '149',
                 originalPrice: '2,500',
                 instructor: 'admin',

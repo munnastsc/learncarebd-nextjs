@@ -625,14 +625,22 @@ export default async function HomePage() {
                 key={course.id || idx}
                 className="bg-white border border-slate-200 hover:border-emerald-300 rounded-[28px] overflow-hidden shadow-md hover:shadow-xl transition flex flex-col"
               >
-                <div className="h-52 w-full relative overflow-hidden bg-slate-100">
+                <div className="aspect-video w-full relative overflow-hidden bg-slate-100">
                   {idx === 0 && (
                     <div className="absolute top-0 right-0 bg-emerald-600 text-white text-[10px] font-black px-4 py-1.5 rounded-bl-xl uppercase z-10 shadow">
                       Best Value
                     </div>
                   )}
                   <img
-                    src={course.image || "/images/bootcamp.png"}
+                    src={
+                      course.id === 'oxford3000-mastery' && (!course.image || course.image.includes('wp-content'))
+                        ? '/images/oxford-vocabulary.png?v=2'
+                        : course.image === '/images/ielts.png'
+                          ? '/images/ielts.png?v=2'
+                          : course.image === '/images/bootcamp.png'
+                            ? '/images/bootcamp.png?v=2'
+                            : course.image || '/images/bootcamp.png?v=2'
+                    }
                     alt={course.title}
                     className="w-full h-full object-cover"
                   />
