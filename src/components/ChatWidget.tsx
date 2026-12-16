@@ -335,7 +335,7 @@ export default function ChatWidget() {
             className={`pointer-events-none fixed z-50 ${
                 isOpen
                     ? 'inset-0 sm:inset-auto sm:bottom-4 sm:right-4 sm:h-fit sm:w-fit max-sm:!transform-none'
-                    : 'bottom-5 right-4 sm:bottom-4 sm:right-4 h-fit w-fit'
+                    : 'bottom-3 right-3 sm:bottom-4 sm:right-4 h-fit w-fit'
             }`}
             style={{ transform: `translate(${position.x}px, ${position.y}px)` }}
         >
@@ -559,11 +559,11 @@ export default function ChatWidget() {
                     onClick={handleButtonClick}
                     onMouseDown={handleMouseDown}
                     onTouchStart={handleTouchStart}
-                    className={`pointer-events-auto inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-indigo-200 transition hover:shadow-indigo-300 hover:scale-105 select-none ${
+                    className={`pointer-events-auto inline-flex items-center gap-1.5 sm:gap-2 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 px-3 py-2 sm:px-4 sm:py-2.5 text-xs sm:text-sm font-bold text-white shadow-lg shadow-indigo-200 transition hover:shadow-indigo-300 hover:scale-105 select-none ${
                         isDragging ? 'cursor-grabbing' : 'cursor-grab'
                     }`}
                 >
-                    <MessageSquare size={16} />
+                    <MessageSquare size={15} />
                     AI Tutor
                 </button>
             )}

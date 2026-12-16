@@ -42,37 +42,40 @@ export default function SubscriptionGuard({
     const router = useRouter();
 
     const isTrial = !isSubscribed || hasExpired;
-    const hasFullNavbar = pathname === '/dashboard' || pathname === '/dashboard/spoken-english';
+    const hasFullNavbar =
+        pathname === '/dashboard' ||
+        pathname === '/dashboard/spoken-english' ||
+        pathname?.startsWith('/dashboard/spoken-english/academy-labs/view');
 
     const SubpageBrandBar = () => {
         if (hasFullNavbar) return null;
         return (
-            <div className="bg-slate-950 text-white border-b border-slate-800 px-4 py-2">
-                <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-3">
-                    <Link href="/" className="flex items-center gap-2.5 group">
-                        <div className="bg-white px-2 py-0.5 rounded-lg shadow-xs flex items-center justify-center group-hover:scale-105 transition">
+            <div className="bg-[#FAF9F6] text-slate-800 border-b border-slate-200 px-3 sm:px-4 py-1.5">
+                <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-2">
+                    <Link href="/" className="flex items-center gap-2 group">
+                        <div className="bg-white px-2 py-0.5 rounded-lg shadow-xs border border-slate-200 flex items-center justify-center group-hover:scale-105 transition">
                             <img
                                 src="/images/learncare-logo.png"
                                 alt="LearnCare Academy"
-                                className="h-7 w-auto object-contain"
+                                className="h-6 sm:h-7 w-auto object-contain"
                             />
                         </div>
-                        <span className="text-xs font-black tracking-wide text-slate-200 hidden sm:inline">
+                        <span className="text-xs font-black tracking-wide text-slate-800 hidden sm:inline">
                             LearnCare Academy
                         </span>
                     </Link>
 
-                    <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold">
-                        <Link href="/" className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white transition">
+                    <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
+                        <Link href="/" className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 transition">
                             হোম
                         </Link>
-                        <Link href="/learn/foundations/sounds" className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-indigo-300 hover:text-white transition">
+                        <Link href="/learn/foundations/sounds" className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-indigo-50 text-indigo-700 transition">
                             Starter
                         </Link>
-                        <Link href="/dashboard/spoken-english" className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-teal-300 hover:text-white transition">
+                        <Link href="/dashboard/spoken-english" className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-teal-50 text-teal-700 transition">
                             Spoken Hub
                         </Link>
-                        <Link href="/dashboard" className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-violet-300 hover:text-white transition">
+                        <Link href="/dashboard" className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-violet-50 text-violet-700 transition">
                             IELTS Hub
                         </Link>
                     </div>
@@ -160,19 +163,19 @@ export default function SubscriptionGuard({
     return (
         <SubscriptionContext.Provider value={{ isSubscribed, subscriptionEnd, hasExpired, plan, isTrial }}>
             {/* Top Alert Banner for Free Trial / Guest Mode */}
-            {isTrial && (
-                <div className="bg-gradient-to-r from-amber-600 via-indigo-900 to-amber-700 text-white px-4 py-2.5 text-center text-xs font-bold flex flex-wrap items-center justify-center gap-3 relative z-50 shadow-md border-b border-indigo-950">
-                    <span className="bg-amber-400/20 border border-amber-300/30 rounded-md px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wider text-amber-300 animate-pulse">
+            {isTrial && !pathname?.startsWith('/dashboard/spoken-english/academy-labs/view') && (
+                <div className="bg-gradient-to-r from-amber-50 via-orange-50 to-amber-50 text-slate-800 px-3 sm:px-4 py-2 text-center text-xs font-bold flex flex-wrap items-center justify-center gap-2 sm:gap-3 relative z-50 border-b border-amber-200">
+                    <span className="bg-amber-500/15 border border-amber-400/40 rounded-md px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wider text-amber-800">
                         Free Trial / Demo Mode
                     </span>
-                    <span className="text-slate-200">
+                    <span className="text-slate-700">
                         {hasExpired 
                           ? 'তোমার সাবস্ক্রিপশনের মেয়াদ শেষ হয়ে গেছে! ফ্রি মোডে কেমব্রিজ টেস্ট ৯-১৫ ও গ্রামার প্র্যাকটিস করতে পারবে।' 
                           : 'তুমি বর্তমানে ফ্রি ট্রায়াল মোডে আছো। কেমব্রিজ ১৬-২০ ও আনলিমিটেড এআই ফিচার আনলক করতে সাবস্ক্রিপশন নাও।'}
                     </span>
                     <button 
                         onClick={() => router.push('/dashboard/payment')}
-                        className="bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 px-3 py-1 rounded-lg font-black hover:brightness-110 transition text-[10px] shadow-sm"
+                        className="bg-amber-500 text-white px-3 py-1 rounded-lg font-black hover:bg-amber-600 transition text-[10px] shadow-xs"
                     >
                         Upgrade Now ↗
                     </button>

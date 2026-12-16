@@ -584,9 +584,9 @@ export default function ListeningTestPage() {
     const timeDanger = timeLeft < 300;
 
     return (
-        <div className="min-h-screen bg-[#f5f6fa]">
+        <div className="min-h-screen bg-[#FAF9F6]">
             {/* Sticky top bar */}
-            <div className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur-sm shadow-sm">
+            <div className="sticky top-0 z-30 border-b border-slate-200 bg-[#FAF9F6]/95 backdrop-blur-sm shadow-xs">
                 <div className="mx-auto max-w-3xl flex items-center gap-3 px-4 py-3">
                     <Link href="/dashboard/listening" className="flex items-center gap-1 text-slate-500 hover:text-slate-900 transition text-sm flex-shrink-0">
                         <ChevronLeft size={16} /> Back

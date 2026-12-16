@@ -38,8 +38,8 @@ export default function Navbar({ dark = false }: NavbarProps) {
         : 'bg-white/95 border-slate-200/80 text-slate-900';
 
     return (
-        <nav className={`sticky top-0 z-40 backdrop-blur-xl border-b shadow-xs ${navBg}`}>
-            <div className="mx-auto max-w-7xl px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <nav className={`relative md:sticky md:top-0 z-40 backdrop-blur-xl border-b shadow-xs ${navBg}`}>
+            <div className="mx-auto max-w-7xl px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-3 sm:gap-4">
                 <Link href="/" className="flex items-center gap-2.5 flex-shrink-0 group">
                     <div className="bg-white px-2.5 py-1 rounded-xl shadow-xs border border-slate-200/80 flex items-center justify-center group-hover:scale-105 transition">
                         <img

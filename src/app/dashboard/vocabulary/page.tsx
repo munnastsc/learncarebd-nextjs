@@ -197,7 +197,7 @@ export default function VocabularyPage() {
             </div>
 
             {/* Tabs */}
-            <div className="sticky top-0 z-10 border-b border-slate-200 bg-white shadow-sm">
+            <div className="md:sticky md:top-0 z-10 border-b border-slate-200 bg-[#FAF9F6] shadow-xs">
                 <div className="mx-auto max-w-4xl px-5">
                     <div className="flex">
                         {TABS.map((t) => (

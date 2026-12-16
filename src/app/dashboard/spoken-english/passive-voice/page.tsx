@@ -69,39 +69,39 @@ export default function PassiveVoicePage() {
     }, []);
 
     return (
-        <div className="min-h-screen bg-[#f8fafc] font-sans pb-28 text-slate-800">
+        <div className="min-h-screen bg-[#FAF9F6] font-sans pb-28 text-slate-800">
             {/* Top Navigation */}
-            <header className="border-b border-slate-800 bg-slate-950 px-5 py-3.5 text-white sticky top-0 z-40">
-                <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-4">
+            <header className="border-b border-slate-200 bg-[#FAF9F6] px-4 sm:px-5 py-3 text-slate-900">
+                <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-3 sm:gap-4">
                     <div className="flex items-center gap-3">
                         <Link
                             href="/dashboard/spoken-english"
-                            className="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition"
+                            className="p-1.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 hover:text-slate-900 transition shadow-2xs"
                         >
                             <ArrowLeft size={18} />
                         </Link>
                         <div>
                             <div className="flex items-center gap-2">
-                                <span className="text-[10px] font-black uppercase tracking-wider text-teal-400 bg-teal-950/80 px-2 py-0.5 rounded border border-teal-800/60">
+                                <span className="text-[10px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2 py-0.5 rounded border border-teal-200">
                                     স্পোকেন ফ্লুয়েন্সি মেগা ল্যাব
                                 </span>
-                                <span className="text-xs text-slate-400 hidden sm:inline">LearnCare Academy</span>
+                                <span className="text-xs text-slate-500 hidden sm:inline">LearnCare Academy</span>
                             </div>
-                            <h1 className="text-sm sm:text-base font-black text-white flex items-center gap-2 mt-0.5">
-                                <Repeat className="text-teal-400" size={17} /> স্পোকেন প্যাসিভ ভয়েস ও ডেইলি প্যাসিভ সেন্টেন্সেস
+                            <h1 className="text-sm sm:text-base font-black text-slate-900 flex items-center gap-2 mt-0.5">
+                                <Repeat className="text-teal-600" size={17} /> স্পোকেন প্যাসিভ ভয়েস ও ডেইলি প্যাসিভ সেন্টেন্সেস
                             </h1>
                         </div>
                     </div>
 
                     <div className="flex items-center gap-2">
                         {/* Tab Switcher */}
-                        <div className="flex rounded-xl bg-slate-900 border border-slate-800 p-0.5">
+                        <div className="flex rounded-xl bg-white border border-slate-200 p-0.5">
                             <button
                                 onClick={() => setActiveTab('lab')}
                                 className={`px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1.5 ${
                                     activeTab === 'lab'
-                                        ? 'bg-teal-600 text-white shadow-sm'
-                                        : 'text-slate-400 hover:text-white'
+                                        ? 'bg-teal-600 text-white shadow-xs'
+                                        : 'text-slate-600 hover:text-slate-900'
                                 }`}
                             >
                                 <Sparkles size={13} /> ইন্টারঅ্যাক্টিভ ল্যাব
@@ -110,8 +110,8 @@ export default function PassiveVoicePage() {
                                 onClick={() => setActiveTab('rules')}
                                 className={`px-3 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1.5 ${
                                     activeTab === 'rules'
-                                        ? 'bg-teal-600 text-white shadow-sm'
-                                        : 'text-slate-400 hover:text-white'
+                                        ? 'bg-teal-600 text-white shadow-xs'
+                                        : 'text-slate-600 hover:text-slate-900'
                                 }`}
                             >
                                 <BookOpen size={13} /> ৮ টেন্স ও Get-Passive

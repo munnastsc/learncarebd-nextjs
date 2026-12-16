@@ -338,13 +338,13 @@ export default function SpokenLessonsPage() {
                 <div className="flex flex-col lg:flex-row items-start gap-6">
 
                     {/* Left: Lessons Navigator with Brand Purple Header */}
-                    <div className="w-full lg:w-72 flex-shrink-0 space-y-2 sticky top-4">
+                    <div className="w-full lg:w-72 flex-shrink-0 space-y-2 lg:sticky lg:top-4">
                         <div className="bg-[#5B4DFB] text-white px-4 py-3 rounded-2xl font-black text-xs sm:text-sm shadow-sm flex items-center justify-between">
                             <span>Dynamic Lessons</span>
                             <span className="text-[11px] bg-white/20 px-2 py-0.5 rounded-full font-bold">{filteredLessons.length} টি</span>
                         </div>
 
-                        <div className="space-y-1 max-h-[740px] overflow-y-auto pr-1">
+                        <div className="space-y-1 max-h-[260px] lg:max-h-[740px] overflow-y-auto pr-1">
                             {filteredLessons.map(l => {
                                 const isSelected = l.id === currentLesson.id;
                                 const isDone = completedLessons.includes(l.id);

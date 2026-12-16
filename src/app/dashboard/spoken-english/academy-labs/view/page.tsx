@@ -95,42 +95,42 @@ function LabViewerContent() {
     };
 
     return (
-        <div ref={containerRef} className="flex flex-col h-screen w-full bg-slate-950 font-sans overflow-hidden">
-            {/* Top Interactive Controls Ribbon */}
-            <header className="h-16 flex-shrink-0 bg-slate-900 border-b border-slate-800 px-4 sm:px-6 flex items-center justify-between gap-3 text-white z-30">
+        <div ref={containerRef} className="flex flex-col h-[100dvh] w-full bg-[#FAF9F6] font-sans overflow-hidden">
+            {/* Top Interactive Controls Ribbon (Compact Off-White) */}
+            <header className="h-12 sm:h-14 flex-shrink-0 bg-[#FAF9F6] border-b border-slate-200 px-3 sm:px-5 flex items-center justify-between gap-2 sm:gap-3 text-slate-900 z-30">
                 {/* Left: Back & Title */}
-                <div className="flex items-center gap-3 min-w-0">
+                <div className="flex items-center gap-2 sm:gap-3 min-w-0">
                     <Link
                         href="/dashboard/spoken-english/academy-labs"
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-800 border border-slate-700 text-xs font-bold text-slate-300 hover:text-white hover:border-slate-500 transition flex-shrink-0"
+                        className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:text-slate-900 hover:border-slate-300 transition flex-shrink-0 shadow-2xs"
                     >
                         <ArrowLeft size={14} />
                         <span className="hidden sm:inline">সকল ল্যাব</span>
                     </Link>
 
                     <div className="min-w-0">
-                        <div className="flex items-center gap-2">
-                            <span className="text-[10px] font-black px-2 py-0.5 rounded-md bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 flex-shrink-0">
+                        <div className="flex items-center gap-1.5 sm:gap-2">
+                            <span className="hidden xs:inline-block text-[10px] font-black px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-200 flex-shrink-0">
                                 {activeItem?.badge || 'মাস্টার ল্যাব'}
                             </span>
-                            <h1 className="text-xs sm:text-sm font-black text-white truncate">
+                            <h1 className="text-xs sm:text-sm font-black text-slate-900 truncate">
                                 {activeItem?.titleBn || activeItem?.title}
                             </h1>
                         </div>
-                        <p className="text-[10px] text-slate-400 truncate hidden md:block">
+                        <p className="text-[10px] text-slate-500 truncate hidden md:block">
                             {activeItem?.title}
                         </p>
                     </div>
                 </div>
 
                 {/* Right: Actions */}
-                <div className="flex items-center gap-2 flex-shrink-0">
+                <div className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
                     {/* Quick Module Switcher Dropdown */}
                     <div className="relative hidden lg:block">
                         <select
                             value={currentFilename}
                             onChange={(e) => handleSwitchLab(e.target.value)}
-                            className="text-xs font-bold bg-slate-800 border border-slate-700 rounded-xl px-3 py-1.5 text-slate-200 focus:outline-none focus:ring-1 focus:ring-indigo-500 cursor-pointer max-w-xs truncate"
+                            className="text-xs font-bold bg-white border border-slate-200 rounded-xl px-3 py-1.5 text-slate-800 focus:outline-none focus:ring-1 focus:ring-indigo-500 cursor-pointer max-w-xs truncate"
                         >
                             {ACADEMY_LABS_DATA.map((item) => (
                                 <option key={item.id} value={item.filename}>
@@ -143,14 +143,14 @@ function LabViewerContent() {
                     {/* Completion Tracker Button */}
                     <button
                         onClick={toggleComplete}
-                        className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-black transition border ${
+                        className={`flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-black transition border ${
                             isDone
-                                ? 'bg-teal-500/20 text-teal-300 border-teal-500/40'
-                                : 'bg-slate-800 hover:bg-slate-700 text-slate-300 border-slate-700'
+                                ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                                : 'bg-white hover:bg-slate-50 text-slate-700 border-slate-200'
                         }`}
                         title={isDone ? 'সম্পন্ন হয়েছে' : 'সম্পন্ন মার্ক করুন'}
                     >
-                        <CheckCircle2 size={15} className={isDone ? 'fill-teal-400 text-slate-900' : ''} />
+                        <CheckCircle2 size={14} className={isDone ? 'fill-emerald-600 text-white' : ''} />
                         <span className="hidden sm:inline">{isDone ? 'সম্পন্ন (+৩০ XP)' : 'মার্ক করুন'}</span>
                     </button>
 
@@ -159,7 +159,7 @@ function LabViewerContent() {
                         <a
                             href={activeItem.pdfUrl}
                             download
-                            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/10 text-amber-300 border border-amber-500/30 text-xs font-bold hover:bg-amber-500/20 transition"
+                            className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-50 text-amber-800 border border-amber-200 text-xs font-bold hover:bg-amber-100 transition"
                             title="লেকচার শিট পিডিএফ ডাউনলোড করুন"
                         >
                             <Download size={14} />
@@ -172,29 +172,29 @@ function LabViewerContent() {
                         href={`/academy-labs/${encodeURIComponent(currentFilename)}`}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition"
+                        className="p-1.5 sm:p-2 rounded-xl bg-white hover:bg-slate-50 text-slate-700 hover:text-slate-900 border border-slate-200 transition"
                         title="নতুন ফুল স্ক্রিন ট্যাবে খুলুন"
                     >
-                        <ExternalLink size={15} />
+                        <ExternalLink size={14} />
                     </a>
 
                     {/* Fullscreen Button */}
                     <button
                         onClick={toggleFullscreen}
-                        className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition"
+                        className="p-1.5 sm:p-2 rounded-xl bg-white hover:bg-slate-50 text-slate-700 hover:text-slate-900 border border-slate-200 transition"
                         title={isFullscreen ? 'ফুলস্ক্রিন থেকে বের হন' : 'ফুলস্ক্রিন করুন'}
                     >
-                        {isFullscreen ? <Minimize size={15} /> : <Maximize size={15} />}
+                        {isFullscreen ? <Minimize size={14} /> : <Maximize size={14} />}
                     </button>
                 </div>
             </header>
 
             {/* iFrame Content Container */}
-            <div className="relative flex-1 w-full h-full bg-white overflow-hidden">
+            <div className="relative flex-1 w-full h-full bg-[#FAF9F6] overflow-hidden">
                 {isLoading && (
-                    <div className="absolute inset-0 bg-slate-900 flex flex-col items-center justify-center gap-3 text-white z-20">
-                        <div className="w-9 h-9 border-4 border-indigo-500 border-t-transparent rounded-full animate-spin" />
-                        <p className="text-xs font-bold text-slate-300 animate-pulse">
+                    <div className="absolute inset-0 bg-[#FAF9F6] flex flex-col items-center justify-center gap-3 text-slate-700 z-20">
+                        <div className="w-9 h-9 border-4 border-indigo-600 border-t-transparent rounded-full animate-spin" />
+                        <p className="text-xs font-bold text-slate-600 animate-pulse">
                             ইন্টারেক্টিভ ল্যাব লোড হচ্ছে...
                         </p>
                     </div>
@@ -216,8 +216,8 @@ function LabViewerContent() {
 export default function AcademyLabViewPage() {
     return (
         <Suspense fallback={
-            <div className="min-h-screen bg-slate-950 flex items-center justify-center text-white">
-                <div className="w-8 h-8 border-4 border-indigo-500 border-t-transparent rounded-full animate-spin" />
+            <div className="min-h-screen bg-[#FAF9F6] flex items-center justify-center text-slate-700">
+                <div className="w-8 h-8 border-4 border-indigo-600 border-t-transparent rounded-full animate-spin" />
             </div>
         }>
             <LabViewerContent />

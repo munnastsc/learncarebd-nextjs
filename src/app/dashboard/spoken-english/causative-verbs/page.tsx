@@ -1371,24 +1371,24 @@ export default function CausativeVerbsPage() {
     const builderRes = getBuilderResult();
 
     return (
-        <div className="min-h-screen bg-[#f8fafc] text-slate-800 pb-28 font-sans">
+        <div className="min-h-screen bg-[#FAF9F6] text-slate-800 pb-28 font-sans">
             {/* Header */}
-            <header className="sticky top-0 z-40 bg-slate-950 text-white border-b border-slate-800 px-4 py-3 shadow-md">
+            <header className="bg-[#FAF9F6] text-slate-900 border-b border-slate-200 px-4 py-3">
                 <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
                     <div className="flex items-center gap-3">
                         <Link
                             href="/dashboard/spoken-english"
-                            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-800 hover:bg-slate-800 text-xs font-bold text-slate-300 hover:text-white transition"
+                            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 text-xs font-bold text-slate-700 hover:text-slate-900 transition shadow-2xs"
                         >
                             <ArrowLeft size={16} />
                             <span>স্পোকেন হাব</span>
                         </Link>
                         <div>
-                            <span className="text-[10px] font-black uppercase tracking-wider text-cyan-400 bg-cyan-950/80 px-2 py-0.5 rounded border border-cyan-800/60">
+                            <span className="text-[10px] font-black uppercase tracking-wider text-cyan-800 bg-cyan-50 px-2 py-0.5 rounded border border-cyan-200">
                                 অল-ইন-ওয়ান স্পোকেন ল্যাব
                             </span>
-                            <h1 className="text-sm sm:text-base font-black text-white flex items-center gap-1.5">
-                                <Zap className="text-cyan-400 fill-cyan-400" size={17} /> Causative Verbs: Make, Have, Get, Let, Help
+                            <h1 className="text-sm sm:text-base font-black text-slate-900 flex items-center gap-1.5 mt-0.5">
+                                <Zap className="text-cyan-600 fill-cyan-600" size={17} /> Causative Verbs: Make, Have, Get, Let, Help
                             </h1>
                         </div>
                     </div>
@@ -1446,7 +1446,7 @@ export default function CausativeVerbsPage() {
             </section>
 
             {/* Navigation Tabs Bar */}
-            <div className="sticky top-[57px] z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm px-4">
+            <div className="sticky top-0 z-30 bg-[#FAF9F6]/95 backdrop-blur-md border-b border-slate-200 shadow-xs px-4">
                 <div className="max-w-7xl mx-auto flex items-center gap-1.5 overflow-x-auto py-2.5 no-scrollbar">
                     <button
                         onClick={() => setActiveTab('guide')}

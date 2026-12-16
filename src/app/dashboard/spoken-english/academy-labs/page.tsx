@@ -83,35 +83,35 @@ function AcademyLabsPortalContent() {
     }, []);
 
     return (
-        <div className="min-h-screen bg-[#f8fafc] font-sans pb-28 text-slate-800">
+        <div className="min-h-screen bg-[#FAF9F6] font-sans pb-28 text-slate-800">
             {/* Top Navigation Bar */}
-            <header className="border-b border-slate-800 bg-slate-950 px-5 py-3.5 text-white sticky top-0 z-40">
-                <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-4">
+            <header className="border-b border-slate-200 bg-[#FAF9F6] px-4 sm:px-5 py-3 text-slate-900">
+                <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-3 sm:gap-4">
                     <div className="flex items-center gap-3">
                         <Link
                             href="/dashboard/spoken-english"
-                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 border border-slate-700/80 text-xs font-bold text-slate-300 hover:text-white hover:border-slate-500 transition"
+                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:text-slate-900 hover:border-slate-300 transition shadow-2xs"
                         >
                             <ArrowLeft size={14} />
                             <span>স্পোকেন ইংলিশ হাব</span>
                         </Link>
-                        <div className="h-5 w-px bg-slate-800 hidden sm:block" />
+                        <div className="h-5 w-px bg-slate-200 hidden sm:block" />
                         <div>
-                            <p className="text-xs font-black uppercase tracking-wider text-teal-400">LearnCare Academy</p>
-                            <h1 className="text-sm sm:text-base font-black text-white">
+                            <p className="text-xs font-black uppercase tracking-wider text-teal-700">LearnCare Academy</p>
+                            <h1 className="text-sm sm:text-base font-black text-slate-900">
                                 Interactive Master Labs & Lecture Sheets (৪৮টি স্পেশাল মডিউল)
                             </h1>
                         </div>
                     </div>
 
                     {/* XP & Progress Badge */}
-                    <div className="flex items-center gap-3">
-                        <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-black">
-                            <Flame size={15} className="text-amber-400 fill-amber-400" />
+                    <div className="flex items-center gap-2 sm:gap-3">
+                        <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-700 text-xs font-black">
+                            <Flame size={15} className="text-amber-500 fill-amber-500" />
                             <span>{xp} XP</span>
                         </div>
-                        <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-teal-500/10 border border-teal-500/30 text-teal-400 text-xs font-black">
-                            <Trophy size={14} className="text-teal-400" />
+                        <div className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-teal-50 border border-teal-200 text-teal-700 text-xs font-black">
+                            <Trophy size={14} className="text-teal-600" />
                             <span>{completedLabs.length} / {ACADEMY_LABS_DATA.length} সম্পন্ন</span>
                         </div>
                     </div>

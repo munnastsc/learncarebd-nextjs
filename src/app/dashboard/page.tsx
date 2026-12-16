@@ -57,7 +57,7 @@ export default function DashboardPage() {
     const displayBooks = activeTab === 'cambridge' ? cambridgeBooks : mockBooks;
 
     return (
-        <div className="min-h-screen bg-[#f5f6fa]">
+        <div className="min-h-screen bg-[#FAF9F6]">
             <Navbar dark />
 
             {/* Hero Banner */}

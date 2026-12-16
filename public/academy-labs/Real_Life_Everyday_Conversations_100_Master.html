@@ -9,29 +9,29 @@
     <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-main: #060b18;
-            --bg-card: #0d1527;
-            --bg-card-alt: #131f38;
-            --border-color: rgba(255, 255, 255, 0.08);
-            --border-hover: rgba(59, 130, 246, 0.4);
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
+            --bg-main: #faf9f6;
+            --bg-card: #ffffff;
+            --bg-card-alt: #f1f5f9;
+            --border-color: #1e293b;
+            --border-hover: #93c5fd;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
             --text-muted: #64748b;
-            
-            --s1-gradient-bg: linear-gradient(135deg, rgba(6, 78, 59, 0.55), rgba(6, 95, 70, 0.35));
-            --s1-border: rgba(16, 185, 129, 0.45);
-            --s1-accent: #34d399;
-            --s1-bubble: #064e3b;
-            
-            --s2-gradient-bg: linear-gradient(135deg, rgba(30, 58, 138, 0.55), rgba(29, 78, 216, 0.35));
-            --s2-border: rgba(59, 130, 246, 0.45);
-            --s2-accent: #60a5fa;
-            --s2-bubble: #1e3a8a;
-            
-            --note-bg: rgba(245, 158, 11, 0.08);
-            --note-border: rgba(245, 158, 11, 0.3);
-            --note-text: #fbbf24;
-            
+
+            --s1-gradient-bg: linear-gradient(135deg, #ecfdf5, #f0fdf4);
+            --s1-border: #a7f3d0;
+            --s1-accent: #047857;
+            --s1-bubble: #ecfdf5;
+
+            --s2-gradient-bg: linear-gradient(135deg, #eff6ff, #f0f9ff);
+            --s2-border: #bfdbfe;
+            --s2-accent: #1d4ed8;
+            --s2-bubble: #eff6ff;
+
+            --note-bg: #fffbeb;
+            --note-border: #fde68a;
+            --note-text: #92400e;
+
             --radius-lg: 18px;
             --radius-md: 12px;
             --radius-sm: 8px;
@@ -54,11 +54,10 @@
 
         /* Navbar */
         .top-navbar {
-            background: rgba(13, 21, 39, 0.88);
+            background: #faf9f6;
             backdrop-filter: blur(14px);
             border-bottom: 1px solid var(--border-color);
-            position: sticky;
-            top: 0;
+            position: relative;
             z-index: 100;
             padding: 12px 24px;
             display: flex;
@@ -117,8 +116,8 @@
         }
 
         .nav-link:hover {
-            color: #fff;
-            background: rgba(255, 255, 255, 0.06);
+            color: #0f172a;
+            background: #e2e8f0;
             border-color: var(--border-color);
         }
 
@@ -127,15 +126,13 @@
             max-width: 1280px;
             margin: 28px auto 20px;
             padding: 34px 28px;
-            background: radial-gradient(circle at 10% 20%, rgba(16, 185, 129, 0.18), transparent 45%),
-                        radial-gradient(circle at 90% 80%, rgba(59, 130, 246, 0.18), transparent 45%),
-                        var(--bg-card);
+            background: radial-gradient(circle at 10% 20%, rgba(16, 185, 129, 0.08), transparent 45%), radial-gradient(circle at 90% 80%, rgba(59, 130, 246, 0.08), transparent 45%), #ffffff;
             border: 1px solid var(--border-color);
             border-radius: var(--radius-lg);
             display: flex;
             flex-direction: column;
             gap: 20px;
-            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
         }
 
         .hero-top {
@@ -158,7 +155,7 @@
             align-items: center;
             gap: 8px;
             background: rgba(16, 185, 129, 0.12);
-            color: #34d399;
+            color: #047857;
             padding: 6px 16px;
             border-radius: 999px;
             font-size: 0.82rem;
@@ -168,7 +165,7 @@
 
         .hero-badge-gold {
             background: rgba(245, 158, 11, 0.12);
-            color: #fbbf24;
+            color: #b45309;
             border-color: rgba(245, 158, 11, 0.35);
         }
 
@@ -181,7 +178,7 @@
         .stat-item {
             display: flex;
             flex-direction: column;
-            background: rgba(255, 255, 255, 0.035);
+            background: #f8fafc;
             border: 1px solid var(--border-color);
             padding: 8px 16px;
             border-radius: var(--radius-md);
@@ -191,7 +188,7 @@
         .stat-val {
             font-size: 1.35rem;
             font-weight: 800;
-            color: #60a5fa;
+            color: #1d4ed8;
         }
 
         .stat-lbl {
@@ -206,7 +203,7 @@
             font-weight: 800;
             line-height: 1.25;
             letter-spacing: -0.03em;
-            background: linear-gradient(135deg, #ffffff 40%, #93c5fd 100%);
+            background: linear-gradient(135deg, #0f172a 40%, #1d4ed8 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -225,8 +222,8 @@
         }
 
         .hero-btn {
-            background: rgba(255, 255, 255, 0.06);
-            color: #fff;
+            background: #f8fafc;
+            color: #0f172a;
             border: 1px solid var(--border-color);
             padding: 9px 18px;
             border-radius: var(--radius-md);
@@ -240,8 +237,8 @@
         }
 
         .hero-btn:hover {
-            background: rgba(255, 255, 255, 0.12);
-            border-color: rgba(255, 255, 255, 0.25);
+            background: #f1f5f9;
+            border-color: #cbd5e1;
             transform: translateY(-2px);
         }
 
@@ -290,19 +287,19 @@
 
         .search-input {
             width: 100%;
-            background: rgba(255, 255, 255, 0.04);
+            background: #f8fafc;
             border: 1px solid var(--border-color);
             padding: 12px 18px 12px 44px;
             border-radius: var(--radius-md);
-            color: #fff;
+            color: #0f172a;
             font-size: 0.95rem;
             outline: none;
             transition: all 0.2s;
         }
 
         .search-input:focus {
-            border-color: #3b82f6;
-            background: rgba(59, 130, 246, 0.08);
+            border-color: #2563eb;
+            background: #ffffff;
             box-shadow: 0 0 16px rgba(59, 130, 246, 0.25);
         }
 
@@ -323,7 +320,7 @@
         }
 
         .tool-btn {
-            background: rgba(255, 255, 255, 0.04);
+            background: #f8fafc;
             color: var(--text-primary);
             border: 1px solid var(--border-color);
             padding: 9px 15px;
@@ -338,14 +335,14 @@
         }
 
         .tool-btn:hover {
-            background: rgba(255, 255, 255, 0.09);
-            border-color: rgba(255, 255, 255, 0.2);
+            background: #f1f5f9;
+            border-color: #cbd5e1;
             transform: translateY(-1px);
         }
 
         .tool-btn.active {
             background: #2563eb;
-            border-color: #60a5fa;
+            border-color: #1d4ed8;
             color: #fff;
         }
 
@@ -356,9 +353,9 @@
         }
 
         .accent-select {
-            background: rgba(255, 255, 255, 0.06);
+            background: #f8fafc;
             border: 1px solid var(--border-color);
-            color: #fff;
+            color: #0f172a;
             padding: 9px 14px;
             border-radius: var(--radius-md);
             font-size: 0.84rem;
@@ -368,8 +365,8 @@
         }
 
         .accent-select option {
-            background: #0d1527;
-            color: #fff;
+            background: #ffffff;
+            color: #0f172a;
         }
 
         /* Category Filter Pills */
@@ -381,7 +378,7 @@
         }
 
         .cat-pill {
-            background: rgba(255, 255, 255, 0.03);
+            background: #f8fafc;
             border: 1px solid var(--border-color);
             color: var(--text-secondary);
             padding: 7px 16px;
@@ -394,8 +391,8 @@
         }
 
         .cat-pill:hover {
-            background: rgba(255, 255, 255, 0.08);
-            color: #fff;
+            background: #f1f5f9;
+            color: #0f172a;
         }
 
         .cat-pill.active {
@@ -421,7 +418,7 @@
             border: 1px solid var(--border-color);
             border-radius: var(--radius-lg);
             padding: 24px 28px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.05);
             display: flex;
             flex-direction: column;
             gap: 20px;
@@ -435,7 +432,7 @@
 
         .conv-card.completed {
             border-color: rgba(16, 185, 129, 0.45);
-            background: linear-gradient(180deg, rgba(6, 78, 59, 0.12), var(--bg-card) 22%);
+            background: linear-gradient(180deg, #ecfdf5, #ffffff 24%);
         }
 
         .conv-header {
@@ -472,7 +469,7 @@
 
         .category-pill {
             background: rgba(59, 130, 246, 0.12);
-            color: #93c5fd;
+            color: #1d4ed8;
             border: 1px solid rgba(59, 130, 246, 0.3);
             padding: 3px 12px;
             border-radius: 999px;
@@ -482,7 +479,7 @@
 
         .turns-badge {
             background: rgba(16, 185, 129, 0.1);
-            color: #34d399;
+            color: #047857;
             border: 1px solid rgba(16, 185, 129, 0.3);
             padding: 3px 10px;
             border-radius: 999px;
@@ -491,9 +488,9 @@
         }
 
         .conv-title {
-            font-size: 1.35rem;
-            font-weight: 700;
-            color: #fff;
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: #0f172a;
             line-height: 1.35;
         }
 
@@ -560,7 +557,7 @@
             color: var(--text-secondary);
             cursor: pointer;
             user-select: none;
-            background: rgba(255, 255, 255, 0.04);
+            background: #f8fafc;
             padding: 8px 14px;
             border-radius: var(--radius-md);
             border: 1px solid var(--border-color);
@@ -568,8 +565,8 @@
         }
 
         .practice-checkbox-label:hover {
-            color: #fff;
-            background: rgba(255, 255, 255, 0.08);
+            color: #0f172a;
+            background: #f1f5f9;
         }
 
         .practice-cb {
@@ -585,7 +582,7 @@
             align-items: center;
             gap: 20px;
             padding: 10px 16px;
-            background: rgba(255, 255, 255, 0.02);
+            background: #faf9f6;
             border: 1px dashed var(--border-color);
             border-radius: var(--radius-md);
             font-size: 0.82rem;
@@ -622,7 +619,7 @@
 
         .legend-tip {
             margin-left: auto;
-            color: #fbbf24;
+            color: #b45309;
         }
 
         /* Chat Thread */
@@ -730,13 +727,13 @@
         .eng-text {
             font-size: 1.05rem;
             font-weight: 600;
-            color: #ffffff;
+            color: #0f172a;
             line-height: 1.5;
         }
 
         /* Cloze Memory Mode */
         body.memory-mode .cloze-word {
-            background: rgba(255, 255, 255, 0.12);
+            background: #e2e8f0;
             border-bottom: 2px solid #3b82f6;
             color: transparent;
             user-select: none;
@@ -748,17 +745,17 @@
 
         body.memory-mode .cloze-word:hover,
         body.memory-mode .cloze-word.revealed {
-            color: #fbbf24;
+            color: #b45309;
             background: rgba(245, 158, 11, 0.2);
-            border-bottom-color: #fbbf24;
+            border-bottom-color: #b45309;
         }
 
         .bng-trans {
             font-size: 0.95rem;
             font-weight: 500;
-            color: #cbd5e1;
+            color: #334155;
             padding-top: 6px;
-            border-top: 1px dashed rgba(255, 255, 255, 0.12);
+            border-top: 1px dashed #cbd5e1;
             line-height: 1.5;
             animation: fadeIn 0.25s ease-in-out;
         }
@@ -781,9 +778,9 @@
         }
 
         .action-btn {
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.14);
-            color: #e2e8f0;
+            background: #f1f5f9;
+            border: 1px solid #e2e8f0;
+            color: #1e293b;
             padding: 4px 11px;
             border-radius: var(--radius-sm);
             font-size: 0.76rem;
@@ -796,14 +793,14 @@
         }
 
         .action-btn:hover {
-            background: rgba(255, 255, 255, 0.18);
-            color: #fff;
+            background: #e2e8f0;
+            color: #0f172a;
             transform: translateY(-1px);
         }
 
         .action-btn.active {
             background: #3b82f6;
-            border-color: #60a5fa;
+            border-color: #1d4ed8;
             color: #fff;
         }
 
@@ -831,13 +828,13 @@
         .mic-feedback-box.success {
             background: rgba(16, 185, 129, 0.15);
             border: 1px solid rgba(16, 185, 129, 0.4);
-            color: #34d399;
+            color: #047857;
         }
 
         .mic-feedback-box.retry {
             background: rgba(245, 158, 11, 0.15);
             border: 1px solid rgba(245, 158, 11, 0.4);
-            color: #fbbf24;
+            color: #b45309;
         }
 
         /* Real-life note */
@@ -861,7 +858,7 @@
 
         .note-body {
             font-size: 0.92rem;
-            color: #fde68a;
+            color: #78350f;
             line-height: 1.6;
         }
 
@@ -886,8 +883,8 @@
         }
 
         .modal-card {
-            background: #0d1527;
-            border: 1px solid rgba(255, 255, 255, 0.12);
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
             border-radius: var(--radius-lg);
             width: 100%;
             max-width: 780px;
@@ -895,7 +892,7 @@
             display: flex;
             flex-direction: column;
             overflow: hidden;
-            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+            box-shadow: 0 20px 50px rgba(15, 23, 42, 0.18);
             animation: modalPop 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
@@ -906,7 +903,7 @@
 
         .modal-header {
             padding: 18px 24px;
-            background: rgba(255, 255, 255, 0.03);
+            background: #f8fafc;
             border-bottom: 1px solid var(--border-color);
             display: flex;
             align-items: center;
@@ -914,9 +911,9 @@
         }
 
         .modal-header h3 {
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: #fff;
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: #0f172a;
         }
 
         .modal-close {
@@ -930,7 +927,7 @@
         }
 
         .modal-close:hover {
-            color: #fff;
+            color: #0f172a;
         }
 
         .modal-body {
@@ -951,7 +948,7 @@
         .role-pick-card {
             flex: 1;
             padding: 20px;
-            background: rgba(255, 255, 255, 0.03);
+            background: #f8fafc;
             border: 2px solid var(--border-color);
             border-radius: var(--radius-md);
             cursor: pointer;
@@ -971,7 +968,7 @@
         }
 
         .arena-active-turn {
-            background: rgba(255, 255, 255, 0.03);
+            background: #f8fafc;
             border: 1px solid var(--border-color);
             border-radius: var(--radius-md);
             padding: 24px;
@@ -989,15 +986,15 @@
         }
 
         .arena-prompt-text {
-            font-size: 1.45rem;
+            font-size: 1.35rem;
             font-weight: 700;
-            color: #fff;
+            color: #0f172a;
             line-height: 1.4;
         }
 
         .arena-bangla-hint {
-            font-size: 1.05rem;
-            color: #94a3b8;
+            font-size: 1.02rem;
+            color: #475569;
         }
 
         .arena-controls {
@@ -1009,7 +1006,7 @@
 
         /* Blueprint Guide Modal */
         .blueprint-step {
-            background: rgba(255, 255, 255, 0.03);
+            background: #f8fafc;
             border: 1px solid var(--border-color);
             border-radius: var(--radius-md);
             padding: 16px 20px;
@@ -1034,7 +1031,7 @@
 
         .step-content h4 {
             font-size: 1.05rem;
-            color: #fff;
+            color: #0f172a;
             margin-bottom: 4px;
         }
 
@@ -1049,7 +1046,7 @@
             position: fixed;
             bottom: 24px;
             right: 24px;
-            background: rgba(13, 21, 39, 0.96);
+            background: rgba(255, 255, 255, 0.96); color: #0f172a;
             backdrop-filter: blur(14px);
             border: 1px solid var(--border-color);
             border-radius: 999px;
@@ -1057,7 +1054,7 @@
             display: flex;
             align-items: center;
             gap: 12px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.14); border: 1px solid #cbd5e1;
             z-index: 99;
             font-size: 0.85rem;
             font-weight: 700;
@@ -1066,7 +1063,7 @@
         .tracker-bar-bg {
             width: 100px;
             height: 8px;
-            background: rgba(255, 255, 255, 0.1);
+            background: #e2e8f0;
             border-radius: 999px;
             overflow: hidden;
         }
@@ -1126,7 +1123,67 @@
                 padding: 8px 14px;
             }
         }
+    
+        /* In-iframe & Mobile Off-White Polish */
+        .in-iframe .top-navbar {
+            display: none !important;
+        }
+        .action-btn {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            color: #1e293b;
+        }
+        .bubble {
+            box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+        }
+        @media (max-width: 768px) {
+            body {
+                padding-bottom: 120px;
+            }
+            .top-navbar {
+                flex-wrap: wrap;
+                gap: 8px;
+                padding: 10px 14px;
+            }
+            .nav-links {
+                width: 100%;
+                overflow-x: auto;
+                gap: 6px;
+                padding-bottom: 2px;
+            }
+            .nav-link {
+                white-space: nowrap;
+                font-size: 0.78rem;
+                padding: 5px 10px;
+                background: #ffffff;
+                border-color: #e2e8f0;
+            }
+            .hero-banner {
+                margin: 12px 12px 16px;
+                padding: 18px 16px;
+                gap: 14px;
+            }
+            .controls-wrapper, .conv-feed, .sentences-feed, .tab-nav-wrapper, .quiz-container {
+                padding: 0 12px;
+            }
+            .search-box, .conv-header-left {
+                min-width: 0;
+                width: 100%;
+            }
+            .floating-tracker {
+                bottom: 62px !important;
+                right: 12px !important;
+                left: auto !important;
+                padding: 6px 12px !important;
+                font-size: 0.76rem !important;
+                gap: 8px !important;
+            }
+            .tracker-bar-bg {
+                width: 64px !important;
+            }
+        }
     </style>
+    <script>if(window.self!==window.top){document.documentElement.classList.add('in-iframe');}</script>
 </head>
 <body>
 
@@ -27129,20 +27186,20 @@
             const body = document.getElementById('rolePlayBody');
             body.innerHTML = `
                 <div style="text-align:center;">
-                    <h4 style="font-size:1.15rem; color:#fff; margin-bottom:6px;">আপনার পছন্দের চরিত্র বেছে নিন (Choose Your Character)</h4>
+                    <h4 style="font-size:1.15rem; color:#0f172a; margin-bottom:6px;">আপনার পছন্দের চরিত্র বেছে নিন (Choose Your Character)</h4>
                     <p style="color:var(--text-secondary); font-size:0.9rem;">আপনি যে চরিত্র বেছে নেবেন, সেটির ডায়ালগগুলো আপনি নিজে মুখে বলবেন। অপর চরিত্রটি এআই নিজে উচ্চারণ করবে!</p>
                 </div>
                 <div class="role-selection-box">
                     <div class="role-pick-card" onclick="startRoleplayAs('s1')">
                         <div style="font-size:2rem; margin-bottom:8px;">🟢</div>
-                        <h4 style="color:#34d399; font-size:1.1rem;">${currentRoleplay.s1Name}</h4>
-                        <p style="font-size:0.82rem; color:#94a3b8;">ভূমিকা: ${currentRoleplay.s1Role}</p>
+                        <h4 style="color:#047857; font-size:1.1rem;">${currentRoleplay.s1Name}</h4>
+                        <p style="font-size:0.82rem; color:#64748b;">ভূমিকা: ${currentRoleplay.s1Role}</p>
                         <button class="tool-btn tool-btn-primary" style="margin-top:12px; width:100%; justify-content:center;">এই চরিত্রে বলুন</button>
                     </div>
                     <div class="role-pick-card" onclick="startRoleplayAs('s2')">
                         <div style="font-size:2rem; margin-bottom:8px;">🔵</div>
-                        <h4 style="color:#60a5fa; font-size:1.1rem;">${currentRoleplay.s2Name}</h4>
-                        <p style="font-size:0.82rem; color:#94a3b8;">ভূমিকা: ${currentRoleplay.s2Role}</p>
+                        <h4 style="color:#1d4ed8; font-size:1.1rem;">${currentRoleplay.s2Name}</h4>
+                        <p style="font-size:0.82rem; color:#64748b;">ভূমিকা: ${currentRoleplay.s2Role}</p>
                         <button class="tool-btn tool-btn-primary" style="margin-top:12px; width:100%; justify-content:center;">এই চরিত্রে বলুন</button>
                     </div>
                 </div>
@@ -27177,7 +27234,7 @@
                         <div class="arena-speaker-label" style="color:${speakerColor};">🤖 এআই কথা বলছে: ${speakerName} (${speakerRole})</div>
                         <div class="arena-prompt-text">"${turn.eng}"</div>
                         <div class="arena-bangla-hint">${turn.bng}</div>
-                        <div style="font-size:0.85rem; color:#94a3b8; margin-top:8px;">🔊 শুনুন এবং নিজের পালার জন্য তৈরি হোন...</div>
+                        <div style="font-size:0.85rem; color:#64748b; margin-top:8px;">🔊 শুনুন এবং নিজের পালার জন্য তৈরি হোন...</div>
                     </div>
                 `;
                 speakText(turn.eng, null, () => {
@@ -27189,9 +27246,9 @@
             } else {
                 // User's turn to speak!
                 body.innerHTML = `
-                    <div class="arena-active-turn" style="border-color:#fbbf24; background:rgba(245, 158, 11, 0.08);">
-                        <div class="arena-speaker-label" style="color:#fbbf24;">👉 আপনার পালা! (${speakerName}) - উচ্চস্বরে বলুন:</div>
-                        <div class="arena-prompt-text" style="color:#fff;">"${turn.eng}"</div>
+                    <div class="arena-active-turn" style="border-color:#f59e0b; background:#fffbeb;">
+                        <div class="arena-speaker-label" style="color:#b45309;">👉 আপনার পালা! (${speakerName}) - উচ্চস্বরে বলুন:</div>
+                        <div class="arena-prompt-text" style="color:#0f172a;">"${turn.eng}"</div>
                         <div class="arena-bangla-hint">অর্থ: ${turn.bng}</div>
                         <div class="arena-controls">
                             <button class="hero-btn hero-btn-emerald" id="arenaMicBtn" onclick="roleplayRecord('${escape_js(turn.eng)}')">
@@ -27263,9 +27320,9 @@
             body.innerHTML = `
                 <div style="text-align:center; padding:20px; display:flex; flex-direction:column; gap:16px;">
                     <div style="font-size:3.5rem;">🏆</div>
-                    <h3 style="color:#34d399; font-size:1.6rem;">অভিনন্দন! রোল-প্লে সম্পন্ন হয়েছে!</h3>
-                    <p style="color:#e2e8f0; font-size:1.05rem;">আপনি সফলভাবে পুরো বাস্তব কথোপকথনটি মুখে উচ্চারণ করে শেষ করেছেন।</p>
-                    <div style="font-size:2rem; font-weight:800; color:#60a5fa;">আপনার স্পোকেন স্কোর: ${avg} / 100</div>
+                    <h3 style="color:#047857; font-size:1.6rem;">অভিনন্দন! রোল-প্লে সম্পন্ন হয়েছে!</h3>
+                    <p style="color:#334155; font-size:1.05rem;">আপনি সফলভাবে পুরো বাস্তব কথোপকথনটি মুখে উচ্চারণ করে শেষ করেছেন।</p>
+                    <div style="font-size:2rem; font-weight:800; color:#1d4ed8;">আপনার স্পোকেন স্কোর: ${avg} / 100</div>
                     <div style="display:flex; justify-content:center; gap:12px; margin-top:10px;">
                         <button class="hero-btn hero-btn-emerald" onclick="closeRolePlayModal()">
                             ✓ সম্পন্ন হয়েছে (বন্ধ করুন)

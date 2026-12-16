@@ -327,7 +327,7 @@ export default function SituationalConversationsPage() {
                 <div className="flex flex-col lg:flex-row items-start gap-6">
 
                     {/* Left: Situations List with Visual Thumbnails */}
-                    <div className="w-full lg:w-72 flex-shrink-0 space-y-3 sticky top-4">
+                    <div className="w-full lg:w-72 flex-shrink-0 space-y-3 lg:sticky lg:top-4">
                         <div className="flex items-center justify-between text-xs font-black text-slate-700 px-1">
                             <span>বাস্তব পরিস্থিতি ({filteredConversations.length} টি)</span>
                             <span className="text-[11px] text-teal-600 font-bold">{SITUATIONAL_CONVERSATIONS.length}টি পরিস্থিতি</span>
@@ -345,7 +345,7 @@ export default function SituationalConversationsPage() {
                             />
                         </div>
 
-                        <div className="space-y-2 max-h-[750px] overflow-y-auto pr-1">
+                        <div className="space-y-2 max-h-[260px] lg:max-h-[750px] overflow-y-auto pr-1">
                             {filteredConversations.map(conv => {
                                 const isSelected = conv.id === currentConv.id;
                                 const isDone = completedConvIds.includes(conv.id);

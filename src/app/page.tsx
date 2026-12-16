@@ -154,7 +154,7 @@ export default async function HomePage() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#FAFAFA] text-slate-900 font-sans selection:bg-indigo-600 selection:text-white">
+    <div className="min-h-screen bg-[#FAF9F6] text-slate-900 font-sans selection:bg-indigo-600 selection:text-white">
       {/* Top Flash News & Contact Bar */}
       <div className="bg-slate-900 text-slate-200 text-[11px] px-3 sm:px-4 py-2 border-b border-slate-800 overflow-x-clip">
         <div className="mx-auto max-w-7xl flex items-center justify-between gap-2 sm:gap-4 min-w-0">

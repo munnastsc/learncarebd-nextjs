@@ -356,7 +356,7 @@ export default function SpokenEnglishDashboard() {
     }, [toolTrack, toolSearch]);
 
     return (
-        <div className="min-h-screen bg-[#f8fafc] font-sans pb-24">
+        <div className="min-h-screen bg-[#FAF9F6] font-sans pb-24">
             <Navbar dark />
 
             {/* Header Banner */}

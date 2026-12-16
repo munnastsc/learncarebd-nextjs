@@ -204,40 +204,40 @@ export default function OnlineTestPage() {
     };
 
     return (
-        <div className="min-h-screen bg-[#f8fafc] font-sans pb-28 text-slate-800">
+        <div className="min-h-screen bg-[#FAF9F6] font-sans pb-28 text-slate-800">
             {/* Top Header */}
-            <header className="border-b border-slate-800 bg-slate-950 px-5 py-3.5 text-white sticky top-0 z-40">
-                <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-4">
+            <header className={`border-b border-slate-200 bg-[#FAF9F6] px-4 sm:px-5 py-3 text-slate-900 ${stage === 'exam' ? 'sticky top-0 z-40 shadow-xs' : ''}`}>
+                <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-3 sm:gap-4">
                     <div className="flex items-center gap-3">
                         <Link
                             href="/dashboard/spoken-english"
-                            className="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition"
+                            className="p-1.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 hover:text-slate-900 transition shadow-2xs"
                         >
                             <ArrowLeft size={18} />
                         </Link>
                         <div>
                             <div className="flex items-center gap-2">
-                                <span className="text-[10px] font-black uppercase tracking-wider text-amber-400 bg-amber-950/80 px-2 py-0.5 rounded border border-amber-800/60">
+                                <span className="text-[10px] font-black uppercase tracking-wider text-amber-800 bg-amber-50 px-2 py-0.5 rounded border border-amber-200">
                                     স্পোকেন ১০০ মার্কস মেগা টেস্ট
                                 </span>
-                                <span className="text-xs text-slate-400 hidden sm:inline">LearnCare Academy</span>
+                                <span className="text-xs text-slate-500 hidden sm:inline">LearnCare Academy</span>
                             </div>
-                            <h1 className="text-sm sm:text-base font-black text-white flex items-center gap-2 mt-0.5">
-                                <Trophy className="text-amber-400" size={17} /> ১০০টি Tenses ও Modal Verbs অনলাইন ডায়াগনস্টিক টেস্ট
+                            <h1 className="text-sm sm:text-base font-black text-slate-900 flex items-center gap-2 mt-0.5">
+                                <Trophy className="text-amber-500" size={17} /> ১০০টি Tenses ও Modal Verbs অনলাইন ডায়াগনস্টিক টেস্ট
                             </h1>
                         </div>
                     </div>
 
                     {stage === 'exam' && (
-                        <div className="flex items-center gap-3">
+                        <div className="flex items-center gap-2 sm:gap-3">
                             {/* Live Timer */}
                             <div
                                 className={`flex items-center gap-2 px-3 py-1.5 rounded-xl font-mono text-sm font-black border transition ${
                                     timeLeft < 300
-                                        ? 'bg-rose-500/20 text-rose-300 border-rose-500/50 animate-pulse'
+                                        ? 'bg-rose-50 text-rose-700 border-rose-200 animate-pulse'
                                         : timeLeft < 600
-                                        ? 'bg-amber-500/20 text-amber-300 border-amber-500/50'
-                                        : 'bg-slate-800 text-teal-300 border-slate-700'
+                                        ? 'bg-amber-50 text-amber-800 border-amber-200'
+                                        : 'bg-white text-teal-700 border-slate-200'
                                 }`}
                             >
                                 <Clock size={16} />

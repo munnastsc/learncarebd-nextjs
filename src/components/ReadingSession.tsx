@@ -92,9 +92,9 @@ export default function ReadingSession({ data }: Props) {
     const passages = data.passages ?? [];
 
     return (
-        <div className="min-h-screen bg-[#f5f6fa] flex flex-col">
+        <div className="min-h-screen bg-[#FAF9F6] flex flex-col">
             {/* Sticky header */}
-            <div className="sticky top-0 z-10 bg-white border-b border-slate-200 shadow-sm">
+            <div className="sticky top-0 z-10 bg-[#FAF9F6] border-b border-slate-200 shadow-xs">
                 <div className="mx-auto max-w-7xl px-4 h-14 flex items-center justify-between gap-3">
                     <Link href="/dashboard/reading" className="flex items-center gap-1 text-slate-500 hover:text-slate-900 text-sm transition flex-shrink-0">
                         <ChevronLeft size={16} /> Reading
