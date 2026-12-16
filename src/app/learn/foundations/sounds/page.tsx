@@ -64,7 +64,7 @@ export default function SoundPracticePage() {
       <button className={button} aria-pressed={section === 'patterns'} onClick={() => { setSection('patterns'); go(0); }}>বানানের ধরন</button>
     </nav>
     <label className="block">কার্ড বেছে নিন
-      <select className="ml-2 rounded border px-2 py-2" value={index} onChange={(event) => go(Number(event.currentTarget.value))}>
+      <select className="mt-1 sm:mt-0 sm:ml-2 w-full sm:w-auto max-w-full rounded border px-2 py-2" value={index} onChange={(event) => go(Number(event.currentTarget.value))}>
         {cards.map((entry, position) => <option key={cardKey(entry)} value={position}>{entry.spelling} — {entry.example}</option>)}
       </select>
     </label>

@@ -177,7 +177,7 @@ export default function StoreBooksAdmin() {
                                 
                                 {sections.map((section, index) => (
                                     <div key={section.id} className="bg-slate-900 p-4 rounded-xl border border-slate-700 relative group">
-                                        <button type="button" onClick={() => removeSection(section.id)} className="absolute top-2 right-2 text-slate-500 hover:text-red-400 opacity-0 group-hover:opacity-100 transition"><X size={20}/></button>
+                                        <button type="button" onClick={() => removeSection(section.id)} className="absolute top-2 right-2 text-slate-500 hover:text-red-400 opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition"><X size={20}/></button>
                                         <div className="flex items-center gap-2 mb-4 text-brand font-bold uppercase text-xs tracking-wider">
                                             {section.type === 'HERO' && <Layout size={16}/>}
                                             {section.type === 'FEATURES' && <ListOrdered size={16}/>}

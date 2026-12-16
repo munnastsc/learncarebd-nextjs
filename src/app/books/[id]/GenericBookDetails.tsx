@@ -69,8 +69,8 @@ export default function GenericBookDetails({ book }: { book: any }) {
                         />
                     </div>
                     
-                    <div className="lg:w-1/2 p-8 lg:p-12 flex flex-col justify-center">
-                        <h1 className="text-4xl md:text-5xl font-black text-slate-900 mb-4 leading-tight">{book.title}</h1>
+                    <div className="lg:w-1/2 p-5 sm:p-8 lg:p-12 flex flex-col justify-center">
+                        <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-slate-900 mb-4 leading-tight">{book.title}</h1>
                         <div className="flex items-center gap-4 mb-6">
                             <span className="text-4xl font-black text-brand">৳ {book.price}</span>
                             {book.originalPrice && (
@@ -130,10 +130,10 @@ export default function GenericBookDetails({ book }: { book: any }) {
                 {book.landingPageConfig?.map((section: any) => {
                     if (section.type === 'HERO') {
                         return (
-                            <div key={section.id} className="bg-brand text-white rounded-3xl p-12 text-center mb-16 shadow-xl relative overflow-hidden">
+                            <div key={section.id} className="bg-brand text-white rounded-3xl p-6 sm:p-10 md:p-12 text-center mb-12 sm:mb-16 shadow-xl relative overflow-hidden">
                                 <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
                                 <div className="relative z-10">
-                                    <h2 className="text-4xl md:text-5xl font-black mb-4 leading-tight">{section.data.title}</h2>
+                                    <h2 className="text-2xl sm:text-4xl md:text-5xl font-black mb-4 leading-tight">{section.data.title}</h2>
                                     {section.data.subtitle && <p className="text-xl md:text-2xl text-brand-light font-medium max-w-3xl mx-auto">{section.data.subtitle}</p>}
                                 </div>
                             </div>
@@ -158,7 +158,7 @@ export default function GenericBookDetails({ book }: { book: any }) {
                     }
                     if (section.type === 'TESTIMONIALS') {
                         return (
-                            <div key={section.id} className="mb-16 max-w-5xl mx-auto bg-slate-900 rounded-[3rem] p-12 text-center relative">
+                            <div key={section.id} className="mb-12 sm:mb-16 max-w-5xl mx-auto bg-slate-900 rounded-3xl sm:rounded-[3rem] p-6 sm:p-10 md:p-12 text-center relative overflow-hidden">
                                 <Quote size={120} className="absolute top-0 left-0 -translate-x-4 -translate-y-8 text-white/5" />
                                 <h2 className="text-3xl font-black text-white mb-10 relative z-10">What our students say</h2>
                                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 relative z-10">

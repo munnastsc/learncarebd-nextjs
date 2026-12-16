@@ -332,11 +332,15 @@ export default function ChatWidget() {
 
     return (
         <div 
-            className="pointer-events-none fixed bottom-0 right-0 sm:bottom-4 sm:right-4 z-50 h-fit w-fit"
+            className={`pointer-events-none fixed z-50 ${
+                isOpen
+                    ? 'inset-0 sm:inset-auto sm:bottom-4 sm:right-4 sm:h-fit sm:w-fit max-sm:!transform-none'
+                    : 'bottom-5 right-4 sm:bottom-4 sm:right-4 h-fit w-fit'
+            }`}
             style={{ transform: `translate(${position.x}px, ${position.y}px)` }}
         >
             {isOpen ? (
-                <div className="pointer-events-auto flex h-[100dvh] sm:h-[540px] w-screen sm:w-[340px] flex-col overflow-hidden sm:rounded-2xl border border-slate-200 bg-white shadow-2xl">
+                <div className="pointer-events-auto flex h-[100dvh] sm:h-[540px] w-full sm:w-[340px] flex-col overflow-hidden sm:rounded-2xl border border-slate-200 bg-white shadow-2xl">
                     {/* Header */}
                     <div 
                         onMouseDown={handleMouseDown}
@@ -423,7 +427,7 @@ export default function ChatWidget() {
 
                         {showSelector && (
                             <div className="mt-1.5 rounded-lg border border-teal-200 bg-teal-50 p-2">
-                                <div className="grid grid-cols-4 gap-1 mb-2">
+                                <div className="grid grid-cols-2 sm:grid-cols-4 gap-1.5 sm:gap-1 mb-2">
                                     <div>
                                         <p className="text-[9px] font-bold text-teal-600 mb-0.5">Book</p>
                                         <select value={selBook} onChange={e => setSelBook(Number(e.target.value))} className="w-full rounded border border-teal-200 bg-white px-1 py-1 text-[10px] font-bold text-slate-700 outline-none">

@@ -117,7 +117,7 @@ export default function BandPredictorPage() {
                         <p className="text-[11px] font-black uppercase tracking-[0.3em] text-indigo-300 mb-2">Predicted Overall Band</p>
                         {overall ? (
                             <>
-                                <p className="text-7xl font-black text-white mb-1">{overall}</p>
+                                <p className="text-5xl sm:text-7xl font-black text-white mb-1">{overall}</p>
                                 <p className="text-sm text-slate-400">
                                     {overall >= 8 ? 'Excellent — Expert User' :
                                      overall >= 7 ? 'Good — Competent User' :
@@ -127,7 +127,7 @@ export default function BandPredictorPage() {
                             </>
                         ) : (
                             <>
-                                <p className="text-7xl font-black text-slate-500 mb-1">—</p>
+                                <p className="text-5xl sm:text-7xl font-black text-slate-500 mb-1">—</p>
                                 <p className="text-sm text-slate-400">Practice করো → Band দেখাবে</p>
                             </>
                         )}

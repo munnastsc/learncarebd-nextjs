@@ -34,8 +34,19 @@ html, body {
   color: rgb(var(--foreground-rgb));
   background: #f8fafc;
   min-height: 100vh;
+  max-width: 100%;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+img, video, svg {
+  max-width: 100%;
+}
+
+pre, code {
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 [lang="bn"], .font-bangla {

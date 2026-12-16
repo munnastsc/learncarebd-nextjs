@@ -561,7 +561,7 @@ export default function CommonMistakesPage() {
 
                         {/* Cards Grid */}
                         {filteredMistakes.length === 0 ? (
-                            <div className="rounded-3xl border border-slate-200 bg-white p-12 text-center text-slate-500 shadow-sm">
+                            <div className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-12 text-center text-slate-500 shadow-sm">
                                 <AlertCircle size={40} className="mx-auto text-slate-300 mb-3" />
                                 <p className="text-sm font-bold text-slate-700">কোনো ফলাফল পাওয়া যায়নি!</p>
                                 <p className="text-xs text-slate-400 mt-1">অন্য কোনো শব্দ দিয়ে সার্চ করে দেখুন।</p>

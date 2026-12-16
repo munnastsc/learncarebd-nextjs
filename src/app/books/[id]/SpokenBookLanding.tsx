@@ -6,7 +6,7 @@ export default function SpokenBookLanding() {
     return (
         <div className="min-h-screen bg-white">
             {/* Hero Section */}
-            <section className="relative overflow-hidden bg-gradient-to-br from-indigo-50 via-white to-purple-50 pt-24 pb-20">
+            <section className="relative overflow-hidden bg-gradient-to-br from-indigo-50 via-white to-purple-50 pt-14 sm:pt-24 pb-12 sm:pb-20">
                 <div className="max-w-7xl mx-auto px-6">
                     <div className="grid lg:grid-cols-2 gap-12 items-center">
                         {/* Text Content */}
@@ -14,7 +14,7 @@ export default function SpokenBookLanding() {
                             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-100 text-amber-800 font-bold text-sm mb-6 border border-amber-200">
                                 <Star size={16} className="fill-amber-500" /> ১০০% কার্যকরী স্পোকেন ইংলিশ বুক
                             </div>
-                            <h1 className="text-5xl md:text-6xl font-black text-slate-900 leading-[1.1] mb-6">
+                            <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-slate-900 leading-[1.1] mb-4 sm:mb-6">
                                 ইংরেজিতে সাবলীল <br/> হতে চান? <br/>
                                 <span className="text-indigo-600">শিখতেই হবে ৩০০০ শব্দ!</span>
                             </h1>
@@ -78,7 +78,7 @@ export default function SpokenBookLanding() {
                     
                     <div className="bg-white text-slate-900 p-8 rounded-2xl text-left max-w-xl mx-auto">
                         <p className="text-center font-bold text-rose-600 mb-6">অর্ডার করতে কল করুন:</p>
-                        <a href="tel:01714740430" className="flex items-center justify-center gap-3 text-3xl font-black text-slate-800 bg-slate-100 py-4 rounded-xl hover:bg-slate-200 transition-colors mb-4">
+                        <a href="tel:01714740430" className="flex items-center justify-center gap-2 sm:gap-3 text-xl sm:text-3xl font-black text-slate-800 bg-slate-100 py-3.5 sm:py-4 rounded-xl hover:bg-slate-200 transition-colors mb-4">
                             <Phone size={28} className="text-indigo-600" /> 01714740430
                         </a>
                         <a href="https://wa.me/8801714740430" target="_blank" className="flex items-center justify-center gap-3 text-xl font-bold text-white bg-[#25D366] py-3 rounded-xl hover:bg-[#20ba59] transition-colors">

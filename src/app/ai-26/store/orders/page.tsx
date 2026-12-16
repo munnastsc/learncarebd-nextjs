@@ -28,8 +28,8 @@ export default function StoreOrdersAdmin() {
     };
 
     return (
-        <div className="p-8">
-            <h1 className="text-3xl font-black text-white mb-8">📦 Book Orders</h1>
+        <div className="p-4 sm:p-8">
+            <h1 className="text-2xl sm:text-3xl font-black text-white mb-6 sm:mb-8">📦 Book Orders</h1>
             
             <div className="bg-slate-900 rounded-2xl border border-slate-800 overflow-x-auto">
                 <table className="w-full text-left text-sm text-slate-400">

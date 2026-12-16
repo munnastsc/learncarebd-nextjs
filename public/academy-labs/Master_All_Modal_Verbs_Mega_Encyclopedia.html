@@ -215,9 +215,13 @@
 
         .tip-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
             gap: 18px;
             margin-top: 20px;
+        }
+
+        @media (max-width: 640px) {
+            body { padding: 12px; }
         }
 
         .tip-card {

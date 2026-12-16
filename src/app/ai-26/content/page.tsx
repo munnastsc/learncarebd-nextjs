@@ -343,8 +343,8 @@ export default function ContentAdminPage() {
                                 <p className="text-sm text-slate-500">কোনো মেনু লিংক পাওয়া যায়নি।</p>
                             </div>
                         ) : (
-                            <div className="bg-slate-900/40 border border-slate-850 rounded-2xl overflow-hidden">
-                                <table className="w-full text-left border-collapse">
+                            <div className="bg-slate-900/40 border border-slate-850 rounded-2xl overflow-x-auto">
+                                <table className="w-full min-w-[540px] text-left border-collapse">
                                     <thead>
                                         <tr className="border-b border-slate-850 bg-slate-900/60 text-slate-400 text-xs font-bold">
                                             <th className="p-4">Label</th>

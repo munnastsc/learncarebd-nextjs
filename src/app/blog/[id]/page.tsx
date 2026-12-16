@@ -32,21 +32,21 @@ export default async function BlogPostPage({ params }: { params: Promise<{ id: s
             <div className="absolute bottom-[-10%] right-[-10%] w-[50%] h-[50%] rounded-full bg-teal-500/10 blur-[120px] pointer-events-none" />
 
             {/* Navigation Header */}
-            <header className="border-b border-slate-800/60 bg-slate-900/60 backdrop-blur-md px-6 py-4 relative z-10">
-                <div className="mx-auto max-w-4xl flex items-center justify-between">
-                    <Link href="/blog" className="flex items-center gap-2 text-slate-400 hover:text-teal-400 transition text-sm font-medium">
+            <header className="border-b border-slate-800/60 bg-slate-900/60 backdrop-blur-md px-4 sm:px-6 py-3 sm:py-4 relative z-10">
+                <div className="mx-auto max-w-4xl flex flex-wrap items-center justify-between gap-3">
+                    <Link href="/blog" className="flex items-center gap-2 text-slate-400 hover:text-teal-400 transition text-sm font-medium shrink-0">
                         <ArrowLeft size={16} /> ফিরে যান
                     </Link>
-                    <div className="flex items-center gap-4">
-                        <Link href="/ai-26/content" className="text-xs bg-slate-800 text-slate-300 hover:bg-slate-700 hover:text-white px-3 py-1.5 rounded-lg transition font-medium border border-slate-700">
-                            ✏️ Edit Post in Admin
+                    <div className="flex items-center gap-2 sm:gap-4 shrink-0">
+                        <Link href="/ai-26/content" className="text-[11px] sm:text-xs bg-slate-800 text-slate-300 hover:bg-slate-700 hover:text-white px-2.5 sm:px-3 py-1.5 rounded-lg transition font-medium border border-slate-700 whitespace-nowrap">
+                            ✏️ Edit Post
                         </Link>
-                        <Link href="/" className="flex items-center gap-3 group">
-                            <div className="bg-white px-2.5 py-1 rounded-lg shadow-sm border border-white/20 flex items-center justify-center group-hover:scale-105 transition">
+                        <Link href="/" className="flex items-center gap-3 group shrink-0">
+                            <div className="bg-white px-2 py-1 rounded-lg shadow-sm border border-white/20 flex items-center justify-center group-hover:scale-105 transition">
                                 <img 
                                     src="/images/learncare-logo.png" 
                                     alt="LearnCare Academy" 
-                                    className="h-8 w-auto object-contain"
+                                    className="h-7 sm:h-8 w-auto object-contain"
                                 />
                             </div>
                         </Link>
@@ -85,9 +85,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ id: s
                     )}
 
                     {/* Content */}
-                    <div className="w-full">
+                    <div className="w-full min-w-0">
                         {/* We use dangerouslySetInnerHTML in case the user scraped raw HTML */}
-                        <div dangerouslySetInnerHTML={{ __html: post.content }} className="prose prose-invert prose-teal max-w-none w-full overflow-hidden" />
+                        <div dangerouslySetInnerHTML={{ __html: post.content }} className="prose prose-invert prose-teal max-w-none w-full overflow-x-auto break-words" />
                     </div>
                 </article>
             </main>

@@ -80,7 +80,7 @@ export default function AdminAudioTab() {
             )}
 
             {/* Cam selector grid */}
-            <div className="grid grid-cols-5 sm:grid-cols-10 gap-2">
+            <div className="grid grid-cols-4 sm:grid-cols-10 gap-2">
                 {Array.from({ length: 20 }, (_, i) => i + 1).map((cam) => {
                     const count = Array.from(existingSet).filter((f) => f.startsWith(`cam${cam}-`)).length;
                     const color =

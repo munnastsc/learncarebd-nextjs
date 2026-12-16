@@ -15,7 +15,7 @@ export default function AdminRecordsTable({ items }: { items: Record[] }) {
     const [confirmId, setConfirmId] = useState<string | null>(null);
 
     return (
-        <div className="max-h-[650px] overflow-y-auto">
+        <div className="max-h-[650px] overflow-x-auto overflow-y-auto">
             {confirmId && (
                 <div className="mb-3 rounded-lg border border-rose-200 bg-rose-50 p-3 text-xs">
                     <p className="font-semibold text-rose-700">Delete this record?</p>
@@ -40,7 +40,7 @@ export default function AdminRecordsTable({ items }: { items: Record[] }) {
                     </div>
                 </div>
             )}
-            <table className="w-full border-collapse text-sm">
+            <table className="w-full min-w-[680px] border-collapse text-sm">
                 <thead>
                     <tr className="text-left text-xs uppercase tracking-[0.08em] text-slate-500">
                         <th className="border-b border-slate-200 px-2 py-2">Book</th>
@@ -66,7 +66,7 @@ export default function AdminRecordsTable({ items }: { items: Record[] }) {
                                 )}
                             </td>
                             <td className="border-b border-slate-100 px-2 py-1.5">
-                                <div className="flex items-center gap-1.5 opacity-0 group-hover:opacity-100 transition-opacity">
+                                <div className="flex items-center gap-1.5 opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity">
                                     <Link
                                         href={`/ai-26/books?tab=content&editId=${row.id}`}
                                         className="inline-flex items-center gap-1 rounded border border-slate-300 bg-white px-2 py-0.5 text-[11px] font-medium text-slate-600 hover:bg-slate-50"

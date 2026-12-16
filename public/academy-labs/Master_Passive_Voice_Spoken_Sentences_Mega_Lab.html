@@ -257,7 +257,7 @@
         /* 100 Translation Drills */
         .translation-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
             gap: 16px;
             margin-top: 20px;
         }
@@ -523,7 +523,7 @@
         /* MCQ */
         .mcq-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
             gap: 20px;
             margin-top: 20px;
         }
@@ -589,6 +589,9 @@
         }
 
         @media (max-width: 768px) {
+            .gap-stats-grid {
+                grid-template-columns: 1fr;
+            }
             .fill-in-item {
                 flex-direction: column;
                 align-items: flex-start;

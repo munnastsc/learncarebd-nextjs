@@ -78,7 +78,7 @@ export default function IpaPracticePage() {
     <p className="text-sm">অডিও: কোনো বাটন কাজ না করলে বোঝবেন সেই ফাইল এখনো যোগ হয়নি। ব্যবহার করা রেকর্ডিংয়ের সূত্র: {recordingCredits.join(' ')}</p>
     <section className="space-y-4 rounded-xl border border-indigo-200 bg-white p-5">
       <p>Sound {index + 1}/{ipaSounds.length} · অনুশীলন {done.length}/{ipaSounds.length}</p>
-      <label className="block">Sound বেছে নিন <select className="ml-2 rounded border p-2" value={index} onChange={event => go(Number(event.currentTarget.value))}>{ipaSounds.map((item, i) => <option key={item.ipa} value={i}>/{item.ipa}/ — {item.example}</option>)}</select></label>
+      <label className="block">Sound বেছে নিন <select className="mt-1 sm:mt-0 sm:ml-2 w-full sm:w-auto max-w-full rounded border p-2" value={index} onChange={event => go(Number(event.currentTarget.value))}>{ipaSounds.map((item, i) => <option key={item.ipa} value={i}>/{item.ipa}/ — {item.example}</option>)}</select></label>
       <h2 className="text-4xl font-bold text-indigo-900">/{sound.ipa}/</h2>
       <p><strong>উচ্চারণের জায়গা:</strong> {placeLabels[sound.place]}{sound.voiced ? ' · voiced (গলায় কম্পন)' : sound.kind === 'consonant' ? ' · voiceless (গলায় কম্পন নেই)' : ''}</p>
       <p>{sound.bangla}</p>

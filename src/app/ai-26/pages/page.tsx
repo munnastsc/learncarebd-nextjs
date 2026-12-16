@@ -161,7 +161,7 @@ export default function DynamicPagesEditor() {
                                             <div key={i} className="p-4 border border-slate-100 rounded-xl bg-slate-50 relative group">
                                                 <button 
                                                     onClick={() => setFaqList(faqList.filter((_, idx) => idx !== i))}
-                                                    className="absolute top-2 right-2 text-red-500 opacity-0 group-hover:opacity-100 transition p-1 hover:bg-red-50 rounded"
+                                                    className="absolute top-2 right-2 text-red-500 opacity-100 sm:opacity-0 sm:group-hover:opacity-100 transition p-1 hover:bg-red-50 rounded"
                                                 >
                                                     Remove
                                                 </button>

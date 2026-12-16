@@ -82,7 +82,7 @@ function WordCard({ word }: { word: typeof VOCABULARY[0] }) {
                     {word.pos === 'verb' && word.verbForms && (
                         <div className="rounded-xl border border-emerald-100 bg-emerald-50/70 p-3 space-y-2">
                             <p className="text-[10px] font-black uppercase tracking-wider text-emerald-700">Verb Conjugations (ক্রিয়ার রূপভেদ)</p>
-                            <div className="grid grid-cols-5 gap-1.5 text-center">
+                            <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5 text-center">
                                 <div className="rounded-lg bg-white p-1.5 border border-emerald-100 shadow-sm">
                                     <p className="text-[8px] font-black text-slate-400">V1 (Base)</p>
                                     <p className="text-xs font-black text-emerald-800">{word.verbForms.v1}</p>

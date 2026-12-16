@@ -347,7 +347,7 @@ export default function SpokenVocabPage() {
 
                 {/* Sub-modes control */}
                 {selectedCategory !== 'saved' && !quizStarted && (
-                    <div className="flex bg-slate-200/60 p-1 rounded-xl w-fit gap-1 mb-6 border border-slate-200">
+                    <div className="flex flex-wrap bg-slate-200/60 p-1 rounded-xl w-full sm:w-fit gap-1 mb-6 border border-slate-200">
                         {([
                             ['learn', '📖 Learn Mode'],
                             ['flashcard', '🎴 Flashcards'],
@@ -356,7 +356,7 @@ export default function SpokenVocabPage() {
                             <button
                                 key={m}
                                 onClick={() => setMode(m)}
-                                className={`rounded-lg px-4 py-1.5 text-xs font-bold transition-all ${
+                                className={`flex-1 sm:flex-initial rounded-lg px-3 sm:px-4 py-1.5 text-xs font-bold transition-all ${
                                     mode === m
                                         ? 'bg-white text-slate-900 shadow-sm'
                                         : 'text-slate-600 hover:text-slate-950'
@@ -370,7 +370,7 @@ export default function SpokenVocabPage() {
 
                 {/* --- DISPLAY CONTENTS --- */}
                 {wordsList.length === 0 ? (
-                    <div className="flex flex-col items-center justify-center p-12 text-center bg-white border border-slate-200 rounded-3xl shadow-sm">
+                    <div className="flex flex-col items-center justify-center p-6 sm:p-12 text-center bg-white border border-slate-200 rounded-3xl shadow-sm">
                         <BookOpen size={44} className="text-slate-300 mb-3" />
                         <p className="text-slate-500 font-bold text-sm">কোনো শব্দ পাওয়া যায়নি।</p>
                         {selectedCategory === 'saved' ? (
