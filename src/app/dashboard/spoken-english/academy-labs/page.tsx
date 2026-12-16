@@ -1,7 +1,8 @@
 'use client';
 
-import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo, useEffect, Suspense } from 'react';
 import Link from 'next/link';
+import { useSearchParams } from 'next/navigation';
 import {
     ArrowLeft, Search, Layers, Zap, MessageSquare, Clock, ShieldCheck,
     CheckCircle2, Compass, BookOpen, Radio, Target, ExternalLink, Download,
@@ -13,12 +14,23 @@ import {
     type AcademyLabItem
 } from '../../../../lib/academyLabsData';
 
-export default function AcademyLabsPortalPage() {
-    const [selectedCategory, setSelectedCategory] = useState<string>('all');
+function AcademyLabsPortalContent() {
+    const searchParams = useSearchParams();
+    const initialCat = searchParams.get('category') || 'all';
+    const validCat = ACADEMY_LAB_CATEGORIES.some(c => c.id === initialCat) ? initialCat : 'all';
+
+    const [selectedCategory, setSelectedCategory] = useState<string>(validCat);
     const [selectedLevel, setSelectedLevel] = useState<string>('all');
     const [searchQuery, setSearchQuery] = useState<string>('');
     const [completedLabs, setCompletedLabs] = useState<string[]>([]);
     const [xp, setXp] = useState<number>(0);
+
+    useEffect(() => {
+        const cat = searchParams.get('category') || 'all';
+        if (ACADEMY_LAB_CATEGORIES.some(c => c.id === cat)) {
+            setSelectedCategory(cat);
+        }
+    }, [searchParams]);
 
     useEffect(() => {
         try {
@@ -87,7 +99,7 @@ export default function AcademyLabsPortalPage() {
                         <div>
                             <p className="text-xs font-black uppercase tracking-wider text-teal-400">LearnCare Academy</p>
                             <h1 className="text-sm sm:text-base font-black text-white">
-                                Interactive Master Labs & Lecture Sheets (৪৫টি স্পেশাল মডিউল)
+                                Interactive Master Labs & Lecture Sheets (৪৮টি স্পেশাল মডিউল)
                             </h1>
                         </div>
                     </div>
@@ -127,7 +139,7 @@ export default function AcademyLabsPortalPage() {
                     {/* Quick Stats Pills */}
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
                         <div className="p-3.5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-xs">
-                            <p className="text-2xl font-black text-teal-400">৪৭টি</p>
+                            <p className="text-2xl font-black text-teal-400">৪৮টি</p>
                             <p className="text-xs text-slate-300 font-medium">ইন্টারেক্টিভ ল্যাব ও শিট</p>
                         </div>
                         <div className="p-3.5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-xs">
@@ -403,6 +415,14 @@ export default function AcademyLabsPortalPage() {
                 </section>
             </main>
         </div>
+    );
+}
+
+export default function AcademyLabsPortalPage() {
+    return (
+        <Suspense fallback={<div className="min-h-screen bg-[#f8fafc] flex items-center justify-center text-sm font-bold text-slate-600">লোড হচ্ছে...</div>}>
+            <AcademyLabsPortalContent />
+        </Suspense>
     );
 }
 

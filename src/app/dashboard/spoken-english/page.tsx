@@ -1,17 +1,20 @@
 'use client';
 
 import Link from 'next/link';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useMemo } from 'react';
+import Navbar from '../../../components/Navbar';
 import {
     ArrowLeft, ArrowUpRight, Radio, MessageSquare, Library, Pencil, PenLine,
     SpellCheck, BookOpen, Zap, Flame, Trophy, Sparkles, Award, Layers,
-    CheckCircle2, Compass, CheckSquare, Target, Play, AlertTriangle, Mic, Repeat
+    CheckCircle2, Compass, CheckSquare, Target, Play, AlertTriangle, Mic, Repeat, Search
 } from 'lucide-react';
 
 export default function SpokenEnglishDashboard() {
     const [streak, setStreak] = useState(0);
     const [xp, setXp] = useState(0);
     const [completedMissions, setCompletedMissions] = useState<Record<string, boolean>>({});
+    const [toolTrack, setToolTrack] = useState<'all' | 'starter' | 'grammar' | 'speaking' | 'labs'>('all');
+    const [toolSearch, setToolSearch] = useState('');
 
     useEffect(() => {
         // Load streak from localstorage
@@ -132,15 +135,47 @@ export default function SpokenEnglishDashboard() {
 
     const features = [
         {
+            track: 'starter',
+            title: 'Starter: অক্ষর থেকে ইংরেজি শব্দ পড়ুন',
+            desc: 'A–Z ধ্বনি চিনুন, বানানের ধরন শুনুন এবং ছবিসহ ধ্বনি জুড়ে প্রথম শব্দ পড়ার অনুশীলন করুন।',
+            href: '/learn/foundations/sounds',
+            icon: <BookOpen className="text-indigo-600" size={26} />,
+            color: 'from-indigo-50 via-blue-50 to-sky-50 border-indigo-200 hover:border-indigo-400 shadow-sm',
+            badge: 'START HERE · BEGINNER',
+            badgeColor: 'bg-indigo-100 text-indigo-800 border-indigo-300'
+        },
+        {
+            track: 'starter',
+            title: 'Starter: প্রথম সহজ বাক্য ও ৪৪টি IPA ধ্বনি',
+            desc: 'Sight Words দিয়ে প্রথম ছোট বাক্য পড়া ও ৪৪টি ব্রিটিশ IPA উচ্চারণ অনুশীলন।',
+            href: '/learn/foundations/sentences',
+            icon: <Sparkles className="text-sky-600" size={26} />,
+            color: 'from-sky-50 via-cyan-50 to-indigo-50 border-sky-200 hover:border-sky-400 shadow-sm',
+            badge: 'STARTER SENTENCES & IPA',
+            badgeColor: 'bg-sky-100 text-sky-800 border-sky-300'
+        },
+        {
+            track: 'labs',
             title: 'LearnCare Academy Master Labs & Sheets',
-            desc: '৩০০ স্পোকেন বাক্যের ৩টি বিকল্প ভ্যারিয়েশন, কজেটিভ ভার্বস, স্পোকেন প্যাসিভ, ১০০ ও ২০০ রিয়েল-লাইফ কনভারসেশন, ১২টি টেন্স ও ২২টি মোডাল ভার্ব শিট সহ ৪৭টি সম্পূর্ণ ইন্টার-অ্যাক্টিভ ল্যাব ও লেকচার শিট।',
+            desc: '৩০০ স্পোকেন বাক্যের ৩টি বিকল্প ভ্যারিয়েশন, কজেটিভ ভার্বস, স্পোকেন প্যাসিভ, ১০০ ও ২০০ রিয়েল-লাইফ কনভারসেশন, ১২টি টেন্স ও ২২টি মোডাল ভার্ব শিট সহ ৪৮টি সম্পূর্ণ ইন্টার-অ্যাক্টিভ ল্যাব ও লেকচার শিট।',
             href: '/dashboard/spoken-english/academy-labs',
             icon: <Sparkles className="text-amber-500" size={26} />,
             color: 'from-amber-50 via-orange-50 to-rose-50 border-amber-300 hover:border-amber-500 shadow-md ring-1 ring-amber-400/20',
-            badge: '🔥 47 INTERACTIVE MASTER LABS',
+            badge: '🔥 48 INTERACTIVE MASTER LABS',
             badgeColor: 'bg-amber-100 text-amber-900 border-amber-300'
         },
         {
+            track: 'labs',
+            title: '১০০ নম্বরের মেগা অনলাইন টেস্ট (৩০ মিনিট)',
+            desc: 'প্রেজেন্ট, পাস্ট, ফিউচার ও সকল মোডাল ভার্বের ওপর ১০০ প্রশ্নের লাইভ পরীক্ষা, অটো মার্কিং ও দুর্বলতা নির্ণয়।',
+            href: '/dashboard/spoken-english/online-test',
+            icon: <Award className="text-purple-600" size={26} />,
+            color: 'from-purple-50 via-fuchsia-50 to-indigo-50 border-purple-200 hover:border-purple-400 shadow-sm',
+            badge: '🎯 100 MARKS LIVE EXAM',
+            badgeColor: 'bg-purple-100 text-purple-800 border-purple-200'
+        },
+        {
+            track: 'labs',
             title: '300 Daily Sentences & 3 Variations Mega Lab',
             desc: 'প্রতিটি বাংলা বাক্যের জন্য ৩টি চমৎকার ইংরেজি বিকল্প (Smart, Casual, Formal), অডিও লিসেনিং ড্রিল ও লাইভ মাল্টিপল চয়েস টেস্ট।',
             href: '/dashboard/spoken-english/academy-labs/view?file=Master_300_Daily_Spoken_Sentences_Mega_Lab.html',
@@ -150,24 +185,27 @@ export default function SpokenEnglishDashboard() {
             badgeColor: 'bg-purple-100 text-purple-800 border-purple-200'
         },
         {
+            track: 'grammar',
             title: 'Causative Verbs Master Lab',
-            desc: 'নিজে না করে অন্যকে দিয়ে কাজ করানোর সম্পূর্ণ ৫টি ফর্মুলা (Make, Have, Get, Let, Help), Active ও Passive Causative এবং ৫০টি টেস্ট।',
+            desc: 'নিজে না করে অন্যকে দিয়ে কাজ করানোর সম্পূর্ণ ৫টি ফর্মুলা (Make, Have, Get, Let, Help), ৬০টি সহজ বাক্য ও ৮টি প্র্যাকটিস সেশন।',
             href: '/dashboard/spoken-english/causative-verbs',
             icon: <Zap className="text-cyan-600" size={26} />,
             color: 'from-cyan-50 via-sky-50 to-blue-50 border-cyan-200 hover:border-cyan-400 shadow-sm',
-            badge: '⚡ NEW CAUSATIVE LAB',
+            badge: '⚡ 8 PRACTICE SESSIONS',
             badgeColor: 'bg-cyan-100 text-cyan-800 border-cyan-200'
         },
         {
+            track: 'grammar',
             title: 'Spoken Passive Voice & Daily Sentences',
             desc: 'দৈনন্দিন স্পোকেন ইংলিশে ৮টি টেন্সের প্যাসিভ, মোডাল প্যাসিভ, নেটিভদের ইনফরমাল Get-Passive এবং ৫০ নম্বরের লাইভ ওয়ার্কবুক।',
             href: '/dashboard/spoken-english/passive-voice',
             icon: <Repeat className="text-teal-600" size={26} />,
             color: 'from-teal-50 via-emerald-50 to-cyan-50 border-teal-200 hover:border-teal-400 shadow-sm',
-            badge: '🔄 NEW PASSIVE LAB',
+            badge: '🔄 PASSIVE VOICE LAB',
             badgeColor: 'bg-teal-100 text-teal-800 border-teal-200'
         },
         {
+            track: 'grammar',
             title: 'Step-by-Step Spoken English Mastery',
             desc: 'am/is/are থেকে শুরু করে সকল Tense, Modals ও Spoken Structures — ৬-ধাপের বাক্য রূপান্তর (+, -, ?, ?-, WH+, WH-), নেটিভ স্টাইল, প্রশ্নোত্তর ও সেন্টেন্স বিল্ডার।',
             href: '/dashboard/spoken-english/lessons',
@@ -177,6 +215,7 @@ export default function SpokenEnglishDashboard() {
             badgeColor: 'bg-indigo-100 text-indigo-800 border-indigo-300'
         },
         {
+            track: 'speaking',
             title: '50 Real-Life Situations Lab',
             desc: 'সহজ থেকে ইন্টারমিডিয়েট ৫০টি বাস্তব জীবনের দৃশ্যপট (প্রতিটিতে ১০টি ডায়ালগ ও উচ্চারণ) — কথা শুরু করার ৩টি বাক্য (Ice Breakers), টার্ন-বাই-টার্ন রোলপ্লে ও লাইভ মাইক টেস্ট।',
             href: '/dashboard/spoken-english/conversations',
@@ -186,6 +225,7 @@ export default function SpokenEnglishDashboard() {
             badgeColor: 'bg-emerald-100 text-emerald-800 border-emerald-300'
         },
         {
+            track: 'grammar',
             title: 'Common Mistakes & False Habits',
             desc: 'বাঙালিদের বহুল প্রচলিত ২৫+ ভুল যেমন "I am agree", "Cousin brother", "He told to me"-এর সহজ বাংলা ব্যাখ্যা ও শুদ্ধ রূপ।',
             href: '/dashboard/spoken-english/common-mistakes',
@@ -195,6 +235,7 @@ export default function SpokenEnglishDashboard() {
             badgeColor: 'bg-rose-100 text-rose-800 border-rose-300'
         },
         {
+            track: 'speaking',
             title: '1-Minute Solo Speech Simulator',
             desc: 'পার্টনার ছাড়াই ২০+ টপিকে ১৫ সেকেন্ড ভেবে ৬০ সেকেন্ড অনর্গল বলুন। লাইভ ভয়েস রেকর্ড ও সেলফ-অ্যাসেসমেন্ট।',
             href: '/dashboard/spoken-english/solo-speech',
@@ -204,6 +245,7 @@ export default function SpokenEnglishDashboard() {
             badgeColor: 'bg-teal-100 text-teal-800 border-teal-300'
         },
         {
+            track: 'grammar',
             title: 'Sentence Formulas & Patterns',
             desc: 'মুখস্থ না করে মাত্র একটি ফর্মুলা দিয়ে শত শত বাক্য নিজে নিজে বানিয়ে মুখে বলার ম্যাজিক মেথড।',
             href: '/dashboard/spoken-english/patterns',
@@ -213,6 +255,7 @@ export default function SpokenEnglishDashboard() {
             badgeColor: 'bg-amber-100 text-amber-800 border-amber-300'
         },
         {
+            track: 'starter',
             title: 'Pronunciation & Tongue Twisters',
             desc: 'জিহ্বার জড়তা কাটানোর টাং টুইস্টার ও রিয়েল-টাইম এআই স্পিচ অ্যানালাইজার দিয়ে ব্রিটিশ উচ্চারণ শিখুন।',
             href: '/dashboard/spoken-english/pronunciation',
@@ -222,6 +265,7 @@ export default function SpokenEnglishDashboard() {
             badgeColor: 'bg-cyan-100 text-cyan-800 border-cyan-200'
         },
         {
+            track: 'starter',
             title: 'Headway Audio Dictation',
             desc: 'New Headway লেসনের ব্রিটিশ অডিওর সাথে শ্যাডোয়িং এবং লিসেনিং টু স্পিকিং প্র্যাকটিস।',
             href: '/dashboard/spoken-english/headway',
@@ -231,6 +275,7 @@ export default function SpokenEnglishDashboard() {
             badgeColor: 'bg-teal-100 text-teal-800 border-teal-200'
         },
         {
+            track: 'speaking',
             title: 'AI Conversation Simulator',
             desc: 'বাস্তব জীবনের বিভিন্ন বিষয়ে এআই টিউটরের সাথে ভয়েসে সরাসরি কথা বলে ফ্লুয়েন্সি বাড়ান।',
             href: '/dashboard/ai-conversation',
@@ -240,6 +285,7 @@ export default function SpokenEnglishDashboard() {
             badgeColor: 'bg-rose-100 text-rose-800 border-rose-200'
         },
         {
+            track: 'speaking',
             title: 'English Stories with Bengali Audio',
             desc: 'সহজ ও আকর্ষণীয় ইংরেজি গল্প পড়ুন। যেকোনো শব্দে ট্যাপ করলেই সাথে সাথে বাংলা অর্থ ও উচ্চারণ দেখুন।',
             href: '/dashboard/stories',
@@ -249,6 +295,7 @@ export default function SpokenEnglishDashboard() {
             badgeColor: 'bg-indigo-100 text-indigo-800 border-indigo-200'
         },
         {
+            track: 'grammar',
             title: 'Grammar Academy for Speaking',
             desc: 'ভুল ছাড়া কথা বলতে প্রয়োজনীয় বেসিক ব্যাকরণ ইউনিট-ভিত্তিক পাঠ ও ইন্টারেক্টিভ কুইজ।',
             href: '/dashboard/spoken-english/grammar-academy',
@@ -258,6 +305,7 @@ export default function SpokenEnglishDashboard() {
             badgeColor: 'bg-violet-100 text-violet-800 border-violet-200'
         },
         {
+            track: 'grammar',
             title: 'Grammar Practice Quizzes',
             desc: 'সহজ থেকে অ্যাডভান্সড লেভেলের মাল্টিপল চয়েস কুইজ দিয়ে নিজের দুর্বলতা চিহ্নিত করুন।',
             href: '/dashboard/grammar-practice',
@@ -267,6 +315,7 @@ export default function SpokenEnglishDashboard() {
             badgeColor: 'bg-purple-100 text-purple-800 border-purple-200'
         },
         {
+            track: 'grammar',
             title: 'AI Grammar Checker',
             desc: 'আপনার লেখা যেকোনো বাক্য বা প্যারাগ্রাফ চেক করুন, এআই বাংলায় ভুলগুলো বুঝিয়ে দেবে।',
             href: '/dashboard/grammar',
@@ -276,6 +325,7 @@ export default function SpokenEnglishDashboard() {
             badgeColor: 'bg-indigo-100 text-indigo-800 border-indigo-200'
         },
         {
+            track: 'speaking',
             title: 'Vocabulary & High-Frequency Words',
             desc: 'দৈনন্দিন কথপোকথনে ব্যবহৃত গুরুত্বপূর্ণ ভার্ব, ফ্রেজাল ভার্ব, প্রিপজিশন ও ইডিয়মস।',
             href: '/dashboard/spoken-english/words',
@@ -283,61 +333,31 @@ export default function SpokenEnglishDashboard() {
             color: 'from-amber-50 to-yellow-50 border-amber-100 hover:border-amber-300',
             badge: 'DAILY WORDS',
             badgeColor: 'bg-amber-100 text-amber-800 border-amber-200'
+        },
+        {
+            track: 'speaking',
+            title: 'Oxford 3000™ Words Audio App',
+            desc: 'ব্রিটিশ IPA ও মাইক্রোফোন উচ্চারণ টেস্ট সহ প্রতিদিনের ৩০০০ প্রয়োজনীয় ইংরেজি শব্দ।',
+            href: '/3000-words',
+            icon: <BookOpen className="text-indigo-600" size={24} />,
+            color: 'from-indigo-50 to-violet-50 border-indigo-100 hover:border-indigo-300',
+            badge: '3000 WORDS APP',
+            badgeColor: 'bg-indigo-100 text-indigo-800 border-indigo-200'
         }
     ];
 
+    const filteredFeatures = useMemo(() => {
+        const q = toolSearch.trim().toLowerCase();
+        return features.filter(f => {
+            const matchTrack = toolTrack === 'all' || f.track === toolTrack;
+            const matchQuery = !q || f.title.toLowerCase().includes(q) || f.desc.toLowerCase().includes(q) || f.badge.toLowerCase().includes(q);
+            return matchTrack && matchQuery;
+        });
+    }, [toolTrack, toolSearch]);
+
     return (
         <div className="min-h-screen bg-[#f8fafc] font-sans pb-24">
-
-            {/* Universal Top Navigation Header */}
-            <header className="border-b border-slate-800 bg-slate-950 px-5 py-3 text-white sticky top-0 z-40">
-                <div className="mx-auto max-w-6xl flex flex-wrap items-center justify-between gap-4">
-                    <div className="flex items-center gap-4">
-                        <Link href="/" className="flex items-center gap-2.5 group">
-                            <div className="bg-white px-2 py-1 rounded-lg shadow-sm border border-white/20 flex items-center justify-center group-hover:scale-105 transition">
-                                <img 
-                                    src="https://learncarebd.com/wp-content/uploads/2025/12/Learncare-academy-1-scaled.png" 
-                                    alt="LearnCareBD" 
-                                    className="h-7 w-auto object-contain"
-                                />
-                            </div>
-                            <div>
-                                <p className="text-xs font-black uppercase tracking-wider text-teal-400">Learncare Academy</p>
-                                <p className="text-[9px] text-slate-400">Spoken Fluency Hub</p>
-                            </div>
-                        </Link>
-                    </div>
-
-                    <div className="flex flex-wrap items-center gap-2 sm:gap-3">
-                        <Link 
-                            href="/" 
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 px-3.5 py-1.5 text-xs font-bold transition border border-slate-700"
-                        >
-                            🏠 হোম পেজ (Home)
-                        </Link>
-                        <Link 
-                            href="/dashboard" 
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-300 px-3 py-1.5 text-xs font-bold transition border border-indigo-500/30"
-                        >
-                            🎓 Cambridge IELTS Hub
-                        </Link>
-                        <Link 
-                            href="/books" 
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-teal-500/10 hover:bg-teal-500/20 text-teal-300 px-3 py-1.5 text-xs font-bold transition border border-teal-500/30"
-                        >
-                            📚 Books
-                        </Link>
-                        <a 
-                            href="https://wa.me/8801714740430" 
-                            target="_blank" 
-                            rel="noopener noreferrer"
-                            className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white px-3 py-1.5 text-xs font-black transition shadow-sm"
-                        >
-                            💬 WhatsApp Support
-                        </a>
-                    </div>
-                </div>
-            </header>
+            <Navbar dark />
 
             {/* Header Banner */}
             <div className="bg-gradient-to-br from-slate-900 via-teal-950 to-indigo-950 px-6 py-12 lg:px-12 text-white relative overflow-hidden">
@@ -479,14 +499,14 @@ export default function SpokenEnglishDashboard() {
                                     <Sparkles size={13} /> LearnCare Academy Exclusive
                                 </span>
                                 <span className="rounded-full bg-white/10 text-amber-300 border border-amber-400/30 px-3 py-1 text-xs font-bold">
-                                    ৪৫টি ইন্টারঅ্যাক্টিভ মাস্টার ল্যাব
+                                    ৪৮টি ইন্টারঅ্যাক্টিভ মাস্টার ল্যাব
                                 </span>
                             </div>
                             <Link
                                 href="/dashboard/spoken-english/academy-labs"
                                 className="inline-flex items-center gap-2 text-xs font-black text-amber-300 hover:text-white bg-white/10 hover:bg-white/20 border border-amber-400/40 px-4 py-2 rounded-xl transition"
                             >
-                                সব ৪৫টি একাডেমি ল্যাব দেখুন <ArrowUpRight size={15} />
+                                সব ৪৮টি একাডেমি ল্যাব দেখুন <ArrowUpRight size={15} />
                             </Link>
                         </div>
 
@@ -676,22 +696,65 @@ export default function SpokenEnglishDashboard() {
                 </div>
             </div>
 
-            {/* All Features Grid */}
+            {/* All Features Grid with Guided Filter & Search */}
             <div className="mx-auto max-w-6xl px-6 pt-12">
                 <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
                     <div>
                         <h2 className="text-2xl font-black text-slate-900">Spoken English Learning Tools</h2>
                         <p className="text-xs text-slate-500 mt-1">
-                            আপনার প্রয়োজন অনুযায়ী টুল নির্বাচন করে আজই প্র্যাকটিস শুরু করুন (সবগুলো ফিচার উন্মুক্ত)।
+                            নিচে আপনার শেখার ধাপ অনুযায়ী ফিল্টার করুন বা সার্চ করে টুল বেছে নিন।
                         </p>
                     </div>
-                    <span className="text-xs font-bold text-teal-700 bg-teal-50 border border-teal-200 px-3 py-1 rounded-full">
-                        ✨ {features.length}টি পাওয়ারফুল টুল ও মাস্টার ল্যাব সক্রিয়
-                    </span>
+                    <div className="flex flex-wrap items-center gap-2">
+                        <Link
+                            href="/study-plan"
+                            className="text-xs font-black text-indigo-700 bg-indigo-50 border border-indigo-200 px-3 py-1.5 rounded-full hover:bg-indigo-100 transition"
+                        >
+                            🧭 ৩০-দিনের রোডম্যাপ
+                        </Link>
+                        <span className="text-xs font-bold text-teal-700 bg-teal-50 border border-teal-200 px-3 py-1.5 rounded-full">
+                            ✨ {filteredFeatures.length}টি টুল দেখাচ্ছে
+                        </span>
+                    </div>
+                </div>
+
+                {/* Search + Track Filter */}
+                <div className="bg-white border border-slate-200 rounded-2xl p-4 mb-6 shadow-2xs space-y-3">
+                    <div className="relative">
+                        <Search size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400" />
+                        <input
+                            type="text"
+                            value={toolSearch}
+                            onChange={(e) => setToolSearch(e.target.value)}
+                            placeholder="টুল খুঁজুন (যেমন: Causative, Passive, Tense, Test, IPA, Conversation)..."
+                            className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm outline-none focus:border-teal-500 focus:bg-white transition"
+                        />
+                    </div>
+                    <div className="flex flex-wrap gap-2">
+                        {[
+                            { id: 'all', label: `সবগুলো (${features.length})` },
+                            { id: 'starter', label: '১. Starter ও উচ্চারণ' },
+                            { id: 'grammar', label: '২. বাক্য ও গ্রামার' },
+                            { id: 'speaking', label: '৩. কথা বলা ও শব্দভাণ্ডার' },
+                            { id: 'labs', label: '৪. ৪৮টি ল্যাব ও এক্সাম' },
+                        ].map((tab) => (
+                            <button
+                                key={tab.id}
+                                onClick={() => setToolTrack(tab.id as any)}
+                                className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition ${
+                                    toolTrack === tab.id
+                                        ? 'bg-slate-900 text-white shadow-xs'
+                                        : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                                }`}
+                            >
+                                {tab.label}
+                            </button>
+                        ))}
+                    </div>
                 </div>
 
                 <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                    {features.map((f, i) => (
+                    {filteredFeatures.map((f, i) => (
                         <Link
                             key={i}
                             href={f.href}

@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, Sparkles, Star, ArrowUpRight, BookOpen, Layers } from 'lucide-react';
+import Navbar from '../../components/Navbar';
 
 export default function CoursesPage() {
     const [customCourses, setCustomCourses] = useState<any[]>([]);
@@ -63,53 +64,7 @@ export default function CoursesPage() {
 
     return (
         <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col justify-between">
-            {/* Top Navigation */}
-            <header className="border-b border-slate-800/80 bg-slate-900/60 backdrop-blur-md px-6 py-4 sticky top-0 z-30">
-                <div className="mx-auto max-w-6xl flex flex-wrap items-center justify-between gap-4">
-                    <Link href="/" className="flex items-center gap-3 group">
-                        <div className="bg-white px-2 py-1 rounded-lg shadow-sm border border-white/20 flex items-center justify-center group-hover:scale-105 transition">
-                            <img 
-                                src="https://learncarebd.com/wp-content/uploads/2025/12/Learncare-academy-1-scaled.png" 
-                                alt="LearnCareBD Logo" 
-                                className="h-8 w-auto object-contain"
-                            />
-                        </div>
-                        <div>
-                            <p className="text-xs font-black uppercase tracking-wider text-teal-400">Learncare Academy</p>
-                            <p className="text-[10px] text-slate-400 font-medium">be unstoppable</p>
-                        </div>
-                    </Link>
-
-                    <div className="flex flex-wrap items-center gap-2 sm:gap-3">
-                        <Link 
-                            href="/" 
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 px-3.5 py-1.5 text-xs font-bold transition border border-slate-700"
-                        >
-                            🏠 হোম পেজ (Home)
-                        </Link>
-                        <Link 
-                            href="/dashboard/spoken-english" 
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-teal-500/10 hover:bg-teal-500/20 text-teal-300 px-3 py-1.5 text-xs font-bold transition border border-teal-500/30"
-                        >
-                            🗣️ Spoken English
-                        </Link>
-                        <Link 
-                            href="/dashboard" 
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-300 px-3 py-1.5 text-xs font-bold transition border border-indigo-500/30"
-                        >
-                            🎓 IELTS Academic
-                        </Link>
-                        <a 
-                            href="https://wa.me/8801714740430" 
-                            target="_blank" 
-                            rel="noopener noreferrer"
-                            className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white px-3 py-1.5 text-xs font-black transition shadow-sm"
-                        >
-                            💬 WA: 01714740430
-                        </a>
-                    </div>
-                </div>
-            </header>
+            <Navbar dark />
 
             <div className="mx-auto max-w-6xl px-6 py-12 flex-1 w-full">
                 <div className="mb-12 text-center max-w-2xl mx-auto">

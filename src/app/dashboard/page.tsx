@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import Navbar from '../../components/Navbar';
 import {
     ArrowUpRight, BarChart3, Bot, CircleHelp, FilePenLine,
     Headphones, BookOpen, PenLine, Mic, Layers3, Sparkles,
@@ -23,6 +24,7 @@ const MODULE_DOTS = [
 export default function DashboardPage() {
     const { isTrial } = useSubscription();
     const [activeTab, setActiveTab] = useState<'cambridge' | 'mock'>('cambridge');
+    const [toolFilter, setToolFilter] = useState<'all' | 'ai' | 'modules' | 'grammar'>('all');
     const [chatInput, setChatInput] = useState('');
     const [chatLoading, setChatLoading] = useState(false);
     const [chatMessages, setChatMessages] = useState<Message[]>([
@@ -56,56 +58,7 @@ export default function DashboardPage() {
 
     return (
         <div className="min-h-screen bg-[#f5f6fa]">
-
-            {/* Universal Top Navigation Header */}
-            <header className="border-b border-slate-800 bg-slate-950 px-5 py-3 text-white">
-                <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-4">
-                    <div className="flex items-center gap-4">
-                        <Link href="/" className="flex items-center gap-2.5 group">
-                            <div className="bg-white px-2 py-1 rounded-lg shadow-sm border border-white/20 flex items-center justify-center group-hover:scale-105 transition">
-                                <img 
-                                    src="https://learncarebd.com/wp-content/uploads/2025/12/Learncare-academy-1-scaled.png" 
-                                    alt="LearnCareBD" 
-                                    className="h-7 w-auto object-contain"
-                                />
-                            </div>
-                            <div>
-                                <p className="text-xs font-black uppercase tracking-wider text-teal-400">Learncare Academy</p>
-                                <p className="text-[9px] text-slate-400">be unstoppable</p>
-                            </div>
-                        </Link>
-                    </div>
-
-                    <div className="flex flex-wrap items-center gap-2 sm:gap-3">
-                        <Link 
-                            href="/" 
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 px-3.5 py-1.5 text-xs font-bold transition border border-slate-700"
-                        >
-                            🏠 হোম পেজ (Home)
-                        </Link>
-                        <Link 
-                            href="/dashboard/spoken-english" 
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-teal-500/10 hover:bg-teal-500/20 text-teal-300 px-3 py-1.5 text-xs font-bold transition border border-teal-500/30"
-                        >
-                            🗣️ Spoken English
-                        </Link>
-                        <Link 
-                            href="/courses" 
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-300 px-3 py-1.5 text-xs font-bold transition border border-indigo-500/30"
-                        >
-                            📚 Courses
-                        </Link>
-                        <a 
-                            href="https://wa.me/8801714740430" 
-                            target="_blank" 
-                            rel="noopener noreferrer"
-                            className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white px-3 py-1.5 text-xs font-black transition shadow-sm"
-                        >
-                            💬 WA: 01714740430
-                        </a>
-                    </div>
-                </div>
-            </header>
+            <Navbar dark />
 
             {/* Hero Banner */}
             <div className="bg-gradient-to-br from-slate-900 via-slate-800 to-indigo-900 px-5 py-10 lg:px-10">
@@ -131,34 +84,10 @@ export default function DashboardPage() {
                                 Cambridge Books 9–20 · Full Mock Tests 1–10 · AI Writing & Speaking Evaluator
                             </p>
                         </div>
-                        <div className="flex flex-wrap gap-2">
-                                                        <Link href="/dashboard/spoken-english/online-test"
-                                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 px-4 py-2.5 text-sm font-black text-white hover:opacity-95 transition shadow-lg shadow-purple-900/30">
-                                <Award size={15} /> 🎯 ১০০ নম্বরের অনলাইন টেস্ট (৩০ মিনিট)
-                            </Link>
-                            <Link href="/dashboard/spoken-english"
-                                className="inline-flex items-center gap-2 rounded-xl bg-teal-600 px-4 py-2.5 text-sm font-black text-white hover:bg-teal-500 transition shadow-lg shadow-teal-900/30">
-                                <Radio size={15} /> Spoken English Hub
-                            </Link>
-                            <Link href="/dashboard/spoken-english/common-mistakes"
-                                className="inline-flex items-center gap-2 rounded-xl border border-rose-500/40 bg-rose-500/10 px-4 py-2.5 text-sm font-bold text-rose-300 hover:bg-rose-500/20 transition">
-                                ⚠️ Common Mistakes
-                            </Link>
-                            <Link href="/dashboard/spoken-english/solo-speech"
-                                className="inline-flex items-center gap-2 rounded-xl border border-teal-500/40 bg-teal-500/10 px-4 py-2.5 text-sm font-bold text-teal-300 hover:bg-teal-500/20 transition">
-                                🎙️ Solo Speech Jam
-                            </Link>
-                            <Link href="/dashboard/spoken-english/patterns"
-                                className="inline-flex items-center gap-2 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-2.5 text-sm font-bold text-amber-300 hover:bg-amber-500/20 transition">
-                                <Layers3 size={15} /> Sentence Formulas
-                            </Link>
-                            <Link href="/dashboard/spoken-english/causative-verbs"
-                                className="inline-flex items-center gap-2 rounded-xl border border-cyan-500/40 bg-cyan-500/10 px-4 py-2.5 text-sm font-bold text-cyan-300 hover:bg-cyan-500/20 transition">
-                                ⚡ Causative Verbs
-                            </Link>
-                            <Link href="/dashboard/spoken-english/passive-voice"
-                                className="inline-flex items-center gap-2 rounded-xl border border-teal-500/40 bg-teal-500/10 px-4 py-2.5 text-sm font-bold text-teal-300 hover:bg-teal-500/20 transition">
-                                🔄 Spoken Passive
+                        <div className="flex flex-wrap gap-2.5">
+                            <Link href="/dashboard/mock"
+                                className="inline-flex items-center gap-2 rounded-xl bg-amber-500 px-4 py-2.5 text-sm font-black text-slate-950 hover:bg-amber-400 transition shadow-lg">
+                                <FlaskConical size={15} /> Full Mock Tests
                             </Link>
                             <Link href="/dashboard/ai-tutor"
                                 className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-indigo-500 transition shadow-lg shadow-indigo-900/30">
@@ -171,6 +100,10 @@ export default function DashboardPage() {
                             <Link href="/dashboard/speaking"
                                 className="inline-flex items-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-rose-500 transition shadow-lg shadow-rose-900/30">
                                 <Mic size={15} /> Speaking AI
+                            </Link>
+                            <Link href="/dashboard/spoken-english"
+                                className="inline-flex items-center gap-2 rounded-xl bg-teal-600 px-4 py-2.5 text-sm font-black text-white hover:bg-teal-500 transition shadow-lg shadow-teal-900/30">
+                                <Radio size={15} /> Spoken Hub
                             </Link>
                         </div>
                     </div>
@@ -195,180 +128,224 @@ export default function DashboardPage() {
 
             <div className="mx-auto max-w-7xl px-5 py-8 lg:px-8">
 
+                {/* Quick Tool Filter Bar */}
+                <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
+                    <div className="flex flex-wrap gap-2">
+                        {[
+                            { id: 'all', label: 'সকল টুলস (১৪)' },
+                            { id: 'ai', label: 'AI ও Mock Tests' },
+                            { id: 'modules', label: 'Listening, Reading & Score' },
+                            { id: 'grammar', label: 'Grammar, Paraphrase & Spoken' },
+                        ].map((tab) => (
+                            <button
+                                key={tab.id}
+                                onClick={() => setToolFilter(tab.id as any)}
+                                className={`px-3.5 py-1.5 rounded-xl text-xs font-bold transition ${
+                                    toolFilter === tab.id
+                                        ? 'bg-slate-900 text-white shadow-xs'
+                                        : 'bg-white border border-slate-200 text-slate-600 hover:bg-slate-50'
+                                }`}
+                            >
+                                {tab.label}
+                            </button>
+                        ))}
+                    </div>
+                    <div className="flex flex-wrap gap-2">
+                        <Link href="/study-plan" className="text-xs font-black text-indigo-700 bg-indigo-50 border border-indigo-200 px-3 py-1.5 rounded-xl hover:bg-indigo-100 transition">
+                            🧭 ৩০-দিনের Study Roadmap
+                        </Link>
+                        <Link href="/dashboard/spoken-english/online-test" className="text-xs font-black text-purple-700 bg-purple-50 border border-purple-200 px-3 py-1.5 rounded-xl hover:bg-purple-100 transition">
+                            🎯 ১০০ নম্বরের লাইভ এক্সাম
+                        </Link>
+                    </div>
+                </div>
+
                 {/* Quick Actions */}
                 <div className="mb-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                    <Link href="/dashboard/ai-tutor"
-                        className="group flex items-center gap-4 rounded-2xl border border-indigo-100 bg-gradient-to-br from-indigo-50 to-violet-50 p-5 shadow-sm hover:shadow-md hover:border-indigo-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-indigo-600 group-hover:bg-indigo-500 transition shadow-md shadow-indigo-200">
-                            <Bot size={22} className="text-white" />
-                        </div>
-                        <div className="flex-1">
-                            <div className="flex items-center gap-2">
-                                <p className="font-black text-slate-900">AI Tutor</p>
-                                <span className="rounded-full bg-indigo-100 px-2 py-0.5 text-[10px] font-black text-indigo-700">NEW</span>
-                            </div>
-                            <p className="text-xs text-slate-500 mt-0.5">বাংলায় IELTS শেখো — 24/7</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-indigo-500 transition" />
-                    </Link>
-                    <Link href="/dashboard/writing"
-                        className="group flex items-center gap-4 rounded-2xl border border-violet-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-violet-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-violet-100 group-hover:bg-violet-200 transition">
-                            <FilePenLine size={22} className="text-violet-700" />
-                        </div>
-                        <div className="flex-1">
-                            <p className="font-black text-slate-900">Writing Evaluator</p>
-                            <p className="text-xs text-slate-500 mt-0.5">Task 1 & 2 AI Band Scoring</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-violet-500 transition" />
-                    </Link>
-                    <Link href="/dashboard/speaking"
-                        className="group flex items-center gap-4 rounded-2xl border border-rose-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-rose-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-rose-100 group-hover:bg-rose-200 transition">
-                            <Mic size={22} className="text-rose-700" />
-                        </div>
-                        <div className="flex-1">
-                            <p className="font-black text-slate-900">Speaking Lab</p>
-                            <p className="text-xs text-slate-500 mt-0.5">Part 1–3 Practice & AI Feedback</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-rose-500 transition" />
-                    </Link>
-                    <Link href="/dashboard/mock"
-                        className="group flex items-center gap-4 rounded-2xl border border-violet-100 bg-gradient-to-br from-violet-50 to-purple-50 p-5 shadow-sm hover:shadow-md hover:border-violet-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-violet-600 group-hover:bg-violet-500 transition shadow-md shadow-violet-200">
-                            <ClipboardList size={22} className="text-white" />
-                        </div>
-                        <div className="flex-1">
-                            <div className="flex items-center gap-2">
-                                <p className="font-black text-slate-900">Mock Tests</p>
-                                <span className="rounded-full bg-violet-100 px-2 py-0.5 text-[10px] font-black text-violet-700">NEW</span>
-                            </div>
-                            <p className="text-xs text-slate-500 mt-0.5">3 Full Tests · Reading + Writing</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-violet-500 transition" />
-                    </Link>
-                    <Link href="/dashboard/listening"
-                        className="group flex items-center gap-4 rounded-2xl border border-blue-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-blue-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-blue-100 group-hover:bg-blue-200 transition">
-                            <Headphones size={22} className="text-blue-700" />
-                        </div>
-                        <div className="flex-1">
-                            <p className="font-black text-slate-900">Listening Practice</p>
-                            <p className="text-xs text-slate-500 mt-0.5">Cambridge Tests · Audio · 40 Questions</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-blue-500 transition" />
-                    </Link>
-                    <Link href="/dashboard/reading"
-                        className="group flex items-center gap-4 rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-emerald-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-emerald-100 group-hover:bg-emerald-200 transition">
-                            <BookOpen size={22} className="text-emerald-700" />
-                        </div>
-                        <div className="flex-1">
-                            <p className="font-black text-slate-900">Reading Practice</p>
-                            <p className="text-xs text-slate-500 mt-0.5">Cambridge Tests · Real Passages · 40 Questions</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-emerald-500 transition" />
-                    </Link>
-                    <Link href="/dashboard/band-predictor"
-                        className="group flex items-center gap-4 rounded-2xl border border-indigo-100 bg-gradient-to-br from-indigo-50 to-blue-50 p-5 shadow-sm hover:shadow-md hover:border-indigo-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-indigo-600 group-hover:bg-indigo-500 transition shadow-md shadow-indigo-200">
-                            <TrendingUp size={22} className="text-white" />
-                        </div>
-                        <div className="flex-1">
-                            <div className="flex items-center gap-2">
-                                <p className="font-black text-slate-900">Band Predictor</p>
-                                <span className="rounded-full bg-indigo-100 px-2 py-0.5 text-[10px] font-black text-indigo-700">NEW</span>
-                            </div>
-                            <p className="text-xs text-slate-500 mt-0.5">তোমার predicted IELTS band দেখো</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-indigo-500 transition" />
-                    </Link>
-                    <Link href="/dashboard/guide"
-                        className="group flex items-center gap-4 rounded-2xl border border-amber-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-amber-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-amber-100 group-hover:bg-amber-200 transition">
-                            <GraduationCap size={22} className="text-amber-700" />
-                        </div>
-                        <div className="flex-1">
-                            <p className="font-black text-slate-900">IELTS Guide</p>
-                            <p className="text-xs text-slate-500 mt-0.5">Tips, Tricks & Secret Strategies</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-amber-500 transition" />
-                    </Link>
-                    <Link href="/dashboard/spoken-english/grammar-academy"
-                        className="group flex items-center gap-4 rounded-2xl border border-violet-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-violet-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-violet-100 group-hover:bg-violet-200 transition">
-                            <Pencil size={22} className="text-violet-700" />
-                        </div>
-                        <div className="flex-1">
-                            <p className="font-black text-slate-900">Grammar Academy</p>
-                            <p className="text-xs text-slate-500 mt-0.5">Ground-up lessons & practice for IELTS</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-violet-500 transition" />
-                    </Link>
-                    <Link href="/dashboard/spoken-english/causative-verbs"
-                        className="group flex items-center gap-4 rounded-2xl border border-cyan-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-cyan-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-cyan-100 group-hover:bg-cyan-200 transition">
-                            <Zap size={22} className="text-cyan-700" />
-                        </div>
-                        <div className="flex-1">
-                            <div className="flex items-center gap-2">
-                                <p className="font-black text-slate-900">Causative Verbs Lab</p>
-                                <span className="rounded-full bg-cyan-100 px-2 py-0.5 text-[10px] font-black text-cyan-700">NEW</span>
-                            </div>
-                            <p className="text-xs text-slate-500 mt-0.5">Make, Have, Get, Let, Help</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-cyan-500 transition" />
-                    </Link>
-                    <Link href="/dashboard/spoken-english/passive-voice"
-                        className="group flex items-center gap-4 rounded-2xl border border-teal-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-teal-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-teal-100 group-hover:bg-teal-200 transition">
-                            <Repeat size={22} className="text-teal-700" />
-                        </div>
-                        <div className="flex-1">
-                            <div className="flex items-center gap-2">
-                                <p className="font-black text-slate-900">Spoken Passive Lab</p>
-                                <span className="rounded-full bg-teal-100 px-2 py-0.5 text-[10px] font-black text-teal-700">NEW</span>
-                            </div>
-                            <p className="text-xs text-slate-500 mt-0.5">৮ টেন্সের প্যাসিভ ও Get-Passive</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-teal-500 transition" />
-                    </Link>
-                    <Link href="/dashboard/paraphrase"
-                        className="group flex items-center gap-4 rounded-2xl border border-indigo-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-indigo-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-indigo-100 group-hover:bg-indigo-200 transition">
-                            <Zap size={22} className="text-indigo-700" />
-                        </div>
-                        <div className="flex-1">
-                            <p className="font-black text-slate-900">Paraphrase Master</p>
-                            <p className="text-xs text-slate-500 mt-0.5">Learn · Quiz · Build · Synonyms</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-indigo-500 transition" />
-                    </Link>
-                    <Link href="/dashboard/analytics"
-                        className="group flex items-center gap-4 rounded-2xl border border-blue-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-blue-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-blue-100 group-hover:bg-blue-200 transition">
-                            <BarChart3 size={22} className="text-blue-700" />
-                        </div>
-                        <div className="flex-1">
-                            <p className="font-black text-slate-900">Analytics</p>
-                            <p className="text-xs text-slate-500 mt-0.5">Track Progress & Band Trends</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-blue-500 transition" />
-                    </Link>
-                    <Link href="/dashboard/certificate"
-                        className="group flex items-center gap-4 rounded-2xl border border-amber-100 bg-gradient-to-br from-amber-50 to-orange-50 p-5 shadow-sm hover:shadow-md hover:border-amber-300 transition-all">
-                        <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-amber-500 group-hover:bg-amber-400 transition shadow-md shadow-amber-200">
-                            <Award size={22} className="text-white" />
-                        </div>
-                        <div className="flex-1">
-                            <div className="flex items-center gap-2">
-                                <p className="font-black text-slate-900">Certificate</p>
-                                <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-black text-amber-700">NEW</span>
-                            </div>
-                            <p className="text-xs text-slate-500 mt-0.5">Achievement Badge · Download PDF</p>
-                        </div>
-                        <ChevronRight size={16} className="text-slate-300 group-hover:text-amber-500 transition" />
-                    </Link>
+                    {(toolFilter === 'all' || toolFilter === 'ai') && (
+                        <>
+                            <Link href="/dashboard/ai-tutor"
+                                className="group flex items-center gap-4 rounded-2xl border border-indigo-100 bg-gradient-to-br from-indigo-50 to-violet-50 p-5 shadow-sm hover:shadow-md hover:border-indigo-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-indigo-600 group-hover:bg-indigo-500 transition shadow-md shadow-indigo-200">
+                                    <Bot size={22} className="text-white" />
+                                </div>
+                                <div className="flex-1">
+                                    <div className="flex items-center gap-2">
+                                        <p className="font-black text-slate-900">AI Tutor</p>
+                                        <span className="rounded-full bg-indigo-100 px-2 py-0.5 text-[10px] font-black text-indigo-700">NEW</span>
+                                    </div>
+                                    <p className="text-xs text-slate-500 mt-0.5">বাংলায় IELTS শেখো — 24/7</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-indigo-500 transition" />
+                            </Link>
+                            <Link href="/dashboard/writing"
+                                className="group flex items-center gap-4 rounded-2xl border border-violet-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-violet-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-violet-100 group-hover:bg-violet-200 transition">
+                                    <FilePenLine size={22} className="text-violet-700" />
+                                </div>
+                                <div className="flex-1">
+                                    <p className="font-black text-slate-900">Writing Evaluator</p>
+                                    <p className="text-xs text-slate-500 mt-0.5">Task 1 & 2 AI Band Scoring</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-violet-500 transition" />
+                            </Link>
+                            <Link href="/dashboard/speaking"
+                                className="group flex items-center gap-4 rounded-2xl border border-rose-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-rose-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-rose-100 group-hover:bg-rose-200 transition">
+                                    <Mic size={22} className="text-rose-700" />
+                                </div>
+                                <div className="flex-1">
+                                    <p className="font-black text-slate-900">Speaking Lab</p>
+                                    <p className="text-xs text-slate-500 mt-0.5">Part 1–3 Practice & AI Feedback</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-rose-500 transition" />
+                            </Link>
+                            <Link href="/dashboard/mock"
+                                className="group flex items-center gap-4 rounded-2xl border border-violet-100 bg-gradient-to-br from-violet-50 to-purple-50 p-5 shadow-sm hover:shadow-md hover:border-violet-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-violet-600 group-hover:bg-violet-500 transition shadow-md shadow-violet-200">
+                                    <ClipboardList size={22} className="text-white" />
+                                </div>
+                                <div className="flex-1">
+                                    <div className="flex items-center gap-2">
+                                        <p className="font-black text-slate-900">Mock Tests</p>
+                                        <span className="rounded-full bg-violet-100 px-2 py-0.5 text-[10px] font-black text-violet-700">NEW</span>
+                                    </div>
+                                    <p className="text-xs text-slate-500 mt-0.5">3 Full Tests · Reading + Writing</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-violet-500 transition" />
+                            </Link>
+                        </>
+                    )}
+                    {(toolFilter === 'all' || toolFilter === 'modules') && (
+                        <>
+                            <Link href="/dashboard/listening"
+                                className="group flex items-center gap-4 rounded-2xl border border-blue-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-blue-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-blue-100 group-hover:bg-blue-200 transition">
+                                    <Headphones size={22} className="text-blue-700" />
+                                </div>
+                                <div className="flex-1">
+                                    <p className="font-black text-slate-900">Listening Practice</p>
+                                    <p className="text-xs text-slate-500 mt-0.5">Cambridge Tests · Audio · 40 Questions</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-blue-500 transition" />
+                            </Link>
+                            <Link href="/dashboard/reading"
+                                className="group flex items-center gap-4 rounded-2xl border border-emerald-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-emerald-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-emerald-100 group-hover:bg-emerald-200 transition">
+                                    <BookOpen size={22} className="text-emerald-700" />
+                                </div>
+                                <div className="flex-1">
+                                    <p className="font-black text-slate-900">Reading Practice</p>
+                                    <p className="text-xs text-slate-500 mt-0.5">Cambridge Tests · Real Passages · 40 Questions</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-emerald-500 transition" />
+                            </Link>
+                            <Link href="/dashboard/band-predictor"
+                                className="group flex items-center gap-4 rounded-2xl border border-indigo-100 bg-gradient-to-br from-indigo-50 to-blue-50 p-5 shadow-sm hover:shadow-md hover:border-indigo-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-indigo-600 group-hover:bg-indigo-500 transition shadow-md shadow-indigo-200">
+                                    <TrendingUp size={22} className="text-white" />
+                                </div>
+                                <div className="flex-1">
+                                    <div className="flex items-center gap-2">
+                                        <p className="font-black text-slate-900">Band Predictor</p>
+                                        <span className="rounded-full bg-indigo-100 px-2 py-0.5 text-[10px] font-black text-indigo-700">NEW</span>
+                                    </div>
+                                    <p className="text-xs text-slate-500 mt-0.5">তোমার predicted IELTS band দেখো</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-indigo-500 transition" />
+                            </Link>
+                            <Link href="/dashboard/guide"
+                                className="group flex items-center gap-4 rounded-2xl border border-amber-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-amber-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-amber-100 group-hover:bg-amber-200 transition">
+                                    <GraduationCap size={22} className="text-amber-700" />
+                                </div>
+                                <div className="flex-1">
+                                    <p className="font-black text-slate-900">IELTS Guide</p>
+                                    <p className="text-xs text-slate-500 mt-0.5">Tips, Tricks & Secret Strategies</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-amber-500 transition" />
+                            </Link>
+                            <Link href="/dashboard/analytics"
+                                className="group flex items-center gap-4 rounded-2xl border border-blue-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-blue-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-blue-100 group-hover:bg-blue-200 transition">
+                                    <BarChart3 size={22} className="text-blue-700" />
+                                </div>
+                                <div className="flex-1">
+                                    <p className="font-black text-slate-900">Analytics</p>
+                                    <p className="text-xs text-slate-500 mt-0.5">Track Progress & Band Trends</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-blue-500 transition" />
+                            </Link>
+                            <Link href="/dashboard/certificate"
+                                className="group flex items-center gap-4 rounded-2xl border border-amber-100 bg-gradient-to-br from-amber-50 to-orange-50 p-5 shadow-sm hover:shadow-md hover:border-amber-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-amber-500 group-hover:bg-amber-400 transition shadow-md shadow-amber-200">
+                                    <Award size={22} className="text-white" />
+                                </div>
+                                <div className="flex-1">
+                                    <div className="flex items-center gap-2">
+                                        <p className="font-black text-slate-900">Certificate</p>
+                                        <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-black text-amber-700">NEW</span>
+                                    </div>
+                                    <p className="text-xs text-slate-500 mt-0.5">Achievement Badge · Download PDF</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-amber-500 transition" />
+                            </Link>
+                        </>
+                    )}
+                    {(toolFilter === 'all' || toolFilter === 'grammar') && (
+                        <>
+                            <Link href="/dashboard/spoken-english/grammar-academy"
+                                className="group flex items-center gap-4 rounded-2xl border border-violet-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-violet-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-violet-100 group-hover:bg-violet-200 transition">
+                                    <Pencil size={22} className="text-violet-700" />
+                                </div>
+                                <div className="flex-1">
+                                    <p className="font-black text-slate-900">Grammar Academy</p>
+                                    <p className="text-xs text-slate-500 mt-0.5">Ground-up lessons & practice for IELTS</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-violet-500 transition" />
+                            </Link>
+                            <Link href="/dashboard/spoken-english/causative-verbs"
+                                className="group flex items-center gap-4 rounded-2xl border border-cyan-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-cyan-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-cyan-100 group-hover:bg-cyan-200 transition">
+                                    <Zap size={22} className="text-cyan-700" />
+                                </div>
+                                <div className="flex-1">
+                                    <div className="flex items-center gap-2">
+                                        <p className="font-black text-slate-900">Causative Verbs Lab</p>
+                                        <span className="rounded-full bg-cyan-100 px-2 py-0.5 text-[10px] font-black text-cyan-700">NEW</span>
+                                    </div>
+                                    <p className="text-xs text-slate-500 mt-0.5">Make, Have, Get, Let, Help</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-cyan-500 transition" />
+                            </Link>
+                            <Link href="/dashboard/spoken-english/passive-voice"
+                                className="group flex items-center gap-4 rounded-2xl border border-teal-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-teal-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-teal-100 group-hover:bg-teal-200 transition">
+                                    <Repeat size={22} className="text-teal-700" />
+                                </div>
+                                <div className="flex-1">
+                                    <div className="flex items-center gap-2">
+                                        <p className="font-black text-slate-900">Spoken Passive Lab</p>
+                                        <span className="rounded-full bg-teal-100 px-2 py-0.5 text-[10px] font-black text-teal-700">NEW</span>
+                                    </div>
+                                    <p className="text-xs text-slate-500 mt-0.5">৮ টেন্সের প্যাসিভ ও Get-Passive</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-teal-500 transition" />
+                            </Link>
+                            <Link href="/dashboard/paraphrase"
+                                className="group flex items-center gap-4 rounded-2xl border border-indigo-100 bg-white p-5 shadow-sm hover:shadow-md hover:border-indigo-300 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-indigo-100 group-hover:bg-indigo-200 transition">
+                                    <Zap size={22} className="text-indigo-700" />
+                                </div>
+                                <div className="flex-1">
+                                    <p className="font-black text-slate-900">Paraphrase Master</p>
+                                    <p className="text-xs text-slate-500 mt-0.5">Learn · Quiz · Build · Synonyms</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-indigo-500 transition" />
+                            </Link>
+                        </>
+                    )}
                 </div>
 
                 <ExamCountdown />

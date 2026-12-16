@@ -1,15 +1,17 @@
 'use client';
 
 import React, { useState } from 'react';
-import { 
-    grammarQuestions, 
-    phonicsQuestions, 
-    readingPassage, 
-    readingQuestions, 
-    listeningQuestions, 
-    translationQuestions, 
+import Link from 'next/link';
+import { Volume2, ArrowRight, CheckCircle2, Sparkles } from 'lucide-react';
+import {
+    grammarQuestions,
+    phonicsQuestions,
+    readingPassage,
+    readingQuestions,
+    listeningQuestions,
+    translationQuestions,
     liveReadingPassages,
-    Question 
+    Question
 } from '../data/level-test-questions';
 
 type Answers = Record<string, string>;
@@ -18,16 +20,14 @@ export default function LevelTestForm() {
     const [step, setStep] = useState(0);
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [submitted, setSubmitted] = useState(false);
-    
+    const [submitError, setSubmitError] = useState('');
+
     const [details, setDetails] = useState({ name: '', phone: '', email: '', level: '' });
     const [grammarAnswers, setGrammarAnswers] = useState<Answers>({});
     const [phonicsAnswers, setPhonicsAnswers] = useState<Answers>({});
     const [readingAnswers, setReadingAnswers] = useState<Answers>({});
     const [listeningAnswers, setListeningAnswers] = useState<Answers>({});
     const [translationAnswers, setTranslationAnswers] = useState<Answers>({});
-    
-    // Web3Forms Access Key - You need to replace this with your actual key from web3forms.com
-    const WEB3FORMS_ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY_HERE"; 
 
     const handleNext = () => setStep(s => s + 1);
     const handlePrev = () => setStep(s => s - 1);
@@ -40,9 +40,20 @@ export default function LevelTestForm() {
         return score;
     };
 
+    const playAudioPrompt = (text: string) => {
+        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'en-GB';
+            utterance.rate = 0.9;
+            window.speechSynthesis.speak(utterance);
+        }
+    };
+
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
         setIsSubmitting(true);
+        setSubmitError('');
 
         const grammarScore = calculateScore(grammarQuestions, grammarAnswers);
         const phonicsScore = calculateScore(phonicsQuestions, phonicsAnswers);
@@ -50,64 +61,139 @@ export default function LevelTestForm() {
         const listeningScore = calculateScore(listeningQuestions, listeningAnswers);
         const totalObjectiveScore = grammarScore + phonicsScore + readingScore + listeningScore;
         const maxObjectiveScore = grammarQuestions.length + phonicsQuestions.length + readingQuestions.length + listeningQuestions.length;
+        const pct = maxObjectiveScore > 0 ? Math.round((totalObjectiveScore / maxObjectiveScore) * 100) : 0;
 
-        // Compile translation answers for email
-        let translationText = '';
-        translationQuestions.forEach(q => {
-            translationText += `Q: ${q.question}\nA: ${translationAnswers[q.id] || 'Not answered'}\n\n`;
-        });
+        const levelGrade =
+            pct >= 75 ? 'Level: Advanced / IELTS Ready' :
+            pct >= 45 ? 'Level: Intermediate (Spoken)' :
+            'Level: Beginner (Foundations)';
 
-        // Submit via Web3Forms
-        const formData = new FormData();
-        formData.append("access_key", WEB3FORMS_ACCESS_KEY);
-        formData.append("subject", `New Level Test Submission from ${details.name}`);
-        formData.append("from_name", "LearnCareBD Level Test");
-        formData.append("Student Name", details.name);
-        formData.append("Phone", details.phone);
-        formData.append("Email", details.email);
-        formData.append("Current Level", details.level);
-        formData.append("--- SCORES ---", "---------");
-        formData.append("Total Objective Score", `${totalObjectiveScore} out of ${maxObjectiveScore}`);
-        formData.append("Grammar Score", `${grammarScore} out of ${grammarQuestions.length}`);
-        formData.append("Phonics Score", `${phonicsScore} out of ${phonicsQuestions.length}`);
-        formData.append("Reading Score", `${readingScore} out of ${readingQuestions.length}`);
-        formData.append("Listening Score", `${listeningScore} out of ${listeningQuestions.length}`);
-        formData.append("--- TRANSLATIONS ---", "---------");
-        formData.append("Translation Answers", translationText);
+        const weaknesses: string[] = [];
+        if (phonicsScore < phonicsQuestions.length * 0.6) weaknesses.push('Phonics & Sounds');
+        if (grammarScore < grammarQuestions.length * 0.6) weaknesses.push('Basic Grammar');
+        if (readingScore < readingQuestions.length * 0.6) weaknesses.push('Reading Comprehension');
+        if (listeningScore < listeningQuestions.length * 0.6) weaknesses.push('Listening');
+
+        const translationMistakes = translationQuestions.map(q => ({
+            question: `[Level Test] ${q.question}`,
+            studentAnswer: translationAnswers[q.id] || 'Not answered',
+            correctAnswer: `Phone: ${details.phone || 'N/A'} | Level: ${details.level || 'N/A'}`
+        }));
 
         try {
-            const response = await fetch("https://api.web3forms.com/submit", {
-                method: "POST",
-                body: formData
+            const res = await fetch('/api/exam-submissions', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    studentName: details.name || 'Level Test Student',
+                    studentEmail: details.email || details.phone || 'leveltest@learncarebd.com',
+                    score: totalObjectiveScore,
+                    total: maxObjectiveScore,
+                    percentage: pct,
+                    grade: levelGrade,
+                    timeTakenSeconds: 0,
+                    tensesScore: grammarScore,
+                    modalsScore: phonicsScore,
+                    compliment: `Level Test (${pct}%) - Reading: ${readingScore}/${readingQuestions.length}, Listening: ${listeningScore}/${listeningQuestions.length}`,
+                    weaknesses,
+                    mistakes: translationMistakes,
+                }),
             });
-            const data = await response.json();
-            if (data.success) {
-                setSubmitted(true);
-            } else {
-                alert("Something went wrong. Have you added your Web3Forms access key in the code?");
-                setSubmitted(true); // Proceed anyway for testing UI
+
+            if (!res.ok) {
+                setSubmitError('রেজাল্ট সেভ করতে সাময়িক সমস্যা হয়েছে, তবে আপনার ফলাফল নিচে দেখানো হচ্ছে।');
             }
-        } catch (error) {
-            console.error(error);
-            alert("Network error.");
-            setSubmitted(true); // Proceed anyway for testing UI
+        } catch {
+            setSubmitError('নেটওয়ার্ক সমস্যার কারণে সার্ভারে সেভ করা যায়নি, তবে নিচে ফলাফল দেওয়া হলো।');
+        } finally {
+            setSubmitted(true);
+            setIsSubmitting(false);
         }
-        
-        setIsSubmitting(false);
     };
 
     if (submitted) {
+        const gScore = calculateScore(grammarQuestions, grammarAnswers);
+        const pScore = calculateScore(phonicsQuestions, phonicsAnswers);
+        const rScore = calculateScore(readingQuestions, readingAnswers);
+        const lScore = calculateScore(listeningQuestions, listeningAnswers);
+        const total = gScore + pScore + rScore + lScore;
+        const max = grammarQuestions.length + phonicsQuestions.length + readingQuestions.length + listeningQuestions.length;
+        const pct = max > 0 ? Math.round((total / max) * 100) : 0;
+
+        const recommendation =
+            pct >= 75
+                ? {
+                    title: 'IELTS Band 7.5+ ও অ্যাডভান্সড ট্র্যাক',
+                    desc: 'আপনার ইংরেজির ভিত্তি বেশ মজবুত! সরাসরি Cambridge IELTS প্র্যাকটিস ও AI Writing/Speaking শুরু করুন।',
+                    href: '/dashboard',
+                    cta: 'IELTS Workspace খুলুন'
+                }
+                : pct >= 45
+                ? {
+                    title: 'Spoken English & Grammar Mastery ট্র্যাক',
+                    desc: 'আপনার বেসিক ধারণা আছে—এখন ৪৮টি ইন্টারেক্টিভ ল্যাব ও ডেইলি স্পোকেন ড্রিল দিয়ে ফ্লুয়েন্সি বাড়ান।',
+                    href: '/dashboard/spoken-english',
+                    cta: 'Spoken Hub শুরু করুন'
+                }
+                : {
+                    title: 'Starter Reading & Phonics ট্র্যাক',
+                    desc: 'শুরুটা শক্ত করতে প্রথমে A–Z ধ্বনি, CVC শব্দ গঠন এবং ৪৪টি IPA উচ্চারণ অনুশীলন করুন।',
+                    href: '/learn/foundations/sounds',
+                    cta: 'Starter Foundations শুরু করুন'
+                };
+
         return (
-            <div className="max-w-3xl mx-auto p-10 bg-white rounded-2xl shadow-xl text-center">
-                <div className="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-6 text-4xl">✓</div>
-                <h2 className="text-3xl font-black text-slate-800 mb-4">Test Submitted Successfully!</h2>
-                <p className="text-slate-600 mb-8 text-lg">Thank you, {details.name}. Your objective score has been calculated and your detailed answers have been sent to our instructors for review.</p>
-                <div className="bg-slate-50 p-6 rounded-xl border border-slate-100 inline-block text-left">
-                    <p className="font-bold text-slate-800 mb-2 text-xl">Your Objective Score:</p>
-                    <p className="text-slate-600">Grammar: {calculateScore(grammarQuestions, grammarAnswers)} / {grammarQuestions.length}</p>
-                    <p className="text-slate-600">Phonics: {calculateScore(phonicsQuestions, phonicsAnswers)} / {phonicsQuestions.length}</p>
-                    <p className="text-slate-600">Reading: {calculateScore(readingQuestions, readingAnswers)} / {readingQuestions.length}</p>
-                    <p className="text-slate-600">Listening: {calculateScore(listeningQuestions, listeningAnswers)} / {listeningQuestions.length}</p>
+            <div className="max-w-3xl mx-auto p-6 sm:p-10 bg-white rounded-3xl shadow-xl border border-slate-200 text-center space-y-6">
+                <div className="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto">
+                    <CheckCircle2 size={36} />
+                </div>
+                <div>
+                    <h2 className="text-2xl sm:text-3xl font-black text-slate-900">লেভেল টেস্ট সম্পন্ন হয়েছে!</h2>
+                    <p className="text-slate-600 mt-2 text-sm sm:text-base">
+                        ধন্যবাদ, <strong>{details.name || 'শিক্ষার্থী'}</strong>। আপনার প্রাপ্ত স্কোর: <strong className="text-indigo-700">{total} / {max} ({pct}%)</strong>
+                    </p>
+                    {submitError && <p className="text-xs text-amber-700 mt-2">{submitError}</p>}
+                </div>
+
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-left">
+                    <div className="bg-slate-50 p-3.5 rounded-2xl border border-slate-200">
+                        <p className="text-xs text-slate-500 font-bold">Grammar</p>
+                        <p className="text-lg font-black text-slate-900">{gScore} / {grammarQuestions.length}</p>
+                    </div>
+                    <div className="bg-slate-50 p-3.5 rounded-2xl border border-slate-200">
+                        <p className="text-xs text-slate-500 font-bold">Phonics</p>
+                        <p className="text-lg font-black text-slate-900">{pScore} / {phonicsQuestions.length}</p>
+                    </div>
+                    <div className="bg-slate-50 p-3.5 rounded-2xl border border-slate-200">
+                        <p className="text-xs text-slate-500 font-bold">Reading</p>
+                        <p className="text-lg font-black text-slate-900">{rScore} / {readingQuestions.length}</p>
+                    </div>
+                    <div className="bg-slate-50 p-3.5 rounded-2xl border border-slate-200">
+                        <p className="text-xs text-slate-500 font-bold">Listening</p>
+                        <p className="text-lg font-black text-slate-900">{lScore} / {listeningQuestions.length}</p>
+                    </div>
+                </div>
+
+                <div className="bg-gradient-to-br from-indigo-900 to-slate-900 text-white p-6 rounded-2xl text-left space-y-3">
+                    <div className="inline-flex items-center gap-1.5 text-xs font-black text-amber-300 uppercase">
+                        <Sparkles size={14} /> আপনার জন্য সেরা পরামর্শ
+                    </div>
+                    <h3 className="text-xl font-black">{recommendation.title}</h3>
+                    <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">{recommendation.desc}</p>
+                    <div className="pt-2 flex flex-wrap gap-3">
+                        <Link
+                            href={recommendation.href}
+                            className="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black px-5 py-2.5 rounded-xl text-xs transition"
+                        >
+                            {recommendation.cta} <ArrowRight size={15} />
+                        </Link>
+                        <Link
+                            href="/study-plan"
+                            className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-5 py-2.5 rounded-xl text-xs transition"
+                        >
+                            ৩০-দিনের Study Roadmap দেখুন
+                        </Link>
+                    </div>
                 </div>
             </div>
         );
@@ -115,24 +201,24 @@ export default function LevelTestForm() {
 
     const renderQuestions = (questions: Question[], answers: Answers, setAnswers: React.Dispatch<React.SetStateAction<Answers>>) => {
         return (
-            <div className="space-y-8">
+            <div className="space-y-6">
                 {questions.map((q, idx) => (
-                    <div key={q.id} className="bg-slate-50 p-6 rounded-xl border border-slate-200">
-                        <p className="font-bold text-slate-800 mb-4 text-lg">
+                    <div key={q.id} className="bg-slate-50 p-5 rounded-2xl border border-slate-200">
+                        <p className="font-bold text-slate-800 mb-3 text-base">
                             <span className="text-indigo-600 mr-2">{idx + 1}.</span> {q.question}
                         </p>
-                        <div className="space-y-3">
+                        <div className="space-y-2.5">
                             {q.options.map((opt, i) => (
-                                <label key={i} className="flex items-center gap-3 p-3 rounded-lg border border-slate-200 bg-white hover:border-indigo-400 cursor-pointer transition">
-                                    <input 
-                                        type="radio" 
-                                        name={q.id} 
-                                        value={opt} 
+                                <label key={i} className="flex items-center gap-3 p-3 rounded-xl border border-slate-200 bg-white hover:border-indigo-400 cursor-pointer transition">
+                                    <input
+                                        type="radio"
+                                        name={q.id}
+                                        value={opt}
                                         checked={answers[q.id] === opt}
                                         onChange={(e) => setAnswers({ ...answers, [q.id]: e.target.value })}
-                                        className="w-5 h-5 text-indigo-600"
+                                        className="w-4 h-4 text-indigo-600"
                                     />
-                                    <span className="text-slate-700">{opt}</span>
+                                    <span className="text-sm text-slate-700">{opt}</span>
                                 </label>
                             ))}
                         </div>
@@ -143,98 +229,103 @@ export default function LevelTestForm() {
     };
 
     return (
-        <div className="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden">
-            {/* Progress Bar */}
+        <div className="max-w-4xl mx-auto bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
             <div className="bg-slate-100 h-2 w-full">
-                <div className="bg-indigo-600 h-full transition-all duration-300" style={{ width: `${(step / 6) * 100}%` }}></div>
+                <div className="bg-indigo-600 h-full transition-all duration-300" style={{ width: `${(step / 6) * 100}%` }} />
             </div>
 
-            <div className="p-8 md:p-12">
-                {/* Step 0: Details */}
+            <div className="p-6 sm:p-10">
+                <div className="text-xs font-bold text-indigo-600 mb-4 uppercase tracking-wider">
+                    ধাপ {step + 1} / ৭
+                </div>
+
                 {step === 0 && (
-                    <div className="animate-fade-in">
-                        <h2 className="text-3xl font-black text-slate-800 mb-2">Student Information</h2>
-                        <p className="text-slate-500 mb-8">Please fill in your details to start the test.</p>
-                        <div className="space-y-6">
+                    <div>
+                        <h2 className="text-2xl sm:text-3xl font-black text-slate-800 mb-2">শিক্ষার্থীর তথ্য (Student Info)</h2>
+                        <p className="text-slate-500 text-sm mb-6">আপনার নাম ও যোগাযোগের তথ্য দিয়ে ফ্রি লেভেল টেস্ট শুরু করুন।</p>
+                        <div className="space-y-4">
                             <div>
-                                <label className="block text-sm font-bold text-slate-700 mb-2">Full Name</label>
-                                <input type="text" value={details.name} onChange={e => setDetails({...details, name: e.target.value})} className="w-full p-4 rounded-xl border border-slate-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition" placeholder="John Doe" />
+                                <label className="block text-xs font-bold text-slate-700 mb-1.5">পূর্ণ নাম (Full Name)</label>
+                                <input type="text" value={details.name} onChange={e => setDetails({ ...details, name: e.target.value })} className="w-full p-3.5 rounded-xl border border-slate-200 focus:border-indigo-500 outline-none" placeholder="আপনার নাম লিখুন" />
                             </div>
                             <div>
-                                <label className="block text-sm font-bold text-slate-700 mb-2">Phone Number</label>
-                                <input type="tel" value={details.phone} onChange={e => setDetails({...details, phone: e.target.value})} className="w-full p-4 rounded-xl border border-slate-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition" placeholder="017xxxxxxxx" />
+                                <label className="block text-xs font-bold text-slate-700 mb-1.5">মোবাইল নম্বর (Phone Number)</label>
+                                <input type="tel" value={details.phone} onChange={e => setDetails({ ...details, phone: e.target.value })} className="w-full p-3.5 rounded-xl border border-slate-200 focus:border-indigo-500 outline-none" placeholder="017xxxxxxxx" />
                             </div>
                             <div>
-                                <label className="block text-sm font-bold text-slate-700 mb-2">Email Address</label>
-                                <input type="email" value={details.email} onChange={e => setDetails({...details, email: e.target.value})} className="w-full p-4 rounded-xl border border-slate-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition" placeholder="student@example.com" />
+                                <label className="block text-xs font-bold text-slate-700 mb-1.5">ইমেইল (Optional)</label>
+                                <input type="email" value={details.email} onChange={e => setDetails({ ...details, email: e.target.value })} className="w-full p-3.5 rounded-xl border border-slate-200 focus:border-indigo-500 outline-none" placeholder="student@example.com" />
                             </div>
                             <div>
-                                <label className="block text-sm font-bold text-slate-700 mb-2">Current Education / English Level</label>
-                                <input type="text" value={details.level} onChange={e => setDetails({...details, level: e.target.value})} className="w-full p-4 rounded-xl border border-slate-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition" placeholder="e.g. HSC Candidate, Beginner" />
+                                <label className="block text-xs font-bold text-slate-700 mb-1.5">বর্তমান পড়াশোনা / ইংরেজি লেভেল</label>
+                                <input type="text" value={details.level} onChange={e => setDetails({ ...details, level: e.target.value })} className="w-full p-3.5 rounded-xl border border-slate-200 focus:border-indigo-500 outline-none" placeholder="যেমন: HSC, Honours, Beginner" />
                             </div>
                         </div>
                     </div>
                 )}
 
-                {/* Step 1: Grammar */}
                 {step === 1 && (
-                    <div className="animate-fade-in">
-                        <h2 className="text-3xl font-black text-slate-800 mb-2">Part 1: Grammar & Vocabulary</h2>
-                        <p className="text-slate-500 mb-8">Answer all {grammarQuestions.length} questions to the best of your ability.</p>
+                    <div>
+                        <h2 className="text-2xl font-black text-slate-800 mb-2">Part 1: Grammar & Vocabulary</h2>
+                        <p className="text-slate-500 text-sm mb-6">সকল {grammarQuestions.length}টি প্রশ্নের উত্তর দিন।</p>
                         {renderQuestions(grammarQuestions, grammarAnswers, setGrammarAnswers)}
                     </div>
                 )}
 
-                {/* Step 2: Phonics */}
                 {step === 2 && (
-                    <div className="animate-fade-in">
-                        <h2 className="text-3xl font-black text-slate-800 mb-2">Part 2: Phonics & Phonetics</h2>
-                        <p className="text-slate-500 mb-8">Test your pronunciation and spelling knowledge. ({phonicsQuestions.length} Questions)</p>
+                    <div>
+                        <h2 className="text-2xl font-black text-slate-800 mb-2">Part 2: Phonics & Phonetics</h2>
+                        <p className="text-slate-500 text-sm mb-6">উচ্চারণ ও বানানের {phonicsQuestions.length}টি প্রশ্ন।</p>
                         {renderQuestions(phonicsQuestions, phonicsAnswers, setPhonicsAnswers)}
                     </div>
                 )}
 
-                {/* Step 3: Reading */}
                 {step === 3 && (
-                    <div className="animate-fade-in">
-                        <h2 className="text-3xl font-black text-slate-800 mb-2">Part 3: Reading Comprehension</h2>
-                        <p className="text-slate-500 mb-6">Read the passage carefully and answer the questions below.</p>
-                        <div className="bg-indigo-50 p-6 rounded-xl border border-indigo-100 text-indigo-900 mb-8 text-lg leading-relaxed shadow-inner">
+                    <div>
+                        <h2 className="text-2xl font-black text-slate-800 mb-2">Part 3: Reading Comprehension</h2>
+                        <p className="text-slate-500 text-sm mb-5">প্যাসেজটি পড়ে নিচের প্রশ্নগুলোর উত্তর দিন।</p>
+                        <div className="bg-indigo-50 p-5 rounded-2xl border border-indigo-100 text-indigo-950 mb-6 text-base leading-relaxed">
                             {readingPassage}
                         </div>
                         {renderQuestions(readingQuestions, readingAnswers, setReadingAnswers)}
                     </div>
                 )}
 
-                {/* Step 4: Listening */}
                 {step === 4 && (
-                    <div className="animate-fade-in">
-                        <h2 className="text-3xl font-black text-slate-800 mb-2">Part 4: Listening</h2>
-                        <p className="text-slate-500 mb-8">Listen to the audio (or read the prompt if audio is missing) and answer.</p>
-                        <div className="space-y-8">
+                    <div>
+                        <h2 className="text-2xl font-black text-slate-800 mb-2">Part 4: Listening</h2>
+                        <p className="text-slate-500 text-sm mb-6">অডিও বাটনে ক্লিক করে শুনুন এবং সঠিক উত্তর বাছাই করুন।</p>
+                        <div className="space-y-6">
                             {listeningQuestions.map((q, idx) => (
-                                <div key={q.id} className="bg-slate-50 p-6 rounded-xl border border-slate-200">
-                                    <p className="font-bold text-slate-800 mb-4 text-lg">
+                                <div key={q.id} className="bg-slate-50 p-5 rounded-2xl border border-slate-200">
+                                    <p className="font-bold text-slate-800 mb-3 text-base">
                                         <span className="text-indigo-600 mr-2">{idx + 1}.</span> {q.question}
                                     </p>
-                                    
-                                    {/* Audio Player Placeholder */}
-                                    <div className="bg-white p-4 rounded-lg border border-slate-200 mb-4 flex items-center justify-center text-slate-500">
-                                        {q.textPrompt} 
+
+                                    <div className="bg-white p-4 rounded-xl border border-slate-200 mb-4 flex flex-wrap items-center justify-between gap-3">
+                                        <button
+                                            type="button"
+                                            onClick={() => playAudioPrompt(q.textPrompt || q.question)}
+                                            className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-2 text-xs font-black transition"
+                                        >
+                                            <Volume2 size={16} />
+                                            <span>অডিও শুনুন (Play Prompt)</span>
+                                        </button>
+                                        <span className="text-xs text-slate-500 italic">{q.textPrompt}</span>
                                     </div>
 
-                                    <div className="space-y-3">
+                                    <div className="space-y-2.5">
                                         {q.options.map((opt, i) => (
-                                            <label key={i} className="flex items-center gap-3 p-3 rounded-lg border border-slate-200 bg-white hover:border-indigo-400 cursor-pointer transition">
-                                                <input 
-                                                    type="radio" 
-                                                    name={q.id} 
-                                                    value={opt} 
+                                            <label key={i} className="flex items-center gap-3 p-3 rounded-xl border border-slate-200 bg-white hover:border-indigo-400 cursor-pointer transition">
+                                                <input
+                                                    type="radio"
+                                                    name={q.id}
+                                                    value={opt}
                                                     checked={listeningAnswers[q.id] === opt}
                                                     onChange={(e) => setListeningAnswers({ ...listeningAnswers, [q.id]: e.target.value })}
-                                                    className="w-5 h-5 text-indigo-600"
+                                                    className="w-4 h-4 text-indigo-600"
                                                 />
-                                                <span className="text-slate-700">{opt}</span>
+                                                <span className="text-sm text-slate-700">{opt}</span>
                                             </label>
                                         ))}
                                     </div>
@@ -244,19 +335,18 @@ export default function LevelTestForm() {
                     </div>
                 )}
 
-                {/* Step 5: Translation */}
                 {step === 5 && (
-                    <div className="animate-fade-in">
-                        <h2 className="text-3xl font-black text-slate-800 mb-2">Part 5: Translation</h2>
-                        <p className="text-slate-500 mb-8">Translate the following sentences into English or Bengali.</p>
-                        <div className="space-y-8">
+                    <div>
+                        <h2 className="text-2xl font-black text-slate-800 mb-2">Part 5: Translation</h2>
+                        <p className="text-slate-500 text-sm mb-6">নিচের বাক্যগুলো ইংরেজি বা বাংলায় অনুবাদ করুন।</p>
+                        <div className="space-y-6">
                             {translationQuestions.map((q, idx) => (
-                                <div key={q.id} className="bg-slate-50 p-6 rounded-xl border border-slate-200">
-                                    <div className="flex items-center justify-between mb-4">
-                                        <p className="font-bold text-slate-800 text-lg">
+                                <div key={q.id} className="bg-slate-50 p-5 rounded-2xl border border-slate-200">
+                                    <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+                                        <p className="font-bold text-slate-800 text-base">
                                             <span className="text-indigo-600 mr-2">{idx + 1}.</span> {q.question}
                                         </p>
-                                        <span className="bg-indigo-100 text-indigo-700 text-xs font-bold px-2 py-1 rounded-md uppercase tracking-wider">
+                                        <span className="bg-indigo-100 text-indigo-700 text-[10px] font-black px-2 py-1 rounded uppercase">
                                             {q.type === 'b2e' ? 'Bangla to English' : 'English to Bangla'}
                                         </span>
                                     </div>
@@ -264,58 +354,65 @@ export default function LevelTestForm() {
                                         value={translationAnswers[q.id] || ''}
                                         onChange={(e) => setTranslationAnswers({ ...translationAnswers, [q.id]: e.target.value })}
                                         rows={2}
-                                        className="w-full p-4 rounded-xl border border-slate-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none transition resize-none"
-                                        placeholder="Type your translation here..."
-                                    ></textarea>
+                                        className="w-full p-3.5 rounded-xl border border-slate-200 focus:border-indigo-500 outline-none resize-none text-sm"
+                                        placeholder="আপনার অনুবাদ লিখুন..."
+                                    />
                                 </div>
                             ))}
                         </div>
                     </div>
                 )}
 
-                {/* Step 6: Live Reading */}
                 {step === 6 && (
-                    <div className="animate-fade-in">
-                        <h2 className="text-3xl font-black text-slate-800 mb-2">Part 6: Live Reading Passages</h2>
-                        <p className="text-slate-500 mb-8">These passages are for your live speaking assessment. During your live class or via Voice Note, your instructor will ask you to read one of these passages aloud.</p>
-                        <div className="space-y-6 mb-10">
-                            {liveReadingPassages.map((p, idx) => (
-                                <div key={p.id} className="bg-amber-50 border-l-4 border-amber-500 p-6 rounded-r-xl">
-                                    <h4 className="font-bold text-amber-900 mb-2">{p.title}</h4>
-                                    <p className="text-amber-800 italic leading-relaxed text-lg">"{p.content}"</p>
+                    <div>
+                        <h2 className="text-2xl font-black text-slate-800 mb-2">Part 6: Live Reading Passages</h2>
+                        <p className="text-slate-500 text-sm mb-6">এই প্যাসেজগুলো জোরে পড়ে অনুশীলন করুন এবং টেস্ট সাবমিট করুন।</p>
+                        <div className="space-y-4 mb-8">
+                            {liveReadingPassages.map((p) => (
+                                <div key={p.id} className="bg-amber-50 border-l-4 border-amber-500 p-5 rounded-r-xl">
+                                    <div className="flex items-center justify-between gap-2 mb-2">
+                                        <h4 className="font-bold text-amber-900 text-sm">{p.title}</h4>
+                                        <button
+                                            type="button"
+                                            onClick={() => playAudioPrompt(p.content)}
+                                            className="inline-flex items-center gap-1 text-xs font-bold text-amber-800 hover:underline"
+                                        >
+                                            <Volume2 size={14} /> শুনুন
+                                        </button>
+                                    </div>
+                                    <p className="text-amber-900 italic leading-relaxed text-sm sm:text-base">"{p.content}"</p>
                                 </div>
                             ))}
                         </div>
-                        
-                        <div className="bg-slate-900 text-white p-8 rounded-2xl text-center shadow-xl">
-                            <h3 className="text-2xl font-bold mb-4">You have reached the end of the test!</h3>
-                            <p className="text-slate-400 mb-8">Click submit to calculate your score and send your results to the instructor. You will be redirected to the success page.</p>
-                            <button 
-                                onClick={handleSubmit} 
+
+                        <div className="bg-slate-900 text-white p-6 sm:p-8 rounded-2xl text-center">
+                            <h3 className="text-xl font-black mb-2">পরীক্ষা শেষ!</h3>
+                            <p className="text-slate-400 text-sm mb-6">ফলাফল ও সঠিক কোর্স পরামর্শ দেখতে নিচের বাটনে ক্লিক করুন।</p>
+                            <button
+                                onClick={handleSubmit}
                                 disabled={isSubmitting}
-                                className="bg-brand hover:bg-brand-dark text-white px-10 py-4 rounded-xl font-black text-lg transition shadow-lg w-full md:w-auto disabled:opacity-50"
+                                className="bg-brand hover:bg-brand-dark text-white px-8 py-3.5 rounded-xl font-black text-base transition shadow-lg w-full sm:w-auto disabled:opacity-50"
                             >
-                                {isSubmitting ? 'Submitting...' : 'Submit Final Test'}
+                                {isSubmitting ? 'যাচাই হচ্ছে...' : 'ফলাফল দেখুন (Submit Test)'}
                             </button>
                         </div>
                     </div>
                 )}
 
-                {/* Navigation Buttons */}
                 {!submitted && step < 6 && (
-                    <div className="flex items-center justify-between mt-12 pt-8 border-t border-slate-100">
-                        <button 
-                            onClick={handlePrev} 
+                    <div className="flex items-center justify-between mt-8 pt-6 border-t border-slate-100">
+                        <button
+                            onClick={handlePrev}
                             disabled={step === 0}
-                            className="px-6 py-3 rounded-xl font-bold text-slate-600 hover:bg-slate-100 transition disabled:opacity-30"
+                            className="px-5 py-2.5 rounded-xl font-bold text-sm text-slate-600 hover:bg-slate-100 transition disabled:opacity-30"
                         >
-                            Back
+                            ← পেছনে
                         </button>
-                        <button 
-                            onClick={handleNext} 
-                            className="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded-xl font-bold transition shadow-lg shadow-indigo-200"
+                        <button
+                            onClick={handleNext}
+                            className="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2.5 rounded-xl text-sm font-black transition shadow-md"
                         >
-                            Continue to {['Grammar', 'Phonics', 'Reading', 'Listening', 'Translation', 'Submission'][step]}
+                            পরবর্তী: {['Grammar', 'Phonics', 'Reading', 'Listening', 'Translation', 'Submission'][step]} →
                         </button>
                     </div>
                 )}

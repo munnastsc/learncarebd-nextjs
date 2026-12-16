@@ -3,11 +3,18 @@ import Link from 'next/link';
 import { ArrowLeft, Calendar, Clock } from 'lucide-react';
 import { notFound } from 'next/navigation';
 
+export const dynamic = 'force-dynamic';
+
 export default async function BlogPostPage({ params }: { params: Promise<{ id: string }> }) {
     const { id } = await params;
-    const post = await prisma.customPost.findUnique({
-        where: { id: id }
-    });
+    let post = null;
+    try {
+        post = await prisma.customPost.findUnique({
+            where: { id: id }
+        });
+    } catch {
+        post = null;
+    }
 
     if (!post) {
         notFound();

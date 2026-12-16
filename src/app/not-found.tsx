@@ -25,7 +25,7 @@ export default function NotFound() {
                         <Home size={15} /> হোম পেজে ফিরুন
                     </Link>
                     <Link
-                        href="/#courses"
+                        href="/courses"
                         className="inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-white font-bold px-6 py-3.5 rounded-2xl text-xs transition border border-slate-700"
                     >
                         <BookOpen size={15} /> সকল কোর্স

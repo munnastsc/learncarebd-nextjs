@@ -2,24 +2,37 @@ import { prisma } from '../../lib/prisma';
 import Link from 'next/link';
 import { Users, ShoppingBag, BookOpen, FileText, ArrowRight } from 'lucide-react';
 
+export const dynamic = 'force-dynamic';
+
 export default async function AdminDashboard() {
-    const [userCount, orderCount, bookCount, postCount] = await Promise.all([
-        prisma.user.count(),
-        prisma.bookOrder.count(),
-        prisma.book.count(),
-        prisma.customPost.count()
-    ]);
+    let userCount = 0;
+    let orderCount = 0;
+    let bookCount = 0;
+    let postCount = 0;
+    let recentOrders: any[] = [];
+    let recentUsers: any[] = [];
 
-    const recentOrders = await prisma.bookOrder.findMany({
-        orderBy: { createdAt: 'desc' },
-        take: 5,
-        include: { book: true }
-    });
+    try {
+        [userCount, orderCount, bookCount, postCount] = await Promise.all([
+            prisma.user.count(),
+            prisma.bookOrder.count(),
+            prisma.book.count(),
+            prisma.customPost.count()
+        ]);
 
-    const recentUsers = await prisma.user.findMany({
-        orderBy: { createdAt: 'desc' },
-        take: 5
-    });
+        recentOrders = await prisma.bookOrder.findMany({
+            orderBy: { createdAt: 'desc' },
+            take: 5,
+            include: { book: true }
+        });
+
+        recentUsers = await prisma.user.findMany({
+            orderBy: { createdAt: 'desc' },
+            take: 5
+        });
+    } catch {
+        // Fallback when DB is offline
+    }
 
     return (
         <div className="p-6 md:p-8 space-y-8 max-w-7xl mx-auto">

@@ -1,0 +1,12 @@
+The bundled recordings are unchanged.
+
+letter-a.ogg: Muke Tever, En-us-A.ogg, dedicated to the public domain.
+https://commons.wikimedia.org/wiki/File:En-us-A.ogg
+
+phoneme-ou.ogg: Rockrunnerthecard, En-uk-oh.ogg, CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:En-uk-oh.ogg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+phoneme-schwa.ogg: Denelson83, Mid-central vowel.ogg, with leading silence added upstream by Trlkly, CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Mid-central_vowel.ogg
+https://creativecommons.org/licenses/by-sa/3.0/

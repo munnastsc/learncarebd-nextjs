@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 import Papa from 'papaparse';
+import Navbar from '../../components/Navbar';
 
 const LCBD_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzHMI1Ix_DpDj90ZxnTXlsYlzTq7H2-b9CX4a6fDa1s7ZxAjiG_pVvHcDIjvmaCd_qr/exec';
 const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSV6cs8uPi3qHVNcOVWMK8VtFB6DkWMD8vduvrXzv9MndBTw60ekitqFn_yvBE9VRnnWyLihUWOKxG9/pub?output=csv';
@@ -332,7 +333,9 @@ export default function ThreeThousandWordsApp() {
     };
 
     return (
-        <div className="min-h-screen bg-slate-50 py-10">
+        <div className="min-h-screen bg-slate-50">
+            <Navbar />
+            <div className="py-10 px-4">
             <style dangerouslySetInnerHTML={{__html: `
                 .lcbd-wrap * { box-sizing: border-box; margin: 0; padding: 0; }
                 .lcbd-header { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); padding: 30px 20px 24px; text-align: center; border-radius: 16px 16px 0 0; position: relative; overflow: hidden; }
@@ -546,6 +549,7 @@ export default function ThreeThousandWordsApp() {
                     </div>
                 </div>
             )}
+            </div>
         </div>
     );
 }

@@ -1,14 +1,25 @@
 import { prisma } from '../../lib/prisma';
 import Link from 'next/link';
 import { ArrowRight, BookOpen, PlayCircle } from 'lucide-react';
+import Navbar from '../../components/Navbar';
+import Footer from '../../components/Footer';
+
+export const dynamic = 'force-dynamic';
 
 export default async function BooksGallery() {
-    const books = await prisma.book.findMany({
-        orderBy: { createdAt: 'desc' }
-    });
+    let books: Awaited<ReturnType<typeof prisma.book.findMany>> = [];
+    try {
+        books = await prisma.book.findMany({
+            orderBy: { createdAt: 'desc' }
+        });
+    } catch {
+        books = [];
+    }
 
     return (
-        <div className="min-h-screen bg-slate-50 pt-24 pb-20">
+        <div className="min-h-screen flex flex-col bg-slate-50">
+            <Navbar />
+            <main className="flex-1 pt-12 pb-20">
             <div className="max-w-7xl mx-auto px-6">
                 <div className="text-center mb-16">
                     <h1 className="text-4xl md:text-5xl font-black text-slate-900 mb-6">Our <span className="text-brand">Books</span></h1>
@@ -67,6 +78,8 @@ export default async function BooksGallery() {
                     ))}
                 </div>
             </div>
+            </main>
+            <Footer />
         </div>
     );
 }
