@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parsePosTags, getVerbForms, getVerbImportanceRank } from './oxford3000Helpers.ts';
+import { parsePosTags, getVerbForms, getVerbImportanceRank, classifyWordTopics } from './oxford3000Helpers.ts';
 
 test('parsePosTags parses single and multi-POS CSV strings cleanly', () => {
     assert.deepEqual(parsePosTags('(n)'), { posList: ['noun'], primaryPos: 'noun' });
@@ -38,4 +38,11 @@ test('getVerbImportanceRank ranks core verbs ahead of secondary n/v forms', () =
     const coreRank = getVerbImportanceRank('Achieve', 'verb', ['verb']);
     const secondaryRank = getVerbImportanceRank('Zip', 'noun', ['noun', 'verb']);
     assert.ok(coreRank < secondaryRank);
+});
+
+test('classifyWordTopics classifies words into accurate topic keys', () => {
+    const topics1 = classifyWordTopics('Doctor', 'ডাক্তার', 'She works at a city hospital.');
+    assert.ok(topics1.includes('health_body'));
+    const topics2 = classifyWordTopics('Breakfast', 'সকালের নাশতা', 'I cook healthy food every morning.');
+    assert.ok(topics2.includes('food_dining'));
 });

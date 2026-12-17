@@ -9,6 +9,76 @@ export type PosCategory =
     | 'pronoun'
     | 'other';
 
+export type TopicKey =
+    | 'home_daily'
+    | 'food_dining'
+    | 'education_study'
+    | 'work_business'
+    | 'health_body'
+    | 'travel_transport'
+    | 'tech_media'
+    | 'nature_weather'
+    | 'emotion_character'
+    | 'society_law'
+    | 'shopping_clothing'
+    | 'sports_leisure'
+    | 'time_numbers'
+    | 'communication_action';
+
+export const TOPIC_LIST: Array<{
+    id: TopicKey;
+    icon: string;
+    labelBn: string;
+    labelEn: string;
+    badgeBg: string;
+}> = [
+    { id: 'home_daily', icon: '🏠', labelBn: 'দৈনন্দিন ও পরিবার', labelEn: 'Home & Daily Life', badgeBg: 'bg-emerald-50 text-emerald-800 border-emerald-200' },
+    { id: 'education_study', icon: '🎓', labelBn: 'শিক্ষা ও পড়াশোনা', labelEn: 'Education & Study', badgeBg: 'bg-indigo-50 text-indigo-800 border-indigo-200' },
+    { id: 'work_business', icon: '💼', labelBn: 'কর্মক্ষেত্র ও ব্যবসা', labelEn: 'Work & Business', badgeBg: 'bg-sky-50 text-sky-800 border-sky-200' },
+    { id: 'food_dining', icon: '🍽️', labelBn: 'খাবার ও রান্না', labelEn: 'Food & Dining', badgeBg: 'bg-amber-50 text-amber-800 border-amber-200' },
+    { id: 'health_body', icon: '🏥', labelBn: 'স্বাস্থ্য ও শরীর', labelEn: 'Health & Body', badgeBg: 'bg-rose-50 text-rose-800 border-rose-200' },
+    { id: 'travel_transport', icon: '✈️', labelBn: 'ভ্রমণ ও যাতায়াত', labelEn: 'Travel & Transport', badgeBg: 'bg-cyan-50 text-cyan-800 border-cyan-200' },
+    { id: 'communication_action', icon: '💬', labelBn: 'কথাবার্তা ও কাজ', labelEn: 'Communication & Action', badgeBg: 'bg-violet-50 text-violet-800 border-violet-200' },
+    { id: 'emotion_character', icon: '💡', labelBn: 'অনুভূতি ও ব্যক্তিত্ব', labelEn: 'Emotions & Character', badgeBg: 'bg-pink-50 text-pink-800 border-pink-200' },
+    { id: 'nature_weather', icon: '🌿', labelBn: 'প্রকৃতি ও আবহাওয়া', labelEn: 'Nature & Weather', badgeBg: 'bg-lime-50 text-lime-800 border-lime-200' },
+    { id: 'tech_media', icon: '💻', labelBn: 'প্রযুক্তি ও মিডিয়া', labelEn: 'Tech & Media', badgeBg: 'bg-blue-50 text-blue-800 border-blue-200' },
+    { id: 'society_law', icon: '⚖️', labelBn: 'সমাজ, আইন ও রাষ্ট্র', labelEn: 'Society & Law', badgeBg: 'bg-slate-100 text-slate-800 border-slate-300' },
+    { id: 'shopping_clothing', icon: '🛍️', labelBn: 'কেনাকাটা ও পোশাক', labelEn: 'Shopping & Clothing', badgeBg: 'bg-orange-50 text-orange-800 border-orange-200' },
+    { id: 'sports_leisure', icon: '⚽', labelBn: 'খেলাধুলা ও বিনোদন', labelEn: 'Sports & Leisure', badgeBg: 'bg-teal-50 text-teal-800 border-teal-200' },
+    { id: 'time_numbers', icon: '⏱️', labelBn: 'সময় ও সংখ্যা', labelEn: 'Time & Numbers', badgeBg: 'bg-purple-50 text-purple-800 border-purple-200' },
+];
+
+const TOPIC_PATTERNS: Record<TopicKey, RegExp> = {
+    home_daily: /\b(home|house|room|bed|sleep|wake|kitchen|door|window|chair|table|floor|wall|roof|clean|wash|family|mother|father|parent|child|baby|brother|sister|morning|evening|night|daily|garden|bath|key|cup|glass|lamp)\b|ঘর|বাড়ি|পরিবার|মা|বাবা|ঘুম|দরজা|জানালা|পরিষ্কার/,
+    food_dining: /\b(food|eat|drink|cook|meal|breakfast|lunch|dinner|fruit|apple|meat|fish|rice|bread|cake|milk|tea|coffee|water|sugar|salt|taste|sweet|hungry|thirsty|restaurant|dish|plate|spoon|cup|bake|boil|fry)\b|খাবার|খাওয়া|রান্না|পান|চা|দুধ|মাছ|মাংস|ভাত|রুটি|ফল|মিষ্টি|ক্ষুধা/,
+    education_study: /\b(school|college|university|student|teacher|study|learn|teach|book|read|write|exam|test|class|lesson|subject|degree|education|library|pen|paper|page|homework|science|history|math|language|word|dictionary|knowledge)\b|স্কুল|কলেজ|বিশ্ববিদ্যালয়|শিক্ষা|ছাত্র|শিক্ষক|পড়া|বই|পরীক্ষা|জ্ঞান|ভাষা/,
+    work_business: /\b(work|job|office|company|business|money|bank|pay|salary|income|profit|loss|manager|boss|staff|worker|career|profession|meeting|project|contract|market|trade|industry|economy|tax|budget|finance|account)\b|কাজ|চাকরি|অফিস|ব্যবসা|টাকা|ব্যাংক|বেতন|আয়|লাভ|বাজার|অর্থনীতি/,
+    health_body: /\b(health|healthy|sick|ill|disease|pain|doctor|hospital|medicine|nurse|cure|treat|injury|blood|heart|brain|head|hand|foot|leg|arm|eye|ear|mouth|tooth|body|skin|breathe|fever|cough|diet|fit|exercise)\b|স্বাস্থ্য|অসুস্থ|রোগ|ডাক্তার|হাসপাতাল|ওষুধ|ব্যথা|হৃদয়|মাথা|হাত|পা|চোখ|শরীর/,
+    travel_transport: /\b(travel|trip|journey|tour|visit|road|street|highway|bridge|car|bus|train|plane|flight|airport|station|ticket|hotel|luggage|map|drive|ride|fly|ship|boat|traffic|passenger|border|foreign|arrive|depart)\b|ভ্রমণ|রাস্তা|গাড়ি|বাস|ট্রেন|বিমান|টিকিট|হোটেল|মানচিত্র|যাত্রা|যানবাহন/,
+    tech_media: /\b(computer|laptop|phone|mobile|internet|online|website|email|data|software|program|app|digital|screen|camera|photo|video|television|tv|radio|news|newspaper|magazine|media|network|message|signal|machine|engine|technology|device|electric)\b|কম্পিউটার|ফোন|ইন্টারনেট|তথ্য|খবর|ভিডিও|ছবি|যন্ত্র|প্রযুক্তি|বিদ্যুৎ/,
+    nature_weather: /\b(nature|environment|earth|world|land|forest|tree|plant|flower|grass|leaf|river|sea|ocean|lake|mountain|hill|island|weather|climate|rain|snow|wind|storm|sun|moon|star|sky|cloud|air|fire|animal|bird|fish|dog|cat)\b|প্রকৃতি|পরিবেশ|গাছ|ফুল|নদী|সাগর|পাহাড়|আবহাওয়া|বৃষ্টি|বাতাস|সূর্য|আকাশ|প্রাণী|পাখি/,
+    emotion_character: /\b(happy|sad|angry|fear|afraid|scared|love|hate|like|hope|proud|ashamed|brave|kind|honest|polite|rude|patient|calm|nervous|worried|excited|bored|smile|laugh|cry|feel|emotion|mood|character|personality|attitude|respect|trust)\b|সুখী|দুঃখ|রাগ|ভয়|ভালোবাসা|আশা|সাহসী|দয়ালু|সৎ|ভদ্র|হাসি|কান্না|অনুভূতি/,
+    society_law: /\b(law|legal|court|judge|crime|police|prison|government|president|minister|politics|election|vote|citizen|society|community|public|culture|tradition|religion|war|peace|army|freedom|right|justice|rule|tax|nation|country|state)\b|আইন|আদালত|পুলিশ|সরকার|রাজনীতি|সমাজ|সংস্কৃতি|যুদ্ধ|শান্তি|স্বাধীনতা|অধিকার|দেশ/,
+    shopping_clothing: /\b(shop|store|buy|sell|purchase|price|cost|cheap|expensive|discount|bill|cash|card|customer|order|deliver|clothes|shirt|dress|coat|jacket|hat|shoe|sock|bag|wear|fashion|cotton|silk|size|fit)\b|দোকান|কেনা|বেচা|দাম|সস্তা|দামি|বিল|কাপড়|পোশাক|জুতা|ব্যাগ/,
+    sports_leisure: /\b(sport|game|play|match|team|player|win|lose|score|goal|race|swim|run|jump|ball|football|tennis|music|song|sing|dance|film|movie|art|paint|draw|holiday|vacation|party|hobby|fun|enjoy|relax)\b|খেলা|দল|জয়|সাঁতার|গান|নাচ|ছবি|শিল্প|ছুটি|উৎসব|আনন্দ|বিনোদন/,
+    time_numbers: /\b(time|hour|minute|second|day|week|month|year|decade|century|today|tomorrow|yesterday|now|soon|early|late|always|never|often|sometimes|first|second|third|hundred|thousand|million|number|count|half|quarter|many|much|few|several|age)\b|সময়|ঘণ্টা|মিনিট|দিন|সপ্তাহ|মাস|বছর|আজ|কাল|সংখ্যা|প্রথম|সর্বদা/,
+    communication_action: /\b(say|tell|speak|talk|ask|answer|reply|explain|describe|call|invite|agree|promise|suggest|advise|warn|inform|discuss|chat|debate|listen|hear|help|start|finish|stop|try|decide|choose|remember|forget|understand|know|think)\b|বলা|জিজ্ঞাসা|উত্তর|ব্যাখ্যা|আলোচনা|পরামর্শ|শোনা|সাহায্য|শুরু|শেষ|সিদ্ধান্ত/,
+};
+
+/**
+ * Classifies a word entry into 1+ thematic topics based on its word, Bengali meaning, and English example sentence.
+ */
+export function classifyWordTopics(word: string, mean: string, exen: string): TopicKey[] {
+    const blob = `${word} ${mean} ${exen}`.toLowerCase();
+    const matched: TopicKey[] = [];
+    for (const item of TOPIC_LIST) {
+        if (TOPIC_PATTERNS[item.id].test(blob)) {
+            matched.push(item.id);
+        }
+    }
+    return matched;
+}
+
 export interface VerbForms {
     v1: string;
     v2: string;

@@ -5,8 +5,11 @@ import Papa from 'papaparse';
 import Navbar from '../../components/Navbar';
 import {
     POS_META,
+    TOPIC_LIST,
     type PosCategory,
+    type TopicKey,
     parsePosTags,
+    classifyWordTopics,
     getVerbImportanceRank,
     getVerbForms,
 } from '../../lib/oxford3000Helpers';
@@ -17,17 +20,8 @@ const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSV6cs8uPi3qHVN
 const GITHUB_OXFORD_AUDIO_BASE = 'https://cdn.jsdelivr.net/gh/munnastsc/oxford-3000-dictionary@main/audio/';
 const GITHUB_PAGES_OXFORD_BASE = 'https://munnastsc.github.io/oxford-3000-dictionary/audio/';
 
-type ActiveFilterTab =
-    | 'all'
-    | 'top500_verbs'
-    | 'noun'
-    | 'adjective'
-    | 'verb'
-    | 'adverb'
-    | 'phrasal_verb'
-    | 'other_pos'
-    | 'saved';
-
+type ActiveFilterTab = 'all' | 'top500_verbs' | 'topics' | 'pos' | 'saved';
+type PosFilterSub = 'noun' | 'adjective' | 'verb' | 'adverb' | 'phrasal_verb' | 'other_pos';
 type StudyMode = 'list' | 'flashcard' | 'quiz';
 
 interface WordData {
@@ -43,6 +37,7 @@ interface WordData {
     audio: string;
     posList: PosCategory[];
     primaryPos: PosCategory;
+    topics: TopicKey[];
     verbRank: number;
 }
 
@@ -58,6 +53,8 @@ export default function ThreeThousandWordsApp() {
     const [words, setWords] = useState<WordData[]>([]);
     const [loading, setLoading] = useState(true);
     const [activeTab, setActiveTab] = useState<ActiveFilterTab>('all');
+    const [selectedTopic, setSelectedTopic] = useState<TopicKey>('home_daily');
+    const [selectedPos, setSelectedPos] = useState<PosFilterSub>('noun');
     const [studyMode, setStudyMode] = useState<StudyMode>('list');
     const [activeLetter, setActiveLetter] = useState('A');
     const [searchQuery, setSearchQuery] = useState('');
@@ -226,6 +223,9 @@ export default function ThreeThousandWordsApp() {
                         ? `${GITHUB_OXFORD_AUDIO_BASE}${encodeURIComponent(audioFile)}`
                         : '';
                     const { posList, primaryPos } = parsePosTags(extra);
+                    const mean = (v[4] || '').toString();
+                    const exen = (v[5] || '').toString();
+                    const topics = classifyWordTopics(word, mean, exen);
                     const verbRank = getVerbImportanceRank(word, primaryPos, posList);
                     return {
                         sno: (v[0] || '').toString().trim(),
@@ -233,13 +233,14 @@ export default function ThreeThousandWordsApp() {
                         extra,
                         ipa: v[2] || '',
                         pron: v[3] || '',
-                        mean: v[4] || '',
-                        exen: v[5] || '',
+                        mean,
+                        exen,
                         exbn: v[6] || '',
                         audioFile,
                         audio: resolvedAudio,
                         posList,
                         primaryPos,
+                        topics,
                         verbRank,
                     };
                 }).filter(w => Boolean(w.word));
@@ -268,37 +269,30 @@ export default function ThreeThousandWordsApp() {
         return unique500;
     }, [words]);
 
-    const tabPool = useMemo(() => {
-        switch (activeTab) {
-            case 'top500_verbs':
-                return top500Verbs;
-            case 'noun':
-                return words.filter(w => w.posList.includes('noun'));
-            case 'adjective':
-                return words.filter(w => w.posList.includes('adjective'));
-            case 'verb':
-                return words.filter(w => w.posList.includes('verb'));
-            case 'adverb':
-                return words.filter(w => w.posList.includes('adverb'));
-            case 'phrasal_verb':
-                return words.filter(w => w.posList.includes('phrasal_verb'));
-            case 'other_pos':
-                return words.filter(w =>
-                    w.posList.includes('preposition') ||
-                    w.posList.includes('conjunction') ||
-                    w.posList.includes('pronoun')
-                );
-            case 'saved':
-                return words.filter(w => savedSnos.includes(w.sno));
-            case 'all':
-            default:
-                return words;
+    const topicCounts = useMemo(() => {
+        const map: Record<TopicKey, number> = {
+            home_daily: 0,
+            education_study: 0,
+            work_business: 0,
+            food_dining: 0,
+            health_body: 0,
+            travel_transport: 0,
+            communication_action: 0,
+            emotion_character: 0,
+            nature_weather: 0,
+            tech_media: 0,
+            society_law: 0,
+            shopping_clothing: 0,
+            sports_leisure: 0,
+            time_numbers: 0,
+        };
+        for (const w of words) {
+            for (const t of w.topics) map[t]++;
         }
-    }, [words, top500Verbs, activeTab, savedSnos]);
+        return map;
+    }, [words]);
 
-    const tabCounts = useMemo(() => ({
-        all: words.length,
-        top500_verbs: top500Verbs.length,
+    const posCounts = useMemo(() => ({
         noun: words.filter(w => w.posList.includes('noun')).length,
         adjective: words.filter(w => w.posList.includes('adjective')).length,
         verb: words.filter(w => w.posList.includes('verb')).length,
@@ -309,8 +303,38 @@ export default function ThreeThousandWordsApp() {
             w.posList.includes('conjunction') ||
             w.posList.includes('pronoun')
         ).length,
+    }), [words]);
+
+    const tabPool = useMemo(() => {
+        switch (activeTab) {
+            case 'top500_verbs':
+                return top500Verbs;
+            case 'topics':
+                return words.filter(w => w.topics.includes(selectedTopic));
+            case 'pos':
+                if (selectedPos === 'other_pos') {
+                    return words.filter(w =>
+                        w.posList.includes('preposition') ||
+                        w.posList.includes('conjunction') ||
+                        w.posList.includes('pronoun')
+                    );
+                }
+                return words.filter(w => w.posList.includes(selectedPos));
+            case 'saved':
+                return words.filter(w => savedSnos.includes(w.sno));
+            case 'all':
+            default:
+                return words;
+        }
+    }, [words, top500Verbs, activeTab, selectedTopic, selectedPos, savedSnos]);
+
+    const tabCounts = useMemo(() => ({
+        all: words.length,
+        top500_verbs: top500Verbs.length,
+        topics: TOPIC_LIST.length,
+        pos: posCounts.noun + posCounts.adjective + posCounts.verb,
         saved: savedSnos.length,
-    }), [words, top500Verbs, savedSnos]);
+    }), [words.length, top500Verbs.length, posCounts, savedSnos.length]);
 
     const filteredWords = useMemo(() => {
         const q = searchQuery.toLowerCase().trim();
@@ -633,69 +657,67 @@ export default function ThreeThousandWordsApp() {
             <div className="py-5 sm:py-10 px-3 sm:px-4">
             <style dangerouslySetInnerHTML={{__html: `
                 .lcbd-wrap * { box-sizing: border-box; }
-                .lcbd-header { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); padding: 28px 18px 22px; text-align: center; border-radius: 16px 16px 0 0; position: relative; overflow: hidden; }
-                .lcbd-header::before { content: ''; position: absolute; top: -40px; right: -40px; width: 160px; height: 160px; background: rgba(255,255,255,0.06); border-radius: 50%; }
-                .lcbd-header::after { content: ''; position: absolute; bottom: -30px; left: -20px; width: 120px; height: 120px; background: rgba(255,255,255,0.04); border-radius: 50%; }
-                .lcbd-header h2 { color: white; font-size: 22px; font-weight: 800; font-family: 'Hind Siliguri', sans-serif; letter-spacing: -0.3px; position: relative; margin: 0; }
-                .lcbd-header p { color: rgba(255,255,255,0.78); font-size: 12px; margin-top: 6px; font-family: 'Hind Siliguri', sans-serif; position: relative; }
-                .lcbd-wrap { font-family: 'Inter', sans-serif; max-width: 880px; margin: 0 auto; }
-                .lcbd-body { padding: 16px 12px 40px; background: #f1f5f9; border-radius: 0 0 16px 16px; min-height: 500px; }
-                .lcbd-sw { position: relative; margin-bottom: 14px; }
-                .lcbd-sw-icon { position: absolute; left: 15px; top: 50%; transform: translateY(-50%); font-size: 15px; pointer-events: none; z-index: 1; line-height: 1; }
-                .lcbd-search { width: 100%; padding: 13px 16px 13px 44px; border: 2px solid #e2e8f0; border-radius: 12px; font-size: 14px; font-family: 'Inter', sans-serif; outline: none; background: white; box-shadow: 0 1px 6px rgba(0,0,0,0.06); transition: border-color 0.2s, box-shadow 0.2s; color: #1e293b; }
-                .lcbd-search:focus { border-color: #4f46e5; box-shadow: 0 0 0 3px rgba(79,70,229,0.12); }
-                .lcbd-alpha { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; margin-bottom: 16px; background: white; padding: 12px; border-radius: 12px; border: 1px solid #e8ecf0; box-shadow: 0 1px 4px rgba(0,0,0,0.05); }
-                .lcbd-lbtn { padding: 5px 9px; border: 1.5px solid #e2e8f0; background: #f8fafc; color: #64748b; cursor: pointer; border-radius: 7px; font-weight: 700; font-size: 12px; transition: all 0.15s; font-family: 'Inter', sans-serif; line-height: 1; }
+                .lcbd-header { background: #ffffff; border: 1px solid #e2e8f0; padding: 24px 20px; border-radius: 22px; box-shadow: 0 4px 20px rgba(15,23,42,0.04); margin-bottom: 14px; }
+                .lcbd-header h2 { color: #0f172a; font-size: 24px; font-weight: 800; font-family: 'Hind Siliguri', sans-serif; letter-spacing: -0.3px; margin: 0; }
+                .lcbd-header p { color: #475569; font-size: 13px; margin-top: 6px; font-family: 'Hind Siliguri', sans-serif; }
+                .lcbd-wrap { font-family: 'Inter', sans-serif; max-width: 920px; margin: 0 auto; }
+                .lcbd-body { padding: 4px 0 40px; background: transparent; min-height: 500px; }
+                .lcbd-sw { position: relative; margin-bottom: 12px; }
+                .lcbd-sw-icon { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); font-size: 15px; pointer-events: none; z-index: 1; line-height: 1; }
+                .lcbd-search { width: 100%; padding: 13px 16px 13px 44px; border: 1.5px solid #e2e8f0; border-radius: 14px; font-size: 14px; font-family: 'Inter', sans-serif; outline: none; background: white; box-shadow: 0 2px 8px rgba(15,23,42,0.03); transition: border-color 0.2s, box-shadow 0.2s; color: #0f172a; }
+                .lcbd-search:focus { border-color: #4f46e5; box-shadow: 0 0 0 3px rgba(79,70,229,0.1); }
+                .lcbd-alpha { display: flex; flex-wrap: wrap; gap: 5px; justify-content: center; margin-bottom: 14px; background: white; padding: 10px 12px; border-radius: 16px; border: 1px solid #e2e8f0; box-shadow: 0 2px 8px rgba(15,23,42,0.03); }
+                .lcbd-lbtn { padding: 6px 10px; border: 1px solid #e2e8f0; background: #faf9f6; color: #475569; cursor: pointer; border-radius: 8px; font-weight: 700; font-size: 12px; transition: all 0.15s; font-family: 'Inter', sans-serif; line-height: 1; }
                 .lcbd-lbtn:hover { border-color: #4f46e5; color: #4f46e5; background: #eef2ff; }
-                .lcbd-lbtn.active { background: linear-gradient(135deg, #4f46e5, #7c3aed); color: white; border-color: transparent; box-shadow: 0 2px 8px rgba(79,70,229,0.35); }
-                .lcbd-item { background: white; border: 1px solid #e8ecf4; margin-bottom: 8px; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 6px rgba(0,0,0,0.05); transition: box-shadow 0.2s, transform 0.15s; }
-                .lcbd-item:hover { box-shadow: 0 4px 16px rgba(79,70,229,0.12); transform: translateY(-1px); }
-                .lcbd-head { padding: 12px 14px; display: flex; align-items: center; cursor: pointer; gap: 0; border-left: 3px solid #4f46e5; transition: background 0.15s; }
-                .lcbd-head:hover { background: #fafbff; }
-                .lcbd-sno { font-size: 10px; color: #94a3b8; font-weight: 700; min-width: 28px; width: 28px; font-family: 'Inter', sans-serif; flex-shrink: 0; line-height: 1; }
-                .lcbd-wstack { flex: 1; min-width: 0; padding-right: 10px; }
-                .lcbd-wrow { display: flex; align-items: baseline; gap: 5px; flex-wrap: wrap; }
-                .lcbd-wmain { font-weight: 700; color: #0f172a; font-size: 19px; line-height: 1.2; word-break: break-word; }
-                .lcbd-wextra { font-size: 11px; color: #94a3b8; font-style: italic; flex-shrink: 0; }
-                .lcbd-ipa { display: block; color: #6d28d9; font-style: italic; font-size: 12.5px; margin-top: 3px; opacity: 0.9; word-break: break-all; line-height: 1.3; }
-                .lcbd-btns { display: flex; gap: 7px; flex-shrink: 0; }
-                .lcbd-sbtn { font-size: 15px; color: white; background: linear-gradient(135deg, #4f46e5, #7c3aed); border: none; border-radius: 50%; width: 36px; height: 36px; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(79,70,229,0.3); transition: transform 0.15s, box-shadow 0.15s; flex-shrink: 0; }
-                .lcbd-sbtn:hover { transform: scale(1.1); box-shadow: 0 4px 12px rgba(79,70,229,0.45); }
-                .lcbd-mbtn { font-size: 15px; color: white; background: linear-gradient(135deg, #059669, #047857); border: none; border-radius: 50%; width: 36px; height: 36px; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(5,150,105,0.3); transition: transform 0.15s, box-shadow 0.15s; flex-shrink: 0; }
-                .lcbd-mbtn:hover { transform: scale(1.1); box-shadow: 0 4px 12px rgba(5,150,105,0.45); }
+                .lcbd-lbtn.active { background: #0f172a; color: white; border-color: #0f172a; box-shadow: 0 2px 6px rgba(15,23,42,0.2); }
+                .lcbd-item { background: white; border: 1px solid #e2e8f0; margin-bottom: 10px; border-radius: 16px; overflow: hidden; box-shadow: 0 2px 8px rgba(15,23,42,0.03); transition: box-shadow 0.2s, border-color 0.15s; }
+                .lcbd-item:hover { border-color: #c7d2fe; box-shadow: 0 6px 18px rgba(79,70,229,0.08); }
+                .lcbd-head { padding: 13px 14px; display: flex; align-items: center; cursor: pointer; gap: 8px; border-left: 4px solid #4f46e5; transition: background 0.15s; }
+                .lcbd-head:hover { background: #faf9f6; }
+                .lcbd-sno { font-size: 11px; color: #64748b; font-weight: 800; min-width: 30px; font-family: 'Inter', sans-serif; flex-shrink: 0; line-height: 1; text-align: center; background: #faf9f6; border: 1px solid #e2e8f0; border-radius: 8px; padding: 5px 4px; }
+                .lcbd-wstack { flex: 1; min-width: 0; padding-right: 6px; }
+                .lcbd-wrow { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+                .lcbd-wmain { font-weight: 800; color: #0f172a; font-size: 18px; line-height: 1.25; word-break: break-word; }
+                .lcbd-wextra { font-size: 11px; color: #64748b; font-style: italic; flex-shrink: 0; }
+                .lcbd-ipa { display: block; color: #4338ca; font-style: italic; font-size: 12.5px; margin-top: 3px; word-break: break-word; line-height: 1.35; }
+                .lcbd-btns { display: flex; gap: 6px; flex-shrink: 0; }
+                .lcbd-sbtn { font-size: 14px; color: white; background: linear-gradient(135deg, #4f46e5, #6366f1); border: none; border-radius: 50%; width: 35px; height: 35px; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(79,70,229,0.25); transition: transform 0.15s; flex-shrink: 0; }
+                .lcbd-sbtn:hover { transform: scale(1.08); }
+                .lcbd-mbtn { font-size: 14px; color: white; background: linear-gradient(135deg, #059669, #10b981); border: none; border-radius: 50%; width: 35px; height: 35px; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(5,150,105,0.25); transition: transform 0.15s; flex-shrink: 0; }
+                .lcbd-mbtn:hover { transform: scale(1.08); }
                 .lcbd-mbtn.recording { background: linear-gradient(135deg, #ef4444, #dc2626); box-shadow: 0 2px 8px rgba(239,68,68,0.4); animation: lcbd-pulse 1s infinite; }
                 @keyframes lcbd-pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.15)} }
-                .lcbd-details { padding: 16px 16px 18px 42px; background: #fafbff; border-top: 1px solid #eef2f7; }
+                .lcbd-details { padding: 14px 16px 16px; background: #faf9f6; border-top: 1px solid #e2e8f0; }
                 .lcbd-dgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
-                @media(max-width:540px){ .lcbd-dgrid { grid-template-columns: 1fr; } .lcbd-details { padding: 14px; } .lcbd-wmain { font-size: 17px; } }
-                .lcbd-dcard { background: white; border: 1px solid #eef2f7; border-radius: 10px; padding: 11px 13px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); }
-                .lcbd-dlabel { font-size: 9px; color: #94a3b8; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 5px; }
-                .lcbd-pron { color: #dc2626; font-weight: 700; font-size: 19px; font-family: 'Hind Siliguri', sans-serif; }
-                .lcbd-mean { color: #0f172a; font-weight: 600; font-size: 18px; font-family: 'Hind Siliguri', sans-serif; }
-                .lcbd-exbox { background: linear-gradient(135deg, #eff6ff, #f5f3ff); padding: 13px 15px; border-radius: 10px; border-left: 3px solid #4f46e5; }
-                .lcbd-exlabel { font-size: 9px; color: #4f46e5; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 6px; }
-                .lcbd-exen { font-size: 16px; font-weight: 600; color: #0f172a; display: block; margin-bottom: 4px; line-height: 1.4; }
-                .lcbd-exbn { font-size: 14px; color: #4b5563; display: block; font-family: 'Hind Siliguri', sans-serif; line-height: 1.4; }
-                .lcbd-loading { text-align: center; padding: 50px 20px; color: #94a3b8; font-size: 15px; font-family: 'Hind Siliguri', sans-serif; }
+                @media(max-width:540px){ .lcbd-dgrid { grid-template-columns: 1fr; } .lcbd-details { padding: 12px; } .lcbd-wmain { font-size: 16.5px; } .lcbd-header { padding: 18px 14px; } }
+                .lcbd-dcard { background: white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 11px 13px; }
+                .lcbd-dlabel { font-size: 10px; color: #64748b; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; display: block; margin-bottom: 4px; }
+                .lcbd-pron { color: #b91c1c; font-weight: 700; font-size: 18px; font-family: 'Hind Siliguri', sans-serif; }
+                .lcbd-mean { color: #0f172a; font-weight: 700; font-size: 17px; font-family: 'Hind Siliguri', sans-serif; }
+                .lcbd-exbox { background: #ffffff; padding: 13px 15px; border-radius: 12px; border: 1px solid #e2e8f0; border-left: 4px solid #4f46e5; }
+                .lcbd-exlabel { font-size: 10px; color: #4338ca; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; display: block; margin-bottom: 6px; }
+                .lcbd-exen { font-size: 15px; font-weight: 600; color: #0f172a; display: block; margin-bottom: 4px; line-height: 1.45; }
+                .lcbd-exbn { font-size: 13.5px; color: #475569; display: block; font-family: 'Hind Siliguri', sans-serif; line-height: 1.45; }
+                .lcbd-loading { text-align: center; padding: 48px 20px; color: #64748b; font-size: 15px; font-family: 'Hind Siliguri', sans-serif; }
                 .lcbd-spinner { width: 36px; height: 36px; border: 3px solid #e2e8f0; border-top-color: #4f46e5; border-radius: 50%; animation: lcbd-spin 0.8s linear infinite; margin: 0 auto 14px; }
                 @keyframes lcbd-spin { to { transform: rotate(360deg); } }
-                .lcbd-gate { max-width: 420px; margin: 30px auto; background: white; border-radius: 20px; box-shadow: 0 8px 40px rgba(79,70,229,0.15); overflow: hidden; }
-                .lcbd-gate-top { background: linear-gradient(135deg, #4f46e5, #7c3aed); padding: 32px 24px 28px; text-align: center; }
-                .lcbd-gate-icon { font-size: 48px; margin-bottom: 10px; }
-                .lcbd-gate-top h3 { color: white; font-size: 20px; font-weight: 800; font-family: 'Hind Siliguri', sans-serif; }
-                .lcbd-gate-top p { color: rgba(255,255,255,0.75); font-size: 13px; margin-top: 5px; font-family: 'Hind Siliguri', sans-serif; }
-                .lcbd-gate-body { padding: 24px; }
+                .lcbd-gate { max-width: 430px; margin: 28px auto; background: white; border: 1px solid #e2e8f0; border-radius: 24px; box-shadow: 0 12px 36px rgba(15,23,42,0.08); overflow: hidden; }
+                .lcbd-gate-top { background: #faf9f6; border-bottom: 1px solid #e2e8f0; padding: 28px 24px 22px; text-align: center; }
+                .lcbd-gate-icon { font-size: 44px; margin-bottom: 8px; }
+                .lcbd-gate-top h3 { color: #0f172a; font-size: 20px; font-weight: 800; font-family: 'Hind Siliguri', sans-serif; margin: 0; }
+                .lcbd-gate-top p { color: #475569; font-size: 13px; margin-top: 6px; font-family: 'Hind Siliguri', sans-serif; }
+                .lcbd-gate-body { padding: 24px; background: #ffffff; }
                 .lcbd-gate-body label { display: block; font-size: 11px; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
-                .lcbd-code-input { width: 100%; padding: 14px 16px; border: 2px solid #e2e8f0; border-radius: 12px; font-size: 18px; font-weight: 700; font-family: 'Inter', sans-serif; text-align: center; letter-spacing: 3px; text-transform: uppercase; outline: none; color: #1e293b; transition: border-color 0.2s, box-shadow 0.2s; }
-                .lcbd-code-input:focus { border-color: #4f46e5; box-shadow: 0 0 0 3px rgba(79,70,229,0.12); }
-                .lcbd-code-input::placeholder { letter-spacing: 1px; font-size: 14px; font-weight: 400; color: #cbd5e1; }
-                .lcbd-unlock-btn { width: 100%; margin-top: 14px; padding: 14px; background: linear-gradient(135deg, #4f46e5, #7c3aed); color: white; border: none; border-radius: 12px; font-size: 16px; font-weight: 700; cursor: pointer; font-family: 'Hind Siliguri', sans-serif; box-shadow: 0 4px 14px rgba(79,70,229,0.35); transition: transform 0.15s, box-shadow 0.15s; }
-                .lcbd-unlock-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(79,70,229,0.45); }
+                .lcbd-code-input { width: 100%; padding: 14px 16px; border: 2px solid #e2e8f0; border-radius: 12px; font-size: 18px; font-weight: 700; font-family: 'Inter', sans-serif; text-align: center; letter-spacing: 3px; text-transform: uppercase; outline: none; color: #0f172a; background: #faf9f6; transition: border-color 0.2s, box-shadow 0.2s; }
+                .lcbd-code-input:focus { border-color: #4f46e5; background: #ffffff; box-shadow: 0 0 0 3px rgba(79,70,229,0.12); }
+                .lcbd-code-input::placeholder { letter-spacing: 1px; font-size: 14px; font-weight: 400; color: #94a3b8; }
+                .lcbd-unlock-btn { width: 100%; margin-top: 14px; padding: 14px; background: linear-gradient(135deg, #4f46e5, #6366f1); color: white; border: none; border-radius: 12px; font-size: 16px; font-weight: 700; cursor: pointer; font-family: 'Hind Siliguri', sans-serif; box-shadow: 0 4px 14px rgba(79,70,229,0.28); transition: transform 0.15s, box-shadow 0.15s; }
+                .lcbd-unlock-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(79,70,229,0.38); }
                 .lcbd-unlock-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
                 .lcbd-gate-msg { margin-top: 12px; padding: 10px 14px; border-radius: 10px; font-size: 13px; text-align: center; font-family: 'Hind Siliguri', sans-serif; }
                 .lcbd-gate-msg.error { background: #fff1f1; color: #dc2626; border: 1px solid #fca5a5; }
                 .lcbd-gate-msg.loading { background: #eff6ff; color: #4f46e5; border: 1px solid #bfdbfe; }
-                .lcbd-gate-note { margin-top: 16px; font-size: 12px; color: #94a3b8; text-align: center; line-height: 1.6; font-family: 'Hind Siliguri', sans-serif; }
+                .lcbd-gate-note { margin-top: 16px; font-size: 12px; color: #64748b; text-align: center; line-height: 1.6; font-family: 'Hind Siliguri', sans-serif; }
             `}} />
 
             {/* Google Fonts used in the design */}
@@ -739,44 +761,51 @@ export default function ThreeThousandWordsApp() {
             ) : (
                 <div className="lcbd-wrap">
                     <div className="lcbd-header">
-                        <h2>📖 শিখতেই হবে ৩০০০ শব্দ</h2>
-                        <p>Oxford Dictionary — উচ্চারণ শুনুন ও নিজে পরীক্ষা করুন</p>
+                        <div className="flex flex-wrap items-start justify-between gap-3">
+                            <div>
+                                <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-50 border border-indigo-200 px-3 py-1 text-[11px] font-black text-indigo-700 mb-2">
+                                    📖 Oxford 3000™ Smart Vocabulary Studio
+                                </span>
+                                <h2>শিখতেই হবে ৩০০০+ শব্দ ও Top 500 Verbs</h2>
+                                <p>ব্রিটিশ উচ্চারণ (IPA), অডিও 🔊, বিষয়ভিত্তিক শব্দ, Parts of Speech ও মাইক্রোফোন স্পিচ প্র্যাকটিস</p>
+                            </div>
+                            <div className="bg-[#FAF9F6] border border-slate-200 rounded-2xl px-3.5 py-2.5 min-w-[170px]">
+                                <div className="flex items-center justify-between text-[11px] font-bold text-slate-600 mb-1">
+                                    <span>শেখা অগ্রগতি</span>
+                                    <span className="text-emerald-700 font-black">{poolMasteredCount} / {tabPool.length}</span>
+                                </div>
+                                <div className="w-full h-2 rounded-full bg-slate-200 overflow-hidden">
+                                    <div
+                                        className="h-full bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full transition-all duration-300"
+                                        style={{ width: `${tabPool.length > 0 ? Math.min(100, Math.round((poolMasteredCount / tabPool.length) * 100)) : 0}%` }}
+                                    />
+                                </div>
+                            </div>
+                        </div>
                     </div>
 
                     {!hasMicPerm && (
-                        <div style={{ background: 'linear-gradient(135deg,#fef3c7,#fde68a)', border: '1.5px solid #f59e0b', borderRadius: '14px', padding: '14px 16px', margin: '0 0 16px', display: 'flex', alignItems: 'center', gap: '12px' }}>
-                            <span style={{ fontSize: '26px' }}>🎤</span>
-                            <div style={{ flex: 1 }}>
-                                <div style={{ fontWeight: 700, color: '#92400e', fontSize: '14px', marginBottom: '2px' }}>Microphone চালু করুন</div>
-                                <div style={{ fontSize: '12px', color: '#78350f' }}>উচ্চারণ test করতে mic permission দিন</div>
+                        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-3.5 mb-3.5 flex items-center gap-3">
+                            <span className="text-2xl">🎤</span>
+                            <div className="flex-1 min-w-0">
+                                <div className="font-bold text-amber-900 text-sm">Microphone চালু করুন</div>
+                                <div className="text-xs text-amber-800">উচ্চারণ test করতে mic permission দিন</div>
                             </div>
-                            <button onClick={requestMic} style={{ background: '#f59e0b', color: 'white', border: 'none', borderRadius: '10px', padding: '10px 18px', fontSize: '13px', fontWeight: 700, cursor: 'pointer', whiteSpace: 'nowrap', fontFamily: 'inherit' }}>
+                            <button onClick={requestMic} className="bg-amber-500 hover:bg-amber-600 text-white rounded-xl px-4 py-2 text-xs font-bold whitespace-nowrap cursor-pointer">
                                 ✅ Allow করুন
                             </button>
                         </div>
                     )}
 
                     <div className="lcbd-body">
-                        {/* Top Category / POS Option Strip */}
-                        <div className="mb-3.5 rounded-2xl border border-slate-200 bg-white p-2.5 sm:p-3 shadow-2xs">
-                            <div className="flex flex-wrap items-center justify-between gap-2 mb-2 px-1">
-                                <span className="text-[11px] font-extrabold uppercase tracking-wide text-slate-500">
-                                    ক্যাটাগরি ও Parts of Speech ফিল্টার
-                                </span>
-                                <span className="text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
-                                    শেখা হয়েছে: {poolMasteredCount} / {tabPool.length}
-                                </span>
-                            </div>
+                        {/* Top Category / Workspace Tabs */}
+                        <div className="mb-3.5 rounded-2xl border border-slate-200 bg-white p-3 sm:p-4 shadow-2xs space-y-3">
                             <div className="flex flex-wrap gap-1.5">
                                 {([
                                     { id: 'all', label: '📚 সকল শব্দ', badge: tabCounts.all },
                                     { id: 'top500_verbs', label: '🔥 Top 500 Verbs', badge: tabCounts.top500_verbs },
-                                    { id: 'noun', label: '📦 Noun', badge: tabCounts.noun },
-                                    { id: 'adjective', label: '🎨 Adjective', badge: tabCounts.adjective },
-                                    { id: 'verb', label: '🏃 Verb', badge: tabCounts.verb },
-                                    { id: 'adverb', label: '⏱️ Adverb', badge: tabCounts.adverb },
-                                    { id: 'phrasal_verb', label: '⚡ Phrasal Verb', badge: tabCounts.phrasal_verb },
-                                    { id: 'other_pos', label: '🔗 Prep / Conj / Pron', badge: tabCounts.other_pos },
+                                    { id: 'topics', label: '🗂️ বিষয়ভিত্তিক শব্দ', badge: tabCounts.topics },
+                                    { id: 'pos', label: '🧩 Parts of Speech', badge: tabCounts.pos },
                                     { id: 'saved', label: '⭐ Saved', badge: tabCounts.saved },
                                 ] as const).map((tab) => {
                                     const active = activeTab === tab.id;
@@ -785,12 +814,14 @@ export default function ThreeThousandWordsApp() {
                                             key={tab.id}
                                             type="button"
                                             onClick={() => handleSelectTab(tab.id)}
-                                            className={`inline-flex items-center gap-1.5 rounded-xl px-2.5 sm:px-3 py-1.5 text-xs font-bold border transition cursor-pointer ${
+                                            className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs font-extrabold border transition cursor-pointer ${
                                                 active
                                                     ? tab.id === 'top500_verbs'
                                                         ? 'bg-gradient-to-r from-amber-500 to-rose-500 text-white border-transparent shadow-sm'
-                                                        : 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
-                                                    : 'bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-200'
+                                                        : tab.id === 'topics'
+                                                            ? 'bg-gradient-to-r from-teal-600 to-emerald-600 text-white border-transparent shadow-sm'
+                                                            : 'bg-slate-900 text-white border-slate-900 shadow-sm'
+                                                    : 'bg-[#FAF9F6] hover:bg-slate-100 text-slate-700 border-slate-200'
                                             }`}
                                         >
                                             <span>{tab.label}</span>
@@ -804,20 +835,104 @@ export default function ThreeThousandWordsApp() {
                                 })}
                             </div>
 
+                            {/* Sub-panel 1: Top 500 Verbs Tip */}
                             {activeTab === 'top500_verbs' && (
-                                <div className="mt-2.5 rounded-xl bg-amber-50 border border-amber-200 px-3 py-2 text-xs text-amber-900 font-semibold">
-                                    🔥 দৈনন্দিন স্পোকেন ও রাইটিংয়ের সবচেয়ে গুরুত্বপূর্ণ ৫০০টি Verb — প্রতিটি Verb-এর ভেতরে <b>V1 · V2 · V3 · V-ing · V-s/es</b> রূপ এবং অডিও পাবেন।
+                                <div className="rounded-xl bg-amber-50 border border-amber-200 px-3.5 py-2.5 text-xs text-amber-900 font-semibold">
+                                    🔥 স্পোকেন ও IELTS রাইটিংয়ের সবচেয়ে গুরুত্বপূর্ণ ৫০০টি Verb — প্রতিটি Verb-এর ভেতরে <b>V1 · V2 · V3 · V-ing · V-s/es</b> রূপ এবং অডিও পাবেন।
+                                </div>
+                            )}
+
+                            {/* Sub-panel 2: 14 Thematic Topics (বিষয়ভিত্তিক) */}
+                            {activeTab === 'topics' && (
+                                <div className="pt-2 border-t border-slate-100">
+                                    <p className="text-[11px] font-extrabold text-slate-500 mb-2">
+                                        বিষয় নির্বাচন করুন ({TOPIC_LIST.find(t => t.id === selectedTopic)?.labelBn}):
+                                    </p>
+                                    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-1.5">
+                                        {TOPIC_LIST.map((topic) => {
+                                            const active = selectedTopic === topic.id;
+                                            return (
+                                                <button
+                                                    key={topic.id}
+                                                    type="button"
+                                                    onClick={() => {
+                                                        setSelectedTopic(topic.id);
+                                                        setVisibleLimit(60);
+                                                        setFlashIndex(0);
+                                                        setFlashFlipped(false);
+                                                    }}
+                                                    className={`flex items-center justify-between gap-1.5 px-2.5 py-2 rounded-xl border text-left text-xs font-bold transition cursor-pointer ${
+                                                        active
+                                                            ? 'bg-emerald-600 text-white border-emerald-600 shadow-xs'
+                                                            : 'bg-[#FAF9F6] hover:bg-emerald-50/60 text-slate-700 border-slate-200'
+                                                    }`}
+                                                >
+                                                    <span className="truncate">{topic.icon} {topic.labelBn}</span>
+                                                    <span className={`text-[10px] px-1.5 rounded-full font-extrabold shrink-0 ${
+                                                        active ? 'bg-white/25 text-white' : 'bg-white text-slate-500 border border-slate-200'
+                                                    }`}>
+                                                        {topicCounts[topic.id]}
+                                                    </span>
+                                                </button>
+                                            );
+                                        })}
+                                    </div>
+                                </div>
+                            )}
+
+                            {/* Sub-panel 3: Parts of Speech Selector */}
+                            {activeTab === 'pos' && (
+                                <div className="pt-2 border-t border-slate-100">
+                                    <p className="text-[11px] font-extrabold text-slate-500 mb-2">
+                                        Parts of Speech বেছে নিন:
+                                    </p>
+                                    <div className="flex flex-wrap gap-1.5">
+                                        {([
+                                            { id: 'noun', label: '📦 Noun (বিশেষ্য)', badge: posCounts.noun },
+                                            { id: 'adjective', label: '🎨 Adjective (বিশেষণ)', badge: posCounts.adjective },
+                                            { id: 'verb', label: '🏃 Verb (ক্রিয়া)', badge: posCounts.verb },
+                                            { id: 'adverb', label: '⏱️ Adverb (ক্রিয়া বিশেষণ)', badge: posCounts.adverb },
+                                            { id: 'phrasal_verb', label: '⚡ Phrasal Verb', badge: posCounts.phrasal_verb },
+                                            { id: 'other_pos', label: '🔗 Prep / Conj / Pron', badge: posCounts.other_pos },
+                                        ] as const).map((posTab) => {
+                                            const active = selectedPos === posTab.id;
+                                            return (
+                                                <button
+                                                    key={posTab.id}
+                                                    type="button"
+                                                    onClick={() => {
+                                                        setSelectedPos(posTab.id);
+                                                        setVisibleLimit(60);
+                                                        setFlashIndex(0);
+                                                        setFlashFlipped(false);
+                                                    }}
+                                                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-bold transition cursor-pointer ${
+                                                        active
+                                                            ? 'bg-indigo-600 text-white border-indigo-600 shadow-xs'
+                                                            : 'bg-[#FAF9F6] hover:bg-indigo-50/60 text-slate-700 border-slate-200'
+                                                    }`}
+                                                >
+                                                    <span>{posTab.label}</span>
+                                                    <span className={`text-[10px] px-1.5 rounded-full font-extrabold ${
+                                                        active ? 'bg-white/25 text-white' : 'bg-white text-slate-500 border border-slate-200'
+                                                    }`}>
+                                                        {posTab.badge}
+                                                    </span>
+                                                </button>
+                                            );
+                                        })}
+                                    </div>
                                 </div>
                             )}
 
                             {/* Study Mode Switcher */}
-                            <div className="mt-2.5 pt-2.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+                            <div className="pt-2.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
                                 <div className="flex flex-wrap gap-1.5">
                                     <button
                                         type="button"
                                         onClick={() => setStudyMode('list')}
-                                        className={`px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
-                                            studyMode === 'list' ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                                        className={`px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${
+                                            studyMode === 'list' ? 'bg-slate-900 text-white' : 'bg-[#FAF9F6] border border-slate-200 text-slate-700 hover:bg-slate-100'
                                         }`}
                                     >
                                         📖 তালিকা ({filteredWords.length})
@@ -829,7 +944,7 @@ export default function ThreeThousandWordsApp() {
                                             setFlashFlipped(false);
                                             setStudyMode('flashcard');
                                         }}
-                                        className={`px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                                        className={`px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${
                                             studyMode === 'flashcard' ? 'bg-teal-600 text-white' : 'bg-teal-50 text-teal-800 border border-teal-200 hover:bg-teal-100'
                                         }`}
                                     >
@@ -838,7 +953,7 @@ export default function ThreeThousandWordsApp() {
                                     <button
                                         type="button"
                                         onClick={startQuizFromPool}
-                                        className={`px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                                        className={`px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${
                                             studyMode === 'quiz' ? 'bg-violet-600 text-white' : 'bg-violet-50 text-violet-800 border border-violet-200 hover:bg-violet-100'
                                         }`}
                                     >
@@ -1062,7 +1177,7 @@ export default function ThreeThousandWordsApp() {
                                     const isMastered = masteredSnos.includes(w.sno);
                                     const showVerbForms =
                                         w.posList.includes('verb') &&
-                                        (activeTab === 'top500_verbs' || activeTab === 'verb' || openWordSno === w.sno);
+                                        (activeTab === 'top500_verbs' || (activeTab === 'pos' && selectedPos === 'verb') || openWordSno === w.sno);
                                     const verbForms = showVerbForms ? getVerbForms(w.word) : null;
                                     const posMeta = POS_META[w.primaryPos];
                                     return (
@@ -1176,11 +1291,33 @@ export default function ThreeThousandWordsApp() {
                                                     <span className="lcbd-exbn">অনুবাদ: {w.exbn}</span>
                                                 </div>
 
-                                                <div className="mt-3 flex justify-end">
+                                                <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
+                                                    <div className="flex flex-wrap gap-1.5">
+                                                        {w.topics.slice(0, 3).map((tKey) => {
+                                                            const tMeta = TOPIC_LIST.find(t => t.id === tKey);
+                                                            if (!tMeta) return null;
+                                                            return (
+                                                                <button
+                                                                    key={tKey}
+                                                                    type="button"
+                                                                    onClick={() => {
+                                                                        setSelectedTopic(tKey);
+                                                                        setActiveTab('topics');
+                                                                        setActiveLetter('ALL');
+                                                                        setSearchQuery('');
+                                                                        setVisibleLimit(60);
+                                                                    }}
+                                                                    className={`px-2 py-1 rounded-lg border text-[10px] font-bold cursor-pointer ${tMeta.badgeBg}`}
+                                                                >
+                                                                    {tMeta.icon} {tMeta.labelBn}
+                                                                </button>
+                                                            );
+                                                        })}
+                                                    </div>
                                                     <button
                                                         type="button"
                                                         onClick={() => toggleMastered(w.sno)}
-                                                        className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                                                        className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ml-auto ${
                                                             isMastered
                                                                 ? 'bg-emerald-600 text-white border-emerald-600'
                                                                 : 'bg-white text-slate-700 border-slate-200 hover:bg-emerald-50'
