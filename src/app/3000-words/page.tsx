@@ -1,14 +1,34 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, useMemo } from 'react';
 import Papa from 'papaparse';
 import Navbar from '../../components/Navbar';
+import {
+    POS_META,
+    type PosCategory,
+    parsePosTags,
+    getVerbImportanceRank,
+    getVerbForms,
+} from '../../lib/oxford3000Helpers';
 
 const LCBD_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzHMI1Ix_DpDj90ZxnTXlsYlzTq7H2-b9CX4a6fDa1s7ZxAjiG_pVvHcDIjvmaCd_qr/exec';
 const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSV6cs8uPi3qHVNcOVWMK8VtFB6DkWMD8vduvrXzv9MndBTw60ekitqFn_yvBE9VRnnWyLihUWOKxG9/pub?output=csv';
 
 const GITHUB_OXFORD_AUDIO_BASE = 'https://cdn.jsdelivr.net/gh/munnastsc/oxford-3000-dictionary@main/audio/';
 const GITHUB_PAGES_OXFORD_BASE = 'https://munnastsc.github.io/oxford-3000-dictionary/audio/';
+
+type ActiveFilterTab =
+    | 'all'
+    | 'top500_verbs'
+    | 'noun'
+    | 'adjective'
+    | 'verb'
+    | 'adverb'
+    | 'phrasal_verb'
+    | 'other_pos'
+    | 'saved';
+
+type StudyMode = 'list' | 'flashcard' | 'quiz';
 
 interface WordData {
     sno: string;
@@ -21,6 +41,9 @@ interface WordData {
     exbn: string;
     audioFile: string;
     audio: string;
+    posList: PosCategory[];
+    primaryPos: PosCategory;
+    verbRank: number;
 }
 
 export default function ThreeThousandWordsApp() {
@@ -33,25 +56,53 @@ export default function ThreeThousandWordsApp() {
 
     // App State
     const [words, setWords] = useState<WordData[]>([]);
-    const [filteredWords, setFilteredWords] = useState<WordData[]>([]);
     const [loading, setLoading] = useState(true);
+    const [activeTab, setActiveTab] = useState<ActiveFilterTab>('all');
+    const [studyMode, setStudyMode] = useState<StudyMode>('list');
     const [activeLetter, setActiveLetter] = useState('A');
     const [searchQuery, setSearchQuery] = useState('');
     const [openWordSno, setOpenWordSno] = useState<string | null>(null);
+    const [visibleLimit, setVisibleLimit] = useState(60);
+
+    // Bookmarks & Mastered Progress (localStorage)
+    const [savedSnos, setSavedSnos] = useState<string[]>([]);
+    const [masteredSnos, setMasteredSnos] = useState<string[]>([]);
+
+    // Flashcard State
+    const [flashIndex, setFlashIndex] = useState(0);
+    const [flashFlipped, setFlashFlipped] = useState(false);
+
+    // Quiz State
+    const [quizItems, setQuizItems] = useState<Array<{
+        word: WordData;
+        options: string[];
+        correctIndex: number;
+    }>>([]);
+    const [quizIndex, setQuizIndex] = useState(0);
+    const [quizSelected, setQuizSelected] = useState<number | null>(null);
+    const [quizScore, setQuizScore] = useState(0);
+    const [quizDone, setQuizDone] = useState(false);
 
     // Recording & Audio State
     const [recordingSno, setRecordingSno] = useState<string | null>(null);
     const [playingSno, setPlayingSno] = useState<string | null>(null);
     const [recordingResult, setRecordingResult] = useState<{ [key: string]: { html: string } }>({});
-    
+
     const audioRef = useRef<HTMLAudioElement | null>(null);
     const recognitionRef = useRef<any>(null);
 
     useEffect(() => {
-        // Check activation
         if (typeof window !== 'undefined') {
             if (localStorage.getItem('lcbd_activated') === '1') {
                 setIsActivated(true);
+            }
+            try {
+                const s = JSON.parse(localStorage.getItem('lcbd_saved_v1') || '[]');
+                if (Array.isArray(s)) setSavedSnos(s);
+                const m = JSON.parse(localStorage.getItem('lcbd_mastered_v1') || '[]');
+                if (Array.isArray(m)) setMasteredSnos(m);
+            } catch {
+                // ignore storage errors
             }
             checkMicPerm();
         }
@@ -174,8 +225,10 @@ export default function ThreeThousandWordsApp() {
                     const resolvedAudio = audioFile
                         ? `${GITHUB_OXFORD_AUDIO_BASE}${encodeURIComponent(audioFile)}`
                         : '';
+                    const { posList, primaryPos } = parsePosTags(extra);
+                    const verbRank = getVerbImportanceRank(word, primaryPos, posList);
                     return {
-                        sno: v[0] || '',
+                        sno: (v[0] || '').toString().trim(),
                         word,
                         extra,
                         ipa: v[2] || '',
@@ -184,14 +237,13 @@ export default function ThreeThousandWordsApp() {
                         exen: v[5] || '',
                         exbn: v[6] || '',
                         audioFile,
-                        audio: resolvedAudio
+                        audio: resolvedAudio,
+                        posList,
+                        primaryPos,
+                        verbRank,
                     };
-                });
+                }).filter(w => Boolean(w.word));
                 setWords(parsedWords);
-                
-                // Initial filter
-                const initial = parsedWords.filter(w => w.word.toUpperCase().startsWith('A'));
-                setFilteredWords(initial);
                 setLoading(false);
             },
             error: () => {
@@ -200,20 +252,176 @@ export default function ThreeThousandWordsApp() {
         });
     };
 
+    const top500Verbs = useMemo(() => {
+        const seen = new Set<string>();
+        const verbs = words
+            .filter(w => w.posList.includes('verb'))
+            .sort((a, b) => a.verbRank - b.verbRank || a.word.localeCompare(b.word));
+        const unique500: WordData[] = [];
+        for (const v of verbs) {
+            const key = v.word.toLowerCase().replace(/[0-9]+$/g, '').trim();
+            if (seen.has(key)) continue;
+            seen.add(key);
+            unique500.push(v);
+            if (unique500.length >= 500) break;
+        }
+        return unique500;
+    }, [words]);
+
+    const tabPool = useMemo(() => {
+        switch (activeTab) {
+            case 'top500_verbs':
+                return top500Verbs;
+            case 'noun':
+                return words.filter(w => w.posList.includes('noun'));
+            case 'adjective':
+                return words.filter(w => w.posList.includes('adjective'));
+            case 'verb':
+                return words.filter(w => w.posList.includes('verb'));
+            case 'adverb':
+                return words.filter(w => w.posList.includes('adverb'));
+            case 'phrasal_verb':
+                return words.filter(w => w.posList.includes('phrasal_verb'));
+            case 'other_pos':
+                return words.filter(w =>
+                    w.posList.includes('preposition') ||
+                    w.posList.includes('conjunction') ||
+                    w.posList.includes('pronoun')
+                );
+            case 'saved':
+                return words.filter(w => savedSnos.includes(w.sno));
+            case 'all':
+            default:
+                return words;
+        }
+    }, [words, top500Verbs, activeTab, savedSnos]);
+
+    const tabCounts = useMemo(() => ({
+        all: words.length,
+        top500_verbs: top500Verbs.length,
+        noun: words.filter(w => w.posList.includes('noun')).length,
+        adjective: words.filter(w => w.posList.includes('adjective')).length,
+        verb: words.filter(w => w.posList.includes('verb')).length,
+        adverb: words.filter(w => w.posList.includes('adverb')).length,
+        phrasal_verb: words.filter(w => w.posList.includes('phrasal_verb')).length,
+        other_pos: words.filter(w =>
+            w.posList.includes('preposition') ||
+            w.posList.includes('conjunction') ||
+            w.posList.includes('pronoun')
+        ).length,
+        saved: savedSnos.length,
+    }), [words, top500Verbs, savedSnos]);
+
+    const filteredWords = useMemo(() => {
+        const q = searchQuery.toLowerCase().trim();
+        if (q) {
+            return tabPool.filter(w =>
+                w.word.toLowerCase().includes(q) ||
+                w.mean.toLowerCase().includes(q) ||
+                w.pron.toLowerCase().includes(q)
+            );
+        }
+        if (activeLetter === 'ALL') return tabPool;
+        return tabPool.filter(w => w.word.toUpperCase().startsWith(activeLetter));
+    }, [tabPool, searchQuery, activeLetter]);
+
+    const displayedWords = useMemo(() => {
+        return filteredWords.slice(0, visibleLimit);
+    }, [filteredWords, visibleLimit]);
+
+    const poolMasteredCount = useMemo(() => {
+        if (masteredSnos.length === 0) return 0;
+        const mSet = new Set(masteredSnos);
+        return tabPool.filter(w => mSet.has(w.sno)).length;
+    }, [tabPool, masteredSnos]);
+
+    const handleSelectTab = (tab: ActiveFilterTab) => {
+        setActiveTab(tab);
+        setSearchQuery('');
+        setVisibleLimit(60);
+        setOpenWordSno(null);
+        setFlashIndex(0);
+        setFlashFlipped(false);
+        setActiveLetter(tab === 'all' ? 'A' : 'ALL');
+        if (studyMode === 'quiz') {
+            setStudyMode('list');
+        }
+    };
+
     const filterLetter = (letter: string) => {
         setActiveLetter(letter);
         setSearchQuery('');
-        setFilteredWords(words.filter(w => w.word.toUpperCase().startsWith(letter)));
+        setVisibleLimit(60);
     };
 
     const handleSearch = (e: React.ChangeEvent<HTMLInputElement>) => {
-        const q = e.target.value.toLowerCase().trim();
-        setSearchQuery(q);
-        if (!q) {
-            filterLetter(activeLetter);
+        setSearchQuery(e.target.value);
+        setVisibleLimit(60);
+    };
+
+    const toggleSaved = (sno: string) => {
+        setSavedSnos(prev => {
+            const next = prev.includes(sno) ? prev.filter(id => id !== sno) : [...prev, sno];
+            localStorage.setItem('lcbd_saved_v1', JSON.stringify(next));
+            return next;
+        });
+    };
+
+    const toggleMastered = (sno: string) => {
+        setMasteredSnos(prev => {
+            const next = prev.includes(sno) ? prev.filter(id => id !== sno) : [...prev, sno];
+            localStorage.setItem('lcbd_mastered_v1', JSON.stringify(next));
+            return next;
+        });
+    };
+
+    const startQuizFromPool = () => {
+        const pool = filteredWords.length >= 4 ? filteredWords : tabPool;
+        if (pool.length < 4) {
+            alert('কুইজ শুরু করতে এই তালিকায় অন্তত ৪টি শব্দ থাকতে হবে।');
             return;
         }
-        setFilteredWords(words.filter(w => w.word.toLowerCase().includes(q)).slice(0, 60));
+        const shuffled = [...pool].sort(() => Math.random() - 0.5).slice(0, 10);
+        const questions = shuffled.map((w) => {
+            const distractors = words
+                .filter(other => other.sno !== w.sno && other.mean.trim() && other.mean.trim() !== w.mean.trim())
+                .sort(() => Math.random() - 0.5)
+                .slice(0, 3)
+                .map(d => d.mean);
+            const allOpts = [w.mean, ...distractors].sort(() => Math.random() - 0.5);
+            return {
+                word: w,
+                options: allOpts,
+                correctIndex: allOpts.indexOf(w.mean),
+            };
+        });
+        setQuizItems(questions);
+        setQuizIndex(0);
+        setQuizSelected(null);
+        setQuizScore(0);
+        setQuizDone(false);
+        setStudyMode('quiz');
+    };
+
+    const playRawText = (text: string, sno?: string) => {
+        const clean = text.split('/')[0].replace(/[0-9]+$/g, '').trim();
+        if (!clean || clean === '—') return;
+        const token = ++playTokenRef.current;
+        if (activeAudioRef.current) {
+            activeAudioRef.current.onended = null;
+            activeAudioRef.current.onerror = null;
+            activeAudioRef.current.pause();
+            activeAudioRef.current = null;
+        }
+        if (sno) setPlayingSno(sno);
+        const url = `/api/audio/oxford?word=${encodeURIComponent(clean)}`;
+        const player = new Audio(url);
+        activeAudioRef.current = player;
+        player.onended = () => {
+            if (playTokenRef.current === token && sno) setPlayingSno(prev => (prev === sno ? null : prev));
+        };
+        player.onerror = () => speakWordFallback(clean, sno);
+        player.play().catch(() => speakWordFallback(clean, sno));
     };
 
     const toggleDetails = (sno: string) => {
@@ -424,14 +632,14 @@ export default function ThreeThousandWordsApp() {
             <Navbar />
             <div className="py-5 sm:py-10 px-3 sm:px-4">
             <style dangerouslySetInnerHTML={{__html: `
-                .lcbd-wrap * { box-sizing: border-box; margin: 0; padding: 0; }
-                .lcbd-header { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); padding: 30px 20px 24px; text-align: center; border-radius: 16px 16px 0 0; position: relative; overflow: hidden; }
+                .lcbd-wrap * { box-sizing: border-box; }
+                .lcbd-header { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); padding: 28px 18px 22px; text-align: center; border-radius: 16px 16px 0 0; position: relative; overflow: hidden; }
                 .lcbd-header::before { content: ''; position: absolute; top: -40px; right: -40px; width: 160px; height: 160px; background: rgba(255,255,255,0.06); border-radius: 50%; }
                 .lcbd-header::after { content: ''; position: absolute; bottom: -30px; left: -20px; width: 120px; height: 120px; background: rgba(255,255,255,0.04); border-radius: 50%; }
-                .lcbd-header h2 { color: white; font-size: 22px; font-weight: 800; font-family: 'Hind Siliguri', sans-serif; letter-spacing: -0.3px; position: relative; }
-                .lcbd-header p { color: rgba(255,255,255,0.7); font-size: 12px; margin-top: 6px; font-family: 'Hind Siliguri', sans-serif; position: relative; }
-                .lcbd-wrap { font-family: 'Inter', sans-serif; max-width: 820px; margin: 0 auto; }
-                .lcbd-body { padding: 18px 14px 40px; background: #f1f5f9; border-radius: 0 0 16px 16px; min-h: 500px; }
+                .lcbd-header h2 { color: white; font-size: 22px; font-weight: 800; font-family: 'Hind Siliguri', sans-serif; letter-spacing: -0.3px; position: relative; margin: 0; }
+                .lcbd-header p { color: rgba(255,255,255,0.78); font-size: 12px; margin-top: 6px; font-family: 'Hind Siliguri', sans-serif; position: relative; }
+                .lcbd-wrap { font-family: 'Inter', sans-serif; max-width: 880px; margin: 0 auto; }
+                .lcbd-body { padding: 16px 12px 40px; background: #f1f5f9; border-radius: 0 0 16px 16px; min-height: 500px; }
                 .lcbd-sw { position: relative; margin-bottom: 14px; }
                 .lcbd-sw-icon { position: absolute; left: 15px; top: 50%; transform: translateY(-50%); font-size: 15px; pointer-events: none; z-index: 1; line-height: 1; }
                 .lcbd-search { width: 100%; padding: 13px 16px 13px 44px; border: 2px solid #e2e8f0; border-radius: 12px; font-size: 14px; font-family: 'Inter', sans-serif; outline: none; background: white; box-shadow: 0 1px 6px rgba(0,0,0,0.06); transition: border-color 0.2s, box-shadow 0.2s; color: #1e293b; }
@@ -549,29 +757,294 @@ export default function ThreeThousandWordsApp() {
                     )}
 
                     <div className="lcbd-body">
-                        <div className="lcbd-sw">
-                            <span className="lcbd-sw-icon">🔍</span>
-                            <input
-                                type="text"
-                                className="lcbd-search"
-                                value={searchQuery}
-                                onChange={handleSearch}
-                                placeholder="Search any word..."
-                            />
+                        {/* Top Category / POS Option Strip */}
+                        <div className="mb-3.5 rounded-2xl border border-slate-200 bg-white p-2.5 sm:p-3 shadow-2xs">
+                            <div className="flex flex-wrap items-center justify-between gap-2 mb-2 px-1">
+                                <span className="text-[11px] font-extrabold uppercase tracking-wide text-slate-500">
+                                    ক্যাটাগরি ও Parts of Speech ফিল্টার
+                                </span>
+                                <span className="text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 rounded-full">
+                                    শেখা হয়েছে: {poolMasteredCount} / {tabPool.length}
+                                </span>
+                            </div>
+                            <div className="flex flex-wrap gap-1.5">
+                                {([
+                                    { id: 'all', label: '📚 সকল শব্দ', badge: tabCounts.all },
+                                    { id: 'top500_verbs', label: '🔥 Top 500 Verbs', badge: tabCounts.top500_verbs },
+                                    { id: 'noun', label: '📦 Noun', badge: tabCounts.noun },
+                                    { id: 'adjective', label: '🎨 Adjective', badge: tabCounts.adjective },
+                                    { id: 'verb', label: '🏃 Verb', badge: tabCounts.verb },
+                                    { id: 'adverb', label: '⏱️ Adverb', badge: tabCounts.adverb },
+                                    { id: 'phrasal_verb', label: '⚡ Phrasal Verb', badge: tabCounts.phrasal_verb },
+                                    { id: 'other_pos', label: '🔗 Prep / Conj / Pron', badge: tabCounts.other_pos },
+                                    { id: 'saved', label: '⭐ Saved', badge: tabCounts.saved },
+                                ] as const).map((tab) => {
+                                    const active = activeTab === tab.id;
+                                    return (
+                                        <button
+                                            key={tab.id}
+                                            type="button"
+                                            onClick={() => handleSelectTab(tab.id)}
+                                            className={`inline-flex items-center gap-1.5 rounded-xl px-2.5 sm:px-3 py-1.5 text-xs font-bold border transition cursor-pointer ${
+                                                active
+                                                    ? tab.id === 'top500_verbs'
+                                                        ? 'bg-gradient-to-r from-amber-500 to-rose-500 text-white border-transparent shadow-sm'
+                                                        : 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
+                                                    : 'bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-200'
+                                            }`}
+                                        >
+                                            <span>{tab.label}</span>
+                                            <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-extrabold ${
+                                                active ? 'bg-white/25 text-white' : 'bg-white text-slate-500 border border-slate-200'
+                                            }`}>
+                                                {tab.badge}
+                                            </span>
+                                        </button>
+                                    );
+                                })}
+                            </div>
+
+                            {activeTab === 'top500_verbs' && (
+                                <div className="mt-2.5 rounded-xl bg-amber-50 border border-amber-200 px-3 py-2 text-xs text-amber-900 font-semibold">
+                                    🔥 দৈনন্দিন স্পোকেন ও রাইটিংয়ের সবচেয়ে গুরুত্বপূর্ণ ৫০০টি Verb — প্রতিটি Verb-এর ভেতরে <b>V1 · V2 · V3 · V-ing · V-s/es</b> রূপ এবং অডিও পাবেন।
+                                </div>
+                            )}
+
+                            {/* Study Mode Switcher */}
+                            <div className="mt-2.5 pt-2.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+                                <div className="flex flex-wrap gap-1.5">
+                                    <button
+                                        type="button"
+                                        onClick={() => setStudyMode('list')}
+                                        className={`px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                                            studyMode === 'list' ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                                        }`}
+                                    >
+                                        📖 তালিকা ({filteredWords.length})
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={() => {
+                                            setFlashIndex(0);
+                                            setFlashFlipped(false);
+                                            setStudyMode('flashcard');
+                                        }}
+                                        className={`px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                                            studyMode === 'flashcard' ? 'bg-teal-600 text-white' : 'bg-teal-50 text-teal-800 border border-teal-200 hover:bg-teal-100'
+                                        }`}
+                                    >
+                                        🎴 ফ্ল্যাশকার্ড প্র্যাকটিস
+                                    </button>
+                                    <button
+                                        type="button"
+                                        onClick={startQuizFromPool}
+                                        className={`px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                                            studyMode === 'quiz' ? 'bg-violet-600 text-white' : 'bg-violet-50 text-violet-800 border border-violet-200 hover:bg-violet-100'
+                                        }`}
+                                    >
+                                        🧠 ১০ নম্বরের কুইজ
+                                    </button>
+                                </div>
+                                <span className="text-[11px] font-bold text-slate-500">
+                                    অডিও + মাইক স্পিকিং সক্রিয়
+                                </span>
+                            </div>
                         </div>
 
-                        <div className="lcbd-alpha">
-                            {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(c => (
-                                <button
-                                    key={c}
-                                    className={`lcbd-lbtn ${activeLetter === c && !searchQuery ? 'active' : ''}`}
-                                    onClick={() => filterLetter(c)}
-                                >
-                                    {c}
-                                </button>
-                            ))}
-                        </div>
+                        {studyMode === 'list' && (
+                            <>
+                                <div className="lcbd-sw">
+                                    <span className="lcbd-sw-icon">🔍</span>
+                                    <input
+                                        type="text"
+                                        className="lcbd-search"
+                                        value={searchQuery}
+                                        onChange={handleSearch}
+                                        placeholder="ইংরেজি বা বাংলা অর্থ দিয়ে খুঁজুন (যেমন: achieve, যাওয়া, সুন্দর)..."
+                                    />
+                                </div>
 
+                                <div className="lcbd-alpha">
+                                    {activeTab !== 'all' && (
+                                        <button
+                                            className={`lcbd-lbtn ${activeLetter === 'ALL' && !searchQuery ? 'active' : ''}`}
+                                            onClick={() => filterLetter('ALL')}
+                                        >
+                                            সব
+                                        </button>
+                                    )}
+                                    {'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(c => (
+                                        <button
+                                            key={c}
+                                            className={`lcbd-lbtn ${activeLetter === c && !searchQuery ? 'active' : ''}`}
+                                            onClick={() => filterLetter(c)}
+                                        >
+                                            {c}
+                                        </button>
+                                    ))}
+                                </div>
+                            </>
+                        )}
+
+                        {studyMode === 'flashcard' && (
+                            <div className="mb-4">
+                                {(() => {
+                                    const deck = filteredWords.length > 0 ? filteredWords : tabPool;
+                                    if (deck.length === 0) {
+                                        return (
+                                            <div className="lcbd-loading rounded-2xl bg-white border border-slate-200">
+                                                এই ক্যাটাগরিতে কোনো শব্দ পাওয়া যায়নি।
+                                            </div>
+                                        );
+                                    }
+                                    const idx = flashIndex % deck.length;
+                                    const card = deck[idx];
+                                    const isVerb = card.posList.includes('verb');
+                                    const forms = isVerb ? getVerbForms(card.word) : null;
+                                    return (
+                                        <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-7 shadow-sm text-center space-y-4">
+                                            <div className="flex items-center justify-between text-xs font-bold text-slate-500">
+                                                <span>কার্ড {idx + 1} / {deck.length}</span>
+                                                <span className={`px-2 py-0.5 rounded-full border text-[10px] font-black ${POS_META[card.primaryPos].color}`}>
+                                                    {POS_META[card.primaryPos].label}
+                                                </span>
+                                            </div>
+
+                                            <div
+                                                onClick={() => setFlashFlipped(f => !f)}
+                                                className="cursor-pointer rounded-2xl border-2 border-dashed border-indigo-200 bg-gradient-to-br from-indigo-50/70 to-white p-6 sm:p-8 transition hover:border-indigo-400"
+                                            >
+                                                <h3 className="text-2xl sm:text-4xl font-black text-slate-900">{card.word}</h3>
+                                                <p className="text-sm text-indigo-700 italic mt-1">{card.ipa} · {card.pron}</p>
+
+                                                {flashFlipped ? (
+                                                    <div className="mt-5 pt-4 border-t border-indigo-100 space-y-3">
+                                                        <p className="text-xl sm:text-2xl font-extrabold text-emerald-700">{card.mean}</p>
+                                                        {forms && (
+                                                            <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5 text-center mt-3">
+                                                                <div className="rounded-lg bg-white border border-slate-200 p-1.5"><span className="block text-[9px] text-slate-400 font-bold">V1</span><strong className="text-xs text-slate-800">{forms.v1}</strong></div>
+                                                                <div className="rounded-lg bg-white border border-slate-200 p-1.5"><span className="block text-[9px] text-slate-400 font-bold">V2</span><strong className="text-xs text-indigo-700">{forms.v2}</strong></div>
+                                                                <div className="rounded-lg bg-white border border-slate-200 p-1.5"><span className="block text-[9px] text-slate-400 font-bold">V3</span><strong className="text-xs text-purple-700">{forms.v3}</strong></div>
+                                                                <div className="rounded-lg bg-white border border-slate-200 p-1.5"><span className="block text-[9px] text-slate-400 font-bold">V-ing</span><strong className="text-xs text-teal-700">{forms.vIng}</strong></div>
+                                                                <div className="rounded-lg bg-white border border-slate-200 p-1.5 col-span-2 sm:col-span-1"><span className="block text-[9px] text-slate-400 font-bold">V-s/es</span><strong className="text-xs text-amber-700">{forms.vS}</strong></div>
+                                                            </div>
+                                                        )}
+                                                        <p className="text-xs sm:text-sm text-slate-700 font-medium">{card.exen}</p>
+                                                        <p className="text-xs text-slate-500">{card.exbn}</p>
+                                                    </div>
+                                                ) : (
+                                                    <p className="mt-4 text-xs font-bold text-indigo-600">👆 অর্থ ও উদাহরণ দেখতে কার্ডে ক্লিক করুন</p>
+                                                )}
+                                            </div>
+
+                                            <div className="flex flex-wrap items-center justify-center gap-2">
+                                                <button type="button" onClick={() => playAudio(card)} className="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold hover:bg-indigo-700 transition cursor-pointer">
+                                                    🔊 শুনুন
+                                                </button>
+                                                <button type="button" onClick={() => toggleMastered(card.sno)} className={`px-4 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${masteredSnos.includes(card.sno) ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'}`}>
+                                                    {masteredSnos.includes(card.sno) ? '✓ শিখেছি' : '✓ শিখেছি মার্ক করুন'}
+                                                </button>
+                                                <button type="button" onClick={() => { setFlashFlipped(false); setFlashIndex((idx - 1 + deck.length) % deck.length); }} className="px-3 py-2 rounded-xl border border-slate-200 bg-white text-xs font-bold text-slate-700 cursor-pointer">
+                                                    ← আগেরটি
+                                                </button>
+                                                <button type="button" onClick={() => { setFlashFlipped(false); setFlashIndex((idx + 1) % deck.length); }} className="px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold hover:bg-slate-800 cursor-pointer">
+                                                    পরেরটি →
+                                                </button>
+                                            </div>
+                                        </div>
+                                    );
+                                })()}
+                            </div>
+                        )}
+
+                        {studyMode === 'quiz' && (
+                            <div className="mb-4 rounded-2xl border border-slate-200 bg-white p-5 sm:p-7 shadow-sm">
+                                {quizDone ? (
+                                    <div className="text-center space-y-4">
+                                        <div className="text-4xl">🏆</div>
+                                        <h3 className="text-xl font-black text-slate-900">কুইজ সম্পন্ন হয়েছে!</h3>
+                                        <p className="text-3xl sm:text-4xl font-black text-indigo-600">{quizScore} / {quizItems.length}</p>
+                                        <p className="text-xs sm:text-sm text-slate-600">
+                                            {quizScore >= 8 ? 'অসাধারণ! এই শব্দগুলো আপনার দারুণ আয়ত্তে আছে।' : 'আরও প্র্যাকটিস করলে আরও ভালো হবে!'}
+                                        </p>
+                                        <div className="flex flex-wrap justify-center gap-2">
+                                            <button type="button" onClick={startQuizFromPool} className="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold cursor-pointer">
+                                                🔄 নতুন কুইজ দিন
+                                            </button>
+                                            <button type="button" onClick={() => setStudyMode('list')} className="px-4 py-2 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-bold cursor-pointer">
+                                                📖 তালিকায় ফিরুন
+                                            </button>
+                                        </div>
+                                    </div>
+                                ) : quizItems[quizIndex] ? (
+                                    <div className="space-y-4">
+                                        <div className="flex items-center justify-between text-xs font-bold text-slate-500">
+                                            <span>প্রশ্ন {quizIndex + 1} / {quizItems.length}</span>
+                                            <span>স্কোর: {quizScore}</span>
+                                        </div>
+                                        <div className="flex items-center justify-between gap-3 rounded-xl bg-indigo-50/70 border border-indigo-100 p-4">
+                                            <div>
+                                                <p className="text-xs font-bold text-indigo-700 mb-1">এই শব্দটির সঠিক বাংলা অর্থ কোনটি?</p>
+                                                <h3 className="text-2xl font-black text-slate-900">{quizItems[quizIndex].word.word}</h3>
+                                                <p className="text-xs text-slate-500 italic">{quizItems[quizIndex].word.ipa} · {quizItems[quizIndex].word.pron}</p>
+                                            </div>
+                                            <button type="button" onClick={() => playAudio(quizItems[quizIndex].word)} className="px-3 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold cursor-pointer shrink-0">
+                                                🔊 শুনুন
+                                            </button>
+                                        </div>
+                                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                            {quizItems[quizIndex].options.map((opt, oi) => {
+                                                const answered = quizSelected !== null;
+                                                const isRight = oi === quizItems[quizIndex].correctIndex;
+                                                const isPicked = oi === quizSelected;
+                                                return (
+                                                    <button
+                                                        key={oi}
+                                                        type="button"
+                                                        disabled={answered}
+                                                        onClick={() => {
+                                                            setQuizSelected(oi);
+                                                            if (isRight) setQuizScore(s => s + 1);
+                                                        }}
+                                                        className={`p-3.5 rounded-xl border text-left text-sm font-bold transition cursor-pointer ${
+                                                            !answered
+                                                                ? 'bg-white border-slate-200 hover:border-indigo-400 text-slate-800'
+                                                                : isRight
+                                                                    ? 'bg-emerald-50 border-emerald-500 text-emerald-900'
+                                                                    : isPicked
+                                                                        ? 'bg-rose-50 border-rose-500 text-rose-900'
+                                                                        : 'bg-slate-50 border-slate-200 text-slate-400'
+                                                        }`}
+                                                    >
+                                                        {opt}
+                                                    </button>
+                                                );
+                                            })}
+                                        </div>
+                                        {quizSelected !== null && (
+                                            <div className="flex justify-end">
+                                                <button
+                                                    type="button"
+                                                    onClick={() => {
+                                                        if (quizIndex + 1 >= quizItems.length) {
+                                                            setQuizDone(true);
+                                                        } else {
+                                                            setQuizIndex(i => i + 1);
+                                                            setQuizSelected(null);
+                                                        }
+                                                    }}
+                                                    className="px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold cursor-pointer"
+                                                >
+                                                    {quizIndex + 1 >= quizItems.length ? 'ফলাফল দেখুন →' : 'পরবর্তী প্রশ্ন →'}
+                                                </button>
+                                            </div>
+                                        )}
+                                    </div>
+                                ) : null}
+                            </div>
+                        )}
+
+                        {studyMode === 'list' && (
                         <div id="lcbdList">
                             {loading ? (
                                 <div className="lcbd-loading">
@@ -580,21 +1053,45 @@ export default function ThreeThousandWordsApp() {
                                 </div>
                             ) : filteredWords.length === 0 ? (
                                 <div className="lcbd-loading" style={{ padding: '30px 20px' }}>
-                                    এই অক্ষরে কোনো শব্দ নেই।
+                                    এই ফিল্টারে কোনো শব্দ পাওয়া যায়নি।
                                 </div>
                             ) : (
-                                filteredWords.map((w, i) => (
-                                    <div key={w.sno + i} className="lcbd-item">
+                                <>
+                                {displayedWords.map((w, i) => {
+                                    const isSaved = savedSnos.includes(w.sno);
+                                    const isMastered = masteredSnos.includes(w.sno);
+                                    const showVerbForms =
+                                        w.posList.includes('verb') &&
+                                        (activeTab === 'top500_verbs' || activeTab === 'verb' || openWordSno === w.sno);
+                                    const verbForms = showVerbForms ? getVerbForms(w.word) : null;
+                                    const posMeta = POS_META[w.primaryPos];
+                                    return (
+                                    <div key={w.sno + i} className={`lcbd-item ${isMastered ? 'border-emerald-300 bg-emerald-50/20' : ''}`}>
                                         <div className="lcbd-head" onClick={() => toggleDetails(w.sno)}>
-                                            <div className="lcbd-sno">{w.sno}</div>
+                                            <div className="lcbd-sno">
+                                                {activeTab === 'top500_verbs' ? i + 1 : w.sno}
+                                            </div>
                                             <div className="lcbd-wstack">
                                                 <div className="lcbd-wrow">
                                                     <span className="lcbd-wmain">{w.word}</span>
+                                                    <span className={`text-[9px] font-black px-1.5 py-0.5 rounded border ${posMeta.color}`}>
+                                                        {posMeta.short}
+                                                    </span>
                                                     <span className="lcbd-wextra">{w.extra}</span>
                                                 </div>
-                                                <span className="lcbd-ipa">{w.ipa}</span>
+                                                <span className="lcbd-ipa">{w.ipa} · <span className="text-slate-600 not-italic font-medium">{w.mean}</span></span>
                                             </div>
-                                            <div className="lcbd-btns">
+                                            <div className="lcbd-btns items-center">
+                                                <button
+                                                    type="button"
+                                                    title={isSaved ? 'Saved সরান' : 'কঠিন শব্দ হিসেবে সংরক্ষণ করুন'}
+                                                    onClick={(e) => { e.stopPropagation(); toggleSaved(w.sno); }}
+                                                    className={`w-8 h-8 rounded-full border text-sm flex items-center justify-center cursor-pointer transition ${
+                                                        isSaved ? 'bg-amber-100 border-amber-300 text-amber-600' : 'bg-slate-50 border-slate-200 text-slate-400 hover:text-amber-500'
+                                                    }`}
+                                                >
+                                                    {isSaved ? '★' : '☆'}
+                                                </button>
                                                 <button
                                                     className={`lcbd-sbtn ${playingSno === w.sno ? 'opacity-80 ring-2 ring-indigo-300' : ''}`}
                                                     title="উচ্চারণ শুনুন"
@@ -608,10 +1105,49 @@ export default function ThreeThousandWordsApp() {
                                             </div>
                                         </div>
 
+                                        {verbForms && openWordSno !== w.sno && (
+                                            <div className="px-3.5 pb-2.5 pt-0.5 flex flex-wrap gap-1.5 text-[11px] border-t border-slate-100 bg-slate-50/70">
+                                                <button type="button" onClick={() => playRawText(verbForms.v1, w.sno)} className="px-2 py-0.5 rounded bg-white border border-slate-200 text-slate-700 font-bold cursor-pointer">V1: {verbForms.v1}</button>
+                                                <button type="button" onClick={() => playRawText(verbForms.v2, w.sno)} className="px-2 py-0.5 rounded bg-indigo-50 border border-indigo-200 text-indigo-800 font-bold cursor-pointer">V2: {verbForms.v2}</button>
+                                                <button type="button" onClick={() => playRawText(verbForms.v3, w.sno)} className="px-2 py-0.5 rounded bg-purple-50 border border-purple-200 text-purple-800 font-bold cursor-pointer">V3: {verbForms.v3}</button>
+                                                <button type="button" onClick={() => playRawText(verbForms.vIng, w.sno)} className="px-2 py-0.5 rounded bg-teal-50 border border-teal-200 text-teal-800 font-bold cursor-pointer">V-ing: {verbForms.vIng}</button>
+                                            </div>
+                                        )}
+
                                         {openWordSno === w.sno && (
                                             <div className="lcbd-details" style={{ display: 'block' }}>
                                                 {recordingResult[w.sno] && (
                                                     <div dangerouslySetInnerHTML={{ __html: recordingResult[w.sno].html }} />
+                                                )}
+
+                                                {verbForms && (
+                                                    <div className="mb-3 rounded-xl border border-indigo-200 bg-indigo-50/60 p-2.5">
+                                                        <div className="text-[10px] font-black uppercase tracking-wider text-indigo-700 mb-1.5">
+                                                            Verb Conjugations (ট্যাপ করলে উচ্চারণ শুনবেন)
+                                                        </div>
+                                                        <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5 text-center">
+                                                            <button type="button" onClick={() => playRawText(verbForms.v1, w.sno)} className="rounded-lg bg-white border border-slate-200 p-1.5 cursor-pointer hover:border-indigo-400">
+                                                                <span className="block text-[9px] text-slate-400 font-bold">V1 (Base)</span>
+                                                                <strong className="text-xs text-slate-900">{verbForms.v1}</strong>
+                                                            </button>
+                                                            <button type="button" onClick={() => playRawText(verbForms.v2, w.sno)} className="rounded-lg bg-white border border-slate-200 p-1.5 cursor-pointer hover:border-indigo-400">
+                                                                <span className="block text-[9px] text-slate-400 font-bold">V2 (Past)</span>
+                                                                <strong className="text-xs text-indigo-700">{verbForms.v2}</strong>
+                                                            </button>
+                                                            <button type="button" onClick={() => playRawText(verbForms.v3, w.sno)} className="rounded-lg bg-white border border-slate-200 p-1.5 cursor-pointer hover:border-indigo-400">
+                                                                <span className="block text-[9px] text-slate-400 font-bold">V3 (Past Part.)</span>
+                                                                <strong className="text-xs text-purple-700">{verbForms.v3}</strong>
+                                                            </button>
+                                                            <button type="button" onClick={() => playRawText(verbForms.vIng, w.sno)} className="rounded-lg bg-white border border-slate-200 p-1.5 cursor-pointer hover:border-indigo-400">
+                                                                <span className="block text-[9px] text-slate-400 font-bold">V-ing</span>
+                                                                <strong className="text-xs text-teal-700">{verbForms.vIng}</strong>
+                                                            </button>
+                                                            <button type="button" onClick={() => playRawText(verbForms.vS, w.sno)} className="rounded-lg bg-white border border-slate-200 p-1.5 col-span-2 sm:col-span-1 cursor-pointer hover:border-indigo-400">
+                                                                <span className="block text-[9px] text-slate-400 font-bold">V-s / es</span>
+                                                                <strong className="text-xs text-amber-700">{verbForms.vS}</strong>
+                                                            </button>
+                                                        </div>
+                                                    </div>
                                                 )}
                                                 
                                                 <div className="lcbd-dgrid">
@@ -626,16 +1162,54 @@ export default function ThreeThousandWordsApp() {
                                                 </div>
                                                 
                                                 <div className="lcbd-exbox">
-                                                    <span className="lcbd-exlabel">Example</span>
+                                                    <div className="flex items-center justify-between gap-2 mb-1">
+                                                        <span className="lcbd-exlabel" style={{ marginBottom: 0 }}>Example</span>
+                                                        <button
+                                                            type="button"
+                                                            onClick={() => playRawText(w.exen, w.sno)}
+                                                            className="text-[11px] font-bold text-indigo-700 bg-white border border-indigo-200 px-2 py-0.5 rounded-lg hover:bg-indigo-50 cursor-pointer"
+                                                        >
+                                                            🔊 বাক্য শুনুন
+                                                        </button>
+                                                    </div>
                                                     <span className="lcbd-exen">{w.exen}</span>
                                                     <span className="lcbd-exbn">অনুবাদ: {w.exbn}</span>
+                                                </div>
+
+                                                <div className="mt-3 flex justify-end">
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => toggleMastered(w.sno)}
+                                                        className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                                                            isMastered
+                                                                ? 'bg-emerald-600 text-white border-emerald-600'
+                                                                : 'bg-white text-slate-700 border-slate-200 hover:bg-emerald-50'
+                                                        }`}
+                                                    >
+                                                        {isMastered ? '✓ মুখস্থ সম্পন্ন' : '✓ মুখস্থ হিসেবে মার্ক করুন'}
+                                                    </button>
                                                 </div>
                                             </div>
                                         )}
                                     </div>
-                                ))
+                                    );
+                                })}
+
+                                {filteredWords.length > visibleLimit && (
+                                    <div className="pt-3 text-center">
+                                        <button
+                                            type="button"
+                                            onClick={() => setVisibleLimit(v => v + 60)}
+                                            className="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm transition cursor-pointer"
+                                        >
+                                            আরও দেখুন ({filteredWords.length - visibleLimit}টি বাকি)
+                                        </button>
+                                    </div>
+                                )}
+                                </>
                             )}
                         </div>
+                        )}
                         <audio ref={audioRef} preload="none"></audio>
                     </div>
                 </div>
