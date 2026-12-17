@@ -18,22 +18,55 @@ function buildFreeDictUrl(word: string): string {
 }
 
 export async function GET(request: NextRequest) {
-    const word = request.nextUrl.searchParams.get('word')?.trim();
-    if (!word) {
-        return NextResponse.json({ error: 'word param required' }, { status: 400 });
+    const word = request.nextUrl.searchParams.get('word')?.trim() || '';
+    const fileParam = request.nextUrl.searchParams.get('file')?.trim() || '';
+    if (!word && !fileParam) {
+        return NextResponse.json({ error: 'word or file param required' }, { status: 400 });
     }
 
     const sanitized = word.toLowerCase().replace(/[^a-z\-]/g, '');
-    if (!sanitized) {
-        return NextResponse.json({ error: 'invalid word' }, { status: 400 });
+    const underscored = word.toLowerCase().trim().replace(/\s+/g, '_').replace(/[^a-z0-9_.-]/g, '');
+    const safeFile = fileParam
+        ? pathSafeFilename(fileParam)
+        : underscored
+            ? `${underscored}.mp3`
+            : sanitized
+                ? `${sanitized}.mp3`
+                : '';
+
+    const sources: string[] = [];
+
+    if (safeFile) {
+        const enc = encodeURIComponent(safeFile);
+        sources.push(
+            `https://cdn.jsdelivr.net/gh/munnastsc/oxford-3000-dictionary@main/audio/${enc}`,
+            `https://munnastsc.github.io/oxford-3000-dictionary/audio/${enc}`,
+            `https://raw.githubusercontent.com/munnastsc/oxford-3000-dictionary/main/audio/${enc}`
+        );
     }
 
-    const sources = [
-        `https://munnastsc.github.io/oxford-3000-dictionary/audio/${encodeURIComponent(sanitized + '.mp3')}`,
-        buildOxfordUrl(sanitized),
-        `https://ssl.gstatic.com/dictionary/static/sounds/oxford/${sanitized}--_us_1.mp3`,
-        `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(sanitized)}&type=2`,
-    ];
+    if (sanitized && `${sanitized}.mp3` !== safeFile) {
+        const encSan = encodeURIComponent(`${sanitized}.mp3`);
+        sources.push(
+            `https://cdn.jsdelivr.net/gh/munnastsc/oxford-3000-dictionary@main/audio/${encSan}`,
+            `https://munnastsc.github.io/oxford-3000-dictionary/audio/${encSan}`
+        );
+    }
+
+    if (sanitized) {
+        sources.push(
+            buildOxfordUrl(sanitized),
+            `https://ssl.gstatic.com/dictionary/static/sounds/oxford/${sanitized}--_us_1.mp3`
+        );
+    }
+
+    const spokenText = (word || safeFile.replace(/\.mp3$/i, '').replace(/_/g, ' ')).trim();
+    if (spokenText) {
+        sources.push(
+            `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(spokenText)}&type=2`,
+            `https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=${encodeURIComponent(spokenText)}`
+        );
+    }
 
     for (const url of sources) {
         try {
@@ -49,13 +82,15 @@ export async function GET(request: NextRequest) {
                 const ct = res.headers.get('content-type') || '';
                 if (ct.includes('audio') || ct.includes('mpeg') || ct.includes('octet-stream')) {
                     const buffer = await res.arrayBuffer();
-                    return new Response(buffer, {
-                        status: 200,
-                        headers: {
-                            'Content-Type': 'audio/mpeg',
-                            'Cache-Control': 'public, max-age=604800',
-                        },
-                    });
+                    if (buffer.byteLength > 200) {
+                        return new Response(buffer, {
+                            status: 200,
+                            headers: {
+                                'Content-Type': 'audio/mpeg',
+                                'Cache-Control': 'public, max-age=604800',
+                            },
+                        });
+                    }
                 }
             }
         } catch {
@@ -63,5 +98,10 @@ export async function GET(request: NextRequest) {
         }
     }
 
-    return NextResponse.json({ error: `Pronunciation not found: ${sanitized}` }, { status: 404 });
+    return NextResponse.json({ error: `Pronunciation not found: ${spokenText || safeFile}` }, { status: 404 });
+}
+
+function pathSafeFilename(name: string): string {
+    const clean = name.split('/').pop()?.split('?')[0]?.trim() || '';
+    return /^[a-zA-Z0-9_.-]+\.mp3$/i.test(clean) ? clean : '';
 }

@@ -7,7 +7,8 @@ import Navbar from '../../components/Navbar';
 const LCBD_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzHMI1Ix_DpDj90ZxnTXlsYlzTq7H2-b9CX4a6fDa1s7ZxAjiG_pVvHcDIjvmaCd_qr/exec';
 const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSV6cs8uPi3qHVNcOVWMK8VtFB6DkWMD8vduvrXzv9MndBTw60ekitqFn_yvBE9VRnnWyLihUWOKxG9/pub?output=csv';
 
-const GITHUB_OXFORD_AUDIO_BASE = 'https://munnastsc.github.io/oxford-3000-dictionary/audio/';
+const GITHUB_OXFORD_AUDIO_BASE = 'https://cdn.jsdelivr.net/gh/munnastsc/oxford-3000-dictionary@main/audio/';
+const GITHUB_PAGES_OXFORD_BASE = 'https://munnastsc.github.io/oxford-3000-dictionary/audio/';
 
 interface WordData {
     sno: string;
@@ -219,6 +220,9 @@ export default function ThreeThousandWordsApp() {
         setOpenWordSno(prev => prev === sno ? null : sno);
     };
 
+    const playTokenRef = useRef(0);
+    const activeAudioRef = useRef<HTMLAudioElement | null>(null);
+
     const speakWordFallback = (wordText: string, sno?: string) => {
         if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
             setPlayingSno(null);
@@ -235,43 +239,68 @@ export default function ThreeThousandWordsApp() {
 
     const playAudio = (w: WordData) => {
         const cleanWord = w.word.replace(/[0-9]+$/g, '').trim();
-        const primaryUrl = w.audio;
-        const apiFallbackUrl = cleanWord
-            ? `/api/audio/oxford?word=${encodeURIComponent(cleanWord)}`
-            : '';
+        const token = ++playTokenRef.current;
 
-        if (!audioRef.current) {
-            if (cleanWord) speakWordFallback(cleanWord, w.sno);
+        if (activeAudioRef.current) {
+            activeAudioRef.current.onended = null;
+            activeAudioRef.current.onerror = null;
+            activeAudioRef.current.pause();
+            activeAudioRef.current = null;
+        }
+        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+            window.speechSynthesis.cancel();
+        }
+
+        const candidates: string[] = [];
+        if (w.audioFile || cleanWord) {
+            candidates.push(
+                `/api/audio/oxford?${w.audioFile ? `file=${encodeURIComponent(w.audioFile)}&` : ''}word=${encodeURIComponent(cleanWord || w.audioFile)}`
+            );
+        }
+        if (w.audioFile) {
+            const enc = encodeURIComponent(w.audioFile);
+            candidates.push(`${GITHUB_OXFORD_AUDIO_BASE}${enc}`, `${GITHUB_PAGES_OXFORD_BASE}${enc}`);
+        }
+
+        if (candidates.length === 0) {
+            if (cleanWord) {
+                setPlayingSno(w.sno);
+                speakWordFallback(cleanWord, w.sno);
+            }
             return;
         }
 
-        const audio = audioRef.current;
         setPlayingSno(w.sno);
 
-        audio.onended = () => setPlayingSno((prev) => (prev === w.sno ? null : prev));
-        audio.onerror = () => {
-            if (apiFallbackUrl && audio.src !== window.location.origin + apiFallbackUrl && !audio.dataset.fallbackTried) {
-                audio.dataset.fallbackTried = '1';
-                audio.src = apiFallbackUrl;
-                audio.load();
-                audio.play().catch(() => {
-                    if (cleanWord) speakWordFallback(cleanWord, w.sno);
-                    else setPlayingSno(null);
-                });
-            } else if (cleanWord) {
-                speakWordFallback(cleanWord, w.sno);
-            } else {
-                setPlayingSno(null);
+        const tryPlay = (idx: number) => {
+            if (playTokenRef.current !== token) return;
+            if (idx >= candidates.length) {
+                if (cleanWord) speakWordFallback(cleanWord, w.sno);
+                else setPlayingSno(null);
+                return;
             }
+
+            const player = new Audio(candidates[idx]);
+            player.preload = 'auto';
+            activeAudioRef.current = player;
+
+            let advanced = false;
+            const advance = () => {
+                if (advanced || playTokenRef.current !== token) return;
+                advanced = true;
+                tryPlay(idx + 1);
+            };
+
+            player.onended = () => {
+                if (playTokenRef.current === token) {
+                    setPlayingSno((prev) => (prev === w.sno ? null : prev));
+                }
+            };
+            player.onerror = advance;
+            player.play().catch(advance);
         };
 
-        delete audio.dataset.fallbackTried;
-        audio.src = primaryUrl || apiFallbackUrl;
-        audio.load();
-        audio.play().catch(() => {
-            if (cleanWord) speakWordFallback(cleanWord, w.sno);
-            else setPlayingSno(null);
-        });
+        tryPlay(0);
     };
 
     // Speech Recognition Logic
