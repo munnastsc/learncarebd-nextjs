@@ -29,6 +29,7 @@ export async function GET(request: NextRequest) {
     }
 
     const sources = [
+        `https://munnastsc.github.io/oxford-3000-dictionary/audio/${encodeURIComponent(sanitized + '.mp3')}`,
         buildOxfordUrl(sanitized),
         `https://ssl.gstatic.com/dictionary/static/sounds/oxford/${sanitized}--_us_1.mp3`,
         `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(sanitized)}&type=2`,

@@ -7,6 +7,8 @@ import Navbar from '../../components/Navbar';
 const LCBD_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzHMI1Ix_DpDj90ZxnTXlsYlzTq7H2-b9CX4a6fDa1s7ZxAjiG_pVvHcDIjvmaCd_qr/exec';
 const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSV6cs8uPi3qHVNcOVWMK8VtFB6DkWMD8vduvrXzv9MndBTw60ekitqFn_yvBE9VRnnWyLihUWOKxG9/pub?output=csv';
 
+const GITHUB_OXFORD_AUDIO_BASE = 'https://munnastsc.github.io/oxford-3000-dictionary/audio/';
+
 interface WordData {
     sno: string;
     word: string;
@@ -16,6 +18,7 @@ interface WordData {
     mean: string;
     exen: string;
     exbn: string;
+    audioFile: string;
     audio: string;
 }
 
@@ -35,8 +38,9 @@ export default function ThreeThousandWordsApp() {
     const [searchQuery, setSearchQuery] = useState('');
     const [openWordSno, setOpenWordSno] = useState<string | null>(null);
 
-    // Recording State
+    // Recording & Audio State
     const [recordingSno, setRecordingSno] = useState<string | null>(null);
+    const [playingSno, setPlayingSno] = useState<string | null>(null);
     const [recordingResult, setRecordingResult] = useState<{ [key: string]: { html: string } }>({});
     
     const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -162,6 +166,13 @@ export default function ThreeThousandWordsApp() {
                         word = p[0].trim();
                         extra = '(' + p[1];
                     }
+                    const rawFile = (v[7] || '').toString().trim();
+                    const rawUrl = (v[8] || '').toString().trim();
+                    const fallbackName = rawUrl ? rawUrl.split('/').pop()?.split('?')[0] || '' : '';
+                    const audioFile = rawFile || fallbackName;
+                    const resolvedAudio = audioFile
+                        ? `${GITHUB_OXFORD_AUDIO_BASE}${encodeURIComponent(audioFile)}`
+                        : '';
                     return {
                         sno: v[0] || '',
                         word,
@@ -171,7 +182,8 @@ export default function ThreeThousandWordsApp() {
                         mean: v[4] || '',
                         exen: v[5] || '',
                         exbn: v[6] || '',
-                        audio: (v[8] || '').toString().trim()
+                        audioFile,
+                        audio: resolvedAudio
                     };
                 });
                 setWords(parsedWords);
@@ -207,13 +219,59 @@ export default function ThreeThousandWordsApp() {
         setOpenWordSno(prev => prev === sno ? null : sno);
     };
 
-    const playAudio = (url: string) => {
-        if (!url) return;
-        if (audioRef.current) {
-            audioRef.current.src = url;
-            audioRef.current.load();
-            audioRef.current.play().catch(() => {});
+    const speakWordFallback = (wordText: string, sno?: string) => {
+        if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
+            setPlayingSno(null);
+            return;
         }
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(wordText);
+        u.lang = 'en-GB';
+        u.rate = 0.9;
+        u.onend = () => setPlayingSno((prev) => (prev === sno ? null : prev));
+        u.onerror = () => setPlayingSno((prev) => (prev === sno ? null : prev));
+        window.speechSynthesis.speak(u);
+    };
+
+    const playAudio = (w: WordData) => {
+        const cleanWord = w.word.replace(/[0-9]+$/g, '').trim();
+        const primaryUrl = w.audio;
+        const apiFallbackUrl = cleanWord
+            ? `/api/audio/oxford?word=${encodeURIComponent(cleanWord)}`
+            : '';
+
+        if (!audioRef.current) {
+            if (cleanWord) speakWordFallback(cleanWord, w.sno);
+            return;
+        }
+
+        const audio = audioRef.current;
+        setPlayingSno(w.sno);
+
+        audio.onended = () => setPlayingSno((prev) => (prev === w.sno ? null : prev));
+        audio.onerror = () => {
+            if (apiFallbackUrl && audio.src !== window.location.origin + apiFallbackUrl && !audio.dataset.fallbackTried) {
+                audio.dataset.fallbackTried = '1';
+                audio.src = apiFallbackUrl;
+                audio.load();
+                audio.play().catch(() => {
+                    if (cleanWord) speakWordFallback(cleanWord, w.sno);
+                    else setPlayingSno(null);
+                });
+            } else if (cleanWord) {
+                speakWordFallback(cleanWord, w.sno);
+            } else {
+                setPlayingSno(null);
+            }
+        };
+
+        delete audio.dataset.fallbackTried;
+        audio.src = primaryUrl || apiFallbackUrl;
+        audio.load();
+        audio.play().catch(() => {
+            if (cleanWord) speakWordFallback(cleanWord, w.sno);
+            else setPlayingSno(null);
+        });
     };
 
     // Speech Recognition Logic
@@ -333,9 +391,9 @@ export default function ThreeThousandWordsApp() {
     };
 
     return (
-        <div className="min-h-screen bg-slate-50">
+        <div className="min-h-screen bg-[#FAF9F6]">
             <Navbar />
-            <div className="py-10 px-4">
+            <div className="py-5 sm:py-10 px-3 sm:px-4">
             <style dangerouslySetInnerHTML={{__html: `
                 .lcbd-wrap * { box-sizing: border-box; margin: 0; padding: 0; }
                 .lcbd-header { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); padding: 30px 20px 24px; text-align: center; border-radius: 16px 16px 0 0; position: relative; overflow: hidden; }
@@ -372,7 +430,7 @@ export default function ThreeThousandWordsApp() {
                 @keyframes lcbd-pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.15)} }
                 .lcbd-details { padding: 16px 16px 18px 42px; background: #fafbff; border-top: 1px solid #eef2f7; }
                 .lcbd-dgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
-                @media(max-width:540px){ .lcbd-dgrid { grid-template-columns: 1fr; } }
+                @media(max-width:540px){ .lcbd-dgrid { grid-template-columns: 1fr; } .lcbd-details { padding: 14px; } .lcbd-wmain { font-size: 17px; } }
                 .lcbd-dcard { background: white; border: 1px solid #eef2f7; border-radius: 10px; padding: 11px 13px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); }
                 .lcbd-dlabel { font-size: 9px; color: #94a3b8; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 5px; }
                 .lcbd-pron { color: #dc2626; font-weight: 700; font-size: 19px; font-family: 'Hind Siliguri', sans-serif; }
@@ -508,8 +566,12 @@ export default function ThreeThousandWordsApp() {
                                                 <span className="lcbd-ipa">{w.ipa}</span>
                                             </div>
                                             <div className="lcbd-btns">
-                                                <button className="lcbd-sbtn" title="উচ্চারণ শুনুন" onClick={(e) => { e.stopPropagation(); playAudio(w.audio) }}>
-                                                    🔊
+                                                <button
+                                                    className={`lcbd-sbtn ${playingSno === w.sno ? 'opacity-80 ring-2 ring-indigo-300' : ''}`}
+                                                    title="উচ্চারণ শুনুন"
+                                                    onClick={(e) => { e.stopPropagation(); playAudio(w) }}
+                                                >
+                                                    {playingSno === w.sno ? '🔉' : '🔊'}
                                                 </button>
                                                 <button className={`lcbd-mbtn ${recordingSno === w.sno ? 'recording' : ''}`} title="নিজে বলুন" onClick={(e) => { e.stopPropagation(); startMic(w.sno, w.word) }}>
                                                     {recordingSno === w.sno ? '⏹' : '🎤'}
