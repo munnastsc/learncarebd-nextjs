@@ -13,6 +13,7 @@ import {
     getVerbImportanceRank,
     getVerbForms,
     selectDemoWords,
+    buildWordConversation,
 } from '../../lib/oxford3000Helpers';
 
 const LCBD_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzHMI1Ix_DpDj90ZxnTXlsYlzTq7H2-b9CX4a6fDa1s7ZxAjiG_pVvHcDIjvmaCd_qr/exec';
@@ -453,6 +454,58 @@ export default function ThreeThousandWordsApp() {
         };
         player.onerror = () => speakWordFallback(clean, sno);
         player.play().catch(() => speakWordFallback(clean, sno));
+    };
+
+    const playConversation = (lines: string[], sno?: string) => {
+        const cleanLines = lines.map(l => l.trim()).filter(Boolean);
+        if (cleanLines.length === 0) return;
+        const token = ++playTokenRef.current;
+        if (activeAudioRef.current) {
+            activeAudioRef.current.onended = null;
+            activeAudioRef.current.onerror = null;
+            activeAudioRef.current.pause();
+            activeAudioRef.current = null;
+        }
+        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+            window.speechSynthesis.cancel();
+        }
+        if (sno) setPlayingSno(sno);
+
+        const playAt = (idx: number) => {
+            if (playTokenRef.current !== token || idx >= cleanLines.length) {
+                if (playTokenRef.current === token && sno) {
+                    setPlayingSno(prev => (prev === sno ? null : prev));
+                }
+                return;
+            }
+            const url = `/api/audio/oxford?word=${encodeURIComponent(cleanLines[idx])}`;
+            const player = new Audio(url);
+            activeAudioRef.current = player;
+            const goNext = () => {
+                if (playTokenRef.current !== token) return;
+                if (idx + 1 < cleanLines.length) {
+                    setTimeout(() => playAt(idx + 1), 220);
+                } else if (sno) {
+                    setPlayingSno(prev => (prev === sno ? null : prev));
+                }
+            };
+            player.onended = goNext;
+            player.onerror = () => {
+                if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+                    const u = new SpeechSynthesisUtterance(cleanLines[idx]);
+                    u.lang = 'en-GB';
+                    u.rate = 0.92;
+                    u.onend = goNext;
+                    u.onerror = goNext;
+                    window.speechSynthesis.speak(u);
+                } else {
+                    goNext();
+                }
+            };
+            player.play().catch(player.onerror as () => void);
+        };
+
+        playAt(0);
     };
 
     const toggleDetails = (sno: string) => {
@@ -1069,6 +1122,7 @@ export default function ThreeThousandWordsApp() {
                                     const card = deck[idx];
                                     const isVerb = card.posList.includes('verb');
                                     const forms = isVerb ? getVerbForms(card.word) : null;
+                                    const cardConv = buildWordConversation(card.word, card.mean, card.exen, card.exbn, card.primaryPos, card.topics);
                                     return (
                                         <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-7 shadow-sm text-center space-y-4">
                                             <div className="flex items-center justify-between text-xs font-bold text-slate-500">
@@ -1080,28 +1134,35 @@ export default function ThreeThousandWordsApp() {
 
                                             <div
                                                 onClick={() => setFlashFlipped(f => !f)}
-                                                className="cursor-pointer rounded-2xl border-2 border-dashed border-indigo-200 bg-gradient-to-br from-indigo-50/70 to-white p-6 sm:p-8 transition hover:border-indigo-400"
+                                                className="cursor-pointer rounded-2xl border-2 border-dashed border-indigo-200 bg-gradient-to-br from-indigo-50/70 to-white p-5 sm:p-7 transition hover:border-indigo-400"
                                             >
                                                 <h3 className="text-2xl sm:text-4xl font-black text-slate-900">{card.word}</h3>
-                                                <p className="text-sm text-indigo-700 italic mt-1">{card.ipa} · {card.pron}</p>
+                                                <p className="text-sm text-indigo-700 font-semibold mt-1">{card.ipa} · {card.pron}</p>
 
                                                 {flashFlipped ? (
-                                                    <div className="mt-5 pt-4 border-t border-indigo-100 space-y-3">
-                                                        <p className="text-xl sm:text-2xl font-extrabold text-emerald-700">{card.mean}</p>
+                                                    <div className="mt-4 pt-4 border-t border-indigo-100 space-y-3 text-left">
+                                                        <p className="text-xl sm:text-2xl font-extrabold text-emerald-700 text-center">{card.mean}</p>
                                                         {forms && (
-                                                            <div className="grid grid-cols-2 sm:grid-cols-5 gap-1.5 text-center mt-3">
-                                                                <div className="rounded-lg bg-white border border-slate-200 p-1.5"><span className="block text-[9px] text-slate-400 font-bold">V1</span><strong className="text-xs text-slate-800">{forms.v1}</strong></div>
-                                                                <div className="rounded-lg bg-white border border-slate-200 p-1.5"><span className="block text-[9px] text-slate-400 font-bold">V2</span><strong className="text-xs text-indigo-700">{forms.v2}</strong></div>
-                                                                <div className="rounded-lg bg-white border border-slate-200 p-1.5"><span className="block text-[9px] text-slate-400 font-bold">V3</span><strong className="text-xs text-purple-700">{forms.v3}</strong></div>
-                                                                <div className="rounded-lg bg-white border border-slate-200 p-1.5"><span className="block text-[9px] text-slate-400 font-bold">V-ing</span><strong className="text-xs text-teal-700">{forms.vIng}</strong></div>
-                                                                <div className="rounded-lg bg-white border border-slate-200 p-1.5 col-span-2 sm:col-span-1"><span className="block text-[9px] text-slate-400 font-bold">V-s/es</span><strong className="text-xs text-amber-700">{forms.vS}</strong></div>
+                                                            <div className="flex flex-wrap justify-center gap-1.5">
+                                                                <span className="rounded-lg bg-white border border-slate-200 px-2.5 py-1 text-xs font-bold text-slate-800">V1: {forms.v1}</span>
+                                                                <span className="rounded-lg bg-white border border-indigo-200 px-2.5 py-1 text-xs font-bold text-indigo-700">V2: {forms.v2}</span>
+                                                                <span className="rounded-lg bg-white border border-purple-200 px-2.5 py-1 text-xs font-bold text-purple-700">V3: {forms.v3}</span>
+                                                                <span className="rounded-lg bg-white border border-teal-200 px-2.5 py-1 text-xs font-bold text-teal-700">V-ing: {forms.vIng}</span>
+                                                                <span className="rounded-lg bg-white border border-amber-200 px-2.5 py-1 text-xs font-bold text-amber-700">V-s: {forms.vS}</span>
                                                             </div>
                                                         )}
-                                                        <p className="text-xs sm:text-sm text-slate-700 font-medium">{card.exen}</p>
-                                                        <p className="text-xs text-slate-500">{card.exbn}</p>
+                                                        <div className="space-y-1.5 rounded-xl bg-white/90 border border-indigo-100 p-3">
+                                                            {cardConv.lines.map((ln) => (
+                                                                <div key={ln.speaker} className="text-xs sm:text-sm">
+                                                                    <span className={`font-black mr-1.5 ${ln.speaker === 'A' ? 'text-indigo-700' : 'text-emerald-700'}`}>{ln.speaker}:</span>
+                                                                    <span className="font-bold text-slate-900">{ln.en}</span>
+                                                                    <span className="block text-[11px] text-slate-500 pl-4">{ln.bn}</span>
+                                                                </div>
+                                                            ))}
+                                                        </div>
                                                     </div>
                                                 ) : (
-                                                    <p className="mt-4 text-xs font-bold text-indigo-600">👆 অর্থ ও উদাহরণ দেখতে কার্ডে ক্লিক করুন</p>
+                                                    <p className="mt-4 text-xs font-bold text-indigo-600">👆 অর্থ ও কথোপকথন দেখতে কার্ডে ক্লিক করুন</p>
                                                 )}
                                             </div>
 
@@ -1285,71 +1346,109 @@ export default function ThreeThousandWordsApp() {
                                             </div>
                                         )}
 
-                                        {openWordSno === w.sno && (
-                                            <div className="lcbd-details" style={{ display: 'block' }}>
+                                        {openWordSno === w.sno && (() => {
+                                            const conv = buildWordConversation(w.word, w.mean, w.exen, w.exbn, w.primaryPos, w.topics);
+                                            return (
+                                            <div className="lcbd-details space-y-2.5" style={{ display: 'block' }}>
                                                 {recordingResult[w.sno] && (
                                                     <div dangerouslySetInnerHTML={{ __html: recordingResult[w.sno].html }} />
                                                 )}
 
+                                                {/* Unified Split Strip: British Pronunciation + Bengali Meaning */}
+                                                <div className="grid grid-cols-2 divide-x divide-slate-200/90 rounded-2xl border border-slate-200/90 bg-white overflow-hidden shadow-2xs">
+                                                    <div className="px-3 py-2.5">
+                                                        <span className="text-[10px] font-bold uppercase tracking-wide text-slate-400 block mb-0.5">ব্রিটিশ উচ্চারণ</span>
+                                                        <span className="text-[15.5px] sm:text-base font-extrabold text-rose-700 leading-snug block">{w.pron}</span>
+                                                    </div>
+                                                    <div className="px-3 py-2.5">
+                                                        <span className="text-[10px] font-bold uppercase tracking-wide text-slate-400 block mb-0.5">বাংলা অর্থ</span>
+                                                        <span className="text-[15.5px] sm:text-base font-extrabold text-slate-900 leading-snug block">{w.mean}</span>
+                                                    </div>
+                                                </div>
+
                                                 {verbForms && (
-                                                    <div className="mb-2 rounded-xl border border-indigo-200/80 bg-indigo-50/50 p-2">
+                                                    <div className="rounded-2xl border border-indigo-200/80 bg-indigo-50/50 p-2.5">
                                                         <div className="flex items-center justify-between gap-2 mb-1.5 px-0.5">
                                                             <span className="text-[10px] font-extrabold uppercase tracking-wider text-indigo-700">
-                                                                Verb Forms (ট্যাপে অডিও)
+                                                                🔥 Verb Forms (ট্যাপে অডিও)
                                                             </span>
                                                         </div>
                                                         <div className="flex flex-wrap gap-1.5">
-                                                            <button type="button" onClick={() => playRawText(verbForms.v1, w.sno)} className="inline-flex items-center gap-1 rounded-lg bg-white border border-slate-200 px-2.5 py-1 cursor-pointer hover:border-indigo-400 active:scale-95 transition">
+                                                            <button type="button" onClick={() => playRawText(verbForms.v1, w.sno)} className="inline-flex items-center gap-1 rounded-xl bg-white border border-slate-200 px-2.5 py-1 cursor-pointer hover:border-indigo-400 active:scale-95 transition">
                                                                 <span className="text-[9.5px] text-slate-400 font-bold">V1</span>
                                                                 <strong className="text-xs font-extrabold text-slate-900">{verbForms.v1}</strong>
                                                             </button>
-                                                            <button type="button" onClick={() => playRawText(verbForms.v2, w.sno)} className="inline-flex items-center gap-1 rounded-lg bg-white border border-indigo-200/70 px-2.5 py-1 cursor-pointer hover:border-indigo-400 active:scale-95 transition">
+                                                            <button type="button" onClick={() => playRawText(verbForms.v2, w.sno)} className="inline-flex items-center gap-1 rounded-xl bg-white border border-indigo-200/70 px-2.5 py-1 cursor-pointer hover:border-indigo-400 active:scale-95 transition">
                                                                 <span className="text-[9.5px] text-indigo-400 font-bold">V2</span>
                                                                 <strong className="text-xs font-extrabold text-indigo-700">{verbForms.v2}</strong>
                                                             </button>
-                                                            <button type="button" onClick={() => playRawText(verbForms.v3, w.sno)} className="inline-flex items-center gap-1 rounded-lg bg-white border border-purple-200/70 px-2.5 py-1 cursor-pointer hover:border-purple-400 active:scale-95 transition">
+                                                            <button type="button" onClick={() => playRawText(verbForms.v3, w.sno)} className="inline-flex items-center gap-1 rounded-xl bg-white border border-purple-200/70 px-2.5 py-1 cursor-pointer hover:border-purple-400 active:scale-95 transition">
                                                                 <span className="text-[9.5px] text-purple-400 font-bold">V3</span>
                                                                 <strong className="text-xs font-extrabold text-purple-700">{verbForms.v3}</strong>
                                                             </button>
-                                                            <button type="button" onClick={() => playRawText(verbForms.vIng, w.sno)} className="inline-flex items-center gap-1 rounded-lg bg-white border border-teal-200/70 px-2.5 py-1 cursor-pointer hover:border-teal-400 active:scale-95 transition">
+                                                            <button type="button" onClick={() => playRawText(verbForms.vIng, w.sno)} className="inline-flex items-center gap-1 rounded-xl bg-white border border-teal-200/70 px-2.5 py-1 cursor-pointer hover:border-teal-400 active:scale-95 transition">
                                                                 <span className="text-[9.5px] text-teal-500 font-bold">V-ing</span>
                                                                 <strong className="text-xs font-extrabold text-teal-700">{verbForms.vIng}</strong>
                                                             </button>
-                                                            <button type="button" onClick={() => playRawText(verbForms.vS, w.sno)} className="inline-flex items-center gap-1 rounded-lg bg-white border border-amber-200/70 px-2.5 py-1 cursor-pointer hover:border-amber-400 active:scale-95 transition">
+                                                            <button type="button" onClick={() => playRawText(verbForms.vS, w.sno)} className="inline-flex items-center gap-1 rounded-xl bg-white border border-amber-200/70 px-2.5 py-1 cursor-pointer hover:border-amber-400 active:scale-95 transition">
                                                                 <span className="text-[9.5px] text-amber-500 font-bold">V-s/es</span>
                                                                 <strong className="text-xs font-extrabold text-amber-700">{verbForms.vS}</strong>
                                                             </button>
                                                         </div>
                                                     </div>
                                                 )}
-                                                
-                                                <div className="lcbd-dgrid">
-                                                    <div className="lcbd-dcard">
-                                                        <span className="lcbd-dlabel">ব্রিটিশ উচ্চারণ</span>
-                                                        <span className="lcbd-pron">{w.pron}</span>
-                                                    </div>
-                                                    <div className="lcbd-dcard">
-                                                        <span className="lcbd-dlabel">বাংলা অর্থ</span>
-                                                        <span className="lcbd-mean">{w.mean}</span>
-                                                    </div>
-                                                </div>
-                                                
-                                                <div className="lcbd-exbox">
-                                                    <div className="flex items-center justify-between gap-2 mb-1">
-                                                        <span className="lcbd-exlabel" style={{ marginBottom: 0 }}>Example</span>
+
+                                                {/* 2-Line Real-Life Conversation Card */}
+                                                <div className="rounded-2xl border border-slate-200/90 bg-white p-2.5 sm:p-3 space-y-2 shadow-2xs">
+                                                    <div className="flex items-center justify-between gap-2 pb-1.5 border-b border-slate-100">
+                                                        <div className="flex items-center gap-1.5 min-w-0">
+                                                            <span className="text-[10.5px] font-extrabold uppercase tracking-wide text-indigo-700">💬 বাস্তব কথোপকথন</span>
+                                                            <span className="text-[10px] font-bold text-slate-400 truncate hidden sm:inline">· {conv.contextLabel}</span>
+                                                        </div>
                                                         <button
                                                             type="button"
-                                                            onClick={() => playRawText(w.exen, w.sno)}
-                                                            className="text-[11px] font-bold text-indigo-700 bg-white border border-indigo-200 px-2 py-0.5 rounded-lg hover:bg-indigo-50 cursor-pointer"
+                                                            onClick={() => playConversation(conv.lines.map(l => l.en), w.sno)}
+                                                            className="shrink-0 text-[11px] font-extrabold text-indigo-700 bg-indigo-50 border border-indigo-200/80 px-2.5 py-1 rounded-xl hover:bg-indigo-100 active:scale-95 transition cursor-pointer"
                                                         >
-                                                            🔊 বাক্য শুনুন
+                                                            🔊 সংলাপ শুনুন
                                                         </button>
                                                     </div>
-                                                    <span className="lcbd-exen">{w.exen}</span>
-                                                    <span className="lcbd-exbn">অনুবাদ: {w.exbn}</span>
+
+                                                    <div className="space-y-1.5">
+                                                        {conv.lines.map((line) => (
+                                                            <div
+                                                                key={line.speaker}
+                                                                className={`flex items-start gap-2 rounded-xl px-2.5 py-2 border ${
+                                                                    line.speaker === 'A'
+                                                                        ? 'bg-[#FAF9F6] border-slate-200/70'
+                                                                        : 'bg-indigo-50/45 border-indigo-100'
+                                                                }`}
+                                                            >
+                                                                <span className={`w-5 h-5 rounded-full text-[10px] font-extrabold flex items-center justify-center shrink-0 mt-0.5 ${
+                                                                    line.speaker === 'A'
+                                                                        ? 'bg-slate-800 text-white'
+                                                                        : 'bg-indigo-600 text-white'
+                                                                }`}>
+                                                                    {line.speaker}
+                                                                </span>
+                                                                <div className="flex-1 min-w-0">
+                                                                    <p className="text-[13.5px] sm:text-sm font-bold text-slate-900 leading-snug">{line.en}</p>
+                                                                    <p className="text-[12px] font-medium text-slate-600 leading-snug mt-0.5">{line.bn}</p>
+                                                                </div>
+                                                                <button
+                                                                    type="button"
+                                                                    title="এই লাইনটি শুনুন"
+                                                                    onClick={() => playRawText(line.en, w.sno)}
+                                                                    className="w-7 h-7 rounded-full bg-white border border-slate-200 text-xs flex items-center justify-center shrink-0 hover:border-indigo-400 active:scale-90 transition cursor-pointer"
+                                                                >
+                                                                    🔊
+                                                                </button>
+                                                            </div>
+                                                        ))}
+                                                    </div>
                                                 </div>
 
-                                                <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
+                                                <div className="flex flex-wrap items-center justify-between gap-2 pt-0.5">
                                                     <div className="flex flex-wrap gap-1.5">
                                                         {w.topics.slice(0, 3).map((tKey) => {
                                                             const tMeta = TOPIC_LIST.find(t => t.id === tKey);
@@ -1375,17 +1474,18 @@ export default function ThreeThousandWordsApp() {
                                                     <button
                                                         type="button"
                                                         onClick={() => toggleMastered(w.sno)}
-                                                        className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ml-auto ${
+                                                        className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ml-auto active:scale-95 ${
                                                             isMastered
                                                                 ? 'bg-emerald-600 text-white border-emerald-600'
                                                                 : 'bg-white text-slate-700 border-slate-200 hover:bg-emerald-50'
                                                         }`}
                                                     >
-                                                        {isMastered ? '✓ মুখস্থ সম্পন্ন' : '✓ মুখস্থ হিসেবে মার্ক করুন'}
+                                                        {isMastered ? '✓ মুখস্থ সম্পন্ন' : '✓ মুখস্থ মার্ক'}
                                                     </button>
                                                 </div>
                                             </div>
-                                        )}
+                                            );
+                                        })()}
                                     </div>
                                     );
                                 })}

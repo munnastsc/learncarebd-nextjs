@@ -446,3 +446,280 @@ export function selectDemoWords<T extends { word: string }>(allWords: T[], limit
 
     return picked;
 }
+
+export interface WordConversationLine {
+    speaker: 'A' | 'B';
+    en: string;
+    bn: string;
+}
+
+export interface WordConversation {
+    contextLabel: string;
+    lines: [WordConversationLine, WordConversationLine];
+}
+
+const CURATED_CONVERSATIONS: Record<string, WordConversation> = {
+    announce: {
+        contextLabel: '🏫 ক্যাম্পাস / দৈনন্দিন ঘোষণা',
+        lines: [
+            { speaker: 'A', en: 'Did you hear the new notice from the principal?', bn: 'অধ্যক্ষের নতুন নোটিশটা কি শুনেছো?' },
+            { speaker: 'B', en: 'Yes! The school announced a holiday for tomorrow.', bn: 'হ্যাঁ! স্কুল আগামীকালের জন্য ছুটি ঘোষণা করেছে।' },
+        ],
+    },
+    wait: {
+        contextLabel: '⏱️ দৈনন্দিন অপেক্ষা',
+        lines: [
+            { speaker: 'A', en: 'Hold on a second—please wait here for me.', bn: 'একটু দাঁড়াও—দয়া করে আমার জন্য এখানে অপেক্ষা করো।' },
+            { speaker: 'B', en: 'No problem, take your time. I will wait right here.', bn: 'সমস্যা নেই, ধীরেসুস্থে আসো। আমি এখানেই অপেক্ষা করছি।' },
+        ],
+    },
+    achieve: {
+        contextLabel: '🎯 লক্ষ্য ও সাফল্য',
+        lines: [
+            { speaker: 'A', en: 'You studied so hard all year! How does it feel?', bn: 'তুমি সারা বছর এত পরিশ্রম করেছো! এখন কেমন লাগছে?' },
+            { speaker: 'B', en: 'Amazing! I finally managed to achieve my target.', bn: 'দারুণ! অবশেষে আমি আমার লক্ষ্য অর্জন করতে পেরেছি।' },
+        ],
+    },
+    speak: {
+        contextLabel: '🗣️ ইংরেজি কথাবার্তা',
+        lines: [
+            { speaker: 'A', en: 'Can you speak English clearly in meetings?', bn: 'তুমি কি মিটিংয়ে স্পষ্টভাবে ইংরেজি বলতে পারো?' },
+            { speaker: 'B', en: 'Yes, I practice daily so I can speak fluently.', bn: 'হ্যাঁ, সাবলীলভাবে কথা বলতে আমি প্রতিদিন অনুশীলন করি।' },
+        ],
+    },
+    write: {
+        contextLabel: '✍️ লেখালেখি ও কাজ',
+        lines: [
+            { speaker: 'A', en: 'Did you write down today’s homework notes?', bn: 'তুমি কি আজকের হোমওয়ার্কের নোটগুলো লিখে নিয়েছো?' },
+            { speaker: 'B', en: 'Sure, let me write the final point right now.', bn: 'হ্যাঁ, এখনই শেষ পয়েন্টটা লিখে নিচ্ছি।' },
+        ],
+    },
+    study: {
+        contextLabel: '📚 পড়াশোনা',
+        lines: [
+            { speaker: 'A', en: 'Where do you usually study in the evening?', bn: 'সন্ধ্যায় তুমি সাধারণত কোথায় পড়াশোনা করো?' },
+            { speaker: 'B', en: 'I usually study quietly in my room after tea.', bn: 'চায়ের পর আমি সাধারণত নিজের রুমে নিরিবিলি পড়াশোনা করি।' },
+        ],
+    },
+    go: {
+        contextLabel: '🚶 যাতায়াত ও পরিকল্পনা',
+        lines: [
+            { speaker: 'A', en: 'Are you ready to go to the market now?', bn: 'তুমি কি এখন বাজারে যাওয়ার জন্য প্রস্তুত?' },
+            { speaker: 'B', en: 'Yes, let’s go before it gets too crowded.', bn: 'হ্যাঁ, ভিড় বাড়ার আগেই চলো রওনা দিই।' },
+        ],
+    },
+    work: {
+        contextLabel: '💼 অফিস ও ক্যারিয়ার',
+        lines: [
+            { speaker: 'A', en: 'What time do you finish work on weekdays?', bn: 'কর্মদিবসে তুমি কয়টার সময় কাজ শেষ করো?' },
+            { speaker: 'B', en: 'I normally work until 5 p.m. and then head home.', bn: 'আমি সাধারণত বিকাল ৫টা পর্যন্ত কাজ করে বাসায় ফিরি।' },
+        ],
+    },
+    ability: {
+        contextLabel: '💪 দক্ষতা',
+        lines: [
+            { speaker: 'A', en: 'Why did they select Rina for the team lead role?', bn: 'তারা রিনাকে টিম লিডের জন্য বেছে নিল কেন?' },
+            { speaker: 'B', en: 'Because she has the ability to solve problems calmly.', bn: 'কারণ শান্ত মাথায় সমস্যা সমাধান করার সক্ষমতা ওর আছে।' },
+        ],
+    },
+    able: {
+        contextLabel: '✅ সক্ষমতা',
+        lines: [
+            { speaker: 'A', en: 'Will you be able to join the live class tonight?', bn: 'আজ রাতে লাইভ ক্লাসে কি তুমি যোগ দিতে পারবে?' },
+            { speaker: 'B', en: 'Yes, I’ll finish dinner early so I’m able to join.', bn: 'হ্যাঁ, রাতের খাবার আগে সেরে নেব যাতে যোগ দিতে পারি।' },
+        ],
+    },
+    advice: {
+        contextLabel: '🤝 পরামর্শ',
+        lines: [
+            { speaker: 'A', en: 'I feel nervous before my IELTS speaking test.', bn: 'IELTS স্পিকিং পরীক্ষার আগে আমার খুব নার্ভাস লাগছে।' },
+            { speaker: 'B', en: 'Take my advice: speak slowly and stay relaxed.', bn: 'আমার পরামর্শ নাও: ধীরেসুস্থে ও চাপমুক্ত হয়ে কথা বলো।' },
+        ],
+    },
+    breakfast: {
+        contextLabel: '🍳 সকালের খাবার',
+        lines: [
+            { speaker: 'A', en: 'What did you have for breakfast this morning?', bn: 'আজ সকালে নাশতায় কী খেয়েছো?' },
+            { speaker: 'B', en: 'I had eggs, toast, and tea for breakfast.', bn: 'সকালের নাশতায় ডিম, টোস্ট আর চা খেয়েছি।' },
+        ],
+    },
+    business: {
+        contextLabel: '📈 ব্যবসা',
+        lines: [
+            { speaker: 'A', en: 'How is your uncle’s online business doing now?', bn: 'তোমার চাচার অনলাইন ব্যবসা এখন কেমন চলছে?' },
+            { speaker: 'B', en: 'Great! His business grew a lot this year.', bn: 'দারুণ! এ বছর ওনার ব্যবসা অনেক এগিয়েছে।' },
+        ],
+    },
+    doctor: {
+        contextLabel: '🩺 স্বাস্থ্য ও চিকিৎসা',
+        lines: [
+            { speaker: 'A', en: 'Your cough sounds serious. Have you seen a doctor?', bn: 'তোমার কাশিটা বেশি মনে হচ্ছে। ডাক্তার দেখিয়েছো কি?' },
+            { speaker: 'B', en: 'Yes, I have an appointment with the doctor at 6.', bn: 'হ্যাঁ, সন্ধ্যা ৬টায় ডাক্তারের সাথে অ্যাপয়েন্টমেন্ট আছে।' },
+        ],
+    },
+    education: {
+        contextLabel: '🎓 শিক্ষা',
+        lines: [
+            { speaker: 'A', en: 'Why do parents invest so much in education?', bn: 'বাবা-মা শিক্ষার পেছনে এত গুরুত্ব দেন কেন?' },
+            { speaker: 'B', en: 'Because quality education opens every door in life.', bn: 'কারণ মানসম্মত শিক্ষা জীবনের সব দুয়ার খুলে দেয়।' },
+        ],
+    },
+    travel: {
+        contextLabel: '✈️ ভ্রমণ',
+        lines: [
+            { speaker: 'A', en: 'Do you like to travel by train or by bus?', bn: 'তুমি ট্রেনে ভ্রমণ করতে ভালোবাসো নাকি বাসে?' },
+            { speaker: 'B', en: 'I love to travel by train because it feels relaxing.', bn: 'ট্রেনে ভ্রমণ করতে আমার খুব ভালো লাগে, আরামদায়ক।' },
+        ],
+    },
+    computer: {
+        contextLabel: '💻 প্রযুক্তি',
+        lines: [
+            { speaker: 'A', en: 'Is your computer working faster after the update?', bn: 'আপডেটের পর তোমার কম্পিউটার কি এখন দ্রুত কাজ করছে?' },
+            { speaker: 'B', en: 'Much faster! Now I use my computer smoothly all day.', bn: 'অনেক দ্রুত! এখন সারাদিন নির্বিঘ্নে কাজ করতে পারি।' },
+        ],
+    },
+    happy: {
+        contextLabel: '😊 অনুভূতি',
+        lines: [
+            { speaker: 'A', en: 'You look really happy today—what’s the good news?', bn: 'আজ তোমাকে খুব খুশি দেখাচ্ছে—ভালো খবর কী?' },
+            { speaker: 'B', en: 'I’m super happy because I passed my exam!', bn: 'আমি পরীক্ষায় পাস করেছি, তাই মনটা ভীষণ ভালো!' },
+        ],
+    },
+    government: {
+        contextLabel: '🏛️ সমাজ ও প্রশাসন',
+        lines: [
+            { speaker: 'A', en: 'Did the government announce any new digital project?', bn: 'সরকার কি কোনো নতুন ডিজিটাল প্রকল্প ঘোষণা করেছে?' },
+            { speaker: 'B', en: 'Yes, the government launched free IT training centers.', bn: 'হ্যাঁ, সরকার ফ্রি আইটি প্রশিক্ষণ কেন্দ্র চালু করেছে।' },
+        ],
+    },
+    actually: {
+        contextLabel: '💬 বাস্তব কথা',
+        lines: [
+            { speaker: 'A', en: 'Did you think learning English takes many years?', bn: 'তুমি কি ভাবতে ইংরেজি শিখতে অনেক বছর লাগে?' },
+            { speaker: 'B', en: 'Actually, practicing 20 minutes daily changes everything.', bn: 'আসলে, প্রতিদিন ২০ মিনিট চর্চা করলেই সব বদলে যায়।' },
+        ],
+    },
+    abandon: {
+        contextLabel: '🚪 সিদ্ধান্ত ও ত্যাগ',
+        lines: [
+            { speaker: 'A', en: 'Why did they decide to abandon the old plan?', bn: 'তারা পুরনো পরিকল্পনাটা বাদ দেওয়ার সিদ্ধান্ত নিল কেন?' },
+            { speaker: 'B', en: 'It cost too much, so we had to abandon it.', bn: 'খরচ অনেক বেশি হচ্ছিল, তাই সেটা বাদ দিতে হলো।' },
+        ],
+    },
+    important: {
+        contextLabel: '⭐ গুরুত্ব',
+        lines: [
+            { speaker: 'A', en: 'Is vocabulary really important for spoken English?', bn: 'স্পোকেন ইংরেজির জন্য ভোকাবুলারি কি আসলেই গুরুত্বপূর্ণ?' },
+            { speaker: 'B', en: 'Yes, daily words are very important to speak clearly.', bn: 'হ্যাঁ, স্পষ্টভাবে কথা বলার জন্য দৈনন্দিন শব্দ জানা খুব জরুরি।' },
+        ],
+    },
+};
+
+const TOPIC_LEAD_INS: Record<TopicKey, { en: string; bn: string; label: string }> = {
+    home_daily: { label: '🏠 দৈনন্দিন আলাপ', en: 'How is your day going so far?', bn: 'আজ তোমার দিনটা কেমন যাচ্ছে?' },
+    education_study: { label: '🎓 পড়াশোনা ও ক্লাস', en: 'Any updates from class or study today?', bn: 'আজ ক্লাস বা পড়াশোনার কী খবর?' },
+    work_business: { label: '💼 কাজ ও অফিস', en: 'How did things go at work today?', bn: 'আজ অফিস বা কাজের অবস্থা কেমন?' },
+    food_dining: { label: '🍽️ খাবার ও রান্না', en: 'What is on the menu for today?', bn: 'আজ খাবারের মেনুতে কী আছে?' },
+    health_body: { label: '🩺 স্বাস্থ্য ও যত্ন', en: 'How are you feeling physically today?', bn: 'আজ শরীর ও স্বাস্থ্য কেমন লাগছে?' },
+    travel_transport: { label: '✈️ ভ্রমণ ও যাতায়াত', en: 'How is your travel plan looking?', bn: 'তোমার ভ্রমণ বা যাতায়াতের কী অবস্থা?' },
+    communication_action: { label: '💬 বাস্তব কথোপকথন', en: 'Tell me quickly—what happened next?', bn: 'দ্রুত বলো তো—তারপর কী ঘটলো?' },
+    emotion_character: { label: '😊 অনুভূতি ও আচরণ', en: 'How does everyone feel about it?', bn: 'বিষয়টি নিয়ে সবার অনুভূতি কেমন?' },
+    nature_weather: { label: '🌿 প্রকৃতি ও আবহাওয়া', en: 'What is it like outside right now?', bn: 'এখন বাইরের পরিবেশ ও আবহাওয়া কেমন?' },
+    tech_media: { label: '💻 প্রযুক্তি ও মিডিয়া', en: 'Did you check it online or on your phone?', bn: 'অনলাইনে বা ফোনে বিষয়টা দেখেছো কি?' },
+    society_law: { label: '🏛️ সমাজ ও সংবাদ', en: 'Did you hear the latest news about this?', bn: 'এই বিষয়ের নতুন খবরটা শুনেছো কি?' },
+    shopping_clothing: { label: '🛍️ কেনাকাটা', en: 'Did you find what you needed at the shop?', bn: 'দোকানে যা দরকার ছিল তা কি পেয়েছো?' },
+    sports_leisure: { label: '⚽ খেলাধুলা ও অবসর', en: 'What are you doing in your free time?', bn: 'অবসর সময়ে কী করছো?' },
+    time_numbers: { label: '⏰ সময় ও হিসাব', en: 'When did all of this take place?', bn: 'এই সবকিছু কখন ঘটেছে?' },
+};
+
+/**
+ * Generates a realistic 2-line (Speaker A / Speaker B) conversation for any Oxford 3000 word.
+ */
+export function buildWordConversation(
+    word: string,
+    mean: string,
+    exen: string,
+    exbn: string,
+    primaryPos: PosCategory,
+    topics: TopicKey[],
+): WordConversation {
+    const cleanKey = word.toLowerCase().replace(/[0-9]+$/g, '').trim();
+    const curated = CURATED_CONVERSATIONS[cleanKey];
+    if (curated) return curated;
+
+    const cleanExEn = (exen || '').trim();
+    const cleanExBn = (exbn || '').trim();
+    const topicKey = topics[0] || 'home_daily';
+    const lead = TOPIC_LEAD_INS[topicKey];
+
+    if (!cleanExEn) {
+        return {
+            contextLabel: lead.label,
+            lines: [
+                {
+                    speaker: 'A',
+                    en: `How do we use "${cleanKey}" in daily English?`,
+                    bn: `দৈনন্দিন ইংরেজিতে আমরা "${cleanKey}" (${mean}) কীভাবে ব্যবহার করি?`,
+                },
+                {
+                    speaker: 'B',
+                    en: primaryPos === 'verb'
+                        ? `You can say: "I want to ${cleanKey} right now."`
+                        : `You can say: "This ${cleanKey} is very helpful today."`,
+                    bn: primaryPos === 'verb'
+                        ? `বলতে পারো: "আমি এখনই ${mean} চাই।"`
+                        : `বলতে পারো: "আজ এটি (${mean}) বেশ উপকারী।"`,
+                },
+            ],
+        };
+    }
+
+    // Case 1: The example sentence itself is a question
+    if (cleanExEn.endsWith('?')) {
+        const lowerQ = cleanExEn.toLowerCase();
+        const reply = /^(can|could|would|will|may)\b/.test(lowerQ)
+            ? { en: 'Yes, of course! Let us do that right away.', bn: 'হ্যাঁ, অবশ্যই! চলো এখনই সেটা করি।' }
+            : /^(do|does|did|are|is|was|were|have|has)\b/.test(lowerQ)
+                ? { en: 'Yes, definitely—everything is clear now.', bn: 'হ্যাঁ, অবশ্যই—বিষয়টা এখন পুরোপুরি পরিষ্কার।' }
+                : { en: 'Good question! Let me explain it simply.', bn: 'ভালো প্রশ্ন! আমি সহজভাবে বিষয়টি বুঝিয়ে বলছি।' };
+
+        return {
+            contextLabel: lead.label,
+            lines: [
+                { speaker: 'A', en: cleanExEn, bn: cleanExBn || `${word} নিয়ে প্রশ্ন।` },
+                { speaker: 'B', en: reply.en, bn: reply.bn },
+            ],
+        };
+    }
+
+    // Case 2: Imperative / direct request
+    if (/^(please|wait|stop|look|don't|do not|try|keep|take|check|speak|listen|remember|be|stay|come|go)\b/i.test(cleanExEn)) {
+        return {
+            contextLabel: lead.label,
+            lines: [
+                { speaker: 'A', en: cleanExEn, bn: cleanExBn || `${mean} করতে বলা হচ্ছে।` },
+                { speaker: 'B', en: 'Sure, got it! I will do that right away.', bn: 'ঠিক আছে, বুঝেছি! আমি এখনই তা করছি।' },
+            ],
+        };
+    }
+
+    // Case 3: Statement — pair natural contextual question + the example sentence as the authentic answer
+    const firstPersonLead = /^(i|we|my|our|i'm|we're|i've)\b/i.test(cleanExEn)
+        ? { en: lead.en, bn: lead.bn }
+        : {
+            en: topicKey === 'communication_action'
+                ? 'Did you see or hear what happened?'
+                : lead.en,
+            bn: topicKey === 'communication_action'
+                ? 'কী ঘটেছে তা কি দেখেছো বা শুনেছো?'
+                : lead.bn,
+        };
+
+    return {
+        contextLabel: lead.label,
+        lines: [
+            { speaker: 'A', en: firstPersonLead.en, bn: firstPersonLead.bn },
+            { speaker: 'B', en: cleanExEn, bn: cleanExBn || `${word} (${mean})` },
+        ],
+    };
+}

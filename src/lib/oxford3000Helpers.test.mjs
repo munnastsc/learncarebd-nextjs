@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parsePosTags, getVerbForms, getVerbImportanceRank, classifyWordTopics, selectDemoWords } from './oxford3000Helpers.ts';
+import { parsePosTags, getVerbForms, getVerbImportanceRank, classifyWordTopics, selectDemoWords, buildWordConversation } from './oxford3000Helpers.ts';
 
 test('parsePosTags parses single and multi-POS CSV strings cleanly', () => {
     assert.deepEqual(parsePosTags('(n)'), { posList: ['noun'], primaryPos: 'noun' });
@@ -56,4 +56,16 @@ test('selectDemoWords prioritizes curated showcase words and caps at limit', () 
     assert.equal(demo[1].word, 'Speak');
     assert.equal(demo[2].word, 'Doctor');
     assert.equal(demo.filter(w => w.word.startsWith('Achieve')).length, 1);
+});
+
+test('buildWordConversation generates 2-line A/B conversations with Bangla translations', () => {
+    const conv1 = buildWordConversation('Announce', 'ঘোষণা করা', 'The school announced a holiday.', 'স্কুলটি ছুটির ঘোষণা করলো।', 'verb', ['education_study']);
+    assert.equal(conv1.lines.length, 2);
+    assert.equal(conv1.lines[0].speaker, 'A');
+    assert.equal(conv1.lines[1].speaker, 'B');
+    assert.ok(conv1.lines[1].en.toLowerCase().includes('announced'));
+
+    const conv2 = buildWordConversation('Customword', 'নমুনা', 'Can you help me today?', 'আজ কি তুমি আমাকে সাহায্য করতে পারবে?', 'noun', ['work_business']);
+    assert.equal(conv2.lines[0].en, 'Can you help me today?');
+    assert.equal(conv2.lines[1].speaker, 'B');
 });
