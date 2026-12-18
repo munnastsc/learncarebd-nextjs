@@ -659,121 +659,160 @@ export default function ThreeThousandWordsApp() {
     };
 
     return (
-        <div className="min-h-screen bg-[#FAF9F6]">
+        <div className="min-h-screen bg-[#FAF9F6] pb-24 md:pb-10">
             <Navbar />
-            <div className="py-5 sm:py-10 px-3 sm:px-4">
+            <div className="py-3.5 sm:py-8 px-3 sm:px-5">
             <style dangerouslySetInnerHTML={{__html: `
-                .lcbd-wrap * { box-sizing: border-box; }
-                .lcbd-header { background: #ffffff; border: 1px solid #e2e8f0; padding: 24px 20px; border-radius: 22px; box-shadow: 0 4px 20px rgba(15,23,42,0.04); margin-bottom: 14px; }
-                .lcbd-header h2 { color: #0f172a; font-size: 24px; font-weight: 800; font-family: 'Hind Siliguri', sans-serif; letter-spacing: -0.3px; margin: 0; }
-                .lcbd-header p { color: #475569; font-size: 13px; margin-top: 6px; font-family: 'Hind Siliguri', sans-serif; }
-                .lcbd-wrap { font-family: 'Inter', sans-serif; max-width: 920px; margin: 0 auto; }
-                .lcbd-body { padding: 4px 0 40px; background: transparent; min-height: 500px; }
-                .lcbd-sw { position: relative; margin-bottom: 12px; }
-                .lcbd-sw-icon { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); font-size: 15px; pointer-events: none; z-index: 1; line-height: 1; }
-                .lcbd-search { width: 100%; padding: 13px 16px 13px 44px; border: 1.5px solid #e2e8f0; border-radius: 14px; font-size: 14px; font-family: 'Inter', sans-serif; outline: none; background: white; box-shadow: 0 2px 8px rgba(15,23,42,0.03); transition: border-color 0.2s, box-shadow 0.2s; color: #0f172a; }
-                .lcbd-search:focus { border-color: #4f46e5; box-shadow: 0 0 0 3px rgba(79,70,229,0.1); }
-                .lcbd-alpha { display: flex; flex-wrap: wrap; gap: 5px; justify-content: center; margin-bottom: 14px; background: white; padding: 10px 12px; border-radius: 16px; border: 1px solid #e2e8f0; box-shadow: 0 2px 8px rgba(15,23,42,0.03); }
-                .lcbd-lbtn { padding: 6px 10px; border: 1px solid #e2e8f0; background: #faf9f6; color: #475569; cursor: pointer; border-radius: 8px; font-weight: 700; font-size: 12px; transition: all 0.15s; font-family: 'Inter', sans-serif; line-height: 1; }
+                .lcbd-wrap * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+                .no-scrollbar::-webkit-scrollbar { display: none; }
+                .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+                .lcbd-wrap { font-family: 'Plus Jakarta Sans', 'Kalpurush', -apple-system, BlinkMacSystemFont, sans-serif; max-width: 820px; margin: 0 auto; }
+                .lcbd-header { background: #ffffff; border: 1px solid rgba(15,23,42,0.08); padding: 18px 16px; border-radius: 24px; box-shadow: 0 8px 28px rgba(15,23,42,0.045); margin-bottom: 14px; position: relative; overflow: hidden; }
+                .lcbd-header::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #4f46e5, #0d9488, #f59e0b); }
+                .lcbd-header h2 { color: #0f172a; font-size: 21px; font-weight: 800; font-family: 'Kalpurush', 'Plus Jakarta Sans', sans-serif; letter-spacing: -0.02em; margin: 0; line-height: 1.25; }
+                .lcbd-header p { color: #475569; font-size: 12.5px; margin-top: 4px; font-family: 'Kalpurush', 'Plus Jakarta Sans', sans-serif; line-height: 1.45; }
+                .lcbd-body { padding: 2px 0 32px; background: transparent; min-height: 480px; }
+                .lcbd-sw { position: relative; margin-bottom: 10px; }
+                .lcbd-sw-icon { position: absolute; left: 15px; top: 50%; transform: translateY(-50%); font-size: 15px; pointer-events: none; z-index: 1; line-height: 1; }
+                .lcbd-search { width: 100%; padding: 13px 16px 13px 42px; border: 1.5px solid rgba(15,23,42,0.1); border-radius: 16px; font-size: 14px; font-family: 'Plus Jakarta Sans', 'Kalpurush', sans-serif; outline: none; background: #ffffff; box-shadow: 0 2px 10px rgba(15,23,42,0.03); transition: border-color 0.2s, box-shadow 0.2s; color: #0f172a; }
+                .lcbd-search:focus { border-color: #4f46e5; box-shadow: 0 0 0 4px rgba(79,70,229,0.1); }
+                .lcbd-alpha { display: flex; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; gap: 6px; justify-content: flex-start; margin-bottom: 12px; background: #ffffff; padding: 9px 10px; border-radius: 16px; border: 1px solid rgba(15,23,42,0.08); box-shadow: 0 2px 8px rgba(15,23,42,0.025); scrollbar-width: none; }
+                .lcbd-alpha::-webkit-scrollbar { display: none; }
+                .lcbd-lbtn { flex-shrink: 0; min-width: 34px; height: 32px; padding: 0 10px; border: 1px solid rgba(15,23,42,0.08); background: #faf9f6; color: #475569; cursor: pointer; border-radius: 10px; font-weight: 800; font-size: 12px; transition: all 0.15s; font-family: 'Plus Jakarta Sans', 'Kalpurush', sans-serif; line-height: 1; display: inline-flex; align-items: center; justify-content: center; }
                 .lcbd-lbtn:hover { border-color: #4f46e5; color: #4f46e5; background: #eef2ff; }
-                .lcbd-lbtn.active { background: #0f172a; color: white; border-color: #0f172a; box-shadow: 0 2px 6px rgba(15,23,42,0.2); }
-                .lcbd-item { background: white; border: 1px solid #e2e8f0; margin-bottom: 10px; border-radius: 16px; overflow: hidden; box-shadow: 0 2px 8px rgba(15,23,42,0.03); transition: box-shadow 0.2s, border-color 0.15s; }
-                .lcbd-item:hover { border-color: #c7d2fe; box-shadow: 0 6px 18px rgba(79,70,229,0.08); }
-                .lcbd-head { padding: 13px 14px; display: flex; align-items: center; cursor: pointer; gap: 8px; border-left: 4px solid #4f46e5; transition: background 0.15s; }
-                .lcbd-head:hover { background: #faf9f6; }
-                .lcbd-sno { font-size: 11px; color: #64748b; font-weight: 800; min-width: 30px; font-family: 'Inter', sans-serif; flex-shrink: 0; line-height: 1; text-align: center; background: #faf9f6; border: 1px solid #e2e8f0; border-radius: 8px; padding: 5px 4px; }
-                .lcbd-wstack { flex: 1; min-width: 0; padding-right: 6px; }
+                .lcbd-lbtn.active { background: #0f172a; color: white; border-color: #0f172a; box-shadow: 0 3px 8px rgba(15,23,42,0.2); }
+                .lcbd-item { background: #ffffff; border: 1px solid rgba(15,23,42,0.08); margin-bottom: 10px; border-radius: 20px; overflow: hidden; box-shadow: 0 3px 12px rgba(15,23,42,0.03); transition: transform 0.15s ease, box-shadow 0.2s, border-color 0.15s; }
+                .lcbd-item:hover { border-color: #c7d2fe; box-shadow: 0 8px 22px rgba(79,70,229,0.08); }
+                .lcbd-head { padding: 13px 14px; display: flex; align-items: center; cursor: pointer; gap: 10px; transition: background 0.15s; }
+                .lcbd-head:active { background: #f8fafc; }
+                .lcbd-sno { font-size: 11px; color: #4f46e5; font-weight: 800; min-width: 30px; height: 30px; font-family: 'Plus Jakarta Sans', sans-serif; flex-shrink: 0; line-height: 1; display: flex; align-items: center; justify-content: center; background: #eef2ff; border: 1px solid #e0e7ff; border-radius: 10px; padding: 0 5px; }
+                .lcbd-wstack { flex: 1; min-width: 0; padding-right: 4px; }
                 .lcbd-wrow { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-                .lcbd-wmain { font-weight: 800; color: #0f172a; font-size: 18px; line-height: 1.25; word-break: break-word; }
+                .lcbd-wmain { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; color: #0f172a; font-size: 18px; line-height: 1.2; letter-spacing: -0.02em; word-break: break-word; }
                 .lcbd-wextra { font-size: 11px; color: #64748b; font-style: italic; flex-shrink: 0; }
-                .lcbd-ipa { display: block; color: #4338ca; font-style: italic; font-size: 12.5px; margin-top: 3px; word-break: break-word; line-height: 1.35; }
-                .lcbd-btns { display: flex; gap: 6px; flex-shrink: 0; }
-                .lcbd-sbtn { font-size: 14px; color: white; background: linear-gradient(135deg, #4f46e5, #6366f1); border: none; border-radius: 50%; width: 35px; height: 35px; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(79,70,229,0.25); transition: transform 0.15s; flex-shrink: 0; }
-                .lcbd-sbtn:hover { transform: scale(1.08); }
-                .lcbd-mbtn { font-size: 14px; color: white; background: linear-gradient(135deg, #059669, #10b981); border: none; border-radius: 50%; width: 35px; height: 35px; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(5,150,105,0.25); transition: transform 0.15s; flex-shrink: 0; }
-                .lcbd-mbtn:hover { transform: scale(1.08); }
-                .lcbd-mbtn.recording { background: linear-gradient(135deg, #ef4444, #dc2626); box-shadow: 0 2px 8px rgba(239,68,68,0.4); animation: lcbd-pulse 1s infinite; }
-                @keyframes lcbd-pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.15)} }
-                .lcbd-details { padding: 14px 16px 16px; background: #faf9f6; border-top: 1px solid #e2e8f0; }
+                .lcbd-ipa { display: block; color: #4338ca; font-size: 12.5px; margin-top: 3px; word-break: break-word; line-height: 1.4; font-family: 'Plus Jakarta Sans', 'Kalpurush', sans-serif; }
+                .lcbd-btns { display: flex; gap: 6px; flex-shrink: 0; align-items: center; }
+                .lcbd-sbtn { font-size: 14px; color: white; background: linear-gradient(135deg, #4f46e5, #6366f1); border: none; border-radius: 50%; width: 36px; height: 36px; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 10px rgba(79,70,229,0.28); transition: transform 0.14s; flex-shrink: 0; }
+                .lcbd-sbtn:active { transform: scale(0.9); }
+                .lcbd-mbtn { font-size: 14px; color: white; background: linear-gradient(135deg, #059669, #10b981); border: none; border-radius: 50%; width: 36px; height: 36px; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 10px rgba(5,150,105,0.28); transition: transform 0.14s; flex-shrink: 0; }
+                .lcbd-mbtn:active { transform: scale(0.9); }
+                .lcbd-mbtn.recording { background: linear-gradient(135deg, #ef4444, #dc2626); box-shadow: 0 3px 12px rgba(239,68,68,0.45); animation: lcbd-pulse 1s infinite; }
+                @keyframes lcbd-pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.14)} }
+                .lcbd-details { padding: 14px 15px 16px; background: #faf9f6; border-top: 1px solid rgba(15,23,42,0.08); }
                 .lcbd-dgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
-                @media(max-width:540px){ .lcbd-dgrid { grid-template-columns: 1fr; } .lcbd-details { padding: 12px; } .lcbd-wmain { font-size: 16.5px; } .lcbd-header { padding: 18px 14px; } }
-                .lcbd-dcard { background: white; border: 1px solid #e2e8f0; border-radius: 12px; padding: 11px 13px; }
-                .lcbd-dlabel { font-size: 10px; color: #64748b; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; display: block; margin-bottom: 4px; }
-                .lcbd-pron { color: #b91c1c; font-weight: 700; font-size: 18px; font-family: 'Hind Siliguri', sans-serif; }
-                .lcbd-mean { color: #0f172a; font-weight: 700; font-size: 17px; font-family: 'Hind Siliguri', sans-serif; }
-                .lcbd-exbox { background: #ffffff; padding: 13px 15px; border-radius: 12px; border: 1px solid #e2e8f0; border-left: 4px solid #4f46e5; }
+                @media(min-width:768px){ .lcbd-alpha { flex-wrap: wrap; justify-content: center; } .lcbd-header { padding: 22px 22px; } }
+                @media(max-width:540px){ .lcbd-dgrid { grid-template-columns: 1fr; } .lcbd-details { padding: 12px; } .lcbd-wmain { font-size: 17px; } }
+                .lcbd-dcard { background: white; border: 1px solid rgba(15,23,42,0.08); border-radius: 14px; padding: 11px 13px; }
+                .lcbd-dlabel { font-size: 10.5px; color: #64748b; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; display: block; margin-bottom: 4px; font-family: 'Plus Jakarta Sans', 'Kalpurush', sans-serif; }
+                .lcbd-pron { color: #b91c1c; font-weight: 700; font-size: 18px; font-family: 'Kalpurush', 'Noto Sans Bengali', sans-serif; }
+                .lcbd-mean { color: #0f172a; font-weight: 700; font-size: 18px; font-family: 'Kalpurush', 'Noto Sans Bengali', sans-serif; }
+                .lcbd-exbox { background: #ffffff; padding: 13px 15px; border-radius: 14px; border: 1px solid rgba(15,23,42,0.08); border-left: 4px solid #4f46e5; }
                 .lcbd-exlabel { font-size: 10px; color: #4338ca; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; display: block; margin-bottom: 6px; }
-                .lcbd-exen { font-size: 15px; font-weight: 600; color: #0f172a; display: block; margin-bottom: 4px; line-height: 1.45; }
-                .lcbd-exbn { font-size: 13.5px; color: #475569; display: block; font-family: 'Hind Siliguri', sans-serif; line-height: 1.45; }
-                .lcbd-loading { text-align: center; padding: 48px 20px; color: #64748b; font-size: 15px; font-family: 'Hind Siliguri', sans-serif; }
+                .lcbd-exen { font-size: 15px; font-weight: 600; color: #0f172a; display: block; margin-bottom: 4px; line-height: 1.5; font-family: 'Plus Jakarta Sans', sans-serif; }
+                .lcbd-exbn { font-size: 14px; color: #475569; display: block; font-family: 'Kalpurush', 'Noto Sans Bengali', sans-serif; line-height: 1.5; }
+                .lcbd-loading { text-align: center; padding: 48px 20px; color: #64748b; font-size: 15px; font-family: 'Kalpurush', sans-serif; }
                 .lcbd-spinner { width: 36px; height: 36px; border: 3px solid #e2e8f0; border-top-color: #4f46e5; border-radius: 50%; animation: lcbd-spin 0.8s linear infinite; margin: 0 auto 14px; }
                 @keyframes lcbd-spin { to { transform: rotate(360deg); } }
-                .lcbd-gate { max-width: 430px; margin: 28px auto; background: white; border: 1px solid #e2e8f0; border-radius: 24px; box-shadow: 0 12px 36px rgba(15,23,42,0.08); overflow: hidden; }
-                .lcbd-gate-top { background: #faf9f6; border-bottom: 1px solid #e2e8f0; padding: 28px 24px 22px; text-align: center; }
-                .lcbd-gate-icon { font-size: 44px; margin-bottom: 8px; }
-                .lcbd-gate-top h3 { color: #0f172a; font-size: 20px; font-weight: 800; font-family: 'Hind Siliguri', sans-serif; margin: 0; }
-                .lcbd-gate-top p { color: #475569; font-size: 13px; margin-top: 6px; font-family: 'Hind Siliguri', sans-serif; }
-                .lcbd-gate-body { padding: 24px; background: #ffffff; }
-                .lcbd-gate-body label { display: block; font-size: 11px; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
-                .lcbd-code-input { width: 100%; padding: 14px 16px; border: 2px solid #e2e8f0; border-radius: 12px; font-size: 18px; font-weight: 700; font-family: 'Inter', sans-serif; text-align: center; letter-spacing: 3px; text-transform: uppercase; outline: none; color: #0f172a; background: #faf9f6; transition: border-color 0.2s, box-shadow 0.2s; }
-                .lcbd-code-input:focus { border-color: #4f46e5; background: #ffffff; box-shadow: 0 0 0 3px rgba(79,70,229,0.12); }
-                .lcbd-code-input::placeholder { letter-spacing: 1px; font-size: 14px; font-weight: 400; color: #94a3b8; }
-                .lcbd-unlock-btn { width: 100%; margin-top: 14px; padding: 14px; background: linear-gradient(135deg, #4f46e5, #6366f1); color: white; border: none; border-radius: 12px; font-size: 16px; font-weight: 700; cursor: pointer; font-family: 'Hind Siliguri', sans-serif; box-shadow: 0 4px 14px rgba(79,70,229,0.28); transition: transform 0.15s, box-shadow 0.15s; }
-                .lcbd-unlock-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(79,70,229,0.38); }
+                .lcbd-gate { max-width: 460px; margin: 24px auto 12px; background: white; border: 1px solid rgba(15,23,42,0.08); border-radius: 24px; box-shadow: 0 12px 34px rgba(15,23,42,0.07); overflow: hidden; }
+                .lcbd-gate-top { background: linear-gradient(180deg, #faf9f6 0%, #f1f5f9 100%); border-bottom: 1px solid rgba(15,23,42,0.08); padding: 24px 20px 18px; text-align: center; }
+                .lcbd-gate-icon { font-size: 38px; margin-bottom: 6px; }
+                .lcbd-gate-top h3 { color: #0f172a; font-size: 19px; font-weight: 800; font-family: 'Kalpurush', 'Plus Jakarta Sans', sans-serif; margin: 0; }
+                .lcbd-gate-top p { color: #475569; font-size: 13px; margin-top: 6px; font-family: 'Kalpurush', sans-serif; }
+                .lcbd-gate-body { padding: 20px; background: #ffffff; }
+                .lcbd-gate-body label { display: block; font-size: 11px; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; font-family: 'Plus Jakarta Sans', 'Kalpurush', sans-serif; }
+                .lcbd-code-input { width: 100%; padding: 14px 16px; border: 2px solid #e2e8f0; border-radius: 14px; font-size: 18px; font-weight: 800; font-family: 'Plus Jakarta Sans', sans-serif; text-align: center; letter-spacing: 3px; text-transform: uppercase; outline: none; color: #0f172a; background: #faf9f6; transition: border-color 0.2s, box-shadow 0.2s; }
+                .lcbd-code-input:focus { border-color: #4f46e5; background: #ffffff; box-shadow: 0 0 0 4px rgba(79,70,229,0.12); }
+                .lcbd-code-input::placeholder { letter-spacing: 1px; font-size: 14px; font-weight: 500; color: #94a3b8; }
+                .lcbd-unlock-btn { width: 100%; margin-top: 12px; padding: 14px; background: linear-gradient(135deg, #4f46e5, #6366f1); color: white; border: none; border-radius: 14px; font-size: 16px; font-weight: 700; cursor: pointer; font-family: 'Kalpurush', 'Plus Jakarta Sans', sans-serif; box-shadow: 0 4px 14px rgba(79,70,229,0.28); transition: transform 0.15s, box-shadow 0.15s; }
+                .lcbd-unlock-btn:active { transform: scale(0.98); }
                 .lcbd-unlock-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
-                .lcbd-gate-msg { margin-top: 12px; padding: 10px 14px; border-radius: 10px; font-size: 13px; text-align: center; font-family: 'Hind Siliguri', sans-serif; }
+                .lcbd-gate-msg { margin-top: 12px; padding: 10px 14px; border-radius: 12px; font-size: 13px; text-align: center; font-family: 'Kalpurush', sans-serif; }
                 .lcbd-gate-msg.error { background: #fff1f1; color: #dc2626; border: 1px solid #fca5a5; }
                 .lcbd-gate-msg.loading { background: #eff6ff; color: #4f46e5; border: 1px solid #bfdbfe; }
-                .lcbd-gate-note { margin-top: 16px; font-size: 12px; color: #64748b; text-align: center; line-height: 1.6; font-family: 'Hind Siliguri', sans-serif; }
+                .lcbd-gate-note { margin-top: 14px; font-size: 12px; color: #64748b; text-align: center; line-height: 1.6; font-family: 'Kalpurush', sans-serif; }
             `}} />
 
             {/* Google Fonts used in the design */}
-            <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+            <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
                 <div className="lcbd-wrap">
                     <div className="lcbd-header">
-                        <div className="flex flex-wrap items-start justify-between gap-3">
-                            <div>
-                                <span className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-[11px] font-black mb-2 ${
-                                    isActivated
-                                        ? 'bg-indigo-50 border-indigo-200 text-indigo-700'
-                                        : 'bg-amber-50 border-amber-200 text-amber-800'
-                                }`}>
-                                    {isActivated
-                                        ? '📖 Oxford 3000™ Smart Vocabulary Studio'
-                                        : `🎁 ফ্রি ডেমো প্রিভিউ (${demoWords.length}টি শব্দ)`}
-                                </span>
-                                <h2>শিখতেই হবে ৩০০০+ শব্দ ও Top 500 Verbs</h2>
+                        <div className="flex items-start gap-3">
+                            <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-md shadow-indigo-500/25 flex items-center justify-center text-xl shrink-0">
+                                📘
+                            </div>
+                            <div className="flex-1 min-w-0">
+                                <div className="flex flex-wrap items-center gap-2 mb-1">
+                                    <span className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[10.5px] font-extrabold ${
+                                        isActivated
+                                            ? 'bg-emerald-50 border-emerald-200 text-emerald-700'
+                                            : 'bg-amber-50 border-amber-200 text-amber-800'
+                                    }`}>
+                                        {isActivated
+                                            ? '✓ Full Pro Studio'
+                                            : `🎁 ফ্রি ডেমো (${demoWords.length}টি শব্দ)`}
+                                    </span>
+                                    <span className="text-[10.5px] font-bold text-slate-400">
+                                        British Audio · IPA · Mic
+                                    </span>
+                                </div>
+                                <h2>Oxford 3000+ Smart Studio</h2>
                                 <p>
                                     {isActivated
-                                        ? 'ব্রিটিশ উচ্চারণ (IPA), অডিও 🔊, বিষয়ভিত্তিক শব্দ, Parts of Speech ও মাইক্রোফোন স্পিচ প্র্যাকটিস'
-                                        : 'ডেমো হিসেবে ২০টি শব্দের অডিও 🔊, Verb V1–V5, বিষয়ভিত্তিক তালিকা ও কুইজ টেস্ট করুন — সব ৩,৭০০+ শব্দ খুলতে Activation Code দিন'}
+                                        ? 'ব্রিটিশ উচ্চারণ (IPA), অডিও, Top 500 Verbs, ১৪টি বিষয় ও স্পিকিং প্র্যাকটিস'
+                                        : '২০টি শব্দের অডিও, V1–V5, বিষয় ও কুইজ ফ্রি টেস্ট করুন — সব ৩,৭০০+ শব্দ খুলতে কোড দিন'}
                                 </p>
                             </div>
-                            <div className="bg-[#FAF9F6] border border-slate-200 rounded-2xl px-3.5 py-2.5 min-w-[170px]">
-                                <div className="flex items-center justify-between text-[11px] font-bold text-slate-600 mb-1">
-                                    <span>শেখা অগ্রগতি</span>
-                                    <span className="text-emerald-700 font-black">{poolMasteredCount} / {tabPool.length}</span>
+                        </div>
+
+                        {/* Native App 3-Column Metric Bar */}
+                        <div className="mt-3.5 grid grid-cols-3 gap-2">
+                            <div className="rounded-2xl bg-[#FAF9F6] border border-slate-200/80 px-2.5 py-2">
+                                <div className="flex items-center justify-between text-[10px] font-bold text-slate-500 mb-1">
+                                    <span>🎯 অগ্রগতি</span>
+                                    <span className="text-emerald-700 font-black">{poolMasteredCount}/{tabPool.length}</span>
                                 </div>
-                                <div className="w-full h-2 rounded-full bg-slate-200 overflow-hidden">
+                                <div className="w-full h-1.5 rounded-full bg-slate-200 overflow-hidden">
                                     <div
                                         className="h-full bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full transition-all duration-300"
                                         style={{ width: `${tabPool.length > 0 ? Math.min(100, Math.round((poolMasteredCount / tabPool.length) * 100)) : 0}%` }}
                                     />
                                 </div>
                             </div>
+                            <button
+                                type="button"
+                                onClick={() => {
+                                    setStudyMode('list');
+                                    handleSelectTab('saved');
+                                }}
+                                className="rounded-2xl bg-[#FAF9F6] hover:bg-amber-50/70 border border-slate-200/80 px-2.5 py-2 text-left transition cursor-pointer active:scale-95"
+                            >
+                                <span className="block text-[10px] font-bold text-slate-500">⭐ সেভ করা</span>
+                                <strong className="text-xs sm:text-sm font-black text-slate-900">{tabCounts.saved}টি শব্দ</strong>
+                            </button>
+                            <button
+                                type="button"
+                                onClick={() => {
+                                    setStudyMode('list');
+                                    handleSelectTab('top500_verbs');
+                                }}
+                                className="rounded-2xl bg-[#FAF9F6] hover:bg-indigo-50/70 border border-slate-200/80 px-2.5 py-2 text-left transition cursor-pointer active:scale-95"
+                            >
+                                <span className="block text-[10px] font-bold text-slate-500">🔥 Top Verbs</span>
+                                <strong className="text-xs sm:text-sm font-black text-indigo-700">{top500Verbs.length}টি</strong>
+                            </button>
                         </div>
 
                         {!isActivated && (
-                            <div className="mt-4 pt-3.5 border-t border-slate-200 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
-                                <div className="text-xs text-slate-700">
-                                    <span className="font-black text-slate-900 block sm:inline">🔓 বইয়ের Activation Code আছে? </span>
-                                    <span>কোড বসিয়ে সাথে সাথে সব {words.length > 0 ? `${words.length.toLocaleString()}+` : '৩,৭০০+'} শব্দ আনলক করুন।</span>
+                            <div className="mt-3.5 pt-3 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+                                <div className="text-xs text-slate-700 leading-snug">
+                                    <span className="font-black text-slate-900">🔓 বইয়ের কোড আছে? </span>
+                                    <span>কোড দিয়ে {words.length > 0 ? `${words.length.toLocaleString()}+` : '৩,৭০০+'} শব্দ আনলক করুন।</span>
                                 </div>
-                                <div className="flex flex-wrap items-center gap-2">
+                                <div className="flex items-center gap-2">
                                     <input
                                         type="text"
-                                        className="px-3 py-2 rounded-xl border-2 border-slate-200 focus:border-indigo-500 bg-[#FAF9F6] focus:bg-white text-sm font-extrabold tracking-widest uppercase text-slate-900 w-44 outline-none"
+                                        className="flex-1 sm:w-40 px-3 py-2 rounded-xl border-2 border-slate-200 focus:border-indigo-500 bg-[#FAF9F6] focus:bg-white text-xs sm:text-sm font-extrabold tracking-widest uppercase text-slate-900 outline-none"
                                         value={codeInput}
                                         onChange={handleCodeInput}
                                         placeholder="LCBD-XXXX-XXXX"
@@ -784,9 +823,9 @@ export default function ThreeThousandWordsApp() {
                                         type="button"
                                         onClick={activateApp}
                                         disabled={isUnlocking}
-                                        className="px-4 py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white text-xs font-extrabold shadow-xs cursor-pointer disabled:opacity-60"
+                                        className="px-3.5 py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white text-xs font-extrabold shadow-xs cursor-pointer active:scale-95 disabled:opacity-60 whitespace-nowrap"
                                     >
-                                        {isUnlocking ? 'যাচাই হচ্ছে...' : '🔑 Unlock সব শব্দ'}
+                                        {isUnlocking ? 'যাচাই...' : '🔑 Unlock'}
                                     </button>
                                 </div>
                             </div>
@@ -812,13 +851,13 @@ export default function ThreeThousandWordsApp() {
                     )}
 
                     <div className="lcbd-body">
-                        {/* Top Category / Workspace Tabs */}
-                        <div className="mb-3.5 rounded-2xl border border-slate-200 bg-white p-3 sm:p-4 shadow-2xs space-y-3">
-                            <div className="flex flex-wrap gap-1.5">
+                        {/* Top Category / Workspace Tabs (Horizontal Swipe Rail on Mobile) */}
+                        <div className="mb-3 rounded-[20px] border border-slate-200/80 bg-white p-2.5 sm:p-3.5 shadow-xs space-y-2.5">
+                            <div className="flex flex-nowrap md:flex-wrap overflow-x-auto no-scrollbar gap-1.5 pb-0.5">
                                 {([
                                     { id: 'all', label: '📚 সকল শব্দ', badge: tabCounts.all },
                                     { id: 'top500_verbs', label: '🔥 Top 500 Verbs', badge: tabCounts.top500_verbs },
-                                    { id: 'topics', label: '🗂️ বিষয়ভিত্তিক শব্দ', badge: tabCounts.topics },
+                                    { id: 'topics', label: '🗂️ বিষয়ভিত্তিক', badge: tabCounts.topics },
                                     { id: 'pos', label: '🧩 Parts of Speech', badge: tabCounts.pos },
                                     { id: 'saved', label: '⭐ Saved', badge: tabCounts.saved },
                                 ] as const).map((tab) => {
@@ -828,7 +867,7 @@ export default function ThreeThousandWordsApp() {
                                             key={tab.id}
                                             type="button"
                                             onClick={() => handleSelectTab(tab.id)}
-                                            className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-2 text-xs font-extrabold border transition cursor-pointer ${
+                                            className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-extrabold border transition cursor-pointer active:scale-95 ${
                                                 active
                                                     ? tab.id === 'top500_verbs'
                                                         ? 'bg-gradient-to-r from-amber-500 to-rose-500 text-white border-transparent shadow-sm'
@@ -939,8 +978,8 @@ export default function ThreeThousandWordsApp() {
                                 </div>
                             )}
 
-                            {/* Study Mode Switcher */}
-                            <div className="pt-2.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+                            {/* Study Mode Switcher (Desktop/Tablet inline; Mobile uses Sticky Bottom App Dock) */}
+                            <div className="hidden md:flex pt-2.5 border-t border-slate-100 flex-wrap items-center justify-between gap-2">
                                 <div className="flex flex-wrap gap-1.5">
                                     <button
                                         type="button"
@@ -1208,21 +1247,21 @@ export default function ThreeThousandWordsApp() {
                                                     </span>
                                                     <span className="lcbd-wextra">{w.extra}</span>
                                                 </div>
-                                                <span className="lcbd-ipa">{w.ipa} · <span className="text-slate-600 not-italic font-medium">{w.mean}</span></span>
+                                                    <span className="lcbd-ipa">{w.ipa} · <span className="text-slate-700 font-semibold font-bangla">{w.mean}</span></span>
                                             </div>
-                                            <div className="lcbd-btns items-center">
+                                            <div className="lcbd-btns">
                                                 <button
                                                     type="button"
                                                     title={isSaved ? 'Saved সরান' : 'কঠিন শব্দ হিসেবে সংরক্ষণ করুন'}
                                                     onClick={(e) => { e.stopPropagation(); toggleSaved(w.sno); }}
-                                                    className={`w-8 h-8 rounded-full border text-sm flex items-center justify-center cursor-pointer transition ${
-                                                        isSaved ? 'bg-amber-100 border-amber-300 text-amber-600' : 'bg-slate-50 border-slate-200 text-slate-400 hover:text-amber-500'
+                                                    className={`w-8 h-8 rounded-full border text-sm flex items-center justify-center cursor-pointer transition active:scale-90 ${
+                                                        isSaved ? 'bg-amber-100 border-amber-300 text-amber-600' : 'bg-[#FAF9F6] border-slate-200 text-slate-400 hover:text-amber-500'
                                                     }`}
                                                 >
                                                     {isSaved ? '★' : '☆'}
                                                 </button>
                                                 <button
-                                                    className={`lcbd-sbtn ${playingSno === w.sno ? 'opacity-80 ring-2 ring-indigo-300' : ''}`}
+                                                    className={`lcbd-sbtn ${playingSno === w.sno ? 'opacity-85 ring-2 ring-indigo-300' : ''}`}
                                                     title="উচ্চারণ শুনুন"
                                                     onClick={(e) => { e.stopPropagation(); playAudio(w) }}
                                                 >
@@ -1231,6 +1270,9 @@ export default function ThreeThousandWordsApp() {
                                                 <button className={`lcbd-mbtn ${recordingSno === w.sno ? 'recording' : ''}`} title="নিজে বলুন" onClick={(e) => { e.stopPropagation(); startMic(w.sno, w.word) }}>
                                                     {recordingSno === w.sno ? '⏹' : '🎤'}
                                                 </button>
+                                                <span className={`text-slate-400 text-xs font-bold transition-transform duration-200 pl-0.5 ${openWordSno === w.sno ? 'rotate-180 text-indigo-600' : ''}`}>
+                                                    ▾
+                                                </span>
                                             </div>
                                         </div>
 
@@ -1402,6 +1444,73 @@ export default function ThreeThousandWordsApp() {
                     </div>
                 </div>
             </div>
+
+            {/* Sticky Bottom Mobile App Navigation Dock */}
+            <nav
+                aria-label="Oxford 3000 App Navigation"
+                className="fixed bottom-0 inset-x-0 z-40 md:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200/80 shadow-[0_-8px_28px_rgba(15,23,42,0.08)] px-3 pt-1.5 pb-2"
+            >
+                <div className="max-w-md mx-auto grid grid-cols-4 gap-1.5">
+                    <button
+                        type="button"
+                        onClick={() => {
+                            if (activeTab === 'saved') handleSelectTab('all');
+                            setStudyMode('list');
+                        }}
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-extrabold transition active:scale-95 cursor-pointer ${
+                            studyMode === 'list' && activeTab !== 'saved'
+                                ? 'bg-indigo-50 text-indigo-700'
+                                : 'text-slate-500 hover:bg-slate-50'
+                        }`}
+                    >
+                        <span className="text-base leading-none mb-0.5">📖</span>
+                        <span>শব্দ</span>
+                    </button>
+                    <button
+                        type="button"
+                        onClick={() => {
+                            setFlashIndex(0);
+                            setFlashFlipped(false);
+                            setStudyMode('flashcard');
+                        }}
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-extrabold transition active:scale-95 cursor-pointer ${
+                            studyMode === 'flashcard'
+                                ? 'bg-teal-50 text-teal-700'
+                                : 'text-slate-500 hover:bg-slate-50'
+                        }`}
+                    >
+                        <span className="text-base leading-none mb-0.5">🎴</span>
+                        <span>কার্ড</span>
+                    </button>
+                    <button
+                        type="button"
+                        onClick={startQuizFromPool}
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-extrabold transition active:scale-95 cursor-pointer ${
+                            studyMode === 'quiz'
+                                ? 'bg-violet-50 text-violet-700'
+                                : 'text-slate-500 hover:bg-slate-50'
+                        }`}
+                    >
+                        <span className="text-base leading-none mb-0.5">🧠</span>
+                        <span>কুইজ</span>
+                    </button>
+                    <button
+                        type="button"
+                        onClick={() => {
+                            setStudyMode('list');
+                            handleSelectTab('saved');
+                        }}
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-extrabold transition active:scale-95 cursor-pointer ${
+                            activeTab === 'saved' && studyMode === 'list'
+                                ? 'bg-amber-50 text-amber-700'
+                                : 'text-slate-500 hover:bg-slate-50'
+                        }`}
+                    >
+                        <span className="text-base leading-none mb-0.5">⭐</span>
+                        <span>সেভ ({tabCounts.saved})</span>
+                    </button>
+                </div>
+            </nav>
         </div>
     );
 }
