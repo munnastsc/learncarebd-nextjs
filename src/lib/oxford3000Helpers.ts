@@ -723,3 +723,21 @@ export function buildWordConversation(
         ],
     };
 }
+
+/**
+ * Selects a deterministic daily batch of `count` words based on the calendar day.
+ */
+export function getDailyWords<T>(pool: T[], count = 10, date = new Date()): T[] {
+    if (pool.length === 0 || count <= 0) return [];
+    const safeCount = Math.min(count, pool.length);
+    const startOfYear = new Date(date.getFullYear(), 0, 0);
+    const diffMs = date.getTime() - startOfYear.getTime();
+    const dayOfYear = Math.max(0, Math.floor(diffMs / 86400000));
+    const startIdx = (dayOfYear * safeCount) % pool.length;
+
+    const batch: T[] = [];
+    for (let i = 0; i < safeCount; i++) {
+        batch.push(pool[(startIdx + i) % pool.length]);
+    }
+    return batch;
+}

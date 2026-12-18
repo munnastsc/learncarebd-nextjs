@@ -14,6 +14,7 @@ import {
     getVerbForms,
     selectDemoWords,
     buildWordConversation,
+    getDailyWords,
 } from '../../lib/oxford3000Helpers';
 
 const LCBD_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzHMI1Ix_DpDj90ZxnTXlsYlzTq7H2-b9CX4a6fDa1s7ZxAjiG_pVvHcDIjvmaCd_qr/exec';
@@ -22,7 +23,7 @@ const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSV6cs8uPi3qHVN
 const GITHUB_OXFORD_AUDIO_BASE = 'https://cdn.jsdelivr.net/gh/munnastsc/oxford-3000-dictionary@main/audio/';
 const GITHUB_PAGES_OXFORD_BASE = 'https://munnastsc.github.io/oxford-3000-dictionary/audio/';
 
-type ActiveFilterTab = 'all' | 'top500_verbs' | 'topics' | 'pos' | 'saved';
+type ActiveFilterTab = 'daily' | 'all' | 'top500_verbs' | 'topics' | 'pos' | 'saved';
 type PosFilterSub = 'noun' | 'adjective' | 'verb' | 'adverb' | 'phrasal_verb' | 'other_pos';
 type StudyMode = 'list' | 'flashcard' | 'quiz';
 
@@ -62,6 +63,8 @@ export default function ThreeThousandWordsApp() {
     const [searchQuery, setSearchQuery] = useState('');
     const [openWordSno, setOpenWordSno] = useState<string | null>(null);
     const [visibleLimit, setVisibleLimit] = useState(60);
+    const [showCodeBar, setShowCodeBar] = useState(false);
+    const [showAlpha, setShowAlpha] = useState(false);
 
     // Bookmarks & Mastered Progress (localStorage)
     const [savedSnos, setSavedSnos] = useState<string[]>([]);
@@ -260,6 +263,7 @@ export default function ThreeThousandWordsApp() {
 
     const demoWords = useMemo(() => selectDemoWords(words, 20), [words]);
     const activeDataset = isActivated ? words : demoWords;
+    const dailyWords = useMemo(() => getDailyWords(activeDataset, 10), [activeDataset]);
 
     const top500Verbs = useMemo(() => {
         const seen = new Set<string>();
@@ -315,6 +319,8 @@ export default function ThreeThousandWordsApp() {
 
     const tabPool = useMemo(() => {
         switch (activeTab) {
+            case 'daily':
+                return dailyWords;
             case 'top500_verbs':
                 return top500Verbs;
             case 'topics':
@@ -334,15 +340,16 @@ export default function ThreeThousandWordsApp() {
             default:
                 return activeDataset;
         }
-    }, [activeDataset, top500Verbs, activeTab, selectedTopic, selectedPos, savedSnos]);
+    }, [activeDataset, dailyWords, top500Verbs, activeTab, selectedTopic, selectedPos, savedSnos]);
 
     const tabCounts = useMemo(() => ({
+        daily: dailyWords.length,
         all: activeDataset.length,
         top500_verbs: top500Verbs.length,
         topics: TOPIC_LIST.length,
         pos: posCounts.noun + posCounts.adjective + posCounts.verb,
         saved: savedSnos.filter(sno => activeDataset.some(w => w.sno === sno)).length,
-    }), [activeDataset, top500Verbs.length, posCounts, savedSnos]);
+    }), [activeDataset, dailyWords.length, top500Verbs.length, posCounts, savedSnos]);
 
     const filteredWords = useMemo(() => {
         const q = searchQuery.toLowerCase().trim();
@@ -375,9 +382,7 @@ export default function ThreeThousandWordsApp() {
         setFlashIndex(0);
         setFlashFlipped(false);
         setActiveLetter(!isActivated ? 'ALL' : tab === 'all' ? 'A' : 'ALL');
-        if (studyMode === 'quiz') {
-            setStudyMode('list');
-        }
+        setStudyMode('list');
     };
 
     const filterLetter = (letter: string) => {
@@ -789,102 +794,75 @@ export default function ThreeThousandWordsApp() {
             <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Noto+Sans+Bengali:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
                 <div className="lcbd-wrap">
-                    <div className="lcbd-header">
-                        <div className="flex items-start gap-3">
-                            <div className="w-11 h-11 rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-md shadow-indigo-500/25 flex items-center justify-center text-xl shrink-0">
-                                📘
-                            </div>
-                            <div className="flex-1 min-w-0">
-                                <div className="flex flex-wrap items-center gap-2 mb-1">
-                                    <span className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[10.5px] font-extrabold ${
-                                        isActivated
-                                            ? 'bg-emerald-50 border-emerald-200 text-emerald-700'
-                                            : 'bg-amber-50 border-amber-200 text-amber-800'
-                                    }`}>
-                                        {isActivated
-                                            ? '✓ Full Pro Studio'
-                                            : `🎁 ফ্রি ডেমো (${demoWords.length}টি শব্দ)`}
-                                    </span>
-                                    <span className="text-[10.5px] font-bold text-slate-400">
-                                        British Audio · IPA · Mic
-                                    </span>
+                    <div className="lcbd-header !p-3 sm:!p-4 !mb-2.5">
+                        <div className="flex items-center justify-between gap-2.5">
+                            <div className="flex items-center gap-2.5 min-w-0">
+                                <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-sm shadow-indigo-500/25 flex items-center justify-center text-base shrink-0">
+                                    📘
                                 </div>
-                                <h2>Oxford 3000+ Smart Studio</h2>
-                                <p>
-                                    {isActivated
-                                        ? 'ব্রিটিশ উচ্চারণ (IPA), অডিও, Top 500 Verbs, ১৪টি বিষয় ও স্পিকিং প্র্যাকটিস'
-                                        : '২০টি শব্দের অডিও, V1–V5, বিষয় ও কুইজ ফ্রি টেস্ট করুন — সব ৩,৭০০+ শব্দ খুলতে কোড দিন'}
-                                </p>
+                                <div className="min-w-0">
+                                    <div className="flex items-center gap-1.5 flex-wrap">
+                                        <h2 className="!text-base sm:!text-lg !m-0 truncate">Oxford 3000+</h2>
+                                        <span className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[10px] font-extrabold ${
+                                            isActivated
+                                                ? 'bg-emerald-50 border-emerald-200 text-emerald-700'
+                                                : 'bg-amber-50 border-amber-200 text-amber-800'
+                                        }`}>
+                                            {isActivated ? '✓ Pro' : `ডেমো ${demoWords.length}`}
+                                        </span>
+                                    </div>
+                                    <div className="flex items-center gap-2 mt-0.5">
+                                        <span className="text-[10.5px] font-bold text-slate-500">
+                                            🎯 {poolMasteredCount}/{tabPool.length} শেখা
+                                        </span>
+                                        <div className="w-16 h-1.5 rounded-full bg-slate-200 overflow-hidden">
+                                            <div
+                                                className="h-full bg-emerald-500 rounded-full transition-all duration-300"
+                                                style={{ width: `${tabPool.length > 0 ? Math.min(100, Math.round((poolMasteredCount / tabPool.length) * 100)) : 0}%` }}
+                                            />
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
+
+                            {!isActivated && (
+                                <button
+                                    type="button"
+                                    onClick={() => setShowCodeBar(v => !v)}
+                                    className={`shrink-0 px-2.5 py-1.5 rounded-xl text-[11px] font-extrabold border transition active:scale-95 cursor-pointer ${
+                                        showCodeBar
+                                            ? 'bg-slate-900 text-white border-slate-900'
+                                            : 'bg-indigo-50 text-indigo-700 border-indigo-200 hover:bg-indigo-100'
+                                    }`}
+                                >
+                                    {showCodeBar ? '✕ বন্ধ' : '🔑 কোড দিন'}
+                                </button>
+                            )}
                         </div>
 
-                        {/* Native App 3-Column Metric Bar */}
-                        <div className="mt-3.5 grid grid-cols-3 gap-2">
-                            <div className="rounded-2xl bg-[#FAF9F6] border border-slate-200/80 px-2.5 py-2">
-                                <div className="flex items-center justify-between text-[10px] font-bold text-slate-500 mb-1">
-                                    <span>🎯 অগ্রগতি</span>
-                                    <span className="text-emerald-700 font-black">{poolMasteredCount}/{tabPool.length}</span>
-                                </div>
-                                <div className="w-full h-1.5 rounded-full bg-slate-200 overflow-hidden">
-                                    <div
-                                        className="h-full bg-gradient-to-r from-emerald-500 to-teal-500 rounded-full transition-all duration-300"
-                                        style={{ width: `${tabPool.length > 0 ? Math.min(100, Math.round((poolMasteredCount / tabPool.length) * 100)) : 0}%` }}
-                                    />
-                                </div>
-                            </div>
-                            <button
-                                type="button"
-                                onClick={() => {
-                                    setStudyMode('list');
-                                    handleSelectTab('saved');
-                                }}
-                                className="rounded-2xl bg-[#FAF9F6] hover:bg-amber-50/70 border border-slate-200/80 px-2.5 py-2 text-left transition cursor-pointer active:scale-95"
-                            >
-                                <span className="block text-[10px] font-bold text-slate-500">⭐ সেভ করা</span>
-                                <strong className="text-xs sm:text-sm font-black text-slate-900">{tabCounts.saved}টি শব্দ</strong>
-                            </button>
-                            <button
-                                type="button"
-                                onClick={() => {
-                                    setStudyMode('list');
-                                    handleSelectTab('top500_verbs');
-                                }}
-                                className="rounded-2xl bg-[#FAF9F6] hover:bg-indigo-50/70 border border-slate-200/80 px-2.5 py-2 text-left transition cursor-pointer active:scale-95"
-                            >
-                                <span className="block text-[10px] font-bold text-slate-500">🔥 Top Verbs</span>
-                                <strong className="text-xs sm:text-sm font-black text-indigo-700">{top500Verbs.length}টি</strong>
-                            </button>
-                        </div>
-
-                        {!isActivated && (
-                            <div className="mt-3.5 pt-3 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
-                                <div className="text-xs text-slate-700 leading-snug">
-                                    <span className="font-black text-slate-900">🔓 বইয়ের কোড আছে? </span>
-                                    <span>কোড দিয়ে {words.length > 0 ? `${words.length.toLocaleString()}+` : '৩,৭০০+'} শব্দ আনলক করুন।</span>
-                                </div>
-                                <div className="flex items-center gap-2">
-                                    <input
-                                        type="text"
-                                        className="flex-1 sm:w-40 px-3 py-2 rounded-xl border-2 border-slate-200 focus:border-indigo-500 bg-[#FAF9F6] focus:bg-white text-xs sm:text-sm font-extrabold tracking-widest uppercase text-slate-900 outline-none"
-                                        value={codeInput}
-                                        onChange={handleCodeInput}
-                                        placeholder="LCBD-XXXX-XXXX"
-                                        maxLength={14}
-                                        onKeyDown={(e) => { if (e.key === 'Enter') activateApp() }}
-                                    />
-                                    <button
-                                        type="button"
-                                        onClick={activateApp}
-                                        disabled={isUnlocking}
-                                        className="px-3.5 py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white text-xs font-extrabold shadow-xs cursor-pointer active:scale-95 disabled:opacity-60 whitespace-nowrap"
-                                    >
-                                        {isUnlocking ? 'যাচাই...' : '🔑 Unlock'}
-                                    </button>
-                                </div>
+                        {!isActivated && showCodeBar && (
+                            <div className="mt-2.5 pt-2.5 border-t border-slate-100 flex items-center gap-2">
+                                <input
+                                    type="text"
+                                    className="flex-1 min-w-0 px-3 py-1.5 rounded-xl border-2 border-slate-200 focus:border-indigo-500 bg-[#FAF9F6] focus:bg-white text-xs sm:text-sm font-extrabold tracking-widest uppercase text-slate-900 outline-none"
+                                    value={codeInput}
+                                    onChange={handleCodeInput}
+                                    placeholder="LCBD-XXXX-XXXX"
+                                    maxLength={14}
+                                    onKeyDown={(e) => { if (e.key === 'Enter') activateApp() }}
+                                />
+                                <button
+                                    type="button"
+                                    onClick={activateApp}
+                                    disabled={isUnlocking}
+                                    className="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white text-xs font-extrabold cursor-pointer active:scale-95 disabled:opacity-60 whitespace-nowrap"
+                                >
+                                    {isUnlocking ? 'যাচাই...' : 'Unlock'}
+                                </button>
                             </div>
                         )}
                         {!isActivated && gateMsg.text && (
-                            <div className={`lcbd-gate-msg mt-2.5 ${gateMsg.type}`}>
+                            <div className={`lcbd-gate-msg mt-2 ${gateMsg.type}`}>
                                 {gateMsg.text}
                             </div>
                         )}
@@ -904,34 +882,37 @@ export default function ThreeThousandWordsApp() {
                     )}
 
                     <div className="lcbd-body">
-                        {/* Top Category / Workspace Tabs (Horizontal Swipe Rail on Mobile) */}
-                        <div className="mb-3 rounded-[20px] border border-slate-200/80 bg-white p-2.5 sm:p-3.5 shadow-xs space-y-2.5">
-                            <div className="flex flex-nowrap md:flex-wrap overflow-x-auto no-scrollbar gap-1.5 pb-0.5">
+                        {/* Slim Single-Row Navigation & Practice Rail (Minimal Vertical Height) */}
+                        <div className="mb-2.5 rounded-2xl border border-slate-200/80 bg-white p-2 shadow-2xs space-y-2">
+                            <div className="flex flex-nowrap md:flex-wrap overflow-x-auto no-scrollbar gap-1.5 items-center">
                                 {([
-                                    { id: 'all', label: '📚 সকল শব্দ', badge: tabCounts.all },
-                                    { id: 'top500_verbs', label: '🔥 Top 500 Verbs', badge: tabCounts.top500_verbs },
-                                    { id: 'topics', label: '🗂️ বিষয়ভিত্তিক', badge: tabCounts.topics },
-                                    { id: 'pos', label: '🧩 Parts of Speech', badge: tabCounts.pos },
-                                    { id: 'saved', label: '⭐ Saved', badge: tabCounts.saved },
+                                    { id: 'daily', label: '📅 ডেইলি', badge: tabCounts.daily },
+                                    { id: 'all', label: '📚 সকল', badge: tabCounts.all },
+                                    { id: 'top500_verbs', label: '🔥 Verbs', badge: tabCounts.top500_verbs },
+                                    { id: 'topics', label: '🗂️ বিষয়', badge: tabCounts.topics },
+                                    { id: 'pos', label: '🧩 POS', badge: tabCounts.pos },
+                                    { id: 'saved', label: '⭐ সেভ', badge: tabCounts.saved },
                                 ] as const).map((tab) => {
-                                    const active = activeTab === tab.id;
+                                    const active = studyMode === 'list' && activeTab === tab.id;
                                     return (
                                         <button
                                             key={tab.id}
                                             type="button"
                                             onClick={() => handleSelectTab(tab.id)}
-                                            className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-extrabold border transition cursor-pointer active:scale-95 ${
+                                            className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-extrabold border transition cursor-pointer active:scale-95 ${
                                                 active
-                                                    ? tab.id === 'top500_verbs'
-                                                        ? 'bg-gradient-to-r from-amber-500 to-rose-500 text-white border-transparent shadow-sm'
-                                                        : tab.id === 'topics'
-                                                            ? 'bg-gradient-to-r from-teal-600 to-emerald-600 text-white border-transparent shadow-sm'
-                                                            : 'bg-slate-900 text-white border-slate-900 shadow-sm'
+                                                    ? tab.id === 'daily'
+                                                        ? 'bg-gradient-to-r from-indigo-600 to-blue-600 text-white border-transparent shadow-xs'
+                                                        : tab.id === 'top500_verbs'
+                                                            ? 'bg-gradient-to-r from-amber-500 to-rose-500 text-white border-transparent shadow-xs'
+                                                            : tab.id === 'topics'
+                                                                ? 'bg-gradient-to-r from-teal-600 to-emerald-600 text-white border-transparent shadow-xs'
+                                                                : 'bg-slate-900 text-white border-slate-900 shadow-xs'
                                                     : 'bg-[#FAF9F6] hover:bg-slate-100 text-slate-700 border-slate-200'
                                             }`}
                                         >
                                             <span>{tab.label}</span>
-                                            <span className={`text-[10px] px-1.5 py-0.2 rounded-full font-extrabold ${
+                                            <span className={`text-[10px] px-1.5 rounded-full font-extrabold ${
                                                 active ? 'bg-white/25 text-white' : 'bg-white text-slate-500 border border-slate-200'
                                             }`}>
                                                 {tab.badge}
@@ -939,7 +920,64 @@ export default function ThreeThousandWordsApp() {
                                         </button>
                                     );
                                 })}
+
+                                <span className="h-5 w-px bg-slate-200 shrink-0 mx-0.5" />
+
+                                <button
+                                    type="button"
+                                    onClick={() => {
+                                        setFlashIndex(0);
+                                        setFlashFlipped(false);
+                                        setStudyMode('flashcard');
+                                    }}
+                                    className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-extrabold border transition cursor-pointer active:scale-95 ${
+                                        studyMode === 'flashcard'
+                                            ? 'bg-teal-600 text-white border-teal-600 shadow-xs'
+                                            : 'bg-teal-50/80 text-teal-800 border-teal-200 hover:bg-teal-100'
+                                    }`}
+                                >
+                                    🎴 ফ্ল্যাশকার্ড
+                                </button>
+                                <button
+                                    type="button"
+                                    onClick={startQuizFromPool}
+                                    className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-extrabold border transition cursor-pointer active:scale-95 ${
+                                        studyMode === 'quiz'
+                                            ? 'bg-violet-600 text-white border-violet-600 shadow-xs'
+                                            : 'bg-violet-50/80 text-violet-800 border-violet-200 hover:bg-violet-100'
+                                    }`}
+                                >
+                                    🧠 কুইজ
+                                </button>
                             </div>
+
+                            {activeTab === 'daily' && studyMode === 'list' && (
+                                <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-indigo-50/70 border border-indigo-200/80 px-3 py-1.5 text-xs">
+                                    <span className="font-bold text-indigo-900">
+                                        📅 আজকের ডেইলি {dailyWords.length} শব্দ — প্রতিদিন নতুন ব্যাচ!
+                                    </span>
+                                    <div className="flex items-center gap-1.5">
+                                        <button
+                                            type="button"
+                                            onClick={() => {
+                                                setFlashIndex(0);
+                                                setFlashFlipped(false);
+                                                setStudyMode('flashcard');
+                                            }}
+                                            className="px-2.5 py-1 rounded-lg bg-white border border-teal-200 text-teal-800 text-[11px] font-extrabold cursor-pointer active:scale-95"
+                                        >
+                                            🎴 কার্ড
+                                        </button>
+                                        <button
+                                            type="button"
+                                            onClick={startQuizFromPool}
+                                            className="px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-[11px] font-extrabold cursor-pointer active:scale-95"
+                                        >
+                                            🧠 কুইজ
+                                        </button>
+                                    </div>
+                                </div>
+                            )}
 
                             {/* Sub-panel 1: Top 500 Verbs Tip */}
                             {activeTab === 'top500_verbs' && (
@@ -1031,65 +1069,43 @@ export default function ThreeThousandWordsApp() {
                                 </div>
                             )}
 
-                            {/* Study Mode Switcher (Desktop/Tablet inline; Mobile uses Sticky Bottom App Dock) */}
-                            <div className="hidden md:flex pt-2.5 border-t border-slate-100 flex-wrap items-center justify-between gap-2">
-                                <div className="flex flex-wrap gap-1.5">
-                                    <button
-                                        type="button"
-                                        onClick={() => setStudyMode('list')}
-                                        className={`px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${
-                                            studyMode === 'list' ? 'bg-slate-900 text-white' : 'bg-[#FAF9F6] border border-slate-200 text-slate-700 hover:bg-slate-100'
-                                        }`}
-                                    >
-                                        📖 তালিকা ({filteredWords.length})
-                                    </button>
-                                    <button
-                                        type="button"
-                                        onClick={() => {
-                                            setFlashIndex(0);
-                                            setFlashFlipped(false);
-                                            setStudyMode('flashcard');
-                                        }}
-                                        className={`px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${
-                                            studyMode === 'flashcard' ? 'bg-teal-600 text-white' : 'bg-teal-50 text-teal-800 border border-teal-200 hover:bg-teal-100'
-                                        }`}
-                                    >
-                                        🎴 ফ্ল্যাশকার্ড প্র্যাকটিস
-                                    </button>
-                                    <button
-                                        type="button"
-                                        onClick={startQuizFromPool}
-                                        className={`px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer ${
-                                            studyMode === 'quiz' ? 'bg-violet-600 text-white' : 'bg-violet-50 text-violet-800 border border-violet-200 hover:bg-violet-100'
-                                        }`}
-                                    >
-                                        🧠 ১০ নম্বরের কুইজ
-                                    </button>
-                                </div>
-                                <span className="text-[11px] font-bold text-slate-500">
-                                    অডিও + মাইক স্পিকিং সক্রিয়
-                                </span>
-                            </div>
+                            {/* Compact Search + Inline A-Z Drawer Toggle (Removed bulky desktop switcher bar) */}
                         </div>
 
                         {studyMode === 'list' && (
                             <>
-                                <div className="lcbd-sw">
-                                    <span className="lcbd-sw-icon">🔍</span>
-                                    <input
-                                        type="text"
-                                        className="lcbd-search"
-                                        value={searchQuery}
-                                        onChange={handleSearch}
-                                        placeholder="ইংরেজি বা বাংলা অর্থ দিয়ে খুঁজুন (যেমন: achieve, যাওয়া, সুন্দর)..."
-                                    />
+                                {activeTab !== 'daily' && (
+                                <div className="flex items-center gap-1.5 mb-2">
+                                    <div className="lcbd-sw flex-1 !mb-0">
+                                        <span className="lcbd-sw-icon">🔍</span>
+                                        <input
+                                            type="text"
+                                            className="lcbd-search !py-2.5 !rounded-xl"
+                                            value={searchQuery}
+                                            onChange={handleSearch}
+                                            placeholder="ইংরেজি বা বাংলা অর্থ দিয়ে খুঁজুন..."
+                                        />
+                                    </div>
+                                    <button
+                                        type="button"
+                                        onClick={() => setShowAlpha(v => !v)}
+                                        className={`shrink-0 h-[42px] px-3 rounded-xl border text-xs font-extrabold transition active:scale-95 cursor-pointer ${
+                                            showAlpha || activeLetter !== 'ALL'
+                                                ? 'bg-slate-900 text-white border-slate-900'
+                                                : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
+                                        }`}
+                                    >
+                                        🔤 {activeLetter === 'ALL' ? 'A–Z' : activeLetter}
+                                    </button>
                                 </div>
+                                )}
 
+                                {showAlpha && activeTab !== 'daily' && (
                                 <div className="lcbd-alpha">
                                     {(!isActivated || activeTab !== 'all') && (
                                         <button
                                             className={`lcbd-lbtn ${activeLetter === 'ALL' && !searchQuery ? 'active' : ''}`}
-                                            onClick={() => filterLetter('ALL')}
+                                            onClick={() => { filterLetter('ALL'); setShowAlpha(false); }}
                                         >
                                             সব
                                         </button>
@@ -1098,12 +1114,13 @@ export default function ThreeThousandWordsApp() {
                                         <button
                                             key={c}
                                             className={`lcbd-lbtn ${activeLetter === c && !searchQuery ? 'active' : ''}`}
-                                            onClick={() => filterLetter(c)}
+                                            onClick={() => { filterLetter(c); setShowAlpha(false); }}
                                         >
                                             {c}
                                         </button>
                                     ))}
                                 </div>
+                                )}
                             </>
                         )}
 
@@ -1550,18 +1567,18 @@ export default function ThreeThousandWordsApp() {
             {/* Sticky Bottom Mobile App Navigation Dock */}
             <nav
                 aria-label="Oxford 3000 App Navigation"
-                className="fixed bottom-0 inset-x-0 z-40 md:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200/80 shadow-[0_-8px_28px_rgba(15,23,42,0.08)] px-3 pt-1.5 pb-2"
+                className="fixed bottom-0 inset-x-0 z-40 md:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200/80 shadow-[0_-8px_28px_rgba(15,23,42,0.08)] px-2 pt-1.5 pb-2"
             >
-                <div className="max-w-md mx-auto grid grid-cols-4 gap-1.5">
+                <div className="max-w-md mx-auto grid grid-cols-5 gap-1">
                     <button
                         type="button"
                         onClick={() => {
-                            if (activeTab === 'saved') handleSelectTab('all');
+                            if (activeTab === 'saved' || activeTab === 'daily') handleSelectTab('all');
                             setStudyMode('list');
                         }}
-                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-extrabold transition active:scale-95 cursor-pointer ${
-                            studyMode === 'list' && activeTab !== 'saved'
-                                ? 'bg-indigo-50 text-indigo-700'
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10.5px] font-extrabold transition active:scale-95 cursor-pointer ${
+                            studyMode === 'list' && activeTab !== 'saved' && activeTab !== 'daily'
+                                ? 'bg-slate-900 text-white'
                                 : 'text-slate-500 hover:bg-slate-50'
                         }`}
                     >
@@ -1570,14 +1587,26 @@ export default function ThreeThousandWordsApp() {
                     </button>
                     <button
                         type="button"
+                        onClick={() => handleSelectTab('daily')}
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10.5px] font-extrabold transition active:scale-95 cursor-pointer ${
+                            studyMode === 'list' && activeTab === 'daily'
+                                ? 'bg-indigo-600 text-white'
+                                : 'text-slate-500 hover:bg-slate-50'
+                        }`}
+                    >
+                        <span className="text-base leading-none mb-0.5">📅</span>
+                        <span>ডেইলি</span>
+                    </button>
+                    <button
+                        type="button"
                         onClick={() => {
                             setFlashIndex(0);
                             setFlashFlipped(false);
                             setStudyMode('flashcard');
                         }}
-                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-extrabold transition active:scale-95 cursor-pointer ${
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10.5px] font-extrabold transition active:scale-95 cursor-pointer ${
                             studyMode === 'flashcard'
-                                ? 'bg-teal-50 text-teal-700'
+                                ? 'bg-teal-600 text-white'
                                 : 'text-slate-500 hover:bg-slate-50'
                         }`}
                     >
@@ -1587,9 +1616,9 @@ export default function ThreeThousandWordsApp() {
                     <button
                         type="button"
                         onClick={startQuizFromPool}
-                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-extrabold transition active:scale-95 cursor-pointer ${
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10.5px] font-extrabold transition active:scale-95 cursor-pointer ${
                             studyMode === 'quiz'
-                                ? 'bg-violet-50 text-violet-700'
+                                ? 'bg-violet-600 text-white'
                                 : 'text-slate-500 hover:bg-slate-50'
                         }`}
                     >
@@ -1602,14 +1631,14 @@ export default function ThreeThousandWordsApp() {
                             setStudyMode('list');
                             handleSelectTab('saved');
                         }}
-                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[11px] font-extrabold transition active:scale-95 cursor-pointer ${
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10.5px] font-extrabold transition active:scale-95 cursor-pointer ${
                             activeTab === 'saved' && studyMode === 'list'
-                                ? 'bg-amber-50 text-amber-700'
+                                ? 'bg-amber-500 text-white'
                                 : 'text-slate-500 hover:bg-slate-50'
                         }`}
                     >
                         <span className="text-base leading-none mb-0.5">⭐</span>
-                        <span>সেভ ({tabCounts.saved})</span>
+                        <span>সেভ</span>
                     </button>
                 </div>
             </nav>

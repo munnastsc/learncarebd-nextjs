@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parsePosTags, getVerbForms, getVerbImportanceRank, classifyWordTopics, selectDemoWords, buildWordConversation } from './oxford3000Helpers.ts';
+import { parsePosTags, getVerbForms, getVerbImportanceRank, classifyWordTopics, selectDemoWords, buildWordConversation, getDailyWords } from './oxford3000Helpers.ts';
 
 test('parsePosTags parses single and multi-POS CSV strings cleanly', () => {
     assert.deepEqual(parsePosTags('(n)'), { posList: ['noun'], primaryPos: 'noun' });
@@ -68,4 +68,14 @@ test('buildWordConversation generates 2-line A/B conversations with Bangla trans
     const conv2 = buildWordConversation('Customword', 'নমুনা', 'Can you help me today?', 'আজ কি তুমি আমাকে সাহায্য করতে পারবে?', 'noun', ['work_business']);
     assert.equal(conv2.lines[0].en, 'Can you help me today?');
     assert.equal(conv2.lines[1].speaker, 'B');
+});
+
+test('getDailyWords returns a deterministic daily slice of requested count', () => {
+    const items = Array.from({ length: 25 }, (_, i) => `w${i}`);
+    const dayA = getDailyWords(items, 10, new Date(2026, 11, 18));
+    const dayASame = getDailyWords(items, 10, new Date(2026, 11, 18));
+    const dayB = getDailyWords(items, 10, new Date(2026, 11, 19));
+    assert.equal(dayA.length, 10);
+    assert.deepEqual(dayA, dayASame);
+    assert.notDeepEqual(dayA, dayB);
 });
