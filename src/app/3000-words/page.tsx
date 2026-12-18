@@ -12,6 +12,7 @@ import {
     classifyWordTopics,
     getVerbImportanceRank,
     getVerbForms,
+    selectDemoWords,
 } from '../../lib/oxford3000Helpers';
 
 const LCBD_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzHMI1Ix_DpDj90ZxnTXlsYlzTq7H2-b9CX4a6fDa1s7ZxAjiG_pVvHcDIjvmaCd_qr/exec';
@@ -56,7 +57,7 @@ export default function ThreeThousandWordsApp() {
     const [selectedTopic, setSelectedTopic] = useState<TopicKey>('home_daily');
     const [selectedPos, setSelectedPos] = useState<PosFilterSub>('noun');
     const [studyMode, setStudyMode] = useState<StudyMode>('list');
-    const [activeLetter, setActiveLetter] = useState('A');
+    const [activeLetter, setActiveLetter] = useState('ALL');
     const [searchQuery, setSearchQuery] = useState('');
     const [openWordSno, setOpenWordSno] = useState<string | null>(null);
     const [visibleLimit, setVisibleLimit] = useState(60);
@@ -92,6 +93,7 @@ export default function ThreeThousandWordsApp() {
         if (typeof window !== 'undefined') {
             if (localStorage.getItem('lcbd_activated') === '1') {
                 setIsActivated(true);
+                setActiveLetter('A');
             }
             try {
                 const s = JSON.parse(localStorage.getItem('lcbd_saved_v1') || '[]');
@@ -106,10 +108,8 @@ export default function ThreeThousandWordsApp() {
     }, []);
 
     useEffect(() => {
-        if (isActivated) {
-            loadData();
-        }
-    }, [isActivated]);
+        loadData();
+    }, []);
 
     const getDeviceId = () => {
         let id = localStorage.getItem('lcbd_did');
@@ -179,7 +179,11 @@ export default function ThreeThousandWordsApp() {
             if (res.success) {
                 localStorage.setItem('lcbd_activated', '1');
                 localStorage.setItem('lcbd_code', codeInput);
+                setGateMsg({ text: '', type: '' });
                 setIsActivated(true);
+                if (activeTab === 'all') {
+                    setActiveLetter('A');
+                }
             } else {
                 const msgs: any = {
                     'used': '❌ এই Code আজ ওকটি Device এ ব্যবহার হয়েছে',
@@ -253,9 +257,12 @@ export default function ThreeThousandWordsApp() {
         });
     };
 
+    const demoWords = useMemo(() => selectDemoWords(words, 20), [words]);
+    const activeDataset = isActivated ? words : demoWords;
+
     const top500Verbs = useMemo(() => {
         const seen = new Set<string>();
-        const verbs = words
+        const verbs = activeDataset
             .filter(w => w.posList.includes('verb'))
             .sort((a, b) => a.verbRank - b.verbRank || a.word.localeCompare(b.word));
         const unique500: WordData[] = [];
@@ -267,7 +274,7 @@ export default function ThreeThousandWordsApp() {
             if (unique500.length >= 500) break;
         }
         return unique500;
-    }, [words]);
+    }, [activeDataset]);
 
     const topicCounts = useMemo(() => {
         const map: Record<TopicKey, number> = {
@@ -286,55 +293,55 @@ export default function ThreeThousandWordsApp() {
             sports_leisure: 0,
             time_numbers: 0,
         };
-        for (const w of words) {
+        for (const w of activeDataset) {
             for (const t of w.topics) map[t]++;
         }
         return map;
-    }, [words]);
+    }, [activeDataset]);
 
     const posCounts = useMemo(() => ({
-        noun: words.filter(w => w.posList.includes('noun')).length,
-        adjective: words.filter(w => w.posList.includes('adjective')).length,
-        verb: words.filter(w => w.posList.includes('verb')).length,
-        adverb: words.filter(w => w.posList.includes('adverb')).length,
-        phrasal_verb: words.filter(w => w.posList.includes('phrasal_verb')).length,
-        other_pos: words.filter(w =>
+        noun: activeDataset.filter(w => w.posList.includes('noun')).length,
+        adjective: activeDataset.filter(w => w.posList.includes('adjective')).length,
+        verb: activeDataset.filter(w => w.posList.includes('verb')).length,
+        adverb: activeDataset.filter(w => w.posList.includes('adverb')).length,
+        phrasal_verb: activeDataset.filter(w => w.posList.includes('phrasal_verb')).length,
+        other_pos: activeDataset.filter(w =>
             w.posList.includes('preposition') ||
             w.posList.includes('conjunction') ||
             w.posList.includes('pronoun')
         ).length,
-    }), [words]);
+    }), [activeDataset]);
 
     const tabPool = useMemo(() => {
         switch (activeTab) {
             case 'top500_verbs':
                 return top500Verbs;
             case 'topics':
-                return words.filter(w => w.topics.includes(selectedTopic));
+                return activeDataset.filter(w => w.topics.includes(selectedTopic));
             case 'pos':
                 if (selectedPos === 'other_pos') {
-                    return words.filter(w =>
+                    return activeDataset.filter(w =>
                         w.posList.includes('preposition') ||
                         w.posList.includes('conjunction') ||
                         w.posList.includes('pronoun')
                     );
                 }
-                return words.filter(w => w.posList.includes(selectedPos));
+                return activeDataset.filter(w => w.posList.includes(selectedPos));
             case 'saved':
-                return words.filter(w => savedSnos.includes(w.sno));
+                return activeDataset.filter(w => savedSnos.includes(w.sno));
             case 'all':
             default:
-                return words;
+                return activeDataset;
         }
-    }, [words, top500Verbs, activeTab, selectedTopic, selectedPos, savedSnos]);
+    }, [activeDataset, top500Verbs, activeTab, selectedTopic, selectedPos, savedSnos]);
 
     const tabCounts = useMemo(() => ({
-        all: words.length,
+        all: activeDataset.length,
         top500_verbs: top500Verbs.length,
         topics: TOPIC_LIST.length,
         pos: posCounts.noun + posCounts.adjective + posCounts.verb,
-        saved: savedSnos.length,
-    }), [words.length, top500Verbs.length, posCounts, savedSnos.length]);
+        saved: savedSnos.filter(sno => activeDataset.some(w => w.sno === sno)).length,
+    }), [activeDataset, top500Verbs.length, posCounts, savedSnos]);
 
     const filteredWords = useMemo(() => {
         const q = searchQuery.toLowerCase().trim();
@@ -366,7 +373,7 @@ export default function ThreeThousandWordsApp() {
         setOpenWordSno(null);
         setFlashIndex(0);
         setFlashFlipped(false);
-        setActiveLetter(tab === 'all' ? 'A' : 'ALL');
+        setActiveLetter(!isActivated ? 'ALL' : tab === 'all' ? 'A' : 'ALL');
         if (studyMode === 'quiz') {
             setStudyMode('list');
         }
@@ -407,7 +414,7 @@ export default function ThreeThousandWordsApp() {
         }
         const shuffled = [...pool].sort(() => Math.random() - 0.5).slice(0, 10);
         const questions = shuffled.map((w) => {
-            const distractors = words
+            const distractors = activeDataset
                 .filter(other => other.sno !== w.sno && other.mean.trim() && other.mean.trim() !== w.mean.trim())
                 .sort(() => Math.random() - 0.5)
                 .slice(0, 3)
@@ -723,51 +730,25 @@ export default function ThreeThousandWordsApp() {
             {/* Google Fonts used in the design */}
             <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-            {!isActivated ? (
-                <div className="lcbd-gate">
-                    <div className="lcbd-gate-top">
-                        <div className="lcbd-gate-icon">📖</div>
-                        <h3>শিখতেই হবে ৩০০০ শব্দ</h3>
-                        <p>বইয়ের ভেতরে দেওয়া Activation Code টাইপ করুন</p>
-                    </div>
-                    <div className="lcbd-gate-body">
-                        <label>বইয়ের Activation Code</label>
-                        <input
-                            type="text"
-                            className="lcbd-code-input"
-                            value={codeInput}
-                            onChange={handleCodeInput}
-                            placeholder="LCBD-XXXX-XXXX"
-                            maxLength={14}
-                            onKeyDown={(e) => { if (e.key === 'Enter') activateApp() }}
-                        />
-                        <button
-                            className="lcbd-unlock-btn"
-                            onClick={activateApp}
-                            disabled={isUnlocking}
-                        >
-                            🔒 Unlock করুন
-                        </button>
-                        {gateMsg.text && (
-                            <div className={`lcbd-gate-msg ${gateMsg.type}`}>
-                                {gateMsg.text}
-                            </div>
-                        )}
-                        <div className="lcbd-gate-note">
-                            বইয়ের ভেতরে থাকা Code টাইপ করুন • প্রতিটি Code শুধুমাত্র একজন ব্যবহার করতে পারবেন
-                        </div>
-                    </div>
-                </div>
-            ) : (
                 <div className="lcbd-wrap">
                     <div className="lcbd-header">
                         <div className="flex flex-wrap items-start justify-between gap-3">
                             <div>
-                                <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-50 border border-indigo-200 px-3 py-1 text-[11px] font-black text-indigo-700 mb-2">
-                                    📖 Oxford 3000™ Smart Vocabulary Studio
+                                <span className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-[11px] font-black mb-2 ${
+                                    isActivated
+                                        ? 'bg-indigo-50 border-indigo-200 text-indigo-700'
+                                        : 'bg-amber-50 border-amber-200 text-amber-800'
+                                }`}>
+                                    {isActivated
+                                        ? '📖 Oxford 3000™ Smart Vocabulary Studio'
+                                        : `🎁 ফ্রি ডেমো প্রিভিউ (${demoWords.length}টি শব্দ)`}
                                 </span>
                                 <h2>শিখতেই হবে ৩০০০+ শব্দ ও Top 500 Verbs</h2>
-                                <p>ব্রিটিশ উচ্চারণ (IPA), অডিও 🔊, বিষয়ভিত্তিক শব্দ, Parts of Speech ও মাইক্রোফোন স্পিচ প্র্যাকটিস</p>
+                                <p>
+                                    {isActivated
+                                        ? 'ব্রিটিশ উচ্চারণ (IPA), অডিও 🔊, বিষয়ভিত্তিক শব্দ, Parts of Speech ও মাইক্রোফোন স্পিচ প্র্যাকটিস'
+                                        : 'ডেমো হিসেবে ২০টি শব্দের অডিও 🔊, Verb V1–V5, বিষয়ভিত্তিক তালিকা ও কুইজ টেস্ট করুন — সব ৩,৭০০+ শব্দ খুলতে Activation Code দিন'}
+                                </p>
                             </div>
                             <div className="bg-[#FAF9F6] border border-slate-200 rounded-2xl px-3.5 py-2.5 min-w-[170px]">
                                 <div className="flex items-center justify-between text-[11px] font-bold text-slate-600 mb-1">
@@ -782,6 +763,39 @@ export default function ThreeThousandWordsApp() {
                                 </div>
                             </div>
                         </div>
+
+                        {!isActivated && (
+                            <div className="mt-4 pt-3.5 border-t border-slate-200 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+                                <div className="text-xs text-slate-700">
+                                    <span className="font-black text-slate-900 block sm:inline">🔓 বইয়ের Activation Code আছে? </span>
+                                    <span>কোড বসিয়ে সাথে সাথে সব {words.length > 0 ? `${words.length.toLocaleString()}+` : '৩,৭০০+'} শব্দ আনলক করুন।</span>
+                                </div>
+                                <div className="flex flex-wrap items-center gap-2">
+                                    <input
+                                        type="text"
+                                        className="px-3 py-2 rounded-xl border-2 border-slate-200 focus:border-indigo-500 bg-[#FAF9F6] focus:bg-white text-sm font-extrabold tracking-widest uppercase text-slate-900 w-44 outline-none"
+                                        value={codeInput}
+                                        onChange={handleCodeInput}
+                                        placeholder="LCBD-XXXX-XXXX"
+                                        maxLength={14}
+                                        onKeyDown={(e) => { if (e.key === 'Enter') activateApp() }}
+                                    />
+                                    <button
+                                        type="button"
+                                        onClick={activateApp}
+                                        disabled={isUnlocking}
+                                        className="px-4 py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white text-xs font-extrabold shadow-xs cursor-pointer disabled:opacity-60"
+                                    >
+                                        {isUnlocking ? 'যাচাই হচ্ছে...' : '🔑 Unlock সব শব্দ'}
+                                    </button>
+                                </div>
+                            </div>
+                        )}
+                        {!isActivated && gateMsg.text && (
+                            <div className={`lcbd-gate-msg mt-2.5 ${gateMsg.type}`}>
+                                {gateMsg.text}
+                            </div>
+                        )}
                     </div>
 
                     {!hasMicPerm && (
@@ -980,7 +994,7 @@ export default function ThreeThousandWordsApp() {
                                 </div>
 
                                 <div className="lcbd-alpha">
-                                    {activeTab !== 'all' && (
+                                    {(!isActivated || activeTab !== 'all') && (
                                         <button
                                             className={`lcbd-lbtn ${activeLetter === 'ALL' && !searchQuery ? 'active' : ''}`}
                                             onClick={() => filterLetter('ALL')}
@@ -1348,9 +1362,45 @@ export default function ThreeThousandWordsApp() {
                         </div>
                         )}
                         <audio ref={audioRef} preload="none"></audio>
+
+                        {!isActivated && (
+                            <div className="lcbd-gate">
+                                <div className="lcbd-gate-top">
+                                    <div className="lcbd-gate-icon">🔒</div>
+                                    <h3>সম্পূর্ণ ৩,৭০০+ শব্দ আনলক করুন</h3>
+                                    <p>বইয়ের ভেতরে দেওয়া Activation Code দিয়ে সব শব্দ, Top 500 Verbs ও ১৪টি বিষয় আনলক করুন</p>
+                                </div>
+                                <div className="lcbd-gate-body">
+                                    <label>বইয়ের Activation Code</label>
+                                    <input
+                                        type="text"
+                                        className="lcbd-code-input"
+                                        value={codeInput}
+                                        onChange={handleCodeInput}
+                                        placeholder="LCBD-XXXX-XXXX"
+                                        maxLength={14}
+                                        onKeyDown={(e) => { if (e.key === 'Enter') activateApp() }}
+                                    />
+                                    <button
+                                        className="lcbd-unlock-btn"
+                                        onClick={activateApp}
+                                        disabled={isUnlocking}
+                                    >
+                                        🔑 সম্পূর্ণ অ্যাপ আনলক করুন
+                                    </button>
+                                    {gateMsg.text && (
+                                        <div className={`lcbd-gate-msg ${gateMsg.type}`}>
+                                            {gateMsg.text}
+                                        </div>
+                                    )}
+                                    <div className="lcbd-gate-note">
+                                        বইয়ের ভেতরে থাকা Code টাইপ করুন • প্রতিটি Code শুধুমাত্র একজন ব্যবহার করতে পারবেন
+                                    </div>
+                                </div>
+                            </div>
+                        )}
                     </div>
                 </div>
-            )}
             </div>
         </div>
     );

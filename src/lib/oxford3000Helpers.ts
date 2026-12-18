@@ -407,3 +407,42 @@ export function getVerbForms(rawWord: string): VerbForms {
         vS,
     };
 }
+
+const DEMO_SHOWCASE_ORDER = [
+    'achieve', 'speak', 'write', 'study', 'go',
+    'work', 'ability', 'advice', 'breakfast', 'business',
+    'computer', 'doctor', 'education', 'government', 'travel',
+    'happy', 'important', 'actually', 'according to', 'abandon',
+];
+
+/**
+ * Selects a balanced set of up to `limit` curated demo words for unactivated preview.
+ */
+export function selectDemoWords<T extends { word: string }>(allWords: T[], limit = 20): T[] {
+    if (allWords.length === 0 || limit <= 0) return [];
+    const picked: T[] = [];
+    const seenWords = new Set<string>();
+    const normalize = (w: string) => w.toLowerCase().replace(/[0-9]+$/g, '').trim();
+
+    for (const target of DEMO_SHOWCASE_ORDER) {
+        if (picked.length >= limit) break;
+        const found = allWords.find((item) => {
+            const key = normalize(item.word);
+            return key === target && !seenWords.has(key);
+        });
+        if (found) {
+            seenWords.add(normalize(found.word));
+            picked.push(found);
+        }
+    }
+
+    for (const item of allWords) {
+        if (picked.length >= limit) break;
+        const key = normalize(item.word);
+        if (!key || seenWords.has(key)) continue;
+        seenWords.add(key);
+        picked.push(item);
+    }
+
+    return picked;
+}
