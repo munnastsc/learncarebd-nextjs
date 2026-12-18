@@ -741,3 +741,119 @@ export function getDailyWords<T>(pool: T[], count = 10, date = new Date()): T[] 
     }
     return batch;
 }
+
+export interface LearnerStats {
+    xp: number;
+    streak: number;
+    lastActiveDate: string;
+}
+
+export function getLocalDateKey(date = new Date()): string {
+    const y = date.getFullYear();
+    const m = String(date.getMonth() + 1).padStart(2, '0');
+    const d = String(date.getDate()).padStart(2, '0');
+    return `${y}-${m}-${d}`;
+}
+
+/**
+ * Updates learner XP and consecutive-day streak cleanly.
+ */
+export function updateDailyStreakAndXp(
+    prev: LearnerStats,
+    xpDelta: number,
+    date = new Date(),
+): LearnerStats {
+    const todayKey = getLocalDateKey(date);
+    const yesterday = new Date(date);
+    yesterday.setDate(yesterday.getDate() - 1);
+    const yesterdayKey = getLocalDateKey(yesterday);
+
+    let nextStreak = prev.streak;
+    if (prev.lastActiveDate === todayKey) {
+        nextStreak = Math.max(1, prev.streak);
+    } else if (prev.lastActiveDate === yesterdayKey) {
+        nextStreak = Math.max(1, prev.streak + 1);
+    } else {
+        nextStreak = 1;
+    }
+
+    return {
+        xp: Math.max(0, prev.xp + xpDelta),
+        streak: nextStreak,
+        lastActiveDate: todayKey,
+    };
+}
+
+export function getVocabularyLevel(xp: number): { label: string; emoji: string; nextXp: number } {
+    if (xp >= 700) return { label: 'Oxford Master', emoji: '🏆', nextXp: 1000 };
+    if (xp >= 300) return { label: 'Scholar', emoji: '🎓', nextXp: 700 };
+    if (xp >= 100) return { label: 'Explorer', emoji: '📘', nextXp: 300 };
+    return { label: 'Starter', emoji: '🌱', nextXp: 100 };
+}
+
+export type SrsReviewRating = 'again' | 'good' | 'easy';
+
+export interface SrsProgressItem {
+    intervalDays: number;
+    nextReviewAt: number;
+    reps: number;
+}
+
+const ONE_DAY_MS = 24 * 60 * 60 * 1000;
+
+/**
+ * Computes next spaced-repetition interval and timestamp for a review rating.
+ */
+export function computeNextSrsState(
+    current: SrsProgressItem | undefined,
+    rating: SrsReviewRating,
+    nowMs = Date.now(),
+): SrsProgressItem {
+    if (rating === 'again') {
+        return {
+            intervalDays: 0,
+            nextReviewAt: nowMs + 10 * 60 * 1000,
+            reps: 0,
+        };
+    }
+
+    const prevInterval = current?.intervalDays || 0;
+    const prevReps = current?.reps || 0;
+    let nextInterval = 1;
+
+    if (rating === 'easy') {
+        if (prevInterval <= 1) nextInterval = 3;
+        else if (prevInterval <= 4) nextInterval = 7;
+        else if (prevInterval <= 10) nextInterval = 21;
+        else nextInterval = 45;
+    } else {
+        if (prevInterval === 0) nextInterval = 1;
+        else if (prevInterval === 1) nextInterval = 3;
+        else if (prevInterval <= 4) nextInterval = 7;
+        else if (prevInterval <= 10) nextInterval = 21;
+        else nextInterval = 30;
+    }
+
+    return {
+        intervalDays: nextInterval,
+        nextReviewAt: nowMs + nextInterval * ONE_DAY_MS,
+        reps: prevReps + 1,
+    };
+}
+
+/**
+ * Returns valid word SNOs that are due for spaced-repetition review at `nowMs`.
+ */
+export function getDueSrsSnos(
+    srsMap: Record<string, SrsProgressItem>,
+    validSnos: Set<string>,
+    nowMs = Date.now(),
+): string[] {
+    const due: string[] = [];
+    for (const [sno, item] of Object.entries(srsMap)) {
+        if (validSnos.has(sno) && item && typeof item.nextReviewAt === 'number' && item.nextReviewAt <= nowMs) {
+            due.push(sno);
+        }
+    }
+    return due;
+}

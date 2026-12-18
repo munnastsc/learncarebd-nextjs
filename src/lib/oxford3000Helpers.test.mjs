@@ -1,6 +1,18 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parsePosTags, getVerbForms, getVerbImportanceRank, classifyWordTopics, selectDemoWords, buildWordConversation, getDailyWords } from './oxford3000Helpers.ts';
+import {
+    parsePosTags,
+    getVerbForms,
+    getVerbImportanceRank,
+    classifyWordTopics,
+    selectDemoWords,
+    buildWordConversation,
+    getDailyWords,
+    updateDailyStreakAndXp,
+    getVocabularyLevel,
+    computeNextSrsState,
+    getDueSrsSnos,
+} from './oxford3000Helpers.ts';
 
 test('parsePosTags parses single and multi-POS CSV strings cleanly', () => {
     assert.deepEqual(parsePosTags('(n)'), { posList: ['noun'], primaryPos: 'noun' });
@@ -78,4 +90,49 @@ test('getDailyWords returns a deterministic daily slice of requested count', () 
     assert.equal(dayA.length, 10);
     assert.deepEqual(dayA, dayASame);
     assert.notDeepEqual(dayA, dayB);
+});
+
+test('updateDailyStreakAndXp increments streak across consecutive days and upgrades level', () => {
+    const d1 = new Date(2026, 11, 18);
+    const d2 = new Date(2026, 11, 19);
+    const dGap = new Date(2026, 11, 22);
+
+    const s1 = updateDailyStreakAndXp({ xp: 90, streak: 0, lastActiveDate: '' }, 20, d1);
+    assert.equal(s1.streak, 1);
+    assert.equal(s1.xp, 110);
+    assert.equal(getVocabularyLevel(s1.xp).label, 'Explorer');
+
+    const s2 = updateDailyStreakAndXp(s1, 10, d2);
+    assert.equal(s2.streak, 2);
+
+    const sGap = updateDailyStreakAndXp(s2, 5, dGap);
+    assert.equal(sGap.streak, 1);
+});
+
+test('computeNextSrsState schedules intervals and getDueSrsSnos finds due items', () => {
+    const now = 1_700_000_000_000;
+    const good1 = computeNextSrsState(undefined, 'good', now);
+    assert.equal(good1.intervalDays, 1);
+    assert.equal(good1.reps, 1);
+
+    const good2 = computeNextSrsState(good1, 'good', now);
+    assert.equal(good2.intervalDays, 3);
+
+    const easy1 = computeNextSrsState(undefined, 'easy', now);
+    assert.equal(easy1.intervalDays, 3);
+
+    const again = computeNextSrsState(good2, 'again', now);
+    assert.equal(again.intervalDays, 0);
+    assert.equal(again.reps, 0);
+
+    const due = getDueSrsSnos(
+        {
+            '1': { intervalDays: 1, nextReviewAt: now - 1000, reps: 1 },
+            '2': { intervalDays: 3, nextReviewAt: now + 50_000, reps: 2 },
+            '999': { intervalDays: 1, nextReviewAt: now - 1000, reps: 1 },
+        },
+        new Set(['1', '2']),
+        now,
+    );
+    assert.deepEqual(due, ['1']);
 });

@@ -15,6 +15,13 @@ import {
     selectDemoWords,
     buildWordConversation,
     getDailyWords,
+    type LearnerStats,
+    type SrsProgressItem,
+    type SrsReviewRating,
+    updateDailyStreakAndXp,
+    getVocabularyLevel,
+    computeNextSrsState,
+    getDueSrsSnos,
 } from '../../lib/oxford3000Helpers';
 
 const LCBD_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzHMI1Ix_DpDj90ZxnTXlsYlzTq7H2-b9CX4a6fDa1s7ZxAjiG_pVvHcDIjvmaCd_qr/exec';
@@ -23,9 +30,9 @@ const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSV6cs8uPi3qHVN
 const GITHUB_OXFORD_AUDIO_BASE = 'https://cdn.jsdelivr.net/gh/munnastsc/oxford-3000-dictionary@main/audio/';
 const GITHUB_PAGES_OXFORD_BASE = 'https://munnastsc.github.io/oxford-3000-dictionary/audio/';
 
-type ActiveFilterTab = 'daily' | 'all' | 'top500_verbs' | 'topics' | 'pos' | 'saved';
+type ActiveFilterTab = 'daily' | 'all' | 'top500_verbs' | 'topics' | 'pos' | 'saved' | 'mistakes';
 type PosFilterSub = 'noun' | 'adjective' | 'verb' | 'adverb' | 'phrasal_verb' | 'other_pos';
-type StudyMode = 'list' | 'flashcard' | 'quiz';
+type StudyMode = 'home' | 'list' | 'flashcard' | 'quiz' | 'playlist' | 'revision';
 
 interface WordData {
     sno: string;
@@ -58,7 +65,7 @@ export default function ThreeThousandWordsApp() {
     const [activeTab, setActiveTab] = useState<ActiveFilterTab>('all');
     const [selectedTopic, setSelectedTopic] = useState<TopicKey>('home_daily');
     const [selectedPos, setSelectedPos] = useState<PosFilterSub>('noun');
-    const [studyMode, setStudyMode] = useState<StudyMode>('list');
+    const [studyMode, setStudyMode] = useState<StudyMode>('home');
     const [activeLetter, setActiveLetter] = useState('ALL');
     const [searchQuery, setSearchQuery] = useState('');
     const [openWordSno, setOpenWordSno] = useState<string | null>(null);
@@ -66,9 +73,22 @@ export default function ThreeThousandWordsApp() {
     const [showCodeBar, setShowCodeBar] = useState(false);
     const [showAlpha, setShowAlpha] = useState(false);
 
-    // Bookmarks & Mastered Progress (localStorage)
+    // Bookmarks, Mastered, Mistakes, SRS & Gamification Stats (localStorage)
     const [savedSnos, setSavedSnos] = useState<string[]>([]);
     const [masteredSnos, setMasteredSnos] = useState<string[]>([]);
+    const [mistakeSnos, setMistakeSnos] = useState<string[]>([]);
+    const [srsMap, setSrsMap] = useState<Record<string, SrsProgressItem>>({});
+    const [learnerStats, setLearnerStats] = useState<LearnerStats>({ xp: 0, streak: 0, lastActiveDate: '' });
+
+    // Playlist (Hands-Free Autoplay) State
+    const [playlistIndex, setPlaylistIndex] = useState(0);
+    const [isPlaylistPlaying, setIsPlaylistPlaying] = useState(false);
+    const [playlistIncludeConv, setPlaylistIncludeConv] = useState(true);
+    const playlistTokenRef = useRef(0);
+
+    // SRS Revision State
+    const [revisionIndex, setRevisionIndex] = useState(0);
+    const [revisionRevealed, setRevisionRevealed] = useState(false);
 
     // Flashcard State
     const [flashIndex, setFlashIndex] = useState(0);
@@ -104,6 +124,12 @@ export default function ThreeThousandWordsApp() {
                 if (Array.isArray(s)) setSavedSnos(s);
                 const m = JSON.parse(localStorage.getItem('lcbd_mastered_v1') || '[]');
                 if (Array.isArray(m)) setMasteredSnos(m);
+                const mk = JSON.parse(localStorage.getItem('lcbd_mistakes_v1') || '[]');
+                if (Array.isArray(mk)) setMistakeSnos(mk);
+                const srs = JSON.parse(localStorage.getItem('lcbd_srs_v1') || '{}');
+                if (srs && typeof srs === 'object') setSrsMap(srs);
+                const st = JSON.parse(localStorage.getItem('lcbd_stats_v1') || 'null');
+                if (st && typeof st.xp === 'number') setLearnerStats(st);
             } catch {
                 // ignore storage errors
             }
@@ -336,11 +362,13 @@ export default function ThreeThousandWordsApp() {
                 return activeDataset.filter(w => w.posList.includes(selectedPos));
             case 'saved':
                 return activeDataset.filter(w => savedSnos.includes(w.sno));
+            case 'mistakes':
+                return activeDataset.filter(w => mistakeSnos.includes(w.sno));
             case 'all':
             default:
                 return activeDataset;
         }
-    }, [activeDataset, dailyWords, top500Verbs, activeTab, selectedTopic, selectedPos, savedSnos]);
+    }, [activeDataset, dailyWords, top500Verbs, activeTab, selectedTopic, selectedPos, savedSnos, mistakeSnos]);
 
     const tabCounts = useMemo(() => ({
         daily: dailyWords.length,
@@ -349,7 +377,22 @@ export default function ThreeThousandWordsApp() {
         topics: TOPIC_LIST.length,
         pos: posCounts.noun + posCounts.adjective + posCounts.verb,
         saved: savedSnos.filter(sno => activeDataset.some(w => w.sno === sno)).length,
-    }), [activeDataset, dailyWords.length, top500Verbs.length, posCounts, savedSnos]);
+        mistakes: mistakeSnos.filter(sno => activeDataset.some(w => w.sno === sno)).length,
+    }), [activeDataset, dailyWords.length, top500Verbs.length, posCounts, savedSnos, mistakeSnos]);
+
+    const dueSrsWords = useMemo(() => {
+        const validSet = new Set(activeDataset.map(w => w.sno));
+        const dueSnos = new Set(getDueSrsSnos(srsMap, validSet));
+        return activeDataset.filter(w => dueSnos.has(w.sno));
+    }, [activeDataset, srsMap]);
+
+    const dailyMasteredCount = useMemo(() => {
+        if (masteredSnos.length === 0) return 0;
+        const mSet = new Set(masteredSnos);
+        return dailyWords.filter(w => mSet.has(w.sno)).length;
+    }, [dailyWords, masteredSnos]);
+
+    const levelInfo = useMemo(() => getVocabularyLevel(learnerStats.xp), [learnerStats.xp]);
 
     const filteredWords = useMemo(() => {
         const q = searchQuery.toLowerCase().trim();
@@ -374,7 +417,22 @@ export default function ThreeThousandWordsApp() {
         return tabPool.filter(w => mSet.has(w.sno)).length;
     }, [tabPool, masteredSnos]);
 
+    const stopPlaylistPlayback = () => {
+        playlistTokenRef.current++;
+        setIsPlaylistPlaying(false);
+        if (activeAudioRef.current) {
+            activeAudioRef.current.onended = null;
+            activeAudioRef.current.onerror = null;
+            activeAudioRef.current.pause();
+            activeAudioRef.current = null;
+        }
+        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+            window.speechSynthesis.cancel();
+        }
+    };
+
     const handleSelectTab = (tab: ActiveFilterTab) => {
+        stopPlaylistPlayback();
         setActiveTab(tab);
         setSearchQuery('');
         setVisibleLimit(60);
@@ -383,6 +441,51 @@ export default function ThreeThousandWordsApp() {
         setFlashFlipped(false);
         setActiveLetter(!isActivated ? 'ALL' : tab === 'all' ? 'A' : 'ALL');
         setStudyMode('list');
+    };
+
+    const awardXp = (delta: number) => {
+        if (delta <= 0) return;
+        setLearnerStats(prev => {
+            const next = updateDailyStreakAndXp(prev, delta);
+            localStorage.setItem('lcbd_stats_v1', JSON.stringify(next));
+            return next;
+        });
+    };
+
+    const recordMistake = (sno: string) => {
+        setMistakeSnos(prev => {
+            if (prev.includes(sno)) return prev;
+            const next = [sno, ...prev];
+            localStorage.setItem('lcbd_mistakes_v1', JSON.stringify(next));
+            return next;
+        });
+    };
+
+    const clearMistake = (sno: string) => {
+        setMistakeSnos(prev => {
+            if (!prev.includes(sno)) return prev;
+            const next = prev.filter(id => id !== sno);
+            localStorage.setItem('lcbd_mistakes_v1', JSON.stringify(next));
+            return next;
+        });
+    };
+
+    const rateSrsWord = (sno: string, rating: SrsReviewRating, totalPoolLen: number) => {
+        setSrsMap(prev => {
+            const next = { ...prev, [sno]: computeNextSrsState(prev[sno], rating) };
+            localStorage.setItem('lcbd_srs_v1', JSON.stringify(next));
+            return next;
+        });
+        if (rating === 'again') {
+            recordMistake(sno);
+        } else {
+            clearMistake(sno);
+            awardXp(5);
+        }
+        setRevisionRevealed(false);
+        if (totalPoolLen > 1) {
+            setRevisionIndex(i => (i + 1) % totalPoolLen);
+        }
     };
 
     const filterLetter = (letter: string) => {
@@ -405,14 +508,26 @@ export default function ThreeThousandWordsApp() {
     };
 
     const toggleMastered = (sno: string) => {
+        const adding = !masteredSnos.includes(sno);
         setMasteredSnos(prev => {
             const next = prev.includes(sno) ? prev.filter(id => id !== sno) : [...prev, sno];
             localStorage.setItem('lcbd_mastered_v1', JSON.stringify(next));
             return next;
         });
+        if (adding) {
+            clearMistake(sno);
+            awardXp(5);
+            setSrsMap(prev => {
+                if (prev[sno]) return prev;
+                const next = { ...prev, [sno]: computeNextSrsState(undefined, 'good') };
+                localStorage.setItem('lcbd_srs_v1', JSON.stringify(next));
+                return next;
+            });
+        }
     };
 
     const startQuizFromPool = () => {
+        stopPlaylistPlayback();
         const pool = filteredWords.length >= 4 ? filteredWords : tabPool;
         if (pool.length < 4) {
             alert('কুইজ শুরু করতে এই তালিকায় অন্তত ৪টি শব্দ থাকতে হবে।');
@@ -511,6 +626,71 @@ export default function ThreeThousandWordsApp() {
         };
 
         playAt(0);
+    };
+
+    const startPlaylistAt = (idx: number, deck: WordData[], includeConv: boolean) => {
+        if (deck.length === 0) return;
+        const safeIdx = ((idx % deck.length) + deck.length) % deck.length;
+        const w = deck[safeIdx];
+        const token = ++playlistTokenRef.current;
+        setPlaylistIndex(safeIdx);
+        setIsPlaylistPlaying(true);
+
+        if (activeAudioRef.current) {
+            activeAudioRef.current.onended = null;
+            activeAudioRef.current.onerror = null;
+            activeAudioRef.current.pause();
+            activeAudioRef.current = null;
+        }
+        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+            window.speechSynthesis.cancel();
+        }
+
+        const conv = buildWordConversation(w.word, w.mean, w.exen, w.exbn, w.primaryPos, w.topics);
+        const queue: string[] = [
+            w.word.replace(/[0-9]+$/g, '').trim(),
+            ...(includeConv ? [conv.lines[0].en, conv.lines[1].en] : []),
+        ].filter(Boolean);
+
+        const playStep = (step: number) => {
+            if (playlistTokenRef.current !== token) return;
+            if (step >= queue.length) {
+                setTimeout(() => {
+                    if (playlistTokenRef.current === token) {
+                        startPlaylistAt(safeIdx + 1, deck, includeConv);
+                    }
+                }, 850);
+                return;
+            }
+
+            const text = queue[step];
+            const candidate = step === 0 && w.audio ? w.audio : `/api/audio/oxford?word=${encodeURIComponent(text)}`;
+            const player = new Audio(candidate);
+            activeAudioRef.current = player;
+
+            const advanceStep = () => {
+                if (playlistTokenRef.current !== token) return;
+                setTimeout(() => playStep(step + 1), step === 0 ? 320 : 240);
+            };
+
+            player.onended = advanceStep;
+            player.onerror = () => {
+                if (playlistTokenRef.current !== token) return;
+                if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+                    const u = new SpeechSynthesisUtterance(text);
+                    u.lang = 'en-GB';
+                    u.rate = 0.9;
+                    u.onend = advanceStep;
+                    u.onerror = advanceStep;
+                    window.speechSynthesis.speak(u);
+                } else {
+                    advanceStep();
+                }
+            };
+            player.play().catch(player.onerror as () => void);
+        };
+
+        playStep(0);
     };
 
     const toggleDetails = (sno: string) => {
@@ -794,15 +974,20 @@ export default function ThreeThousandWordsApp() {
             <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Noto+Sans+Bengali:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
                 <div className="lcbd-wrap">
-                    <div className="lcbd-header !p-3 sm:!p-4 !mb-2.5">
-                        <div className="flex items-center justify-between gap-2.5">
+                    <div className="lcbd-header !p-3 sm:!p-3.5 !mb-2.5">
+                        <div className="flex items-center justify-between gap-2">
                             <div className="flex items-center gap-2.5 min-w-0">
-                                <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-sm shadow-indigo-500/25 flex items-center justify-center text-base shrink-0">
+                                <button
+                                    type="button"
+                                    onClick={() => { stopPlaylistPlayback(); setStudyMode('home'); }}
+                                    className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-sm shadow-indigo-500/25 flex items-center justify-center text-base shrink-0 cursor-pointer active:scale-95"
+                                    title="হোমে যান"
+                                >
                                     📘
-                                </div>
+                                </button>
                                 <div className="min-w-0">
                                     <div className="flex items-center gap-1.5 flex-wrap">
-                                        <h2 className="!text-base sm:!text-lg !m-0 truncate">Oxford 3000+</h2>
+                                        <h2 className="!text-[15px] sm:!text-lg !m-0 truncate">Oxford 3000+</h2>
                                         <span className={`inline-flex items-center rounded-full border px-2 py-0.5 text-[10px] font-extrabold ${
                                             isActivated
                                                 ? 'bg-emerald-50 border-emerald-200 text-emerald-700'
@@ -811,33 +996,39 @@ export default function ThreeThousandWordsApp() {
                                             {isActivated ? '✓ Pro' : `ডেমো ${demoWords.length}`}
                                         </span>
                                     </div>
-                                    <div className="flex items-center gap-2 mt-0.5">
-                                        <span className="text-[10.5px] font-bold text-slate-500">
-                                            🎯 {poolMasteredCount}/{tabPool.length} শেখা
-                                        </span>
-                                        <div className="w-16 h-1.5 rounded-full bg-slate-200 overflow-hidden">
-                                            <div
-                                                className="h-full bg-emerald-500 rounded-full transition-all duration-300"
-                                                style={{ width: `${tabPool.length > 0 ? Math.min(100, Math.round((poolMasteredCount / tabPool.length) * 100)) : 0}%` }}
-                                            />
-                                        </div>
+                                    <div className="flex items-center gap-2 mt-0.5 text-[10.5px] font-bold text-slate-500">
+                                        <span className="text-amber-600 font-extrabold">🔥 {learnerStats.streak}d</span>
+                                        <span>·</span>
+                                        <span className="text-indigo-700 font-extrabold">{levelInfo.emoji} {learnerStats.xp} XP</span>
+                                        <span className="hidden sm:inline">· 🎯 {masteredSnos.length} মুখস্থ</span>
                                     </div>
                                 </div>
                             </div>
 
-                            {!isActivated && (
-                                <button
-                                    type="button"
-                                    onClick={() => setShowCodeBar(v => !v)}
-                                    className={`shrink-0 px-2.5 py-1.5 rounded-xl text-[11px] font-extrabold border transition active:scale-95 cursor-pointer ${
-                                        showCodeBar
-                                            ? 'bg-slate-900 text-white border-slate-900'
-                                            : 'bg-indigo-50 text-indigo-700 border-indigo-200 hover:bg-indigo-100'
-                                    }`}
-                                >
-                                    {showCodeBar ? '✕ বন্ধ' : '🔑 কোড দিন'}
-                                </button>
-                            )}
+                            <div className="flex items-center gap-1.5 shrink-0">
+                                {studyMode !== 'home' && (
+                                    <button
+                                        type="button"
+                                        onClick={() => { stopPlaylistPlayback(); setStudyMode('home'); }}
+                                        className="px-2.5 py-1.5 rounded-xl bg-slate-900 text-white text-[11px] font-extrabold cursor-pointer active:scale-95 transition"
+                                    >
+                                        ← হোম
+                                    </button>
+                                )}
+                                {!isActivated && (
+                                    <button
+                                        type="button"
+                                        onClick={() => setShowCodeBar(v => !v)}
+                                        className={`px-2.5 py-1.5 rounded-xl text-[11px] font-extrabold border transition active:scale-95 cursor-pointer ${
+                                            showCodeBar
+                                                ? 'bg-slate-900 text-white border-slate-900'
+                                                : 'bg-indigo-50 text-indigo-700 border-indigo-200 hover:bg-indigo-100'
+                                        }`}
+                                    >
+                                        {showCodeBar ? '✕' : '🔑 কোড'}
+                                    </button>
+                                )}
+                            </div>
                         </div>
 
                         {!isActivated && showCodeBar && (
@@ -869,20 +1060,215 @@ export default function ThreeThousandWordsApp() {
                     </div>
 
                     {!hasMicPerm && (
-                        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-3.5 mb-3.5 flex items-center gap-3">
-                            <span className="text-2xl">🎤</span>
+                        <div className="bg-amber-50 border border-amber-200 rounded-2xl p-3 mb-2.5 flex items-center gap-2.5">
+                            <span className="text-xl">🎤</span>
                             <div className="flex-1 min-w-0">
-                                <div className="font-bold text-amber-900 text-sm">Microphone চালু করুন</div>
-                                <div className="text-xs text-amber-800">উচ্চারণ test করতে mic permission দিন</div>
+                                <div className="font-bold text-amber-900 text-xs sm:text-sm">Microphone চালু করুন</div>
+                                <div className="text-[11px] text-amber-800">উচ্চারণ টেস্ট করতে permission দিন</div>
                             </div>
-                            <button onClick={requestMic} className="bg-amber-500 hover:bg-amber-600 text-white rounded-xl px-4 py-2 text-xs font-bold whitespace-nowrap cursor-pointer">
-                                ✅ Allow করুন
+                            <button onClick={requestMic} className="bg-amber-500 hover:bg-amber-600 text-white rounded-xl px-3 py-1.5 text-xs font-bold whitespace-nowrap cursor-pointer">
+                                ✅ Allow
                             </button>
                         </div>
                     )}
 
                     <div className="lcbd-body">
-                        {/* Slim Single-Row Navigation & Practice Rail (Minimal Vertical Height) */}
+                        {studyMode === 'home' && (
+                            <div className="space-y-3">
+                                {/* Hero Daily Target Card */}
+                                <div className="rounded-[22px] bg-gradient-to-br from-indigo-600 via-indigo-700 to-violet-700 p-4 sm:p-5 text-white shadow-lg shadow-indigo-500/20">
+                                    <div className="flex items-start justify-between gap-3">
+                                        <div>
+                                            <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-2.5 py-0.5 text-[10.5px] font-extrabold text-indigo-100 mb-1.5">
+                                                {levelInfo.emoji} লেভেল: {levelInfo.label} · 🔥 {learnerStats.streak} দিনের স্ট্রিক
+                                            </span>
+                                            <h3 className="text-lg sm:text-xl font-black leading-snug">
+                                                আজকের ডেইলি গোল ({dailyMasteredCount}/{dailyWords.length})
+                                            </h3>
+                                            <p className="text-xs text-indigo-100/90 mt-0.5">
+                                                প্রতিদিন ১০টি শব্দ + ২ লাইনের বাস্তব সংলাপ প্র্যাকটিস করুন
+                                            </p>
+                                        </div>
+                                        <div className="text-right shrink-0">
+                                            <div className="text-lg sm:text-2xl font-black leading-none">{learnerStats.xp}</div>
+                                            <div className="text-[10px] font-bold text-indigo-200 uppercase">Total XP</div>
+                                        </div>
+                                    </div>
+
+                                    <div className="w-full h-2 rounded-full bg-white/20 overflow-hidden mt-3 mb-3.5">
+                                        <div
+                                            className="h-full bg-emerald-400 rounded-full transition-all duration-300"
+                                            style={{ width: `${dailyWords.length > 0 ? Math.min(100, Math.round((dailyMasteredCount / dailyWords.length) * 100)) : 0}%` }}
+                                        />
+                                    </div>
+
+                                    <div className="grid grid-cols-2 gap-2">
+                                        <button
+                                            type="button"
+                                            onClick={() => handleSelectTab('daily')}
+                                            className="px-3 py-2.5 rounded-xl bg-white text-indigo-700 font-black text-xs sm:text-sm shadow-sm hover:bg-indigo-50 active:scale-95 transition cursor-pointer"
+                                        >
+                                            ▶ আজকের পড়া শুরু
+                                        </button>
+                                        <button
+                                            type="button"
+                                            onClick={() => {
+                                                stopPlaylistPlayback();
+                                                setActiveTab('daily');
+                                                setPlaylistIndex(0);
+                                                setStudyMode('playlist');
+                                            }}
+                                            className="px-3 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-extrabold text-xs sm:text-sm active:scale-95 transition cursor-pointer"
+                                        >
+                                            🎧 অডিও প্লেলিস্ট
+                                        </button>
+                                    </div>
+                                </div>
+
+                                {/* Smart SRS Revision & Mistake Alerts */}
+                                <div className="grid grid-cols-2 gap-2.5">
+                                    <button
+                                        type="button"
+                                        onClick={() => {
+                                            stopPlaylistPlayback();
+                                            setRevisionIndex(0);
+                                            setRevisionRevealed(false);
+                                            setStudyMode('revision');
+                                        }}
+                                        className="rounded-2xl border border-emerald-200/90 bg-white p-3.5 text-left shadow-2xs hover:border-emerald-400 active:scale-[0.98] transition cursor-pointer"
+                                    >
+                                        <div className="flex items-center justify-between mb-1.5">
+                                            <span className="w-8 h-8 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-base">🔄</span>
+                                            <span className={`px-2 py-0.5 rounded-full text-[10px] font-black ${
+                                                dueSrsWords.length > 0 ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-600'
+                                            }`}>
+                                                {dueSrsWords.length} বাকি
+                                            </span>
+                                        </div>
+                                        <div className="text-xs sm:text-sm font-black text-slate-900">আজকের রিভিশন</div>
+                                        <div className="text-[11px] font-medium text-slate-500 mt-0.5">Spaced Repetition</div>
+                                    </button>
+
+                                    <button
+                                        type="button"
+                                        onClick={() => handleSelectTab('mistakes')}
+                                        className="rounded-2xl border border-rose-200/90 bg-white p-3.5 text-left shadow-2xs hover:border-rose-400 active:scale-[0.98] transition cursor-pointer"
+                                    >
+                                        <div className="flex items-center justify-between mb-1.5">
+                                            <span className="w-8 h-8 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center text-base">⚠️</span>
+                                            <span className={`px-2 py-0.5 rounded-full text-[10px] font-black ${
+                                                tabCounts.mistakes > 0 ? 'bg-rose-600 text-white' : 'bg-slate-100 text-slate-600'
+                                            }`}>
+                                                {tabCounts.mistakes}টি
+                                            </span>
+                                        </div>
+                                        <div className="text-xs sm:text-sm font-black text-slate-900">দুর্বল শব্দ</div>
+                                        <div className="text-[11px] font-medium text-slate-500 mt-0.5">কুইজে ভুল হওয়া তালিকা</div>
+                                    </button>
+                                </div>
+
+                                {/* 8-Card Interactive App Module Grid */}
+                                <div>
+                                    <div className="flex items-center justify-between px-1 mb-2">
+                                        <span className="text-xs font-extrabold text-slate-600">সব ফিচার ও অনুশীলন মডিউল</span>
+                                        <span className="text-[11px] font-bold text-slate-400">ট্যাপ করে ভেতরে যান</span>
+                                    </div>
+                                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                                        <button
+                                            type="button"
+                                            onClick={() => handleSelectTab('all')}
+                                            className="rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-2xs hover:border-indigo-300 active:scale-[0.97] transition cursor-pointer"
+                                        >
+                                            <span className="w-9 h-9 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center text-lg mb-2">📚</span>
+                                            <div className="text-xs sm:text-sm font-black text-slate-900">ডিকশনারি</div>
+                                            <div className="text-[11px] font-semibold text-slate-500 mt-0.5">{tabCounts.all} শব্দ · A–Z</div>
+                                        </button>
+
+                                        <button
+                                            type="button"
+                                            onClick={() => handleSelectTab('top500_verbs')}
+                                            className="rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-2xs hover:border-amber-300 active:scale-[0.97] transition cursor-pointer"
+                                        >
+                                            <span className="w-9 h-9 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-lg mb-2">🔥</span>
+                                            <div className="text-xs sm:text-sm font-black text-slate-900">Top 500 Verbs</div>
+                                            <div className="text-[11px] font-semibold text-slate-500 mt-0.5">{tabCounts.top500_verbs}টি V1–V5</div>
+                                        </button>
+
+                                        <button
+                                            type="button"
+                                            onClick={() => handleSelectTab('topics')}
+                                            className="rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-2xs hover:border-teal-300 active:scale-[0.97] transition cursor-pointer"
+                                        >
+                                            <span className="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center text-lg mb-2">🗂️</span>
+                                            <div className="text-xs sm:text-sm font-black text-slate-900">বিষয়ভিত্তিক</div>
+                                            <div className="text-[11px] font-semibold text-slate-500 mt-0.5">{TOPIC_LIST.length}টি বিষয়</div>
+                                        </button>
+
+                                        <button
+                                            type="button"
+                                            onClick={() => handleSelectTab('pos')}
+                                            className="rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-2xs hover:border-blue-300 active:scale-[0.97] transition cursor-pointer"
+                                        >
+                                            <span className="w-9 h-9 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center text-lg mb-2">🧩</span>
+                                            <div className="text-xs sm:text-sm font-black text-slate-900">Parts of Speech</div>
+                                            <div className="text-[11px] font-semibold text-slate-500 mt-0.5">Noun, Verb, Adj</div>
+                                        </button>
+
+                                        <button
+                                            type="button"
+                                            onClick={() => {
+                                                stopPlaylistPlayback();
+                                                setFlashIndex(0);
+                                                setFlashFlipped(false);
+                                                setStudyMode('flashcard');
+                                            }}
+                                            className="rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-2xs hover:border-emerald-300 active:scale-[0.97] transition cursor-pointer"
+                                        >
+                                            <span className="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-lg mb-2">🎴</span>
+                                            <div className="text-xs sm:text-sm font-black text-slate-900">ফ্ল্যাশকার্ড</div>
+                                            <div className="text-[11px] font-semibold text-slate-500 mt-0.5">ফ্লিপ করে মুখস্থ</div>
+                                        </button>
+
+                                        <button
+                                            type="button"
+                                            onClick={startQuizFromPool}
+                                            className="rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-2xs hover:border-violet-300 active:scale-[0.97] transition cursor-pointer"
+                                        >
+                                            <span className="w-9 h-9 rounded-xl bg-violet-50 text-violet-700 flex items-center justify-center text-lg mb-2">🧠</span>
+                                            <div className="text-xs sm:text-sm font-black text-slate-900">১০ নম্বরের কুইজ</div>
+                                            <div className="text-[11px] font-semibold text-slate-500 mt-0.5">+১০ XP প্রতি উত্তর</div>
+                                        </button>
+
+                                        <button
+                                            type="button"
+                                            onClick={() => {
+                                                stopPlaylistPlayback();
+                                                setPlaylistIndex(0);
+                                                setStudyMode('playlist');
+                                            }}
+                                            className="rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-2xs hover:border-sky-300 active:scale-[0.97] transition cursor-pointer"
+                                        >
+                                            <span className="w-9 h-9 rounded-xl bg-sky-50 text-sky-700 flex items-center justify-center text-lg mb-2">🎧</span>
+                                            <div className="text-xs sm:text-sm font-black text-slate-900">অডিও প্লেলিস্ট</div>
+                                            <div className="text-[11px] font-semibold text-slate-500 mt-0.5">হাত ছাড়াই শোনা</div>
+                                        </button>
+
+                                        <button
+                                            type="button"
+                                            onClick={() => handleSelectTab('saved')}
+                                            className="rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-2xs hover:border-amber-300 active:scale-[0.97] transition cursor-pointer"
+                                        >
+                                            <span className="w-9 h-9 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-lg mb-2">⭐</span>
+                                            <div className="text-xs sm:text-sm font-black text-slate-900">সংরক্ষিত শব্দ</div>
+                                            <div className="text-[11px] font-semibold text-slate-500 mt-0.5">{tabCounts.saved}টি বুকমার্ক</div>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        )}
+
+                        {/* Slim Single-Row Navigation & Practice Rail (Shown inside active modules) */}
+                        {studyMode !== 'home' && (
                         <div className="mb-2.5 rounded-2xl border border-slate-200/80 bg-white p-2 shadow-2xs space-y-2">
                             <div className="flex flex-nowrap md:flex-wrap overflow-x-auto no-scrollbar gap-1.5 items-center">
                                 {([
@@ -891,6 +1277,7 @@ export default function ThreeThousandWordsApp() {
                                     { id: 'top500_verbs', label: '🔥 Verbs', badge: tabCounts.top500_verbs },
                                     { id: 'topics', label: '🗂️ বিষয়', badge: tabCounts.topics },
                                     { id: 'pos', label: '🧩 POS', badge: tabCounts.pos },
+                                    { id: 'mistakes', label: '⚠️ দুর্বল', badge: tabCounts.mistakes },
                                     { id: 'saved', label: '⭐ সেভ', badge: tabCounts.saved },
                                 ] as const).map((tab) => {
                                     const active = studyMode === 'list' && activeTab === tab.id;
@@ -948,6 +1335,37 @@ export default function ThreeThousandWordsApp() {
                                     }`}
                                 >
                                     🧠 কুইজ
+                                </button>
+                                <button
+                                    type="button"
+                                    onClick={() => {
+                                        stopPlaylistPlayback();
+                                        setPlaylistIndex(0);
+                                        setStudyMode('playlist');
+                                    }}
+                                    className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-extrabold border transition cursor-pointer active:scale-95 ${
+                                        studyMode === 'playlist'
+                                            ? 'bg-sky-600 text-white border-sky-600 shadow-xs'
+                                            : 'bg-sky-50/80 text-sky-800 border-sky-200 hover:bg-sky-100'
+                                    }`}
+                                >
+                                    🎧 প্লেলিস্ট
+                                </button>
+                                <button
+                                    type="button"
+                                    onClick={() => {
+                                        stopPlaylistPlayback();
+                                        setRevisionIndex(0);
+                                        setRevisionRevealed(false);
+                                        setStudyMode('revision');
+                                    }}
+                                    className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-extrabold border transition cursor-pointer active:scale-95 ${
+                                        studyMode === 'revision'
+                                            ? 'bg-emerald-600 text-white border-emerald-600 shadow-xs'
+                                            : 'bg-emerald-50/80 text-emerald-800 border-emerald-200 hover:bg-emerald-100'
+                                    }`}
+                                >
+                                    🔄 রিভিশন ({dueSrsWords.length})
                                 </button>
                             </div>
 
@@ -1071,6 +1489,199 @@ export default function ThreeThousandWordsApp() {
 
                             {/* Compact Search + Inline A-Z Drawer Toggle (Removed bulky desktop switcher bar) */}
                         </div>
+                        )}
+
+                        {studyMode === 'playlist' && (
+                            <div className="mb-4">
+                                {(() => {
+                                    const pDeck = (filteredWords.length > 0 ? filteredWords : tabPool.length > 0 ? tabPool : dailyWords);
+                                    if (pDeck.length === 0) {
+                                        return (
+                                            <div className="lcbd-loading rounded-2xl bg-white border border-slate-200">
+                                                প্লেলিস্ট চালানোর জন্য এই তালিকায় কোনো শব্দ নেই।
+                                            </div>
+                                        );
+                                    }
+                                    const safeIdx = playlistIndex % pDeck.length;
+                                    const cur = pDeck[safeIdx];
+                                    const conv = buildWordConversation(cur.word, cur.mean, cur.exen, cur.exbn, cur.primaryPos, cur.topics);
+                                    return (
+                                        <div className="rounded-[22px] border border-slate-200 bg-white p-4 sm:p-6 shadow-sm space-y-4">
+                                            <div className="flex items-center justify-between gap-2">
+                                                <span className="inline-flex items-center gap-1.5 rounded-full bg-sky-50 border border-sky-200 px-3 py-1 text-[11px] font-extrabold text-sky-800">
+                                                    🎧 Hands-Free প্লেলিস্ট ({safeIdx + 1}/{pDeck.length})
+                                                </span>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setPlaylistIncludeConv(v => !v)}
+                                                    className={`px-2.5 py-1 rounded-xl text-[11px] font-extrabold border cursor-pointer transition ${
+                                                        playlistIncludeConv
+                                                            ? 'bg-indigo-50 text-indigo-700 border-indigo-200'
+                                                            : 'bg-slate-50 text-slate-600 border-slate-200'
+                                                    }`}
+                                                >
+                                                    {playlistIncludeConv ? '💬 সংলাপসহ' : '🔊 শুধু শব্দ'}
+                                                </button>
+                                            </div>
+
+                                            <div className="rounded-2xl bg-gradient-to-br from-slate-900 to-indigo-950 text-white p-5 text-center space-y-2 shadow-md">
+                                                <div className="text-[11px] font-bold text-indigo-200 uppercase tracking-wider">
+                                                    {POS_META[cur.primaryPos].label} · {cur.ipa}
+                                                </div>
+                                                <h3 className="text-3xl sm:text-4xl font-black tracking-tight">{cur.word}</h3>
+                                                <p className="text-sm text-rose-300 font-bold">{cur.pron}</p>
+                                                <p className="text-lg sm:text-xl font-extrabold text-emerald-300 pt-1">{cur.mean}</p>
+                                            </div>
+
+                                            <div className="space-y-1.5 rounded-2xl bg-[#FAF9F6] border border-slate-200/80 p-3">
+                                                {conv.lines.map((ln) => (
+                                                    <div key={ln.speaker} className="text-xs sm:text-sm">
+                                                        <span className={`font-black mr-1.5 ${ln.speaker === 'A' ? 'text-indigo-700' : 'text-emerald-700'}`}>{ln.speaker}:</span>
+                                                        <span className="font-bold text-slate-900">{ln.en}</span>
+                                                        <span className="block text-[11px] text-slate-500 pl-4">{ln.bn}</span>
+                                                    </div>
+                                                ))}
+                                            </div>
+
+                                            <div className="flex items-center justify-center gap-3 pt-1">
+                                                <button
+                                                    type="button"
+                                                    onClick={() => {
+                                                        const prevIdx = (safeIdx - 1 + pDeck.length) % pDeck.length;
+                                                        startPlaylistAt(prevIdx, pDeck, playlistIncludeConv);
+                                                    }}
+                                                    className="w-11 h-11 rounded-full border border-slate-200 bg-[#FAF9F6] text-slate-800 text-base font-black flex items-center justify-center cursor-pointer active:scale-90"
+                                                >
+                                                    ⏮
+                                                </button>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => {
+                                                        if (isPlaylistPlaying) {
+                                                            stopPlaylistPlayback();
+                                                        } else {
+                                                            startPlaylistAt(safeIdx, pDeck, playlistIncludeConv);
+                                                        }
+                                                    }}
+                                                    className={`px-6 h-12 rounded-full text-white text-sm font-black shadow-md flex items-center gap-2 cursor-pointer active:scale-95 transition ${
+                                                        isPlaylistPlaying
+                                                            ? 'bg-rose-600 hover:bg-rose-700'
+                                                            : 'bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700'
+                                                    }`}
+                                                >
+                                                    {isPlaylistPlaying ? '⏸ থামান' : '▶ অটো প্লে করুন'}
+                                                </button>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => {
+                                                        const nextIdx = (safeIdx + 1) % pDeck.length;
+                                                        startPlaylistAt(nextIdx, pDeck, playlistIncludeConv);
+                                                    }}
+                                                    className="w-11 h-11 rounded-full border border-slate-200 bg-[#FAF9F6] text-slate-800 text-base font-black flex items-center justify-center cursor-pointer active:scale-90"
+                                                >
+                                                    ⏭
+                                                </button>
+                                            </div>
+                                        </div>
+                                    );
+                                })()}
+                            </div>
+                        )}
+
+                        {studyMode === 'revision' && (
+                            <div className="mb-4">
+                                {(() => {
+                                    const revPool = dueSrsWords.length > 0
+                                        ? dueSrsWords
+                                        : mistakeSnos.length > 0
+                                            ? activeDataset.filter(w => mistakeSnos.includes(w.sno))
+                                            : dailyWords;
+
+                                    if (revPool.length === 0) {
+                                        return (
+                                            <div className="lcbd-loading rounded-2xl bg-white border border-slate-200">
+                                                রিভিশনের জন্য শব্দ লোড হচ্ছে...
+                                            </div>
+                                        );
+                                    }
+
+                                    const safeRevIdx = revisionIndex % revPool.length;
+                                    const rWord = revPool[safeRevIdx];
+                                    const rConv = buildWordConversation(rWord.word, rWord.mean, rWord.exen, rWord.exbn, rWord.primaryPos, rWord.topics);
+
+                                    return (
+                                        <div className="rounded-[22px] border border-slate-200 bg-white p-4 sm:p-6 shadow-sm space-y-4">
+                                            <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold">
+                                                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 text-emerald-800 font-extrabold">
+                                                    {dueSrsWords.length > 0
+                                                        ? `🔄 স্মার্ট রিভিশন (${safeRevIdx + 1}/${revPool.length})`
+                                                        : `✨ বোনাস রিভিশন (${safeRevIdx + 1}/${revPool.length})`}
+                                                </span>
+                                                <span className="text-slate-400">Spaced Repetition</span>
+                                            </div>
+
+                                            <div
+                                                onClick={() => setRevisionRevealed(v => !v)}
+                                                className="cursor-pointer rounded-2xl border-2 border-dashed border-emerald-200 bg-gradient-to-br from-emerald-50/50 to-white p-5 sm:p-7 text-center transition hover:border-emerald-400"
+                                            >
+                                                <h3 className="text-2xl sm:text-4xl font-black text-slate-900">{rWord.word}</h3>
+                                                <p className="text-sm text-indigo-700 font-semibold mt-1">{rWord.ipa} · {rWord.pron}</p>
+
+                                                {revisionRevealed ? (
+                                                    <div className="mt-4 pt-4 border-t border-emerald-100 space-y-2.5 text-left">
+                                                        <p className="text-xl font-extrabold text-emerald-700 text-center">{rWord.mean}</p>
+                                                        <div className="space-y-1.5 rounded-xl bg-white border border-slate-200/80 p-3">
+                                                            {rConv.lines.map((ln) => (
+                                                                <div key={ln.speaker} className="text-xs sm:text-sm">
+                                                                    <span className={`font-black mr-1.5 ${ln.speaker === 'A' ? 'text-indigo-700' : 'text-emerald-700'}`}>{ln.speaker}:</span>
+                                                                    <span className="font-bold text-slate-900">{ln.en}</span>
+                                                                    <span className="block text-[11px] text-slate-500 pl-4">{ln.bn}</span>
+                                                                </div>
+                                                            ))}
+                                                        </div>
+                                                    </div>
+                                                ) : (
+                                                    <p className="mt-4 text-xs font-bold text-emerald-700">👆 অর্থ মনে করতে পারছেন? যাচাই করতে ক্লিক করুন</p>
+                                                )}
+                                            </div>
+
+                                            <div className="flex justify-center">
+                                                <button type="button" onClick={() => playAudio(rWord)} className="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold hover:bg-indigo-700 cursor-pointer active:scale-95">
+                                                    🔊 উচ্চারণ শুনুন
+                                                </button>
+                                            </div>
+
+                                            <div className="grid grid-cols-3 gap-2 pt-1">
+                                                <button
+                                                    type="button"
+                                                    onClick={() => rateSrsWord(rWord.sno, 'again', revPool.length)}
+                                                    className="p-2.5 rounded-xl border border-rose-200 bg-rose-50 text-rose-800 text-[11px] font-extrabold text-center cursor-pointer active:scale-95"
+                                                >
+                                                    🔄 আবার দেখব
+                                                    <span className="block text-[9.5px] font-semibold opacity-75">কঠিন</span>
+                                                </button>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => rateSrsWord(rWord.sno, 'good', revPool.length)}
+                                                    className="p-2.5 rounded-xl border border-indigo-200 bg-indigo-50 text-indigo-800 text-[11px] font-extrabold text-center cursor-pointer active:scale-95"
+                                                >
+                                                    👍 মনে আছে
+                                                    <span className="block text-[9.5px] font-semibold opacity-75">+৫ XP</span>
+                                                </button>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => rateSrsWord(rWord.sno, 'easy', revPool.length)}
+                                                    className="p-2.5 rounded-xl border border-emerald-200 bg-emerald-600 text-white text-[11px] font-extrabold text-center cursor-pointer active:scale-95"
+                                                >
+                                                    ⚡ একদম সহজ
+                                                    <span className="block text-[9.5px] font-semibold opacity-90">+৫ XP</span>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    );
+                                })()}
+                            </div>
+                        )}
 
                         {studyMode === 'list' && (
                             <>
@@ -1250,7 +1861,14 @@ export default function ThreeThousandWordsApp() {
                                                         disabled={answered}
                                                         onClick={() => {
                                                             setQuizSelected(oi);
-                                                            if (isRight) setQuizScore(s => s + 1);
+                                                            const qSno = quizItems[quizIndex].word.sno;
+                                                            if (isRight) {
+                                                                setQuizScore(s => s + 1);
+                                                                clearMistake(qSno);
+                                                                awardXp(10);
+                                                            } else {
+                                                                recordMistake(qSno);
+                                                            }
                                                         }}
                                                         className={`p-3.5 rounded-xl border text-left text-sm font-bold transition cursor-pointer ${
                                                             !answered
@@ -1287,6 +1905,198 @@ export default function ThreeThousandWordsApp() {
                                         )}
                                     </div>
                                 ) : null}
+                            </div>
+                        )}
+
+                        {studyMode === 'playlist' && (
+                            <div className="mb-4">
+                                {(() => {
+                                    const pDeck = (filteredWords.length > 0 ? filteredWords : tabPool.length > 0 ? tabPool : dailyWords);
+                                    if (pDeck.length === 0) {
+                                        return (
+                                            <div className="lcbd-loading rounded-2xl bg-white border border-slate-200">
+                                                প্লেলিস্ট চালানোর জন্য এই তালিকায় কোনো শব্দ নেই।
+                                            </div>
+                                        );
+                                    }
+                                    const safeIdx = playlistIndex % pDeck.length;
+                                    const cur = pDeck[safeIdx];
+                                    const conv = buildWordConversation(cur.word, cur.mean, cur.exen, cur.exbn, cur.primaryPos, cur.topics);
+                                    return (
+                                        <div className="rounded-[22px] border border-slate-200 bg-white p-4 sm:p-6 shadow-sm space-y-4">
+                                            <div className="flex items-center justify-between gap-2">
+                                                <span className="inline-flex items-center gap-1.5 rounded-full bg-sky-50 border border-sky-200 px-3 py-1 text-[11px] font-extrabold text-sky-800">
+                                                    🎧 Hands-Free প্লেলিস্ট ({safeIdx + 1}/{pDeck.length})
+                                                </span>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => setPlaylistIncludeConv(v => !v)}
+                                                    className={`px-2.5 py-1 rounded-xl text-[11px] font-extrabold border cursor-pointer transition ${
+                                                        playlistIncludeConv
+                                                            ? 'bg-indigo-50 text-indigo-700 border-indigo-200'
+                                                            : 'bg-slate-50 text-slate-600 border-slate-200'
+                                                    }`}
+                                                >
+                                                    {playlistIncludeConv ? '💬 সংলাপসহ' : '🔊 শুধু শব্দ'}
+                                                </button>
+                                            </div>
+
+                                            <div className="rounded-2xl bg-gradient-to-br from-slate-900 to-indigo-950 text-white p-5 text-center space-y-2 shadow-md">
+                                                <div className="text-[11px] font-bold text-indigo-200 uppercase tracking-wider">
+                                                    {POS_META[cur.primaryPos].label} · {cur.ipa}
+                                                </div>
+                                                <h3 className="text-3xl sm:text-4xl font-black tracking-tight">{cur.word}</h3>
+                                                <p className="text-sm text-rose-300 font-bold">{cur.pron}</p>
+                                                <p className="text-lg sm:text-xl font-extrabold text-emerald-300 pt-1">{cur.mean}</p>
+                                            </div>
+
+                                            <div className="space-y-1.5 rounded-2xl bg-[#FAF9F6] border border-slate-200/80 p-3">
+                                                {conv.lines.map((ln) => (
+                                                    <div key={ln.speaker} className="text-xs sm:text-sm">
+                                                        <span className={`font-black mr-1.5 ${ln.speaker === 'A' ? 'text-indigo-700' : 'text-emerald-700'}`}>{ln.speaker}:</span>
+                                                        <span className="font-bold text-slate-900">{ln.en}</span>
+                                                        <span className="block text-[11px] text-slate-500 pl-4">{ln.bn}</span>
+                                                    </div>
+                                                ))}
+                                            </div>
+
+                                            <div className="flex items-center justify-center gap-3 pt-1">
+                                                <button
+                                                    type="button"
+                                                    onClick={() => {
+                                                        const prevIdx = (safeIdx - 1 + pDeck.length) % pDeck.length;
+                                                        startPlaylistAt(prevIdx, pDeck, playlistIncludeConv);
+                                                    }}
+                                                    className="w-11 h-11 rounded-full border border-slate-200 bg-[#FAF9F6] text-slate-800 text-base font-black flex items-center justify-center cursor-pointer active:scale-90"
+                                                >
+                                                    ⏮
+                                                </button>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => {
+                                                        if (isPlaylistPlaying) {
+                                                            stopPlaylistPlayback();
+                                                        } else {
+                                                            startPlaylistAt(safeIdx, pDeck, playlistIncludeConv);
+                                                        }
+                                                    }}
+                                                    className={`px-6 h-12 rounded-full text-white text-sm font-black shadow-md flex items-center gap-2 cursor-pointer active:scale-95 transition ${
+                                                        isPlaylistPlaying
+                                                            ? 'bg-rose-600 hover:bg-rose-700'
+                                                            : 'bg-gradient-to-r from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700'
+                                                    }`}
+                                                >
+                                                    {isPlaylistPlaying ? '⏸ থামান' : '▶ অটো প্লে করুন'}
+                                                </button>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => {
+                                                        const nextIdx = (safeIdx + 1) % pDeck.length;
+                                                        startPlaylistAt(nextIdx, pDeck, playlistIncludeConv);
+                                                    }}
+                                                    className="w-11 h-11 rounded-full border border-slate-200 bg-[#FAF9F6] text-slate-800 text-base font-black flex items-center justify-center cursor-pointer active:scale-90"
+                                                >
+                                                    ⏭
+                                                </button>
+                                            </div>
+                                        </div>
+                                    );
+                                })()}
+                            </div>
+                        )}
+
+                        {studyMode === 'revision' && (
+                            <div className="mb-4">
+                                {(() => {
+                                    const revPool = dueSrsWords.length > 0
+                                        ? dueSrsWords
+                                        : mistakeSnos.length > 0
+                                            ? activeDataset.filter(w => mistakeSnos.includes(w.sno))
+                                            : dailyWords;
+
+                                    if (revPool.length === 0) {
+                                        return (
+                                            <div className="lcbd-loading rounded-2xl bg-white border border-slate-200">
+                                                রিভিশনের জন্য শব্দ লোড হচ্ছে...
+                                            </div>
+                                        );
+                                    }
+
+                                    const safeRevIdx = revisionIndex % revPool.length;
+                                    const rWord = revPool[safeRevIdx];
+                                    const rConv = buildWordConversation(rWord.word, rWord.mean, rWord.exen, rWord.exbn, rWord.primaryPos, rWord.topics);
+
+                                    return (
+                                        <div className="rounded-[22px] border border-slate-200 bg-white p-4 sm:p-6 shadow-sm space-y-4">
+                                            <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold">
+                                                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 text-emerald-800 font-extrabold">
+                                                    {dueSrsWords.length > 0
+                                                        ? `🔄 স্মার্ট রিভিশন (${safeRevIdx + 1}/${revPool.length})`
+                                                        : `✨ বোনাস রিভিশন (${safeRevIdx + 1}/${revPool.length})`}
+                                                </span>
+                                                <span className="text-slate-400">Spaced Repetition</span>
+                                            </div>
+
+                                            <div
+                                                onClick={() => setRevisionRevealed(v => !v)}
+                                                className="cursor-pointer rounded-2xl border-2 border-dashed border-emerald-200 bg-gradient-to-br from-emerald-50/50 to-white p-5 sm:p-7 text-center transition hover:border-emerald-400"
+                                            >
+                                                <h3 className="text-2xl sm:text-4xl font-black text-slate-900">{rWord.word}</h3>
+                                                <p className="text-sm text-indigo-700 font-semibold mt-1">{rWord.ipa} · {rWord.pron}</p>
+
+                                                {revisionRevealed ? (
+                                                    <div className="mt-4 pt-4 border-t border-emerald-100 space-y-2.5 text-left">
+                                                        <p className="text-xl font-extrabold text-emerald-700 text-center">{rWord.mean}</p>
+                                                        <div className="space-y-1.5 rounded-xl bg-white border border-slate-200/80 p-3">
+                                                            {rConv.lines.map((ln) => (
+                                                                <div key={ln.speaker} className="text-xs sm:text-sm">
+                                                                    <span className={`font-black mr-1.5 ${ln.speaker === 'A' ? 'text-indigo-700' : 'text-emerald-700'}`}>{ln.speaker}:</span>
+                                                                    <span className="font-bold text-slate-900">{ln.en}</span>
+                                                                    <span className="block text-[11px] text-slate-500 pl-4">{ln.bn}</span>
+                                                                </div>
+                                                            ))}
+                                                        </div>
+                                                    </div>
+                                                ) : (
+                                                    <p className="mt-4 text-xs font-bold text-emerald-700">👆 অর্থ মনে করতে পারছেন? যাচাই করতে ক্লিক করুন</p>
+                                                )}
+                                            </div>
+
+                                            <div className="flex justify-center">
+                                                <button type="button" onClick={() => playAudio(rWord)} className="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold hover:bg-indigo-700 cursor-pointer active:scale-95">
+                                                    🔊 উচ্চারণ শুনুন
+                                                </button>
+                                            </div>
+
+                                            <div className="grid grid-cols-3 gap-2 pt-1">
+                                                <button
+                                                    type="button"
+                                                    onClick={() => rateSrsWord(rWord.sno, 'again', revPool.length)}
+                                                    className="p-2.5 rounded-xl border border-rose-200 bg-rose-50 text-rose-800 text-[11px] font-extrabold text-center cursor-pointer active:scale-95"
+                                                >
+                                                    🔄 আবার দেখব
+                                                    <span className="block text-[9.5px] font-semibold opacity-75">কঠিন</span>
+                                                </button>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => rateSrsWord(rWord.sno, 'good', revPool.length)}
+                                                    className="p-2.5 rounded-xl border border-indigo-200 bg-indigo-50 text-indigo-800 text-[11px] font-extrabold text-center cursor-pointer active:scale-95"
+                                                >
+                                                    👍 মনে আছে
+                                                    <span className="block text-[9.5px] font-semibold opacity-75">+৫ XP</span>
+                                                </button>
+                                                <button
+                                                    type="button"
+                                                    onClick={() => rateSrsWord(rWord.sno, 'easy', revPool.length)}
+                                                    className="p-2.5 rounded-xl border border-emerald-200 bg-emerald-600 text-white text-[11px] font-extrabold text-center cursor-pointer active:scale-95"
+                                                >
+                                                    ⚡ একদম সহজ
+                                                    <span className="block text-[9.5px] font-semibold opacity-90">+৫ XP</span>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    );
+                                })()}
                             </div>
                         )}
 
@@ -1573,17 +2383,17 @@ export default function ThreeThousandWordsApp() {
                     <button
                         type="button"
                         onClick={() => {
-                            if (activeTab === 'saved' || activeTab === 'daily') handleSelectTab('all');
-                            setStudyMode('list');
+                            stopPlaylistPlayback();
+                            setStudyMode('home');
                         }}
                         className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10.5px] font-extrabold transition active:scale-95 cursor-pointer ${
-                            studyMode === 'list' && activeTab !== 'saved' && activeTab !== 'daily'
+                            studyMode === 'home'
                                 ? 'bg-slate-900 text-white'
                                 : 'text-slate-500 hover:bg-slate-50'
                         }`}
                     >
-                        <span className="text-base leading-none mb-0.5">📖</span>
-                        <span>শব্দ</span>
+                        <span className="text-base leading-none mb-0.5">🏠</span>
+                        <span>হোম</span>
                     </button>
                     <button
                         type="button"
@@ -1600,6 +2410,23 @@ export default function ThreeThousandWordsApp() {
                     <button
                         type="button"
                         onClick={() => {
+                            stopPlaylistPlayback();
+                            setPlaylistIndex(0);
+                            setStudyMode('playlist');
+                        }}
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10.5px] font-extrabold transition active:scale-95 cursor-pointer ${
+                            studyMode === 'playlist'
+                                ? 'bg-sky-600 text-white'
+                                : 'text-slate-500 hover:bg-slate-50'
+                        }`}
+                    >
+                        <span className="text-base leading-none mb-0.5">🎧</span>
+                        <span>শুনুন</span>
+                    </button>
+                    <button
+                        type="button"
+                        onClick={() => {
+                            stopPlaylistPlayback();
                             setFlashIndex(0);
                             setFlashFlipped(false);
                             setStudyMode('flashcard');
@@ -1624,21 +2451,6 @@ export default function ThreeThousandWordsApp() {
                     >
                         <span className="text-base leading-none mb-0.5">🧠</span>
                         <span>কুইজ</span>
-                    </button>
-                    <button
-                        type="button"
-                        onClick={() => {
-                            setStudyMode('list');
-                            handleSelectTab('saved');
-                        }}
-                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10.5px] font-extrabold transition active:scale-95 cursor-pointer ${
-                            activeTab === 'saved' && studyMode === 'list'
-                                ? 'bg-amber-500 text-white'
-                                : 'text-slate-500 hover:bg-slate-50'
-                        }`}
-                    >
-                        <span className="text-base leading-none mb-0.5">⭐</span>
-                        <span>সেভ</span>
                     </button>
                 </div>
             </nav>
