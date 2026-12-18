@@ -1,8 +1,10 @@
 'use client';
 
 import React, { useState, useRef, useEffect } from 'react';
+import { usePathname } from 'next/navigation';
 
 export default function WhatsAppFloating() {
+    const pathname = usePathname();
     const [position, setPosition] = useState({ x: 0, y: 0 });
     const [isDragging, setIsDragging] = useState(false);
     const dragStartRef = useRef({ x: 0, y: 0 });
@@ -92,7 +94,9 @@ export default function WhatsAppFloating() {
         window.addEventListener('touchmove', handleTouchMove, { passive: false });
         window.addEventListener('touchend', handleEnd);
 
-        return () => {
+        if (pathname?.startsWith('/3000-words')) return null;
+
+    return () => {
             window.removeEventListener('mousemove', handleMouseMove);
             window.removeEventListener('mouseup', handleEnd);
             window.removeEventListener('touchmove', handleTouchMove);
@@ -116,6 +120,8 @@ export default function WhatsAppFloating() {
             e.stopPropagation();
         }
     };
+
+    if (pathname?.startsWith('/3000-words')) return null;
 
     return (
         <a

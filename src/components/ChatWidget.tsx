@@ -326,7 +326,7 @@ export default function ChatWidget() {
         window.speechSynthesis.speak(u);
     }
 
-    if (pathname?.startsWith('/dashboard/ai-tutor')) return null;
+    if (pathname?.startsWith('/dashboard/ai-tutor') || pathname?.startsWith('/3000-words')) return null;
 
     const limitReached = isLimitReached();
 
