@@ -5,11 +5,13 @@ import { useState, useEffect, useMemo } from 'react';
 import Navbar from '../../../components/Navbar';
 import { useSubscription } from '../../../components/SubscriptionGuard';
 import SpokenUnitPlayer from '../../../components/SpokenUnitPlayer';
+import SpokenPracticeArena from '../../../components/SpokenPracticeArena';
 import { CEFR_LEVELS, SPOKEN_CURRICULUM_UNITS } from '../../../lib/spokenCurriculumData';
 import {
     type CefrLevel,
     type SpokenCurriculumUnit,
     getCefrStats,
+    getCurriculumTotals,
     isUnitAccessible,
 } from '../../../lib/spokenCurriculumHelpers';
 import {
@@ -18,7 +20,7 @@ import {
     CheckCircle2, Target, Play, AlertTriangle, Mic, Repeat, Lock, Volume2, Compass
 } from 'lucide-react';
 
-type HubView = 'path' | 'missions' | 'labs';
+type HubView = 'path' | 'practice' | 'missions' | 'labs';
 
 export default function SpokenEnglishDashboard() {
     const { isTrial, plan } = useSubscription();
@@ -67,6 +69,16 @@ export default function SpokenEnglishDashboard() {
     }, []);
 
     const cefrStats = useMemo(() => getCefrStats(SPOKEN_CURRICULUM_UNITS, completedUnits), [completedUnits]);
+    const curriculumTotals = useMemo(() => getCurriculumTotals(SPOKEN_CURRICULUM_UNITS), []);
+
+    const handleEarnXp = (amount: number) => {
+        if (amount <= 0) return;
+        setXp(prev => {
+            const next = prev + amount;
+            localStorage.setItem('spoken_xp', String(next));
+            return next;
+        });
+    };
 
     const handleUnitComplete = (unitId: string, xpEarned: number) => {
         setCompletedUnits(prev => {
@@ -342,7 +354,7 @@ export default function SpokenEnglishDashboard() {
                                 </span>
                             </h1>
                             <p className="mt-2 text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed">
-                                শব্দ ও Parts of Speech থেকে শুরু করে ছোট বাক্য গঠন, বাংলা ↔ ইংরেজি অনুবাদ, দৈনন্দিন সংলাপ ও C1 ফ্লুয়েন্সি — প্রতিদিন ১টি করে ধাপ শেষ করুন।
+                                {curriculumTotals.units}টি সম্পূর্ণ ইউনিট ({curriculumTotals.totalExercises.toLocaleString()}+ ইন্টারেক্টিভ ড্রিল: {curriculumTotals.vocabCount} শব্দ + {curriculumTotals.tileCount} বাক্য সাজানো + {curriculumTotals.quizCount} অনুবাদ/ভুল-সংশোধন + {curriculumTotals.speakingCount} স্পিকিং টেস্ট) — প্রতিদিন ১টি করে ধাপ শেষ করুন।
                             </p>
                         </div>
 
@@ -385,33 +397,42 @@ export default function SpokenEnglishDashboard() {
 
             {/* Unified Navigation Switcher Bar */}
             <div className="mx-auto max-w-5xl px-4 -mt-4 relative z-20">
-                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-md grid grid-cols-3 gap-1.5">
+                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-md grid grid-cols-2 sm:grid-cols-4 gap-1.5">
                     <button
                         type="button"
                         onClick={() => setActiveView('path')}
-                        className={`py-2.5 px-3 rounded-xl text-xs sm:text-sm font-black transition cursor-pointer ${
+                        className={`py-2.5 px-2.5 rounded-xl text-xs sm:text-sm font-black transition cursor-pointer ${
                             activeView === 'path' ? 'bg-slate-900 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
-                        🗺️ A1–C1 কোর্স পথ
+                        🗺️ {curriculumTotals.units} ইউনিট পাথ
+                    </button>
+                    <button
+                        type="button"
+                        onClick={() => setActiveView('practice')}
+                        className={`py-2.5 px-2.5 rounded-xl text-xs sm:text-sm font-black transition cursor-pointer ${
+                            activeView === 'practice' ? 'bg-emerald-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
+                        }`}
+                    >
+                        ⚡ মেগা প্র্যাকটিস
                     </button>
                     <button
                         type="button"
                         onClick={() => setActiveView('missions')}
-                        className={`py-2.5 px-3 rounded-xl text-xs sm:text-sm font-black transition cursor-pointer ${
+                        className={`py-2.5 px-2.5 rounded-xl text-xs sm:text-sm font-black transition cursor-pointer ${
                             activeView === 'missions' ? 'bg-teal-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
-                        📅 আজকের মিশন ({completedMissionCount}/{dailyMissions.length})
+                        📅 মিশন ({completedMissionCount}/{dailyMissions.length})
                     </button>
                     <button
                         type="button"
                         onClick={() => setActiveView('labs')}
-                        className={`py-2.5 px-3 rounded-xl text-xs sm:text-sm font-black transition cursor-pointer ${
+                        className={`py-2.5 px-2.5 rounded-xl text-xs sm:text-sm font-black transition cursor-pointer ${
                             activeView === 'labs' ? 'bg-indigo-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
-                        🧪 সব প্র্যাকটিস ল্যাব
+                        🧪 সব ল্যাব
                     </button>
                 </div>
             </div>
@@ -564,7 +585,7 @@ export default function SpokenEnglishDashboard() {
                                                         {unlocked ? (
                                                             <>
                                                                 <Play size={13} fill="currentColor" />
-                                                                {isDone ? 'আবার প্র্যাকটিস' : 'শুরু করুন (৫ ধাপ)'}
+                                                                {isDone ? 'আবার প্র্যাকটিস' : 'শুরু করুন (৬ ধাপ)'}
                                                             </>
                                                         ) : (
                                                             <>
@@ -590,7 +611,16 @@ export default function SpokenEnglishDashboard() {
                 </div>
             )}
 
-            {/* VIEW 2: DAILY FLUENCY MISSIONS */}
+            {/* VIEW 2: MEGA UNLIMITED PRACTICE ARENA */}
+            {activeView === 'practice' && (
+                <SpokenPracticeArena
+                    units={SPOKEN_CURRICULUM_UNITS}
+                    isTrial={isTrial}
+                    onEarnXp={handleEarnXp}
+                />
+            )}
+
+            {/* VIEW 3: DAILY FLUENCY MISSIONS */}
             {activeView === 'missions' && (
                 <div className="mx-auto max-w-4xl px-4 pt-6 space-y-4">
                     <div className="bg-white rounded-3xl border border-slate-200 p-5 sm:p-7 shadow-sm space-y-5">
@@ -725,7 +755,7 @@ export default function SpokenEnglishDashboard() {
                                 {upgradePromptUnit.titleBn}
                             </h3>
                             <p className="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
-                                ফ্রি ট্রায়ালে আপনি A1 ইউনিট ১ ও ২ আনলিমিটেড প্র্যাকটিস করতে পারবেন। A1 থেকে C1 পর্যন্ত সম্পূর্ণ ২৫টি গাইডেড ইউনিট, বাংলা ↔ ইংরেজি বিল্ডার, স্পিকিং চেক ও ৪৮টি ল্যাব আনলক করতে **Spoken English Pro** সাবস্ক্রিপশন নিন।
+                                ফ্রি ট্রায়ালে আপনি A1 ইউনিট ১ ও ২ আনলিমিটেড প্র্যাকটিস করতে পারবেন। A1 থেকে C1 পর্যন্ত সম্পূর্ণ {curriculumTotals.units}টি গাইডেড ইউনিট ({curriculumTotals.totalExercises.toLocaleString()}+ প্র্যাকটিস ড্রিল), টাইপিং স্টুডিও, স্পিকিং চেক ও ৪৮টি ল্যাব আনলক করতে **Spoken English Pro** সাবস্ক্রিপশন নিন।
                             </p>
                         </div>
                         <div className="grid gap-2.5 pt-1">
@@ -765,13 +795,13 @@ export default function SpokenEnglishDashboard() {
                     </button>
                     <button
                         type="button"
-                        onClick={() => setActiveView('missions')}
+                        onClick={() => setActiveView('practice')}
                         className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10.5px] font-extrabold cursor-pointer ${
-                            activeView === 'missions' ? 'bg-teal-600 text-white' : 'text-slate-500'
+                            activeView === 'practice' ? 'bg-emerald-600 text-white' : 'text-slate-500'
                         }`}
                     >
-                        <span className="text-base leading-none mb-0.5">📅</span>
-                        <span>মিশন</span>
+                        <span className="text-base leading-none mb-0.5">⚡</span>
+                        <span>প্র্যাকটিস</span>
                     </button>
                     <Link
                         href="/dashboard/spoken-english/words"

@@ -17,7 +17,7 @@ export interface TileBuilderItem {
 }
 
 export interface TranslationChallenge {
-    direction: 'bn-to-en' | 'en-to-bn' | 'fill-gap';
+    direction: 'bn-to-en' | 'en-to-bn' | 'fill-gap' | 'fix-mistake';
     prompt: string;
     options: string[];
     correctIndex: number;
@@ -187,5 +187,152 @@ export function getCefrStats(
     }
 
     result.ALL.pct = units.length > 0 ? Math.round((result.ALL.completed / units.length) * 100) : 0;
-    return result as Record<CefrLevel | 'ALL', { total: number; completed: number; pct: number }>;
+    return {
+        ALL: result.ALL,
+        A1: result.A1,
+        A2: result.A2,
+        B1: result.B1,
+        B2: result.B2,
+        C1: result.C1,
+    };
+}
+
+const CONTRACTION_MAP: Array<[RegExp, string]> = [
+    [/\bi['’]m\b/gi, 'i am'],
+    [/\byou['’]re\b/gi, 'you are'],
+    [/\bwe['’]re\b/gi, 'we are'],
+    [/\bthey['’]re\b/gi, 'they are'],
+    [/\bhe['’]s\b/gi, 'he is'],
+    [/\bshe['’]s\b/gi, 'she is'],
+    [/\bit['’]s\b/gi, 'it is'],
+    [/\bthat['’]s\b/gi, 'that is'],
+    [/\bthere['’]s\b/gi, 'there is'],
+    [/\bdon['’]t\b/gi, 'do not'],
+    [/\bdoesn['’]t\b/gi, 'does not'],
+    [/\bdidn['’]t\b/gi, 'did not'],
+    [/\bisn['’]t\b/gi, 'is not'],
+    [/\baren['’]t\b/gi, 'are not'],
+    [/\bwasn['’]t\b/gi, 'was not'],
+    [/\bweren['’]t\b/gi, 'were not'],
+    [/\bhaven['’]t\b/gi, 'have not'],
+    [/\bhasn['’]t\b/gi, 'has not'],
+    [/\bhadn['’]t\b/gi, 'had not'],
+    [/\bwon['’]t\b/gi, 'will not'],
+    [/\bcan['’]t\b|\bcannot\b/gi, 'can not'],
+    [/\bcouldn['’]t\b/gi, 'could not'],
+    [/\bshouldn['’]t\b/gi, 'should not'],
+    [/\bwouldn['’]t\b/gi, 'would not'],
+    [/\bmustn['’]t\b/gi, 'must not'],
+    [/\blet['’]s\b/gi, 'let us'],
+    [/\bi['’]ll\b/gi, 'i will'],
+    [/\byou['’]ll\b/gi, 'you will'],
+    [/\bwe['’]ll\b/gi, 'we will'],
+    [/\bi['’]d\b/gi, 'i would'],
+    [/\bi['’]ve\b/gi, 'i have'],
+    [/\byou['’]ve\b/gi, 'you have'],
+    [/\bwe['’]ve\b/gi, 'we have'],
+];
+
+/**
+ * Expands common English contractions and normalizes whitespace/punctuation for typed answers.
+ */
+export function normalizeTypedSentence(text: string): string {
+    let out = text.trim();
+    for (const [pattern, replacement] of CONTRACTION_MAP) {
+        out = out.replace(pattern, replacement);
+    }
+    return normalizeSentence(out);
+}
+
+/**
+ * Compares user-typed English sentence with target English sentence tolerating contractions & punctuation.
+ */
+export function checkTypedSentence(userInput: string, targetEn: string): boolean {
+    const cleanInput = normalizeTypedSentence(userInput);
+    const cleanTarget = normalizeTypedSentence(targetEn);
+    if (!cleanInput || !cleanTarget) return false;
+    return cleanInput === cleanTarget;
+}
+
+export interface PracticePoolItem<T> {
+    unitId: string;
+    unitNumber: number;
+    level: CefrLevel;
+    unitTitleBn: string;
+    item: T;
+}
+
+export interface PracticePool {
+    vocab: Array<PracticePoolItem<UnitWordItem>>;
+    tiles: Array<PracticePoolItem<TileBuilderItem>>;
+    quizzes: Array<PracticePoolItem<TranslationChallenge>>;
+    speaking: Array<PracticePoolItem<SpeakingDrillItem>>;
+}
+
+/**
+ * Builds filtered, subscription-aware pools of interactive drills for the Mega Practice Arena.
+ */
+export function buildPracticePool(
+    units: SpokenCurriculumUnit[],
+    isTrial: boolean,
+    levelFilter: CefrLevel | 'ALL' = 'ALL',
+): PracticePool {
+    const eligible = units.filter(
+        u => isUnitAccessible(u, isTrial) && (levelFilter === 'ALL' || u.level === levelFilter),
+    );
+
+    const vocab: PracticePool['vocab'] = [];
+    const tiles: PracticePool['tiles'] = [];
+    const quizzes: PracticePool['quizzes'] = [];
+    const speaking: PracticePool['speaking'] = [];
+
+    for (const u of eligible) {
+        for (const item of u.vocab) {
+            vocab.push({ unitId: u.id, unitNumber: u.unitNumber, level: u.level, unitTitleBn: u.titleBn, item });
+        }
+        for (const item of u.tileBuilders) {
+            tiles.push({ unitId: u.id, unitNumber: u.unitNumber, level: u.level, unitTitleBn: u.titleBn, item });
+        }
+        for (const item of u.translations) {
+            quizzes.push({ unitId: u.id, unitNumber: u.unitNumber, level: u.level, unitTitleBn: u.titleBn, item });
+        }
+        for (const item of u.speakingDrills) {
+            speaking.push({ unitId: u.id, unitNumber: u.unitNumber, level: u.level, unitTitleBn: u.titleBn, item });
+        }
+    }
+
+    return { vocab, tiles, quizzes, speaking };
+}
+
+export interface CurriculumTotals {
+    units: number;
+    vocabCount: number;
+    tileCount: number;
+    quizCount: number;
+    speakingCount: number;
+    totalExercises: number;
+}
+
+/**
+ * Computes exact live counts of units, words, sentence builders, quizzes, and speaking drills.
+ */
+export function getCurriculumTotals(units: SpokenCurriculumUnit[]): CurriculumTotals {
+    let vocabCount = 0;
+    let tileCount = 0;
+    let quizCount = 0;
+    let speakingCount = 0;
+    for (const u of units) {
+        vocabCount += u.vocab.length;
+        tileCount += u.tileBuilders.length;
+        quizCount += u.translations.length;
+        speakingCount += u.speakingDrills.length;
+    }
+    return {
+        units: units.length,
+        vocabCount,
+        tileCount,
+        quizCount,
+        speakingCount,
+        totalExercises: vocabCount + tileCount + quizCount + speakingCount,
+    };
 }

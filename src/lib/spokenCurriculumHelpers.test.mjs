@@ -3,9 +3,12 @@ import assert from 'node:assert/strict';
 import {
     buildScrambledTiles,
     checkTileSentence,
+    checkTypedSentence,
     scoreSpokenMatch,
     isUnitAccessible,
     getCefrStats,
+    buildPracticePool,
+    getCurriculumTotals,
 } from './spokenCurriculumHelpers.ts';
 
 test('buildScrambledTiles includes all words and checkTileSentence validates exact sentence', () => {
@@ -49,4 +52,45 @@ test('getCefrStats computes per-level and overall completion percentages', () =>
     assert.deepEqual(stats.A2, { total: 1, completed: 1, pct: 100 });
     assert.deepEqual(stats.C1, { total: 1, completed: 0, pct: 0 });
     assert.deepEqual(stats.ALL, { total: 4, completed: 2, pct: 50 });
+});
+
+test('checkTypedSentence accepts contractions and ignores punctuation', () => {
+    assert.equal(checkTypedSentence("I'm not tired.", 'I am not tired'), true);
+    assert.equal(checkTypedSentence("She doesn't know", 'She does not know.'), true);
+    assert.equal(checkTypedSentence("They won't come", 'They will come'), false);
+});
+
+test('buildPracticePool respects trial access and getCurriculumTotals sums exercises', () => {
+    const sampleUnits = [
+        {
+            id: 'u1', unitNumber: 1, level: 'A1', trackBadge: 'T', title: 'U1', titleBn: 'U1', subtitleBn: '',
+            isFreePreview: true, deepLabHref: '/', deepLabLabel: 'L',
+            vocab: [{ word: 'Go', ipa: '/gəʊ/', pos: 'verb', bn: 'যাওয়া', exampleEn: 'I go.', exampleBn: 'আমি যাই।' }],
+            grammarGuide: { titleBn: '', formula: '', bnExplanation: '', bnVsEnOrder: '', commonMistakeBn: '' },
+            tileBuilders: [{ promptBn: 'আমি যাই', targetEn: 'I go', hintBn: '' }],
+            translations: [{ direction: 'bn-to-en', prompt: 'Q', options: ['A', 'B'], correctIndex: 0, explanationBn: '' }],
+            speakingDrills: [{ contextBn: 'C', targetEn: 'I go.', targetBn: 'আমি যাই।', tipBn: '' }],
+        },
+        {
+            id: 'u2', unitNumber: 2, level: 'B1', trackBadge: 'T', title: 'U2', titleBn: 'U2', subtitleBn: '',
+            isFreePreview: false, deepLabHref: '/', deepLabLabel: 'L',
+            vocab: [{ word: 'Wait', ipa: '/weɪt/', pos: 'verb', bn: 'অপেক্ষা', exampleEn: 'Wait here.', exampleBn: 'অপেক্ষা করো।' }],
+            grammarGuide: { titleBn: '', formula: '', bnExplanation: '', bnVsEnOrder: '', commonMistakeBn: '' },
+            tileBuilders: [{ promptBn: 'অপেক্ষা করো', targetEn: 'Wait here', hintBn: '' }],
+            translations: [{ direction: 'fix-mistake', prompt: 'Q2', options: ['A', 'B'], correctIndex: 1, explanationBn: '' }],
+            speakingDrills: [{ contextBn: 'C2', targetEn: 'Wait here.', targetBn: 'অপেক্ষা করো।', tipBn: '' }],
+        },
+    ];
+
+    const trialPool = buildPracticePool(sampleUnits, true, 'ALL');
+    assert.equal(trialPool.vocab.length, 1);
+    assert.equal(trialPool.quizzes.length, 1);
+
+    const proPool = buildPracticePool(sampleUnits, false, 'B1');
+    assert.equal(proPool.vocab.length, 1);
+    assert.equal(proPool.vocab[0].level, 'B1');
+
+    const totals = getCurriculumTotals(sampleUnits);
+    assert.equal(totals.units, 2);
+    assert.equal(totals.totalExercises, 8);
 });

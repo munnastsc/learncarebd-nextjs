@@ -4,13 +4,14 @@ import React, { useState, useRef, useMemo, useEffect } from 'react';
 import Link from 'next/link';
 import {
     X, Volume2, Mic, CheckCircle2, RotateCcw, ArrowRight,
-    Sparkles, AlertTriangle, Trophy, ArrowUpRight, Lightbulb
+    Sparkles, AlertTriangle, Trophy, ArrowUpRight, Lightbulb, Keyboard, Eye
 } from 'lucide-react';
 import {
     type SpokenCurriculumUnit,
     type SpokenScoreResult,
     buildScrambledTiles,
     checkTileSentence,
+    checkTypedSentence,
     scoreSpokenMatch,
 } from '../lib/spokenCurriculumHelpers';
 
@@ -21,16 +22,17 @@ interface SpokenUnitPlayerProps {
     onClose: () => void;
 }
 
-type LessonStep = 'vocab' | 'concept' | 'tiles' | 'quiz' | 'speaking' | 'done';
+type LessonStep = 'vocab' | 'concept' | 'tiles' | 'typing' | 'quiz' | 'speaking' | 'done';
 
-const STEP_ORDER: LessonStep[] = ['vocab', 'concept', 'tiles', 'quiz', 'speaking'];
+const STEP_ORDER: LessonStep[] = ['vocab', 'concept', 'tiles', 'typing', 'quiz', 'speaking'];
 
 const STEP_LABELS: Record<Exclude<LessonStep, 'done'>, string> = {
     vocab: '১. শব্দ ও POS',
     concept: '২. গঠন ও সূত্র',
-    tiles: '৩. বাক্য তৈরি',
-    quiz: '৪. অনুবাদ টেস্ট',
-    speaking: '৫. স্পিকিং চেক',
+    tiles: '৩. বাক্য সাজানো',
+    typing: '৪. টাইপিং প্র্যাকটিস',
+    quiz: '৫. অনুবাদ ও ভুল-ধরা',
+    speaking: '৬. স্পিকিং চেক',
 };
 
 const POS_BADGE_COLORS: Record<string, string> = {
@@ -52,13 +54,24 @@ export default function SpokenUnitPlayer({
 }: SpokenUnitPlayerProps) {
     const [step, setStep] = useState<LessonStep>('vocab');
 
+    // Vocab Flashcard flip mode toggle
+    const [vocabRecallMode, setVocabRecallMode] = useState(false);
+    const [revealedVocab, setRevealedVocab] = useState<Record<string, boolean>>({});
+
     // Tile builder state
     const [tileIdx, setTileIdx] = useState(0);
     const [selectedTokenIndices, setSelectedTokenIndices] = useState<number[]>([]);
     const [tileStatus, setTileStatus] = useState<'idle' | 'correct' | 'wrong'>('idle');
     const [showTileHint, setShowTileHint] = useState(false);
 
-    // Translation quiz state
+    // Direct Typing Recall state (uses tileBuilders items)
+    const typingDrills = useMemo(() => unit.tileBuilders.slice(0, 3), [unit.tileBuilders]);
+    const [typeIdx, setTypeIdx] = useState(0);
+    const [typedValue, setTypedValue] = useState('');
+    const [typeStatus, setTypeStatus] = useState<'idle' | 'correct' | 'wrong'>('idle');
+    const [showTypedAnswer, setShowTypedAnswer] = useState(false);
+
+    // Translation & Error Detox quiz state
     const [quizIdx, setQuizIdx] = useState(0);
     const [quizPicked, setQuizPicked] = useState<number | null>(null);
     const [quizCorrectCount, setQuizCorrectCount] = useState(0);
@@ -134,11 +147,12 @@ export default function SpokenUnitPlayer({
         return buildScrambledTiles(currentTile.targetEn, currentTile.distractors || []);
     }, [currentTile]);
 
+    const currentTypeDrill = typingDrills[typeIdx];
     const currentQuiz = unit.translations[quizIdx];
     const currentSpeak = unit.speakingDrills[speakIdx];
 
-    const stepNumber = step === 'done' ? 5 : STEP_ORDER.indexOf(step) + 1;
-    const progressPct = step === 'done' ? 100 : Math.round(((stepNumber - 0.5) / 5) * 100);
+    const stepNumber = step === 'done' ? STEP_ORDER.length : STEP_ORDER.indexOf(step) + 1;
+    const progressPct = step === 'done' ? 100 : Math.round(((stepNumber - 0.4) / STEP_ORDER.length) * 100);
 
     const handleCheckTiles = () => {
         if (!currentTile) return;
@@ -158,6 +172,27 @@ export default function SpokenUnitPlayer({
         if (tileIdx + 1 < unit.tileBuilders.length) {
             setTileIdx(i => i + 1);
         } else {
+            setStep(typingDrills.length > 0 ? 'typing' : 'quiz');
+        }
+    };
+
+    const handleCheckTyped = () => {
+        if (!currentTypeDrill) return;
+        if (checkTypedSentence(typedValue, currentTypeDrill.targetEn)) {
+            setTypeStatus('correct');
+            playAudio(currentTypeDrill.targetEn);
+        } else {
+            setTypeStatus('wrong');
+        }
+    };
+
+    const handleNextTyped = () => {
+        setTypedValue('');
+        setTypeStatus('idle');
+        setShowTypedAnswer(false);
+        if (typeIdx + 1 < typingDrills.length) {
+            setTypeIdx(i => i + 1);
+        } else {
             setStep('quiz');
         }
     };
@@ -176,7 +211,7 @@ export default function SpokenUnitPlayer({
         setMicError('');
         const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
         if (!SR) {
-            setMicError('স্পিচ রিকগনিশনের জন্য Chrome বা Edge ব্রাউজার ব্যবহার করুন। চাইলে “পরের ধাপ” দিয়ে এগোতে পারেন।');
+            setMicError('স্পিচ রিকগনিশনের জন্য Chrome বা Edge ব্রাউজার ব্যবহার করুন। চাইলে “সম্পন্ন করুন” দিয়ে এগোতে পারেন।');
             return;
         }
         if (recognitionRef.current) {
@@ -226,7 +261,7 @@ export default function SpokenUnitPlayer({
         if (speakIdx + 1 < unit.speakingDrills.length) {
             setSpeakIdx(i => i + 1);
         } else {
-            onComplete(unit.id, alreadyCompleted ? 15 : 50);
+            onComplete(unit.id, alreadyCompleted ? 25 : 75);
             setStep('done');
         }
     };
@@ -255,7 +290,7 @@ export default function SpokenUnitPlayer({
                         </div>
 
                         <span className="px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-[11px] font-black shrink-0">
-                            +{alreadyCompleted ? 15 : 50} XP
+                            +{alreadyCompleted ? 25 : 75} XP
                         </span>
                     </div>
 
@@ -269,61 +304,92 @@ export default function SpokenUnitPlayer({
             </div>
 
             <div className="max-w-3xl mx-auto px-4 pt-5">
-                {/* STEP 1: WORDS & POS */}
+                {/* STEP 1: WORDS, POS & SELF-TEST FLASHCARDS */}
                 {step === 'vocab' && (
                     <div className="space-y-4">
-                        <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-2xs">
-                            <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 border border-indigo-200 px-2.5 py-0.5 text-[10px] font-black text-indigo-700 mb-1.5">
-                                ধাপ ১ / ৫ · মূল শব্দ ও Parts of Speech
-                            </span>
-                            <h2 className="text-lg sm:text-xl font-black text-slate-900">{unit.titleBn}</h2>
-                            <p className="text-xs text-slate-600 mt-1">{unit.subtitleBn}</p>
+                        <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-2xs flex flex-wrap items-center justify-between gap-3">
+                            <div>
+                                <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 border border-indigo-200 px-2.5 py-0.5 text-[10px] font-black text-indigo-700 mb-1.5">
+                                    ধাপ ১ / ৬ · শব্দ ভান্ডার ({unit.vocab.length} শব্দ) ও POS
+                                </span>
+                                <h2 className="text-lg sm:text-xl font-black text-slate-900">{unit.titleBn}</h2>
+                                <p className="text-xs text-slate-600 mt-1">{unit.subtitleBn}</p>
+                            </div>
+                            <button
+                                type="button"
+                                onClick={() => {
+                                    setVocabRecallMode(m => !m);
+                                    setRevealedVocab({});
+                                }}
+                                className={`px-3.5 py-2 rounded-xl text-xs font-black border transition cursor-pointer ${
+                                    vocabRecallMode
+                                        ? 'bg-indigo-600 text-white border-indigo-600'
+                                        : 'bg-[#FAF9F6] text-slate-700 border-slate-200 hover:bg-indigo-50'
+                                }`}
+                            >
+                                {vocabRecallMode ? '👁️ সব অর্থ দেখুন' : '🧠 নিজেকে যাচাই করুন (Hide Bangla)'}
+                            </button>
                         </div>
 
                         <div className="grid sm:grid-cols-2 gap-3">
-                            {unit.vocab.map((v) => (
-                                <div key={v.word} className="bg-white rounded-2xl border border-slate-200 p-4 shadow-2xs flex flex-col justify-between gap-3">
-                                    <div className="flex items-start justify-between gap-2">
-                                        <div>
-                                            <div className="flex items-center gap-2 flex-wrap">
-                                                <h3 className="text-lg font-black text-slate-900">{v.word}</h3>
-                                                <span className={`text-[10px] font-black uppercase px-2 py-0.5 rounded-full border ${POS_BADGE_COLORS[v.pos] || 'bg-slate-50 text-slate-700 border-slate-200'}`}>
-                                                    {v.pos}
-                                                </span>
+                            {unit.vocab.map((v) => {
+                                const hiddenBn = vocabRecallMode && !revealedVocab[v.word];
+                                return (
+                                    <div key={v.word} className="bg-white rounded-2xl border border-slate-200 p-4 shadow-2xs flex flex-col justify-between gap-3">
+                                        <div className="flex items-start justify-between gap-2">
+                                            <div>
+                                                <div className="flex items-center gap-2 flex-wrap">
+                                                    <h3 className="text-lg font-black text-slate-900">{v.word}</h3>
+                                                    <span className={`text-[10px] font-black uppercase px-2 py-0.5 rounded-full border ${POS_BADGE_COLORS[v.pos] || 'bg-slate-50 text-slate-700 border-slate-200'}`}>
+                                                        {v.pos}
+                                                    </span>
+                                                </div>
+                                                <p className="text-xs font-semibold text-indigo-700 mt-0.5">{v.ipa}</p>
+                                                {hiddenBn ? (
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => setRevealedVocab(p => ({ ...p, [v.word]: true }))}
+                                                        className="mt-1.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-50 border border-amber-200 text-amber-800 text-xs font-extrabold cursor-pointer"
+                                                    >
+                                                        <Eye size={12} /> বাংলা অর্থ দেখুন
+                                                    </button>
+                                                ) : (
+                                                    <p className="text-base font-extrabold text-emerald-700 mt-1">{v.bn}</p>
+                                                )}
                                             </div>
-                                            <p className="text-xs font-semibold text-indigo-700 mt-0.5">{v.ipa}</p>
-                                            <p className="text-base font-extrabold text-emerald-700 mt-1">{v.bn}</p>
+                                            <button
+                                                type="button"
+                                                onClick={() => playAudio(v.word)}
+                                                className={`w-10 h-10 rounded-full flex items-center justify-center shrink-0 cursor-pointer active:scale-90 transition ${
+                                                    playingText === v.word
+                                                        ? 'bg-indigo-700 text-white ring-4 ring-indigo-200'
+                                                        : 'bg-indigo-600 text-white hover:bg-indigo-700'
+                                                }`}
+                                                title="উচ্চারণ শুনুন"
+                                            >
+                                                <Volume2 size={18} />
+                                            </button>
                                         </div>
-                                        <button
-                                            type="button"
-                                            onClick={() => playAudio(v.word)}
-                                            className={`w-10 h-10 rounded-full flex items-center justify-center shrink-0 cursor-pointer active:scale-90 transition ${
-                                                playingText === v.word
-                                                    ? 'bg-indigo-700 text-white ring-4 ring-indigo-200'
-                                                    : 'bg-indigo-600 text-white hover:bg-indigo-700'
-                                            }`}
-                                            title="উচ্চারণ শুনুন"
-                                        >
-                                            <Volume2 size={18} />
-                                        </button>
-                                    </div>
 
-                                    <div className="rounded-xl bg-[#FAF9F6] border border-slate-200/80 p-2.5 flex items-center justify-between gap-2">
-                                        <div className="min-w-0">
-                                            <p className="text-xs font-bold text-slate-900">{v.exampleEn}</p>
-                                            <p className="text-[11px] font-medium text-slate-600 mt-0.5">{v.exampleBn}</p>
+                                        <div className="rounded-xl bg-[#FAF9F6] border border-slate-200/80 p-2.5 flex items-center justify-between gap-2">
+                                            <div className="min-w-0">
+                                                <p className="text-xs font-bold text-slate-900">{v.exampleEn}</p>
+                                                {!hiddenBn && (
+                                                    <p className="text-[11px] font-medium text-slate-600 mt-0.5">{v.exampleBn}</p>
+                                                )}
+                                            </div>
+                                            <button
+                                                type="button"
+                                                onClick={() => playAudio(v.exampleEn)}
+                                                className="w-8 h-8 rounded-full bg-white border border-slate-200 text-indigo-700 flex items-center justify-center shrink-0 hover:bg-indigo-50 cursor-pointer active:scale-90"
+                                                title="বাক্য শুনুন"
+                                            >
+                                                <Volume2 size={14} />
+                                            </button>
                                         </div>
-                                        <button
-                                            type="button"
-                                            onClick={() => playAudio(v.exampleEn)}
-                                            className="w-8 h-8 rounded-full bg-white border border-slate-200 text-indigo-700 flex items-center justify-center shrink-0 hover:bg-indigo-50 cursor-pointer active:scale-90"
-                                            title="বাক্য শুনুন"
-                                        >
-                                            <Volume2 size={14} />
-                                        </button>
                                     </div>
-                                </div>
-                            ))}
+                                );
+                            })}
                         </div>
 
                         <div className="flex justify-end pt-2">
@@ -343,7 +409,7 @@ export default function SpokenUnitPlayer({
                     <div className="space-y-4">
                         <div className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-2xs space-y-4">
                             <span className="inline-flex items-center gap-1 rounded-full bg-teal-50 border border-teal-200 px-2.5 py-0.5 text-[10px] font-black text-teal-800">
-                                ধাপ ২ / ৫ · সহজ গঠন ও বাংলা-ইংরেজি নিয়ম
+                                ধাপ ২ / ৬ · সহজ গঠন ও বাংলা-ইংরেজি নিয়ম
                             </span>
                             <h2 className="text-xl font-black text-slate-900">{unit.grammarGuide.titleBn}</h2>
 
@@ -383,7 +449,7 @@ export default function SpokenUnitPlayer({
                                 onClick={() => setStep('tiles')}
                                 className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-black text-sm shadow-md active:scale-95 transition cursor-pointer"
                             >
-                                বাক্য তৈরি শুরু করুন <ArrowRight size={16} />
+                                বাক্য সাজানো শুরু করুন ({unit.tileBuilders.length}টি) <ArrowRight size={16} />
                             </button>
                         </div>
                     </div>
@@ -395,7 +461,7 @@ export default function SpokenUnitPlayer({
                         <div className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-2xs space-y-4">
                             <div className="flex items-center justify-between gap-2">
                                 <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 text-[10px] font-black text-emerald-800">
-                                    ধাপ ৩ / ৫ · বাক্য তৈরি ({tileIdx + 1}/{unit.tileBuilders.length})
+                                    ধাপ ৩ / ৬ · বাক্য সাজানো ({tileIdx + 1}/{unit.tileBuilders.length})
                                 </span>
                                 <button
                                     type="button"
@@ -507,7 +573,7 @@ export default function SpokenUnitPlayer({
                                         onClick={handleNextTile}
                                         className="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-black shadow-sm cursor-pointer active:scale-95"
                                     >
-                                        {tileIdx + 1 < unit.tileBuilders.length ? 'পরের বাক্য →' : 'পরবর্তী ধাপ: অনুবাদ →'}
+                                        {tileIdx + 1 < unit.tileBuilders.length ? 'পরের বাক্য →' : 'পরবর্তী ধাপ: টাইপিং →'}
                                     </button>
                                 ) : (
                                     <button
@@ -524,16 +590,132 @@ export default function SpokenUnitPlayer({
                     </div>
                 )}
 
-                {/* STEP 4: TRANSLATION & FILL-IN-THE-BLANK */}
+                {/* STEP 4: DIRECT BANGLA -> ENGLISH TYPING RECALL */}
+                {step === 'typing' && currentTypeDrill && (
+                    <div className="space-y-4">
+                        <div className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-2xs space-y-4">
+                            <div className="flex items-center justify-between gap-2">
+                                <span className="inline-flex items-center gap-1 rounded-full bg-sky-50 border border-sky-200 px-2.5 py-0.5 text-[10px] font-black text-sky-800">
+                                    <Keyboard size={11} /> ধাপ ৪ / ৬ · নিজে টাইপ করে অনুবাদ ({typeIdx + 1}/{typingDrills.length})
+                                </span>
+                                <button
+                                    type="button"
+                                    onClick={() => setShowTypedAnswer(s => !s)}
+                                    className="text-xs font-bold text-indigo-700 hover:underline cursor-pointer"
+                                >
+                                    {showTypedAnswer ? 'উত্তর লুকান' : '💡 সঠিক উত্তর দেখুন'}
+                                </button>
+                            </div>
+
+                            <div>
+                                <p className="text-xs font-bold text-slate-500 mb-1">বাংলা দেখে নিজে ইংরেজি বাক্যটি টাইপ করুন:</p>
+                                <h2 className="text-lg sm:text-xl font-black text-slate-900">“{currentTypeDrill.promptBn}”</h2>
+                                <p className="text-[11px] font-semibold text-slate-500 mt-1">টিপস: {currentTypeDrill.hintBn}</p>
+                            </div>
+
+                            {showTypedAnswer && (
+                                <div className="rounded-xl bg-indigo-50 border border-indigo-200 p-3 flex items-center justify-between gap-2">
+                                    <span className="text-xs sm:text-sm font-black text-indigo-900">{currentTypeDrill.targetEn}</span>
+                                    <button
+                                        type="button"
+                                        onClick={() => playAudio(currentTypeDrill.targetEn)}
+                                        className="px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-xs font-bold cursor-pointer"
+                                    >
+                                        🔊 শুনুন
+                                    </button>
+                                </div>
+                            )}
+
+                            <textarea
+                                rows={2}
+                                value={typedValue}
+                                disabled={typeStatus === 'correct'}
+                                onChange={(e) => {
+                                    setTypeStatus('idle');
+                                    setTypedValue(e.target.value);
+                                }}
+                                onKeyDown={(e) => {
+                                    if (e.key === 'Enter' && !e.shiftKey) {
+                                        e.preventDefault();
+                                        if (typeStatus !== 'correct' && typedValue.trim()) {
+                                            handleCheckTyped();
+                                        }
+                                    }
+                                }}
+                                placeholder="এখানে ইংরেজি বাক্যটি লিখুন..."
+                                className="w-full rounded-2xl border-2 border-slate-200 focus:border-indigo-500 bg-[#FAF9F6] p-3.5 text-sm sm:text-base font-bold text-slate-900 outline-none resize-none"
+                            />
+
+                            {typeStatus === 'correct' && (
+                                <div className="rounded-xl bg-emerald-50 border border-emerald-200 p-3 flex items-center justify-between gap-2">
+                                    <span className="text-xs sm:text-sm font-extrabold text-emerald-800">
+                                        🎉 চমৎকার! নির্ভুল ইংরেজি লিখেছেন!
+                                    </span>
+                                    <button
+                                        type="button"
+                                        onClick={() => playAudio(currentTypeDrill.targetEn)}
+                                        className="px-3 py-1 rounded-lg bg-emerald-600 text-white text-xs font-bold cursor-pointer"
+                                    >
+                                        🔊 শুনুন
+                                    </button>
+                                </div>
+                            )}
+
+                            {typeStatus === 'wrong' && (
+                                <div className="rounded-xl bg-rose-50 border border-rose-200 p-3 space-y-1">
+                                    <p className="text-xs font-extrabold text-rose-800">
+                                        ❌ বানান বা শব্দ একটু ভিন্ন হয়েছে — আরেকবার চেষ্টা করুন অথবা “সঠিক উত্তর দেখুন” চাপুন।
+                                    </p>
+                                </div>
+                            )}
+
+                            <div className="flex items-center justify-between gap-2 pt-1">
+                                <button
+                                    type="button"
+                                    onClick={handleNextTyped}
+                                    className="px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white text-slate-600 text-xs font-bold cursor-pointer"
+                                >
+                                    এগিয়ে যান →
+                                </button>
+                                {typeStatus === 'correct' ? (
+                                    <button
+                                        type="button"
+                                        onClick={handleNextTyped}
+                                        className="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-black shadow-sm cursor-pointer active:scale-95"
+                                    >
+                                        {typeIdx + 1 < typingDrills.length ? 'পরের টাইপিং →' : 'পরবর্তী ধাপ: কুইজ →'}
+                                    </button>
+                                ) : (
+                                    <button
+                                        type="button"
+                                        disabled={!typedValue.trim()}
+                                        onClick={handleCheckTyped}
+                                        className="px-6 py-3 rounded-xl bg-sky-600 hover:bg-sky-700 disabled:opacity-40 text-white text-xs sm:text-sm font-black shadow-sm cursor-pointer active:scale-95"
+                                    >
+                                        ✓ উত্তর যাচাই করুন
+                                    </button>
+                                )}
+                            </div>
+                        </div>
+                    </div>
+                )}
+
+                {/* STEP 5: TRANSLATION, FILL-GAP & ERROR DETOX QUIZ */}
                 {step === 'quiz' && currentQuiz && (
                     <div className="space-y-4">
                         <div className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-2xs space-y-4">
                             <div className="flex items-center justify-between gap-2">
                                 <span className="inline-flex items-center gap-1 rounded-full bg-violet-50 border border-violet-200 px-2.5 py-0.5 text-[10px] font-black text-violet-800">
-                                    ধাপ ৪ / ৫ · অনুবাদ ও কুইজ ({quizIdx + 1}/{unit.translations.length})
+                                    ধাপ ৫ / ৬ · অনুবাদ ও ভুল-সংশোধন ({quizIdx + 1}/{unit.translations.length})
                                 </span>
                                 <span className="text-xs font-extrabold text-slate-500">
-                                    {currentQuiz.direction === 'bn-to-en' ? '🇧🇩 বাংলা → ইংরেজি' : currentQuiz.direction === 'en-to-bn' ? '🇬🇧 ইংরেজি → বাংলা' : '✍️ শূন্যস্থান'}
+                                    {currentQuiz.direction === 'bn-to-en'
+                                        ? '🇧🇩 বাংলা → ইংরেজি'
+                                        : currentQuiz.direction === 'en-to-bn'
+                                            ? '🇬🇧 ইংরেজি → বাংলা'
+                                            : currentQuiz.direction === 'fix-mistake'
+                                                ? '🛠️ ভুল সংশোধন'
+                                                : '✍️ শূন্যস্থান'}
                                 </span>
                             </div>
 
@@ -593,13 +775,13 @@ export default function SpokenUnitPlayer({
                     </div>
                 )}
 
-                {/* STEP 5: ELSA-STYLE SPEAK & PRONOUNCE */}
+                {/* STEP 6: ELSA-STYLE SPEAK & PRONOUNCE */}
                 {step === 'speaking' && currentSpeak && (
                     <div className="space-y-4">
                         <div className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-2xs space-y-4">
                             <div className="flex items-center justify-between gap-2">
                                 <span className="inline-flex items-center gap-1 rounded-full bg-rose-50 border border-rose-200 px-2.5 py-0.5 text-[10px] font-black text-rose-700">
-                                    ধাপ ৫ / ৫ · ELSA স্পিকিং টেস্ট ({speakIdx + 1}/{unit.speakingDrills.length})
+                                    ধাপ ৬ / ৬ · ELSA স্পিকিং টেস্ট ({speakIdx + 1}/{unit.speakingDrills.length})
                                 </span>
                                 <span className="text-xs font-bold text-slate-500">{currentSpeak.contextBn}</span>
                             </div>
@@ -719,11 +901,11 @@ export default function SpokenUnitPlayer({
                         </div>
                         <div>
                             <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 text-amber-800 px-3 py-1 text-xs font-black mb-2">
-                                <Sparkles size={12} /> +{alreadyCompleted ? 15 : 50} XP অর্জিত!
+                                <Sparkles size={12} /> +{alreadyCompleted ? 25 : 75} XP অর্জিত!
                             </span>
                             <h2 className="text-2xl font-black text-slate-900">চমৎকার! {unit.titleBn} সম্পন্ন হয়েছে</h2>
                             <p className="text-xs sm:text-sm text-slate-600 mt-1">
-                                কুইজ স্কোর: {quizCorrectCount}/{unit.translations.length} · এভাবে প্রতিদিন ১টি করে ইউনিট শেষ করুন!
+                                কুইজ স্কোর: {quizCorrectCount}/{unit.translations.length} · ৬ ধাপের সম্পূর্ণ অনুশীলন সম্পন্ন!
                             </p>
                         </div>
 
