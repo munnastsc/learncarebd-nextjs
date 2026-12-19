@@ -85,7 +85,7 @@ function getFallbackVerbForms(word: string) {
 
 export default function SpokenVocabPage() {
     const { isTrial } = useSubscription();
-    const [selectedCategory, setSelectedCategory] = useState<string>('phrasal_verb');
+    const [selectedCategory, setSelectedCategory] = useState<string>('verb');
     const [mode, setMode] = useState<'learn' | 'quiz' | 'flashcard'>('learn');
 
     // Word list based on selected category
@@ -193,12 +193,25 @@ export default function SpokenVocabPage() {
     const playPronunciation = (word: string) => {
         if (!audioRef.current) {
             audioRef.current = new Audio();
-            audioRef.current.onended = () => setIsPlayingAudio(false);
-            audioRef.current.onerror = () => setIsPlayingAudio(false);
         }
+        const speakFallback = () => {
+            if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const u = new SpeechSynthesisUtterance(word);
+                u.lang = 'en-GB';
+                u.rate = 0.9;
+                u.onend = () => setIsPlayingAudio(false);
+                u.onerror = () => setIsPlayingAudio(false);
+                window.speechSynthesis.speak(u);
+            } else {
+                setIsPlayingAudio(false);
+            }
+        };
+        audioRef.current.onended = () => setIsPlayingAudio(false);
+        audioRef.current.onerror = speakFallback;
         setIsPlayingAudio(true);
         audioRef.current.src = `/api/audio/oxford?word=${encodeURIComponent(word)}`;
-        audioRef.current.play().catch(() => setIsPlayingAudio(false));
+        audioRef.current.play().catch(speakFallback);
     };
 
     // --- Save / Bookmark Word ---
