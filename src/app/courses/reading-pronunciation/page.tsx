@@ -307,6 +307,9 @@ export default function ReadingPronunciationCoursePage() {
                                 allowFullScreen
                             />
                         </div>
+                        <div className="mt-3 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs sm:text-sm font-bold text-amber-900 leading-relaxed">
+                            📌 বিশেষ দ্রষ্টব্য: এই কোর্সে শুধুমাত্র ভিডিওতে দেখানো বইটিই শেখানো হবে না — এটি কেবল একটি ডেমো ক্লাস মাত্র। পূর্ণ কোর্সে ধাপে ধাপে Phonics, Phonetics, Pronunciation, ৪৪টি IPA এবং স্ট্যান্ডার্ড স্টাইলে বিভিন্ন ধরনের ইংরেজি বই ও আর্টিকেল পড়া শেখানো হবে।
+                        </div>
                     </div>
 
                     {/* Why Reading Matters: Losses vs Benefits */}
