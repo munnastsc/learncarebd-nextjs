@@ -4,7 +4,7 @@ import React, { useState, useMemo, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import {
     Volume2, Mic, RotateCcw, Shuffle, Sparkles, Flame, Lock,
-    CheckCircle2, Keyboard, Lightbulb, Eye, ArrowRight
+    CheckCircle2, Keyboard, Lightbulb, Eye, ArrowRight, Headphones, RefreshCw
 } from 'lucide-react';
 import {
     type CefrLevel,
@@ -16,8 +16,14 @@ import {
     checkTypedSentence,
     scoreSpokenMatch,
 } from '../lib/spokenCurriculumHelpers';
+import {
+    MATRIX_VERBS,
+    SUBJECT_OPTIONS,
+    TENSE_META_LIST,
+    buildSvoTenseSentence,
+} from '../lib/tenseMatrixData';
 
-type ArenaMode = 'tiles' | 'quiz' | 'flashcard' | 'typing' | 'speaking';
+type ArenaMode = 'tiles' | 'quiz' | 'flashcard' | 'typing' | 'dictation' | 'tense-flip' | 'speaking';
 
 interface SpokenPracticeArenaProps {
     units: SpokenCurriculumUnit[];
@@ -30,6 +36,8 @@ const MODE_META: Array<{ id: ArenaMode; icon: string; title: string; subtitle: s
     { id: 'quiz', icon: '⚡', title: 'স্পিড কুইজ', subtitle: 'অনুবাদ ও ভুল-সংশোধন', badgeColor: 'bg-violet-50 text-violet-700 border-violet-200' },
     { id: 'flashcard', icon: '🗂️', title: 'ফ্ল্যাশকার্ড', subtitle: 'শব্দ + IPA + অডিও', badgeColor: 'bg-indigo-50 text-indigo-700 border-indigo-200' },
     { id: 'typing', icon: '✍️', title: 'টাইপিং স্টুডিও', subtitle: 'বাংলা → ইংরেজি লিখুন', badgeColor: 'bg-sky-50 text-sky-700 border-sky-200' },
+    { id: 'dictation', icon: '🎧', title: 'শুনে লিখুন', subtitle: 'Audio ডিকটেশন গেম', badgeColor: 'bg-amber-50 text-amber-800 border-amber-200' },
+    { id: 'tense-flip', icon: '🔄', title: '৯/১২ Tense ফ্লিপ', subtitle: 'S+[V]+O অর্থ পরিবর্তন', badgeColor: 'bg-teal-50 text-teal-800 border-teal-200' },
     { id: 'speaking', icon: '🎤', title: 'ELSA স্পিকিং', subtitle: 'লাইভ মাইক উচ্চারণ', badgeColor: 'bg-rose-50 text-rose-700 border-rose-200' },
 ];
 
@@ -73,6 +81,14 @@ export default function SpokenPracticeArena({
     const [typedText, setTypedText] = useState('');
     const [typeStatus, setTypeStatus] = useState<'idle' | 'correct' | 'wrong'>('idle');
     const [showTypedAnswer, setShowTypedAnswer] = useState(false);
+
+    // Dictation state
+    const [dictationInput, setDictationInput] = useState('');
+    const [dictationStatus, setDictationStatus] = useState<'idle' | 'correct' | 'wrong'>('idle');
+    const [showDictationText, setShowDictationText] = useState(false);
+
+    // Tense Flip state
+    const [tenseFlipPicked, setTenseFlipPicked] = useState<number | null>(null);
 
     // Speaking state
     const [isListening, setIsListening] = useState(false);
@@ -119,6 +135,10 @@ export default function SpokenPracticeArena({
         setTypedText('');
         setTypeStatus('idle');
         setShowTypedAnswer(false);
+        setDictationInput('');
+        setDictationStatus('idle');
+        setShowDictationText(false);
+        setTenseFlipPicked(null);
         setSpeakResult(null);
         setHeardText('');
         setMicError('');
@@ -189,15 +209,50 @@ export default function SpokenPracticeArena({
 
     // Active items per mode
     const activeListLength =
-        mode === 'tiles' || mode === 'typing'
+        mode === 'tiles' || mode === 'typing' || mode === 'dictation'
             ? shuffledTiles.length
             : mode === 'quiz'
                 ? shuffledQuizzes.length
                 : mode === 'flashcard'
                     ? shuffledVocab.length
-                    : shuffledSpeaking.length;
+                    : mode === 'tense-flip'
+                        ? 96
+                        : shuffledSpeaking.length;
 
     const currentIndex = activeListLength > 0 ? idx % activeListLength : 0;
+
+    // Tense-flip challenge item derived deterministically from MATRIX_VERBS x SUBJECTS x 12 Tenses
+    const tenseFlipChallenge = useMemo(() => {
+        const seed = idx + shuffleSeed * 13;
+        const sub = SUBJECT_OPTIONS[(seed * 3 + 1) % SUBJECT_OPTIONS.length].id;
+        const verb = MATRIX_VERBS[(seed * 5 + 2) % MATRIX_VERBS.length];
+        const fromTense = TENSE_META_LIST[(seed * 7) % TENSE_META_LIST.length];
+        const toTense = TENSE_META_LIST[(seed * 7 + 2 + (seed % 5)) % TENSE_META_LIST.length];
+
+        const baseSent = buildSvoTenseSentence(sub, verb, fromTense.id, 'affirmative');
+        const targetSent = buildSvoTenseSentence(sub, verb, toTense.id, 'affirmative');
+
+        const wrongTenses = TENSE_META_LIST
+            .filter(t => t.id !== toTense.id)
+            .map((t, wi) => ({ t, w: (seed * 19 + wi * 11) % 67 }))
+            .sort((a, b) => a.w - b.w)
+            .slice(0, 3)
+            .map(x => ({
+                tenseName: x.t.nameEn,
+                conj: buildSvoTenseSentence(sub, verb, x.t.id, 'affirmative'),
+                isCorrect: false,
+            }));
+
+        const opts = [
+            { tenseName: toTense.nameEn, conj: targetSent, isCorrect: true },
+            ...wrongTenses,
+        ]
+            .map((o, oi) => ({ o, w: (seed * 23 + oi * 13) % 53 }))
+            .sort((a, b) => a.w - b.w)
+            .map(x => x.o);
+
+        return { sub, verb, fromTense, toTense, baseSent, targetSent, opts };
+    }, [idx, shuffleSeed]);
 
     const currentTileEntry = shuffledTiles[currentIndex];
     const scrambledTokens = useMemo(() => {
@@ -276,9 +331,9 @@ export default function SpokenPracticeArena({
                     <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2.5 py-0.5 text-[10px] font-black text-emerald-300">
                         ⚡ UNLIMITED PRACTICE STUDIO
                     </span>
-                    <h2 className="text-xl sm:text-2xl font-black mt-1.5">মেগা প্র্যাকটিস এরিনা (৫টি লাইভ মোড)</h2>
+                    <h2 className="text-xl sm:text-2xl font-black mt-1.5">মেগা প্র্যাকটিস এরিনা (৭টি মজার গেম ও লাইভ মোড)</h2>
                     <p className="text-xs text-slate-300 mt-1">
-                        মোট ভান্ডার: {fullPool.tiles.length}টি বাক্য সাজানো · {fullPool.quizzes.length}টি কুইজ · {fullPool.vocab.length}টি শব্দ কার্ড · {fullPool.speaking.length}টি স্পিকিং ড্রিল
+                        মোট ভান্ডার: {fullPool.tiles.length}টি বাক্য সাজানো · {fullPool.quizzes.length}টি কুইজ · {fullPool.vocab.length}টি শব্দ কার্ড · {fullPool.speaking.length}টি স্পিকিং + ডিকটেশন + ১২ Tense ফ্লিপ
                     </p>
                 </div>
                 <div className="flex items-center gap-2.5">
@@ -301,7 +356,7 @@ export default function SpokenPracticeArena({
                     <div className="flex items-start gap-2.5">
                         <Lock size={18} className="text-amber-700 shrink-0 mt-0.5" />
                         <p className="text-xs sm:text-sm font-bold text-amber-950">
-                            ফ্রি প্রিভিউতে A1 Units 1–2-এর প্র্যাকটিস চলছে। সব ৬০টি ইউনিটের ({fullPool.tiles.length + fullPool.quizzes.length + fullPool.vocab.length + fullPool.speaking.length}+ ড্রিল) আনলিমিটেড অ্যাক্সেস নিতে Pro আনলক করুন।
+                            ফ্রি প্রিভিউতে A1 Units 1–2-এর প্র্যাকটিস চলছে। সব ১০০টি ইউনিটের ({fullPool.tiles.length + fullPool.quizzes.length + fullPool.vocab.length + fullPool.speaking.length}+ ড্রিল) আনলিমিটেড অ্যাক্সেস নিতে Pro আনলক করুন।
                         </p>
                     </div>
                     <Link
@@ -313,8 +368,8 @@ export default function SpokenPracticeArena({
                 </div>
             )}
 
-            {/* 5 Mode Selector Cards */}
-            <div className="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+            {/* 7 Mode Selector Cards */}
+            <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2">
                 {MODE_META.map((m) => {
                     const active = mode === m.id;
                     return (
@@ -795,7 +850,186 @@ export default function SpokenPracticeArena({
                         </div>
                     )}
 
-                    {/* MODE 5: ELSA SPEAKING MARATHON */}
+                    {/* MODE 5: AUDIO DICTATION GAME (LISTEN & WRITE) */}
+                    {mode === 'dictation' && currentTileEntry && (
+                        <div className="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4">
+                            <div className="flex flex-wrap items-center justify-between gap-2">
+                                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-900 text-[10px] font-black">
+                                    <Headphones size={11} /> {currentTileEntry.level} · Unit {currentTileEntry.unitNumber} · ডিকটেশন {currentIndex + 1}/{activeListLength}
+                                </span>
+                                <button
+                                    type="button"
+                                    onClick={() => setShowDictationText(s => !s)}
+                                    className="text-xs font-bold text-indigo-700 hover:underline cursor-pointer"
+                                >
+                                    {showDictationText ? 'উত্তর লুকান' : '👁️ অডিও টেক্সট দেখুন'}
+                                </button>
+                            </div>
+
+                            <div className="rounded-2xl bg-gradient-to-br from-amber-50 to-white border border-amber-200 p-5 text-center space-y-3">
+                                <p className="text-xs font-bold text-amber-900">প্রথমে অডিও শুনুন, তারপর শুনে ইংরেজি বাক্যটি নিচে লিখুন:</p>
+                                <button
+                                    type="button"
+                                    onClick={() => playAudio(currentTileEntry.item.targetEn)}
+                                    className={`inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-black text-white shadow-md cursor-pointer transition ${
+                                        playingText === currentTileEntry.item.targetEn ? 'bg-indigo-700 ring-4 ring-indigo-200' : 'bg-indigo-600 hover:bg-indigo-700'
+                                    }`}
+                                >
+                                    <Volume2 size={18} /> ব্রিটিশ অডিও শুনুন
+                                </button>
+                                <p className="text-xs font-semibold text-slate-600">বাংলা সূত্র: “{currentTileEntry.item.promptBn}”</p>
+                            </div>
+
+                            {showDictationText && (
+                                <div className="rounded-xl bg-indigo-50 border border-indigo-200 p-3 text-center text-sm font-black text-indigo-900">
+                                    {currentTileEntry.item.targetEn}
+                                </div>
+                            )}
+
+                            <textarea
+                                rows={2}
+                                value={dictationInput}
+                                disabled={dictationStatus === 'correct'}
+                                onChange={(e) => {
+                                    setDictationStatus('idle');
+                                    setDictationInput(e.target.value);
+                                }}
+                                placeholder="যা শুনেছেন তা ইংরেজিতে লিখুন..."
+                                className="w-full rounded-2xl border-2 border-slate-200 focus:border-amber-500 bg-[#FAF9F6] p-3.5 text-sm sm:text-base font-bold text-slate-900 outline-none resize-none"
+                            />
+
+                            {dictationStatus === 'correct' && (
+                                <div className="rounded-xl bg-emerald-50 border border-emerald-200 p-3 text-xs sm:text-sm font-extrabold text-emerald-800">
+                                    🎉 দারুণ কান! (+12 XP) একদম সঠিক শুনেছেন: “{currentTileEntry.item.targetEn}”
+                                </div>
+                            )}
+
+                            {dictationStatus === 'wrong' && (
+                                <div className="rounded-xl bg-rose-50 border border-rose-200 p-3 text-xs font-extrabold text-rose-800">
+                                    ❌ বানান বা একটি শব্দ বাদ পড়েছে — অডিও আরেকবার শুনে চেষ্টা করুন!
+                                </div>
+                            )}
+
+                            <div className="flex items-center justify-between gap-2 pt-1">
+                                <button
+                                    type="button"
+                                    onClick={goNextItem}
+                                    className="px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white text-slate-600 text-xs font-bold cursor-pointer"
+                                >
+                                    স্কিপ করুন →
+                                </button>
+                                {dictationStatus === 'correct' ? (
+                                    <button
+                                        type="button"
+                                        onClick={goNextItem}
+                                        className="px-6 py-3 rounded-xl bg-emerald-600 text-white text-xs sm:text-sm font-black cursor-pointer"
+                                    >
+                                        পরের অডিও →
+                                    </button>
+                                ) : (
+                                    <button
+                                        type="button"
+                                        disabled={!dictationInput.trim()}
+                                        onClick={() => {
+                                            if (checkTypedSentence(dictationInput, currentTileEntry.item.targetEn)) {
+                                                setDictationStatus('correct');
+                                                rewardSuccess(12);
+                                            } else {
+                                                setDictationStatus('wrong');
+                                                setSessionStreak(0);
+                                            }
+                                        }}
+                                        className="px-6 py-3 rounded-xl bg-amber-600 hover:bg-amber-700 disabled:opacity-40 text-white text-xs sm:text-sm font-black cursor-pointer"
+                                    >
+                                        ✓ যাচাই করুন
+                                    </button>
+                                )}
+                            </div>
+                        </div>
+                    )}
+
+                    {/* MODE 6: 1-VERB SVO TENSE FLIP GAME */}
+                    {mode === 'tense-flip' && (
+                        <div className="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4">
+                            <div className="flex flex-wrap items-center justify-between gap-2">
+                                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-[10px] font-black">
+                                    <RefreshCw size={11} /> S + [ONLY VERB] + O রূপান্তর চ্যালেঞ্জ
+                                </span>
+                                <span className="text-xs font-bold text-slate-500">Verb: {tenseFlipChallenge.verb.labelBn}</span>
+                            </div>
+
+                            <div className="rounded-2xl bg-[#FAF9F6] border border-slate-200 p-4 space-y-2">
+                                <p className="text-[11px] font-black text-slate-500">মূল বাক্য ({tenseFlipChallenge.fromTense.nameEn}):</p>
+                                <p className="text-base sm:text-lg font-black text-slate-800">
+                                    “{tenseFlipChallenge.baseSent.fullEn}” <span className="text-slate-500 font-bold text-sm">({tenseFlipChallenge.baseSent.fullBn})</span>
+                                </p>
+                                <div className="pt-2 border-t border-slate-200">
+                                    <p className="text-xs font-black text-indigo-700">এবার নিচের বাংলা অনুভূতিতে রূপান্তর করুন ({tenseFlipChallenge.toTense.nameEn}):</p>
+                                    <h3 className="text-xl sm:text-2xl font-black text-emerald-800 mt-0.5">“{tenseFlipChallenge.targetSent.fullBn}”</h3>
+                                    <p className="text-[11px] font-semibold text-teal-700 mt-0.5">💡 {tenseFlipChallenge.toTense.feelBn}</p>
+                                </div>
+                            </div>
+
+                            <div className="rounded-2xl bg-slate-900 text-white p-3.5 text-center text-base sm:text-xl font-black">
+                                <span>{tenseFlipChallenge.sub}</span>{' '}
+                                <span className="px-3 py-0.5 mx-1 rounded-lg bg-amber-400 text-slate-950">
+                                    {tenseFlipPicked !== null && tenseFlipChallenge.opts[tenseFlipPicked]?.isCorrect
+                                        ? tenseFlipChallenge.opts[tenseFlipPicked].conj.verbSlotEn
+                                        : '_____'}
+                                </span>{' '}
+                                <span>{tenseFlipChallenge.verb.objectEn}.</span>
+                            </div>
+
+                            <div className="grid sm:grid-cols-2 gap-2.5">
+                                {tenseFlipChallenge.opts.map((opt, oi) => {
+                                    const answered = tenseFlipPicked !== null;
+                                    const isPicked = tenseFlipPicked === oi;
+                                    return (
+                                        <button
+                                            key={oi}
+                                            type="button"
+                                            disabled={answered}
+                                            onClick={() => {
+                                                setTenseFlipPicked(oi);
+                                                if (opt.isCorrect) {
+                                                    rewardSuccess(12);
+                                                    playAudio(opt.conj.fullEn);
+                                                } else {
+                                                    setSessionStreak(0);
+                                                }
+                                            }}
+                                            className={`p-3.5 rounded-2xl border text-left transition cursor-pointer ${
+                                                !answered
+                                                    ? 'bg-[#FAF9F6] border-slate-200 hover:border-teal-400 text-slate-900'
+                                                    : opt.isCorrect
+                                                        ? 'bg-emerald-50 border-emerald-500 text-emerald-950'
+                                                        : isPicked
+                                                            ? 'bg-rose-50 border-rose-500 text-rose-900'
+                                                            : 'bg-slate-50 border-slate-200 text-slate-400'
+                                            }`}
+                                        >
+                                            <p className="text-base font-black">{opt.conj.verbSlotEn}</p>
+                                            {answered && <p className="text-[11px] font-bold mt-1">{opt.tenseName}: “{opt.conj.fullBn}”</p>}
+                                        </button>
+                                    );
+                                })}
+                            </div>
+
+                            {tenseFlipPicked !== null && (
+                                <div className="flex justify-end">
+                                    <button
+                                        type="button"
+                                        onClick={goNextItem}
+                                        className="inline-flex items-center gap-1.5 px-6 py-3 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-black cursor-pointer"
+                                    >
+                                        পরের Tense ফ্লিপ <ArrowRight size={15} />
+                                    </button>
+                                </div>
+                            )}
+                        </div>
+                    )}
+
+                    {/* MODE 7: ELSA SPEAKING MARATHON */}
                     {mode === 'speaking' && currentSpeakEntry && (
                         <div className="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4">
                             <div className="flex flex-wrap items-center justify-between gap-2">

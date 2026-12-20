@@ -10,6 +10,11 @@ import {
     buildPracticePool,
     getCurriculumTotals,
 } from './spokenCurriculumHelpers.ts';
+import {
+    MATRIX_VERBS,
+    TENSE_META_LIST,
+    buildSvoTenseSentence,
+} from './tenseMatrixData.ts';
 
 test('buildScrambledTiles includes all words and checkTileSentence validates exact sentence', () => {
     const tiles = buildScrambledTiles('She speaks English.', ['are']);
@@ -93,4 +98,22 @@ test('buildPracticePool respects trial access and getCurriculumTotals sums exerc
     const totals = getCurriculumTotals(sampleUnits);
     assert.equal(totals.units, 2);
     assert.equal(totals.totalExercises, 8);
+});
+
+test('buildSvoTenseSentence transforms only the verb slot accurately across 9/12 tenses', () => {
+    const doVerb = MATRIX_VERBS.find(v => v.id === 'do');
+    assert.ok(doVerb);
+    assert.equal(TENSE_META_LIST.length, 12);
+    assert.equal(TENSE_META_LIST.filter(t => t.isCore9).length, 9);
+
+    assert.equal(buildSvoTenseSentence('I', doVerb, 'present_simple').fullEn, 'I do my work.');
+    assert.equal(buildSvoTenseSentence('I', doVerb, 'present_continuous').fullEn, 'I am doing my work.');
+    assert.equal(buildSvoTenseSentence('I', doVerb, 'present_perfect').fullEn, 'I have done my work.');
+    assert.equal(buildSvoTenseSentence('I', doVerb, 'past_simple').fullEn, 'I did my work.');
+    assert.equal(buildSvoTenseSentence('I', doVerb, 'past_continuous').fullEn, 'I was doing my work.');
+    assert.equal(buildSvoTenseSentence('I', doVerb, 'future_simple').fullEn, 'I will do my work.');
+
+    assert.equal(buildSvoTenseSentence('He', doVerb, 'present_simple').fullEn, 'He does my work.');
+    assert.equal(buildSvoTenseSentence('He', doVerb, 'present_simple', 'negative').fullEn, "He doesn't do my work.");
+    assert.equal(buildSvoTenseSentence('He', doVerb, 'past_simple', 'question').fullEn, 'Did he do my work?');
 });
