@@ -6,74 +6,49 @@ import Navbar from '../../../components/Navbar';
 import {
     Calendar, CheckCircle2, Sparkles, BookOpen,
     ArrowRight, ShieldCheck, Phone, MessageCircle,
-    Check, Layers, GraduationCap
+    Layers, GraduationCap, PlayCircle, XCircle
 } from 'lucide-react';
 
-const SYLLABUS_MODULES = [
+const TOPIC_HEADLINES = [
     {
         step: '০১',
-        title: 'Phonics Mastery (ফনিক্স)',
-        sub: 'শূন্য থেকে শুদ্ধ রিডিং-এর ভিত্তি',
-        color: 'border-indigo-200 bg-indigo-50/60',
+        icon: '🔤',
+        title: 'Phonics',
+        sub: 'শূন্য থেকে ইংরেজি পড়া শুরু করার মূল নিয়ম',
+        color: 'border-indigo-200 bg-indigo-50/70',
         badge: 'bg-indigo-600 text-white',
-        points: [
-            'ইংরেজি ২৬টি বর্ণের আসল ধ্বনি (Letter Sounds vs Letter Names)',
-            'Consonant + Vowel Blending ও CVC থেকে বড় শব্দ ভাঙার কৌশল',
-            'Silent Letters (যেমন: knife, honest, psychology), Digraph ও Diphthong',
-            'বহুল ব্যবহৃত Sight Words ও দ্রুত বানান পড়ে ফেলার ফর্মুলা',
-        ],
     },
     {
         step: '০২',
-        title: 'Phonetics Science (ফনেটিক্স)',
-        sub: 'শব্দ উৎপত্তির বিজ্ঞান ও মুখের ব্যবহার',
-        color: 'border-cyan-200 bg-cyan-50/60',
+        icon: '🗣️',
+        title: 'Phonetics',
+        sub: 'সঠিক উচ্চারণের বিজ্ঞান ও ধ্বনি কৌশল',
+        color: 'border-cyan-200 bg-cyan-50/70',
         badge: 'bg-cyan-700 text-white',
-        points: [
-            'ঠোঁট, দাঁত, জিভ, তালু ও গলার কম্পন (Articulation) ব্যবহারের সঠিক পদ্ধতি',
-            'Voiced vs Voiceless ধ্বনি (যেমন: /p/-/b/, /t/-/d/, /s/-/z/, /f/-/v/)',
-            'Word Stress (শব্দের কোন অংশে জোর দিতে হবে) এবং Syllable Rhythm',
-            'Sentence Intonation — প্রশ্ন, আবেগ ও বক্তব্যের সুর',
-        ],
     },
     {
         step: '০৩',
-        title: 'All 44 IPA Sounds (আন্তর্জাতিক ধ্বনি-বর্ণমালা)',
-        sub: 'ডিকশনারি দেখে নিজেই সঠিক উচ্চারণ শেখা',
-        color: 'border-violet-200 bg-violet-50/60',
-        badge: 'bg-violet-700 text-white',
-        points: [
-            '২৪টি Consonant ধ্বনির পূর্ণাঙ্গ তালিকা ও ভিজ্যুয়াল ডায়াগ্রাম',
-            '১২টি Pure Vowel (Short vs Long, যেমন: /ɪ/ বনাম /iː/)',
-            '৮টি Diphthong ও Schwa /ə/ (সবচেয়ে বেশি ব্যবহৃত ধ্বনি)',
-            'Oxford Dictionary-র ফনেটিক ট্রান্সক্রিপশন দেখে যেকোনো নতুন শব্দ পড়া',
-        ],
+        icon: '🎙️',
+        title: 'Pronunciation',
+        sub: 'ভুল দূর করে স্ট্যান্ডার্ড ব্রিটিশ উচ্চারণ',
+        color: 'border-emerald-200 bg-emerald-50/70',
+        badge: 'bg-emerald-700 text-white',
     },
     {
         step: '০৪',
-        title: 'Standard Pronunciation (স্ট্যান্ডার্ড উচ্চারণ)',
-        sub: 'বাঙালি অ্যাক্সেন্ট ও কমন ভুল দূর করা',
-        color: 'border-emerald-200 bg-emerald-50/60',
-        badge: 'bg-emerald-700 text-white',
-        points: [
-            'বাঙালিদের সাধারণ উচ্চারণ ত্রুটি সংশোধন (P/F, V/B, S/SH, CH/J, Z)',
-            'অ্যাস্পিরেটেড সাউন্ড (/pʰ/, /tʰ/, /kʰ/) — পেন, টাইম, কার স্ট্যান্ডার্ড উচ্চারণ',
-            'Connected Speech, Linking, ও ন্যাচারাল ইংরেজি বলার ফ্লো',
-            'দৈনন্দিন ৫০০+ ভুল উচ্চারিত শব্দের (যেমন: Wednesday, Comfortable, Restaurant) শুদ্ধ অনুশীলন',
-        ],
+        icon: '🔤',
+        title: 'All 44 IPA Sounds',
+        sub: 'আন্তর্জাতিক ৪৪টি ধ্বনি-বর্ণমালা চেনা ও পড়া',
+        color: 'border-violet-200 bg-violet-50/70',
+        badge: 'bg-violet-700 text-white',
     },
     {
         step: '০৫',
-        title: 'Books Reading in Standard Style (বই পড়া ও ফ্লুয়েন্সি)',
-        sub: 'সুন্দর, স্পষ্ট ও স্মার্ট ভঙ্গিতে বই ও আর্টিকেল পড়া',
-        color: 'border-amber-200 bg-amber-50/70',
+        icon: '📖',
+        title: 'Books Reading (Standard Style)',
+        sub: 'সঠিক টোন ও স্মার্ট ভঙ্গিতে ইংরেজি বই পড়া',
+        color: 'border-amber-200 bg-amber-50/80',
         badge: 'bg-amber-600 text-white',
-        points: [
-            'বিরামচিহ্ন (, . ? ! —) মেনে পজ ও এক্সপ্রেশনসহ প্যাসেজ পড়া',
-            'গল্পের বই, একাডেমিক টেক্সট, ও আন্তর্জাতিক সংবাদপত্র স্ট্যান্ডার্ড ভঙ্গিতে পড়া',
-            'চোখের দৃষ্টি (Eye-span) বাড়িয়ে আটকানো ছাড়াই সাবলীল রিডিং কৌশল',
-            'লাইভ রিডিং অ্যাসেসমেন্ট ও ইন্সট্রাক্টর ফিডব্যাক',
-        ],
     },
 ];
 
@@ -193,20 +168,19 @@ export default function ReadingPronunciationCoursePage() {
                             </h1>
 
                             <p className="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">
-                                ইংরেজি রিডিং পড়তে আটকে যান? উচ্চারণে জড়তা আছে?{' '}
-                                <strong className="text-white">Phonics, Phonetics, Pronunciation, ৪৪টি IPA Sound</strong> এবং{' '}
-                                <strong className="text-amber-300">Standard Style-এ বই পড়া</strong>—একদম শূন্য থেকে প্রো লেভেল পর্যন্ত সম্পূর্ণ কমপ্লিট কোর্স!
+                                <strong className="text-white">যারা ইংরেজি দেখে ঠিকমতো রিডিং পড়তে পারেন না</strong> অথবা রিডিং পড়তে গিয়ে উচ্চারণে আটকে যান—একেবারে শুরু থেকে{' '}
+                                <strong className="text-amber-300">সঠিক উচ্চারণে Standard Style-এ ইংরেজি পড়া</strong> শেখার সম্পূর্ণ লাইভ কোর্স!
                             </p>
 
                             {/* Highlights */}
                             <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs font-bold">
                                 {[
-                                    '✅ Phonics + Reading',
-                                    '✅ Phonetics বিজ্ঞান',
-                                    '✅ ৪৪টি British IPA',
-                                    '✅ Standard Pronunciation',
-                                    '✅ Books Reading Style',
-                                    '✅ লাইভ + লাইফটাইম শিট',
+                                    '✅ Phonics',
+                                    '✅ Phonetics',
+                                    '✅ Pronunciation',
+                                    '✅ All 44 IPA Sounds',
+                                    '✅ Standard Books Reading',
+                                    '✅ লাইভ + রেকর্ডেড ক্লাস',
                                 ].map((tag) => (
                                     <div key={tag} className="rounded-xl bg-white/10 border border-white/10 px-3 py-2 text-slate-100">
                                         {tag}
@@ -223,11 +197,11 @@ export default function ReadingPronunciationCoursePage() {
                                     <ArrowRight size={17} />
                                 </a>
                                 <a
-                                    href="#syllabus"
+                                    href="#demo-class"
                                     className="inline-flex items-center gap-2 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold px-5 py-3.5 text-sm transition"
                                 >
-                                    <BookOpen size={16} />
-                                    <span>সম্পূর্ণ সিলেবাস দেখুন</span>
+                                    <PlayCircle size={16} />
+                                    <span>ডেমো ক্লাস দেখুন</span>
                                 </a>
                             </div>
                         </div>
@@ -289,67 +263,111 @@ export default function ReadingPronunciationCoursePage() {
                 </div>
             </section>
 
-            {/* Quick Audience Strip */}
-            <section className="py-10 sm:py-12 border-b border-slate-200 bg-white">
-                <div className="mx-auto max-w-6xl px-4 sm:px-6">
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 text-center">
-                        {[
-                            { icon: '🗓️', title: '২১ জানুয়ারি ২০২৭', sub: 'ব্যাচ শুরুর তারিখ' },
-                            { icon: '📚', title: '৫টি পূর্ণাঙ্গ মডিউল', sub: 'Phonics থেকে Book Reading' },
-                            { icon: '🎙️', title: '৪৪টি IPA ও উচ্চারণ', sub: 'ব্রিটিশ স্ট্যান্ডার্ড ট্রেনিং' },
-                            { icon: '💸', title: '৫০% ছাড়ে ৳১,৫০০', sub: 'রেগুলার ফি ৳৩,০০০ টাকা' },
-                        ].map((b) => (
-                            <div key={b.title} className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4">
-                                <span className="text-2xl block mb-1">{b.icon}</span>
-                                <p className="text-xs sm:text-sm font-black text-slate-900">{b.title}</p>
-                                <p className="text-[11px] text-slate-500 mt-0.5">{b.sub}</p>
+            {/* Demo Video & Main Focus */}
+            <section id="demo-class" className="py-10 sm:py-14 border-b border-slate-200 bg-white">
+                <div className="mx-auto max-w-5xl px-4 sm:px-6 space-y-8">
+                    <div className="rounded-3xl bg-gradient-to-br from-indigo-50 via-white to-emerald-50 border border-indigo-200/80 p-5 sm:p-7 text-center max-w-4xl mx-auto shadow-2xs">
+                        <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-600 text-white px-3.5 py-1 text-[11px] font-black uppercase">
+                            🎯 মূল লক্ষ্য (Main Focus)
+                        </span>
+                        <h2 className="text-xl sm:text-3xl font-black text-slate-900 mt-3 leading-snug">
+                            যারা ইংরেজি দেখে ঠিকমতো রিডিং পড়তে পারেন না,<br className="hidden sm:inline" /> তাঁদের সঠিক উচ্চারণে ও Standard Style-এ ইংরেজি পড়া শেখার পূর্ণাঙ্গ সমাধান!
+                        </h2>
+                        <p className="text-xs sm:text-sm text-slate-600 mt-2 max-w-2xl mx-auto">
+                            অক্ষরের ধ্বনি থেকে শুরু করে সঠিক ব্রিটিশ/স্ট্যান্ডার্ড উচ্চারণে যেকোনো ইংরেজি বই, আর্টিকেল ও লেখা সাবলীলভাবে পড়তে শিখবেন ধাপে ধাপে।
+                        </p>
+                    </div>
+
+                    {/* Demo Video Embed */}
+                    <div className="max-w-4xl mx-auto">
+                        <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <div>
+                                <span className="inline-flex items-center gap-1.5 text-xs font-black text-rose-600 uppercase tracking-wider">
+                                    <PlayCircle size={15} /> ডেমো ক্লাস (How to Read English - 01)
+                                </span>
+                                <h3 className="text-lg sm:text-2xl font-black text-slate-900">
+                                    ভর্তি হওয়ার আগে আমাদের ফ্রি ডেমো ক্লাসটি দেখে নিন
+                                </h3>
                             </div>
-                        ))}
+                            <a
+                                href="https://www.youtube.com/watch?v=UHNsPsHYVbA"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1.5 rounded-xl bg-rose-50 border border-rose-200 px-3 py-1.5 text-xs font-black text-rose-700 hover:bg-rose-100 transition"
+                            >
+                                YouTube-এ দেখুন ↗
+                            </a>
+                        </div>
+                        <div className="aspect-video w-full rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-slate-900">
+                            <iframe
+                                className="w-full h-full"
+                                src="https://www.youtube.com/embed/UHNsPsHYVbA?rel=0"
+                                title="How to Read English 01 - LearnCare Academy Demo"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowFullScreen
+                            />
+                        </div>
+                    </div>
+
+                    {/* Why Reading Matters: Losses vs Benefits */}
+                    <div className="grid md:grid-cols-2 gap-5 pt-2">
+                        <div className="rounded-3xl border border-rose-200 bg-rose-50/70 p-5 sm:p-6 space-y-3">
+                            <div className="flex items-center gap-2 text-rose-800">
+                                <XCircle size={20} className="shrink-0" />
+                                <h3 className="text-base sm:text-lg font-black">ইংরেজি রিডিং না পারলে যে ক্ষতি হয়</h3>
+                            </div>
+                            <ul className="space-y-2 text-xs sm:text-sm font-semibold text-slate-700">
+                                <li className="bg-white/80 rounded-xl p-2.5 border border-rose-100">• চাকরি, অফিসের ফাইল বা জরুরি ইমেইল পড়ে বুঝতে না পারা</li>
+                                <li className="bg-white/80 rounded-xl p-2.5 border border-rose-100">• বিদেশ যাত্রা, IELTS বা অনলাইন ফর্ম পূরণে অন্যের ওপর নির্ভর থাকা</li>
+                                <li className="bg-white/80 rounded-xl p-2.5 border border-rose-100">• সবার সামনে ইংরেজি পড়তে গিয়ে ভুল উচ্চারণে সংকোচ ও ভয় পাওয়া</li>
+                                <li className="bg-white/80 rounded-xl p-2.5 border border-rose-100">• সন্তান বা পরিবারের ছোটদের পড়াশোনা দেখিয়ে দিতে না পারা</li>
+                            </ul>
+                        </div>
+
+                        <div className="rounded-3xl border border-emerald-200 bg-emerald-50/70 p-5 sm:p-6 space-y-3">
+                            <div className="flex items-center gap-2 text-emerald-800">
+                                <CheckCircle2 size={20} className="shrink-0" />
+                                <h3 className="text-base sm:text-lg font-black">সঠিক উচ্চারণে রিডিং পারলে যেসব কাজে লাগে</h3>
+                            </div>
+                            <ul className="space-y-2 text-xs sm:text-sm font-semibold text-slate-700">
+                                <li className="bg-white/80 rounded-xl p-2.5 border border-emerald-100">• যেকোনো ইংরেজি বই, গল্প, আর্টিকেল ও সংবাদ নিজেই পড়তে পারবেন</li>
+                                <li className="bg-white/80 rounded-xl p-2.5 border border-emerald-100">• Standard Style উচ্চারণের কারণে স্পোকেন ইংলিশ দ্রুত সুন্দর হবে</li>
+                                <li className="bg-white/80 rounded-xl p-2.5 border border-emerald-100">• চাকরি, প্রমোশন, ফ্রিল্যান্সিং ও IELTS প্রস্তুতিতে এগিয়ে থাকবেন</li>
+                                <li className="bg-white/80 rounded-xl p-2.5 border border-emerald-100">• ভুল হওয়ার ভয় দূর হয়ে আত্মবিশ্বাসের সাথে পড়তে ও বলতে পারবেন</li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
             </section>
 
-            {/* 5-Module Detailed Curriculum */}
-            <section id="syllabus" className="py-12 sm:py-16 border-b border-slate-200">
+            {/* Main Topic Headlines Only */}
+            <section id="syllabus" className="py-10 sm:py-14 border-b border-slate-200">
                 <div className="mx-auto max-w-5xl px-4 sm:px-6">
-                    <div className="text-center max-w-2xl mx-auto mb-10">
+                    <div className="text-center max-w-2xl mx-auto mb-8">
                         <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-50 border border-indigo-200 px-3 py-1 text-[11px] font-black text-indigo-700 uppercase">
-                            <Layers size={12} /> Complete Course Syllabus
+                            <Layers size={12} /> Course Topics
                         </span>
                         <h2 className="text-2xl sm:text-4xl font-black text-slate-900 mt-2">
-                            এই কোর্সে আপনি ধাপে ধাপে যা শিখবেন
+                            এই কোর্সে যা যা শেখানো হবে
                         </h2>
-                        <p className="text-xs sm:text-sm text-slate-600 mt-2">
-                            একটিই কমপ্লিট প্যাকেজে ইংরেজি পড়া, উচ্চারণ বিজ্ঞান, IPA ও স্ট্যান্ডার্ড স্টাইলে বই পড়ার পরিপূর্ণ দক্ষতা।
+                        <p className="text-xs sm:text-sm text-slate-600 mt-1.5">
+                            একেবারে বেসিক থেকে স্ট্যান্ডার্ড স্টাইল রিডিং পর্যন্ত ৫টি মূল বিষয়:
                         </p>
                     </div>
 
-                    <div className="space-y-4">
-                        {SYLLABUS_MODULES.map((mod) => (
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        {TOPIC_HEADLINES.map((mod) => (
                             <div
                                 key={mod.step}
-                                className={`rounded-3xl border p-5 sm:p-7 shadow-2xs transition ${mod.color}`}
+                                className={`rounded-2xl border p-5 shadow-2xs flex items-start gap-3.5 ${mod.color}`}
                             >
-                                <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                                    <div className="flex items-center gap-3">
-                                        <span className={`px-3 py-1 rounded-xl text-xs font-black ${mod.badge}`}>
-                                            মডিউল {mod.step}
-                                        </span>
-                                        <div>
-                                            <h3 className="text-base sm:text-xl font-black text-slate-900">{mod.title}</h3>
-                                            <p className="text-xs font-bold text-slate-600">{mod.sub}</p>
-                                        </div>
-                                    </div>
+                                <span className={`px-2.5 py-1 rounded-xl text-xs font-black shrink-0 ${mod.badge}`}>
+                                    {mod.step}
+                                </span>
+                                <div>
+                                    <h3 className="text-base sm:text-lg font-black text-slate-900">{mod.icon} {mod.title}</h3>
+                                    <p className="text-xs text-slate-600 font-semibold mt-1">{mod.sub}</p>
                                 </div>
-
-                                <ul className="grid sm:grid-cols-2 gap-2.5 mt-4">
-                                    {mod.points.map((pt, i) => (
-                                        <li key={i} className="flex items-start gap-2 bg-white/85 rounded-xl p-3 border border-white text-xs sm:text-sm font-semibold text-slate-800">
-                                            <Check size={15} className="text-emerald-600 shrink-0 mt-0.5" />
-                                            <span>{pt}</span>
-                                        </li>
-                                    ))}
-                                </ul>
                             </div>
                         ))}
                     </div>
