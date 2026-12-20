@@ -4,7 +4,7 @@ import React, { useState, useMemo, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import {
     Volume2, Mic, CheckCircle2, Lock, Search, ArrowRight,
-    Sparkles, Play, RotateCcw
+    Sparkles, Play, Square, RotateCcw
 } from 'lucide-react';
 import {
     FLUENCY_500_SENTENCES,
@@ -42,9 +42,11 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
     const [quizPicked, setQuizPicked] = useState<number | null>(null);
 
     const [playingId, setPlayingId] = useState<string | null>(null);
+    const [autoPlaySeq, setAutoPlaySeq] = useState(false);
     const audioRef = useRef<HTMLAudioElement | null>(null);
     const recognitionRef = useRef<any>(null);
     const playTokenRef = useRef(0);
+    const autoPlayRef = useRef(false);
 
     useEffect(() => {
         try {
@@ -85,7 +87,28 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
         });
     }, [activeDataset, partFilter, searchQuery, isTrial]);
 
-    const playVoice = (text: string, tag: string, slow = false) => {
+    const stopAudio = () => {
+        playTokenRef.current++;
+        autoPlayRef.current = false;
+        setAutoPlaySeq(false);
+        if (audioRef.current) {
+            audioRef.current.onended = null;
+            audioRef.current.onerror = null;
+            audioRef.current.pause();
+        }
+        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+            window.speechSynthesis.cancel();
+        }
+        setPlayingId(null);
+    };
+
+    const playVoice = (
+        text: string,
+        tag: string,
+        slow = false,
+        item?: Pick<FluencySentenceItem, 'id' | 'group'>,
+        onFinished?: () => void
+    ) => {
         const clean = text.replace(/\.\.\./g, ' ').replace(/\s+/g, ' ').trim();
         if (!clean) return;
         const token = ++playTokenRef.current;
@@ -100,30 +123,83 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
         }
         setPlayingId(tag);
 
+        const done = () => {
+            if (playTokenRef.current !== token) return;
+            setPlayingId(null);
+            if (onFinished) onFinished();
+        };
+
         const speakFallback = () => {
             if (playTokenRef.current !== token) return;
             if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
                 const u = new SpeechSynthesisUtterance(clean);
                 u.lang = 'en-GB';
                 u.rate = slow ? 0.65 : 0.92;
-                u.onend = () => { if (playTokenRef.current === token) setPlayingId(null); };
-                u.onerror = () => { if (playTokenRef.current === token) setPlayingId(null); };
+                u.onend = done;
+                u.onerror = done;
                 window.speechSynthesis.speak(u);
             } else {
-                setPlayingId(null);
+                done();
             }
         };
 
-        if (slow) {
-            // For slow broken pronunciation ("Come... with... me."), local slowed WebSpeech sounds ultra clear
-            speakFallback();
+        // Use real studio MP3 clips extracted from the 500 short sentences recordings when available
+        const fallbackAfterClip = () => {
+            if (playTokenRef.current !== token) return;
+            if (slow) {
+                speakFallback();
+                return;
+            }
+            const ox = new Audio(`/api/audio/oxford?word=${encodeURIComponent(clean)}`);
+            audioRef.current = ox;
+            ox.onended = done;
+            ox.onerror = speakFallback;
+            ox.play().catch(speakFallback);
+        };
+
+        if (item?.group === 'short500' && item.id >= 1 && item.id <= 500) {
+            const clipUrl = `/fluency500-audio/${item.id}-${slow ? 's' : 'f'}.mp3`;
+            const player = new Audio(clipUrl);
+            audioRef.current = player;
+            player.onended = done;
+            player.onerror = fallbackAfterClip;
+            player.play().catch(fallbackAfterClip);
             return;
         }
-        const player = new Audio(`/api/audio/oxford?word=${encodeURIComponent(clean)}`);
-        audioRef.current = player;
-        player.onended = () => { if (playTokenRef.current === token) setPlayingId(null); };
-        player.onerror = speakFallback;
-        player.play().catch(speakFallback);
+
+        fallbackAfterClip();
+    };
+
+    const startSequentialPlay = (startIdx = 0) => {
+        if (autoPlaySeq) {
+            stopAudio();
+            return;
+        }
+        if (visibleSentences.length === 0) return;
+        autoPlayRef.current = true;
+        setAutoPlaySeq(true);
+
+        const playStep = (idx: number) => {
+            if (!autoPlayRef.current || idx >= visibleSentences.length) {
+                autoPlayRef.current = false;
+                setAutoPlaySeq(false);
+                setPlayingId(null);
+                return;
+            }
+            const item = visibleSentences[idx];
+            playVoice(item.slowEn, `${item.id}-slow`, true, item, () => {
+                if (!autoPlayRef.current) return;
+                setTimeout(() => {
+                    if (!autoPlayRef.current) return;
+                    playVoice(item.en, `${item.id}-fast`, false, item, () => {
+                        markPracticed(item.id);
+                        if (!autoPlayRef.current) return;
+                        setTimeout(() => playStep(idx + 1), 350);
+                    });
+                }, 260);
+            });
+        };
+        playStep(startIdx);
     };
 
     const markPracticed = (id: number) => {
@@ -232,7 +308,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
             <div className="grid sm:grid-cols-2 gap-2.5">
                 <button
                     type="button"
-                    onClick={() => { setPackKind('short500'); setPartFilter(1); setSprintIdx(0); setQuizIdx(0); }}
+                    onClick={() => { stopAudio(); setPackKind('short500'); setPartFilter(1); setSprintIdx(0); setQuizIdx(0); }}
                     className={`rounded-2xl border p-4 text-left transition cursor-pointer ${
                         packKind === 'short500'
                             ? 'bg-slate-900 text-white border-slate-900 shadow-md'
@@ -241,12 +317,12 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                 >
                     <p className="text-sm sm:text-base font-black">⚡ ৫০০টি ২–৪ শব্দের অতি-সহজ বাক্য</p>
                     <p className={`text-xs mt-0.5 ${packKind === 'short500' ? 'text-slate-300' : 'text-slate-500'}`}>
-                        ধীরে ভেঙে বলা (“I... agree.”) + স্বাভাবিক উচ্চারণ (“I agree.”) · ১–১০০ ফ্রি প্রিভিউ!
+                        রিয়েল স্টুডিও অডিও · ধীরে ভেঙে বলা (“I... agree.”) + স্বাভাবিক (“I agree.”) · ১–১০০ ফ্রি!
                     </p>
                 </button>
                 <button
                     type="button"
-                    onClick={() => { setPackKind('scripts250'); setPartFilter(1); setSprintIdx(0); setQuizIdx(0); }}
+                    onClick={() => { stopAudio(); setPackKind('scripts250'); setPartFilter(1); setSprintIdx(0); setQuizIdx(0); }}
                     className={`rounded-2xl border p-4 text-left transition cursor-pointer ${
                         packKind === 'scripts250'
                             ? 'bg-teal-700 text-white border-teal-700 shadow-md'
@@ -269,7 +345,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                         <button
                             key={pt.partIndex}
                             type="button"
-                            onClick={() => { setPartFilter(pt.partIndex); setSprintIdx(0); setQuizIdx(0); }}
+                            onClick={() => { stopAudio(); setPartFilter(pt.partIndex); setSprintIdx(0); setQuizIdx(0); }}
                             className={`shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-black border transition cursor-pointer ${
                                 active
                                     ? 'bg-indigo-600 text-white border-indigo-600'
@@ -294,7 +370,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                         <button
                             key={v.id}
                             type="button"
-                            onClick={() => { setViewMode(v.id); setQuizPicked(null); }}
+                            onClick={() => { stopAudio(); setViewMode(v.id); setQuizPicked(null); }}
                             className={`px-3.5 py-2 rounded-lg text-xs font-black cursor-pointer transition ${
                                 viewMode === v.id ? 'bg-slate-900 text-white' : 'text-slate-600 hover:bg-slate-50'
                             }`}
@@ -305,15 +381,29 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                 </div>
 
                 {viewMode === 'list' && (
-                    <div className="flex-1 min-w-[200px] max-w-xs bg-white border border-slate-200 rounded-xl px-3 py-2 flex items-center gap-2">
-                        <Search size={14} className="text-slate-400" />
-                        <input
-                            type="text"
-                            value={searchQuery}
-                            onChange={(e) => setSearchQuery(e.target.value)}
-                            placeholder="বাংলা বা ইংরেজি শব্দ খুঁজুন..."
-                            className="w-full text-xs font-bold text-slate-800 outline-none bg-transparent"
-                        />
+                    <div className="flex flex-wrap items-center gap-2 flex-1 justify-end">
+                        <button
+                            type="button"
+                            onClick={() => startSequentialPlay(0)}
+                            className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-black border cursor-pointer transition ${
+                                autoPlaySeq
+                                    ? 'bg-rose-600 text-white border-rose-600 animate-pulse'
+                                    : 'bg-emerald-600 text-white border-emerald-600 hover:bg-emerald-700'
+                            }`}
+                        >
+                            {autoPlaySeq ? <Square size={12} /> : <Play size={12} />}
+                            {autoPlaySeq ? 'অটো-প্লে বন্ধ করুন' : '▶️ একটানা সব শুনুন'}
+                        </button>
+                        <div className="flex-1 min-w-[180px] max-w-xs bg-white border border-slate-200 rounded-xl px-3 py-2 flex items-center gap-2">
+                            <Search size={14} className="text-slate-400" />
+                            <input
+                                type="text"
+                                value={searchQuery}
+                                onChange={(e) => setSearchQuery(e.target.value)}
+                                placeholder="বাংলা বা ইংরেজি শব্দ খুঁজুন..."
+                                className="w-full text-xs font-bold text-slate-800 outline-none bg-transparent"
+                            />
+                        </div>
                     </div>
                 )}
             </div>
@@ -370,7 +460,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                                 <div className="flex items-center gap-2 pt-1.5 border-t border-slate-100">
                                     <button
                                         type="button"
-                                        onClick={() => playVoice(s.slowEn, `${s.id}-slow`, true)}
+                                        onClick={() => { autoPlayRef.current = false; setAutoPlaySeq(false); playVoice(s.slowEn, `${s.id}-slow`, true, s); }}
                                         className={`flex-1 py-1.5 px-2.5 rounded-xl text-[11px] font-black border cursor-pointer transition ${
                                             playingId === `${s.id}-slow`
                                                 ? 'bg-amber-500 text-white border-amber-500'
@@ -381,7 +471,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                                     </button>
                                     <button
                                         type="button"
-                                        onClick={() => { playVoice(s.en, `${s.id}-fast`, false); markPracticed(s.id); }}
+                                        onClick={() => { autoPlayRef.current = false; setAutoPlaySeq(false); playVoice(s.en, `${s.id}-fast`, false, s); markPracticed(s.id); }}
                                         className={`flex-1 py-1.5 px-2.5 rounded-xl text-[11px] font-black text-white cursor-pointer transition inline-flex items-center justify-center gap-1 ${
                                             playingId === `${s.id}-fast` ? 'bg-indigo-700' : 'bg-indigo-600 hover:bg-indigo-700'
                                         }`}
@@ -423,14 +513,14 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                         <div className="flex flex-wrap justify-center gap-2 pt-1">
                             <button
                                 type="button"
-                                onClick={() => playVoice(currentSprintItem.slowEn, 'sp-slow', true)}
+                                onClick={() => playVoice(currentSprintItem.slowEn, 'sp-slow', true, currentSprintItem)}
                                 className="px-4 py-2 rounded-full bg-white border border-slate-200 text-slate-800 text-xs font-black cursor-pointer"
                             >
                                 🐢 ধীরে শুনুন
                             </button>
                             <button
                                 type="button"
-                                onClick={() => playVoice(currentSprintItem.en, 'sp-fast', false)}
+                                onClick={() => playVoice(currentSprintItem.en, 'sp-fast', false, currentSprintItem)}
                                 className="px-5 py-2 rounded-full bg-indigo-600 text-white text-xs font-black cursor-pointer inline-flex items-center gap-1.5"
                             >
                                 <Volume2 size={14} /> স্বাভাবিক অডিও
@@ -508,7 +598,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                                         setQuizPicked(oi);
                                         if (opt.isCorrect) {
                                             markPracticed(currentQuizItem.id);
-                                            playVoice(opt.en, 'qz-win', false);
+                                            playVoice(opt.en, 'qz-win', false, currentQuizItem);
                                         }
                                     }}
                                     className={`p-4 rounded-2xl border text-left text-sm sm:text-base font-black transition cursor-pointer ${
