@@ -15,10 +15,30 @@ export interface OxfordConversationQuiz {
     explanationBn: string;
 }
 
+export type HeadwayBookId = 1 | 2 | 3 | 4 | 5 | 6;
+
+export interface HeadwayBookMeta {
+    id: HeadwayBookId;
+    name: string;
+    cefr: string;
+    badgeBn: string;
+    focusBn: string;
+}
+
+export const HEADWAY_BOOKS: HeadwayBookMeta[] = [
+    { id: 1, name: 'Headway Beginner', cefr: 'A1', badgeBn: 'বই ১ · Beginner (A1)', focusBn: 'পরিচয়, ক্যাফে অর্ডার, সংখ্যা, পরিবার ও দৈনন্দিন কথা' },
+    { id: 2, name: 'Headway Elementary', cefr: 'A2', badgeBn: 'বই ২ · Elementary (A2)', focusBn: 'দৈনন্দিন রুটিন, পথের দিশা, কেনাকাটা ও সাপ্তাহিক ছুটি' },
+    { id: 3, name: 'Headway Pre-Intermediate', cefr: 'A2–B1', badgeBn: 'বই ৩ · Pre-Int (A2–B1)', focusBn: 'ডাক্তার, রেস্তোরাঁ, ভ্রমণ-ট্রেন ও সমস্যা সমাধান' },
+    { id: 4, name: 'Headway Intermediate', cefr: 'B1–B2', badgeBn: 'বই ৪ · Intermediate (B1–B2)', focusBn: 'ফোন কল, চাকরি, পরামর্শ ও ভবিষ্যৎ পরিকল্পনা' },
+    { id: 5, name: 'Headway Upper-Intermediate', cefr: 'B2', badgeBn: 'বই ৫ · Upper-Int (B2)', focusBn: 'হোটেল আপগ্রেড, আবেগ-বিস্ময়, শর্তযুক্ত আলোচনা ও গল্প' },
+    { id: 6, name: 'Headway Advanced', cefr: 'C1', badgeBn: 'বই ৬ · Advanced (C1)', focusBn: 'প্যানেল ডিবেট, কূটনৈতিক নেগোসিয়েশন ও সূক্ষ্ম রসবোধ' },
+];
+
 export interface OxfordConversationItem {
     id: string;
     number: number;
     level: CefrLevel;
+    headwayBook?: HeadwayBookId;
     oxfordUnitRef: string;
     title: string;
     titleBn: string;
@@ -27,6 +47,16 @@ export interface OxfordConversationItem {
     lines: OxfordDialogueLine[];
     keyTakeawaysBn: string[];
     quizzes: OxfordConversationQuiz[];
+}
+
+export function getHeadwayBookId(item: Pick<OxfordConversationItem, 'headwayBook' | 'number'>): HeadwayBookId {
+    if (item.headwayBook) return item.headwayBook;
+    if (item.number <= 2) return 1;
+    if (item.number <= 5) return 2;
+    if (item.number <= 8) return 3;
+    if (item.number <= 10) return 4;
+    if (item.number <= 11) return 5;
+    return 6;
 }
 
 export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
@@ -889,6 +919,324 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 options: ['You are blind!', 'I see what you mean to some extent; however...', 'Shut up, listen to me.', 'That is completely stupid.'],
                 correctIndex: 1,
                 explanationBn: 'Acknowledge → Hedge (“to some extent”) → Counter (“however”) হলো গোল্ডেন নিয়ম।',
+            },
+        ],
+    },
+    {
+        id: 'ox-13-beginner-family-home',
+        number: 13,
+        level: 'A1',
+        headwayBook: 1,
+        oxfordUnitRef: 'Oxford Headway Beginner Unit 4 · Family & Friends',
+        title: 'Talking About Family, Ages & Jobs',
+        titleBn: '১৩. পরিবার, বয়স ও পেশার পরিচয় (Headway Beginner Book 1)',
+        situationBn: 'ফোনের ছবি দেখিয়ে নতুন বন্ধুকে নিজের মা-বাবা ও ভাইবোনের পরিচয় দেওয়া',
+        isFreePreview: true,
+        lines: [
+            {
+                speaker: 'A',
+                name: 'Ben',
+                en: 'Is that a photo of your family on your phone,Tariq?',
+                bn: 'তারিক, ওটা কি তোমার ফোনে পরিবারের ছবি?',
+                whyThisPhraseBn: 'জিনিস দেখিয়ে পরিচয় জানতে “Is that a photo of...?” ব্যবহৃত হয়।',
+            },
+            {
+                speaker: 'B',
+                name: 'Tariq',
+                en: 'Yes! This is my father — he’s fifty-two and he works as an accountant.',
+                bn: 'হ্যাঁ! ইনি আমার বাবা — তাঁর বয়স ৫২ বছর এবং তিনি একজন অ্যাকাউন্ট্যান্ট হিসেবে কাজ করেন।',
+                whyThisPhraseBn: 'বয়স বলতে “he IS fifty-two” (has নয়!) এবং পেশা বলতে “works AS an [job]” বা “is an [job]”।',
+            },
+            {
+                speaker: 'A',
+                name: 'Ben',
+                en: 'He looks really kind! And who’s the young girl next to your mother?',
+                bn: 'তাঁকে খুব সদয় দেখাচ্ছে! আর তোমার মায়ের পাশের ছোট মেয়েটি কে?',
+                whyThisPhraseBn: 'চেহারা দেখে গুণ বোঝাতে “looks + Adjective” (looks kind)।',
+            },
+            {
+                speaker: 'B',
+                name: 'Tariq',
+                en: 'That’s my younger sister, Zara. She’s nineteen and studies medicine.',
+                bn: 'ও আমার ছোট বোন জারা। ওর বয়স ১৯ এবং সে মেডিকেলে পড়ে।',
+                whyThisPhraseBn: 'দূরের/ছবির মানুষকে দেখাতে “That’s [Name]” এবং বর্তমান পড়াশোনায় “studies...”।',
+            },
+        ],
+        keyTakeawaysBn: [
+            'বয়স বলতে সবসময় “am/is/are + সংখ্যা”, কখনো “have 19 years” নয়।',
+            '“Looks kind / looks happy” মানে দেখতে তেমন লাগছে।',
+        ],
+        quizzes: [
+            {
+                promptBn: '“আমার বোনের বয়স ১৯ বছর” — Headway Beginner নিয়মে সঠিক বাক্য?',
+                options: ['My sister has nineteen years.', 'My sister is nineteen years old.', 'Sister age nineteen.', 'She having nineteen.'],
+                correctIndex: 1,
+                explanationBn: 'বয়স সর্বদা Be verb (is) দিয়ে বলা হয়।',
+            },
+        ],
+    },
+    {
+        id: 'ox-14-preint-train-station-tickets',
+        number: 14,
+        level: 'B1',
+        headwayBook: 3,
+        oxfordUnitRef: 'Oxford Headway Pre-Intermediate · Going Places',
+        title: 'Buying Train Tickets & Platform Enquiries',
+        titleBn: '১৪. ট্রেন স্টেশনে রিটার্ন টিকিট কেনা ও প্ল্যাটফর্ম খোঁজা (Headway Pre-Int Book 3)',
+        situationBn: 'রেলওয়ে টিকিট কাউন্টারে সময়সূচি ও ফিরতি টিকিট নিশ্চিত করা',
+        isFreePreview: false,
+        lines: [
+            {
+                speaker: 'A',
+                name: 'Passenger',
+                en: 'Excuse me, could I get an off-peak return ticket to Sylhet, please?',
+                bn: 'মাফ করবেন, সিলেটের জন্য একটি অফ-পিক যাওয়া-আসার টিকিট পেতে পারি কি?',
+                whyThisPhraseBn: 'Oxford/UK ট্রাভেলে “round-trip”-কে বলে “return ticket”, আর কম ভিড়ের সাশ্রয়ী টিকিটকে বলে “off-peak”।',
+            },
+            {
+                speaker: 'B',
+                name: 'Clerk',
+                en: 'Certainly. When are you travelling out, and do you need a window seat?',
+                bn: 'নিশ্চয়ই। আপনি কখন রওনা দিচ্ছেন, এবং আপনার কি জানালার পাশের সিট লাগবে?',
+                whyThisPhraseBn: '“Travelling out” মানে যাওয়ার যাত্রা (আর ফেরাকে বলে “coming back”)।',
+            },
+            {
+                speaker: 'A',
+                name: 'Passenger',
+                en: 'On the 2:15 express, please. By the way, do I have to change trains anywhere?',
+                bn: 'দুপুর ২:১৫-র এক্সপ্রেসে দিন। ভালো কথা, আমাকে কি কোথাও ট্রেন বদলাতে হবে?',
+                whyThisPhraseBn: '“Do I have to change trains?” মানে সরাসরি যাবে নাকি মাঝপথে ট্রেন বদলাতে হবে।',
+            },
+            {
+                speaker: 'B',
+                name: 'Clerk',
+                en: 'No, it’s a direct service! It leaves from Platform 4 — better head over there now.',
+                bn: 'না, এটি সরাসরি ট্রেন! এটি প্ল্যাটফর্ম ৪ থেকে ছাড়বে — এখনই ওদিকে যাওয়া ভালো।',
+                whyThisPhraseBn: '“Better head over there” (আগে had বাদ দিয়ে কথ্য রূপ) মানে এখনই ওদিকে চলে যান।',
+            },
+        ],
+        keyTakeawaysBn: [
+            'যাওয়া-আসার টিকিট = “return ticket”, শুধু যাওয়ার টিকিট = “single / one-way ticket”।',
+            'ট্রেন বদলানো = “change trains”; সরাসরি গেলে = “direct service”।',
+        ],
+        quizzes: [
+            {
+                promptBn: 'মাঝপথে নেমে অন্য ট্রেনে উঠতে হবে কি না জানতে কোন প্রশ্নটি সঠিক?',
+                options: ['Do I have to change trains?', 'Must I exchange train?', 'Should I move trains?', 'Are trains replacing?'],
+                correctIndex: 0,
+                explanationBn: 'Change trains = এক ট্রেন থেকে নেমে সংযোগকারী অন্য ট্রেনে ওঠা।',
+            },
+        ],
+    },
+    {
+        id: 'ox-15-intermediate-job-interview-prep',
+        number: 15,
+        level: 'B1',
+        headwayBook: 4,
+        oxfordUnitRef: 'Oxford Headway Intermediate · Working Life',
+        title: 'Job Interview: Strengths, Experience & Motivation',
+        titleBn: '১৫. ইন্টারভিউতে অভিজ্ঞতা ও আগ্রহ প্রকাশ (Headway Intermediate Book 4)',
+        situationBn: 'টিম কো-অর্ডিনেটর পদের জন্য ম্যানেজারের সাথে সংক্ষিপ্ত সাক্ষাৎকার',
+        isFreePreview: false,
+        lines: [
+            {
+                speaker: 'A',
+                name: 'Interviewer',
+                en: 'Thanks for coming in, Nadia! What made you apply for this coordinator role?',
+                bn: 'আসার জন্য ধন্যবাদ নাদিয়া! এই কো-অর্ডিনেটর পদে আবেদন করতে আপনাকে কী অনুপ্রাণিত করল?',
+                whyThisPhraseBn: '“What made you apply...?” হলো Causative প্রশ্ন — কেন আপনি আগ্রহী হলেন তা জানতে।',
+            },
+            {
+                speaker: 'B',
+                name: 'Nadia',
+                en: 'I’ve been managing small student teams for two years, and I’d love to grow within a dynamic company like yours.',
+                bn: 'আমি দুই বছর ধরে ছোট স্টুডেন্ট টিম পরিচালনা করছি, আর আপনাদের মতো গতিশীল প্রতিষ্ঠানে এগিয়ে যেতে চাই।',
+                whyThisPhraseBn: 'অতীত থেকে চলমান অভিজ্ঞতায় “I’ve been managing... for two years” নিখুঁত টেন্স!',
+            },
+            {
+                speaker: 'A',
+                name: 'Interviewer',
+                en: 'Great! How well do you cope when several deadlines clash at once?',
+                bn: 'দারুণ! একসাথে কয়েকটি ডেডলাইন পড়ে গেলে আপনি কীভাবে সামলান?',
+                whyThisPhraseBn: 'চাপ সামলানো = “cope with / handle pressure”; একসাথে পড়া = “clash”।',
+            },
+            {
+                speaker: 'B',
+                name: 'Nadia',
+                en: 'I stay calm, prioritize urgent tasks first, and keep everyone updated so nobody misses a beat.',
+                bn: 'আমি শান্ত থাকি, জরুরি কাজগুলো আগে ভাগ করি এবং সবাইকে আপডেটেড রাখি যাতে কোনো ছন্দপতন না হয়।',
+                whyThisPhraseBn: '“Never miss a beat” একটি সুন্দর ইডিয়ম যার অর্থ তাল বা গতি না হারিয়ে নিখুঁতভাবে চালিয়ে যাওয়া।',
+            },
+        ],
+        keyTakeawaysBn: [
+            'চাপ বা কঠিন পরিস্থিতি সামলানো বোঝাতে “cope with” ব্যবহার করুন।',
+            'নিজের কাজের সময়কাল বলতে Present Perfect Continuous (“I’ve been working for...”) বলুন।',
+        ],
+        quizzes: [
+            {
+                promptBn: 'কাজের চাপ সামলে চলা বোঝাতে Headway Intermediate-এ কোন Verb-Phrase ব্যবহৃত হয়?',
+                options: ['cope with pressure', 'fight pressure', 'eat pressure', 'run pressure'],
+                correctIndex: 0,
+                explanationBn: 'Cope with = কঠিন পরিস্থিতি সফলভাবে সামলানো।',
+            },
+        ],
+    },
+    {
+        id: 'ox-16-upperint-expressing-surprise-news',
+        number: 16,
+        level: 'B2',
+        headwayBook: 5,
+        oxfordUnitRef: 'Oxford Headway Upper-Intermediate · Everyday Attitudes',
+        title: 'Reacting with Surprise, Sympathy & Exclamation',
+        titleBn: '১৬. খবরে বিস্ময়, সহানুভূতি ও উচ্ছ্বাস দেখানো (Headway Upper-Int Book 5)',
+        situationBn: 'বন্ধুর হঠাৎ পদোন্নতি ও ল্যাপটপ হারানোর দুই বিপরীত খবরে স্বাভাবিক Oxford প্রতিক্রিয়া',
+        isFreePreview: false,
+        lines: [
+            {
+                speaker: 'A',
+                name: 'Samir',
+                en: 'You won’t believe what happened this morning — I actually got offered the scholarship!',
+                bn: 'আজ সকালে কী হয়েছে বিশ্বাস করবে না — আমি সত্যিই স্কলারশিপটা পেয়ে গেছি!',
+                whyThisPhraseBn: 'উত্তেজনাপূর্ণ খবর দেওয়ার শুরুর হুক: “You won’t believe what happened!”।',
+            },
+            {
+                speaker: 'B',
+                name: 'Rina',
+                en: 'No way! Are you serious? What incredible news — you truly deserved it!',
+                bn: 'তাই নাকি! সত্যি বলছ? কী অসাধারণ খবর — তুমি সত্যিই এর যোগ্য ছিলে!',
+                whyThisPhraseBn: 'মনে রাখুন: “What + incredible news!” (news আনকাউন্টেবল তাই “What a news!” ভুল — “a” বসবে না!)।',
+            },
+            {
+                speaker: 'A',
+                name: 'Samir',
+                en: 'Thanks! Though on the flip side, my luggage got delayed at the terminal last night.',
+                bn: 'ধন্যবাদ! তবে উল্টো দিকে খারাপ খবর হলো, গত রাতে টার্মিনালে আমার লাগেজ দেরি হয়ে গেছে।',
+                whyThisPhraseBn: '“On the flip side” মানে মুদ্রার অপর পিঠে / অন্যদিকে।',
+            },
+            {
+                speaker: 'B',
+                name: 'Rina',
+                en: 'Oh, what a nightmare! How frustrating — let me know if you need to borrow a spare bag!',
+                bn: 'ওহ, কী ভোগান্তি! কতটা বিরক্তিকর — বাড়তি ব্যাগ লাগলে অবশ্যই আমাকে জানিও!',
+                whyThisPhraseBn: '“What a nightmare!” এবং “How frustrating!” হলো সহানুভূতি ও বিস্ময়ের আসল B2 Exclamation।',
+            },
+        ],
+        keyTakeawaysBn: [
+            'বিস্ময়সূচক নিয়ম: What + [Noun] (“What a pity!”, “What great news!” — news-এ a নেই!), কিন্তু শুধু Adjective থাকলে “How + [Adj]!” (“How awful!”)।',
+            'সুখবরে বলুন “You truly deserved it!”; দুঃখবরে বলুন “What a shame / nightmare!”।',
+        ],
+        quizzes: [
+            {
+                promptBn: 'কোন বিস্ময়সূচক বাক্যটি ১০০% শুদ্ধ?',
+                options: ['What a great news!', 'What great news!', 'How great news!', 'What a terrible weather!'],
+                correctIndex: 1,
+                explanationBn: 'News এবং Weather আনকাউন্টেবল, তাই এদের আগে “a” বসে না।',
+            },
+        ],
+    },
+    {
+        id: 'ox-17-upperint-social-arrangements',
+        number: 17,
+        level: 'B2',
+        headwayBook: 5,
+        oxfordUnitRef: 'Oxford Headway Upper-Intermediate · Getting Together',
+        title: 'Making Social Plans & Negotiating Schedules',
+        titleBn: '১৭. ব্যস্ত শিডিউলের মাঝে দেখা করার সময় বের করা (Headway Upper-Int Book 5)',
+        situationBn: 'দুজনের ব্যস্ত সপ্তাহ থেকে ডিনারের জন্য উপযুক্ত সময় ঠিক করা',
+        isFreePreview: false,
+        lines: [
+            {
+                speaker: 'A',
+                name: 'Tariq',
+                en: 'We’ve been meaning to catch up for ages! Are you tied up all week?',
+                bn: 'অনেক দিন ধরেই তোমার সাথে আড্ডা দেওয়ার কথা ভাবছি! পুরো সপ্তাহ কি খুব ব্যস্ত আছ?',
+                whyThisPhraseBn: '“Mean to do” = অনেকদিন ধরে প্ল্যান করা; “tied up” = কাজে পুরোপুরি আটকে বা ব্যস্ত থাকা।',
+            },
+            {
+                speaker: 'B',
+                name: 'Mina',
+                en: 'Tell me about it! Wednesday’s out, I’m afraid, as I’m attending a late seminar.',
+                bn: 'আর বলো না! বুধবার সম্ভব নয় দুঃখিত, কারণ আমার একটা লম্বা সেমিনার আছে।',
+                whyThisPhraseBn: '“Tell me about it!” মানে “একদম ঠিক বলেছ / আমারও একই অবস্থা”; “[Day]’s out” = ওই দিন সম্ভব না।',
+            },
+            {
+                speaker: 'A',
+                name: 'Tariq',
+                en: 'How are you fixed for Thursday evening around seven thirty?',
+                bn: 'বৃহস্পতিবার সন্ধ্যা সাড়ে সাতটার দিকে তোমার শিডিউল কেমন?',
+                whyThisPhraseBn: '“How are you fixed for [time]?” হলো আসল Oxford/British উপায় জিজ্ঞাসা করার — ওই সময়ে ফ্রি আছেন কিনা!',
+            },
+            {
+                speaker: 'B',
+                name: 'Mina',
+                en: 'Thursday sounds ideal! Let’s pencil it in for seven thirty and confirm on the day.',
+                bn: 'বৃহস্পতিবার তো একদম পারফেক্ট! সাড়ে সাতটা ধরে রাখি এবং সেদিন সকালে কনফার্ম করব।',
+                whyThisPhraseBn: '“Pencil it in” = আপাতত পেন্সিলে সময়টা লিখে/ধরে রাখা (পরে প্রয়োজনে বদলানো যাবে)।',
+            },
+        ],
+        keyTakeawaysBn: [
+            '“Tied up” = খুব ব্যস্ত; “How are you fixed for Thursday?” = বৃহস্পতিবার কেমন ফ্রি আছ?',
+            '“Pencil it in” = আপাতত খসড়া শিডিউল ঠিক করে রাখা।',
+        ],
+        quizzes: [
+            {
+                promptBn: '“আপাতত ক্যালেন্ডারে সময়টা ধরে রাখা (চূড়ান্ত না হওয়া পর্যন্ত)” — কোন ফ্রেজটি Oxford-এ ব্যবহৃত?',
+                options: ['Pen it hard', 'Pencil it in', 'Draw it out', 'Erase it up'],
+                correctIndex: 1,
+                explanationBn: 'Pencil something in = অস্থায়ীভাবে অ্যাপয়েন্টমেন্ট ঠিক রাখা।',
+            },
+        ],
+    },
+    {
+        id: 'ox-18-advanced-diplomatic-negotiation',
+        number: 18,
+        level: 'C1',
+        headwayBook: 6,
+        oxfordUnitRef: 'Oxford Headway Advanced · Rhetorical Diplomacy',
+        title: 'Diplomatic Softening, Humour & Persuasion',
+        titleBn: '১৮. উচ্চপর্যায়ের কূটনীতি ও কৌশলী রাজি করানো (Headway Advanced Book 6)',
+        situationBn: 'সিনিয়র পার্টনারের অবাস্তব ডেডলাইন প্রস্তাব ভদ্র রসবোধ ও যুক্তিতে নরমভাবে বদলানো',
+        isFreePreview: false,
+        lines: [
+            {
+                speaker: 'A',
+                name: 'Director',
+                en: 'Ideally, we’d love all fifty video modules scripted, recorded, and live by next Monday!',
+                bn: 'সবচেয়ে ভালো হতো যদি আগামী সোমবারের মধ্যেই ৫০টি ভিডিওর স্ক্রিপ্ট, রেকর্ডিং ও লাইভ সব হয়ে যেত!',
+                whyThisPhraseBn: 'সিনিয়র যখন অবাস্তব চাহিদা দেন, তখন “Ideally...” বা “We’d love...” বলে চাপ দেন।',
+            },
+            {
+                speaker: 'B',
+                name: 'Lead',
+                en: 'I admire the ambition! Though to be completely candid, Monday might be pushing our luck on quality.',
+                bn: 'আপনার উচ্চাকাঙ্ক্ষা দারুণ! তবে একদম খোলাখুলি বললে, সোমবার মান বজায় রেখে সব শেষ করাটা একটু বেশি ঝুঁকি হয়ে যাবে।',
+                whyThisPhraseBn: '“To be completely candid” = একদম সৎভাবে বললে; “pushing our luck” = সাধ্যের অতিরিক্ত ঝুঁকি নেওয়া (চমৎকার নরম ভঙ্গি!)।',
+            },
+            {
+                speaker: 'A',
+                name: 'Director',
+                en: 'I hear you — nobody wants a rushed launch. What’s a realistic compromise in your eyes?',
+                bn: 'বুঝতে পারছি — তাড়াহুড়োর লঞ্চ কেউ চায় না। আপনার দৃষ্টিতে বাস্তবসম্মত সমঝোতা কী হতে পারে?',
+                whyThisPhraseBn: '“In your eyes” মানে আপনার দৃষ্টিতে।',
+            },
+            {
+                speaker: 'B',
+                name: 'Lead',
+                en: 'Were we to launch twenty polished units on Monday and release ten daily after, we’d build momentum without cutting corners.',
+                bn: 'আমরা যদি সোমবার ঝকঝকে ২০টি ইউনিট চালু করি এবং তারপর প্রতিদিন ১০টি করে রিলিজ করি, তবে মান নষ্ট না করেই দারুণ গতি পাব।',
+                whyThisPhraseBn: 'অসাধারণ C1 Inversion Conditional: “Were we to launch...” (= If we launched) + ইডিয়ম “cutting corners”!',
+            },
+        ],
+        keyTakeawaysBn: [
+            'সিনিয়রদের “Impossible!” না বলে ব্যবহার করুন: “To be completely candid, that might be pushing our luck.”',
+            '“Were we to [V1]...” = If-এর বদলে অত্যন্ত মার্জিত C1 কন্ডিশনাল।',
+        ],
+        quizzes: [
+            {
+                promptBn: 'বাস্তবতার বাইরে গিয়ে বাড়তি ঝুঁকি নেওয়া বোঝাতে কোন ইডিয়মটি ব্যবহৃত হয়েছে?',
+                options: ['pushing our luck', 'pulling our chair', 'breaking our glass', 'saving our pocket'],
+                correctIndex: 0,
+                explanationBn: 'Push one’s luck = সীমা ছাড়িয়ে বেশি ঝুঁকি নেওয়া।',
             },
         ],
     },

@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { CheckCircle2, XCircle, Clock, RefreshCw, Users, CreditCard, Trash2, Key, UserPlus } from 'lucide-react';
+import { CheckCircle2, XCircle, Clock, RefreshCw, Users, CreditCard, Trash2, Key, UserPlus, Award, Truck } from 'lucide-react';
 
 type Order = {
     id: string;
@@ -10,6 +10,20 @@ type Order = {
     amount: number;
     plan: string | null;
     status: string;
+    createdAt: string;
+};
+
+type CertificateOrder = {
+    id: string;
+    studentName: string;
+    certificateTitle: string;
+    certificateCode: string;
+    phone: string;
+    address: string;
+    zone: 'inside_dhaka' | 'outside_dhaka';
+    fee: number;
+    txId: string;
+    status: 'PENDING' | 'CONFIRMED' | 'SHIPPED' | 'DELIVERED' | 'CANCELLED';
     createdAt: string;
 };
 
@@ -36,8 +50,9 @@ const STATUS_COLORS: Record<string, string> = {
 };
 
 export default function AdminDashboardPage() {
-    const [activeTab, setActiveTab] = useState<'orders' | 'students' | 'add_student'>('orders');
+    const [activeTab, setActiveTab] = useState<'orders' | 'students' | 'add_student' | 'certificates'>('orders');
     const [orders, setOrders] = useState<Order[]>([]);
+    const [certOrders, setCertOrders] = useState<CertificateOrder[]>([]);
     const [users, setUsers] = useState<User[]>([]);
     const [loading, setLoading] = useState(true);
     const [updating, setUpdating] = useState<string | null>(null);
@@ -62,6 +77,13 @@ export default function AdminDashboardPage() {
             const usersRes = await fetch('/api/ai-26/users');
             const usersData = await usersRes.json();
             setUsers(usersData.items || []);
+
+            // Fetch Hardcopy Certificate Courier Orders
+            const certRes = await fetch('/api/certificate-orders');
+            if (certRes.ok) {
+                const certData = await certRes.json();
+                setCertOrders(certData.items || []);
+            }
         } catch {
             setMessage('Failed to load data.');
         } finally {
@@ -257,6 +279,16 @@ export default function AdminDashboardPage() {
                         শিক্ষার্থী ডেটাবেজ ({users.length})
                     </button>
                     <button
+                        onClick={() => setActiveTab('certificates')}
+                        className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all ${activeTab === 'certificates'
+                                ? 'bg-amber-600 text-white shadow-md'
+                                : 'text-slate-500 hover:bg-slate-100 hover:text-slate-800'
+                            }`}
+                    >
+                        <Award size={16} />
+                        সার্টিফিকেট হার্ডকপি ({certOrders.length})
+                    </button>
+                    <button
                         onClick={() => setActiveTab('add_student')}
                         className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all ${activeTab === 'add_student'
                                 ? 'bg-indigo-650 text-white shadow-md shadow-indigo-650/15'
@@ -449,6 +481,59 @@ export default function AdminDashboardPage() {
                                         যুক্ত করুন (Create Student)
                                     </button>
                                 </form>
+                            </div>
+                        )}
+
+                        {activeTab === 'certificates' && (
+                            <div className="space-y-4">
+                                {certOrders.length === 0 ? (
+                                    <div className="bg-white border border-slate-200 rounded-2xl p-10 text-center text-slate-500 font-bold">
+                                        এখনো কোনো হার্ডকপি সার্টিফিকেট কুরিয়ার অর্ডার আসেনি।
+                                    </div>
+                                ) : (
+                                    certOrders.map((co) => (
+                                        <div key={co.id} className="bg-white border border-slate-200 rounded-2xl p-5 flex flex-col sm:flex-row justify-between gap-4">
+                                            <div className="space-y-1">
+                                                <div className="flex items-center gap-2 flex-wrap">
+                                                    <span className="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[10px] font-black">{co.status}</span>
+                                                    <span className="text-xs font-mono font-bold text-indigo-700">{co.certificateCode}</span>
+                                                    <span className="text-xs text-slate-400">{new Date(co.createdAt).toLocaleDateString('bn-BD')}</span>
+                                                </div>
+                                                <p className="font-black text-slate-900">{co.studentName} — {co.certificateTitle}</p>
+                                                <p className="text-xs text-slate-600">📞 {co.phone} · 📍 {co.address}</p>
+                                                <p className="text-xs font-bold text-emerald-700">
+                                                    ৳{co.fee} ({co.zone === 'inside_dhaka' ? 'ঢাকার ভেতরে' : 'ঢাকার বাইরে'}) · TxID: {co.txId}
+                                                </p>
+                                            </div>
+                                            <div className="flex items-center gap-2 shrink-0">
+                                                {(['CONFIRMED', 'SHIPPED', 'DELIVERED'] as const).map((st) => (
+                                                    <button
+                                                        key={st}
+                                                        type="button"
+                                                        onClick={async () => {
+                                                            const res = await fetch('/api/certificate-orders', {
+                                                                method: 'PATCH',
+                                                                headers: { 'Content-Type': 'application/json' },
+                                                                body: JSON.stringify({ id: co.id, status: st }),
+                                                            });
+                                                            if (res.ok) {
+                                                                setCertOrders(prev => prev.map(item => item.id === co.id ? { ...item, status: st } : item));
+                                                                setMessage(`✅ Certificate #${co.certificateCode} marked ${st}`);
+                                                            }
+                                                        }}
+                                                        className={`px-3 py-1.5 rounded-xl text-[11px] font-black border cursor-pointer ${
+                                                            co.status === st
+                                                                ? 'bg-emerald-600 text-white border-emerald-600'
+                                                                : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
+                                                        }`}
+                                                    >
+                                                        {st}
+                                                    </button>
+                                                ))}
+                                            </div>
+                                        </div>
+                                    ))
+                                )}
                             </div>
                         )}
                     </>

@@ -8,6 +8,9 @@ import {
 } from 'lucide-react';
 import {
     OXFORD_CONVERSATIONS,
+    HEADWAY_BOOKS,
+    getHeadwayBookId,
+    type HeadwayBookId,
     type OxfordConversationItem,
 } from '../lib/oxfordConversationsData';
 import {
@@ -26,6 +29,8 @@ export default function OxfordConversationStudio({
     onEarnXp,
 }: OxfordConversationStudioProps) {
     const [levelFilter, setLevelFilter] = useState<CefrLevel | 'ALL'>('ALL');
+    const [bookFilter, setBookFilter] = useState<HeadwayBookId | 'ALL'>('ALL');
+    const [blindListenMode, setBlindListenMode] = useState(false);
     const [activeConv, setActiveConv] = useState<OxfordConversationItem | null>(null);
     const [showAllExplanations, setShowAllExplanations] = useState(true);
     const [openWhyIndex, setOpenWhyIndex] = useState<number | null>(0);
@@ -68,9 +73,12 @@ export default function OxfordConversationStudio({
     }, []);
 
     const filteredConversations = useMemo(() => {
-        if (levelFilter === 'ALL') return OXFORD_CONVERSATIONS;
-        return OXFORD_CONVERSATIONS.filter(c => c.level === levelFilter);
-    }, [levelFilter]);
+        return OXFORD_CONVERSATIONS.filter(c => {
+            const levelMatch = levelFilter === 'ALL' || c.level === levelFilter;
+            const bookMatch = bookFilter === 'ALL' || getHeadwayBookId(c) === bookFilter;
+            return levelMatch && bookMatch;
+        });
+    }, [levelFilter, bookFilter]);
 
     const playSingleLine = (text: string, lineIdx: number, onFinished?: () => void) => {
         const clean = text.trim();
@@ -257,6 +265,18 @@ export default function OxfordConversationStudio({
                         >
                             <Lightbulb size={14} /> {showAllExplanations ? 'সব বাংলা ব্যাখ্যা খোলা' : 'ব্যাখ্যা টগল মোড'}
                         </button>
+
+                        <button
+                            type="button"
+                            onClick={() => setBlindListenMode(v => !v)}
+                            className={`inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs font-black border cursor-pointer transition ${
+                                blindListenMode
+                                    ? 'bg-indigo-600 border-indigo-600 text-white'
+                                    : 'bg-[#FAF9F6] border-slate-200 text-slate-700'
+                            }`}
+                        >
+                            👂 {blindListenMode ? 'টেক্সট লুকানো (শোনার পরীক্ষা)' : 'ব্লাইন্ড লিসেনিং মোড'}
+                        </button>
                     </div>
                 </div>
 
@@ -284,8 +304,16 @@ export default function OxfordConversationStudio({
                                         }`}>
                                             {line.speaker} · {line.name}
                                         </span>
-                                        <p className="text-base sm:text-lg font-black text-slate-900 leading-snug">{line.en}</p>
-                                        <p className="text-xs sm:text-sm font-bold text-emerald-800">{line.bn}</p>
+                                        {blindListenMode ? (
+                                            <p className="text-sm font-bold text-indigo-700 italic py-1">
+                                                🔊 আগে অডিও শুনুন ও বোঝার চেষ্টা করুন — তারপর উপরের বাটন চেপে টেক্সট মেলান!
+                                            </p>
+                                        ) : (
+                                            <>
+                                                <p className="text-base sm:text-lg font-black text-slate-900 leading-snug">{line.en}</p>
+                                                <p className="text-xs sm:text-sm font-bold text-emerald-800">{line.bn}</p>
+                                            </>
+                                        )}
                                     </div>
                                     <button
                                         type="button"
@@ -493,6 +521,44 @@ export default function OxfordConversationStudio({
                 >
                     🎧 Headway 4B Audio Lab ↗
                 </Link>
+            </div>
+
+            {/* Oxford 6-Book Student Series Filter Grid */}
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-2">
+                <button
+                    type="button"
+                    onClick={() => { setBookFilter('ALL'); setLevelFilter('ALL'); }}
+                    className={`rounded-2xl border p-2.5 text-left transition cursor-pointer ${
+                        bookFilter === 'ALL'
+                            ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
+                            : 'bg-white text-slate-800 border-slate-200 hover:border-indigo-300'
+                    }`}
+                >
+                    <p className="text-xs font-black">📚 সব ৬টি বই</p>
+                    <p className={`text-[10px] mt-0.5 ${bookFilter === 'ALL' ? 'text-slate-300' : 'text-slate-500'}`}>
+                        {OXFORD_CONVERSATIONS.length} ডায়ালগ
+                    </p>
+                </button>
+                {HEADWAY_BOOKS.map((bk) => {
+                    const active = bookFilter === bk.id;
+                    return (
+                        <button
+                            key={bk.id}
+                            type="button"
+                            onClick={() => { setBookFilter(bk.id); setLevelFilter('ALL'); }}
+                            className={`rounded-2xl border p-2.5 text-left transition cursor-pointer ${
+                                active
+                                    ? 'bg-blue-600 text-white border-blue-600 shadow-sm'
+                                    : 'bg-white text-slate-800 border-slate-200 hover:border-blue-300'
+                            }`}
+                        >
+                            <p className="text-xs font-black truncate">{bk.badgeBn}</p>
+                            <p className={`text-[10px] mt-0.5 truncate ${active ? 'text-blue-100' : 'text-slate-500'}`}>
+                                {bk.name}
+                            </p>
+                        </button>
+                    );
+                })}
             </div>
 
             {/* CEFR Filter Pills */}

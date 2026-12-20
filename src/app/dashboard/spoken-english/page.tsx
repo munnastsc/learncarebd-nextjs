@@ -8,6 +8,7 @@ import SpokenUnitPlayer from '../../../components/SpokenUnitPlayer';
 import SpokenPracticeArena from '../../../components/SpokenPracticeArena';
 import TenseMatrixStudio from '../../../components/TenseMatrixStudio';
 import OxfordConversationStudio from '../../../components/OxfordConversationStudio';
+import Fluency500Studio from '../../../components/Fluency500Studio';
 import { CEFR_LEVELS, SPOKEN_CURRICULUM_UNITS } from '../../../lib/spokenCurriculumData';
 import {
     type CefrLevel,
@@ -22,13 +23,13 @@ import {
     CheckCircle2, Target, Play, AlertTriangle, Mic, Repeat, Lock, Volume2, Compass
 } from 'lucide-react';
 
-type HubView = 'path' | 'tense' | 'oxford' | 'practice' | 'missions' | 'labs';
+type HubView = 'path' | 'fluency' | 'tense' | 'oxford' | 'practice' | 'missions' | 'labs';
 
 export default function SpokenEnglishDashboard() {
     const { isTrial, plan } = useSubscription();
 
     const [activeView, setActiveView] = useState<HubView>('path');
-    const [selectedCefr, setSelectedCefr] = useState<CefrLevel | 'ALL'>('ALL');
+    const [selectedCefr, setSelectedCefr] = useState<CefrLevel | 'ALL'>('A1');
     const [activeUnit, setActiveUnit] = useState<SpokenCurriculumUnit | null>(null);
     const [upgradePromptUnit, setUpgradePromptUnit] = useState<SpokenCurriculumUnit | null>(null);
 
@@ -71,7 +72,7 @@ export default function SpokenEnglishDashboard() {
 
         try {
             const tab = new URLSearchParams(window.location.search).get('tab');
-            if (tab === 'tense' || tab === 'oxford' || tab === 'practice' || tab === 'missions' || tab === 'labs') {
+            if (tab === 'fluency' || tab === 'tense' || tab === 'oxford' || tab === 'practice' || tab === 'missions' || tab === 'labs') {
                 setActiveView(tab);
             }
         } catch { /* ignore */ }
@@ -405,21 +406,30 @@ export default function SpokenEnglishDashboard() {
             </div>
 
             {/* Unified Navigation Switcher Bar */}
-            <div className="mx-auto max-w-5xl px-4 -mt-4 relative z-20">
-                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-md grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-1.5">
+            <div className="mx-auto max-w-6xl px-4 -mt-4 relative z-20">
+                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-md grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-1.5">
                     <button
                         type="button"
                         onClick={() => setActiveView('path')}
-                        className={`py-2.5 px-2 rounded-xl text-xs font-black transition cursor-pointer ${
+                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
                             activeView === 'path' ? 'bg-slate-900 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
-                        🗺️ {curriculumTotals.units} ইউনিট পাথ
+                        🎓 {curriculumTotals.units} কোর্স মডিউল
+                    </button>
+                    <button
+                        type="button"
+                        onClick={() => setActiveView('fluency')}
+                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
+                            activeView === 'fluency' ? 'bg-teal-700 text-white shadow-xs' : 'text-slate-700 hover:bg-teal-50'
+                        }`}
+                    >
+                        ⚡ ৫০০+২৫০ বাক্য
                     </button>
                     <button
                         type="button"
                         onClick={() => setActiveView('tense')}
-                        className={`py-2.5 px-2 rounded-xl text-xs font-black transition cursor-pointer ${
+                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
                             activeView === 'tense' ? 'bg-amber-500 text-slate-950 shadow-xs' : 'text-slate-700 hover:bg-amber-50'
                         }`}
                     >
@@ -428,16 +438,16 @@ export default function SpokenEnglishDashboard() {
                     <button
                         type="button"
                         onClick={() => setActiveView('oxford')}
-                        className={`py-2.5 px-2 rounded-xl text-xs font-black transition cursor-pointer ${
+                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
                             activeView === 'oxford' ? 'bg-blue-600 text-white shadow-xs' : 'text-slate-600 hover:bg-blue-50'
                         }`}
                     >
-                        🎓 Oxford সংলাপ
+                        🇬🇧 Oxford ৬-বই
                     </button>
                     <button
                         type="button"
                         onClick={() => setActiveView('practice')}
-                        className={`py-2.5 px-2 rounded-xl text-xs font-black transition cursor-pointer ${
+                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
                             activeView === 'practice' ? 'bg-emerald-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
@@ -446,8 +456,8 @@ export default function SpokenEnglishDashboard() {
                     <button
                         type="button"
                         onClick={() => setActiveView('missions')}
-                        className={`py-2.5 px-2 rounded-xl text-xs font-black transition cursor-pointer ${
-                            activeView === 'missions' ? 'bg-teal-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
+                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
+                            activeView === 'missions' ? 'bg-cyan-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
                         📅 মিশন ({completedMissionCount}/{dailyMissions.length})
@@ -455,187 +465,288 @@ export default function SpokenEnglishDashboard() {
                     <button
                         type="button"
                         onClick={() => setActiveView('labs')}
-                        className={`py-2.5 px-2 rounded-xl text-xs font-black transition cursor-pointer ${
+                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
                             activeView === 'labs' ? 'bg-indigo-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
-                        🧪 সব ল্যাব
+                        🧪 ৪৮+ ল্যাব
                     </button>
                 </div>
             </div>
 
-            {/* VIEW 1: GUIDED A1 -> C1 LEARNING PATH */}
+            {/* VIEW 1: COURSERA-STYLE SPECIALIZATION COURSE SYLLABUS (A1 -> C1) */}
             {activeView === 'path' && (
-                <div id="curriculum-path" className="mx-auto max-w-5xl px-4 pt-6 space-y-6">
+                <div id="curriculum-path" className="mx-auto max-w-6xl px-4 pt-6 space-y-5">
+                    {/* Specialization Progress + Digital/Hardcopy Certificate Banner */}
+                    <div className="rounded-3xl border border-indigo-200 bg-white p-4 sm:p-5 shadow-2xs flex flex-wrap items-center justify-between gap-4">
+                        <div className="flex items-start gap-3.5 min-w-0 flex-1">
+                            <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-indigo-600 to-blue-700 text-white flex items-center justify-center shrink-0 shadow-sm">
+                                <Award size={24} />
+                            </div>
+                            <div className="min-w-0 flex-1">
+                                <div className="flex items-center gap-2 flex-wrap">
+                                    <span className="px-2.5 py-0.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-800 text-[10px] font-black uppercase">
+                                        Professional Spoken Specialization · 5 Courses
+                                    </span>
+                                    <span className="text-xs font-black text-emerald-700">
+                                        {cefrStats.ALL.completed}/{cefrStats.ALL.total} Modules ({cefrStats.ALL.pct}%)
+                                    </span>
+                                </div>
+                                <h2 className="text-base sm:text-lg font-black text-slate-900 mt-1">
+                                    Complete Spoken English Course (A1 → C1) + Verified Certificate
+                                </h2>
+                                <div className="w-full max-w-md h-2 rounded-full bg-slate-100 overflow-hidden mt-2">
+                                    <div
+                                        className="h-full bg-gradient-to-r from-indigo-600 via-blue-600 to-emerald-500 rounded-full transition-all"
+                                        style={{ width: `${cefrStats.ALL.pct}%` }}
+                                    />
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="flex flex-wrap items-center gap-2">
+                            <button
+                                type="button"
+                                onClick={() => setActiveView('fluency')}
+                                className="px-3.5 py-2.5 rounded-xl bg-teal-50 hover:bg-teal-100 border border-teal-200 text-teal-900 text-xs font-black cursor-pointer transition"
+                            >
+                                ⚡ ৫০০ সহজ বাক্য প্র্যাকটিস
+                            </button>
+                            <Link
+                                href="/dashboard/certificate"
+                                className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:brightness-105 text-slate-950 text-xs font-black shadow-xs inline-flex items-center gap-1.5 transition"
+                            >
+                                🏆 সার্টিফিকেট ও হার্ডকপি ↗
+                            </Link>
+                        </div>
+                    </div>
+
                     {/* Phase 0 Reserved Banner (Phonics, Phonetics & Sounds untouched for trainer audio) */}
-                    <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-4 flex flex-wrap items-center justify-between gap-3">
+                    <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-3">
                         <div className="flex items-start gap-3">
-                            <span className="w-10 h-10 rounded-xl bg-amber-100 border border-amber-300 text-amber-800 flex items-center justify-center text-lg shrink-0">
+                            <span className="w-9 h-9 rounded-xl bg-amber-100 border border-amber-300 text-amber-800 flex items-center justify-center text-base shrink-0">
                                 🎙️
                             </span>
                             <div>
                                 <div className="flex items-center gap-2 flex-wrap">
                                     <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-amber-200/80 text-amber-950">
-                                        Phase 0 · Reserved
+                                        Module 0 · Reserved
                                     </span>
-                                    <h2 className="text-sm sm:text-base font-black text-slate-900">
-                                        Phonics, ৪৪টি IPA Phonetics ও অক্ষরের সাউন্ড
-                                    </h2>
+                                    <h3 className="text-xs sm:text-sm font-black text-slate-900">
+                                        Phonics, ৪৪টি IPA Phonetics ও অক্ষরের সাউন্ড (অপরিবর্তিত)
+                                    </h3>
                                 </div>
-                                <p className="text-xs text-slate-700 mt-0.5">
-                                    এই অংশটি ট্রেইনারের আসল অডিও রেকর্ডিংয়ের জন্য রিজার্ভ রাখা হয়েছে (অপরিবর্তিত)। নিচের Unit 1 থেকেই এখন মূল A1–C1 স্পোকেন কোর্স শুরু করুন।
+                                <p className="text-[11px] text-slate-700 mt-0.5">
+                                    ট্রেইনারের আসল অডিও রেকর্ডিংয়ের জন্য রিজার্ভ রাখা হয়েছে। Course 1 (Unit 1) থেকে মূল কোর্স শুরু করুন।
                                 </p>
                             </div>
                         </div>
                         <Link
                             href="/learn/foundations/sounds"
-                            className="px-3.5 py-2 rounded-xl bg-white border border-amber-300 text-amber-900 text-xs font-extrabold hover:bg-amber-100 transition shrink-0"
+                            className="px-3 py-1.5 rounded-xl bg-white border border-amber-300 text-amber-900 text-xs font-extrabold hover:bg-amber-100 transition shrink-0"
                         >
                             Foundation Preview →
                         </Link>
                     </div>
 
-                    {/* CEFR Level Filter Pills */}
-                    <div className="flex flex-nowrap md:flex-wrap overflow-x-auto no-scrollbar gap-2 pb-1">
-                        <button
-                            type="button"
-                            onClick={() => setSelectedCefr('ALL')}
-                            className={`shrink-0 px-4 py-2 rounded-full text-xs font-black border transition cursor-pointer ${
-                                selectedCefr === 'ALL'
-                                    ? 'bg-slate-900 text-white border-slate-900 shadow-xs'
-                                    : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
-                            }`}
-                        >
-                            সব লেভেল ({cefrStats.ALL.completed}/{cefrStats.ALL.total})
-                        </button>
-                        {CEFR_LEVELS.map((lvl) => {
-                            const st = cefrStats[lvl.id];
-                            const active = selectedCefr === lvl.id;
-                            return (
+                    {/* Coursera Two-Pane Layout: Left Sticky Course Track Outline + Right Active Course Modules */}
+                    <div className="grid lg:grid-cols-[290px_1fr] gap-5 items-start">
+                        {/* Left Course Navigation Rail */}
+                        <aside className="bg-white rounded-3xl border border-slate-200 p-3.5 shadow-2xs lg:sticky lg:top-20 space-y-2">
+                            <div className="flex items-center justify-between px-1 pb-1 border-b border-slate-100">
+                                <span className="text-[11px] font-black uppercase tracking-wider text-slate-500">
+                                    Course Outline (A1–C1)
+                                </span>
                                 <button
-                                    key={lvl.id}
                                     type="button"
-                                    onClick={() => setSelectedCefr(lvl.id)}
-                                    className={`shrink-0 px-3.5 py-2 rounded-full text-xs font-black border transition cursor-pointer ${
-                                        active
-                                            ? `bg-gradient-to-r ${lvl.accentBg} text-white border-transparent shadow-xs`
-                                            : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
+                                    onClick={() => setSelectedCefr('ALL')}
+                                    className={`text-[11px] font-black cursor-pointer ${
+                                        selectedCefr === 'ALL' ? 'text-indigo-700 underline' : 'text-slate-500 hover:text-indigo-600'
                                     }`}
                                 >
-                                    {lvl.badge} ({st.completed}/{st.total})
+                                    সব ১০০ দেখুন
                                 </button>
-                            );
-                        })}
-                    </div>
+                            </div>
 
-                    {/* Render Units Grouped by CEFR Level */}
-                    {CEFR_LEVELS.filter(lvl => selectedCefr === 'ALL' || selectedCefr === lvl.id).map((lvlMeta) => {
-                        const unitsInLevel = filteredUnits.filter(u => u.level === lvlMeta.id);
-                        const stat = cefrStats[lvlMeta.id];
-                        return (
-                            <section key={lvlMeta.id} className="space-y-3">
-                                <div className={`rounded-2xl border ${lvlMeta.border} bg-white p-4 sm:p-5 shadow-2xs flex flex-wrap items-center justify-between gap-3`}>
+                            <div className="flex lg:flex-col overflow-x-auto lg:overflow-visible no-scrollbar gap-2 pb-1 lg:pb-0">
+                                {CEFR_LEVELS.map((lvl, idx) => {
+                                    const st = cefrStats[lvl.id];
+                                    const active = selectedCefr === lvl.id;
+                                    return (
+                                        <button
+                                            key={lvl.id}
+                                            type="button"
+                                            onClick={() => setSelectedCefr(lvl.id)}
+                                            className={`shrink-0 lg:w-full text-left rounded-2xl border p-3 transition cursor-pointer ${
+                                                active
+                                                    ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
+                                                    : 'bg-[#FAF9F6] text-slate-800 border-slate-200 hover:border-indigo-300'
+                                            }`}
+                                        >
+                                            <div className="flex items-center justify-between gap-2">
+                                                <span className={`text-[10px] font-black ${active ? 'text-emerald-300' : 'text-indigo-700'}`}>
+                                                    COURSE {idx + 1} · {lvl.id}
+                                                </span>
+                                                <span className={`text-[10px] font-black ${active ? 'text-amber-300' : 'text-slate-500'}`}>
+                                                    {st.completed}/{st.total} ({st.pct}%)
+                                                </span>
+                                            </div>
+                                            <p className="text-xs font-black mt-0.5 leading-snug line-clamp-1">{lvl.titleBn}</p>
+                                            <div className={`w-full h-1.5 rounded-full mt-2 overflow-hidden ${active ? 'bg-white/20' : 'bg-slate-200'}`}>
+                                                <div
+                                                    className={`h-full rounded-full ${active ? 'bg-emerald-400' : 'bg-indigo-600'}`}
+                                                    style={{ width: `${st.pct}%` }}
+                                                />
+                                            </div>
+                                        </button>
+                                    );
+                                })}
+
+                                <Link
+                                    href="/dashboard/certificate"
+                                    className="shrink-0 lg:w-full rounded-2xl border border-amber-300 bg-amber-50 hover:bg-amber-100 p-3 flex items-center justify-between gap-2 transition"
+                                >
                                     <div>
-                                        <span className={`text-xs font-black ${lvlMeta.accentText}`}>{lvlMeta.badge}</span>
-                                        <h2 className="text-lg sm:text-xl font-black text-slate-900 mt-0.5">{lvlMeta.titleBn}</h2>
-                                        <p className="text-xs text-slate-600 mt-0.5">{lvlMeta.subtitleBn}</p>
+                                        <span className="text-[10px] font-black text-amber-800 block">FINAL MILESTONE</span>
+                                        <p className="text-xs font-black text-slate-900">🏆 সার্টিফিকেট ও হার্ডকপি</p>
                                     </div>
-                                    <div className="min-w-[130px]">
-                                        <div className="flex justify-between text-[11px] font-extrabold text-slate-600 mb-1">
-                                            <span>অগ্রগতি</span>
-                                            <span>{stat.pct}%</span>
-                                        </div>
-                                        <div className="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
-                                            <div
-                                                className={`h-full bg-gradient-to-r ${lvlMeta.accentBg} rounded-full transition-all`}
-                                                style={{ width: `${stat.pct}%` }}
-                                            />
-                                        </div>
-                                    </div>
-                                </div>
+                                    <ArrowUpRight size={15} className="text-amber-700 shrink-0" />
+                                </Link>
+                            </div>
+                        </aside>
 
-                                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
-                                    {unitsInLevel.map((unit) => {
-                                        const isDone = completedUnits.includes(unit.id);
-                                        const unlocked = isUnitAccessible(unit, isTrial);
-                                        return (
-                                            <div
-                                                key={unit.id}
-                                                className={`rounded-2xl border p-4 transition flex flex-col justify-between gap-3 ${
-                                                    isDone
-                                                        ? 'bg-emerald-50/40 border-emerald-200 shadow-2xs'
-                                                        : unlocked
-                                                            ? 'bg-white border-slate-200 hover:border-indigo-300 shadow-2xs'
-                                                            : 'bg-slate-50/80 border-slate-200/80'
-                                                }`}
-                                            >
-                                                <div>
-                                                    <div className="flex items-center justify-between gap-2 mb-2">
-                                                        <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[10px] font-black">
-                                                            Unit {unit.unitNumber} · {unit.trackBadge}
-                                                        </span>
-                                                        {isDone ? (
-                                                            <span className="inline-flex items-center gap-1 text-[11px] font-black text-emerald-700">
-                                                                <CheckCircle2 size={14} /> সম্পন্ন
-                                                            </span>
-                                                        ) : !unlocked ? (
-                                                            <span className="inline-flex items-center gap-1 text-[10px] font-black text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full">
-                                                                <Lock size={11} /> Pro
-                                                            </span>
-                                                        ) : (
-                                                            <span className="text-[10px] font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">
-                                                                ফ্রি প্রিভিউ
-                                                            </span>
-                                                        )}
-                                                    </div>
-
-                                                    <h3 className="text-sm sm:text-base font-black text-slate-900 leading-snug">
-                                                        {unit.titleBn}
-                                                    </h3>
-                                                    <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                                                        {unit.subtitleBn}
-                                                    </p>
+                        {/* Right Module Content Stream */}
+                        <div className="space-y-5">
+                            {CEFR_LEVELS.filter(lvl => selectedCefr === 'ALL' || selectedCefr === lvl.id).map((lvlMeta) => {
+                                const unitsInLevel = filteredUnits.filter(u => u.level === lvlMeta.id);
+                                const stat = cefrStats[lvlMeta.id];
+                                return (
+                                    <section key={lvlMeta.id} className="space-y-3">
+                                        <div className={`rounded-3xl border ${lvlMeta.border} bg-white p-4 sm:p-5 shadow-2xs flex flex-wrap items-center justify-between gap-3`}>
+                                            <div>
+                                                <span className={`text-xs font-black ${lvlMeta.accentText}`}>{lvlMeta.badge}</span>
+                                                <h2 className="text-lg sm:text-xl font-black text-slate-900 mt-0.5">{lvlMeta.titleBn}</h2>
+                                                <p className="text-xs text-slate-600 mt-0.5">{lvlMeta.subtitleBn}</p>
+                                            </div>
+                                            <div className="min-w-[140px]">
+                                                <div className="flex justify-between text-[11px] font-extrabold text-slate-600 mb-1">
+                                                    <span>কোর্স অগ্রগতি</span>
+                                                    <span>{stat.completed}/{stat.total} ({stat.pct}%)</span>
                                                 </div>
-
-                                                <div className="pt-2 border-t border-slate-100 flex items-center justify-between gap-2">
-                                                    <button
-                                                        type="button"
-                                                        onClick={() => openUnit(unit)}
-                                                        className={`flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-black transition cursor-pointer active:scale-95 ${
-                                                            unlocked
-                                                                ? isDone
-                                                                    ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
-                                                                    : 'bg-slate-900 hover:bg-indigo-600 text-white'
-                                                                : 'bg-amber-100 hover:bg-amber-200 text-amber-900'
-                                                        }`}
-                                                    >
-                                                        {unlocked ? (
-                                                            <>
-                                                                <Play size={13} fill="currentColor" />
-                                                                {isDone ? 'আবার প্র্যাকটিস' : 'শুরু করুন (৬ ধাপ)'}
-                                                            </>
-                                                        ) : (
-                                                            <>
-                                                                <Lock size={13} /> সাবস্ক্রিপশনে খুলুন
-                                                            </>
-                                                        )}
-                                                    </button>
-                                                    <Link
-                                                        href={unit.deepLabHref}
-                                                        title={unit.deepLabLabel}
-                                                        className="px-2.5 py-2.5 rounded-xl border border-slate-200 bg-[#FAF9F6] hover:bg-indigo-50 text-indigo-700 text-xs font-black shrink-0"
-                                                    >
-                                                        ল্যাব ↗
-                                                    </Link>
+                                                <div className="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                                                    <div
+                                                        className={`h-full bg-gradient-to-r ${lvlMeta.accentBg} rounded-full transition-all`}
+                                                        style={{ width: `${stat.pct}%` }}
+                                                    />
                                                 </div>
                                             </div>
-                                        );
-                                    })}
-                                </div>
-                            </section>
-                        );
-                    })}
+                                        </div>
+
+                                        {/* Coursera-Style Module Syllabus List */}
+                                        <div className="space-y-2.5">
+                                            {unitsInLevel.map((unit) => {
+                                                const isDone = completedUnits.includes(unit.id);
+                                                const unlocked = isUnitAccessible(unit, isTrial);
+                                                return (
+                                                    <div
+                                                        key={unit.id}
+                                                        className={`rounded-2xl border p-4 transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 ${
+                                                            isDone
+                                                                ? 'bg-emerald-50/40 border-emerald-200 shadow-2xs'
+                                                                : unlocked
+                                                                    ? 'bg-white border-slate-200 hover:border-indigo-300 shadow-2xs'
+                                                                    : 'bg-slate-50/80 border-slate-200/80'
+                                                        }`}
+                                                    >
+                                                        <div className="flex items-start gap-3 min-w-0">
+                                                            <div className={`w-10 h-10 rounded-2xl flex items-center justify-center text-xs font-black shrink-0 ${
+                                                                isDone
+                                                                    ? 'bg-emerald-600 text-white'
+                                                                    : unlocked
+                                                                        ? 'bg-indigo-50 border border-indigo-200 text-indigo-800'
+                                                                        : 'bg-slate-200 text-slate-500'
+                                                            }`}>
+                                                                {isDone ? <CheckCircle2 size={18} /> : unit.unitNumber}
+                                                            </div>
+                                                            <div className="min-w-0">
+                                                                <div className="flex items-center gap-2 flex-wrap">
+                                                                    <span className="text-[10px] font-black uppercase text-indigo-600">
+                                                                        Module {unit.unitNumber} · {unit.trackBadge}
+                                                                    </span>
+                                                                    {!unlocked ? (
+                                                                        <span className="inline-flex items-center gap-1 text-[10px] font-black text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full">
+                                                                            <Lock size={10} /> Pro
+                                                                        </span>
+                                                                    ) : !isDone ? (
+                                                                        <span className="text-[10px] font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">
+                                                                            {unit.isFreePreview ? 'ফ্রি প্রিভিউ' : 'আনলকড'}
+                                                                        </span>
+                                                                    ) : null}
+                                                                </div>
+                                                                <h3 className="text-sm sm:text-base font-black text-slate-900 mt-0.5 leading-snug">
+                                                                    {unit.titleBn}
+                                                                </h3>
+                                                                <p className="text-xs text-slate-600 mt-0.5 leading-relaxed">
+                                                                    {unit.subtitleBn}
+                                                                </p>
+                                                                <div className="flex flex-wrap gap-1.5 mt-2 text-[10px] font-bold text-slate-500">
+                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">📖 {unit.vocab.length} শব্দ + POS</span>
+                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">🧩 {unit.tileBuilders.length} বাক্য + টাইপিং</span>
+                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">📝 {unit.translations.length} কুইজ</span>
+                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">🎤 {unit.speakingDrills.length} স্পিকিং</span>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+
+                                                        <div className="flex sm:flex-col items-center sm:items-end gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100">
+                                                            <button
+                                                                type="button"
+                                                                onClick={() => openUnit(unit)}
+                                                                className={`flex-1 sm:w-40 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-black transition cursor-pointer active:scale-95 ${
+                                                                    unlocked
+                                                                        ? isDone
+                                                                            ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
+                                                                            : 'bg-slate-900 hover:bg-indigo-600 text-white'
+                                                                        : 'bg-amber-100 hover:bg-amber-200 text-amber-900'
+                                                                }`}
+                                                            >
+                                                                {unlocked ? (
+                                                                    <>
+                                                                        <Play size={13} fill="currentColor" />
+                                                                        {isDone ? 'রিভিউ করুন' : 'শুরু করুন (৬ ধাপ)'}
+                                                                    </>
+                                                                ) : (
+                                                                    <>
+                                                                        <Lock size={13} /> সাবস্ক্রিপশনে খুলুন
+                                                                    </>
+                                                                )}
+                                                            </button>
+                                                            <Link
+                                                                href={unit.deepLabHref}
+                                                                title={unit.deepLabLabel}
+                                                                className="px-3 py-2 rounded-xl border border-slate-200 bg-[#FAF9F6] hover:bg-indigo-50 text-indigo-700 text-[11px] font-black shrink-0"
+                                                            >
+                                                                সম্পূরক ল্যাব ↗
+                                                            </Link>
+                                                        </div>
+                                                    </div>
+                                                );
+                                            })}
+                                        </div>
+                                    </section>
+                                );
+                            })}
+                        </div>
+                    </div>
                 </div>
+            )}
+
+            {/* VIEW 1B: 500 SHORT SENTENCES + 250 VIDEO SCRIPTS FLUENCY STUDIO */}
+            {activeView === 'fluency' && (
+                <Fluency500Studio
+                    isTrial={isTrial}
+                    onEarnXp={handleEarnXp}
+                />
             )}
 
             {/* VIEW 2: SIR'S 1-VERB 9/12 TENSE SVO STUDIO */}
@@ -830,8 +941,18 @@ export default function SpokenEnglishDashboard() {
                             activeView === 'path' ? 'bg-slate-900 text-white' : 'text-slate-500'
                         }`}
                     >
-                        <span className="text-base leading-none mb-0.5">🗺️</span>
-                        <span>১০০ পাথ</span>
+                        <span className="text-base leading-none mb-0.5">🎓</span>
+                        <span>১০০ কোর্স</span>
+                    </button>
+                    <button
+                        type="button"
+                        onClick={() => setActiveView('fluency')}
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-extrabold cursor-pointer ${
+                            activeView === 'fluency' ? 'bg-teal-700 text-white' : 'text-slate-500'
+                        }`}
+                    >
+                        <span className="text-base leading-none mb-0.5">⚡</span>
+                        <span>৫০০ বাক্য</span>
                     </button>
                     <button
                         type="button"
@@ -850,7 +971,7 @@ export default function SpokenEnglishDashboard() {
                             activeView === 'oxford' ? 'bg-blue-600 text-white' : 'text-slate-500'
                         }`}
                     >
-                        <span className="text-base leading-none mb-0.5">🎓</span>
+                        <span className="text-base leading-none mb-0.5">🇬🇧</span>
                         <span>Oxford</span>
                     </button>
                     <button
@@ -862,16 +983,6 @@ export default function SpokenEnglishDashboard() {
                     >
                         <span className="text-base leading-none mb-0.5">🔥</span>
                         <span>প্র্যাকটিস</span>
-                    </button>
-                    <button
-                        type="button"
-                        onClick={() => setActiveView('labs')}
-                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-extrabold cursor-pointer ${
-                            activeView === 'labs' ? 'bg-indigo-600 text-white' : 'text-slate-500'
-                        }`}
-                    >
-                        <span className="text-base leading-none mb-0.5">🧪</span>
-                        <span>ল্যাবস</span>
                     </button>
                 </div>
             </nav>
