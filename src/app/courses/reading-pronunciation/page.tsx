@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useState } from 'react';
-import Link from 'next/link';
 import Navbar from '../../../components/Navbar';
 import {
     Calendar, CheckCircle2, Sparkles, BookOpen,
@@ -373,28 +372,6 @@ export default function ReadingPronunciationCoursePage() {
                                 </div>
                             </div>
                         ))}
-                    </div>
-
-                    {/* Bonus Platform Access */}
-                    <div className="mt-8 rounded-3xl bg-slate-900 text-white p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
-                        <div>
-                            <span className="text-[10px] font-black uppercase tracking-widest bg-amber-400/20 text-amber-300 border border-amber-400/30 px-2.5 py-0.5 rounded-full">
-                                🎁 কোর্সের সাথে ফ্রি বোনাস
-                            </span>
-                            <h3 className="text-lg sm:text-xl font-black mt-2">
-                                LearnCare ডিজিটাল প্র্যাকটিস পোর্টাল ও ৪৪ IPA স্টুডিও অ্যাক্সেস!
-                            </h3>
-                            <p className="text-xs sm:text-sm text-slate-300 mt-1">
-                                ক্লাসের পাশাপাশি আমাদের ওয়েবসাইটের <strong className="text-white">Starter Foundations</strong>,{' '}
-                                <strong className="text-white">CVC Word Reader</strong> এবং <strong className="text-white">44 IPA Lab</strong> দিয়ে বাসায় প্র্যাকটিস করতে পারবেন।
-                            </p>
-                        </div>
-                        <Link
-                            href="/learn/foundations/ipa"
-                            className="shrink-0 inline-flex items-center gap-1.5 rounded-xl bg-white text-slate-900 px-4 py-2.5 text-xs font-black hover:bg-emerald-300 transition"
-                        >
-                            <span>ফ্রি ডেমো দেখুন</span> <ArrowRight size={14} />
-                        </Link>
                     </div>
                 </div>
             </section>
