@@ -619,6 +619,27 @@ export default async function HomePage() {
             </p>
           </div>
 
+          <div className="mb-8 rounded-3xl bg-gradient-to-r from-slate-950 via-indigo-950 to-emerald-950 text-white p-5 sm:p-7 shadow-lg border border-indigo-900/40 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+            <div>
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-500 px-3 py-1 text-[10px] sm:text-xs font-black text-white uppercase tracking-wider mb-2">
+                🔥 নতুন ব্যাচ: ২১ জানুয়ারি ২০২৭ · ৫০% ছাড়
+              </span>
+              <h3 className="text-lg sm:text-2xl font-black leading-snug">
+                English Reading &amp; Pronunciation Full Course (Phonics · Phonetics · 44 IPA · Book Reading)
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-300 mt-1">
+                নিয়মিত ফি <span className="line-through text-slate-400">৳৩,০০০</span> · ৫০% ছাড়ে মাত্র{' '}
+                <strong className="text-emerald-300 text-base">৳১,৫০০ টাকা</strong> — সরাসরি অনলাইন পেমেন্ট ও অ্যাডমিশন ফর্ম চালু হয়েছে।
+              </p>
+            </div>
+            <Link
+              href="/courses/reading-pronunciation"
+              className="shrink-0 inline-flex items-center gap-2 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black px-5 py-3 text-xs sm:text-sm shadow-md transition"
+            >
+              ভর্তি ও বিস্তারিত দেখুন <ArrowRight size={15} />
+            </Link>
+          </div>
+
           <div className="grid md:grid-cols-2 gap-8">
             {(settings.coursesSection?.items || []).map((course, idx) => (
               <div

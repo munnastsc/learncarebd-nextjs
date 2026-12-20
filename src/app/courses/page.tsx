@@ -28,6 +28,17 @@ export default function CoursesPage() {
 
     const staticCourses = [
         {
+            id: 'reading-pronunciation',
+            title: 'English Reading & Pronunciation Full Course (Batch: 21 Jan 2027 · 50% OFF)',
+            subtitle: 'Phonics, Phonetics, Pronunciation, ৪৪টি IPA Sound ও Standard Style-এ ইংরেজি বই পড়া শেখার পূর্ণাঙ্গ লাইভ কোর্স।',
+            image: '/images/bootcamp.png?v=2',
+            price: '1,500',
+            originalPrice: '3,000',
+            instructor: 'LearnCare Academy',
+            rating: 5,
+            url: '/courses/reading-pronunciation'
+        },
+        {
             id: 'mentorship',
             title: 'One-on-One English Mentorship',
             subtitle: 'ব্যক্তিগত কেয়ার ও ডেডিকেটেড মেন্টরশিপের মাধ্যমে স্পিকিং, রিডিং ও রাইটিং দক্ষতা বাড়ানোর স্পেশাল প্রোগ্রাম।',

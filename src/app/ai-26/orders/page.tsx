@@ -27,6 +27,23 @@ type CertificateOrder = {
     createdAt: string;
 };
 
+type CourseAdmission = {
+    id: string;
+    admissionCode: string;
+    studentName: string;
+    whatsapp: string;
+    email: string;
+    profession: string;
+    courseTitle: string;
+    regularFee: number;
+    fee: number;
+    paymentMethod: 'bkash' | 'nagad' | 'rocket' | 'later';
+    senderNumber: string;
+    txId: string;
+    status: 'PENDING' | 'CONFIRMED' | 'CANCELLED';
+    createdAt: string;
+};
+
 type User = {
     id: string;
     email: string;
@@ -50,8 +67,9 @@ const STATUS_COLORS: Record<string, string> = {
 };
 
 export default function AdminDashboardPage() {
-    const [activeTab, setActiveTab] = useState<'orders' | 'students' | 'add_student' | 'certificates'>('orders');
+    const [activeTab, setActiveTab] = useState<'orders' | 'admissions' | 'students' | 'add_student' | 'certificates'>('orders');
     const [orders, setOrders] = useState<Order[]>([]);
+    const [admissions, setAdmissions] = useState<CourseAdmission[]>([]);
     const [certOrders, setCertOrders] = useState<CertificateOrder[]>([]);
     const [users, setUsers] = useState<User[]>([]);
     const [loading, setLoading] = useState(true);
@@ -83,6 +101,13 @@ export default function AdminDashboardPage() {
             if (certRes.ok) {
                 const certData = await certRes.json();
                 setCertOrders(certData.items || []);
+            }
+
+            // Fetch Course Admissions (21 Jan Batch etc.)
+            const admRes = await fetch('/api/course-admissions');
+            if (admRes.ok) {
+                const admData = await admRes.json();
+                setAdmissions(admData.items || []);
             }
         } catch {
             setMessage('Failed to load data.');
@@ -257,11 +282,11 @@ export default function AdminDashboardPage() {
                 </div>
 
                 {/* Tabs Selector Navigation */}
-                <div className="flex gap-2 border-b border-slate-200 pb-3 mb-6">
+                <div className="flex flex-wrap gap-2 border-b border-slate-200 pb-3 mb-6">
                     <button
                         onClick={() => setActiveTab('orders')}
                         className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all ${activeTab === 'orders'
-                                ? 'bg-indigo-650 text-white shadow-md shadow-indigo-650/15'
+                                ? 'bg-indigo-600 text-white shadow-md shadow-indigo-600/15'
                                 : 'text-slate-500 hover:bg-slate-100 hover:text-slate-800'
                             }`}
                     >
@@ -269,9 +294,19 @@ export default function AdminDashboardPage() {
                         পেমেন্ট অর্ডার ({orders.length})
                     </button>
                     <button
+                        onClick={() => setActiveTab('admissions')}
+                        className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all ${activeTab === 'admissions'
+                                ? 'bg-emerald-600 text-white shadow-md shadow-emerald-600/15'
+                                : 'text-slate-500 hover:bg-slate-100 hover:text-slate-800'
+                            }`}
+                    >
+                        <UserPlus size={16} />
+                        কোর্স ভর্তি আবেদন ({admissions.length})
+                    </button>
+                    <button
                         onClick={() => setActiveTab('students')}
                         className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all ${activeTab === 'students'
-                                ? 'bg-indigo-650 text-white shadow-md shadow-indigo-650/15'
+                                ? 'bg-indigo-600 text-white shadow-md shadow-indigo-600/15'
                                 : 'text-slate-500 hover:bg-slate-100 hover:text-slate-800'
                             }`}
                     >
@@ -291,7 +326,7 @@ export default function AdminDashboardPage() {
                     <button
                         onClick={() => setActiveTab('add_student')}
                         className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all ${activeTab === 'add_student'
-                                ? 'bg-indigo-650 text-white shadow-md shadow-indigo-650/15'
+                                ? 'bg-indigo-600 text-white shadow-md shadow-indigo-600/15'
                                 : 'text-slate-500 hover:bg-slate-100 hover:text-slate-800'
                             }`}
                     >
@@ -476,11 +511,83 @@ export default function AdminDashboardPage() {
 
                                     <button
                                         type="submit"
-                                        className="w-full rounded-xl bg-indigo-650 py-3 text-sm font-black text-white hover:bg-indigo-600 mt-4 transition-all"
+                                        className="w-full rounded-xl bg-indigo-600 py-3 text-sm font-black text-white hover:bg-indigo-500 mt-4 transition-all"
                                     >
                                         যুক্ত করুন (Create Student)
                                     </button>
                                 </form>
+                            </div>
+                        )}
+
+                        {activeTab === 'admissions' && (
+                            <div className="space-y-3">
+                                {admissions.length === 0 ? (
+                                    <div className="bg-white border border-slate-200 rounded-2xl p-10 text-center text-slate-500 font-bold">
+                                        এখনো কোনো কোর্স ভর্তি আবেদন জমা হয়নি।
+                                    </div>
+                                ) : (
+                                    admissions.map((adm) => (
+                                        <div key={adm.id} className="bg-white border border-slate-200 rounded-2xl p-5 flex flex-col sm:flex-row justify-between gap-4">
+                                            <div className="space-y-1.5 min-w-0">
+                                                <div className="flex items-center gap-2 flex-wrap">
+                                                    <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-black ${
+                                                        adm.status === 'CONFIRMED'
+                                                            ? 'bg-emerald-100 text-emerald-800'
+                                                            : adm.status === 'CANCELLED'
+                                                                ? 'bg-rose-100 text-rose-800'
+                                                                : 'bg-amber-100 text-amber-800'
+                                                    }`}>
+                                                        {adm.status}
+                                                    </span>
+                                                    <span className="text-xs font-mono font-bold text-indigo-700">{adm.admissionCode}</span>
+                                                    <span className="text-xs text-slate-400">{new Date(adm.createdAt).toLocaleString('bn-BD')}</span>
+                                                </div>
+                                                <p className="font-black text-slate-900 text-base">{adm.studentName} · <span className="text-indigo-700 font-bold text-xs">{adm.profession}</span></p>
+                                                <p className="text-xs text-slate-600">{adm.courseTitle}</p>
+                                                <div className="flex flex-wrap items-center gap-3 text-xs pt-0.5">
+                                                    <a
+                                                        href={`https://wa.me/${adm.whatsapp.replace(/[^0-9]/g, '').startsWith('0') ? '88' + adm.whatsapp.replace(/[^0-9]/g, '') : adm.whatsapp.replace(/[^0-9]/g, '')}`}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        className="font-bold text-emerald-700 hover:underline"
+                                                    >
+                                                        💬 WhatsApp: {adm.whatsapp}
+                                                    </a>
+                                                    <span className="text-slate-600">✉️ {adm.email}</span>
+                                                </div>
+                                                <p className="text-xs font-bold text-slate-800">
+                                                    ৳{adm.fee} (Regular ৳{adm.regularFee}) · {adm.paymentMethod.toUpperCase()} {adm.senderNumber ? `(${adm.senderNumber})` : ''} · TxID: <span className="font-mono">{adm.txId}</span>
+                                                </p>
+                                            </div>
+                                            <div className="flex flex-wrap items-center gap-2 shrink-0">
+                                                {(['CONFIRMED', 'PENDING', 'CANCELLED'] as const).map((st) => (
+                                                    <button
+                                                        key={st}
+                                                        type="button"
+                                                        onClick={async () => {
+                                                            const res = await fetch('/api/course-admissions', {
+                                                                method: 'PATCH',
+                                                                headers: { 'Content-Type': 'application/json' },
+                                                                body: JSON.stringify({ id: adm.id, status: st }),
+                                                            });
+                                                            if (res.ok) {
+                                                                setAdmissions(prev => prev.map(item => item.id === adm.id ? { ...item, status: st } : item));
+                                                                setMessage(`✅ Admission ${adm.admissionCode} marked ${st}`);
+                                                            }
+                                                        }}
+                                                        className={`px-3 py-1.5 rounded-xl text-[11px] font-black border cursor-pointer ${
+                                                            adm.status === st
+                                                                ? 'bg-emerald-600 text-white border-emerald-600'
+                                                                : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
+                                                        }`}
+                                                    >
+                                                        {st}
+                                                    </button>
+                                                ))}
+                                            </div>
+                                        </div>
+                                    ))
+                                )}
                             </div>
                         )}
 
@@ -553,7 +660,7 @@ function OrderCard({ order, updating, onUpdate }: {
     });
 
     return (
-        <div className={`rounded-2xl bg-white border p-5 transition ${order.status === 'PENDING' ? 'border-amber-250 shadow-sm shadow-amber-50' : 'border-slate-200'}`}>
+        <div className={`rounded-2xl bg-white border p-5 transition ${order.status === 'PENDING' ? 'border-amber-200 shadow-sm shadow-amber-50' : 'border-slate-200'}`}>
             <div className="flex items-start justify-between gap-4">
                 <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 flex-wrap">
@@ -566,7 +673,7 @@ function OrderCard({ order, updating, onUpdate }: {
                     <div className="mt-1.5 flex items-center gap-3 text-xs text-slate-500">
                         <span>TxID: <span className="font-mono font-semibold text-slate-700">{order.transactionId}</span></span>
                         <span>৳{order.amount}</span>
-                        <span className="rounded bg-indigo-50 text-indigo-750 px-1.5 py-0.5 font-bold">
+                        <span className="rounded bg-indigo-50 text-indigo-700 px-1.5 py-0.5 font-bold">
                             {PLAN_LABELS[order.plan || ''] || order.plan || 'Unknown'}
                         </span>
                     </div>
