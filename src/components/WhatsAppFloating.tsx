@@ -3,6 +3,33 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 
+const WHATSAPP_ALLOWED_EXACT = new Set([
+    '/',
+    '/about',
+    '/courses',
+    '/books',
+    '/blog',
+    '/study-plan',
+    '/level-test',
+    '/login',
+    '/privacy',
+    '/terms',
+    '/dashboard',
+    '/dashboard/payment',
+    '/dashboard/certificate',
+    '/dashboard/guide',
+]);
+
+function shouldShowWhatsApp(pathname: string | null): boolean {
+    if (!pathname) return false;
+    if (WHATSAPP_ALLOWED_EXACT.has(pathname)) return true;
+    return (
+        pathname.startsWith('/courses/') ||
+        pathname.startsWith('/books/') ||
+        pathname.startsWith('/blog/')
+    );
+}
+
 export default function WhatsAppFloating() {
     const pathname = usePathname();
     const [position, setPosition] = useState({ x: 0, y: 0 });
@@ -94,9 +121,7 @@ export default function WhatsAppFloating() {
         window.addEventListener('touchmove', handleTouchMove, { passive: false });
         window.addEventListener('touchend', handleEnd);
 
-        if (pathname?.startsWith('/3000-words')) return null;
-
-    return () => {
+        return () => {
             window.removeEventListener('mousemove', handleMouseMove);
             window.removeEventListener('mouseup', handleEnd);
             window.removeEventListener('touchmove', handleTouchMove);
@@ -121,7 +146,7 @@ export default function WhatsAppFloating() {
         }
     };
 
-    if (pathname?.startsWith('/3000-words')) return null;
+    if (!shouldShowWhatsApp(pathname)) return null;
 
     return (
         <a

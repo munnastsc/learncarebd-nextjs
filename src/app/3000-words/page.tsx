@@ -2377,7 +2377,7 @@ export default function ThreeThousandWordsApp() {
             {/* Sticky Bottom Mobile App Navigation Dock */}
             <nav
                 aria-label="Oxford 3000 App Navigation"
-                className="fixed bottom-0 inset-x-0 z-40 md:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200/80 shadow-[0_-8px_28px_rgba(15,23,42,0.08)] px-2 pt-1.5 pb-2"
+                className="fixed bottom-0 inset-x-0 z-40 md:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200/80 shadow-[0_-8px_28px_rgba(15,23,42,0.08)] px-2 pt-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))]"
             >
                 <div className="max-w-md mx-auto grid grid-cols-5 gap-1">
                     <button

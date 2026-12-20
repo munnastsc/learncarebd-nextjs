@@ -58,6 +58,31 @@ function stripMarkdown(t: string) {
     return t.replace(/\*\*([^*]+)\*\*/g, '$1').replace(/^> /gm, '').replace(/\n+/g, ' ').trim();
 }
 
+const AI_CHAT_ALLOWED_EXACT = new Set([
+    '/dashboard',
+    '/dashboard/reading',
+    '/dashboard/listening',
+    '/dashboard/writing',
+    '/dashboard/speaking',
+    '/dashboard/grammar',
+    '/dashboard/grammar-practice',
+    '/dashboard/paraphrase',
+    '/dashboard/vocabulary',
+    '/dashboard/stories',
+    '/dashboard/analytics',
+    '/dashboard/band-predictor',
+]);
+
+function shouldShowAiChat(pathname: string | null): boolean {
+    if (!pathname) return false;
+    if (AI_CHAT_ALLOWED_EXACT.has(pathname)) return true;
+    return (
+        pathname.startsWith('/dashboard/reading/') ||
+        pathname.startsWith('/dashboard/listening/') ||
+        pathname.startsWith('/dashboard/book/')
+    );
+}
+
 export default function ChatWidget() {
     const { isTrial } = useSubscription();
     const pathname = usePathname();
@@ -129,15 +154,21 @@ export default function ChatWidget() {
     useEffect(() => {
         if (!isDragging) return;
 
+        const clampChatPos = (rawX: number, rawY: number) => {
+            const minX = -Math.max(0, window.innerWidth - 140);
+            const minY = -Math.max(0, window.innerHeight - 80);
+            return {
+                x: Math.min(0, Math.max(minX, rawX)),
+                y: Math.min(0, Math.max(minY, rawY)),
+            };
+        };
+
         const handleMouseMove = (e: MouseEvent) => {
             const dist = Math.hypot(e.clientX - startPosRef.current.x, e.clientY - startPosRef.current.y);
             if (dist > 5) {
                 wasDraggedRef.current = true;
             }
-            setPosition({
-                x: e.clientX - dragStartRef.current.x,
-                y: e.clientY - dragStartRef.current.y
-            });
+            setPosition(clampChatPos(e.clientX - dragStartRef.current.x, e.clientY - dragStartRef.current.y));
         };
 
         const handleTouchMove = (e: TouchEvent) => {
@@ -146,10 +177,7 @@ export default function ChatWidget() {
             if (dist > 5) {
                 wasDraggedRef.current = true;
             }
-            setPosition({
-                x: touch.clientX - dragStartRef.current.x,
-                y: touch.clientY - dragStartRef.current.y
-            });
+            setPosition(clampChatPos(touch.clientX - dragStartRef.current.x, touch.clientY - dragStartRef.current.y));
         };
 
         const handleMouseUp = () => {
@@ -326,7 +354,7 @@ export default function ChatWidget() {
         window.speechSynthesis.speak(u);
     }
 
-    if (pathname?.startsWith('/dashboard/ai-tutor') || pathname?.startsWith('/3000-words')) return null;
+    if (!shouldShowAiChat(pathname)) return null;
 
     const limitReached = isLimitReached();
 

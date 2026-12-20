@@ -52,12 +52,12 @@ export default function GenericBookDetails({ book }: { book: any }) {
     }
 
     return (
-        <div className="min-h-screen bg-slate-50 pt-24 pb-20 font-sans">
+        <div className="min-h-screen bg-slate-50 pt-8 sm:pt-16 pb-14 sm:pb-20 font-sans">
             <div className="max-w-6xl mx-auto px-4 md:px-6">
                 
                 {/* Main Hero Section */}
-                <div className="flex flex-col lg:flex-row gap-12 bg-white rounded-[2rem] shadow-xl overflow-hidden mb-16">
-                    <div className="lg:w-1/2 p-10 bg-slate-100 flex items-center justify-center relative overflow-hidden">
+                <div className="flex flex-col lg:flex-row gap-6 lg:gap-12 bg-white rounded-3xl sm:rounded-[2rem] shadow-xl overflow-hidden mb-10 sm:mb-16">
+                    <div className="lg:w-1/2 p-5 sm:p-10 bg-slate-100 flex items-center justify-center relative overflow-hidden">
                         {/* Decorative blob */}
                         <div className="absolute top-0 right-0 w-64 h-64 bg-brand/10 rounded-full blur-3xl transform translate-x-1/2 -translate-y-1/2" />
                         <div className="absolute bottom-0 left-0 w-64 h-64 bg-accent/10 rounded-full blur-3xl transform -translate-x-1/2 translate-y-1/2" />
@@ -89,7 +89,7 @@ export default function GenericBookDetails({ book }: { book: any }) {
                         />
                         
                         {book.features && book.features.length > 0 && (
-                            <div className="mb-10 bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                            <div className="mb-8 bg-slate-50 p-4 sm:p-6 rounded-2xl border border-slate-100">
                                 <h3 className="font-bold text-slate-900 text-xl mb-4">What you will get:</h3>
                                 <ul className="space-y-3">
                                     {book.features.map((feature: string, i: number) => (

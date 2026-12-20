@@ -77,7 +77,7 @@ export default function CourseDetailsPage() {
                 <Navbar />
 
                 {/* Render Custom HTML */}
-                <main className="max-w-5xl mx-auto px-6 py-10 w-full">
+                <main className="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-10 w-full">
                     <div 
                         className="custom-html-wrapper"
                         dangerouslySetInnerHTML={{ __html: courseData.htmlContent }}
@@ -97,8 +97,8 @@ export default function CourseDetailsPage() {
             <div className="min-h-screen bg-[#f8fafc] text-slate-900 pb-20 relative overflow-hidden">
                 <Navbar />
 
-                <div className="max-w-4xl mx-auto px-6 pt-8 relative z-10">
-                    <div className="bg-white border border-slate-200 rounded-3xl p-8 md:p-12 mb-8 shadow-sm">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8 relative z-10">
+                    <div className="bg-white border border-slate-200 rounded-3xl p-5 sm:p-8 md:p-12 mb-8 shadow-sm">
                         <span className="inline-flex items-center gap-1.5 rounded-full border border-teal-200 bg-teal-50 px-3.5 py-1 text-[10px] font-black uppercase tracking-widest text-teal-800 mb-6">
                             <Sparkles size={11} className="text-teal-600" />
                             Limited Slots Available (১-অন-১ মেন্টরশিপ)

@@ -312,7 +312,7 @@ export default function SpokenVocabPage() {
     return (
         <div className="min-h-screen bg-[#f8fafc]">
             {/* Header Banner */}
-            <div className="bg-gradient-to-br from-slate-900 via-teal-950 to-indigo-950 px-6 py-8 text-white relative">
+            <div className="bg-gradient-to-br from-slate-900 via-teal-950 to-indigo-950 px-4 sm:px-6 py-6 sm:py-8 text-white relative">
                 <div className="mx-auto max-w-5xl">
                     <Link href="/dashboard/spoken-english" className="inline-flex items-center gap-1.5 text-xs text-teal-300 hover:underline mb-4 font-semibold">
                         <ArrowLeft size={14} /> Back to Spoken Hub
@@ -331,7 +331,7 @@ export default function SpokenVocabPage() {
             </div>
 
             {/* Main Area */}
-            <div className="mx-auto max-w-5xl px-6 py-8">
+            <div className="mx-auto max-w-5xl px-4 sm:px-6 py-6 sm:py-8">
                 {/* Category Grid */}
                 <div className="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-9 gap-2 mb-8 bg-white p-3 rounded-2xl border border-slate-200/80 shadow-sm">
                     {CATEGORIES.map(cat => {
@@ -653,7 +653,7 @@ export default function SpokenVocabPage() {
                                 {CATEGORIES.find(c => c.id === currentWord.pos)?.label || 'Vocabulary'}
                             </span>
 
-                            <h2 className="text-4xl font-black text-slate-900 mt-4">
+                            <h2 className="text-2xl sm:text-4xl font-black text-slate-900 mt-4 break-words">
                                 {currentWord.word}
                             </h2>
 

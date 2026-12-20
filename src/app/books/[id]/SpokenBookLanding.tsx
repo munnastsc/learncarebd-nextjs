@@ -6,9 +6,9 @@ export default function SpokenBookLanding() {
     return (
         <div className="min-h-screen bg-white">
             {/* Hero Section */}
-            <section className="relative overflow-hidden bg-gradient-to-br from-indigo-50 via-white to-purple-50 pt-14 sm:pt-24 pb-12 sm:pb-20">
-                <div className="max-w-7xl mx-auto px-6">
-                    <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <section className="relative overflow-hidden bg-gradient-to-br from-indigo-50 via-white to-purple-50 pt-8 sm:pt-20 pb-10 sm:pb-20">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6">
+                    <div className="grid lg:grid-cols-2 gap-8 sm:gap-12 items-center">
                         {/* Text Content */}
                         <div className="max-w-2xl">
                             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-100 text-amber-800 font-bold text-sm mb-6 border border-amber-200">
@@ -46,19 +46,19 @@ export default function SpokenBookLanding() {
             </section>
 
             {/* Features Section */}
-            <section className="py-20 bg-white">
-                <div className="max-w-7xl mx-auto px-6">
-                    <div className="text-center mb-16">
-                        <h2 className="text-3xl md:text-4xl font-black text-slate-900 mb-4">বইটির বিশেষত্ব</h2>
-                        <p className="text-lg text-slate-600">কেন এই বইটি আপনার স্পোকেন ইংলিশের জন্য সেরা?</p>
+            <section className="py-12 sm:py-20 bg-white">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6">
+                    <div className="text-center mb-10 sm:mb-16">
+                        <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-slate-900 mb-3 sm:mb-4">বইটির বিশেষত্ব</h2>
+                        <p className="text-sm sm:text-lg text-slate-600">কেন এই বইটি আপনার স্পোকেন ইংলিশের জন্য সেরা?</p>
                     </div>
-                    <div className="grid md:grid-cols-3 gap-8">
+                    <div className="grid md:grid-cols-3 gap-5 sm:gap-8">
                         {[
                             { title: 'দৈনন্দিন ৩০০০ শব্দ', desc: 'যে ৩০০০ শব্দ জানলে আপনি প্রতিদিনের ৯৩% কথা ইংরেজিতে বলতে পারবেন।' },
                             { title: 'অডিও সাপোর্ট অ্যাপ', desc: 'প্রতিটি শব্দের সঠিক উচ্চারণ শুনতে পাবেন আমাদের নিজস্ব ওয়েব অ্যাপে।' },
                             { title: 'সহজ বাংলা অর্থ', desc: 'প্রতিটি শব্দের সহজ বাংলা অর্থ এবং উদাহরণ দেওয়া আছে।' }
                         ].map((feature, i) => (
-                            <div key={i} className="bg-slate-50 p-8 rounded-2xl border border-slate-100 hover:shadow-xl transition-all">
+                            <div key={i} className="bg-slate-50 p-5 sm:p-8 rounded-2xl border border-slate-100 hover:shadow-xl transition-all">
                                 <div className="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center mb-6">
                                     <CheckCircle2 size={24} />
                                 </div>
@@ -71,12 +71,12 @@ export default function SpokenBookLanding() {
             </section>
 
             {/* Order Section */}
-            <section id="order" className="py-20 bg-slate-900 text-white">
-                <div className="max-w-3xl mx-auto px-6 text-center">
-                    <h2 className="text-3xl md:text-4xl font-black mb-6">আজই আপনার কপি সংগ্রহ করুন</h2>
-                    <p className="text-lg text-slate-400 mb-10">স্টক সীমিত! দ্রুত অর্ডার করতে নিচের ফর্মটি পূরণ করুন অথবা কল করুন।</p>
+            <section id="order" className="py-12 sm:py-20 bg-slate-900 text-white">
+                <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
+                    <h2 className="text-2xl sm:text-3xl md:text-4xl font-black mb-4 sm:mb-6">আজই আপনার কপি সংগ্রহ করুন</h2>
+                    <p className="text-sm sm:text-lg text-slate-400 mb-8 sm:mb-10">স্টক সীমিত! দ্রুত অর্ডার করতে নিচের ফর্মটি পূরণ করুন অথবা কল করুন।</p>
                     
-                    <div className="bg-white text-slate-900 p-8 rounded-2xl text-left max-w-xl mx-auto">
+                    <div className="bg-white text-slate-900 p-5 sm:p-8 rounded-2xl text-left max-w-xl mx-auto">
                         <p className="text-center font-bold text-rose-600 mb-6">অর্ডার করতে কল করুন:</p>
                         <a href="tel:01714740430" className="flex items-center justify-center gap-2 sm:gap-3 text-xl sm:text-3xl font-black text-slate-800 bg-slate-100 py-3.5 sm:py-4 rounded-xl hover:bg-slate-200 transition-colors mb-4">
                             <Phone size={28} className="text-indigo-600" /> 01714740430

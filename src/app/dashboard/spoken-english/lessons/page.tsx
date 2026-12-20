@@ -286,16 +286,16 @@ export default function SpokenLessonsPage() {
             <div className="max-w-7xl mx-auto space-y-5">
 
                 {/* Top Nav & Breadcrumbs */}
-                <div className="flex items-center justify-between">
+                <div className="flex flex-wrap items-center justify-between gap-2">
                     <Link
                         href="/dashboard/spoken-english"
-                        className="inline-flex items-center gap-2 text-xs font-bold text-slate-600 hover:text-indigo-600 transition"
+                        className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-600 hover:text-indigo-600 transition"
                     >
                         <ArrowLeft size={16} />
-                        <span>স্পোকেন ইংলিশ ড্যাশবোর্ডে ফিরুন</span>
+                        <span>স্পোকেন হাবে ফিরুন</span>
                     </Link>
 
-                    <div className="flex items-center gap-3">
+                    <div className="flex flex-wrap items-center gap-2">
                         <div className="flex items-center gap-1.5 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full text-xs font-black text-amber-700 shadow-2xs">
                             <Flame size={14} className="text-orange-500 fill-orange-500" />
                             <span>{xp} XP</span>
@@ -308,8 +308,8 @@ export default function SpokenLessonsPage() {
                 </div>
 
                 {/* Phase Selection Ribbon */}
-                <div className="flex flex-wrap items-center gap-1.5 bg-white p-2.5 rounded-2xl border border-slate-200 shadow-2xs">
-                    <span className="text-xs font-black text-slate-400 px-2 uppercase tracking-wider">ধাপ:</span>
+                <div className="flex flex-nowrap sm:flex-wrap overflow-x-auto no-scrollbar items-center gap-1.5 bg-white p-2 sm:p-2.5 rounded-2xl border border-slate-200 shadow-2xs">
+                    <span className="shrink-0 text-xs font-black text-slate-400 px-2 uppercase tracking-wider">ধাপ:</span>
                     {[
                         { id: 'all', label: 'সকল ২৮টি লেসন' },
                         { id: 'to-be', label: '১. To-Be (am/is/are, was/were)' },
@@ -424,7 +424,7 @@ export default function SpokenLessonsPage() {
                             </div>
 
                             {/* Navigation Tabs (Conversations & 100 Q&As First) */}
-                            <div className="flex flex-wrap gap-1.5 pt-1">
+                            <div className="flex flex-nowrap sm:flex-wrap overflow-x-auto no-scrollbar gap-1.5 pt-1 pb-0.5">
                                 {[
                                     { id: 'conversation', label: '💬 ২০-লাইনের ডায়ালগ (Chat)', icon: MessageSquare },
                                     { id: 'qa', label: '❓ ১০০টি প্রশ্ন ও উত্তর (Q&A)', icon: HelpCircle },
@@ -442,7 +442,7 @@ export default function SpokenLessonsPage() {
                                         <button
                                             key={tab.id}
                                             onClick={() => setActiveTab(tab.id as any)}
-                                            className={`flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold transition ${
+                                            className={`shrink-0 whitespace-nowrap flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold transition ${
                                                 isActive
                                                     ? 'bg-[#5B4DFB] text-white shadow-2xs font-black'
                                                     : 'bg-slate-100/80 text-slate-700 hover:bg-slate-200/80'
@@ -460,7 +460,7 @@ export default function SpokenLessonsPage() {
                             TAB 1: 20-LINE DIALOGUE PRACTICE (EXACT USER SCREENSHOT STYLE)
                            ══════════════════════════════════════════════════════════════ */}
                         {activeTab === 'conversation' && (
-                            <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-2xs space-y-6">
+                            <div className="bg-white rounded-3xl p-4 sm:p-8 border border-slate-200/90 shadow-2xs space-y-5 sm:space-y-6">
                                 {/* Centered Subtitle matching image */}
                                 <div className="text-center pb-2 border-b border-slate-100">
                                     <h3 className="text-base sm:text-lg font-black text-slate-800 tracking-tight">

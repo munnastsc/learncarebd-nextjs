@@ -209,7 +209,7 @@ export default async function HomePage() {
       )}
 
       {/* HERO SECTION */}
-      <section className="relative overflow-hidden bg-[#FAFAFA] pt-14 pb-20 border-b border-slate-200">
+      <section className="relative overflow-hidden bg-[#FAFAFA] pt-8 sm:pt-14 pb-12 sm:pb-20 border-b border-slate-200">
         <div className="absolute top-0 left-1/4 w-96 h-96 bg-emerald-300/20 rounded-full blur-[120px] pointer-events-none" />
         <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-indigo-300/20 rounded-full blur-[120px] pointer-events-none" />
 
@@ -386,7 +386,7 @@ export default async function HomePage() {
       </section>
 
       {/* FLAGSHIP SHOWCASE: 48 ACADEMY MASTER LABS */}
-      <section id="academy-labs" className="py-20 bg-white border-b border-slate-200 relative overflow-hidden">
+      <section id="academy-labs" className="py-12 sm:py-20 bg-white border-b border-slate-200 relative overflow-hidden">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="flex flex-col items-center text-center mb-12">
             <span className="bg-indigo-50 text-indigo-700 border border-indigo-200 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest mb-3">
@@ -513,7 +513,7 @@ export default async function HomePage() {
       </section>
 
       {/* ORGANIZED COMPLETE TOOLS DIRECTORY (NO DUPLICATES) */}
-      <section className="py-20 bg-[#f8fafc] border-b border-slate-200">
+      <section className="py-12 sm:py-20 bg-[#f8fafc] border-b border-slate-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-14">
           {/* Spoken Tools */}
           <div>
@@ -604,7 +604,7 @@ export default async function HomePage() {
       </section>
 
       {/* PREMIUM COURSES SECTION */}
-      <section id="premium-courses" className="py-20 bg-white border-b border-slate-200">
+      <section id="premium-courses" className="py-12 sm:py-20 bg-white border-b border-slate-200">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-center text-center mb-12">
             <span className="bg-amber-100 text-amber-800 border border-amber-200 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest flex items-center gap-2 mb-3">
@@ -645,7 +645,7 @@ export default async function HomePage() {
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <div className="p-7 flex flex-col flex-1">
+                <div className="p-5 sm:p-7 flex flex-col flex-1">
                   <span className="bg-emerald-50 text-emerald-700 text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded border border-emerald-200 w-fit mb-2">
                     Premium
                   </span>
@@ -693,15 +693,15 @@ export default async function HomePage() {
 
       {/* FAQ SECTION */}
       {faqs.length > 0 && (
-        <section className="py-20 bg-[#f8fafc]">
-          <div className="max-w-4xl mx-auto px-6">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl font-black text-slate-900 mb-3 tracking-tight">Frequently Asked Questions</h2>
+        <section className="py-12 sm:py-20 bg-[#f8fafc]">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6">
+            <div className="text-center mb-8 sm:mb-12">
+              <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mb-3 tracking-tight">Frequently Asked Questions</h2>
               <p className="text-slate-500 text-sm">আমাদের প্ল্যাটফর্ম ও কোর্স সম্পর্কে সাধারণ কিছু প্রশ্নের উত্তর।</p>
             </div>
             <div className="space-y-4">
               {faqs.map((faq: any, i: number) => (
-                <div key={i} className="p-6 bg-white rounded-2xl border border-slate-200 shadow-2xs">
+                <div key={i} className="p-4 sm:p-6 bg-white rounded-2xl border border-slate-200 shadow-2xs">
                   <h4 className="text-base font-black text-slate-900 mb-2">{faq.q}</h4>
                   <p className="text-slate-600 text-sm leading-relaxed">{faq.a}</p>
                 </div>

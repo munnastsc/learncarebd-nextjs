@@ -498,7 +498,7 @@ export default function GrammarAcademyPage() {
     return (
         <div className="min-h-screen bg-[#f8fafc] flex flex-col font-sans">
             {/* Header Banner */}
-            <div className="bg-gradient-to-r from-slate-900 via-slate-800 to-indigo-950 px-6 py-6 text-white border-b border-indigo-500/10 shadow-md">
+            <div className="bg-gradient-to-r from-slate-900 via-slate-800 to-indigo-950 px-4 sm:px-6 py-5 sm:py-6 text-white border-b border-indigo-500/10 shadow-md">
                 <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-4">
                     <div>
                         <Link href="/dashboard/spoken-english" className="inline-flex items-center gap-1.5 text-xs text-indigo-300 hover:underline mb-2 font-semibold">
@@ -508,7 +508,7 @@ export default function GrammarAcademyPage() {
                             <span className="flex items-center gap-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-2.5 py-0.5 text-[9px] font-black uppercase tracking-widest text-indigo-300">
                                 <Sparkles size={8} /> LEARNCAREBD AI GRAMMAR ACADEMY
                             </span>
-                            <span className="text-[10px] text-slate-350 font-bold bg-slate-800/80 px-2.5 py-0.5 rounded-full border border-slate-700/30">
+                            <span className="text-[10px] text-slate-300 font-bold bg-slate-800/80 px-2.5 py-0.5 rounded-full border border-slate-700/30">
                                 {progressPercentage}% Complete ({completedCount}/{totalChaptersCount} units)
                             </span>
                         </div>
@@ -518,7 +518,7 @@ export default function GrammarAcademyPage() {
                     </div>
 
                     {/* Progress Bar Header */}
-                    <div className="w-full md:w-64 bg-slate-800/80 rounded-full h-3.5 border border-slate-755 p-0.5 overflow-hidden">
+                    <div className="w-full md:w-64 bg-slate-800/80 rounded-full h-3.5 border border-slate-700 p-0.5 overflow-hidden">
                         <div
                             className="bg-gradient-to-r from-indigo-400 to-teal-400 h-full rounded-full transition-all duration-500"
                             style={{ width: `${progressPercentage}%` }}
@@ -528,14 +528,14 @@ export default function GrammarAcademyPage() {
             </div>
 
             {/* Mobile Menu Toggle */}
-            <div className="lg:hidden bg-white border-b border-slate-200 px-6 py-3 flex items-center justify-between shadow-sm">
+            <div className="lg:hidden bg-white border-b border-slate-200 px-4 py-2.5 flex items-center justify-between gap-2 shadow-sm">
                 <button
                     onClick={() => setSidebarOpen(true)}
-                    className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-700 bg-slate-105 hover:bg-slate-200 px-3 py-2 rounded-lg transition"
+                    className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 px-3 py-2 rounded-lg transition shrink-0"
                 >
                     <Menu size={16} /> Course Syllabus
                 </button>
-                <span className="text-xs font-bold text-indigo-600 truncate max-w-[200px]">
+                <span className="text-xs font-bold text-indigo-600 truncate">
                     Active: {activeChapter.title}
                 </span>
             </div>
@@ -563,7 +563,7 @@ export default function GrammarAcademyPage() {
                         {GRAMMAR_UNITS.map(unit => {
                             const isCollapsed = collapsedUnits[unit.id];
                             return (
-                                <div key={unit.id} className="border border-slate-150 bg-slate-50/50 rounded-2xl p-2.5 shadow-sm">
+                                <div key={unit.id} className="border border-slate-200 bg-slate-50/50 rounded-2xl p-2.5 shadow-sm">
                                     <button
                                         onClick={() => toggleUnitCollapse(unit.id)}
                                         className="w-full flex items-start justify-between text-left p-1 gap-2"
@@ -583,7 +583,7 @@ export default function GrammarAcademyPage() {
                                     </button>
 
                                     {!isCollapsed && (
-                                        <div className="mt-3.5 space-y-1.5 border-t border-slate-150 pt-2.5">
+                                        <div className="mt-3.5 space-y-1.5 border-t border-slate-200 pt-2.5">
                                             {unit.chapters.map(ch => {
                                                 const isActive = activeChapterId === ch.id;
                                                 const isCompleted = completedChapters[ch.id];
@@ -596,7 +596,7 @@ export default function GrammarAcademyPage() {
                                                         }}
                                                         className={`w-full flex items-center justify-between text-left p-2.5 rounded-xl transition ${
                                                             isActive
-                                                                ? 'bg-indigo-650 text-white font-bold shadow-md shadow-indigo-600/10'
+                                                                ? 'bg-indigo-600 text-white font-bold shadow-md shadow-indigo-600/10'
                                                                 : 'hover:bg-slate-100 text-slate-600'
                                                         }`}
                                                     >
@@ -645,10 +645,10 @@ export default function GrammarAcademyPage() {
                         <h2 className="text-2xl lg:text-3xl font-black text-slate-900 mt-2.5">
                             {activeChapter.title}
                         </h2>
-                        <p className="text-sm font-semibold text-slate-505 mt-0.5">
+                        <p className="text-sm font-semibold text-slate-500 mt-0.5">
                             {activeChapter.titleBn}
                         </p>
-                        <p className="text-xs text-slate-650 mt-2 max-w-xl">
+                        <p className="text-xs text-slate-600 mt-2 max-w-xl">
                             {activeChapter.desc}
                         </p>
 
@@ -667,33 +667,33 @@ export default function GrammarAcademyPage() {
                     </div>
 
                     {/* Mode Tabs */}
-                    <div className="flex bg-slate-200/70 p-1 rounded-xl w-fit gap-1 border border-slate-205 shadow-sm">
+                    <div className="flex flex-wrap sm:inline-flex max-w-full bg-slate-200/70 p-1 rounded-xl gap-1 border border-slate-200 shadow-sm">
                         <button
                             onClick={() => setActiveTab('lesson')}
-                            className={`flex items-center gap-1.5 rounded-lg px-4.5 py-2.5 text-xs font-bold transition-all ${
+                            className={`flex items-center gap-1.5 rounded-lg px-3.5 sm:px-4 py-2 text-xs font-bold transition-all ${
                                 activeTab === 'lesson'
                                     ? 'bg-white text-slate-900 shadow-md font-black'
-                                    : 'text-slate-600 hover:text-slate-955'
+                                    : 'text-slate-600 hover:text-slate-900'
                              }`}
                         >
                             <BookMarked size={14} /> Lesson (ব্যাকরণ পাঠ)
                         </button>
                         <button
                             onClick={() => setActiveTab('builder')}
-                            className={`flex items-center gap-1.5 rounded-lg px-4.5 py-2.5 text-xs font-bold transition-all ${
+                            className={`flex items-center gap-1.5 rounded-lg px-3.5 sm:px-4 py-2 text-xs font-bold transition-all ${
                                 activeTab === 'builder'
                                     ? 'bg-white text-slate-900 shadow-md font-black'
-                                    : 'text-slate-600 hover:text-slate-955'
+                                    : 'text-slate-600 hover:text-slate-900'
                              }`}
                         >
-                            <Sparkles size={14} className="text-indigo-500" /> Sentence Builder (বাক্য তৈরি - ১৩২টি নিয়ম)
+                            <Sparkles size={14} className="text-indigo-500" /> Sentence Builder (১৩২টি নিয়ম)
                         </button>
                         <button
                             onClick={() => setActiveTab('quiz')}
-                            className={`flex items-center gap-1.5 rounded-lg px-4.5 py-2.5 text-xs font-bold transition-all ${
+                            className={`flex items-center gap-1.5 rounded-lg px-3.5 sm:px-4 py-2 text-xs font-bold transition-all ${
                                 activeTab === 'quiz'
                                     ? 'bg-white text-slate-900 shadow-md font-black'
-                                    : 'text-slate-600 hover:text-slate-955'
+                                    : 'text-slate-600 hover:text-slate-900'
                              }`}
                         >
                             <HelpCircle size={14} /> Practice & Speak (অনুশীলন)
@@ -703,13 +703,13 @@ export default function GrammarAcademyPage() {
                     {/* Tab Contents */}
                     {activeTab === 'lesson' && (
                         /* --- LESSON CONTENT --- */
-                        <div className="bg-white rounded-3xl border border-slate-200/80 shadow-md p-6 lg:p-8 space-y-6">
-                            <div className="flex items-center gap-2 text-xs font-bold text-slate-400 border-b border-slate-105 pb-3">
+                        <div className="bg-white rounded-3xl border border-slate-200/80 shadow-md p-4 sm:p-6 lg:p-8 space-y-6">
+                            <div className="flex items-center gap-2 text-xs font-bold text-slate-400 border-b border-slate-100 pb-3">
                                 <Info size={14} className="text-indigo-500" />
                                 <span>Raymond Murphy এর "Grammar in Use" অনুসারে তৈরি ব্যাখ্যা ও উদাহরণ।</span>
                             </div>
 
-                            <div className="prose prose-slate max-w-none text-xs lg:text-sm text-slate-750 leading-relaxed space-y-4">
+                            <div className="prose prose-slate max-w-none text-xs lg:text-sm text-slate-700 leading-relaxed space-y-4">
                                 {activeChapter.lessonContent.split('\n\n').map((block, idx) => {
                                     if (block.startsWith('### ')) {
                                         return (
@@ -778,7 +778,7 @@ export default function GrammarAcademyPage() {
                                 <div className="space-y-8">
                                     {activeSentenceRules.map((rule) => (
                                         <div key={rule.id} className="border border-slate-200 rounded-3xl p-5 lg:p-6 bg-slate-50/50 shadow-inner relative overflow-hidden flex flex-col justify-between">
-                                            <span className="absolute top-0 right-0 bg-indigo-650 text-white text-[9px] font-black uppercase tracking-widest px-3 py-1 rounded-bl-2xl">
+                                            <span className="absolute top-0 right-0 bg-indigo-600 text-white text-[9px] font-black uppercase tracking-widest px-3 py-1 rounded-bl-2xl">
                                                 RULE {rule.id}
                                             </span>
 
@@ -796,7 +796,7 @@ export default function GrammarAcademyPage() {
                                                     {rule.formula}
                                                 </div>
 
-                                                <p className="text-xs text-slate-650 font-medium leading-relaxed mt-4">
+                                                <p className="text-xs text-slate-600 font-medium leading-relaxed mt-4">
                                                     {rule.conceptBn}
                                                 </p>
 
@@ -817,11 +817,11 @@ export default function GrammarAcademyPage() {
                                                                         {step.bengali}
                                                                     </span>
                                                                     <ChevronRight size={12} className="text-slate-400" />
-                                                                    <span className="text-xs font-black text-indigo-650">
+                                                                    <span className="text-xs font-black text-indigo-600">
                                                                         {step.english}
                                                                     </span>
                                                                 </div>
-                                                                <p className="text-[10px] text-slate-550 font-semibold italic">
+                                                                <p className="text-[10px] text-slate-500 font-semibold italic">
                                                                     ({step.explanation})
                                                                 </p>
                                                             </div>
@@ -838,7 +838,7 @@ export default function GrammarAcademyPage() {
                                                         </h4>
                                                         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                                                             {rule.examples.map((ex, exIdx) => (
-                                                                <div key={exIdx} className="bg-white border border-slate-150 rounded-xl p-3 shadow-sm hover:shadow transition-shadow">
+                                                                <div key={exIdx} className="bg-white border border-slate-200 rounded-xl p-3 shadow-sm hover:shadow transition-shadow">
                                                                     <div className="flex items-start gap-2">
                                                                         <span className="flex-shrink-0 h-5 w-5 bg-indigo-50 text-indigo-700 rounded-full flex items-center justify-center text-[10px] font-black">
                                                                             {exIdx + 1}
@@ -847,7 +847,7 @@ export default function GrammarAcademyPage() {
                                                                             <p className="text-xs text-slate-500 font-semibold">
                                                                                 {ex.bengali}
                                                                             </p>
-                                                                            <p className="text-xs font-black text-indigo-650 mt-0.5">
+                                                                            <p className="text-xs font-black text-indigo-600 mt-0.5">
                                                                                 {ex.english}
                                                                             </p>
                                                                         </div>
@@ -910,11 +910,11 @@ export default function GrammarAcademyPage() {
                                         You completed MCQ, Translation, and Speaking Challenges!
                                     </p>
 
-                                    <div className="border border-slate-105 bg-slate-50 rounded-2xl p-5 mb-6 shadow-inner">
+                                    <div className="border border-slate-100 bg-slate-50 rounded-2xl p-5 mb-6 shadow-inner">
                                         <p className="text-xs font-bold text-slate-500 uppercase tracking-widest">
                                             MCQ Score Summary
                                         </p>
-                                        <p className="text-5xl font-black text-indigo-650 mt-1">
+                                        <p className="text-5xl font-black text-indigo-600 mt-1">
                                             {quizScore} / {activeChapter.quiz.length}
                                         </p>
                                     </div>
@@ -938,7 +938,7 @@ export default function GrammarAcademyPage() {
                                 /* STAGE 3: SPEAKING */
                                 <div className="max-w-xl mx-auto space-y-6">
                                     <div className="flex items-center justify-between">
-                                        <span className="text-[10px] font-black text-indigo-650 bg-indigo-50 px-2.5 py-1 rounded-full uppercase tracking-widest">
+                                        <span className="text-[10px] font-black text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full uppercase tracking-widest">
                                             Stage 3: Speaking Challenge 🎙️
                                         </span>
                                     </div>
@@ -951,7 +951,7 @@ export default function GrammarAcademyPage() {
                                             "{activeChapter.micChallenge.promptBn}"
                                         </p>
                                     </div>
-                                    <div className="flex flex-col items-center justify-center p-6 border border-slate-150 bg-white rounded-3xl shadow-sm space-y-4">
+                                    <div className="flex flex-col items-center justify-center p-6 border border-slate-200 bg-white rounded-3xl shadow-sm space-y-4">
                                         <div className="flex items-center gap-3">
                                             <button
                                                 onClick={isRecording ? stopRecording : startRecording}
@@ -963,7 +963,7 @@ export default function GrammarAcademyPage() {
                                             </button>
                                             <button
                                                 onClick={() => playNativePronunciation(activeChapter.micChallenge.sampleAnswer)}
-                                                className="h-10 w-10 rounded-full border border-slate-200 bg-slate-50 hover:bg-slate-100 flex items-center justify-center text-slate-650 transition"
+                                                className="h-10 w-10 rounded-full border border-slate-200 bg-slate-50 hover:bg-slate-100 flex items-center justify-center text-slate-600 transition"
                                             >
                                                 <Volume2 size={16} />
                                             </button>
@@ -977,7 +977,7 @@ export default function GrammarAcademyPage() {
                                         )}
                                         {micFeedback.status !== 'idle' && (
                                             <div className={`w-full border rounded-2xl p-4 flex gap-3 ${
-                                                micFeedback.status === 'success' ? 'border-emerald-250 bg-emerald-50 text-emerald-805' : 'border-amber-250 bg-amber-50 text-amber-805'
+                                                micFeedback.status === 'success' ? 'border-emerald-200 bg-emerald-50 text-emerald-800' : 'border-amber-200 bg-amber-50 text-amber-800'
                                             }`}>
                                                 <Info size={16} className="flex-shrink-0 mt-0.5" />
                                                 <div>
@@ -991,7 +991,7 @@ export default function GrammarAcademyPage() {
                                         <button onClick={() => { setIsMicStage(false); setIsTranslationStage(true); }} className="text-xs font-bold text-slate-400">
                                             ← Back to Translation
                                         </button>
-                                        <button onClick={handleFinishQuiz} className="inline-flex items-center gap-1.5 rounded-2xl bg-indigo-650 px-6 py-3 text-xs font-black text-white hover:bg-indigo-500 transition shadow">
+                                        <button onClick={handleFinishQuiz} className="inline-flex items-center gap-1.5 rounded-2xl bg-indigo-600 px-6 py-3 text-xs font-black text-white hover:bg-indigo-500 transition shadow">
                                             Finish Challenge <CheckCircle size={14} />
                                         </button>
                                     </div>
@@ -1000,7 +1000,7 @@ export default function GrammarAcademyPage() {
                                 /* STAGE 2: TRANSLATION */
                                 <div className="max-w-xl mx-auto space-y-6">
                                     <div className="flex items-center justify-between">
-                                        <span className="text-[10px] font-black text-indigo-650 bg-indigo-50 px-2.5 py-1 rounded-full uppercase tracking-widest">
+                                        <span className="text-[10px] font-black text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full uppercase tracking-widest">
                                             Stage 2: Translation Challenge ✍️
                                         </span>
                                     </div>
@@ -1029,22 +1029,22 @@ export default function GrammarAcademyPage() {
                                         ))}
                                     </div>
                                     {translationChecked && (
-                                        <div className={`border rounded-2xl p-4 flex gap-3 ${translationIsCorrect ? 'border-emerald-250 bg-emerald-50 text-emerald-805' : 'border-rose-250 bg-rose-50 text-rose-805'}`}>
+                                        <div className={`border rounded-2xl p-4 flex gap-3 ${translationIsCorrect ? 'border-emerald-200 bg-emerald-50 text-emerald-800' : 'border-rose-200 bg-rose-50 text-rose-800'}`}>
                                             {translationIsCorrect ? <CheckCircle2 size={20} className="text-emerald-600 flex-shrink-0" /> : <XCircle size={20} className="text-rose-600 flex-shrink-0" />}
                                             <div>
                                                 <p className="text-xs font-black">{translationIsCorrect ? '🎉 Correct!' : '❌ Incorrect!'}</p>
-                                                <p className="text-[10px] text-slate-550 mt-1">Correct sentence: "{activeTranslationChallenge.english}"</p>
+                                                <p className="text-[10px] text-slate-500 mt-1">Correct sentence: "{activeTranslationChallenge.english}"</p>
                                             </div>
                                         </div>
                                     )}
                                     <div className="flex justify-between items-center">
                                         <button onClick={initTranslationChallenge} className="text-xs font-bold text-slate-400">Reset Tiles</button>
                                         {!translationChecked ? (
-                                            <button onClick={handleCheckTranslation} disabled={selectedTiles.length === 0} className="inline-flex items-center gap-1.5 rounded-2xl bg-indigo-650 px-6 py-3 text-xs font-black text-white transition shadow disabled:opacity-50">
+                                            <button onClick={handleCheckTranslation} disabled={selectedTiles.length === 0} className="inline-flex items-center gap-1.5 rounded-2xl bg-indigo-600 px-6 py-3 text-xs font-black text-white transition shadow disabled:opacity-50">
                                                 Check Answer
                                             </button>
                                         ) : (
-                                            <button onClick={handleNextFromTranslation} className="inline-flex items-center gap-1.5 rounded-2xl bg-indigo-650 px-6 py-3 text-xs font-black text-white transition shadow">
+                                            <button onClick={handleNextFromTranslation} className="inline-flex items-center gap-1.5 rounded-2xl bg-indigo-600 px-6 py-3 text-xs font-black text-white transition shadow">
                                                 Next Challenge <ChevronRight size={14} />
                                             </button>
                                         )}
@@ -1054,11 +1054,11 @@ export default function GrammarAcademyPage() {
                                 /* STAGE 1: MCQ */
                                 <div>
                                     <div className="flex items-center justify-between mb-6">
-                                        <span className="text-[10px] font-black text-indigo-650 bg-indigo-50 px-2 py-0.5 rounded-full uppercase tracking-widest">Stage 1: MCQ Test 📝</span>
+                                        <span className="text-[10px] font-black text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-full uppercase tracking-widest">Stage 1: MCQ Test 📝</span>
                                         <span className="text-xs font-bold text-slate-400">Question {currentQuestionIndex + 1} of {activeChapter.quiz.length}</span>
                                     </div>
                                     <div className="h-1.5 rounded-full bg-slate-100 mb-6 overflow-hidden">
-                                        <div className="h-full rounded-full bg-indigo-650 transition-all duration-300" style={{ width: `${((currentQuestionIndex + 1) / activeChapter.quiz.length) * 100}%` }} />
+                                        <div className="h-full rounded-full bg-indigo-600 transition-all duration-300" style={{ width: `${((currentQuestionIndex + 1) / activeChapter.quiz.length) * 100}%` }} />
                                     </div>
                                     <div className="mb-6 bg-slate-50/80 border border-slate-200 rounded-3xl p-6 text-center">
                                         <p className="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-1">QUESTION</p>
@@ -1074,10 +1074,10 @@ export default function GrammarAcademyPage() {
                                             let icon = null;
                                             if (answered) {
                                                 if (isCorrect) {
-                                                    btnStyle = 'border-emerald-250 bg-emerald-50 text-emerald-800 font-bold';
+                                                    btnStyle = 'border-emerald-200 bg-emerald-50 text-emerald-800 font-bold';
                                                     icon = <CheckCircle2 size={16} className="text-emerald-600" />;
                                                 } else if (isSelected) {
-                                                    btnStyle = 'border-rose-250 bg-rose-50 text-rose-800 font-bold';
+                                                    btnStyle = 'border-rose-200 bg-rose-50 text-rose-800 font-bold';
                                                     icon = <XCircle size={16} className="text-rose-600" />;
                                                 } else {
                                                     btnStyle = 'border-slate-100 bg-slate-50/50 text-slate-400';
@@ -1118,7 +1118,7 @@ export default function GrammarAcademyPage() {
                         {/* Lab Modal Header */}
                         <div className="bg-gradient-to-r from-indigo-900 to-indigo-950 px-6 py-4 text-white flex items-center justify-between">
                             <div>
-                                <span className="text-[9px] font-black uppercase tracking-widest bg-indigo-500/20 border border-indigo-500/30 px-2 py-0.5 rounded text-indigo-350">
+                                <span className="text-[9px] font-black uppercase tracking-widest bg-indigo-500/20 border border-indigo-500/30 px-2 py-0.5 rounded text-indigo-300">
                                     RULE PRACTICE LAB
                                 </span>
                                 <h3 className="text-sm lg:text-base font-black truncate max-w-sm">
@@ -1137,14 +1137,14 @@ export default function GrammarAcademyPage() {
                         <div className="flex-1 overflow-y-auto p-6 space-y-6">
                             {isLoadingLab ? (
                                 <div className="py-20 text-center space-y-4">
-                                    <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-indigo-650 border-r-transparent align-[-0.125em]" />
+                                    <div className="inline-block h-8 w-8 animate-spin rounded-full border-4 border-indigo-600 border-r-transparent align-[-0.125em]" />
                                     <p className="text-xs font-bold text-slate-500 animate-pulse">
                                         Gemini-2.0 is generating 10 fresh exercises for this rule...
                                     </p>
                                 </div>
                             ) : labFinished ? (
                                 <div className="text-center py-8 max-w-sm mx-auto space-y-4">
-                                    <div className="inline-flex items-center justify-center h-16 w-16 bg-emerald-100 text-emerald-700 rounded-full shadow-sm shadow-emerald-250">
+                                    <div className="inline-flex items-center justify-center h-16 w-16 bg-emerald-100 text-emerald-700 rounded-full shadow-sm shadow-emerald-200">
                                         <Award size={32} />
                                     </div>
                                     <h4 className="text-lg font-black text-slate-900">
@@ -1172,7 +1172,7 @@ export default function GrammarAcademyPage() {
                                         </button>
                                         <button
                                             onClick={() => setActiveLabRule(null)}
-                                            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-5 py-2.5 text-xs font-bold text-slate-650 hover:bg-slate-50 transition"
+                                            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-5 py-2.5 text-xs font-bold text-slate-600 hover:bg-slate-50 transition"
                                         >
                                             Close Lab
                                         </button>
@@ -1218,10 +1218,10 @@ export default function GrammarAcademyPage() {
 
                                                 if (answered) {
                                                     if (isCorrect) {
-                                                        btnStyle = 'border-emerald-250 bg-emerald-50 text-emerald-800 font-bold';
+                                                        btnStyle = 'border-emerald-200 bg-emerald-50 text-emerald-800 font-bold';
                                                         icon = <CheckCircle2 size={16} className="text-emerald-600" />;
                                                     } else if (isSelected) {
-                                                        btnStyle = 'border-rose-250 bg-rose-50 text-rose-805 font-bold';
+                                                        btnStyle = 'border-rose-200 bg-rose-50 text-rose-800 font-bold';
                                                         icon = <XCircle size={16} className="text-rose-600" />;
                                                     } else {
                                                         btnStyle = 'border-slate-100 bg-slate-50/50 text-slate-400';
@@ -1284,8 +1284,8 @@ export default function GrammarAcademyPage() {
                                     {labChecked && (
                                         <div className={`mt-5 border rounded-2xl p-4 flex gap-3 ${
                                             labIsCorrect
-                                                ? 'border-emerald-250 bg-emerald-50 text-emerald-805'
-                                                : 'border-rose-250 bg-rose-50 text-rose-805'
+                                                ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
+                                                : 'border-rose-200 bg-rose-50 text-rose-800'
                                         }`}>
                                             {labIsCorrect ? (
                                                 <CheckCircle2 size={18} className="text-emerald-600 flex-shrink-0 mt-0.5" />
@@ -1297,7 +1297,7 @@ export default function GrammarAcademyPage() {
                                                     {labIsCorrect ? '🎉 Correct Answer!' : '❌ Incorrect!'}
                                                 </p>
                                                 {labExercises[currentLabIndex].type === 'translation' && (
-                                                    <p className="text-[10px] text-slate-650 mt-0.5 font-bold">
+                                                    <p className="text-[10px] text-slate-600 mt-0.5 font-bold">
                                                         Correct English: "{labExercises[currentLabIndex].correctText}"
                                                     </p>
                                                 )}
@@ -1318,7 +1318,7 @@ export default function GrammarAcademyPage() {
                                             <button
                                                 onClick={handleCheckLabTranslation}
                                                 disabled={labSelectedTiles.length === 0}
-                                                className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-650 px-5 py-2.5 text-xs font-black text-white transition disabled:opacity-50"
+                                                className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-5 py-2.5 text-xs font-black text-white transition disabled:opacity-50"
                                             >
                                                 Check Translation
                                             </button>
@@ -1327,7 +1327,7 @@ export default function GrammarAcademyPage() {
                                                 <button
                                                     onClick={handleNextLabExercise}
                                                     disabled={!labChecked}
-                                                    className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-650 px-5 py-2.5 text-xs font-black text-white hover:bg-indigo-500 transition shadow disabled:opacity-50"
+                                                    className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-5 py-2.5 text-xs font-black text-white hover:bg-indigo-500 transition shadow disabled:opacity-50"
                                                 >
                                                     {currentLabIndex === labExercises.length - 1 ? 'Finish Lab' : 'Next Question'}
                                                     <ChevronRight size={14} />

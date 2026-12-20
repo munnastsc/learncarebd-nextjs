@@ -226,8 +226,8 @@ function CertificateCard({
             style={{ fontFamily: 'Georgia, serif' }}
             className={`relative w-full max-w-3xl mx-auto bg-gradient-to-br ${mod.color} rounded-3xl p-1.5 shadow-2xl`}
         >
-            <div className="bg-white rounded-[20px] p-6 sm:p-10 text-center relative overflow-hidden border border-amber-200">
-                <div className="flex items-center justify-between text-[10px] font-sans font-black uppercase tracking-widest text-slate-400 mb-4">
+            <div className="bg-white rounded-[20px] p-4 sm:p-10 text-center relative overflow-hidden border border-amber-200">
+                <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] font-sans font-black uppercase tracking-widest text-slate-400 mb-4">
                     <span>LearnCare Academy · Official Credential</span>
                     <span className="text-indigo-700 font-mono">ID: {certCode}</span>
                 </div>
@@ -243,9 +243,9 @@ function CertificateCard({
                     সফলভাবে কোর্স সম্পন্ন করার আনুষ্ঠানিক স্বীকৃতিপত্র
                 </p>
 
-                <div className="border-t border-b border-slate-200 py-5 mb-5">
+                <div className="border-t border-b border-slate-200 py-4 sm:py-5 mb-5">
                     <p className="text-xs font-sans uppercase tracking-wider text-slate-400 mb-1">This is proudly presented to</p>
-                    <p className="text-3xl sm:text-4xl font-black text-slate-900">{name || 'Student Full Name'}</p>
+                    <p className="text-2xl sm:text-4xl font-black text-slate-900 break-words">{name || 'Student Full Name'}</p>
                 </div>
 
                 <p className="text-base sm:text-xl font-black text-indigo-900 mb-1">{mod.label}</p>
@@ -372,9 +372,9 @@ export default function CertificatePage() {
     const courierFee = zone === 'inside_dhaka' ? 350 : 450;
 
     return (
-        <div className="min-h-screen bg-[#FAF9F6] pb-20">
-            <div className="border-b border-slate-200 bg-white px-5 py-4 shadow-2xs sticky top-0 z-20">
-                <div className="mx-auto flex max-w-5xl items-center justify-between gap-3">
+        <div className="min-h-screen bg-[#FAF9F6] pb-16 sm:pb-20">
+            <div className="border-b border-slate-200 bg-white px-4 sm:px-5 py-3 sm:py-4 shadow-2xs sticky top-0 z-20">
+                <div className="mx-auto flex max-w-5xl items-center justify-between gap-2 sm:gap-3">
                     <div className="flex items-center gap-3">
                         <Link href="/dashboard/spoken-english" className="rounded-xl bg-slate-100 hover:bg-slate-200 p-2 text-slate-700 transition">
                             <ArrowLeft size={18} />

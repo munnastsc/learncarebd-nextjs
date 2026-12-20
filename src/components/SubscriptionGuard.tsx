@@ -51,8 +51,8 @@ export default function SubscriptionGuard({
         if (hasFullNavbar) return null;
         return (
             <div className="bg-[#FAF9F6] text-slate-800 border-b border-slate-200 px-3 sm:px-4 py-1.5">
-                <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-2">
-                    <Link href="/" className="flex items-center gap-2 group">
+                <div className="mx-auto max-w-7xl flex items-center justify-between gap-2">
+                    <Link href="/" className="flex items-center gap-2 group shrink-0">
                         <div className="bg-white px-2 py-0.5 rounded-lg shadow-xs border border-slate-200 flex items-center justify-center group-hover:scale-105 transition">
                             <img
                                 src="/images/learncare-logo.png"
@@ -65,17 +65,17 @@ export default function SubscriptionGuard({
                         </span>
                     </Link>
 
-                    <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
-                        <Link href="/" className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 transition">
+                    <div className="flex items-center gap-1.5 text-[10px] sm:text-[11px] font-bold overflow-x-auto no-scrollbar">
+                        <Link href="/" className="shrink-0 whitespace-nowrap px-2 sm:px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 transition">
                             হোম
                         </Link>
-                        <Link href="/learn/foundations/sounds" className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-indigo-50 text-indigo-700 transition">
+                        <Link href="/learn/foundations/sounds" className="shrink-0 whitespace-nowrap px-2 sm:px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-indigo-50 text-indigo-700 transition">
                             Starter
                         </Link>
-                        <Link href="/dashboard/spoken-english" className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-teal-50 text-teal-700 transition">
+                        <Link href="/dashboard/spoken-english" className="shrink-0 whitespace-nowrap px-2 sm:px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-teal-50 text-teal-700 transition">
                             Spoken Hub
                         </Link>
-                        <Link href="/dashboard" className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-violet-50 text-violet-700 transition">
+                        <Link href="/dashboard" className="shrink-0 whitespace-nowrap px-2 sm:px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-violet-50 text-violet-700 transition">
                             IELTS Hub
                         </Link>
                     </div>

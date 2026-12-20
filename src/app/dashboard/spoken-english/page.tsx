@@ -931,7 +931,7 @@ export default function SpokenEnglishDashboard() {
             {/* Mobile App Bottom Navigation Dock */}
             <nav
                 aria-label="Spoken Academy Bottom Bar"
-                className="fixed bottom-0 inset-x-0 z-40 md:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200 px-1.5 pt-1.5 pb-2 shadow-[0_-6px_24px_rgba(15,23,42,0.08)]"
+                className="fixed bottom-0 inset-x-0 z-40 md:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200 px-1.5 pt-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))] shadow-[0_-6px_24px_rgba(15,23,42,0.08)]"
             >
                 <div className="max-w-md mx-auto grid grid-cols-5 gap-1">
                     <button

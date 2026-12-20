@@ -36,12 +36,22 @@ html, body {
   min-height: 100vh;
   max-width: 100%;
   overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-img, video, svg {
+img, video, svg, iframe {
   max-width: 100%;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
 pre, code {
