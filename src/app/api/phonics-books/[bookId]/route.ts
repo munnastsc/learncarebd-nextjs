@@ -24,8 +24,20 @@ interface StoredPhonicsBook {
     pages: StoredPhonicsPage[];
 }
 
+const BOOK_CACHE = new Map<string, StoredPhonicsBook>();
+
+async function loadPhonicsBook(bookId: string): Promise<StoredPhonicsBook> {
+    const cached = BOOK_CACHE.get(bookId);
+    if (cached) return cached;
+    const filePath = path.join(process.cwd(), 'data', 'phonics-books', `${bookId}.json`);
+    const raw = await readFile(filePath, 'utf-8');
+    const parsed = JSON.parse(raw) as StoredPhonicsBook;
+    BOOK_CACHE.set(bookId, parsed);
+    return parsed;
+}
+
 export async function GET(
-    _request: Request,
+    request: Request,
     context: { params: Promise<{ bookId: string }> }
 ) {
     try {
@@ -53,15 +65,36 @@ export async function GET(
             }
         }
 
-        const filePath = path.join(process.cwd(), 'data', 'phonics-books', `${bookId}.json`);
-        const raw = await readFile(filePath, 'utf-8');
-        const book = JSON.parse(raw) as StoredPhonicsBook;
+        const book = await loadPhonicsBook(bookId);
 
-        const pageTitles = book.pages.map((p) => ({
-            pageNumber: p.pageNumber,
-            title: p.title,
-            isFree: p.pageNumber <= PHONICS_FREE_PAGES_LIMIT,
-        }));
+        const { searchParams } = new URL(request.url);
+        const pageParam = searchParams.get('page');
+        const includeMeta = searchParams.get('meta') !== '0';
+
+        const pageTitles = includeMeta
+            ? book.pages.map((p) => ({
+                  pageNumber: p.pageNumber,
+                  title: p.title,
+                  isFree: p.pageNumber <= PHONICS_FREE_PAGES_LIMIT,
+              }))
+            : undefined;
+
+        if (pageParam !== null) {
+            const reqPage = Number.parseInt(pageParam, 10);
+            const safePage = Number.isFinite(reqPage) && reqPage >= 1 && reqPage <= book.totalPages ? reqPage : 1;
+            const allowed = isUnlocked || safePage <= PHONICS_FREE_PAGES_LIMIT;
+            const targetPage = allowed ? book.pages.find((p) => p.pageNumber === safePage) : null;
+
+            return NextResponse.json({
+                id: book.id,
+                label: book.label,
+                totalPages: book.totalPages,
+                freePagesLimit: PHONICS_FREE_PAGES_LIMIT,
+                isUnlocked,
+                ...(pageTitles ? { pageTitles } : {}),
+                pages: targetPage ? [targetPage] : [],
+            });
+        }
 
         const visiblePages = isUnlocked
             ? book.pages
@@ -73,7 +106,7 @@ export async function GET(
             totalPages: book.totalPages,
             freePagesLimit: PHONICS_FREE_PAGES_LIMIT,
             isUnlocked,
-            pageTitles,
+            ...(pageTitles ? { pageTitles } : {}),
             pages: visiblePages,
         });
     } catch {

@@ -45,7 +45,8 @@ export default function SubscriptionGuard({
     const hasFullNavbar =
         pathname === '/dashboard' ||
         pathname === '/dashboard/spoken-english' ||
-        pathname?.startsWith('/dashboard/spoken-english/academy-labs/view');
+        pathname?.startsWith('/dashboard/spoken-english/academy-labs/view') ||
+        pathname?.startsWith('/dashboard/spoken-english/phonics-books');
 
     const SubpageBrandBar = () => {
         if (hasFullNavbar) return null;
@@ -163,7 +164,9 @@ export default function SubscriptionGuard({
     return (
         <SubscriptionContext.Provider value={{ isSubscribed, subscriptionEnd, hasExpired, plan, isTrial }}>
             {/* Top Alert Banner for Free Trial / Guest Mode */}
-            {isTrial && !pathname?.startsWith('/dashboard/spoken-english/academy-labs/view') && (
+            {isTrial &&
+                !pathname?.startsWith('/dashboard/spoken-english/academy-labs/view') &&
+                !pathname?.startsWith('/dashboard/spoken-english/phonics-books') && (
                 <div className="bg-gradient-to-r from-amber-50 via-orange-50 to-amber-50 text-slate-800 px-3 sm:px-4 py-2 text-center text-xs font-bold flex flex-wrap items-center justify-center gap-2 sm:gap-3 relative z-50 border-b border-amber-200">
                     <span className="bg-amber-500/15 border border-amber-400/40 rounded-md px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wider text-amber-800">
                         Free Trial / Demo Mode

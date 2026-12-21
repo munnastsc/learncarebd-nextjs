@@ -1,17 +1,19 @@
 'use client';
 
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
     ArrowLeft,
     BookOpen,
+    CheckCircle2,
     ChevronLeft,
     ChevronRight,
+    List,
     Lock,
     Printer,
     Sparkles,
     Volume2,
-    CheckCircle2,
+    X,
 } from 'lucide-react';
 import {
     PHONICS_BOOKS,
@@ -40,11 +42,18 @@ interface ApiBookPayload {
     totalPages: number;
     freePagesLimit: number;
     isUnlocked: boolean;
-    pageTitles: PageTitleMeta[];
+    pageTitles?: PageTitleMeta[];
     pages: LoadedPage[];
 }
 
-function buildPageSrcDoc(page: LoadedPage): string {
+interface BookClientCache {
+    totalPages: number;
+    isUnlocked: boolean;
+    pageTitles: PageTitleMeta[];
+    pagesByNum: Map<number, LoadedPage>;
+}
+
+function buildPageSrcDoc(page: LoadedPage, bookId: PhonicsBookId): string {
     return `<!doctype html>
 <html lang="en">
 <head>
@@ -53,15 +62,15 @@ function buildPageSrcDoc(page: LoadedPage): string {
   <link rel="stylesheet" href="/phonics-assets/phonics-book.css" />
   <style>
     html, body {
-      background: #faf9f6 !important;
-      padding: 12px 6px 24px !important;
+      background: #FAF9F6 !important;
+      padding: 4px 2px 12px !important;
       margin: 0 !important;
       min-height: auto !important;
+      overflow-x: hidden !important;
     }
     .page {
       margin: 0 auto !important;
-      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08) !important;
-      max-width: 100% !important;
+      box-shadow: 0 8px 26px rgba(15, 23, 42, 0.08) !important;
     }
     @media print {
       body { padding: 0 !important; background: #fff !important; }
@@ -73,48 +82,225 @@ function buildPageSrcDoc(page: LoadedPage): string {
   <section class="${page.className}">${page.html}</section>
   <script src="/phonics-assets/phonics-audio.js"></script>
   <script src="/phonics-assets/phonics-quiz.js"></script>
+  <script>
+    (function () {
+      var bookId = ${JSON.stringify(bookId)};
+      var pageNum = ${page.pageNumber};
+      function reportHeight() {
+        var pageEl = document.querySelector('.page');
+        var pageH = pageEl ? pageEl.getBoundingClientRect().height + 22 : 0;
+        var h = pageH > 120 ? pageH : (document.body ? document.body.scrollHeight : 760);
+        if (h > 100 && window.parent) {
+          window.parent.postMessage({ type: 'phonics-frame-height', bookId: bookId, page: pageNum, height: Math.ceil(h) }, '*');
+        }
+      }
+      window.addEventListener('load', function () {
+        reportHeight();
+        setTimeout(reportHeight, 120);
+        setTimeout(reportHeight, 450);
+      });
+      window.addEventListener('resize', reportHeight);
+      if (typeof ResizeObserver !== 'undefined') {
+        var ro = new ResizeObserver(reportHeight);
+        ro.observe(document.body);
+      }
+      if (document.readyState !== 'loading') reportHeight();
+    })();
+  </script>
 </body>
 </html>`;
 }
 
 export default function PhonicsBooksPage() {
     const [selectedBookId, setSelectedBookId] = useState<PhonicsBookId>('level1');
-    const [bookData, setBookData] = useState<ApiBookPayload | null>(null);
-    const [loading, setLoading] = useState(true);
     const [activePageNum, setActivePageNum] = useState(1);
+    const [pageTitles, setPageTitles] = useState<PageTitleMeta[]>([]);
+    const [totalPages, setTotalPages] = useState(53);
+    const [isUnlocked, setIsUnlocked] = useState(false);
+    const [activeLoadedPage, setActiveLoadedPage] = useState<LoadedPage | null>(null);
+    const [loading, setLoading] = useState(true);
+    const [indexModalOpen, setIndexModalOpen] = useState(false);
+    const [frameHeight, setFrameHeight] = useState<number>(760);
+
+    const cacheRef = useRef<Map<PhonicsBookId, BookClientCache>>(new Map());
+    const inFlightRef = useRef<Set<string>>(new Set());
     const iframeRef = useRef<HTMLIFrameElement | null>(null);
 
-    useEffect(() => {
-        let cancelled = false;
-        setLoading(true);
-        setActivePageNum(1);
-        fetch(`/api/phonics-books/${selectedBookId}`)
-            .then(r => (r.ok ? r.json() : null))
-            .then((data: ApiBookPayload | null) => {
-                if (!cancelled && data) setBookData(data);
-            })
-            .catch(() => { /* ignore */ })
-            .finally(() => {
-                if (!cancelled) setLoading(false);
-            });
-        return () => { cancelled = true; };
-    }, [selectedBookId]);
-
     const selectedMeta = useMemo(
-        () => PHONICS_BOOKS.find(b => b.id === selectedBookId) || PHONICS_BOOKS[0],
+        () => PHONICS_BOOKS.find((b) => b.id === selectedBookId) || PHONICS_BOOKS[0],
         [selectedBookId]
     );
 
-    const activeLoadedPage = useMemo(() => {
-        if (!bookData) return null;
-        return bookData.pages.find(p => p.pageNumber === activePageNum) || null;
-    }, [bookData, activePageNum]);
+    const fetchSinglePage = useCallback(
+        async (bookId: PhonicsBookId, pageNum: number, needMeta: boolean, background = false) => {
+            const key = `${bookId}:${pageNum}`;
+            const existingBook = cacheRef.current.get(bookId);
+            const cachedPage = existingBook?.pagesByNum.get(pageNum);
 
-    const isCurrentLocked = Boolean(
-        bookData && !bookData.isUnlocked && activePageNum > PHONICS_FREE_PAGES_LIMIT
+            if (cachedPage && (!needMeta || (existingBook && existingBook.pageTitles.length > 0))) {
+                return { book: existingBook!, page: cachedPage };
+            }
+
+            if (inFlightRef.current.has(key)) return null;
+            inFlightRef.current.add(key);
+
+            try {
+                const res = await fetch(
+                    `/api/phonics-books/${bookId}?page=${pageNum}&meta=${needMeta ? '1' : '0'}`
+                );
+                if (!res.ok) return null;
+                const data = (await res.json()) as ApiBookPayload;
+
+                let entry = cacheRef.current.get(bookId);
+                if (!entry) {
+                    entry = {
+                        totalPages: data.totalPages,
+                        isUnlocked: data.isUnlocked,
+                        pageTitles: data.pageTitles || [],
+                        pagesByNum: new Map(),
+                    };
+                    cacheRef.current.set(bookId, entry);
+                } else {
+                    entry.totalPages = data.totalPages;
+                    entry.isUnlocked = data.isUnlocked;
+                    if (data.pageTitles && data.pageTitles.length > 0) {
+                        entry.pageTitles = data.pageTitles;
+                    }
+                }
+
+                const loaded = data.pages?.[0] || null;
+                if (loaded) {
+                    entry.pagesByNum.set(loaded.pageNumber, loaded);
+                }
+                return { book: entry, page: loaded };
+            } catch {
+                if (!background) {
+                    return null;
+                }
+                return null;
+            } finally {
+                inFlightRef.current.delete(key);
+            }
+        },
+        []
     );
 
-    const totalPages = bookData?.totalPages || selectedMeta.totalPages;
+    // Load active page on book or page change (cache hit is 0ms!)
+    useEffect(() => {
+        let cancelled = false;
+        const cachedBook = cacheRef.current.get(selectedBookId);
+        const cachedPage = cachedBook?.pagesByNum.get(activePageNum);
+
+        if (cachedBook) {
+            setTotalPages(cachedBook.totalPages);
+            setIsUnlocked(cachedBook.isUnlocked);
+            if (cachedBook.pageTitles.length > 0) {
+                setPageTitles(cachedBook.pageTitles);
+            }
+        } else {
+            setTotalPages(selectedMeta.totalPages);
+        }
+
+        const lockedFromCache = Boolean(
+            cachedBook && !cachedBook.isUnlocked && activePageNum > PHONICS_FREE_PAGES_LIMIT
+        );
+
+        if (cachedPage || lockedFromCache) {
+            setActiveLoadedPage(cachedPage || null);
+            setLoading(false);
+        } else {
+            setLoading(true);
+            const needMeta = !cachedBook || cachedBook.pageTitles.length === 0;
+            fetchSinglePage(selectedBookId, activePageNum, needMeta, false)
+                .then((result) => {
+                    if (cancelled || !result) return;
+                    setTotalPages(result.book.totalPages);
+                    setIsUnlocked(result.book.isUnlocked);
+                    if (result.book.pageTitles.length > 0) {
+                        setPageTitles(result.book.pageTitles);
+                    }
+                    setActiveLoadedPage(result.page);
+                })
+                .finally(() => {
+                    if (!cancelled) setLoading(false);
+                });
+        }
+
+        // Silent prefetch of next page for instant page turns
+        const nextNum = activePageNum + 1;
+        const maxKnown = cachedBook?.totalPages || selectedMeta.totalPages;
+        const canPrefetchNext =
+            nextNum <= maxKnown && (Boolean(cachedBook?.isUnlocked) || nextNum <= PHONICS_FREE_PAGES_LIMIT);
+        if (canPrefetchNext && !cachedBook?.pagesByNum.get(nextNum)) {
+            const timer = window.setTimeout(() => {
+                if (!cancelled) {
+                    void fetchSinglePage(selectedBookId, nextNum, false, true);
+                }
+            }, 150);
+            return () => {
+                cancelled = true;
+                window.clearTimeout(timer);
+            };
+        }
+
+        return () => {
+            cancelled = true;
+        };
+    }, [selectedBookId, activePageNum, selectedMeta.totalPages, fetchSinglePage]);
+
+    // Auto-fit iframe height dynamically to rendered page content
+    useEffect(() => {
+        const handleMessage = (ev: MessageEvent) => {
+            const d = ev.data;
+            if (
+                d &&
+                typeof d === 'object' &&
+                d.type === 'phonics-frame-height' &&
+                d.bookId === selectedBookId &&
+                d.page === activePageNum &&
+                typeof d.height === 'number'
+            ) {
+                setFrameHeight(Math.max(420, Math.min(2600, d.height)));
+            }
+        };
+        window.addEventListener('message', handleMessage);
+        return () => window.removeEventListener('message', handleMessage);
+    }, [selectedBookId, activePageNum]);
+
+    const handleSelectBook = (bookId: PhonicsBookId) => {
+        if (bookId === selectedBookId) return;
+        setSelectedBookId(bookId);
+        setActivePageNum(1);
+        setIndexModalOpen(false);
+        setFrameHeight(760);
+    };
+
+    const handleSelectPage = (pageNum: number) => {
+        setActivePageNum(Math.max(1, Math.min(totalPages, pageNum)));
+        setIndexModalOpen(false);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
+    const isCurrentLocked = !isUnlocked && activePageNum > PHONICS_FREE_PAGES_LIMIT;
+
+    const currentPageMeta = useMemo(
+        () => pageTitles.find((p) => p.pageNumber === activePageNum),
+        [pageTitles, activePageNum]
+    );
+
+    const resolvedTitles = useMemo<PageTitleMeta[]>(() => {
+        if (pageTitles.length > 0) return pageTitles;
+        return Array.from({ length: totalPages }, (_, i) => ({
+            pageNumber: i + 1,
+            title: `Page ${i + 1}`,
+            isFree: i + 1 <= PHONICS_FREE_PAGES_LIMIT,
+        }));
+    }, [pageTitles, totalPages]);
+
+    const srcDocHtml = useMemo(() => {
+        if (!activeLoadedPage) return '';
+        return buildPageSrcDoc(activeLoadedPage, selectedBookId);
+    }, [activeLoadedPage, selectedBookId]);
 
     const handlePrintCurrent = () => {
         if (isCurrentLocked || !iframeRef.current?.contentWindow) return;
@@ -123,136 +309,287 @@ export default function PhonicsBooksPage() {
     };
 
     return (
-        <div className="min-h-screen bg-[#FAF9F6] text-slate-900 pb-20">
-            {/* Sticky Header */}
-            <header className="sticky top-0 z-30 bg-[#FAF9F6]/95 backdrop-blur-md border-b border-slate-200 px-4 sm:px-6 py-3">
-                <div className="mx-auto max-w-6xl flex flex-wrap items-center justify-between gap-3">
-                    <div className="flex items-center gap-3 min-w-0">
-                        <Link
-                            href="/courses/reading-pronunciation"
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-white border border-slate-200 px-3 py-2 text-xs font-extrabold text-slate-700 hover:bg-slate-50 shrink-0"
-                        >
-                            <ArrowLeft size={15} /> Phonics Course
-                        </Link>
-                        <div className="min-w-0">
-                            <span className="inline-flex items-center gap-1 rounded-full bg-rose-50 border border-rose-200 px-2.5 py-0.5 text-xs font-black text-rose-700">
-                                <Volume2 size={12} /> ৪-বই Interactive Phonics Series · প্রতিটি বইয়ের প্রথম {PHONICS_FREE_PAGES_LIMIT} পাতা ফ্রি!
-                            </span>
-                            <h1 className="text-base sm:text-xl font-black text-slate-900 truncate">
-                                LearnCare Illustrated Phonics Books (Audio + Live Blending)
-                            </h1>
+        <div className="min-h-screen bg-[#FAF9F6] text-slate-900 pb-16">
+            {/* Compact Sticky Reader Chrome (Single Unified Bar for Phone + Desktop) */}
+            <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-2xs">
+                <div className="mx-auto max-w-5xl px-3 sm:px-5 py-2 space-y-2">
+                    {/* Row 1: Back + Title + Unlock Status */}
+                    <div className="flex items-center justify-between gap-2">
+                        <div className="flex items-center gap-2 min-w-0">
+                            <Link
+                                href="/dashboard/spoken-english"
+                                className="inline-flex items-center gap-1 rounded-xl bg-[#FAF9F6] border border-slate-200 px-2.5 py-1.5 text-xs font-extrabold text-slate-700 hover:bg-slate-100 shrink-0 transition"
+                            >
+                                <ArrowLeft size={14} />
+                                <span className="hidden sm:inline">Spoken Hub</span>
+                            </Link>
+                            <Link
+                                href="/courses/reading-pronunciation"
+                                className="hidden md:inline-flex items-center gap-1 rounded-xl bg-rose-50 border border-rose-200 px-2.5 py-1.5 text-xs font-extrabold text-rose-700 hover:bg-rose-100 shrink-0 transition"
+                            >
+                                <BookOpen size={13} /> Course Info
+                            </Link>
+                            <div className="min-w-0">
+                                <h1 className="text-xs sm:text-sm md:text-base font-black text-slate-900 truncate">
+                                    LearnCare Phonics Books
+                                </h1>
+                                <p className="text-[11px] font-bold text-slate-500 truncate hidden sm:block">
+                                    {selectedMeta.title} · Audio + Live Blending
+                                </p>
+                            </div>
+                        </div>
+
+                        <div className="flex items-center gap-1.5 shrink-0">
+                            {isUnlocked ? (
+                                <span className="inline-flex items-center gap-1 rounded-xl bg-emerald-50 border border-emerald-200 px-2.5 py-1.5 text-[11px] sm:text-xs font-black text-emerald-800">
+                                    <CheckCircle2 size={13} /> Unlocked
+                                </span>
+                            ) : (
+                                <Link
+                                    href="/dashboard/payment?plan=phonics"
+                                    className="inline-flex items-center gap-1 rounded-xl bg-gradient-to-r from-rose-600 to-amber-500 text-white px-3 py-1.5 text-[11px] sm:text-xs font-black shadow-xs hover:brightness-105 transition"
+                                >
+                                    <Sparkles size={12} /> ৳{PHONICS_OFFER_PRICE} Unlock
+                                </Link>
+                            )}
                         </div>
                     </div>
 
-                    <div className="flex items-center gap-2">
-                        {bookData?.isUnlocked ? (
-                            <span className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-50 border border-emerald-200 px-3 py-2 text-xs font-black text-emerald-800">
-                                <CheckCircle2 size={14} /> সব ৪টি বই (২৭০ পাতা) Unlocked
-                            </span>
-                        ) : (
-                            <Link
-                                href="/dashboard/payment?plan=phonics"
-                                className="inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-rose-600 to-amber-500 text-white px-4 py-2 text-xs font-black shadow-md hover:brightness-105 transition"
+                    {/* Row 2: Book Switcher + Page Jump + Prev/Next */}
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                        {/* 4 Book Switcher Pills */}
+                        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5 max-w-full">
+                            {PHONICS_BOOKS.map((book, idx) => {
+                                const active = book.id === selectedBookId;
+                                return (
+                                    <button
+                                        key={book.id}
+                                        type="button"
+                                        onClick={() => handleSelectBook(book.id)}
+                                        className={`shrink-0 rounded-xl px-2.5 py-1.5 text-[11px] sm:text-xs font-black border transition cursor-pointer ${
+                                            active
+                                                ? 'bg-slate-900 border-slate-900 text-white shadow-xs'
+                                                : 'bg-[#FAF9F6] border-slate-200 text-slate-700 hover:border-slate-400'
+                                        }`}
+                                    >
+                                        Book {idx + 1}{' '}
+                                        <span className={`font-bold ${active ? 'text-slate-300' : 'text-slate-400'}`}>
+                                            ({book.totalPages}p)
+                                        </span>
+                                    </button>
+                                );
+                            })}
+                        </div>
+
+                        {/* Page Controls */}
+                        <div className="flex items-center gap-1.5 w-full sm:w-auto justify-between sm:justify-end">
+                            <button
+                                type="button"
+                                onClick={() => setIndexModalOpen(true)}
+                                className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-[#FAF9F6] px-2.5 py-1.5 text-xs font-black text-slate-800 hover:bg-slate-100 cursor-pointer shrink-0"
+                                title="সব পাতার সূচিপত্র দেখুন"
                             >
-                                <Sparkles size={14} /> সব Unlock (৳{PHONICS_OFFER_PRICE} One-Time) ↗
-                            </Link>
-                        )}
+                                <List size={14} /> সূচিপত্র
+                            </button>
+
+                            <select
+                                aria-label="Select page"
+                                value={activePageNum}
+                                onChange={(e) => handleSelectPage(Number(e.target.value))}
+                                className="flex-1 sm:flex-initial sm:max-w-[200px] rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-extrabold text-slate-800 cursor-pointer truncate"
+                            >
+                                {resolvedTitles.map((pt) => {
+                                    const locked = !isUnlocked && pt.pageNumber > PHONICS_FREE_PAGES_LIMIT;
+                                    return (
+                                        <option key={pt.pageNumber} value={pt.pageNumber}>
+                                            P{pt.pageNumber}/{totalPages} {locked ? '🔒 ' : ''}— {pt.title}
+                                        </option>
+                                    );
+                                })}
+                            </select>
+
+                            <div className="flex items-center gap-1 shrink-0">
+                                <button
+                                    type="button"
+                                    disabled={activePageNum <= 1}
+                                    onClick={() => handleSelectPage(activePageNum - 1)}
+                                    aria-label="Previous page"
+                                    className="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-[#FAF9F6] p-1.5 sm:px-2.5 sm:py-1.5 text-xs font-black text-slate-800 disabled:opacity-35 cursor-pointer"
+                                >
+                                    <ChevronLeft size={15} />
+                                    <span className="hidden md:inline ml-0.5">আগে</span>
+                                </button>
+                                <button
+                                    type="button"
+                                    disabled={activePageNum >= totalPages}
+                                    onClick={() => handleSelectPage(activePageNum + 1)}
+                                    aria-label="Next page"
+                                    className="inline-flex items-center justify-center rounded-xl bg-slate-900 text-white p-1.5 sm:px-2.5 sm:py-1.5 text-xs font-black disabled:opacity-35 cursor-pointer"
+                                >
+                                    <span className="hidden md:inline mr-0.5">পরের</span>
+                                    <ChevronRight size={15} />
+                                </button>
+                                {!isCurrentLocked && activeLoadedPage && (
+                                    <button
+                                        type="button"
+                                        onClick={handlePrintCurrent}
+                                        aria-label="Print current page"
+                                        className="hidden sm:inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-black text-slate-700 hover:bg-slate-50 cursor-pointer"
+                                    >
+                                        <Printer size={13} />
+                                    </button>
+                                )}
+                            </div>
+                        </div>
                     </div>
                 </div>
             </header>
 
-            <main className="mx-auto max-w-6xl px-4 sm:px-6 pt-5 space-y-5">
-                {/* One-Time Lifetime Offer Banner (for unpaid visitors) */}
-                {!bookData?.isUnlocked && (
-                    <section className="rounded-3xl bg-gradient-to-r from-slate-950 via-rose-950 to-amber-950 text-white p-5 sm:p-6 shadow-xl flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-                        <div className="space-y-1.5">
-                            <span className="inline-block rounded-full bg-amber-400/20 border border-amber-300/40 px-3 py-0.5 text-xs font-black text-amber-200">
-                                🔥 ৮০% ছাড় · One-Time Payment Offer (মাসিক ফি নেই!)
-                            </span>
-                            <h2 className="text-lg sm:text-2xl font-black leading-snug">
-                                প্রতিটি বইয়ের ১–১০ পাতা ফ্রি পড়ে দেখুন! সম্পূর্ণ ৪টি বই (২৭০ পাতা + ১,৩৫০+ Audio) Unlock করুন একবার পেমেন্টেই
-                            </h2>
-                            <p className="text-xs sm:text-sm text-slate-300">
-                                নিয়মিত মূল্য <span className="line-through text-slate-400 font-bold">৳{PHONICS_REGULAR_PRICE}</span> → আজকের অফারে মাত্র{' '}
-                                <strong className="text-amber-300 text-base">৳{PHONICS_OFFER_PRICE} টাকা (One-Time / আজীবন Access)</strong>।
-                            </p>
+            <main className="mx-auto max-w-5xl px-2.5 sm:px-5 pt-3 space-y-3">
+                {/* Compact 1-Line Offer Strip (doesn't bury the book!) */}
+                {!isUnlocked && (
+                    <div className="rounded-2xl bg-gradient-to-r from-slate-900 via-rose-950 to-amber-950 text-white px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2 shadow-sm">
+                        <div className="text-xs font-bold leading-snug">
+                            <span className="text-amber-300 font-black">১–{PHONICS_FREE_PAGES_LIMIT} পাতা ফ্রি!</span>{' '}
+                            সব ৪টি বই (২৭০ পাতা + ১,৩৫০+ Audio) আনলক{' '}
+                            <span className="line-through text-slate-400">৳{PHONICS_REGULAR_PRICE}</span>{' '}
+                            <strong className="text-amber-300">৳{PHONICS_OFFER_PRICE} (One-Time)</strong>
                         </div>
                         <Link
                             href="/dashboard/payment?plan=phonics"
-                            className="inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-amber-400 to-orange-400 hover:brightness-105 text-slate-950 px-6 py-3.5 text-sm font-black shadow-lg shrink-0 transition"
+                            className="rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 px-3 py-1 text-xs font-black transition shrink-0"
                         >
-                            🔓 ৳{PHONICS_OFFER_PRICE}-এ ৪টি বই আনলক করুন →
+                            Unlock Now →
                         </Link>
-                    </section>
+                    </div>
                 )}
 
-                {/* 4 Book Shelf Selector */}
-                <section className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
-                    {PHONICS_BOOKS.map(book => {
-                        const active = selectedBookId === book.id;
-                        return (
-                            <button
-                                key={book.id}
-                                type="button"
-                                onClick={() => setSelectedBookId(book.id)}
-                                className={`text-left rounded-3xl border-2 p-4 transition cursor-pointer flex flex-col justify-between gap-3 ${
-                                    active
-                                        ? 'border-slate-900 bg-white shadow-lg -translate-y-0.5'
-                                        : 'border-slate-200 bg-white hover:border-indigo-300'
-                                }`}
-                            >
-                                <div className="space-y-2">
-                                    <div className="flex items-center justify-between gap-2">
-                                        <span className={`px-2.5 py-0.5 rounded-full bg-gradient-to-r ${book.accentGradient} text-white text-xs font-black`}>
-                                            {book.badge}
-                                        </span>
-                                        <span className="px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-black">
-                                            ১–১০ ফ্রি
-                                        </span>
-                                    </div>
-                                    <h3 className="text-sm sm:text-base font-black text-slate-900 leading-snug">
-                                        {book.titleBn}
-                                    </h3>
-                                    <p className="text-xs text-slate-600 leading-relaxed">{book.subtitleBn}</p>
-                                </div>
-                                <div className="flex items-center justify-between text-xs font-black pt-2 border-t border-slate-100">
-                                    <span className="text-slate-500">📖 মোট {book.totalPages} পৃষ্ঠা</span>
-                                    <span className={active ? 'text-indigo-700' : 'text-slate-400'}>
-                                        {active ? 'পড়ছেন ✓' : 'পড়ুন →'}
-                                    </span>
-                                </div>
-                            </button>
-                        );
-                    })}
-                </section>
+                {/* Audio Hint Pill */}
+                {!isCurrentLocked && (
+                    <div className="rounded-xl bg-teal-50 border border-teal-200 px-3 py-1.5 text-[11px] sm:text-xs font-bold text-teal-900 flex items-center justify-between gap-2">
+                        <span className="inline-flex items-center gap-1.5">
+                            <Volume2 size={14} className="text-teal-700 shrink-0" />
+                            যেকোনো অক্ষর, শব্দ বা কার্ডে ট্যাপ করলেই ব্রিটিশ উচ্চারণ ও Blending শুনতে পাবেন!
+                        </span>
+                        <span className="font-black text-teal-700 shrink-0">
+                            P{activePageNum}/{totalPages}
+                        </span>
+                    </div>
+                )}
 
-                {/* Main Book Reader */}
-                <section className="grid lg:grid-cols-[270px_1fr] gap-4 items-start">
-                    {/* Left Page Index Sidebar */}
-                    <aside className="bg-white rounded-3xl border border-slate-200 p-3.5 shadow-2xs space-y-2.5 lg:sticky lg:top-20">
-                        <div className="flex items-center justify-between px-1 pb-1.5 border-b border-slate-100">
-                            <span className="text-xs font-black text-slate-900">
-                                {selectedMeta.levelLabel} · {totalPages} পৃষ্ঠা
-                            </span>
-                            <span className="text-xs font-bold text-emerald-700">
-                                {bookData?.isUnlocked ? 'সব খোলা ✓' : `১–${PHONICS_FREE_PAGES_LIMIT} ফ্রি`}
-                            </span>
+                {/* Full-Width Centered Reader Stage (No 270px left sidebar waste!) */}
+                {loading ? (
+                    <div className="bg-white rounded-2xl border border-slate-200 p-10 text-center space-y-2 shadow-2xs">
+                        <div className="w-8 h-8 rounded-full border-3 border-slate-200 border-t-rose-600 animate-spin mx-auto" />
+                        <p className="text-xs sm:text-sm font-bold text-slate-600">
+                            পৃষ্ঠা {activePageNum} লোড হচ্ছে...
+                        </p>
+                    </div>
+                ) : isCurrentLocked ? (
+                    <div className="bg-white rounded-3xl border-2 border-amber-300 p-6 sm:p-10 text-center space-y-4 shadow-md">
+                        <div className="w-14 h-14 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mx-auto">
+                            <Lock size={26} />
                         </div>
+                        <div className="max-w-lg mx-auto space-y-2">
+                            <span className="inline-block rounded-full bg-rose-50 border border-rose-200 px-3 py-0.5 text-xs font-black text-rose-800">
+                                ফ্রি প্রিভিউ শেষ (১–{PHONICS_FREE_PAGES_LIMIT} পাতা ফ্রি)
+                            </span>
+                            <h2 className="text-lg sm:text-2xl font-black text-slate-900">
+                                পৃষ্ঠা {activePageNum} থেকে সম্পূর্ণ {selectedMeta.title} পড়তে Unlock করুন
+                            </h2>
+                            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                                প্রতিটি বইয়ের প্রথম ১০ পাতা সম্পূর্ণ ফ্রি! সব ৪টি বই (মোট ২৭০ পৃষ্ঠা + ১,৩৫০+ Audio) একবার পেমেন্টেই আজীবন Unlock করুন।
+                            </p>
+                            <div className="inline-flex items-center gap-3 rounded-2xl bg-[#FAF9F6] border border-slate-200 px-4 py-2.5 mt-1">
+                                <span className="text-sm font-bold text-slate-400 line-through">৳{PHONICS_REGULAR_PRICE}</span>
+                                <span className="text-xl sm:text-2xl font-black text-rose-600">৳{PHONICS_OFFER_PRICE} মাত্র</span>
+                                <span className="rounded-lg bg-emerald-100 text-emerald-800 px-2 py-0.5 text-[11px] font-black">
+                                    One-Time
+                                </span>
+                            </div>
+                        </div>
+                        <div className="flex flex-wrap items-center justify-center gap-2.5">
+                            <Link
+                                href="/dashboard/payment?plan=phonics"
+                                className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-rose-600 to-amber-500 text-white px-5 py-3 text-xs sm:text-sm font-black shadow-md hover:brightness-105 transition"
+                            >
+                                <Sparkles size={15} /> ৳{PHONICS_OFFER_PRICE}-এ আনলক করুন →
+                            </Link>
+                            <button
+                                type="button"
+                                onClick={() => handleSelectPage(1)}
+                                className="rounded-2xl border border-slate-200 bg-[#FAF9F6] px-4 py-3 text-xs font-black text-slate-700 cursor-pointer"
+                            >
+                                ১–১০ ফ্রি পাতায় ফিরুন
+                            </button>
+                        </div>
+                    </div>
+                ) : activeLoadedPage ? (
+                    <div className="rounded-2xl bg-white border border-slate-200 p-1 sm:p-2 shadow-xs overflow-hidden">
+                        <iframe
+                            ref={iframeRef}
+                            key={`${selectedBookId}-${activePageNum}`}
+                            title={`${selectedMeta.title} Page ${activePageNum}`}
+                            srcDoc={srcDocHtml}
+                            style={{ height: `${frameHeight}px` }}
+                            className="w-full min-h-[420px] rounded-xl border-0 bg-[#FAF9F6] transition-[height] duration-200"
+                        />
+                    </div>
+                ) : null}
 
-                        <div className="space-y-1 max-h-56 lg:max-h-[560px] overflow-y-auto pr-1">
-                            {(bookData?.pageTitles || Array.from({ length: totalPages }, (_, i) => ({
-                                pageNumber: i + 1,
-                                title: `Page ${i + 1}`,
-                                isFree: i + 1 <= PHONICS_FREE_PAGES_LIMIT,
-                            }))).map(pt => {
-                                const locked = !bookData?.isUnlocked && pt.pageNumber > PHONICS_FREE_PAGES_LIMIT;
+                {/* Bottom Easy Thumb Pagination Bar */}
+                <div className="flex items-center justify-between gap-2 pt-1">
+                    <button
+                        type="button"
+                        disabled={activePageNum <= 1}
+                        onClick={() => handleSelectPage(activePageNum - 1)}
+                        className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-xs font-black text-slate-800 disabled:opacity-40 cursor-pointer shadow-2xs"
+                    >
+                        <ChevronLeft size={16} /> আগের পাতা
+                    </button>
+                    <span className="text-xs font-black text-slate-500 truncate px-2">
+                        {currentPageMeta?.title || `Page ${activePageNum}`} ({activePageNum}/{totalPages})
+                    </span>
+                    <button
+                        type="button"
+                        disabled={activePageNum >= totalPages}
+                        onClick={() => handleSelectPage(activePageNum + 1)}
+                        className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 text-white px-4 py-2.5 text-xs font-black disabled:opacity-40 cursor-pointer shadow-2xs"
+                    >
+                        পরের পাতা <ChevronRight size={16} />
+                    </button>
+                </div>
+            </main>
+
+            {/* Collapsible Index Drawer Modal (Zero permanent sidebar clutter!) */}
+            {indexModalOpen && (
+                <div className="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4">
+                    <div className="bg-white w-full sm:max-w-lg rounded-t-3xl sm:rounded-3xl border border-slate-200 shadow-2xl max-h-[82vh] flex flex-col">
+                        <div className="px-4 py-3.5 border-b border-slate-100 flex items-center justify-between gap-3">
+                            <div>
+                                <h3 className="text-sm sm:text-base font-black text-slate-900">
+                                    {selectedMeta.title} — সূচিপত্র ({totalPages} পৃষ্ঠা)
+                                </h3>
+                                <p className="text-xs font-bold text-slate-500">{selectedMeta.subtitleBn}</p>
+                            </div>
+                            <button
+                                type="button"
+                                onClick={() => setIndexModalOpen(false)}
+                                className="rounded-xl p-2 bg-slate-100 hover:bg-slate-200 text-slate-700 cursor-pointer"
+                            >
+                                <X size={16} />
+                            </button>
+                        </div>
+                        <div className="p-3 overflow-y-auto space-y-1.5">
+                            {resolvedTitles.map((pt) => {
+                                const locked = !isUnlocked && pt.pageNumber > PHONICS_FREE_PAGES_LIMIT;
                                 const selected = activePageNum === pt.pageNumber;
                                 return (
                                     <button
                                         key={pt.pageNumber}
                                         type="button"
-                                        onClick={() => setActivePageNum(pt.pageNumber)}
-                                        className={`w-full text-left px-3 py-2 rounded-xl text-xs font-bold border flex items-center justify-between gap-2 cursor-pointer transition ${
+                                        onClick={() => handleSelectPage(pt.pageNumber)}
+                                        className={`w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold border flex items-center justify-between gap-2 cursor-pointer transition ${
                                             selected
                                                 ? 'bg-slate-900 border-slate-900 text-white'
                                                 : locked
@@ -265,9 +602,13 @@ export default function PhonicsBooksPage() {
                                             {pt.title}
                                         </span>
                                         {locked ? (
-                                            <Lock size={12} className="shrink-0 text-amber-600" />
+                                            <Lock size={13} className="shrink-0 text-amber-600" />
                                         ) : pt.pageNumber <= PHONICS_FREE_PAGES_LIMIT ? (
-                                            <span className={`text-[10px] font-black px-1.5 py-0.5 rounded shrink-0 ${selected ? 'bg-emerald-500 text-slate-950' : 'bg-emerald-100 text-emerald-800'}`}>
+                                            <span
+                                                className={`text-[10px] font-black px-2 py-0.5 rounded-md shrink-0 ${
+                                                    selected ? 'bg-emerald-500 text-slate-950' : 'bg-emerald-100 text-emerald-800'
+                                                }`}
+                                            >
                                                 ফ্রি
                                             </span>
                                         ) : null}
@@ -275,111 +616,9 @@ export default function PhonicsBooksPage() {
                                 );
                             })}
                         </div>
-                    </aside>
-
-                    {/* Right Active Page Canvas */}
-                    <div className="space-y-3">
-                        {/* Reader Toolbar */}
-                        <div className="bg-white rounded-2xl border border-slate-200 p-3.5 flex flex-wrap items-center justify-between gap-2.5 shadow-2xs">
-                            <div className="min-w-0">
-                                <span className="text-xs font-black text-indigo-700 block">{selectedMeta.title}</span>
-                                <h3 className="text-sm sm:text-base font-black text-slate-900 truncate">
-                                    পৃষ্ঠা {activePageNum} / {totalPages}
-                                    {activeLoadedPage?.title ? ` — ${activeLoadedPage.title}` : ''}
-                                </h3>
-                            </div>
-
-                            <div className="flex flex-wrap items-center gap-2">
-                                <button
-                                    type="button"
-                                    disabled={activePageNum <= 1}
-                                    onClick={() => setActivePageNum(p => Math.max(1, p - 1))}
-                                    className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-[#FAF9F6] px-3 py-2 text-xs font-black text-slate-800 disabled:opacity-40 cursor-pointer"
-                                >
-                                    <ChevronLeft size={15} /> আগের পাতা
-                                </button>
-                                <button
-                                    type="button"
-                                    disabled={activePageNum >= totalPages}
-                                    onClick={() => setActivePageNum(p => Math.min(totalPages, p + 1))}
-                                    className="inline-flex items-center gap-1 rounded-xl bg-slate-900 text-white px-3 py-2 text-xs font-black disabled:opacity-40 cursor-pointer"
-                                >
-                                    পরের পাতা <ChevronRight size={15} />
-                                </button>
-                                {!isCurrentLocked && activeLoadedPage && (
-                                    <button
-                                        type="button"
-                                        onClick={handlePrintCurrent}
-                                        className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-black text-slate-700 cursor-pointer"
-                                    >
-                                        <Printer size={14} /> Print
-                                    </button>
-                                )}
-                            </div>
-                        </div>
-
-                        {/* Interactive Book Page or 10-Page Gate */}
-                        {loading ? (
-                            <div className="bg-white rounded-3xl border border-slate-200 p-12 text-center text-sm font-bold text-slate-500">
-                                ⏳ বইয়ের পাতা ও Audio লোড হচ্ছে...
-                            </div>
-                        ) : isCurrentLocked ? (
-                            <div className="bg-white rounded-3xl border-2 border-amber-300 p-7 sm:p-12 text-center space-y-5 shadow-md">
-                                <div className="w-16 h-16 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mx-auto">
-                                    <Lock size={30} />
-                                </div>
-                                <div className="max-w-lg mx-auto space-y-2">
-                                    <span className="inline-block rounded-full bg-rose-50 border border-rose-200 px-3 py-1 text-xs font-black text-rose-800">
-                                        ফ্রি প্রিভিউ শেষ (১–{PHONICS_FREE_PAGES_LIMIT} পাতা ফ্রি)
-                                    </span>
-                                    <h3 className="text-xl sm:text-2xl font-black text-slate-900">
-                                        পৃষ্ঠা {activePageNum} থেকে সম্পূর্ণ বই পড়তে Unlock করুন
-                                    </h3>
-                                    <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                                        প্রতিটি বইয়ের প্রথম ১০ পাতা সম্পূর্ণ ফ্রি! এই {selectedMeta.title}-সহ সব ৪টি বই (মোট ২৭০ পৃষ্ঠা + ১,৩৫০+ Audio ও Interactive Blending) একবার পেমেন্টেই আজীবন Unlock করুন।
-                                    </p>
-                                    <div className="inline-flex items-center gap-3 rounded-2xl bg-[#FAF9F6] border border-slate-200 px-5 py-3 mt-2">
-                                        <span className="text-base font-bold text-slate-400 line-through">৳{PHONICS_REGULAR_PRICE}</span>
-                                        <span className="text-2xl font-black text-rose-600">৳{PHONICS_OFFER_PRICE} মাত্র</span>
-                                        <span className="rounded-lg bg-emerald-100 text-emerald-800 px-2 py-0.5 text-xs font-black">
-                                            One-Time (আজীবন)
-                                        </span>
-                                    </div>
-                                </div>
-                                <div className="flex flex-wrap items-center justify-center gap-3">
-                                    <Link
-                                        href="/dashboard/payment?plan=phonics"
-                                        className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-rose-600 to-amber-500 text-white px-6 py-3.5 text-sm font-black shadow-lg hover:brightness-105 transition"
-                                    >
-                                        <Sparkles size={16} /> ৳{PHONICS_OFFER_PRICE} দিয়ে ৪টি বই Unlock করুন →
-                                    </Link>
-                                    <button
-                                        type="button"
-                                        onClick={() => setActivePageNum(1)}
-                                        className="rounded-2xl border border-slate-200 bg-[#FAF9F6] px-5 py-3.5 text-xs sm:text-sm font-black text-slate-700 cursor-pointer"
-                                    >
-                                        ফ্রি ১–১০ পাতায় ফিরুন
-                                    </button>
-                                </div>
-                            </div>
-                        ) : activeLoadedPage ? (
-                            <div className="bg-white rounded-3xl border border-slate-200 p-2 sm:p-3 shadow-sm overflow-hidden">
-                                <div className="mb-2 px-3 py-2 rounded-xl bg-teal-50 border border-teal-200 text-xs font-bold text-teal-900 flex flex-wrap items-center justify-between gap-2">
-                                    <span>🎧 যেকোনো শব্দ, অক্ষর বা কার্ডে Click করলেই ব্রিটিশ উচ্চারণ ও Blending শোনা যাবে!</span>
-                                    <span className="text-teal-700">Page {activePageNum}</span>
-                                </div>
-                                <iframe
-                                    ref={iframeRef}
-                                    key={`${selectedBookId}-${activePageNum}`}
-                                    title={`${selectedMeta.title} Page ${activePageNum}`}
-                                    srcDoc={buildPageSrcDoc(activeLoadedPage)}
-                                    className="w-full min-h-[820px] sm:min-h-[1040px] rounded-2xl border border-slate-100 bg-[#FAF9F6]"
-                                />
-                            </div>
-                        ) : null}
                     </div>
-                </section>
-            </main>
+                </div>
+            )}
         </div>
     );
 }
