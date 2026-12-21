@@ -151,7 +151,7 @@ export default function Expressions100Page() {
         if (!SR) {
             setMicFeedback({
                 score: 0,
-                feedbackBn: 'এই ব্রাউজারে মাইক সাপোর্ট নেই—Chrome বা Edge ব্যবহার করুন।',
+                feedbackBn: 'এই Browser-এ Mic Support নেই—Chrome বা Edge ব্যবহার করুন।',
             });
             return;
         }
@@ -185,10 +185,10 @@ export default function Expressions100Page() {
                         </Link>
                         <div className="min-w-0">
                             <span className="inline-flex items-center gap-1 rounded-full bg-rose-50 border border-rose-200 px-2 py-0.5 text-[10px] font-black text-rose-700">
-                                <Sparkles size={10} /> Real Native Fluency · ১০০ এক্সপ্রেশন
+                                <Sparkles size={10} /> Real Native Fluency · ১০০ Expression
                             </span>
                             <h1 className="text-sm sm:text-lg font-black text-slate-900 truncate">
-                                ১০০টি বাস্তব নেটিভ এক্সপ্রেশন ও সংলাপ শীট
+                                ১০০টি বাস্তব Native Expression ও সংলাপ Sheet
                             </h1>
                         </div>
                     </div>
@@ -223,7 +223,7 @@ export default function Expressions100Page() {
                                 tab === 'sheet' ? 'bg-slate-900 text-white' : 'text-slate-600 hover:text-slate-900'
                             }`}
                         >
-                            <BookOpen size={14} /> মাস্টার শীট ({filteredItems.length})
+                            <BookOpen size={14} /> Master Sheet ({filteredItems.length})
                         </button>
                         <button
                             type="button"
@@ -232,7 +232,7 @@ export default function Expressions100Page() {
                                 tab === 'flashcard' ? 'bg-slate-900 text-white' : 'text-slate-600 hover:text-slate-900'
                             }`}
                         >
-                            <Layers size={14} /> ফ্ল্যাশকার্ড + মাইক
+                            <Layers size={14} /> Flashcard + Mic
                         </button>
                         <button
                             type="button"
@@ -241,7 +241,7 @@ export default function Expressions100Page() {
                                 tab === 'quiz' ? 'bg-slate-900 text-white' : 'text-slate-600 hover:text-slate-900'
                             }`}
                         >
-                            <HelpCircle size={14} /> কুইজ অনুশীলন
+                            <HelpCircle size={14} /> Quiz অনুশীলন
                         </button>
                     </div>
 
@@ -252,7 +252,7 @@ export default function Expressions100Page() {
                                 type="text"
                                 value={query}
                                 onChange={e => setQuery(e.target.value)}
-                                placeholder="এক্সপ্রেশন বা বাংলা অর্থ খুঁজুন..."
+                                placeholder="Expression বা বাংলা অর্থ খুঁজুন..."
                                 className="w-full rounded-xl bg-white border border-slate-200 pl-9 pr-3 py-2 text-xs font-semibold focus:outline-none focus:border-indigo-400"
                             />
                         </div>
@@ -339,13 +339,13 @@ export default function Expressions100Page() {
                                     {locked ? (
                                         <div className="rounded-xl bg-[#FAF9F6] border border-dashed border-amber-200 p-4 text-center space-y-2">
                                             <p className="text-xs font-bold text-slate-600">
-                                                #০১১–১০০ পর্যন্ত সব নেটিভ এক্সপ্রেশন, সংলাপ ও ভয়েস অনুশীলন Pro প্যাকে খোলা থাকে।
+                                                #০১১–১০০ পর্যন্ত সব Native Expression, সংলাপ ও ভয়েস অনুশীলন Pro প্যাকে খোলা থাকে।
                                             </p>
                                             <Link
                                                 href="/dashboard/payment"
                                                 className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 text-white px-4 py-2 text-xs font-black"
                                             >
-                                                <Sparkles size={13} /> Pro আনলক করুন
+                                                <Sparkles size={13} /> Pro Unlock করুন
                                             </Link>
                                         </div>
                                     ) : (
@@ -421,7 +421,7 @@ export default function Expressions100Page() {
                     <div className="max-w-xl mx-auto space-y-4">
                         <div className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm space-y-4 text-center">
                             <span className="inline-block rounded-full bg-indigo-50 border border-indigo-200 px-3 py-1 text-xs font-black text-indigo-700">
-                                ফ্ল্যাশকার্ড #{String(activeCard.num).padStart(3, '0')} · {activeCard.chapterTitleBn}
+                                Flashcard #{String(activeCard.num).padStart(3, '0')} · {activeCard.chapterTitleBn}
                             </span>
 
                             <div
@@ -466,7 +466,7 @@ export default function Expressions100Page() {
 
                             {micFeedback && (
                                 <p className="rounded-xl bg-indigo-50 border border-indigo-200 px-3 py-2 text-xs font-bold text-indigo-900">
-                                    🎯 স্কোর {micFeedback.score}% · {micFeedback.feedbackBn}
+                                    🎯 Score {micFeedback.score}% · {micFeedback.feedbackBn}
                                 </p>
                             )}
 
@@ -480,7 +480,7 @@ export default function Expressions100Page() {
                                     }}
                                     className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-black cursor-pointer"
                                 >
-                                    ← আগের কার্ড
+                                    ← আগের Card
                                 </button>
                                 <button
                                     type="button"
@@ -491,7 +491,7 @@ export default function Expressions100Page() {
                                     }}
                                     className="rounded-xl bg-slate-900 text-white px-4 py-2 text-xs font-black cursor-pointer"
                                 >
-                                    পরের কার্ড →
+                                    পরের Card →
                                 </button>
                             </div>
                         </div>
@@ -505,11 +505,11 @@ export default function Expressions100Page() {
                             <span className="rounded-full bg-violet-50 border border-violet-200 px-3 py-1 text-violet-800">
                                 প্রশ্ন {quizIdx + 1} / {quizQuestions.length}
                             </span>
-                            <span className="text-emerald-700">স্কোর: {quizScore}</span>
+                            <span className="text-emerald-700">Score: {quizScore}</span>
                         </div>
 
                         <div className="space-y-1">
-                            <p className="text-xs font-bold text-slate-500">নিচের নেটিভ এক্সপ্রেশনটির সঠিক বাংলা অর্থ কোনটি?</p>
+                            <p className="text-xs font-bold text-slate-500">নিচের Native Expression-টির সঠিক বাংলা অর্থ কোনটি?</p>
                             <div className="flex items-center justify-between gap-2">
                                 <h2 className="text-2xl font-black text-slate-900">“{currentQuiz.item.expression}”</h2>
                                 <button

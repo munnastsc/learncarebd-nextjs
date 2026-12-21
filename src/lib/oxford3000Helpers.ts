@@ -55,7 +55,7 @@ const TOPIC_PATTERNS: Record<TopicKey, RegExp> = {
     work_business: /\b(work|job|office|company|business|money|bank|pay|salary|income|profit|loss|manager|boss|staff|worker|career|profession|meeting|project|contract|market|trade|industry|economy|tax|budget|finance|account)\b|কাজ|চাকরি|অফিস|ব্যবসা|টাকা|ব্যাংক|বেতন|আয়|লাভ|বাজার|অর্থনীতি/,
     health_body: /\b(health|healthy|sick|ill|disease|pain|doctor|hospital|medicine|nurse|cure|treat|injury|blood|heart|brain|head|hand|foot|leg|arm|eye|ear|mouth|tooth|body|skin|breathe|fever|cough|diet|fit|exercise)\b|স্বাস্থ্য|অসুস্থ|রোগ|ডাক্তার|হাসপাতাল|ওষুধ|ব্যথা|হৃদয়|মাথা|হাত|পা|চোখ|শরীর/,
     travel_transport: /\b(travel|trip|journey|tour|visit|road|street|highway|bridge|car|bus|train|plane|flight|airport|station|ticket|hotel|luggage|map|drive|ride|fly|ship|boat|traffic|passenger|border|foreign|arrive|depart)\b|ভ্রমণ|রাস্তা|গাড়ি|বাস|ট্রেন|বিমান|টিকিট|হোটেল|মানচিত্র|যাত্রা|যানবাহন/,
-    tech_media: /\b(computer|laptop|phone|mobile|internet|online|website|email|data|software|program|app|digital|screen|camera|photo|video|television|tv|radio|news|newspaper|magazine|media|network|message|signal|machine|engine|technology|device|electric)\b|কম্পিউটার|ফোন|ইন্টারনেট|তথ্য|খবর|ভিডিও|ছবি|যন্ত্র|প্রযুক্তি|বিদ্যুৎ/,
+    tech_media: /\b(computer|laptop|phone|mobile|internet|online|website|email|data|software|program|app|digital|screen|camera|photo|video|television|tv|radio|news|newspaper|magazine|media|network|message|signal|machine|engine|technology|device|electric)\b|কম্পিউটার|ফোন|ইন্টারনেট|তথ্য|খবর|Video|ছবি|যন্ত্র|প্রযুক্তি|বিদ্যুৎ/,
     nature_weather: /\b(nature|environment|earth|world|land|forest|tree|plant|flower|grass|leaf|river|sea|ocean|lake|mountain|hill|island|weather|climate|rain|snow|wind|storm|sun|moon|star|sky|cloud|air|fire|animal|bird|fish|dog|cat)\b|প্রকৃতি|পরিবেশ|গাছ|ফুল|নদী|সাগর|পাহাড়|আবহাওয়া|বৃষ্টি|বাতাস|সূর্য|আকাশ|প্রাণী|পাখি/,
     emotion_character: /\b(happy|sad|angry|fear|afraid|scared|love|hate|like|hope|proud|ashamed|brave|kind|honest|polite|rude|patient|calm|nervous|worried|excited|bored|smile|laugh|cry|feel|emotion|mood|character|personality|attitude|respect|trust)\b|সুখী|দুঃখ|রাগ|ভয়|ভালোবাসা|আশা|সাহসী|দয়ালু|সৎ|ভদ্র|হাসি|কান্না|অনুভূতি/,
     society_law: /\b(law|legal|court|judge|crime|police|prison|government|president|minister|politics|election|vote|citizen|society|community|public|culture|tradition|religion|war|peace|army|freedom|right|justice|rule|tax|nation|country|state)\b|আইন|আদালত|পুলিশ|সরকার|রাজনীতি|সমাজ|সংস্কৃতি|যুদ্ধ|শান্তি|স্বাধীনতা|অধিকার|দেশ/,
@@ -92,7 +92,7 @@ export const POS_META: Record<PosCategory, { label: string; labelBn: string; sho
     noun: { label: 'Noun', labelBn: 'বিশেষ্য', short: 'N', color: 'bg-emerald-100 text-emerald-800 border-emerald-200' },
     adjective: { label: 'Adjective', labelBn: 'বিশেষণ', short: 'ADJ', color: 'bg-amber-100 text-amber-800 border-amber-200' },
     adverb: { label: 'Adverb', labelBn: 'ক্রিয়া বিশেষণ', short: 'ADV', color: 'bg-purple-100 text-purple-800 border-purple-200' },
-    phrasal_verb: { label: 'Phrasal Verb', labelBn: 'ফ্রেজাল ভার্ব', short: 'PHR V', color: 'bg-cyan-100 text-cyan-800 border-cyan-200' },
+    phrasal_verb: { label: 'Phrasal Verb', labelBn: 'ফ্রেজাল Verb', short: 'PHR V', color: 'bg-cyan-100 text-cyan-800 border-cyan-200' },
     preposition: { label: 'Preposition', labelBn: 'পদান্বয়ী অব্যয়', short: 'PREP', color: 'bg-rose-100 text-rose-800 border-rose-200' },
     conjunction: { label: 'Conjunction', labelBn: 'সংযোজক অব্যয়', short: 'CONJ', color: 'bg-sky-100 text-sky-800 border-sky-200' },
     pronoun: { label: 'Pronoun/Det', labelBn: 'সর্বনাম', short: 'PRON', color: 'bg-teal-100 text-teal-800 border-teal-200' },
@@ -491,7 +491,7 @@ const CURATED_CONVERSATIONS: Record<string, WordConversation> = {
         contextLabel: '✍️ লেখালেখি ও কাজ',
         lines: [
             { speaker: 'A', en: 'Did you write down today’s homework notes?', bn: 'তুমি কি আজকের হোমওয়ার্কের নোটগুলো লিখে নিয়েছো?' },
-            { speaker: 'B', en: 'Sure, let me write the final point right now.', bn: 'হ্যাঁ, এখনই শেষ পয়েন্টটা লিখে নিচ্ছি।' },
+            { speaker: 'B', en: 'Sure, let me write the final point right now.', bn: 'হ্যাঁ, এখনই শেষ Point-টা লিখে নিচ্ছি।' },
         ],
     },
     study: {
@@ -525,14 +525,14 @@ const CURATED_CONVERSATIONS: Record<string, WordConversation> = {
     able: {
         contextLabel: '✅ সক্ষমতা',
         lines: [
-            { speaker: 'A', en: 'Will you be able to join the live class tonight?', bn: 'আজ রাতে লাইভ ক্লাসে কি তুমি যোগ দিতে পারবে?' },
+            { speaker: 'A', en: 'Will you be able to join the live class tonight?', bn: 'আজ রাতে Live Class-এ কি তুমি যোগ দিতে পারবে?' },
             { speaker: 'B', en: 'Yes, I’ll finish dinner early so I’m able to join.', bn: 'হ্যাঁ, রাতের খাবার আগে সেরে নেব যাতে যোগ দিতে পারি।' },
         ],
     },
     advice: {
         contextLabel: '🤝 পরামর্শ',
         lines: [
-            { speaker: 'A', en: 'I feel nervous before my IELTS speaking test.', bn: 'IELTS স্পিকিং পরীক্ষার আগে আমার খুব নার্ভাস লাগছে।' },
+            { speaker: 'A', en: 'I feel nervous before my IELTS speaking test.', bn: 'IELTS Speaking পরীক্ষার আগে আমার খুব নার্ভাস লাগছে।' },
             { speaker: 'B', en: 'Take my advice: speak slowly and stay relaxed.', bn: 'আমার পরামর্শ নাও: ধীরেসুস্থে ও চাপমুক্ত হয়ে কথা বলো।' },
         ],
     },
@@ -546,7 +546,7 @@ const CURATED_CONVERSATIONS: Record<string, WordConversation> = {
     business: {
         contextLabel: '📈 ব্যবসা',
         lines: [
-            { speaker: 'A', en: 'How is your uncle’s online business doing now?', bn: 'তোমার চাচার অনলাইন ব্যবসা এখন কেমন চলছে?' },
+            { speaker: 'A', en: 'How is your uncle’s online business doing now?', bn: 'তোমার চাচার Online ব্যবসা এখন কেমন চলছে?' },
             { speaker: 'B', en: 'Great! His business grew a lot this year.', bn: 'দারুণ! এ বছর ওনার ব্যবসা অনেক এগিয়েছে।' },
         ],
     },
@@ -609,7 +609,7 @@ const CURATED_CONVERSATIONS: Record<string, WordConversation> = {
     important: {
         contextLabel: '⭐ গুরুত্ব',
         lines: [
-            { speaker: 'A', en: 'Is vocabulary really important for spoken English?', bn: 'স্পোকেন ইংরেজির জন্য ভোকাবুলারি কি আসলেই গুরুত্বপূর্ণ?' },
+            { speaker: 'A', en: 'Is vocabulary really important for spoken English?', bn: 'স্পোকেন ইংরেজির জন্য Vocabulary কি আসলেই গুরুত্বপূর্ণ?' },
             { speaker: 'B', en: 'Yes, daily words are very important to speak clearly.', bn: 'হ্যাঁ, স্পষ্টভাবে কথা বলার জন্য দৈনন্দিন শব্দ জানা খুব জরুরি।' },
         ],
     },
@@ -617,15 +617,15 @@ const CURATED_CONVERSATIONS: Record<string, WordConversation> = {
 
 const TOPIC_LEAD_INS: Record<TopicKey, { en: string; bn: string; label: string }> = {
     home_daily: { label: '🏠 দৈনন্দিন আলাপ', en: 'How is your day going so far?', bn: 'আজ তোমার দিনটা কেমন যাচ্ছে?' },
-    education_study: { label: '🎓 পড়াশোনা ও ক্লাস', en: 'Any updates from class or study today?', bn: 'আজ ক্লাস বা পড়াশোনার কী খবর?' },
+    education_study: { label: '🎓 পড়াশোনা ও Class', en: 'Any updates from class or study today?', bn: 'আজ Class বা পড়াশোনার কী খবর?' },
     work_business: { label: '💼 কাজ ও অফিস', en: 'How did things go at work today?', bn: 'আজ অফিস বা কাজের অবস্থা কেমন?' },
-    food_dining: { label: '🍽️ খাবার ও রান্না', en: 'What is on the menu for today?', bn: 'আজ খাবারের মেনুতে কী আছে?' },
+    food_dining: { label: '🍽️ খাবার ও রান্না', en: 'What is on the menu for today?', bn: 'আজ খাবারের Menu-তে কী আছে?' },
     health_body: { label: '🩺 স্বাস্থ্য ও যত্ন', en: 'How are you feeling physically today?', bn: 'আজ শরীর ও স্বাস্থ্য কেমন লাগছে?' },
     travel_transport: { label: '✈️ ভ্রমণ ও যাতায়াত', en: 'How is your travel plan looking?', bn: 'তোমার ভ্রমণ বা যাতায়াতের কী অবস্থা?' },
     communication_action: { label: '💬 বাস্তব কথোপকথন', en: 'Tell me quickly—what happened next?', bn: 'দ্রুত বলো তো—তারপর কী ঘটলো?' },
     emotion_character: { label: '😊 অনুভূতি ও আচরণ', en: 'How does everyone feel about it?', bn: 'বিষয়টি নিয়ে সবার অনুভূতি কেমন?' },
     nature_weather: { label: '🌿 প্রকৃতি ও আবহাওয়া', en: 'What is it like outside right now?', bn: 'এখন বাইরের পরিবেশ ও আবহাওয়া কেমন?' },
-    tech_media: { label: '💻 প্রযুক্তি ও মিডিয়া', en: 'Did you check it online or on your phone?', bn: 'অনলাইনে বা ফোনে বিষয়টা দেখেছো কি?' },
+    tech_media: { label: '💻 প্রযুক্তি ও মিডিয়া', en: 'Did you check it online or on your phone?', bn: 'Online-এ বা ফোনে বিষয়টা দেখেছো কি?' },
     society_law: { label: '🏛️ সমাজ ও সংবাদ', en: 'Did you hear the latest news about this?', bn: 'এই বিষয়ের নতুন খবরটা শুনেছো কি?' },
     shopping_clothing: { label: '🛍️ কেনাকাটা', en: 'Did you find what you needed at the shop?', bn: 'দোকানে যা দরকার ছিল তা কি পেয়েছো?' },
     sports_leisure: { label: '⚽ খেলাধুলা ও অবসর', en: 'What are you doing in your free time?', bn: 'অবসর সময়ে কী করছো?' },

@@ -187,7 +187,7 @@ export default function ParaphraseBuilder() {
                     disabled={!attempt.trim() || loading}
                     className="mt-3 w-full rounded-xl bg-blue-600 py-2.5 text-sm font-bold text-white hover:bg-blue-500 disabled:opacity-40 transition inline-flex items-center justify-center gap-2"
                 >
-                    {loading ? <><Loader2 size={15} className="animate-spin" /> চেক হচ্ছে...</> : 'Paraphrase চেক করো'}
+                    {loading ? <><Loader2 size={15} className="animate-spin" /> Check হচ্ছে...</> : 'Paraphrase Check করো'}
                 </button>
             </div>
 

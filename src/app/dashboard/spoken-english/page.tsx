@@ -139,46 +139,46 @@ export default function SpokenEnglishDashboard() {
     const dailyMissions = [
         {
             id: 'm_a1_unit',
-            title: 'আজকের ১টি A1–C1 ইন্টারেক্টিভ ইউনিট (শব্দ + বাক্য তৈরি + স্পিকিং) শেষ করুন',
+            title: 'আজকের ১টি A1–C1 Interactive Unit (শব্দ + বাক্য তৈরি + Speaking) শেষ করুন',
             link: '#curriculum-path',
             icon: '🚀',
-            actionText: 'কোর্স পথে যান',
+            actionText: 'Course পথে যান',
             opensPath: true,
         },
         {
             id: 'm_words_pos',
-            title: 'POS Explorer-এ আজ ১০টি নতুন Verb ও Adjective-এর V1–V5 ও অডিও শুনুন',
+            title: 'POS Explorer-এ আজ ১০টি নতুন Verb ও Adjective-এর V1–V5 ও Audio শুনুন',
             link: '/dashboard/spoken-english/words',
             icon: '📚',
             actionText: 'শব্দ ভান্ডার',
         },
         {
             id: 'm_3000',
-            title: 'Oxford 3000+ অ্যাপে আজকের ডেইলি ১০ শব্দ ও ২ লাইন কনভারসেশন প্র্যাকটিস করুন',
+            title: 'Oxford 3000+ App-এ আজকের Daily ১০ শব্দ ও ২ লাইন Conversation Practice করুন',
             link: '/3000-words',
             icon: '📘',
             actionText: '3000 Words',
         },
         {
             id: 'm_conv',
-            title: '৫০টি বাস্তব পরিস্থিতির মধ্য থেকে ১টি রোলপ্লে ডায়ালগ মাইকে বলুন',
+            title: '৫০টি বাস্তব পরিস্থিতির মধ্য থেকে ১টি Roleplay Dialogue Mic-এ বলুন',
             link: '/dashboard/spoken-english/conversations',
             icon: '🎭',
-            actionText: 'রোলপ্লে ল্যাব',
+            actionText: 'Roleplay Lab',
         },
         {
             id: 'm_online_test_100',
-            title: '১০০ নম্বরের মেগা অনলাইন টেস্ট (টেন্স ও মোডাল ভার্বস) দিয়ে দুর্বলতা যাচাই করুন',
+            title: '১০০ নম্বরের Mega Online Test (Tense ও Modal Verbs) দিয়ে দুর্বলতা যাচাই করুন',
             link: '/dashboard/spoken-english/online-test',
             icon: '🏆',
-            actionText: '১০০ নং টেস্ট',
+            actionText: '১০০ নং Test',
         },
         {
             id: 'm_headway',
-            title: 'Headway অডিও শুনে ডিকটেশন ও শ্যাডোয়িং প্র্যাকটিস করুন',
+            title: 'Headway Audio শুনে Dictation ও Shadowing Practice করুন',
             link: '/dashboard/spoken-english/headway',
             icon: '🎧',
-            actionText: 'অডিও ল্যাব',
+            actionText: 'Audio Lab',
         },
     ];
 
@@ -189,6 +189,13 @@ export default function SpokenEnglishDashboard() {
             group: 'শব্দ ও বাক্য ভিত্তি (A1–A2)',
             items: [
                 {
+                    title: 'LearnCare ৪-Book Interactive Phonics Series',
+                    desc: 'প্রতিটি বইয়ে ১০ পাতা ফ্রি! ২৭০ পাতার ৪টি সচিত্র বই + ১,৩৫০+ ব্রিটিশ Audio (৳৯৯৯ → ৳১৯৯ One-Time)।',
+                    href: '/dashboard/spoken-english/phonics-books',
+                    icon: <BookOpen className="text-rose-600" size={22} />,
+                    badge: '10 PAGES FREE',
+                },
+                {
                     title: 'POS & Spoken Vocabulary (3,600+ Words)',
                     desc: 'Noun, Verb (V1–V5), Adjective, Adverb, Preposition ও Phrasal Verb অডিওসহ।',
                     href: '/dashboard/spoken-english/words',
@@ -196,36 +203,43 @@ export default function SpokenEnglishDashboard() {
                     badge: 'POS + AUDIO',
                 },
                 {
-                    title: 'Preposition ১০০-শীট ভিজ্যুয়াল মাস্টারবুক',
-                    desc: 'চিত্র, ডায়াগ্রাম ও বাংলা বিভক্তিসহ ১০০টি সম্পূর্ণ A4 ভিজ্যুয়াল প্রিপোজিশন শিট।',
+                    title: '3D Parts of Speech (Word & Sentence X-Ray + Mark Lab)',
+                    desc: 'Word ও Sentence দেখেই POS চেনার জাদু, 3D ডায়াগ্রাম, Spoken/School/IELTS ব্যবহার ও Word Mark অনুশীলন।',
+                    href: '/dashboard/spoken-english/pos-mastery',
+                    icon: <Target className="text-emerald-600" size={22} />,
+                    badge: '3D + WORD MARK',
+                },
+                {
+                    title: 'Preposition ১০০-Sheet Visual Masterbook',
+                    desc: 'চিত্র, ডায়াগ্রাম ও বাংলা বিভক্তিসহ ১০০টি সম্পূর্ণ A4 ভিজ্যুয়াল Preposition Sheet।',
                     href: '/dashboard/spoken-english/preposition-sheets',
                     icon: <Layers className="text-violet-600" size={22} />,
                     badge: '100 A4 SHEETS',
                 },
                 {
-                    title: '১০০টি বাস্তব নেটিভ এক্সপ্রেশন ও সংলাপ শীট',
-                    desc: 'দৈনন্দিন কথা, অফিস, আবেগ, টাকা ও সময়ের সেরা ১০০ ইডিয়ম + ফ্ল্যাশকার্ড + মাইক।',
+                    title: '১০০টি বাস্তব Native Expression ও সংলাপ Sheet',
+                    desc: 'দৈনন্দিন কথা, অফিস, আবেগ, টাকা ও সময়ের সেরা ১০০ Idiom + Flashcard + Mic।',
                     href: '/dashboard/spoken-english/expressions-100',
                     icon: <Sparkles className="text-rose-600" size={22} />,
                     badge: '100 IDIOMS',
                 },
                 {
                     title: 'Oxford 3000+ Smart Studio',
-                    desc: 'ব্রিটিশ অডিও, ডেইলি ১০ শব্দ, SRS রিভিশন ও ২ লাইনের কনভারসেশন অ্যাপ।',
+                    desc: 'ব্রিটিশ Audio, Daily ১০ শব্দ, SRS রিভিশন ও ২ লাইনের Conversation App।',
                     href: '/3000-words',
                     icon: <Sparkles className="text-teal-600" size={22} />,
                     badge: 'APP MODULE',
                 },
                 {
                     title: 'বাক্য গঠনের ২৪টি সূত্র (Bangla ↔ English)',
-                    desc: 'S+V+O, MPTW ফর্মুলা ও ধাপে ধাপে অনুবাদ ইঞ্জিন।',
+                    desc: 'S+V+O, MPTW Formula ও ধাপে ধাপে অনুবাদ ইঞ্জিন।',
                     href: '/dashboard/spoken-english/patterns',
                     icon: <Layers className="text-amber-600" size={22} />,
                     badge: '24 FORMULAS',
                 },
                 {
                     title: 'Headway 4B Audio & Dictation',
-                    desc: 'ব্রিটিশ অডিও ট্র্যাক শুনে ডিকটেশন ও শ্যাডোয়িং অনুশীলন।',
+                    desc: 'ব্রিটিশ Audio ট্র্যাক শুনে Dictation ও Shadowing অনুশীলন।',
                     href: '/dashboard/spoken-english/headway',
                     icon: <Radio className="text-sky-600" size={22} />,
                     badge: 'AUDIO LAB',
@@ -233,46 +247,46 @@ export default function SpokenEnglishDashboard() {
             ],
         },
         {
-            group: 'বিস্তারিত স্ট্রাকচার, গ্রামার ও পরীক্ষা (B1–B2)',
+            group: 'বিস্তারিত Structure, Grammar ও পরীক্ষা (B1–B2)',
             items: [
                 {
-                    title: '১৫-লেসনের ফ্ল্যাগশিপ Spoken Mastery',
-                    desc: 'প্রতি লেসনে ২০ ডায়ালগ, ১০০ প্রশ্নোত্তর, ১০০ ভ্যারিয়েশন ও গল্প।',
+                    title: '১৫-Lesson Flagship Spoken Mastery',
+                    desc: 'প্রতি Lesson-এ ২০ Dialogue, ১০০ প্রশ্নোত্তর, ১০০ ভ্যারিয়েশন ও গল্প।',
                     href: '/dashboard/spoken-english/lessons',
                     icon: <Compass className="text-indigo-600" size={22} />,
                     badge: 'DEEP DRILLS',
                 },
                 {
                     title: 'Causative Verbs Master Lab',
-                    desc: 'Make, Have, Get, Let, Help — ৬০টি সহজ বাক্য ও ৮টি প্র্যাকটিস সেশন।',
+                    desc: 'Make, Have, Get, Let, Help — ৬০টি সহজ বাক্য ও ৮টি Practice Session।',
                     href: '/dashboard/spoken-english/causative-verbs',
                     icon: <Zap className="text-cyan-600" size={22} />,
                     badge: '8 SESSIONS',
                 },
                 {
                     title: 'Spoken Passive & Get-Passive',
-                    desc: '৮টি টেন্সের প্যাসিভ ও ৫০ নম্বরের লাইভ ওয়ার্কবুক।',
+                    desc: '৮টি Tense-এর Passive ও ৫০ নম্বরের Live Workbook।',
                     href: '/dashboard/spoken-english/passive-voice',
                     icon: <Repeat className="text-teal-600" size={22} />,
                     badge: 'PASSIVE LAB',
                 },
                 {
-                    title: '১০০ নম্বরের মেগা অনলাইন টেস্ট (৩০ মিনিট)',
-                    desc: 'সকল Tense ও Modal Verb-এর লাইভ পরীক্ষা, অটো-মার্কিং ও দুর্বলতা বিশ্লেষণ।',
+                    title: '১০০ নম্বরের Mega Online Test (৩০ মিনিট)',
+                    desc: 'সকল Tense ও Modal Verb-এর Live পরীক্ষা, অটো-মার্কিং ও দুর্বলতা বিশ্লেষণ।',
                     href: '/dashboard/spoken-english/online-test',
                     icon: <Award className="text-purple-600" size={22} />,
                     badge: '100 MARKS',
                 },
                 {
                     title: 'Common Mistakes Detox & Grammar Academy',
-                    desc: 'বাঙালিদের ২৫+ কমন ভুল সংশোধন ও বেসিক থেকে অ্যাডভান্সড গ্রামার কুইজ।',
+                    desc: 'বাঙালিদের ২৫+ কমন ভুল সংশোধন ও Basic থেকে Advanced Grammar Quiz।',
                     href: '/dashboard/spoken-english/common-mistakes',
                     icon: <AlertTriangle className="text-rose-600" size={22} />,
                     badge: 'ERROR FIX',
                 },
                 {
                     title: 'Grammar Academy & AI Grammar Checker',
-                    desc: 'বাক্যের ভুল ধরে বাংলায় ব্যাখ্যাসহ ঠিক করার এআই ওয়ার্কশপ।',
+                    desc: 'বাক্যের ভুল ধরে বাংলায় ব্যাখ্যাসহ ঠিক করার এআই Workshop।',
                     href: '/dashboard/spoken-english/grammar-academy',
                     icon: <SpellCheck className="text-violet-600" size={22} />,
                     badge: 'GRAMMAR',
@@ -280,25 +294,25 @@ export default function SpokenEnglishDashboard() {
             ],
         },
         {
-            group: 'বাস্তব কথোপকথন, ৪৮ ল্যাব ও C1 ফ্লুয়েন্সি',
+            group: 'বাস্তব কথোপকথন, ৪৮ Lab ও C1 Fluency',
             items: [
                 {
-                    title: '৫০টি রিয়েল-লাইফ সিচুয়েশন রোলপ্লে',
-                    desc: 'এয়ারপোর্ট, ইন্টারভিউ, ডাক্তার, শপিং, অফিসে টার্ন-বাই-টার্ন স্পিকিং।',
+                    title: '৫০টি রিয়েল-লাইফ Situation Roleplay',
+                    desc: 'এয়ারপোর্ট, Interview, ডাক্তার, শপিং, অফিসে টার্ন-বাই-টার্ন Speaking।',
                     href: '/dashboard/spoken-english/conversations',
                     icon: <MessageSquare className="text-emerald-600" size={22} />,
                     badge: '50 SITUATIONS',
                 },
                 {
                     title: '১-মিনিট Solo Speech Simulator',
-                    desc: 'PREP ফর্মুলায় ১৫ সেকেন্ড ভেবে ৬০ সেকেন্ড অনর্গল বলার প্র্যাকটিস।',
+                    desc: 'PREP ফর্মুলায় ১৫ সেকেন্ড ভেবে ৬০ সেকেন্ড অনর্গল বলার Practice।',
                     href: '/dashboard/spoken-english/solo-speech',
                     icon: <Mic className="text-teal-600" size={22} />,
                     badge: 'SOLO JAM',
                 },
                 {
-                    title: 'LearnCare Academy ৪৮ ইন্টার-অ্যাক্টিভ ল্যাবস',
-                    desc: '৩০০ বাক্যের ৩ বিকল্প, ২০০ রিয়েল কনভারসেশন, ১২ টেন্স ও ২২ মোডাল শিট।',
+                    title: 'LearnCare Academy ৪৮ Interactive Labs',
+                    desc: '৩০০ বাক্যের ৩ বিকল্প, ২০০ রিয়েল Conversation, ১২ Tense ও ২২ Modal Sheet।',
                     href: '/dashboard/spoken-english/academy-labs',
                     icon: <Sparkles className="text-amber-600" size={22} />,
                     badge: '48 LABS',
@@ -323,8 +337,10 @@ export default function SpokenEnglishDashboard() {
         return SPOKEN_CURRICULUM_UNITS.find(u => !completedUnits.includes(u.id)) || SPOKEN_CURRICULUM_UNITS[0];
     }, [completedUnits]);
 
+    const isSpokenTrial = isTrial || plan === 'phonics';
+
     const openUnit = (unit: SpokenCurriculumUnit) => {
-        if (!isUnitAccessible(unit, isTrial)) {
+        if (!isUnitAccessible(unit, isSpokenTrial)) {
             setUpgradePromptUnit(unit);
             return;
         }
@@ -373,7 +389,7 @@ export default function SpokenEnglishDashboard() {
                                     href="/dashboard/payment?plan=spoken"
                                     className="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 text-xs font-black shadow-md hover:brightness-105 transition"
                                 >
-                                    🔓 সম্পূর্ণ A1–C1 আনলক (৳১৯৯)
+                                    🔓 সম্পূর্ণ A1–C1 Unlock (৳১৯৯)
                                 </Link>
                             )}
                             <Link
@@ -394,7 +410,7 @@ export default function SpokenEnglishDashboard() {
                                 </span>
                             </h1>
                             <p className="mt-2 text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed">
-                                {curriculumTotals.units}টি সম্পূর্ণ মডিউল · ১০০টি পূর্ণাঙ্গ লেকচার শিট · ১০,০০০+ ইন্টারেক্টিভ প্র্যাকটিস (প্রতি মডিউলে ২০ শব্দ + ১ লেকচার শিট + ২৫ বাক্য/টাইপিং + ৪০ কুইজ + ১৫ স্পিকিং), সাথে Preposition ১০০ ভিজ্যুয়াল শিট ও ১০০ নেটিভ এক্সপ্রেশন।
+                                {curriculumTotals.units}টি সম্পূর্ণ Module · ১০০টি পূর্ণাঙ্গ Lecture Sheet · ১০,০০০+ Interactive Practice (প্রতি Module-এ ২০ শব্দ + ১ Lecture Sheet + ২৫ বাক্য/Typing + ৪০ Quiz + ১৫ Speaking), সাথে Preposition ১০০ Visual Sheet ও ১০০ Native Expression।
                             </p>
                         </div>
 
@@ -414,21 +430,21 @@ export default function SpokenEnglishDashboard() {
                             <Flame size={20} className="text-orange-400 shrink-0" />
                             <div>
                                 <p className="text-base sm:text-xl font-black leading-none">{streak} দিন</p>
-                                <p className="text-[10px] text-slate-400 font-bold mt-0.5">ডেইলি স্ট্রিক</p>
+                                <p className="text-[10px] text-slate-400 font-bold mt-0.5">Daily Streak</p>
                             </div>
                         </div>
                         <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm px-3.5 py-2.5 flex items-center gap-2.5">
                             <Trophy size={20} className="text-amber-400 shrink-0" />
                             <div>
                                 <p className="text-base sm:text-xl font-black leading-none">{xp} XP</p>
-                                <p className="text-[10px] text-slate-400 font-bold mt-0.5">অর্জিত পয়েন্ট</p>
+                                <p className="text-[10px] text-slate-400 font-bold mt-0.5">অর্জিত Point</p>
                             </div>
                         </div>
                         <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm px-3.5 py-2.5 flex items-center gap-2.5">
                             <Target size={20} className="text-emerald-400 shrink-0" />
                             <div>
                                 <p className="text-base sm:text-xl font-black leading-none">{cefrStats.ALL.completed}/{cefrStats.ALL.total}</p>
-                                <p className="text-[10px] text-slate-400 font-bold mt-0.5">ইউনিট সম্পন্ন ({cefrStats.ALL.pct}%)</p>
+                                <p className="text-[10px] text-slate-400 font-bold mt-0.5">Unit সম্পন্ন ({cefrStats.ALL.pct}%)</p>
                             </div>
                         </div>
                     </div>
@@ -437,20 +453,20 @@ export default function SpokenEnglishDashboard() {
 
             {/* Unified Navigation Switcher Bar */}
             <div className="mx-auto max-w-6xl px-4 -mt-4 relative z-20">
-                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-md grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-1.5">
+                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-md flex flex-wrap lg:grid lg:grid-cols-7 gap-1.5">
                     <button
                         type="button"
                         onClick={() => setActiveView('path')}
-                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
+                        className={`flex-1 min-w-[130px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'path' ? 'bg-slate-900 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
-                        🎓 {curriculumTotals.units} কোর্স মডিউল
+                        🎓 {curriculumTotals.units} Modules
                     </button>
                     <button
                         type="button"
                         onClick={() => setActiveView('fluency')}
-                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
+                        className={`flex-1 min-w-[130px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'fluency' ? 'bg-teal-700 text-white shadow-xs' : 'text-slate-700 hover:bg-teal-50'
                         }`}
                     >
@@ -459,7 +475,7 @@ export default function SpokenEnglishDashboard() {
                     <button
                         type="button"
                         onClick={() => setActiveView('tense')}
-                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
+                        className={`flex-1 min-w-[130px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'tense' ? 'bg-amber-500 text-slate-950 shadow-xs' : 'text-slate-700 hover:bg-amber-50'
                         }`}
                     >
@@ -468,38 +484,38 @@ export default function SpokenEnglishDashboard() {
                     <button
                         type="button"
                         onClick={() => setActiveView('oxford')}
-                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
+                        className={`flex-1 min-w-[130px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'oxford' ? 'bg-blue-600 text-white shadow-xs' : 'text-slate-600 hover:bg-blue-50'
                         }`}
                     >
-                        🇬🇧 Oxford ৬-বই
+                        📘 Oxford ৬-বই
                     </button>
                     <button
                         type="button"
                         onClick={() => setActiveView('practice')}
-                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
+                        className={`flex-1 min-w-[130px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'practice' ? 'bg-emerald-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
-                        🔥 ৭-মোড প্র্যাকটিস
+                        🔥 ৭-Mode Practice
                     </button>
                     <button
                         type="button"
                         onClick={() => setActiveView('missions')}
-                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
+                        className={`flex-1 min-w-[130px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'missions' ? 'bg-cyan-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
-                        📅 মিশন ({completedMissionCount}/{dailyMissions.length})
+                        📅 Mission ({completedMissionCount}/{dailyMissions.length})
                     </button>
                     <button
                         type="button"
                         onClick={() => setActiveView('labs')}
-                        className={`py-2.5 px-2 rounded-xl text-[11px] sm:text-xs font-black transition cursor-pointer ${
+                        className={`flex-1 min-w-[120px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'labs' ? 'bg-indigo-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
-                        🧪 ৪৮+ ল্যাব
+                        🧪 ৪৮+ Lab
                     </button>
                 </div>
             </div>
@@ -508,58 +524,67 @@ export default function SpokenEnglishDashboard() {
             {activeView === 'path' && (
                 <div id="curriculum-path" className="mx-auto max-w-6xl px-4 pt-6 space-y-5">
                     {/* Specialization Progress + Digital/Hardcopy Certificate Banner */}
-                    <div className="rounded-3xl border border-indigo-200 bg-white p-4 sm:p-5 shadow-2xs flex flex-wrap items-center justify-between gap-4">
-                        <div className="flex items-start gap-3.5 min-w-0 flex-1">
-                            <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-indigo-600 to-blue-700 text-white flex items-center justify-center shrink-0 shadow-sm">
-                                <Award size={24} />
-                            </div>
-                            <div className="min-w-0 flex-1">
-                                <div className="flex items-center gap-2 flex-wrap">
-                                    <span className="px-2.5 py-0.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-800 text-[10px] font-black uppercase">
-                                        Professional Spoken Specialization · 5 Courses
-                                    </span>
-                                    <span className="text-xs font-black text-emerald-700">
-                                        {cefrStats.ALL.completed}/{cefrStats.ALL.total} Modules ({cefrStats.ALL.pct}%)
-                                    </span>
+                    <div className="rounded-3xl border border-indigo-200 bg-white p-5 sm:p-6 shadow-2xs flex flex-col gap-4">
+                        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                            <div className="flex items-start gap-3.5 min-w-0 flex-1">
+                                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-indigo-600 to-blue-700 text-white flex items-center justify-center shrink-0 shadow-sm">
+                                    <Award size={24} />
                                 </div>
-                                <h2 className="text-base sm:text-lg font-black text-slate-900 mt-1">
-                                    Complete Spoken English Course (A1 → C1) + Verified Certificate
-                                </h2>
-                                <div className="w-full max-w-md h-2 rounded-full bg-slate-100 overflow-hidden mt-2">
-                                    <div
-                                        className="h-full bg-gradient-to-r from-indigo-600 via-blue-600 to-emerald-500 rounded-full transition-all"
-                                        style={{ width: `${cefrStats.ALL.pct}%` }}
-                                    />
+                                <div className="min-w-0 flex-1">
+                                    <div className="flex items-center gap-2 flex-wrap">
+                                        <span className="px-3 py-0.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-800 text-xs font-black uppercase">
+                                            Professional Spoken Specialization · 5 Courses
+                                        </span>
+                                        <span className="text-xs sm:text-sm font-black text-emerald-700">
+                                            {cefrStats.ALL.completed}/{cefrStats.ALL.total} Modules ({cefrStats.ALL.pct}%)
+                                        </span>
+                                    </div>
+                                    <h2 className="text-base sm:text-xl font-black text-slate-900 mt-1.5 leading-snug">
+                                        Complete Spoken English Course (A1 → C1) + Verified Certificate
+                                    </h2>
+                                    <div className="w-full max-w-xl h-2.5 rounded-full bg-slate-100 overflow-hidden mt-2.5">
+                                        <div
+                                            className="h-full bg-gradient-to-r from-indigo-600 via-blue-600 to-emerald-500 rounded-full transition-all"
+                                            style={{ width: `${cefrStats.ALL.pct}%` }}
+                                        />
+                                    </div>
                                 </div>
                             </div>
+
+                            <Link
+                                href="/dashboard/certificate"
+                                className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:brightness-105 text-slate-950 text-xs sm:text-sm font-black shadow-xs inline-flex items-center justify-center gap-1.5 transition shrink-0 self-start sm:self-center"
+                            >
+                                🏆 Certificate ↗
+                            </Link>
                         </div>
 
-                        <div className="flex flex-wrap items-center gap-2">
+                        <div className="flex flex-wrap items-center gap-2.5 pt-3 border-t border-slate-100">
+                            <Link
+                                href="/dashboard/spoken-english/pos-mastery"
+                                className="px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-900 text-xs font-black inline-flex items-center gap-1.5 transition"
+                            >
+                                🧊 3D Parts of Speech & Word-Mark ↗
+                            </Link>
                             <Link
                                 href="/dashboard/spoken-english/preposition-sheets"
-                                className="px-3.5 py-2.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-900 text-xs font-black inline-flex items-center gap-1.5 transition"
+                                className="px-3.5 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-900 text-xs font-black inline-flex items-center gap-1.5 transition"
                             >
-                                🖼️ Preposition ১০০ শিট ↗
+                                🖼️ Preposition ১০০ Sheet ↗
                             </Link>
                             <Link
                                 href="/dashboard/spoken-english/expressions-100"
-                                className="px-3.5 py-2.5 rounded-xl bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-900 text-xs font-black inline-flex items-center gap-1.5 transition"
+                                className="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-900 text-xs font-black inline-flex items-center gap-1.5 transition"
                             >
-                                🔥 ১০০ নেটিভ এক্সপ্রেশন ↗
+                                🔥 ১০০ Native Expression ↗
                             </Link>
                             <button
                                 type="button"
                                 onClick={() => setActiveView('fluency')}
-                                className="px-3.5 py-2.5 rounded-xl bg-teal-50 hover:bg-teal-100 border border-teal-200 text-teal-900 text-xs font-black cursor-pointer transition"
+                                className="px-3.5 py-2 rounded-xl bg-teal-50 hover:bg-teal-100 border border-teal-200 text-teal-900 text-xs font-black cursor-pointer transition"
                             >
                                 ⚡ ৫০০ সহজ বাক্য
                             </button>
-                            <Link
-                                href="/dashboard/certificate"
-                                className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:brightness-105 text-slate-950 text-xs font-black shadow-xs inline-flex items-center gap-1.5 transition"
-                            >
-                                🏆 সার্টিফিকেট ↗
-                            </Link>
                         </div>
                     </div>
 
@@ -579,16 +604,24 @@ export default function SpokenEnglishDashboard() {
                                     </h3>
                                 </div>
                                 <p className="text-[11px] text-slate-700 mt-0.5">
-                                    ট্রেইনারের আসল অডিও রেকর্ডিংয়ের জন্য রিজার্ভ রাখা হয়েছে। Course 1 (Unit 1) থেকে মূল কোর্স শুরু করুন।
+                                    Trainer-এর আসল Audio রেকর্ডিংয়ের জন্য রিজার্ভ রাখা হয়েছে। Course 1 (Unit 1) থেকে মূল Course শুরু করুন।
                                 </p>
                             </div>
                         </div>
-                        <Link
-                            href="/learn/foundations/sounds"
-                            className="px-3 py-1.5 rounded-xl bg-white border border-amber-300 text-amber-900 text-xs font-extrabold hover:bg-amber-100 transition shrink-0"
-                        >
-                            Foundation Preview →
-                        </Link>
+                        <div className="flex flex-wrap items-center gap-2">
+                            <Link
+                                href="/dashboard/spoken-english/phonics-books"
+                                className="px-3.5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold transition shrink-0"
+                            >
+                                📚 Phonics ৪ Books (১০ পাতা ফ্রি · ৳১৯৯) →
+                            </Link>
+                            <Link
+                                href="/learn/foundations/sounds"
+                                className="px-3 py-2 rounded-xl bg-white border border-amber-300 text-amber-900 text-xs font-extrabold hover:bg-amber-100 transition shrink-0"
+                            >
+                                Foundation Preview →
+                            </Link>
+                        </div>
                     </div>
 
                     {/* Coursera Two-Pane Layout: Left Sticky Course Track Outline + Right Active Course Modules */}
@@ -650,7 +683,7 @@ export default function SpokenEnglishDashboard() {
                                 >
                                     <div>
                                         <span className="text-[10px] font-black text-amber-800 block">FINAL MILESTONE</span>
-                                        <p className="text-xs font-black text-slate-900">🏆 সার্টিফিকেট ও হার্ডকপি</p>
+                                        <p className="text-xs font-black text-slate-900">🏆 Certificate ও Hardcopy</p>
                                     </div>
                                     <ArrowUpRight size={15} className="text-amber-700 shrink-0" />
                                 </Link>
@@ -672,7 +705,7 @@ export default function SpokenEnglishDashboard() {
                                             </div>
                                             <div className="min-w-[140px]">
                                                 <div className="flex justify-between text-[11px] font-extrabold text-slate-600 mb-1">
-                                                    <span>কোর্স অগ্রগতি</span>
+                                                    <span>Course অগ্রগতি</span>
                                                     <span>{stat.completed}/{stat.total} ({stat.pct}%)</span>
                                                 </div>
                                                 <div className="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
@@ -688,7 +721,7 @@ export default function SpokenEnglishDashboard() {
                                         <div className="space-y-2.5">
                                             {unitsInLevel.map((unit) => {
                                                 const isDone = completedUnits.includes(unit.id);
-                                                const unlocked = isUnitAccessible(unit, isTrial);
+                                                const unlocked = isUnitAccessible(unit, isSpokenTrial);
                                                 const masteryCount = Math.min(100, (unitMasteryMap[unit.id] || []).length);
                                                 return (
                                                     <div
@@ -722,7 +755,7 @@ export default function SpokenEnglishDashboard() {
                                                                         </span>
                                                                     ) : !isDone ? (
                                                                         <span className="text-[10px] font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">
-                                                                            {unit.isFreePreview ? 'ফ্রি প্রিভিউ' : 'আনলকড'}
+                                                                            {unit.isFreePreview ? 'ফ্রি Preview' : 'Unlocked'}
                                                                         </span>
                                                                     ) : null}
                                                                 </div>
@@ -733,13 +766,13 @@ export default function SpokenEnglishDashboard() {
                                                                     {unit.subtitleBn}
                                                                 </p>
                                                                 <div className="flex flex-wrap gap-1.5 mt-2 text-[10px] font-bold text-slate-500">
-                                                                    <span className="px-2 py-0.5 rounded-md bg-indigo-50 border border-indigo-200 text-indigo-800">📘 লেকচার শিট</span>
+                                                                    <span className="px-2 py-0.5 rounded-md bg-indigo-50 border border-indigo-200 text-indigo-800">📘 Lecture Sheet</span>
                                                                     <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">📖 ২০ শব্দ</span>
-                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">🧩 ২৫ বাক্য+টাইপিং</span>
-                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">📝 ৪০ কুইজ</span>
-                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">🎤 ১৫ স্পিকিং</span>
+                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">🧩 ২৫ বাক্য+Typing</span>
+                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">📝 ৪০ Quiz</span>
+                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">🎤 ১৫ Speaking</span>
                                                                     <span className={`px-2 py-0.5 rounded-md border ${masteryCount > 0 ? 'bg-emerald-50 border-emerald-200 text-emerald-800' : 'bg-white border-slate-200 text-slate-500'}`}>
-                                                                        ✓ মাস্টারি {masteryCount}/100
+                                                                        ✓ Mastery {masteryCount}/100
                                                                     </span>
                                                                 </div>
                                                             </div>
@@ -760,11 +793,11 @@ export default function SpokenEnglishDashboard() {
                                                                 {unlocked ? (
                                                                     <>
                                                                         <Play size={13} fill="currentColor" />
-                                                                        {isDone ? 'রিভিউ করুন' : 'শুরু করুন (৬ ধাপ)'}
+                                                                        {isDone ? 'Review করুন' : 'শুরু করুন (৬ ধাপ)'}
                                                                     </>
                                                                 ) : (
                                                                     <>
-                                                                        <Lock size={13} /> সাবস্ক্রিপশনে খুলুন
+                                                                        <Lock size={13} /> Subscription-এ খুলুন
                                                                     </>
                                                                 )}
                                                             </button>
@@ -773,7 +806,7 @@ export default function SpokenEnglishDashboard() {
                                                                 title={unit.deepLabLabel}
                                                                 className="px-3 py-2 rounded-xl border border-slate-200 bg-[#FAF9F6] hover:bg-indigo-50 text-indigo-700 text-[11px] font-black shrink-0"
                                                             >
-                                                                সম্পূরক ল্যাব ↗
+                                                                সম্পূরক Lab ↗
                                                             </Link>
                                                         </div>
                                                     </div>
@@ -827,8 +860,8 @@ export default function SpokenEnglishDashboard() {
                                 <span className="bg-teal-100 text-teal-800 text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full">
                                     DAILY CHALLENGE
                                 </span>
-                                <h2 className="text-xl font-black text-slate-900 mt-1">আজকের ডেইলি স্পিকিং মিশন</h2>
-                                <p className="text-xs text-slate-500">প্রতিটি মিশন শেষ করলে +২৫ XP ও ডেইলি স্ট্রিক বজায় থাকবে</p>
+                                <h2 className="text-xl font-black text-slate-900 mt-1">আজকের Daily Speaking Mission</h2>
+                                <p className="text-xs text-slate-500">প্রতিটি Mission শেষ করলে +২৫ XP ও Daily Streak বজায় থাকবে</p>
                             </div>
                             <span className="text-sm font-black text-teal-700">{completedMissionCount}/{dailyMissions.length} সম্পন্ন</span>
                         </div>
@@ -891,7 +924,7 @@ export default function SpokenEnglishDashboard() {
                             type="text"
                             value={toolSearch}
                             onChange={(e) => setToolSearch(e.target.value)}
-                            placeholder="ল্যাব, গ্রামার, টেস্ট বা কনভারসেশন খুঁজুন..."
+                            placeholder="Lab, Grammar, Test বা Conversation খুঁজুন..."
                             className="flex-1 bg-transparent text-sm font-bold text-slate-900 outline-none"
                         />
                     </div>
@@ -927,7 +960,7 @@ export default function SpokenEnglishDashboard() {
                                                 </p>
                                             </div>
                                             <span className="text-xs font-black text-indigo-700 inline-flex items-center gap-1">
-                                                প্র্যাকটিস শুরু করুন <ArrowUpRight size={14} />
+                                                Practice শুরু করুন <ArrowUpRight size={14} />
                                             </span>
                                         </Link>
                                     ))}
@@ -953,7 +986,7 @@ export default function SpokenEnglishDashboard() {
                                 {upgradePromptUnit.titleBn}
                             </h3>
                             <p className="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
-                                ফ্রি ট্রায়ালে আপনি A1 ইউনিট ১ ও ২ আনলিমিটেড প্র্যাকটিস করতে পারবেন। A1 থেকে C1 পর্যন্ত সম্পূর্ণ {curriculumTotals.units}টি গাইডেড মডিউল, ১০০টি পূর্ণাঙ্গ লেকচার শিট, ১০,০০০+ ইন্টারেক্টিভ ড্রিল, Preposition ১০০ ভিজ্যুয়াল শিট, ১০০ নেটিভ এক্সপ্রেশন ও ৪৮টি ল্যাব আনলক করতে **Spoken English Pro** সাবস্ক্রিপশন নিন।
+                                ফ্রি ট্রায়ালে আপনি A1 Unit ১ ও ২ আনলিমিটেড Practice করতে পারবেন। A1 থেকে C1 পর্যন্ত সম্পূর্ণ {curriculumTotals.units}টি গাইডেড Module, ১০০টি পূর্ণাঙ্গ Lecture Sheet, ১০,০০০+ Interactive ড্রিল, Preposition ১০০ Visual Sheet, ১০০ Native Expression ও ৪৮টি Lab Unlock করতে **Spoken English Pro** Subscription নিন।
                             </p>
                         </div>
                         <div className="grid gap-2.5 pt-1">
@@ -961,7 +994,7 @@ export default function SpokenEnglishDashboard() {
                                 href="/dashboard/payment?plan=spoken"
                                 className="w-full py-3 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-black text-sm shadow-md hover:brightness-105 transition"
                             >
-                                🔓 Spoken Pro আনলক করুন (৳১৯৯/মাস) →
+                                🔓 Spoken Pro Unlock করুন (৳১৯৯/মাস) →
                             </Link>
                             <button
                                 type="button"
@@ -989,7 +1022,7 @@ export default function SpokenEnglishDashboard() {
                         }`}
                     >
                         <span className="text-base leading-none mb-0.5">🎓</span>
-                        <span>১০০ কোর্স</span>
+                        <span>১০০ Course</span>
                     </button>
                     <button
                         type="button"
@@ -1009,7 +1042,7 @@ export default function SpokenEnglishDashboard() {
                         }`}
                     >
                         <span className="text-base leading-none mb-0.5">⭐</span>
-                        <span>৯-টেন্স</span>
+                        <span>৯-Tense</span>
                     </button>
                     <button
                         type="button"
@@ -1029,7 +1062,7 @@ export default function SpokenEnglishDashboard() {
                         }`}
                     >
                         <span className="text-base leading-none mb-0.5">🔥</span>
-                        <span>প্র্যাকটিস</span>
+                        <span>Practice</span>
                     </button>
                 </div>
             </nav>

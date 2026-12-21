@@ -79,21 +79,21 @@ export interface HomepageSettings {
 }
 
 export const DEFAULT_HOMEPAGE_SETTINGS: HomepageSettings = {
-    noticeText: '📢 নোটিশ: LearnCare Academy-র নতুন স্পেশাল ব্যাচে ভর্তি চলছে! Spoken English, Pronunciation Challenge & IELTS কোর্সে সীমিত সময়ের জন্য বিশেষ ছাড় পেতে আজই রেজিস্টার করুন। ওয়ান-টু-ওয়ান মেন্টরশিপের নতুন স্লট উন্মুক্ত!',
+    noticeText: '📢 নোটিশ: LearnCare Academy-র নতুন স্পেশাল Batch-এ ভর্তি চলছে! Spoken English, Pronunciation Challenge & IELTS Course-এ সীমিত সময়ের জন্য বিশেষ ছাড় পেতে আজই রেজিস্টার করুন। ওয়ান-টু-ওয়ান মেন্টরশিপের নতুন স্লট উন্মুক্ত!',
     hero: {
         badge: '🇧🇩 দেশের সেরা AI Spoken & IELTS লার্নিং প্ল্যাটফর্ম',
-        title: 'সহজ পদ্ধতিতে স্পোকেন ইংলিশ ও',
+        title: 'সহজ পদ্ধতিতে স্পোকেন English ও',
         highlightText: 'IELTS Band 7.5+ প্রস্তুতি',
-        subtitle: 'সঠিক ব্রিটিশ উচ্চারণ (IPA), New Headway ডিকটেশন, Cambridge 9-20 রিয়েল অডিও টেস্ট এবং AI স্পিকিং-রাইটিং মূল্যায়নে সাবলীল ইংরেজি শিখুন ঘরে বসেই।',
-        cta1Text: 'কোর্সসমূহ দেখুন',
+        subtitle: 'সঠিক ব্রিটিশ উচ্চারণ (IPA), New Headway Dictation, Cambridge 9-20 রিয়েল Audio Test এবং AI Speaking-Writing মূল্যায়নে সাবলীল ইংরেজি শিখুন ঘরে বসেই।',
+        cta1Text: 'Course-সমূহ দেখুন',
         cta1Link: '#courses',
-        cta2Text: 'স্পোকেন প্র্যাকটিস শুরু করুন',
+        cta2Text: 'স্পোকেন Practice শুরু করুন',
         cta2Link: '/dashboard/spoken-english',
     },
     spokenHub: {
         badge: 'AI SPOKEN ENGLISH HUB',
         title: 'Spoken English & Fluency Hub',
-        description: 'New Headway ডিকটেশন, ব্রিটিশ প্রোনাউন্সিয়েশন ল্যাব এবং রিয়েল-লাইফ কথোপকথন প্র্যাকটিসের মাধ্যমে আত্মবিশ্বাসের সাথে সাবলীল ইংরেজি বলা শিখুন।',
+        description: 'New Headway Dictation, ব্রিটিশ প্রোনাউন্সিয়েশন Lab এবং রিয়েল-লাইফ কথোপকথন Practice-এর মাধ্যমে আত্মবিশ্বাসের সাথে সাবলীল ইংরেজি বলা শিখুন।',
         features: [
             'New Headway Dictation & Shadowing Mode',
             'Smart Pronunciation Lab with Live Speech Evaluation',
@@ -106,7 +106,7 @@ export const DEFAULT_HOMEPAGE_SETTINGS: HomepageSettings = {
     ieltsHub: {
         badge: 'CAMBRIDGE IELTS ACADEMIC',
         title: 'Cambridge IELTS Preparation Hub',
-        description: 'Cambridge Books 9-20 এর প্রতিটি টেস্টের প্যাসেজ ও রিয়েল অডিওর সাথে সম্পূর্ণ প্রস্তুতি নিন। ব্যান্ড স্কোর প্রেডিকশন এবং রাইটিং-স্পিকিং এআই মূল্যায়ন।',
+        description: 'Cambridge Books 9-20 এর প্রতিটি Test-এর প্যাসেজ ও রিয়েল Audio-র সাথে সম্পূর্ণ প্রস্তুতি নিন। Band Score প্রেডিকশন এবং Writing-Speaking এআই মূল্যায়ন।',
         features: [
             'Cambridge 9-20 Reading (Passages & Answers)',
             'Real MP3 Audio সহ Listening Practice Tests',
@@ -118,13 +118,13 @@ export const DEFAULT_HOMEPAGE_SETTINGS: HomepageSettings = {
     },
     coursesSection: {
         badge: 'PREMIUM COURSES',
-        title: 'আমাদের জনপ্রিয় কোর্সসমূহ',
-        subtitle: 'আপনার লক্ষ্য অনুযায়ী সঠিক কোর্সটি নির্বাচন করুন',
+        title: 'আমাদের জনপ্রিয় Course-সমূহ',
+        subtitle: 'আপনার লক্ষ্য অনুযায়ী সঠিক Course-টি নির্বাচন করুন',
         items: [
             {
                 id: 'mentorship',
                 title: 'One-on-One English Mentorship',
-                subtitle: 'ব্যক্তিগত কেয়ার ও ডেডিকেটেড মেন্টরশিপের মাধ্যমে স্পিকিং, রিডিং ও রাইটিং দক্ষতা বাড়ানোর স্পেশাল প্রোগ্রাম।',
+                subtitle: 'ব্যক্তিগত কেয়ার ও ডেডিকেটেড মেন্টরশিপের মাধ্যমে Speaking, Reading ও Writing দক্ষতা বাড়ানোর স্পেশাল প্রোগ্রাম।',
                 image: '/images/ielts.png',
                 price: '50,000',
                 originalPrice: null,
@@ -137,7 +137,7 @@ export const DEFAULT_HOMEPAGE_SETTINGS: HomepageSettings = {
             {
                 id: 'bootcamp',
                 title: 'Premium Spoken English & Pronunciation Challenge (90-Day Bootcamp)',
-                subtitle: '৯০ দিনের চ্যালেঞ্জে সঠিক ব্রিটিশ উচ্চারণ এবং স্মার্ট স্পোকেন ইংলিশ মাস্টার করার স্পেশাল বুটক্যাম্প কোর্স।',
+                subtitle: '৯০ দিনের চ্যালেঞ্জে সঠিক ব্রিটিশ উচ্চারণ এবং Smart স্পোকেন English মাস্টার করার স্পেশাল বুটক্যাম্প Course।',
                 image: '/images/bootcamp.png',
                 price: '10,000',
                 originalPrice: '15,000',
@@ -150,7 +150,7 @@ export const DEFAULT_HOMEPAGE_SETTINGS: HomepageSettings = {
             {
                 id: 'oxford3000-mastery',
                 title: 'Oxford 3000™ Vocabulary Mastery: IPA & Live Strategy Sessions',
-                subtitle: 'আন্তর্জাতিক ব্রিটিশ ফনেটিক্স (IPA) ও বাস্তব ব্যবহারের মাধ্যমে বহুল ব্যবহৃত ৩০০০ শব্দ আয়ত্ত করার কোর্স।',
+                subtitle: 'আন্তর্জাতিক ব্রিটিশ ফনেটিক্স (IPA) ও বাস্তব ব্যবহারের মাধ্যমে বহুল ব্যবহৃত ৩০০০ শব্দ আয়ত্ত করার Course।',
                 image: '/images/oxford-vocabulary.png',
                 price: '149',
                 originalPrice: '2,500',
@@ -163,17 +163,17 @@ export const DEFAULT_HOMEPAGE_SETTINGS: HomepageSettings = {
         ]
     },
     whyChooseUs: {
-        title: 'কেন আমাদের ইংরেজি কোর্সে যোগ দেবেন?',
+        title: 'কেন আমাদের ইংরেজি Course-এ যোগ দেবেন?',
         subtitle: 'প্রচলিত মুখস্থ পদ্ধতি নয়, আধুনিক ও বাস্তবসম্মত উপায়ে ইংরেজি শিখুন',
         cards: [
             {
                 title: 'টাইম সেভিং ডিজাইন',
-                description: 'অহেতুক গ্রামার বা অপ্রয়োজনীয় টপিক পড়ে সময় নষ্ট করার দিন শেষ। প্রতিটি কোর্স সাজানো হয়েছে শিক্ষার্থীর বাস্তব প্রয়োজন এবং বর্তমান লেভেল অনুযায়ী।',
+                description: 'অহেতুক Grammar বা অপ্রয়োজনীয় Topic পড়ে সময় নষ্ট করার দিন শেষ। প্রতিটি Course সাজানো হয়েছে শিক্ষার্থীর বাস্তব প্রয়োজন এবং বর্তমান Level অনুযায়ী।',
                 badge: 'FAST'
             },
             {
-                title: 'জিরো থেকে কনফিডেন্স',
-                description: 'আপনি ইংরেজিতে একদম কাঁচা? কোনো সমস্যা নেই! আমাদের শেখানোর প্রসেসে একদম বেসিক লেভেলের শিক্ষার্থীও ধাপে ধাপে আত্মবিশ্বাস খুঁজে পায়।',
+                title: 'জিরো থেকে Confidence',
+                description: 'আপনি ইংরেজিতে একদম কাঁচা? কোনো সমস্যা নেই! আমাদের শেখানোর প্রসেসে একদম Basic Level-এর শিক্ষার্থীও ধাপে ধাপে আত্মবিশ্বাস খুঁজে পায়।',
                 badge: 'BASIC'
             },
             {
@@ -196,7 +196,7 @@ export const DEFAULT_HOMEPAGE_SETTINGS: HomepageSettings = {
         stat3Value: '4.9 / 5.0',
         stat3Label: 'শিক্ষার্থী রেটিং',
         stat4Value: '24/7',
-        stat4Label: 'এআই লার্নিং সাপোর্ট'
+        stat4Label: 'এআই লার্নিং Support'
     },
     contact: {
         whatsappNumber: '01714740430',
@@ -206,7 +206,7 @@ export const DEFAULT_HOMEPAGE_SETTINGS: HomepageSettings = {
         youtubeUrl: 'https://youtube.com/@learncarebd',
         tiktokUrl: 'https://www.tiktok.com/@learncareacademy',
         instagramUrl: 'https://www.instagram.com/learncarebd',
-        footerAbout: 'ইংরেজি শেখা ও ক্যারিয়ার গড়ার লক্ষ্যে তৈরি নির্ভরযোগ্য এআই একাডেমি ও লার্নিং প্ল্যাটফর্ম।',
+        footerAbout: 'ইংরেজি শেখা ও ক্যারিয়ার গড়ার লক্ষ্যে তৈরি নির্ভরযোগ্য এআই Academy ও লার্নিং প্ল্যাটফর্ম।',
         footerCopyright: '© 2026 Learncare Academy | Powered by Learncare Academy & Gemini AI'
     }
 };

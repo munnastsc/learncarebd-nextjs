@@ -93,13 +93,13 @@ function AcademyLabsPortalContent() {
                             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:text-slate-900 hover:border-slate-300 transition shadow-2xs"
                         >
                             <ArrowLeft size={14} />
-                            <span>স্পোকেন ইংলিশ হাব</span>
+                            <span>স্পোকেন English হাব</span>
                         </Link>
                         <div className="h-5 w-px bg-slate-200 hidden sm:block" />
                         <div>
                             <p className="text-xs font-black uppercase tracking-wider text-teal-700">LearnCare Academy</p>
                             <h1 className="text-sm sm:text-base font-black text-slate-900">
-                                Interactive Master Labs & Lecture Sheets (৪৮টি স্পেশাল মডিউল)
+                                Interactive Master Labs & Lecture Sheets (৪৮টি স্পেশাল Module)
                             </h1>
                         </div>
                     </div>
@@ -128,11 +128,11 @@ function AcademyLabsPortalContent() {
 
                     <div className="max-w-3xl space-y-2">
                         <h2 className="text-2xl sm:text-4xl font-black text-white tracking-tight leading-snug">
-                            লার্ন কেয়ার একাডেমি স্পোকেন ইংলিশ মাস্টার ল্যাবস
+                            লার্ন কেয়ার Academy স্পোকেন English মাস্টার Labs
                         </h2>
                         <p className="text-slate-300 text-sm sm:text-base font-medium leading-relaxed">
-                            ১০০ ও ২০০ রিয়েল-লাইফ কথোপকথন, ৩০০ স্পোকেন বাক্য ও ৩টি করে বিকল্প, কজেটিভ ভার্বস মাস্টার ল্যাব, স্পোকেন প্যাসিভ ভয়েস মেগা ল্যাব, ১২টি টেন্স প্র্যাকটিস শিট,
-                            ৫০০ ভার্ব কনজুগেশন ইঞ্জিন এবং ২২টি মোডাল ভার্ব মাস্টার এনসাইক্লোপিডিয়া — সব এখন একটি সুবিন্যস্ত পোর্টালে!
+                            ১০০ ও ২০০ রিয়েল-লাইফ কথোপকথন, ৩০০ স্পোকেন বাক্য ও ৩টি করে বিকল্প, Causative Verbs Master Lab, স্পোকেন Passive ভয়েস Mega Lab, ১২টি Tense Practice Sheet,
+                            ৫০০ Verb কনজুগেশন ইঞ্জিন এবং ২২টি Modal Verb মাস্টার Encyclopedia — সব এখন একটি সুবিন্যস্ত Portal-এ!
                         </p>
                     </div>
 
@@ -140,19 +140,19 @@ function AcademyLabsPortalContent() {
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
                         <div className="p-3.5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-xs">
                             <p className="text-2xl font-black text-teal-400">৪৮টি</p>
-                            <p className="text-xs text-slate-300 font-medium">ইন্টারেক্টিভ ল্যাব ও শিট</p>
+                            <p className="text-xs text-slate-300 font-medium">Interactive Lab ও Sheet</p>
                         </div>
                         <div className="p-3.5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-xs">
                             <p className="text-2xl font-black text-indigo-400">৩০০+</p>
-                            <p className="text-xs text-slate-300 font-medium">রিয়েল-লাইফ কনভারসেশন</p>
+                            <p className="text-xs text-slate-300 font-medium">রিয়েল-লাইফ Conversation</p>
                         </div>
                         <div className="p-3.5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-xs">
                             <p className="text-2xl font-black text-amber-400">৫০০</p>
-                            <p className="text-xs text-slate-300 font-medium">ভার্বস কনজুগেশন ইঞ্জিন</p>
+                            <p className="text-xs text-slate-300 font-medium">Verbs কনজুগেশন ইঞ্জিন</p>
                         </div>
                         <div className="p-3.5 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-xs">
                             <p className="text-2xl font-black text-rose-400">২২টি</p>
-                            <p className="text-xs text-slate-300 font-medium">মোডাল ভার্বস এনসাইক্লোপিডিয়া</p>
+                            <p className="text-xs text-slate-300 font-medium">Modal Verbs Encyclopedia</p>
                         </div>
                     </div>
                 </div>
@@ -165,9 +165,9 @@ function AcademyLabsPortalContent() {
                 <section className="space-y-4">
                     <div className="flex items-center justify-between">
                         <div>
-                            <span className="text-xs font-black uppercase text-indigo-600 tracking-wider">স্পটলাইট ল্যাবস</span>
+                            <span className="text-xs font-black uppercase text-indigo-600 tracking-wider">স্পটলাইট Labs</span>
                             <h3 className="text-lg sm:text-xl font-black text-slate-900">
-                                🌟 ফ্ল্যাগশিপ মেগা ল্যাবস ও মাস্টারক্লাস
+                                🌟 Flagship Mega Labs ও Masterclass
                             </h3>
                         </div>
                         <span className="text-xs font-bold text-slate-500 bg-white px-3 py-1 rounded-full border border-slate-200">
@@ -223,7 +223,7 @@ function AcademyLabsPortalContent() {
                                                 className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-[#5B4DFB] text-white text-xs font-black hover:bg-indigo-600 transition shadow-2xs"
                                             >
                                                 <Play size={13} className="fill-white" />
-                                                <span>ল্যাব শুরু করুন</span>
+                                                <span>Lab শুরু করুন</span>
                                             </Link>
                                             <a
                                                 href={`/academy-labs/${encodeURIComponent(item.filename)}`}
@@ -249,7 +249,7 @@ function AcademyLabsPortalContent() {
                         <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400" size={18} />
                         <input
                             type="text"
-                            placeholder="টেন্স, মোডাল, কনভারসেশন বা টপিকের নাম দিয়ে খুঁজুন (Search by title, topic, verb, rule)..."
+                            placeholder="Tense, Modal, Conversation বা Topic-এর নাম দিয়ে খুঁজুন (Search by title, topic, verb, rule)..."
                             value={searchQuery}
                             onChange={(e) => setSearchQuery(e.target.value)}
                             className="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-slate-50 border border-slate-200 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white transition"
@@ -286,7 +286,7 @@ function AcademyLabsPortalContent() {
 
                     {/* Level Pills */}
                     <div className="flex flex-wrap items-center gap-2 pt-1 text-xs font-bold text-slate-500">
-                        <span>লেভেল নির্বাচন:</span>
+                        <span>Level নির্বাচন:</span>
                         {['all', 'Beginner', 'Intermediate', 'Advanced'].map((lvl) => (
                             <button
                                 key={lvl}
@@ -297,11 +297,11 @@ function AcademyLabsPortalContent() {
                                         : 'bg-slate-100 hover:bg-slate-200 text-slate-600'
                                 }`}
                             >
-                                {lvl === 'all' ? 'সকল লেভেল' : lvl}
+                                {lvl === 'all' ? 'সকল Level' : lvl}
                             </button>
                         ))}
                         <span className="ml-auto text-slate-400 text-xs">
-                            পাওয়া গেছে: <b className="text-slate-800">{filteredLabs.length}</b>টি মডিউল
+                            পাওয়া গেছে: <b className="text-slate-800">{filteredLabs.length}</b>টি Module
                         </span>
                     </div>
                 </section>
@@ -371,14 +371,14 @@ function AcademyLabsPortalContent() {
                                                 className="flex-1 text-center py-2 px-3 rounded-xl bg-slate-900 hover:bg-[#5B4DFB] text-white text-xs font-black transition flex items-center justify-center gap-1.5 shadow-2xs"
                                             >
                                                 <Play size={12} className="fill-white" />
-                                                <span>ল্যাব খুলুন</span>
+                                                <span>Lab খুলুন</span>
                                             </Link>
                                             <a
                                                 href={`/academy-labs/${encodeURIComponent(item.filename)}`}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                                 className="p-2 rounded-xl bg-slate-100 text-slate-600 hover:text-slate-900 hover:bg-slate-200 transition"
-                                                title="নতুন ফুল পেজ ট্যাবে খুলুন"
+                                                title="নতুন ফুল Page ট্যাবে খুলুন"
                                             >
                                                 <ExternalLink size={14} />
                                             </a>
@@ -387,7 +387,7 @@ function AcademyLabsPortalContent() {
                                                     href={item.pdfUrl}
                                                     download
                                                     className="p-2 rounded-xl bg-amber-50 text-amber-700 hover:bg-amber-100 border border-amber-200 transition"
-                                                    title="পিডিএফ লেকচার শিট ডাউনলোড করুন"
+                                                    title="PDF Lecture Sheet Download করুন"
                                                 >
                                                     <Download size={14} />
                                                 </a>
@@ -402,13 +402,13 @@ function AcademyLabsPortalContent() {
                     {filteredLabs.length === 0 && (
                         <div className="text-center py-16 bg-white rounded-3xl border border-slate-200 space-y-3">
                             <p className="text-3xl">🔍</p>
-                            <h4 className="text-base font-black text-slate-800">কোনো মডিউল পাওয়া যায়নি</h4>
+                            <h4 className="text-base font-black text-slate-800">কোনো Module পাওয়া যায়নি</h4>
                             <p className="text-xs text-slate-500">অনুগ্রহ করে ভিন্ন কোনো শব্দ বা ক্যাটাগরি দিয়ে চেষ্টা করুন।</p>
                             <button
                                 onClick={() => { setSearchQuery(''); setSelectedCategory('all'); setSelectedLevel('all'); }}
                                 className="px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold"
                             >
-                                ফিল্টার রিসেট করুন
+                                Filter Reset করুন
                             </button>
                         </div>
                     )}

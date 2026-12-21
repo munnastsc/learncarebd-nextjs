@@ -105,13 +105,13 @@ function LabViewerContent() {
                         className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:text-slate-900 hover:border-slate-300 transition flex-shrink-0 shadow-2xs"
                     >
                         <ArrowLeft size={14} />
-                        <span className="hidden sm:inline">সকল ল্যাব</span>
+                        <span className="hidden sm:inline">সকল Lab</span>
                     </Link>
 
                     <div className="min-w-0">
                         <div className="flex items-center gap-1.5 sm:gap-2">
                             <span className="hidden xs:inline-block text-[10px] font-black px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-200 flex-shrink-0">
-                                {activeItem?.badge || 'মাস্টার ল্যাব'}
+                                {activeItem?.badge || 'Master Lab'}
                             </span>
                             <h1 className="text-xs sm:text-sm font-black text-slate-900 truncate">
                                 {activeItem?.titleBn || activeItem?.title}
@@ -160,10 +160,10 @@ function LabViewerContent() {
                             href={activeItem.pdfUrl}
                             download
                             className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-50 text-amber-800 border border-amber-200 text-xs font-bold hover:bg-amber-100 transition"
-                            title="লেকচার শিট পিডিএফ ডাউনলোড করুন"
+                            title="Lecture Sheet PDF Download করুন"
                         >
                             <Download size={14} />
-                            <span className="hidden md:inline">পিডিএফ</span>
+                            <span className="hidden md:inline">PDF</span>
                         </a>
                     )}
 
@@ -195,7 +195,7 @@ function LabViewerContent() {
                     <div className="absolute inset-0 bg-[#FAF9F6] flex flex-col items-center justify-center gap-3 text-slate-700 z-20">
                         <div className="w-9 h-9 border-4 border-indigo-600 border-t-transparent rounded-full animate-spin" />
                         <p className="text-xs font-bold text-slate-600 animate-pulse">
-                            ইন্টারেক্টিভ ল্যাব লোড হচ্ছে...
+                            Interactive Lab লোড হচ্ছে...
                         </p>
                     </div>
                 )}

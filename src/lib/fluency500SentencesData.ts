@@ -13,7 +13,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 1,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি একমত।",
     "slowEn": "I... agree.",
     "en": "I agree."
@@ -22,7 +22,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 2,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি কথা দিচ্ছি।",
     "slowEn": "I... promise.",
     "en": "I promise."
@@ -31,7 +31,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 3,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমাকে বিশ্বাস করো।",
     "slowEn": "Trust... me.",
     "en": "Trust me."
@@ -40,7 +40,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 4,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমার কথা শোনো।",
     "slowEn": "Listen... to... me.",
     "en": "Listen to me."
@@ -49,7 +49,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 5,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "কোনোভাবেই না।",
     "slowEn": "No... way.",
     "en": "No way."
@@ -58,7 +58,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 6,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমিও।",
     "slowEn": "Me... too.",
     "en": "Me too."
@@ -67,7 +67,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 7,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এখনো না।",
     "slowEn": "Not... yet.",
     "en": "Not yet."
@@ -76,7 +76,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 8,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এখন না।",
     "slowEn": "Not... now.",
     "en": "Not now."
@@ -85,7 +85,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 9,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "কেন নয়?",
     "slowEn": "Why... not?",
     "en": "Why not?"
@@ -94,7 +94,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 10,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "ধারণা নেই।",
     "slowEn": "No... idea.",
     "en": "No idea."
@@ -103,7 +103,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 11,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "কে জানে?",
     "slowEn": "Who... knows?",
     "en": "Who knows?"
@@ -112,7 +112,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 12,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "সেটা ঠিক।",
     "slowEn": "That's... right.",
     "en": "That's right."
@@ -121,7 +121,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 13,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "ওটা ভুল।",
     "slowEn": "That's... wrong.",
     "en": "That's wrong."
@@ -130,7 +130,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 14,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এটা ঠিক আছে।",
     "slowEn": "It's... fine.",
     "en": "It's fine."
@@ -139,7 +139,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 15,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "তাতে কী?",
     "slowEn": "So... what?",
     "en": "So what?"
@@ -148,7 +148,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 16,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "খুবই খারাপ।",
     "slowEn": "Too... bad.",
     "en": "Too bad."
@@ -157,7 +157,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 17,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "ওটা ভুলে যাও।",
     "slowEn": "Forget... it.",
     "en": "Forget it."
@@ -166,7 +166,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 18,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এটা ছেড়ে দাও।",
     "slowEn": "Let... it... go.",
     "en": "Let it go."
@@ -175,7 +175,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 19,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এই পর্যন্তই।",
     "slowEn": "That's... all.",
     "en": "That's all."
@@ -184,7 +184,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 20,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "অবশ্যই।",
     "slowEn": "Of... course.",
     "en": "Of course."
@@ -193,7 +193,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 21,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "হতে পারে।",
     "slowEn": "Maybe.",
     "en": "Maybe."
@@ -202,7 +202,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 22,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "একদমই না।",
     "slowEn": "Not... at... all.",
     "en": "Not at all."
@@ -211,7 +211,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 23,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "কোনো সমস্যা নেই।",
     "slowEn": "No... problem.",
     "en": "No problem."
@@ -220,7 +220,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 24,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি জানি।",
     "slowEn": "I... know.",
     "en": "I know."
@@ -229,7 +229,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 25,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি জানি না।",
     "slowEn": "I... don't... know.",
     "en": "I don't know."
@@ -238,7 +238,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 26,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "জেগে ওঠো।",
     "slowEn": "Wake... up.",
     "en": "Wake up."
@@ -247,7 +247,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 27,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "বিছানা থেকে ওঠো।",
     "slowEn": "Get... up.",
     "en": "Get up."
@@ -256,7 +256,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 28,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "প্রস্তুত হও।",
     "slowEn": "Get... ready.",
     "en": "Get ready."
@@ -265,7 +265,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 29,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "মুখ ধোও।",
     "slowEn": "Wash... up.",
     "en": "Wash up."
@@ -274,7 +274,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 30,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "দাঁত মাজো।",
     "slowEn": "Brush... teeth.",
     "en": "Brush teeth."
@@ -283,7 +283,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 31,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "গোসল করো।",
     "slowEn": "Take... a... bath.",
     "en": "Take a bath."
@@ -292,7 +292,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 32,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "কাপড় পরো।",
     "slowEn": "Get... dressed.",
     "en": "Get dressed."
@@ -301,7 +301,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 33,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "চুল আঁচড়াও।",
     "slowEn": "Comb... hair.",
     "en": "Comb hair."
@@ -310,7 +310,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 34,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এটা খাও।",
     "slowEn": "Eat... this.",
     "en": "Eat this."
@@ -319,7 +319,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 35,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "পানি খাও।",
     "slowEn": "Drink... water.",
     "en": "Drink water."
@@ -328,7 +328,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 36,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আস্তে খাও।",
     "slowEn": "Eat... slowly.",
     "en": "Eat slowly."
@@ -337,7 +337,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 37,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমার পেট ভরা।",
     "slowEn": "I'm... full.",
     "en": "I'm full."
@@ -346,7 +346,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 38,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমার খিদে পেয়েছে।",
     "slowEn": "I'm... hungry.",
     "en": "I'm hungry."
@@ -355,7 +355,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 39,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমার তৃষ্ণা পেয়েছে।",
     "slowEn": "I'm... thirsty.",
     "en": "I'm thirsty."
@@ -364,7 +364,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 40,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এটা পরিষ্কার করো।",
     "slowEn": "Clean... it.",
     "en": "Clean it."
@@ -373,7 +373,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 41,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "গুছিয়ে নাও।",
     "slowEn": "Clean... up.",
     "en": "Clean up."
@@ -382,7 +382,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 42,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "বাড়ি যাও।",
     "slowEn": "Go... home.",
     "en": "Go home."
@@ -391,7 +391,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 43,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি বাড়ি এসেছি।",
     "slowEn": "I'm... home.",
     "en": "I'm home."
@@ -400,7 +400,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 44,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "ভালো করে ঘুমাও।",
     "slowEn": "Sleep... well.",
     "en": "Sleep well."
@@ -409,7 +409,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 45,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "শুভ সকাল।",
     "slowEn": "Good... morning.",
     "en": "Good morning."
@@ -418,7 +418,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 46,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "শুভ দুপুর।",
     "slowEn": "Good... afternoon.",
     "en": "Good afternoon."
@@ -427,7 +427,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 47,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "শুভ সন্ধ্যা।",
     "slowEn": "Good... evening.",
     "en": "Good evening."
@@ -436,7 +436,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 48,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "শুভ রাত্রি।",
     "slowEn": "Good... night.",
     "en": "Good night."
@@ -445,7 +445,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 49,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "দেরি হয়ে গেছে।",
     "slowEn": "It's... late.",
     "en": "It's late."
@@ -454,7 +454,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 50,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এখন ওঠার সময়।",
     "slowEn": "Time... to... wake... up.",
     "en": "Time to wake up."
@@ -463,7 +463,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 51,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "দরজা খোলো।",
     "slowEn": "Open... the... door.",
     "en": "Open the door."
@@ -472,7 +472,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 52,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "দরজা বন্ধ করো।",
     "slowEn": "Close... the... door.",
     "en": "Close the door."
@@ -481,7 +481,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 53,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "লাইট জ্বালাও।",
     "slowEn": "Turn... on... light.",
     "en": "Turn on light."
@@ -490,7 +490,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 54,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "লাইট বন্ধ করো।",
     "slowEn": "Turn... off... light.",
     "en": "Turn off light."
@@ -499,7 +499,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 55,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "ফ্যান ছাড়ো।",
     "slowEn": "Turn... on... fan.",
     "en": "Turn on fan."
@@ -508,7 +508,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 56,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "ফ্যান বন্ধ করো।",
     "slowEn": "Turn... off... fan.",
     "en": "Turn off fan."
@@ -517,7 +517,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 57,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এখানে রাখো।",
     "slowEn": "Put... it... here.",
     "en": "Put it here."
@@ -526,7 +526,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 58,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "ওখানে রাখো।",
     "slowEn": "Put... it... there.",
     "en": "Put it there."
@@ -535,7 +535,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 59,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এটা তোলো।",
     "slowEn": "Pick... it... up.",
     "en": "Pick it up."
@@ -544,7 +544,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 60,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এটা নামাও।",
     "slowEn": "Put... it... down.",
     "en": "Put it down."
@@ -553,7 +553,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 61,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এটা ধরো।",
     "slowEn": "Hold... this.",
     "en": "Hold this."
@@ -562,7 +562,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 62,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এটা নাও।",
     "slowEn": "Take... this.",
     "en": "Take this."
@@ -571,7 +571,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 63,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমাকে দাও।",
     "slowEn": "Give... me.",
     "en": "Give me."
@@ -580,7 +580,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 64,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "তাকে দাও।",
     "slowEn": "Give... him.",
     "en": "Give him."
@@ -589,7 +589,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 65,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এটা ধুয়ে ফেলো।",
     "slowEn": "Wash... this.",
     "en": "Wash this."
@@ -598,7 +598,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 66,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এটা মুছে ফেলো।",
     "slowEn": "Wipe... it.",
     "en": "Wipe it."
@@ -607,7 +607,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 67,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "ঝাড়ু দাও।",
     "slowEn": "Sweep... the... floor.",
     "en": "Sweep the floor."
@@ -616,7 +616,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 68,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "চা বানাও।",
     "slowEn": "Make... tea.",
     "en": "Make tea."
@@ -625,7 +625,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 69,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "খাবার আনো।",
     "slowEn": "Bring... food.",
     "en": "Bring food."
@@ -634,7 +634,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 70,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "বসো এবং খাও।",
     "slowEn": "Sit... and... eat.",
     "en": "Sit and eat."
@@ -643,7 +643,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 71,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "টিভি বন্ধ করো।",
     "slowEn": "Turn... off... TV.",
     "en": "Turn off TV."
@@ -652,7 +652,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 72,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "ফোনটা রাখো।",
     "slowEn": "Keep... the... phone.",
     "en": "Keep the phone."
@@ -661,7 +661,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 73,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "বিছানা করো।",
     "slowEn": "Make... the... bed.",
     "en": "Make the bed."
@@ -670,7 +670,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 74,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "সাবধানে ধরো।",
     "slowEn": "Hold... carefully.",
     "en": "Hold carefully."
@@ -679,7 +679,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 75,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "একটু জল আনো।",
     "slowEn": "Get... some... water.",
     "en": "Get some water."
@@ -688,7 +688,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 76,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "হ্যাঁ, প্লিজ।",
     "slowEn": "Yes,... please.",
     "en": "Yes, please."
@@ -697,7 +697,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 77,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "না, ধন্যবাদ।",
     "slowEn": "No,... thanks.",
     "en": "No, thanks."
@@ -706,7 +706,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 78,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "ঠিক আছে।",
     "slowEn": "All... right.",
     "en": "All right."
@@ -715,7 +715,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 79,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি বুঝেছি।",
     "slowEn": "I... got... it.",
     "en": "I got it."
@@ -724,7 +724,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 80,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি বুঝিনি।",
     "slowEn": "I... didn't... get.",
     "en": "I didn't get."
@@ -733,7 +733,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 81,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এটা সত্যি।",
     "slowEn": "It's... true.",
     "en": "It's true."
@@ -742,7 +742,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 82,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এটা মিথ্যা।",
     "slowEn": "It's... false.",
     "en": "It's false."
@@ -751,7 +751,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 83,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি নিশ্চিত।",
     "slowEn": "I'm... sure.",
     "en": "I'm sure."
@@ -760,7 +760,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 84,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি নিশ্চিত নই।",
     "slowEn": "Not... sure.",
     "en": "Not sure."
@@ -769,7 +769,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 85,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি তৈরি।",
     "slowEn": "I'm... ready.",
     "en": "I'm ready."
@@ -778,7 +778,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 86,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি ব্যস্ত।",
     "slowEn": "I'm... busy.",
     "en": "I'm busy."
@@ -787,7 +787,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 87,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি ফ্রি।",
     "slowEn": "I'm... free.",
     "en": "I'm free."
@@ -796,7 +796,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 88,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি ক্লান্ত।",
     "slowEn": "I'm... tired.",
     "en": "I'm tired."
@@ -805,7 +805,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 89,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি সুস্থ।",
     "slowEn": "I'm... fine.",
     "en": "I'm fine."
@@ -814,7 +814,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 90,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "আমি ভালো আছি।",
     "slowEn": "I'm... good.",
     "en": "I'm good."
@@ -823,7 +823,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 91,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "যথেষ্ট হয়েছে।",
     "slowEn": "That's... enough.",
     "en": "That's enough."
@@ -832,7 +832,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 92,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "একদম ঠিক।",
     "slowEn": "Spot... on.",
     "en": "Spot on."
@@ -841,7 +841,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 93,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "সত্যি বলছি।",
     "slowEn": "Honestly.",
     "en": "Honestly."
@@ -850,7 +850,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 94,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "কোনো ব্যাপার না।",
     "slowEn": "Never... mind.",
     "en": "Never mind."
@@ -859,7 +859,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 95,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "ভালো কথা।",
     "slowEn": "Good... point.",
     "en": "Good point."
@@ -868,7 +868,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 96,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "তা হতে পারে।",
     "slowEn": "Could... be.",
     "en": "Could be."
@@ -877,7 +877,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 97,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "একটু পর।",
     "slowEn": "Later.",
     "en": "Later."
@@ -886,7 +886,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 98,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এখনই।",
     "slowEn": "Right... now.",
     "en": "Right now."
@@ -895,7 +895,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 99,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "সব ঠিক।",
     "slowEn": "All... good.",
     "en": "All good."
@@ -904,7 +904,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "id": 100,
     "group": "short500",
     "partIndex": 1,
-    "partTitleBn": "১. বেসিক কথা ও সকাল থেকে রাত (১–১০০)",
+    "partTitleBn": "১. Basic কথা ও সকাল থেকে রাত (১–১০০)",
     "bn": "এইটুকুই।",
     "slowEn": "That's... it.",
     "en": "That's it."
@@ -1301,7 +1301,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "group": "short500",
     "partIndex": 2,
     "partTitleBn": "২. চলাফেরা, নির্দেশ ও প্রশ্ন-উত্তর (১০১–২০০)",
-    "bn": "এটা চেক করো।",
+    "bn": "এটা Check করো।",
     "slowEn": "Check... this.",
     "en": "Check this."
   },
@@ -3695,7 +3695,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "group": "short500",
     "partIndex": 5,
     "partTitleBn": "৫. দোকান, ফোন, কাজ ও রিয়াকশন (৪০১–৫০০)",
-    "bn": "কার্ড চলবে?",
+    "bn": "Card চলবে?",
     "slowEn": "Take... cards?",
     "en": "Take cards?"
   },
@@ -3848,7 +3848,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "group": "short500",
     "partIndex": 5,
     "partTitleBn": "৫. দোকান, ফোন, কাজ ও রিয়াকশন (৪০১–৫০০)",
-    "bn": "মেনু দিন।",
+    "bn": "Menu দিন।",
     "slowEn": "Menu,... please.",
     "en": "Menu, please."
   },
@@ -4001,7 +4001,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "group": "short500",
     "partIndex": 5,
     "partTitleBn": "৫. দোকান, ফোন, কাজ ও রিয়াকশন (৪০১–৫০০)",
-    "bn": "ফাইলটা দাও।",
+    "bn": "File-টা দাও।",
     "slowEn": "Send... the... file.",
     "en": "Send the file."
   },
@@ -4010,7 +4010,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "group": "short500",
     "partIndex": 5,
     "partTitleBn": "৫. দোকান, ফোন, কাজ ও রিয়াকশন (৪০১–৫০০)",
-    "bn": "ইমেইল চেক করো।",
+    "bn": "ইমেইল Check করো।",
     "slowEn": "Check... email.",
     "en": "Check email."
   },
@@ -4028,7 +4028,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "group": "short500",
     "partIndex": 5,
     "partTitleBn": "৫. দোকান, ফোন, কাজ ও রিয়াকশন (৪০১–৫০০)",
-    "bn": "প্রিন্ট করো।",
+    "bn": "Print করো।",
     "slowEn": "Print... this.",
     "en": "Print this."
   },
@@ -4190,7 +4190,7 @@ export const FLUENCY_500_SENTENCES: FluencySentenceItem[] = [
     "group": "short500",
     "partIndex": 5,
     "partTitleBn": "৫. দোকান, ফোন, কাজ ও রিয়াকশন (৪০১–৫০০)",
-    "bn": "প্র্যাকটিস করো।",
+    "bn": "Practice করো।",
     "slowEn": "Keep... practicing.",
     "en": "Keep practicing."
   },
@@ -4643,7 +4643,7 @@ export const PRACTICAL_250_SCRIPTS: FluencySentenceItem[] = [
     "group": "scripts250",
     "partIndex": 1,
     "partTitleBn": "অফিস ও কর্মক্ষেত্র (৫০ বাক্য)",
-    "bn": "আমি ফাইলটা পাঠিয়ে দিয়েছি।",
+    "bn": "আমি File-টা পাঠিয়ে দিয়েছি।",
     "slowEn": "I've sent the file.",
     "en": "I've sent the file."
   },
@@ -4895,7 +4895,7 @@ export const PRACTICAL_250_SCRIPTS: FluencySentenceItem[] = [
     "group": "scripts250",
     "partIndex": 1,
     "partTitleBn": "অফিস ও কর্মক্ষেত্র (৫০ বাক্য)",
-    "bn": "দয়া করে এটা প্রিন্ট করে দিন।",
+    "bn": "দয়া করে এটা Print করে দিন।",
     "slowEn": "Please print this out.",
     "en": "Please print this out."
   },
@@ -4913,7 +4913,7 @@ export const PRACTICAL_250_SCRIPTS: FluencySentenceItem[] = [
     "group": "scripts250",
     "partIndex": 1,
     "partTitleBn": "অফিস ও কর্মক্ষেত্র (৫০ বাক্য)",
-    "bn": "আমি এটা চেক করবো।",
+    "bn": "আমি এটা Check করবো।",
     "slowEn": "I'll double-check it.",
     "en": "I'll double-check it."
   },
@@ -5345,7 +5345,7 @@ export const PRACTICAL_250_SCRIPTS: FluencySentenceItem[] = [
     "group": "scripts250",
     "partIndex": 2,
     "partTitleBn": "ফোন কল ও মেসেজ (৫০ বাক্য)",
-    "bn": "আজকের প্ল্যান কী?",
+    "bn": "আজকের Plan কী?",
     "slowEn": "What's the plan today?",
     "en": "What's the plan today?"
   },
@@ -5543,7 +5543,7 @@ export const PRACTICAL_250_SCRIPTS: FluencySentenceItem[] = [
     "group": "scripts250",
     "partIndex": 3,
     "partTitleBn": "কেনাকাটা ও রেস্তোরাঁ (৫০ বাক্য)",
-    "bn": "আমি কি কার্ডে পেমেন্ট করতে পারি?",
+    "bn": "আমি কি Card-এ Payment করতে পারি?",
     "slowEn": "Can I pay by card?",
     "en": "Can I pay by card?"
   },
@@ -5651,7 +5651,7 @@ export const PRACTICAL_250_SCRIPTS: FluencySentenceItem[] = [
     "group": "scripts250",
     "partIndex": 3,
     "partTitleBn": "কেনাকাটা ও রেস্তোরাঁ (৫০ বাক্য)",
-    "bn": "আমি কি মেনুটা দেখতে পারি?",
+    "bn": "আমি কি Menu-টা দেখতে পারি?",
     "slowEn": "Can I see the menu, please?",
     "en": "Can I see the menu, please?"
   },
@@ -6056,7 +6056,7 @@ export const PRACTICAL_250_SCRIPTS: FluencySentenceItem[] = [
     "group": "scripts250",
     "partIndex": 4,
     "partTitleBn": "ভ্রমণ, রাস্তা ও এয়ারপোর্ট (৫০ বাক্য)",
-    "bn": "চেক-ইন কাউন্টার কোথায়?",
+    "bn": "Check-ইন কাউন্টার কোথায়?",
     "slowEn": "Where is the check-in counter?",
     "en": "Where is the check-in counter?"
   },
@@ -6146,7 +6146,7 @@ export const PRACTICAL_250_SCRIPTS: FluencySentenceItem[] = [
     "group": "scripts250",
     "partIndex": 4,
     "partTitleBn": "ভ্রমণ, রাস্তা ও এয়ারপোর্ট (৫০ বাক্য)",
-    "bn": "আমি চেক-ইন করতে চাই।",
+    "bn": "আমি Check-ইন করতে চাই।",
     "slowEn": "I'd like to check in.",
     "en": "I'd like to check in."
   },
@@ -6200,7 +6200,7 @@ export const PRACTICAL_250_SCRIPTS: FluencySentenceItem[] = [
     "group": "scripts250",
     "partIndex": 4,
     "partTitleBn": "ভ্রমণ, রাস্তা ও এয়ারপোর্ট (৫০ বাক্য)",
-    "bn": "আমি চেক-আউট করতে চাই।",
+    "bn": "আমি Check-আউট করতে চাই।",
     "slowEn": "I'd like to check out.",
     "en": "I'd like to check out."
   },

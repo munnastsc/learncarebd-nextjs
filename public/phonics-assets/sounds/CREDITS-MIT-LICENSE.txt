@@ -1,0 +1,5 @@
+Audio Assets Attribution
+========================
+Phonics phoneme audio clips in this folder are sourced from the open-source
+project Orenda-Project/phonics-studio (https://github.com/Orenda-Project/phonics-studio),
+licensed under the MIT License (Copyright (c) 2026 Orenda Project and contributors).

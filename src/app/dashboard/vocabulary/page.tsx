@@ -9,8 +9,8 @@ import { VOCABULARY, TOPICS, POS_LABELS, POS_SHORT, CONNECTOR_TYPE_LABELS, type 
 type Tab = 'flashcard' | 'quiz' | 'list';
 
 const TABS: Array<{ id: Tab; label: string; sub: string; color: string; active: string }> = [
-    { id: 'flashcard', label: 'ফ্ল্যাশকার্ড', sub: 'Flashcard Study', color: 'text-teal-600', active: 'bg-teal-600' },
-    { id: 'quiz', label: 'কুইজ', sub: 'MCQ Practice', color: 'text-violet-600', active: 'bg-violet-600' },
+    { id: 'flashcard', label: 'Flashcard', sub: 'Flashcard Study', color: 'text-teal-600', active: 'bg-teal-600' },
+    { id: 'quiz', label: 'Quiz', sub: 'MCQ Practice', color: 'text-violet-600', active: 'bg-violet-600' },
     { id: 'list', label: 'শব্দতালিকা', sub: 'Full Word List', color: 'text-slate-600', active: 'bg-slate-700' },
 ];
 
@@ -222,7 +222,7 @@ export default function VocabularyPage() {
             {/* Content */}
             <div className="mx-auto max-w-4xl px-5 py-8 lg:px-8">
 
-                {/* ── ফ্ল্যাশকার্ড ── */}
+                {/* ── Flashcard ── */}
                 {tab === 'flashcard' && (
                     <div className="space-y-4">
                         <div className="rounded-xl border border-teal-100 bg-teal-50 px-4 py-3">
@@ -236,7 +236,7 @@ export default function VocabularyPage() {
                     </div>
                 )}
 
-                {/* ── কুইজ ── */}
+                {/* ── Quiz ── */}
                 {tab === 'quiz' && (
                     <div className="space-y-4">
                         <div className="rounded-xl border border-violet-100 bg-violet-50 px-4 py-3">

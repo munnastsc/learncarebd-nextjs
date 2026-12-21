@@ -36,7 +36,7 @@ export const GRAMMAR_UNITS: Unit[] = [
     {
         id: 1,
         title: 'Unit 1: The Building Blocks',
-        titleBn: 'মৌলিক বিষয়াবলী (আইইএলটিএস ভিত্তি)',
+        titleBn: 'মৌলিক বিষয়াবলী (IELTS ভিত্তি)',
         desc: 'ইংরেজি ব্যাকরণের প্রাথমিক ও গুরুত্বপূর্ণ অংশ যা দিয়ে বাক্য তৈরি শুরু হয়।',
         chapters: [
             {
@@ -44,7 +44,7 @@ export const GRAMMAR_UNITS: Unit[] = [
                 title: 'Parts of Speech',
                 titleBn: 'শব্দের শ্রেণীবিভাগ ও ব্যবহার',
                 desc: 'বাক্যে প্রতিটি শব্দের কাজ এবং কীভাবে তারা একে অপরের সাথে সম্পর্কিত।',
-                ieltsTip: 'IELTS Writing এ একই शब्दকে বিভিন্ন form-এ ব্যবহার করা (যেমন, analyse থেকে analysis, analytical) lexical resource (ভোকাবুলারি)-এ বেশি মার্কস পেতে সাহায্য করে।',
+                ieltsTip: 'IELTS Writing এ একই शब्दকে বিভিন্ন form-এ ব্যবহার করা (যেমন, analyse থেকে analysis, analytical) lexical resource (Vocabulary)-এ বেশি মার্কস পেতে সাহায্য করে।',
                 lessonContent: `### Parts of Speech (শব্দের শ্রেণীবিভাগ)
 ইংরেজি ভাষায় প্রতিটি শব্দ বাক্যে তার কাজ অনুযায়ী ৮টি ভাগে বিভক্ত। এদের **Parts of Speech** বলা হয়।
 
@@ -132,7 +132,7 @@ Noun এর পরিবর্তে যে শব্দ বসে তাকে 
                 title: 'Subject, Verb & Object/Complement',
                 titleBn: 'বাক্যের প্রধান উপাদানসমূহ',
                 desc: 'একটি সঠিক ইংরেজি বাক্য গঠনের মূল কাঠামো জানা।',
-                ieltsTip: 'IELTS Writing এ সাবজেক্ট এবং অবজেক্ট চিহ্নিত করতে পারলে বড় বড় Complex বাক্য তৈরি করা অনেক সহজ হয়ে যায়।',
+                ieltsTip: 'IELTS Writing এ Subject এবং Object চিহ্নিত করতে পারলে বড় বড় Complex বাক্য তৈরি করা অনেক সহজ হয়ে যায়।',
                 lessonContent: `### Subject, Verb, Object & Complement (বাক্যের প্রধান অংশ)
 একটি পূর্ণাঙ্গ বাক্যের মূল অংশগুলো নিচে আলোচনা করা হলো:
 
@@ -156,7 +156,7 @@ Noun এর পরিবর্তে যে শব্দ বসে তাকে 
                         question: 'Identify the Subject in: "Attaining a high band score requires consistent practice."',
                         options: ['consistent practice', 'Attaining a high band score', 'requires', 'band score'],
                         answer: 1,
-                        explanation: 'এই বাক্যে "Attaining a high band score" (একটি উচ্চ ব্যান্ড স্কোর অর্জন করা) হলো পুরো বাক্যের কর্তা (Subject)।'
+                        explanation: 'এই বাক্যে "Attaining a high band score" (একটি উচ্চ Band Score অর্জন করা) হলো পুরো বাক্যের কর্তা (Subject)।'
                     },
                     {
                         question: 'In the sentence "The IELTS teacher became furious", the word "furious" is a:',
@@ -185,10 +185,10 @@ Noun এর পরিবর্তে যে শব্দ বসে তাকে 
                 ],
                 micChallenge: {
                     prompt: "Say the subject in this sentence aloud: 'Attaining a high band score requires consistent practice.'",
-                    promptBn: "এই বাক্যের সাবজেক্ট অংশটি ('Attaining a high band score') মুখে উচ্চারণ করো।",
+                    promptBn: "এই বাক্যের Subject অংশটি ('Attaining a high band score') মুখে উচ্চারণ করো।",
                     targetKeywords: ["attaining", "high", "band", "score"],
                     sampleAnswer: "Attaining a high band score",
-                    explanation: "আপনি বাক্যের সাবজেক্ট অংশটি সঠিকভাবে সনাক্ত ও উচ্চারণ করেছেন।"
+                    explanation: "আপনি বাক্যের Subject অংশটি সঠিকভাবে সনাক্ত ও উচ্চারণ করেছেন।"
                 }
             }
         ]
@@ -196,8 +196,8 @@ Noun এর পরিবর্তে যে শব্দ বসে তাকে 
     {
         id: 2,
         title: 'Unit 2: Tenses & Time',
-        titleBn: 'টেন্স ও কাল (Speaking ও Writing এর ভিত্তি)',
-        desc: 'টেন্সের সঠিক ব্যবহার ছাড়া IELTS Speaking বা Writing এ ৬-এর বেশি ব্যান্ড পাওয়া অসম্ভব।',
+        titleBn: 'Tense ও কাল (Speaking ও Writing এর ভিত্তি)',
+        desc: 'Tense-এর সঠিক ব্যবহার ছাড়া IELTS Speaking বা Writing এ ৬-এর বেশি Band পাওয়া অসম্ভব।',
         chapters: [
             {
                 id: 3,
@@ -264,7 +264,7 @@ Present Tense প্রধানত ৪ প্রকার:
                     promptBn: "এই Present Perfect বাক্যটি উচ্চারণ করো।",
                     targetKeywords: ["has", "completed", "book"],
                     sampleAnswer: "Sathi has completed Cambridge Book 18.",
-                    explanation: "আপনি Present Perfect টেন্সের সঠিক গঠন (has + V3) উচ্চারণ করেছেন।"
+                    explanation: "আপনি Present Perfect Tense-এর সঠিক গঠন (has + V3) উচ্চারণ করেছেন।"
                 }
             },
             {
@@ -272,7 +272,7 @@ Present Tense প্রধানত ৪ প্রকার:
                 title: 'Past Tenses',
                 titleBn: 'অতীত কাল ও এর ব্যবহার',
                 desc: 'অতীতের ঘটনা, অভিজ্ঞতা ও ইতিহাস বর্ণনায় Past Tenses এর ভূমিকা।',
-                ieltsTip: 'IELTS Speaking Part 2 (Cue Card) এ প্রায় ৮০% প্রশ্ন থাকে অতীতের কোনো অভিজ্ঞতা বর্ণনা নিয়ে। তাই Past Simple ও Past Continuous টেন্স জানা খুবই গুরুত্বপূর্ণ।',
+                ieltsTip: 'IELTS Speaking Part 2 (Cue Card) এ প্রায় ৮০% প্রশ্ন থাকে অতীতের কোনো অভিজ্ঞতা বর্ণনা নিয়ে। তাই Past Simple ও Past Continuous Tense জানা খুবই গুরুত্বপূর্ণ।',
                 lessonContent: `### Past Tenses (অতীত কাল)
 Past Tense-এর প্রকারভেদ ও গঠন:
 
@@ -332,7 +332,7 @@ Past Tense-এর প্রকারভেদ ও গঠন:
                     promptBn: "এই Past Continuous বাক্যটি উচ্চারণ করো।",
                     targetKeywords: ["was", "reading", "found"],
                     sampleAnswer: "While Sathi was reading, she found a difficult word.",
-                    explanation: "আপনি Past Continuous টেন্সের গঠন (was + Ving) সঠিকভাবে উচ্চারণ করেছেন।"
+                    explanation: "আপনি Past Continuous Tense-এর গঠন (was + Ving) সঠিকভাবে উচ্চারণ করেছেন।"
                 }
             }
         ]
@@ -340,15 +340,15 @@ Past Tense-এর প্রকারভেদ ও গঠন:
     {
         id: 3,
         title: 'Unit 3: Sentence Types & Structures',
-        titleBn: 'বাক্যের গঠন ও প্রকারভেদ (Band 7+ স্কোরের চাবিকাঠি)',
-        desc: 'আইইএলটিএস রাইটিং ও স্পিকিং এ বিভিন্ন ধরণের বাক্যের নিখুঁত মিশ্রণ অত্যন্ত জরুরি।',
+        titleBn: 'বাক্যের গঠন ও প্রকারভেদ (Band 7+ Score-এর চাবিকাঠি)',
+        desc: 'IELTS Writing ও Speaking এ বিভিন্ন ধরণের বাক্যের নিখুঁত মিশ্রণ অত্যন্ত জরুরি।',
         chapters: [
             {
                 id: 5,
                 title: 'Simple, Compound & Complex',
                 titleBn: 'সরল, যৌগিক ও জটিল বাক্য',
                 desc: 'লিংকিং ওয়ার্ডস ও ক্লজ ব্যবহার করে বৈচিত্র্যময় বাক্য তৈরি করা।',
-                ieltsTip: 'IELTS Writing-এ শুধু simple বাক্য ব্যবহার করলে স্কোর ৫.৫ এর নিচে থাকবে। ৭+ স্কোর পেতে অবশ্যই Compound ও Complex বাক্য সাবলীলভাবে ব্যবহার করতে হবে।',
+                ieltsTip: 'IELTS Writing-এ শুধু simple বাক্য ব্যবহার করলে Score ৫.৫ এর নিচে থাকবে। ৭+ Score পেতে অবশ্যই Compound ও Complex বাক্য সাবলীলভাবে ব্যবহার করতে হবে।',
                 lessonContent: `### Simple, Compound & Complex Sentences (বাক্যের প্রকারভেদ)
 
 #### ১. Simple Sentence (সরল বাক্য)
@@ -356,11 +356,11 @@ Past Tense-এর প্রকারভেদ ও গঠন:
 *   *উদাহরণ:* Sathi is preparing for the IELTS exam.
 
 #### ২. Compound Sentence (যৌগিক বাক্য)
- his দুই বা ততোধিক স্বাধীন বাক্য (Independent Clauses) যখন কো-অর্ডিনেটিং কনজাংশন (FANBOYS: For, And, Nor, But, Or, Yet, So) দিয়ে যুক্ত হয়।
+ his দুই বা ততোধিক স্বাধীন বাক্য (Independent Clauses) যখন কো-অর্ডিনেটিং Conjunction (FANBOYS: For, And, Nor, But, Or, Yet, So) দিয়ে যুক্ত হয়।
 *   *উদাহরণ:* Sathi practiced reading, **and** she improved her speed.
 
 #### ৩. Complex Sentence (জটিল বাক্য)
-একটি প্রধান স্বাধীন বাক্য (Independent Clause) এবং অন্তত একটি নির্ভরশীল বাক্য (Dependent Clause) যখন সাব-অর্ডিনেটিং কনজাংশন (Although, Because, Since, If, When, While) দ্বারা যুক্ত হয়।
+একটি প্রধান স্বাধীন বাক্য (Independent Clause) এবং অন্তত একটি নির্ভরশীল বাক্য (Dependent Clause) যখন সাব-অর্ডিনেটিং Conjunction (Although, Because, Since, If, When, While) দ্বারা যুক্ত হয়।
 *   *উদাহরণ:* **Although** the listening test was fast, Sathi managed to answer all questions.
 *   *আরেকটি উদাহরণ:* Sathi got a high score **because** she studied consistently.`,
                 quiz: [
@@ -418,7 +418,7 @@ Past Tense-এর প্রকারভেদ ও গঠন:
                 title: 'Active vs. Passive Voice',
                 titleBn: 'কর্তৃবাচ্য ও কর্মবাচ্য (Academic Writing এর ভিত্তি)',
                 desc: 'কখন কাজ কে করেছে তার চেয়ে কাজটি বেশি গুরুত্বপূর্ণ হয়ে ওঠে।',
-                ieltsTip: 'IELTS Writing Task 1 Academic (বিশেষ করে Process Diagram) এ প্যাসিভ ভয়েস ছাড়া লেখা প্রায় অসম্ভব।',
+                ieltsTip: 'IELTS Writing Task 1 Academic (বিশেষ করে Process Diagram) এ Passive ভয়েস ছাড়া লেখা প্রায় অসম্ভব।',
                 lessonContent: `### Active vs. Passive Voice (বাচ্য পরিবর্তন)
 
 #### Active Voice (কর্তৃবাচ্য)
@@ -427,7 +427,7 @@ Past Tense-এর প্রকারভেদ ও গঠন:
 
 #### Passive Voice (कर्मবাচ্য)
 যখন কর্তার চেয়ে কাজটি বা কর্মটি বেশি গুরুত্ব পায়।
-*   **গঠন:** Object becomes Subject + be-verb (টেন্স অনুযায়ী) + Past Participle of verb (V3) + [by + Subject].
+*   **গঠন:** Object becomes Subject + be-verb (Tense অনুযায়ী) + Past Participle of verb (V3) + [by + Subject].
 *   *উদাহরণ:* The essay **was completed** by Sathi.
 
 #### IELTS-এ Passive Voice এর ব্যবহার:
@@ -468,7 +468,7 @@ Past Tense-এর প্রকারভেদ ও গঠন:
                         question: 'In academic writing, we prefer "It is believed that..." instead of "People believe that..." because it is:',
                         options: ['Simpler', 'More informal', 'More formal and objective', 'Easier to read'],
                         answer: 2,
-                        explanation: 'নৈর্ব্যক্তিক ও ফর্মাল (objective) ভাব ফুটিয়ে তুলতে Academic Writing এ প্যাসিভ কাঠামো ব্যবহার করা হয়।'
+                        explanation: 'নৈর্ব্যক্তিক ও ফর্মাল (objective) ভাব ফুটিয়ে তুলতে Academic Writing এ Passive কাঠামো ব্যবহার করা হয়।'
                     },
                     {
                         question: 'Change to Passive: "Sathi is writing the report."',
@@ -484,10 +484,10 @@ Past Tense-এর প্রকারভেদ ও গঠন:
                 ],
                 micChallenge: {
                     prompt: "Convert 'Sathi completed the essay' to passive voice and say it.",
-                    promptBn: "এই বাক্যটির প্যাসিভ রূপ মুখে বলো: 'The essay was completed by Sathi.'",
+                    promptBn: "এই বাক্যটির Passive রূপ মুখে বলো: 'The essay was completed by Sathi.'",
                     targetKeywords: ["essay", "was", "completed"],
                     sampleAnswer: "The essay was completed by Sathi.",
-                    explanation: "আপনি প্যাসিভ ভয়েসের সঠিক রূপ (was + V3) ব্যবহার করেছেন।"
+                    explanation: "আপনি Passive ভয়েসের সঠিক রূপ (was + V3) ব্যবহার করেছেন।"
                 }
             },
             {
@@ -495,7 +495,7 @@ Past Tense-এর প্রকারভেদ ও গঠন:
                 title: 'Conditional Sentences',
                 titleBn: 'শর্তযুক্ত বাক্য (If Clauses)',
                 desc: 'কাল্পনিক বা শর্তসাপেক্ষ ঘটনা প্রকাশের ৪টি গুরুত্বপূর্ণ নিয়ম।',
-                ieltsTip: 'IELTS Speaking Part 3 এবং Writing Task 2 এ কোনো বিষয়ের সম্ভাব্য ফলাফল বা কাল্পনিক সমাধান দিতে Conditionals ব্যবহার করলে গ্রামার স্কোরে সরাসরি ৭+ পাওয়া যায়।',
+                ieltsTip: 'IELTS Speaking Part 3 এবং Writing Task 2 এ কোনো বিষয়ের সম্ভাব্য ফলাফল বা কাল্পনিক সমাধান দিতে Conditionals ব্যবহার করলে Grammar Score-এ সরাসরি ৭+ পাওয়া যায়।',
                 lessonContent: `### Conditional Sentences (শর্তযুক্ত বাক্য)
 Conditionals সাধারণত ৪ প্রকার:
 
@@ -559,15 +559,15 @@ Conditionals সাধারণত ৪ প্রকার:
     {
         id: 4,
         title: 'Unit 4: Advanced IELTS Essentials',
-        titleBn: 'আইইএলটিএস-এর জন্য বিশেষ ব্যাকরণ',
-        desc: 'ছোটখাটো ভুল এড়ানো এবং বাক্যে বৈচিত্র্য এনে ব্যান্ড স্কোর সর্বোচ্চ করা।',
+        titleBn: 'IELTS-এর জন্য বিশেষ ব্যাকরণ',
+        desc: 'ছোটখাটো ভুল এড়ানো এবং বাক্যে বৈচিত্র্য এনে Band Score সর্বোচ্চ করা।',
         chapters: [
             {
                 id: 8,
                 title: 'Subject-Verb Agreement',
                 titleBn: 'কর্তা ও ক্রিয়ার নিখুঁত সামঞ্জস্য',
                 desc: 'একবচন ও বহুবচন কর্তার সাথে সঠিক ক্রিয়া নির্বাচন করা।',
-                ieltsTip: 'রাইটিং-এ সবচেয়ে বেশি গ্রামার নম্বর কাটা যায় Subject-Verb Agreement এর ভুলের জন্য। বিশেষ করে collective nouns ও complex subjects এর ক্ষেত্রে সতর্ক থাকুন।',
+                ieltsTip: 'Writing-এ সবচেয়ে বেশি Grammar নম্বর কাটা যায় Subject-Verb Agreement এর ভুলের জন্য। বিশেষ করে collective nouns ও complex subjects এর ক্ষেত্রে সতর্ক থাকুন।',
                 lessonContent: `### Subject-Verb Agreement (কর্তা ও ক্রিয়ার মিল)
 বাক্যের Subject এর সংখ্যা (Number) এবং পুরুষ (Person) অনুযায়ী Verb ব্যবহৃত হওয়াকে Subject-Verb Agreement বলে।
 
@@ -632,9 +632,9 @@ Conditionals সাধারণত ৪ প্রকার:
                 title: 'Relative Clauses',
                 titleBn: 'রিলেティブ ক্লজ (Who, Which, That এর ব্যবহার)',
                 desc: 'দুটি বাক্যকে যুক্ত করে এক লাইনে বিস্তারিত তথ্য প্রদান করার কৌশল।',
-                ieltsTip: 'রিলেティブ ক্লজের ব্যবহার আপনার বাক্যকে তাৎক্ষণিকভাবে Complex বাক্যে রূপান্তর করে, যা IELTS-এ ভালো ব্যান্ডের অন্যতম মানদণ্ড।',
+                ieltsTip: 'রিলেティブ ক্লজের ব্যবহার আপনার বাক্যকে তাৎক্ষণিকভাবে Complex বাক্যে রূপান্তর করে, যা IELTS-এ ভালো Band-এর অন্যতম মানদণ্ড।',
                 lessonContent: `### Relative Clauses (সম্পর্কযুক্ত বাক্য)
-রিলেティブ প্রোনাউন (Who, Whom, Which, That, Whose) ব্যবহার করে যখন কোনো Noun সম্পর্কে বাড়তি তথ্য দেওয়া হয়, তাকে Relative Clause বলে।
+রিলেティブ Pronoun (Who, Whom, Which, That, Whose) ব্যবহার করে যখন কোনো Noun সম্পর্কে বাড়তি তথ্য দেওয়া হয়, তাকে Relative Clause বলে।
 
 #### ১. Who (ব্যক্তির ক্ষেত্রে)
 *   *উদাহরণ:* Sathi is a student **who** scored band 8 in IELTS.
@@ -655,13 +655,13 @@ Conditionals সাধারণত ৪ প্রকার:
                         question: 'The book ___ Sathi recommended is now out of print.',
                         options: ['who', 'which', 'where', 'whom'],
                         answer: 1,
-                        explanation: 'যেহেতু "book" একটি বস্তু, তাই রিলেティブ প্রোনাউন হিসেবে "which" বা "that" বসবে।'
+                        explanation: 'যেহেতু "book" একটি বস্তু, তাই রিলেティブ Pronoun হিসেবে "which" বা "that" বসবে।'
                     },
                     {
                         question: 'The candidate ___ speaking test was yesterday got a band 8.',
                         options: ['who', 'which', 'whose', 'whom'],
                         answer: 2,
-                        explanation: 'মালিকানা বা সম্পর্ক বোঝাতে (যার স্পিকিং টেস্ট) "whose" ব্যবহৃত হয়।'
+                        explanation: 'মালিকানা বা সম্পর্ক বোঝাতে (যার Speaking Test) "whose" ব্যবহৃত হয়।'
                     },
                     {
                         question: 'This is the town ___ Sathi grew up and learned English.',
@@ -693,9 +693,9 @@ Conditionals সাধারণত ৪ প্রকার:
             {
                 id: 10,
                 title: 'Modal & Semi-Modal Verbs',
-                titleBn: 'মডাল ভার্ব ও এর নিখুঁত ব্যবহার',
-                desc: 'সম্ভাবনা, বাধ্যবাধকতা, ক্ষমতা ও ভদ্রতা প্রকাশে মডাল ভার্বের ব্যবহার।',
-                ieltsTip: 'IELTS Writing Task 2 এ "Hedging" (অতিরিক্ত নিশ্চয়তা না দিয়ে সম্ভাবনা প্রকাশ করা, যেমন: "This could lead to..." এর জায়গায় "This will lead to" না বলা) অত্যন্ত গুরুত্বপূর্ণ। মডাল ভার্ব যেমন: could, might, would এর জন্য অপরিহার্য।',
+                titleBn: 'মডাল Verb ও এর নিখুঁত ব্যবহার',
+                desc: 'সম্ভাবনা, বাধ্যবাধকতা, ক্ষমতা ও ভদ্রতা প্রকাশে মডাল Verb-এর ব্যবহার।',
+                ieltsTip: 'IELTS Writing Task 2 এ "Hedging" (অতিরিক্ত নিশ্চয়তা না দিয়ে সম্ভাবনা প্রকাশ করা, যেমন: "This could lead to..." এর জায়গায় "This will lead to" না বলা) অত্যন্ত গুরুত্বপূর্ণ। মডাল Verb যেমন: could, might, would এর জন্য অপরিহার্য।',
                 lessonContent: `### Modal & Semi-Modal Verbs (মডাল ও সেমি-মডাল)
 Modal Verbs হলো বিশেষ ধরনের auxiliary (সাহায্যকারী) verb যা মূল verb এর অর্থকে বিশেষ মাত্রা দেয়।
 
@@ -751,10 +751,10 @@ Modal Verbs হলো বিশেষ ধরনের auxiliary (সাহায
                 ],
                 micChallenge: {
                     prompt: "Say this sentence expressing possibility: 'This could lead to traffic congestion.'",
-                    promptBn: "Could (সম্ভাবনা) মডাল ভার্ব ব্যবহার করে এই বাক্যটি বলো।",
+                    promptBn: "Could (সম্ভাবনা) মডাল Verb ব্যবহার করে এই বাক্যটি বলো।",
                     targetKeywords: ["could", "lead", "traffic"],
                     sampleAnswer: "This could lead to traffic congestion.",
-                    explanation: "সম্ভাবনা বা hedging এর ক্ষেত্রে could মডাল ভার্ব সঠিকভাবে ব্যবহৃত হয়েছে।"
+                    explanation: "সম্ভাবনা বা hedging এর ক্ষেত্রে could মডাল Verb সঠিকভাবে ব্যবহৃত হয়েছে।"
                 }
             },
             {
@@ -762,7 +762,7 @@ Modal Verbs হলো বিশেষ ধরনের auxiliary (সাহায
                 title: 'Sentence Connectors',
                 titleBn: 'লিংকিং ওয়ার্ডস ও ট্রানজিশন',
                 desc: 'একাধিক বাক্য ও ধারণাকে যুক্তিযুক্তভাবে সংযুক্ত করার কৌশল।',
-                ieltsTip: 'কানেক্টরের সঠিক ব্যবহার আপনার Coherence and Cohesion এর ব্যান্ড স্কোর সরাসরি বাড়িয়ে দেবে। একই কানেক্টর (যেমন: but, because) বারবার ব্যবহার না করে variations আনুন।',
+                ieltsTip: 'Connector-এর সঠিক ব্যবহার আপনার Coherence and Cohesion এর Band Score সরাসরি বাড়িয়ে দেবে। একই Connector (যেমন: but, because) বারবার ব্যবহার না করে variations আনুন।',
                 lessonContent: `### Sentence Connectors (লিংকিং ওয়ার্ডস)
 বাক্যের প্রবাহ ও যুক্তি সুন্দরভাবে ধরে রাখতে Sentence Connectors ব্যবহৃত হয়।
 
@@ -789,13 +789,13 @@ Modal Verbs হলো বিশেষ ধরনের auxiliary (সাহায
                         question: 'The student scored low in grammar. ___, the final band score dropped.',
                         options: ['As a result', 'On the other hand', 'For instance', 'Although'],
                         answer: 0,
-                        explanation: 'ব্যাকরণে কম পাওয়ার ফলাফলে ব্যান্ড কমে গেছে। ফলাফল বা কারণ ও কার্য প্রকাশে "As a result" বসে।'
+                        explanation: 'ব্যাকরণে কম পাওয়ার ফলাফলে Band কমে গেছে। ফলাফল বা কারণ ও কার্য প্রকাশে "As a result" বসে।'
                     },
                     {
                         question: 'Sathi wanted to study abroad. ___, she prepared herself for the IELTS exam.',
                         options: ['Therefore', 'However', 'Conversely', 'For example'],
                         answer: 0,
-                        explanation: 'বিদেশে পড়াশোনা করার উদ্দেশ্যে বা কারণে সে আইইএলটিএস প্রস্তুতি নিয়েছে। কারণ-ফলাফলে "Therefore" বসে।'
+                        explanation: 'বিদেশে পড়াশোনা করার উদ্দেশ্যে বা কারণে সে IELTS প্রস্তুতি নিয়েছে। কারণ-ফলাফলে "Therefore" বসে।'
                     },
                     {
                         question: 'Exercise keeps us healthy. ___, it boosts our mental energy.',
@@ -807,23 +807,23 @@ Modal Verbs হলো বিশেষ ধরনের auxiliary (সাহায
                         question: '___ the instructions were complicated, Sathi completed the task correctly.',
                         options: ['Although', 'However', 'Therefore', 'Furthermore'],
                         answer: 0,
-                        explanation: 'জটিলতা সত্ত্বেও সঠিক কাজ সম্পন্ন করায় বৈপরীত্যবাচক সাব-অর্ডিনেটিং কনজাংশন "Although" বসবে।'
+                        explanation: 'জটিলতা সত্ত্বেও সঠিক কাজ সম্পন্ন করায় বৈপরীত্যবাচক সাব-অর্ডিনেটিং Conjunction "Although" বসবে।'
                     }
                 ],
                 micChallenge: {
                     prompt: "Say this sentence with a contrast connector: 'However, it can sometimes lack interaction.'",
-                    promptBn: "However কানেক্টর ব্যবহার করে এই বাক্যটি বলো।",
+                    promptBn: "However Connector ব্যবহার করে এই বাক্যটি বলো।",
                     targetKeywords: ["however", "lack", "interaction"],
                     sampleAnswer: "However, it can sometimes lack interaction.",
-                    explanation: "বৈপরীত্য প্রকাশে However কানেক্টরটি সঠিকভাবে উচ্চারণ করেছেন।"
+                    explanation: "বৈপরীত্য প্রকাশে However Connector-টি সঠিকভাবে উচ্চারণ করেছেন।"
                 }
             },
             {
                 id: 12,
                 title: 'Common IELTS Grammar Mistakes',
-                titleBn: 'আইইএলটিএস-এ প্রচলিত ব্যাকরণগত ভুলসমূহ',
+                titleBn: 'IELTS-এ প্রচলিত ব্যাকরণগত ভুলসমূহ',
                 desc: 'সবচেয়ে সাধারণ ভুলগুলো চিহ্নিত করা ও তা সংশোধন করা।',
-                ieltsTip: 'পরীক্ষায় ছোটখাটো ভুলের কারণে গ্রামাটিক্যাল অ্যাকুরেসি (GRA) স্কোর অনেক কমে যায়। এই ভুলগুলো শুধরে নেওয়া হলো ব্যান্ড ৭+ পাওয়ার সবচেয়ে দ্রুততম উপায়।',
+                ieltsTip: 'পরীক্ষায় ছোটখাটো ভুলের কারণে গ্রামাটিক্যাল অ্যাকুরেসি (GRA) Score অনেক কমে যায়। এই ভুলগুলো শুধরে নেওয়া হলো Band ৭+ পাওয়ার সবচেয়ে দ্রুততম উপায়।',
                 lessonContent: `### Common IELTS Grammar Mistakes (প্রচলিত ভুলসমূহ)
 
 #### ১. Article Errors (এ, অ্যান, দ্য-এর ভুল ব্যবহার)
@@ -832,7 +832,7 @@ Modal Verbs হলো বিশেষ ধরনের auxiliary (সাহায
 - **সঠিক:** Technology plays **an** important role. (একবচন noun-এর পূর্বে অবশ্যই article প্রয়োজন)।
 
 #### ২. Dangling Modifiers (কর্তাহীন বিশেষণ)
-- **ভুল:** While taking the test, Sathi's pen broke. (পেন নিজেই টেস্ট দিচ্ছিল না!)
+- **ভুল:** While taking the test, Sathi's pen broke. (পেন নিজেই Test দিচ্ছিল না!)
 - **সঠিক:** While Sathi was taking the test, her pen broke.
 
 #### ৩. Run-on Sentences (কমা স্প্লাইস)

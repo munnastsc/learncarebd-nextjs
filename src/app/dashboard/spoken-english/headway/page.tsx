@@ -688,7 +688,7 @@ export default function SpokenEnglishPage() {
                                              </div>
                                          ) : (
                                              <p className="text-sm text-slate-400 text-center py-6">
-                                                 এই track-এর transcript এখনো যোগ করা হয়নি। Audio শুনে প্র্যাকটিস করুন।
+                                                 এই track-এর transcript এখনো যোগ করা হয়নি। Audio শুনে Practice করুন।
                                              </p>
                                          )}
                                      </div>

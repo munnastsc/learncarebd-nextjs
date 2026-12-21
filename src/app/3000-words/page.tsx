@@ -530,7 +530,7 @@ export default function ThreeThousandWordsApp() {
         stopPlaylistPlayback();
         const pool = filteredWords.length >= 4 ? filteredWords : tabPool;
         if (pool.length < 4) {
-            alert('কুইজ শুরু করতে এই তালিকায় অন্তত ৪টি শব্দ থাকতে হবে।');
+            alert('Quiz শুরু করতে এই তালিকায় অন্তত ৪টি শব্দ থাকতে হবে।');
             return;
         }
         const shuffled = [...pool].sort(() => Math.random() - 0.5).slice(0, 10);
@@ -836,7 +836,7 @@ export default function ThreeThousandWordsApp() {
 
     const startMic = (sno: string, word: string) => {
         const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
-        if (!SR) { alert('Chrome বা Edge ব্রাউজার ব্যবহার করুন'); return; }
+        if (!SR) { alert('Chrome বা Edge Browser ব্যবহার করুন'); return; }
         
         if (recognitionRef.current) {
             recognitionRef.current.stop();
@@ -1064,7 +1064,7 @@ export default function ThreeThousandWordsApp() {
                             <span className="text-xl">🎤</span>
                             <div className="flex-1 min-w-0">
                                 <div className="font-bold text-amber-900 text-xs sm:text-sm">Microphone চালু করুন</div>
-                                <div className="text-[11px] text-amber-800">উচ্চারণ টেস্ট করতে permission দিন</div>
+                                <div className="text-[11px] text-amber-800">উচ্চারণ Test করতে permission দিন</div>
                             </div>
                             <button onClick={requestMic} className="bg-amber-500 hover:bg-amber-600 text-white rounded-xl px-3 py-1.5 text-xs font-bold whitespace-nowrap cursor-pointer">
                                 ✅ Allow
@@ -1080,13 +1080,13 @@ export default function ThreeThousandWordsApp() {
                                     <div className="flex items-start justify-between gap-3">
                                         <div>
                                             <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-2.5 py-0.5 text-[10.5px] font-extrabold text-indigo-100 mb-1.5">
-                                                {levelInfo.emoji} লেভেল: {levelInfo.label} · 🔥 {learnerStats.streak} দিনের স্ট্রিক
+                                                {levelInfo.emoji} Level: {levelInfo.label} · 🔥 {learnerStats.streak} দিনের Streak
                                             </span>
                                             <h3 className="text-lg sm:text-xl font-black leading-snug">
-                                                আজকের ডেইলি গোল ({dailyMasteredCount}/{dailyWords.length})
+                                                আজকের Daily Goal ({dailyMasteredCount}/{dailyWords.length})
                                             </h3>
                                             <p className="text-xs text-indigo-100/90 mt-0.5">
-                                                প্রতিদিন ১০টি শব্দ + ২ লাইনের বাস্তব সংলাপ প্র্যাকটিস করুন
+                                                প্রতিদিন ১০টি শব্দ + ২ লাইনের বাস্তব সংলাপ Practice করুন
                                             </p>
                                         </div>
                                         <div className="text-right shrink-0">
@@ -1120,7 +1120,7 @@ export default function ThreeThousandWordsApp() {
                                             }}
                                             className="px-3 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white font-extrabold text-xs sm:text-sm active:scale-95 transition cursor-pointer"
                                         >
-                                            🎧 অডিও প্লেলিস্ট
+                                            🎧 Audio প্লেলিস্ট
                                         </button>
                                     </div>
                                 </div>
@@ -1163,14 +1163,14 @@ export default function ThreeThousandWordsApp() {
                                             </span>
                                         </div>
                                         <div className="text-xs sm:text-sm font-black text-slate-900">দুর্বল শব্দ</div>
-                                        <div className="text-[11px] font-medium text-slate-500 mt-0.5">কুইজে ভুল হওয়া তালিকা</div>
+                                        <div className="text-[11px] font-medium text-slate-500 mt-0.5">Quiz-এ ভুল হওয়া তালিকা</div>
                                     </button>
                                 </div>
 
                                 {/* 8-Card Interactive App Module Grid */}
                                 <div>
                                     <div className="flex items-center justify-between px-1 mb-2">
-                                        <span className="text-xs font-extrabold text-slate-600">সব ফিচার ও অনুশীলন মডিউল</span>
+                                        <span className="text-xs font-extrabold text-slate-600">সব Feature ও অনুশীলন Module</span>
                                         <span className="text-[11px] font-bold text-slate-400">ট্যাপ করে ভেতরে যান</span>
                                     </div>
                                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
@@ -1180,7 +1180,7 @@ export default function ThreeThousandWordsApp() {
                                             className="rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-2xs hover:border-indigo-300 active:scale-[0.97] transition cursor-pointer"
                                         >
                                             <span className="w-9 h-9 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center text-lg mb-2">📚</span>
-                                            <div className="text-xs sm:text-sm font-black text-slate-900">ডিকশনারি</div>
+                                            <div className="text-xs sm:text-sm font-black text-slate-900">Dictionary</div>
                                             <div className="text-[11px] font-semibold text-slate-500 mt-0.5">{tabCounts.all} শব্দ · A–Z</div>
                                         </button>
 
@@ -1225,7 +1225,7 @@ export default function ThreeThousandWordsApp() {
                                             className="rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-2xs hover:border-emerald-300 active:scale-[0.97] transition cursor-pointer"
                                         >
                                             <span className="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-lg mb-2">🎴</span>
-                                            <div className="text-xs sm:text-sm font-black text-slate-900">ফ্ল্যাশকার্ড</div>
+                                            <div className="text-xs sm:text-sm font-black text-slate-900">Flashcard</div>
                                             <div className="text-[11px] font-semibold text-slate-500 mt-0.5">ফ্লিপ করে মুখস্থ</div>
                                         </button>
 
@@ -1235,7 +1235,7 @@ export default function ThreeThousandWordsApp() {
                                             className="rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-2xs hover:border-violet-300 active:scale-[0.97] transition cursor-pointer"
                                         >
                                             <span className="w-9 h-9 rounded-xl bg-violet-50 text-violet-700 flex items-center justify-center text-lg mb-2">🧠</span>
-                                            <div className="text-xs sm:text-sm font-black text-slate-900">১০ নম্বরের কুইজ</div>
+                                            <div className="text-xs sm:text-sm font-black text-slate-900">১০ নম্বরের Quiz</div>
                                             <div className="text-[11px] font-semibold text-slate-500 mt-0.5">+১০ XP প্রতি উত্তর</div>
                                         </button>
 
@@ -1249,7 +1249,7 @@ export default function ThreeThousandWordsApp() {
                                             className="rounded-2xl border border-slate-200/80 bg-white p-3.5 text-left shadow-2xs hover:border-sky-300 active:scale-[0.97] transition cursor-pointer"
                                         >
                                             <span className="w-9 h-9 rounded-xl bg-sky-50 text-sky-700 flex items-center justify-center text-lg mb-2">🎧</span>
-                                            <div className="text-xs sm:text-sm font-black text-slate-900">অডিও প্লেলিস্ট</div>
+                                            <div className="text-xs sm:text-sm font-black text-slate-900">Audio প্লেলিস্ট</div>
                                             <div className="text-[11px] font-semibold text-slate-500 mt-0.5">হাত ছাড়াই শোনা</div>
                                         </button>
 
@@ -1272,7 +1272,7 @@ export default function ThreeThousandWordsApp() {
                         <div className="mb-2.5 rounded-2xl border border-slate-200/80 bg-white p-2 shadow-2xs space-y-2">
                             <div className="flex flex-nowrap md:flex-wrap overflow-x-auto no-scrollbar gap-1.5 items-center">
                                 {([
-                                    { id: 'daily', label: '📅 ডেইলি', badge: tabCounts.daily },
+                                    { id: 'daily', label: '📅 Daily', badge: tabCounts.daily },
                                     { id: 'all', label: '📚 সকল', badge: tabCounts.all },
                                     { id: 'top500_verbs', label: '🔥 Verbs', badge: tabCounts.top500_verbs },
                                     { id: 'topics', label: '🗂️ বিষয়', badge: tabCounts.topics },
@@ -1323,7 +1323,7 @@ export default function ThreeThousandWordsApp() {
                                             : 'bg-teal-50/80 text-teal-800 border-teal-200 hover:bg-teal-100'
                                     }`}
                                 >
-                                    🎴 ফ্ল্যাশকার্ড
+                                    🎴 Flashcard
                                 </button>
                                 <button
                                     type="button"
@@ -1334,7 +1334,7 @@ export default function ThreeThousandWordsApp() {
                                             : 'bg-violet-50/80 text-violet-800 border-violet-200 hover:bg-violet-100'
                                     }`}
                                 >
-                                    🧠 কুইজ
+                                    🧠 Quiz
                                 </button>
                                 <button
                                     type="button"
@@ -1372,7 +1372,7 @@ export default function ThreeThousandWordsApp() {
                             {activeTab === 'daily' && studyMode === 'list' && (
                                 <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-indigo-50/70 border border-indigo-200/80 px-3 py-1.5 text-xs">
                                     <span className="font-bold text-indigo-900">
-                                        📅 আজকের ডেইলি {dailyWords.length} শব্দ — প্রতিদিন নতুন ব্যাচ!
+                                        📅 আজকের Daily {dailyWords.length} শব্দ — প্রতিদিন নতুন Batch!
                                     </span>
                                     <div className="flex items-center gap-1.5">
                                         <button
@@ -1384,14 +1384,14 @@ export default function ThreeThousandWordsApp() {
                                             }}
                                             className="px-2.5 py-1 rounded-lg bg-white border border-teal-200 text-teal-800 text-[11px] font-extrabold cursor-pointer active:scale-95"
                                         >
-                                            🎴 কার্ড
+                                            🎴 Card
                                         </button>
                                         <button
                                             type="button"
                                             onClick={startQuizFromPool}
                                             className="px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-[11px] font-extrabold cursor-pointer active:scale-95"
                                         >
-                                            🧠 কুইজ
+                                            🧠 Quiz
                                         </button>
                                     </div>
                                 </div>
@@ -1400,7 +1400,7 @@ export default function ThreeThousandWordsApp() {
                             {/* Sub-panel 1: Top 500 Verbs Tip */}
                             {activeTab === 'top500_verbs' && (
                                 <div className="rounded-xl bg-amber-50 border border-amber-200 px-3.5 py-2.5 text-xs text-amber-900 font-semibold">
-                                    🔥 স্পোকেন ও IELTS রাইটিংয়ের সবচেয়ে গুরুত্বপূর্ণ ৫০০টি Verb — প্রতিটি Verb-এর ভেতরে <b>V1 · V2 · V3 · V-ing · V-s/es</b> রূপ এবং অডিও পাবেন।
+                                    🔥 স্পোকেন ও IELTS রাইটিংয়ের সবচেয়ে গুরুত্বপূর্ণ ৫০০টি Verb — প্রতিটি Verb-এর ভেতরে <b>V1 · V2 · V3 · V-ing · V-s/es</b> রূপ এবং Audio পাবেন।
                                 </div>
                             )}
 
@@ -1614,7 +1614,7 @@ export default function ThreeThousandWordsApp() {
                                             <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold">
                                                 <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 text-emerald-800 font-extrabold">
                                                     {dueSrsWords.length > 0
-                                                        ? `🔄 স্মার্ট রিভিশন (${safeRevIdx + 1}/${revPool.length})`
+                                                        ? `🔄 Smart রিভিশন (${safeRevIdx + 1}/${revPool.length})`
                                                         : `✨ বোনাস রিভিশন (${safeRevIdx + 1}/${revPool.length})`}
                                                 </span>
                                                 <span className="text-slate-400">Spaced Repetition</span>
@@ -1641,7 +1641,7 @@ export default function ThreeThousandWordsApp() {
                                                         </div>
                                                     </div>
                                                 ) : (
-                                                    <p className="mt-4 text-xs font-bold text-emerald-700">👆 অর্থ মনে করতে পারছেন? যাচাই করতে ক্লিক করুন</p>
+                                                    <p className="mt-4 text-xs font-bold text-emerald-700">👆 অর্থ মনে করতে পারছেন? যাচাই করতে Click করুন</p>
                                                 )}
                                             </div>
 
@@ -1754,7 +1754,7 @@ export default function ThreeThousandWordsApp() {
                                     return (
                                         <div className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-7 shadow-sm text-center space-y-4">
                                             <div className="flex items-center justify-between text-xs font-bold text-slate-500">
-                                                <span>কার্ড {idx + 1} / {deck.length}</span>
+                                                <span>Card {idx + 1} / {deck.length}</span>
                                                 <span className={`px-2 py-0.5 rounded-full border text-[10px] font-black ${POS_META[card.primaryPos].color}`}>
                                                     {POS_META[card.primaryPos].label}
                                                 </span>
@@ -1790,7 +1790,7 @@ export default function ThreeThousandWordsApp() {
                                                         </div>
                                                     </div>
                                                 ) : (
-                                                    <p className="mt-4 text-xs font-bold text-indigo-600">👆 অর্থ ও কথোপকথন দেখতে কার্ডে ক্লিক করুন</p>
+                                                    <p className="mt-4 text-xs font-bold text-indigo-600">👆 অর্থ ও কথোপকথন দেখতে Card-এ Click করুন</p>
                                                 )}
                                             </div>
 
@@ -1819,14 +1819,14 @@ export default function ThreeThousandWordsApp() {
                                 {quizDone ? (
                                     <div className="text-center space-y-4">
                                         <div className="text-4xl">🏆</div>
-                                        <h3 className="text-xl font-black text-slate-900">কুইজ সম্পন্ন হয়েছে!</h3>
+                                        <h3 className="text-xl font-black text-slate-900">Quiz সম্পন্ন হয়েছে!</h3>
                                         <p className="text-3xl sm:text-4xl font-black text-indigo-600">{quizScore} / {quizItems.length}</p>
                                         <p className="text-xs sm:text-sm text-slate-600">
-                                            {quizScore >= 8 ? 'অসাধারণ! এই শব্দগুলো আপনার দারুণ আয়ত্তে আছে।' : 'আরও প্র্যাকটিস করলে আরও ভালো হবে!'}
+                                            {quizScore >= 8 ? 'অসাধারণ! এই শব্দগুলো আপনার দারুণ আয়ত্তে আছে।' : 'আরও Practice করলে আরও ভালো হবে!'}
                                         </p>
                                         <div className="flex flex-wrap justify-center gap-2">
                                             <button type="button" onClick={startQuizFromPool} className="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold cursor-pointer">
-                                                🔄 নতুন কুইজ দিন
+                                                🔄 নতুন Quiz দিন
                                             </button>
                                             <button type="button" onClick={() => setStudyMode('list')} className="px-4 py-2 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-bold cursor-pointer">
                                                 📖 তালিকায় ফিরুন
@@ -1837,7 +1837,7 @@ export default function ThreeThousandWordsApp() {
                                     <div className="space-y-4">
                                         <div className="flex items-center justify-between text-xs font-bold text-slate-500">
                                             <span>প্রশ্ন {quizIndex + 1} / {quizItems.length}</span>
-                                            <span>স্কোর: {quizScore}</span>
+                                            <span>Score: {quizScore}</span>
                                         </div>
                                         <div className="flex items-center justify-between gap-3 rounded-xl bg-indigo-50/70 border border-indigo-100 p-4">
                                             <div>
@@ -2031,7 +2031,7 @@ export default function ThreeThousandWordsApp() {
                                             <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold">
                                                 <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 text-emerald-800 font-extrabold">
                                                     {dueSrsWords.length > 0
-                                                        ? `🔄 স্মার্ট রিভিশন (${safeRevIdx + 1}/${revPool.length})`
+                                                        ? `🔄 Smart রিভিশন (${safeRevIdx + 1}/${revPool.length})`
                                                         : `✨ বোনাস রিভিশন (${safeRevIdx + 1}/${revPool.length})`}
                                                 </span>
                                                 <span className="text-slate-400">Spaced Repetition</span>
@@ -2058,7 +2058,7 @@ export default function ThreeThousandWordsApp() {
                                                         </div>
                                                     </div>
                                                 ) : (
-                                                    <p className="mt-4 text-xs font-bold text-emerald-700">👆 অর্থ মনে করতে পারছেন? যাচাই করতে ক্লিক করুন</p>
+                                                    <p className="mt-4 text-xs font-bold text-emerald-700">👆 অর্থ মনে করতে পারছেন? যাচাই করতে Click করুন</p>
                                                 )}
                                             </div>
 
@@ -2109,7 +2109,7 @@ export default function ThreeThousandWordsApp() {
                                 </div>
                             ) : filteredWords.length === 0 ? (
                                 <div className="lcbd-loading" style={{ padding: '30px 20px' }}>
-                                    এই ফিল্টারে কোনো শব্দ পাওয়া যায়নি।
+                                    এই Filter-এ কোনো শব্দ পাওয়া যায়নি।
                                 </div>
                             ) : (
                                 <>
@@ -2197,7 +2197,7 @@ export default function ThreeThousandWordsApp() {
                                                     <div className="rounded-2xl border border-indigo-200/80 bg-indigo-50/50 p-2.5">
                                                         <div className="flex items-center justify-between gap-2 mb-1.5 px-0.5">
                                                             <span className="text-[10px] font-extrabold uppercase tracking-wider text-indigo-700">
-                                                                🔥 Verb Forms (ট্যাপে অডিও)
+                                                                🔥 Verb Forms (ট্যাপে Audio)
                                                             </span>
                                                         </div>
                                                         <div className="flex flex-wrap gap-1.5">
@@ -2338,8 +2338,8 @@ export default function ThreeThousandWordsApp() {
                             <div className="lcbd-gate">
                                 <div className="lcbd-gate-top">
                                     <div className="lcbd-gate-icon">🔒</div>
-                                    <h3>সম্পূর্ণ ৩,৭০০+ শব্দ আনলক করুন</h3>
-                                    <p>বইয়ের ভেতরে দেওয়া Activation Code দিয়ে সব শব্দ, Top 500 Verbs ও ১৪টি বিষয় আনলক করুন</p>
+                                    <h3>সম্পূর্ণ ৩,৭০০+ শব্দ Unlock করুন</h3>
+                                    <p>বইয়ের ভেতরে দেওয়া Activation Code দিয়ে সব শব্দ, Top 500 Verbs ও ১৪টি বিষয় Unlock করুন</p>
                                 </div>
                                 <div className="lcbd-gate-body">
                                     <label>বইয়ের Activation Code</label>
@@ -2357,7 +2357,7 @@ export default function ThreeThousandWordsApp() {
                                         onClick={activateApp}
                                         disabled={isUnlocking}
                                     >
-                                        🔑 সম্পূর্ণ অ্যাপ আনলক করুন
+                                        🔑 সম্পূর্ণ App Unlock করুন
                                     </button>
                                     {gateMsg.text && (
                                         <div className={`lcbd-gate-msg ${gateMsg.type}`}>
@@ -2405,7 +2405,7 @@ export default function ThreeThousandWordsApp() {
                         }`}
                     >
                         <span className="text-base leading-none mb-0.5">📅</span>
-                        <span>ডেইলি</span>
+                        <span>Daily</span>
                     </button>
                     <button
                         type="button"
@@ -2438,7 +2438,7 @@ export default function ThreeThousandWordsApp() {
                         }`}
                     >
                         <span className="text-base leading-none mb-0.5">🎴</span>
-                        <span>কার্ড</span>
+                        <span>Card</span>
                     </button>
                     <button
                         type="button"
@@ -2450,7 +2450,7 @@ export default function ThreeThousandWordsApp() {
                         }`}
                     >
                         <span className="text-base leading-none mb-0.5">🧠</span>
-                        <span>কুইজ</span>
+                        <span>Quiz</span>
                     </button>
                 </div>
             </nav>

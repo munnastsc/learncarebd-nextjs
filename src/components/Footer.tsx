@@ -8,30 +8,30 @@ export default async function Footer() {
         {
             title: 'শেখার ধাপসমূহ (Learning Tracks)',
             links: [
-                { label: 'ধাপ ১: শূন্য থেকে রিডিং ও IPA (Starter)', url: '/learn/foundations/sounds' },
+                { label: 'ধাপ ১: শূন্য থেকে Reading ও IPA (Starter)', url: '/learn/foundations/sounds' },
                 { label: 'ধাপ ২: Spoken English Hub', url: '/dashboard/spoken-english' },
-                { label: 'ধাপ ৩: ৪৮টি মাস্টার ল্যাবস', url: '/dashboard/spoken-english/academy-labs' },
+                { label: 'ধাপ ৩: ৪৮টি মাস্টার Labs', url: '/dashboard/spoken-english/academy-labs' },
                 { label: 'ধাপ ৪: IELTS Band 7.5+ Workspace', url: '/dashboard' },
                 { label: '৩০-দিনের Study Roadmap', url: '/study-plan' },
             ]
         },
         {
-            title: 'গুরুত্বপূর্ণ লিংক (Resources)',
+            title: 'গুরুত্বপূর্ণ Link (Resources)',
             links: [
-                { label: 'ফ্রি লেভেল টেস্ট', url: '/level-test' },
-                { label: '১০০ নম্বরের লাইভ এক্সাম', url: '/dashboard/spoken-english/online-test' },
-                { label: 'সকল প্রিমিয়াম কোর্স', url: '/courses' },
+                { label: 'ফ্রি Level Test', url: '/level-test' },
+                { label: '১০০ নম্বরের Live Exam', url: '/dashboard/spoken-english/online-test' },
+                { label: 'সকল প্রিমিয়াম Course', url: '/courses' },
                 { label: 'বই সম্ভার (Store)', url: '/books' },
-                { label: '৩০০০ শব্দ অডিও অ্যাপ', url: '/3000-words' },
+                { label: '৩০০০ শব্দ Audio App', url: '/3000-words' },
             ]
         },
         {
-            title: 'সাপোর্ট ও অ্যাকাউন্ট',
+            title: 'Support ও অ্যাকাউন্ট',
             links: [
-                { label: 'স্টুডেন্ট লগইন', url: '/login' },
+                { label: 'Student Login', url: '/login' },
                 { label: 'আমাদের সম্পর্কে (About)', url: '/about' },
-                { label: 'ব্লগ ও গাইড', url: '/blog' },
-                { label: 'WhatsApp সাপোর্ট: 01714740430', url: 'https://wa.me/8801714740430' },
+                { label: 'ব্লগ ও Guide', url: '/blog' },
+                { label: 'WhatsApp Support: 01714740430', url: 'https://wa.me/8801714740430' },
             ]
         }
     ];
@@ -51,7 +51,7 @@ export default async function Footer() {
                             </div>
                         </div>
                         <p className="text-slate-400 text-sm leading-relaxed max-w-sm">
-                            বাংলাদেশের শিক্ষার্থীদের জন্য শূন্য থেকে ইংরেজি রিডিং, ব্রিটিশ উচ্চারণ (IPA), সাবলীল স্পোকেন ইংলিশ এবং IELTS Band 7.5+ প্রস্তুতির সম্পূর্ণ এআই প্ল্যাটফর্ম।
+                            বাংলাদেশের শিক্ষার্থীদের জন্য শূন্য থেকে ইংরেজি Reading, ব্রিটিশ উচ্চারণ (IPA), সাবলীল স্পোকেন English এবং IELTS Band 7.5+ প্রস্তুতির সম্পূর্ণ এআই প্ল্যাটফর্ম।
                         </p>
                     </div>
 

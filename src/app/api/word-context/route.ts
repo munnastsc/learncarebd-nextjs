@@ -106,7 +106,7 @@ Return ONLY a JSON object with this exact structure:
             situation: 'Used in everyday conversational English.',
             situation_meaning: 'দৈনন্দিন ইংরেজি কথোপকথনে ব্যবহৃত হয়।',
             story: 'The teacher explained the usage of this word in class today.',
-            story_meaning: 'শিক্ষক আজ ক্লাসে এই শব্দটির ব্যবহার ব্যাখ্যা করেছিলেন।'
+            story_meaning: 'শিক্ষক আজ Class-এ এই শব্দটির ব্যবহার ব্যাখ্যা করেছিলেন।'
         });
     }
 }

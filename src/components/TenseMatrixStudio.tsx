@@ -273,7 +273,7 @@ export default function TenseMatrixStudio({ onEarnXp }: TenseMatrixStudioProps) 
 
                             <div>
                                 <span className="text-[11px] font-black uppercase text-slate-500 block mb-1.5">
-                                    ২. বাক্যের ধরন ও অডিও:
+                                    ২. বাক্যের ধরন ও Audio:
                                 </span>
                                 <div className="flex flex-wrap items-center gap-1.5">
                                     {([
@@ -301,7 +301,7 @@ export default function TenseMatrixStudio({ onEarnXp }: TenseMatrixStudioProps) 
                                             autoSpeak ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-[#FAF9F6] text-slate-600 border-slate-200'
                                         }`}
                                     >
-                                        {autoSpeak ? '🔊 ক্লিকেই অডিও ON' : '🔇 অডিও Manual'}
+                                        {autoSpeak ? '🔊 Click-এই Audio ON' : '🔇 Audio Manual'}
                                     </button>
                                 </div>
                             </div>
@@ -538,7 +538,7 @@ export default function TenseMatrixStudio({ onEarnXp }: TenseMatrixStudioProps) 
                             </span>
                         </div>
                         <div className="flex items-center gap-2">
-                            <span className="text-xs font-black text-emerald-700">স্কোর: {chainScore}</span>
+                            <span className="text-xs font-black text-emerald-700">Score: {chainScore}</span>
                             <button
                                 type="button"
                                 onClick={() => {

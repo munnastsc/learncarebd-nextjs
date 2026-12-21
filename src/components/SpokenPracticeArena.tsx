@@ -33,12 +33,12 @@ interface SpokenPracticeArenaProps {
 
 const MODE_META: Array<{ id: ArenaMode; icon: string; title: string; subtitle: string; badgeColor: string }> = [
     { id: 'tiles', icon: '🧩', title: 'বাক্য সাজানো', subtitle: 'Word-Tile ম্যারাথন', badgeColor: 'bg-emerald-50 text-emerald-700 border-emerald-200' },
-    { id: 'quiz', icon: '⚡', title: 'স্পিড কুইজ', subtitle: 'অনুবাদ ও ভুল-সংশোধন', badgeColor: 'bg-violet-50 text-violet-700 border-violet-200' },
-    { id: 'flashcard', icon: '🗂️', title: 'ফ্ল্যাশকার্ড', subtitle: 'শব্দ + IPA + অডিও', badgeColor: 'bg-indigo-50 text-indigo-700 border-indigo-200' },
-    { id: 'typing', icon: '✍️', title: 'টাইপিং স্টুডিও', subtitle: 'বাংলা → ইংরেজি লিখুন', badgeColor: 'bg-sky-50 text-sky-700 border-sky-200' },
-    { id: 'dictation', icon: '🎧', title: 'শুনে লিখুন', subtitle: 'Audio ডিকটেশন গেম', badgeColor: 'bg-amber-50 text-amber-800 border-amber-200' },
+    { id: 'quiz', icon: '⚡', title: 'স্পিড Quiz', subtitle: 'অনুবাদ ও ভুল-সংশোধন', badgeColor: 'bg-violet-50 text-violet-700 border-violet-200' },
+    { id: 'flashcard', icon: '🗂️', title: 'Flashcard', subtitle: 'শব্দ + IPA + Audio', badgeColor: 'bg-indigo-50 text-indigo-700 border-indigo-200' },
+    { id: 'typing', icon: '✍️', title: 'Typing Studio', subtitle: 'বাংলা → ইংরেজি লিখুন', badgeColor: 'bg-sky-50 text-sky-700 border-sky-200' },
+    { id: 'dictation', icon: '🎧', title: 'শুনে লিখুন', subtitle: 'Audio Dictation গেম', badgeColor: 'bg-amber-50 text-amber-800 border-amber-200' },
     { id: 'tense-flip', icon: '🔄', title: '৯/১২ Tense ফ্লিপ', subtitle: 'S+[V]+O অর্থ পরিবর্তন', badgeColor: 'bg-teal-50 text-teal-800 border-teal-200' },
-    { id: 'speaking', icon: '🎤', title: 'ELSA স্পিকিং', subtitle: 'লাইভ মাইক উচ্চারণ', badgeColor: 'bg-rose-50 text-rose-700 border-rose-200' },
+    { id: 'speaking', icon: '🎤', title: 'ELSA Speaking', subtitle: 'Live Mic উচ্চারণ', badgeColor: 'bg-rose-50 text-rose-700 border-rose-200' },
 ];
 
 function deterministicShuffle<T>(arr: T[], seed: number): T[] {
@@ -280,7 +280,7 @@ export default function SpokenPracticeArena({
         setMicError('');
         const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
         if (!SR) {
-            setMicError('স্পিচ রিকগনিশনের জন্য Chrome বা Edge ব্যবহার করুন।');
+            setMicError('Speech Recognition-এর জন্য Chrome বা Edge ব্যবহার করুন।');
             return;
         }
         if (recognitionRef.current) {
@@ -310,7 +310,7 @@ export default function SpokenPracticeArena({
                     }
                 };
                 rec.onerror = () => {
-                    setMicError('স্পষ্ট শোনা যায়নি — আবার মাইক চেপে চেষ্টা করুন।');
+                    setMicError('স্পষ্ট শোনা যায়নি — আবার Mic চেপে চেষ্টা করুন।');
                     setIsListening(false);
                 };
                 rec.onend = () => setIsListening(false);
@@ -331,9 +331,9 @@ export default function SpokenPracticeArena({
                     <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2.5 py-0.5 text-[10px] font-black text-emerald-300">
                         ⚡ UNLIMITED PRACTICE STUDIO
                     </span>
-                    <h2 className="text-xl sm:text-2xl font-black mt-1.5">মেগা প্র্যাকটিস এরিনা (৭টি মজার গেম ও লাইভ মোড)</h2>
+                    <h2 className="text-xl sm:text-2xl font-black mt-1.5">Mega Practice এরিনা (৭টি মজার গেম ও Live Mode)</h2>
                     <p className="text-xs text-slate-300 mt-1">
-                        মোট ভান্ডার: {fullPool.tiles.length}টি বাক্য সাজানো · {fullPool.quizzes.length}টি কুইজ · {fullPool.vocab.length}টি শব্দ কার্ড · {fullPool.speaking.length}টি স্পিকিং + ডিকটেশন + ১২ Tense ফ্লিপ
+                        মোট ভান্ডার: {fullPool.tiles.length}টি বাক্য সাজানো · {fullPool.quizzes.length}টি Quiz · {fullPool.vocab.length}টি শব্দ Card · {fullPool.speaking.length}টি Speaking + Dictation + ১২ Tense ফ্লিপ
                     </p>
                 </div>
                 <div className="flex items-center gap-2.5">
@@ -341,7 +341,7 @@ export default function SpokenPracticeArena({
                         <p className="text-base sm:text-lg font-black text-amber-300 flex items-center gap-1 justify-center">
                             <Flame size={16} /> {sessionStreak}
                         </p>
-                        <p className="text-[10px] text-slate-300 font-bold">কম্বো স্ট্রিক</p>
+                        <p className="text-[10px] text-slate-300 font-bold">কম্বো Streak</p>
                     </div>
                     <div className="rounded-2xl bg-white/10 border border-white/15 px-3.5 py-2 text-center">
                         <p className="text-base sm:text-lg font-black text-emerald-300">{sessionSolved}</p>
@@ -356,14 +356,14 @@ export default function SpokenPracticeArena({
                     <div className="flex items-start gap-2.5">
                         <Lock size={18} className="text-amber-700 shrink-0 mt-0.5" />
                         <p className="text-xs sm:text-sm font-bold text-amber-950">
-                            ফ্রি প্রিভিউতে A1 Units 1–2-এর প্র্যাকটিস চলছে। সব ১০০টি ইউনিটের ({fullPool.tiles.length + fullPool.quizzes.length + fullPool.vocab.length + fullPool.speaking.length}+ ড্রিল) আনলিমিটেড অ্যাক্সেস নিতে Pro আনলক করুন।
+                            ফ্রি Preview-তে A1 Units 1–2-এর Practice চলছে। সব ১০০টি Unit-এর ({fullPool.tiles.length + fullPool.quizzes.length + fullPool.vocab.length + fullPool.speaking.length}+ ড্রিল) আনলিমিটেড অ্যাক্সেস নিতে Pro Unlock করুন।
                         </p>
                     </div>
                     <Link
                         href="/dashboard/payment?plan=spoken"
                         className="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs font-black shrink-0"
                     >
-                        🔓 সম্পূর্ণ আনলক (৳১৯৯)
+                        🔓 সম্পূর্ণ Unlock (৳১৯৯)
                     </Link>
                 </div>
             )}
@@ -409,7 +409,7 @@ export default function SpokenPracticeArena({
                                         : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
                                 }`}
                             >
-                                {lvl === 'ALL' ? 'সব লেভেল' : lvl}
+                                {lvl === 'ALL' ? 'সব Level' : lvl}
                             </button>
                         );
                     })}
@@ -428,10 +428,10 @@ export default function SpokenPracticeArena({
                 <div className="bg-white rounded-3xl border border-amber-200 p-8 text-center space-y-4">
                     <Lock size={34} className="text-amber-600 mx-auto" />
                     <h3 className="text-lg font-black text-slate-900">
-                        {levelFilter} লেভেলের প্র্যাকটিস ড্রিল Pro সাবস্ক্রিপশনে অন্তর্ভুক্ত
+                        {levelFilter} Level-এর Practice ড্রিল Pro Subscription-এ অন্তর্ভুক্ত
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto">
-                        ফ্রি প্রিভিউতে “সব লেভেল” বা “A1” বেছে প্র্যাকটিস করতে পারেন, অথবা এখনই সব ৬০টি ইউনিট আনলক করতে পারেন।
+                        ফ্রি Preview-তে “সব Level” বা “A1” বেছে Practice করতে পারেন, অথবা এখনই সব ৬০টি Unit Unlock করতে পারেন।
                     </p>
                     <div className="flex flex-wrap justify-center gap-2">
                         <button
@@ -439,13 +439,13 @@ export default function SpokenPracticeArena({
                             onClick={() => handleChangeFilter('A1')}
                             className="px-4 py-2.5 rounded-xl bg-slate-100 text-slate-800 text-xs font-black cursor-pointer"
                         >
-                            A1 ফ্রি প্রিভিউ দেখুন
+                            A1 ফ্রি Preview দেখুন
                         </button>
                         <Link
                             href="/dashboard/payment?plan=spoken"
                             className="px-5 py-2.5 rounded-xl bg-indigo-600 text-white text-xs font-black"
                         >
-                            🔓 সম্পূর্ণ আনলক (৳১৯৯)
+                            🔓 সম্পূর্ণ Unlock (৳১৯৯)
                         </Link>
                     </div>
                 </div>
@@ -463,7 +463,7 @@ export default function SpokenPracticeArena({
                                     onClick={() => setShowHint(h => !h)}
                                     className="inline-flex items-center gap-1 text-xs font-bold text-indigo-700 hover:underline cursor-pointer"
                                 >
-                                    <Lightbulb size={13} /> {showHint ? 'হিন্ট লুকান' : 'হিন্ট দেখুন'}
+                                    <Lightbulb size={13} /> {showHint ? 'Hint লুকান' : 'Hint দেখুন'}
                                 </button>
                             </div>
 
@@ -539,13 +539,13 @@ export default function SpokenPracticeArena({
 
                             {tileStatus === 'wrong' && (
                                 <div className="rounded-xl bg-rose-50 border border-rose-200 p-3 flex items-center justify-between gap-2">
-                                    <span className="text-xs font-extrabold text-rose-800">❌ শব্দক্রম আরেকবার চেক করুন!</span>
+                                    <span className="text-xs font-extrabold text-rose-800">❌ শব্দক্রম আরেকবার Check করুন!</span>
                                     <button
                                         type="button"
                                         onClick={() => { setSelectedTokens([]); setTileStatus('idle'); }}
                                         className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white border border-rose-200 text-rose-700 text-xs font-bold cursor-pointer"
                                     >
-                                        <RotateCcw size={12} /> রিসেট
+                                        <RotateCcw size={12} /> Reset
                                     </button>
                                 </div>
                             )}
@@ -672,7 +672,7 @@ export default function SpokenPracticeArena({
                         <div className="bg-white rounded-3xl border border-slate-200 p-5 sm:p-7 shadow-sm space-y-5">
                             <div className="flex items-center justify-between gap-2">
                                 <span className="px-2.5 py-0.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-700 text-[10px] font-black">
-                                    🗂️ {currentVocabEntry.level} · Unit {currentVocabEntry.unitNumber} · কার্ড {currentIndex + 1}/{activeListLength}
+                                    🗂️ {currentVocabEntry.level} · Unit {currentVocabEntry.unitNumber} · Card {currentIndex + 1}/{activeListLength}
                                 </span>
                                 <span className="text-[11px] font-extrabold text-slate-500 uppercase">
                                     {currentVocabEntry.item.pos}
@@ -771,7 +771,7 @@ export default function SpokenPracticeArena({
                             <div>
                                 <p className="text-xs font-bold text-slate-500 mb-1">নিচের বাংলা বাক্যটির ইংরেজি নিজে টাইপ করুন:</p>
                                 <h3 className="text-lg sm:text-xl font-black text-slate-900">“{currentTileEntry.item.promptBn}”</h3>
-                                <p className="text-[11px] font-semibold text-slate-500 mt-1">হিন্ট: {currentTileEntry.item.hintBn}</p>
+                                <p className="text-[11px] font-semibold text-slate-500 mt-1">Hint: {currentTileEntry.item.hintBn}</p>
                             </div>
 
                             {showTypedAnswer && (
@@ -807,7 +807,7 @@ export default function SpokenPracticeArena({
 
                             {typeStatus === 'wrong' && (
                                 <div className="rounded-xl bg-rose-50 border border-rose-200 p-3 text-xs font-extrabold text-rose-800">
-                                    ❌ শব্দ বা টেন্স একটু ভিন্ন হয়েছে — আবার চেষ্টা করুন বা “উত্তর দেখুন” চেপে মিলাতে পারেন।
+                                    ❌ শব্দ বা Tense একটু ভিন্ন হয়েছে — আবার চেষ্টা করুন বা “উত্তর দেখুন” চেপে মিলাতে পারেন।
                                 </div>
                             )}
 
@@ -855,19 +855,19 @@ export default function SpokenPracticeArena({
                         <div className="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4">
                             <div className="flex flex-wrap items-center justify-between gap-2">
                                 <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-900 text-[10px] font-black">
-                                    <Headphones size={11} /> {currentTileEntry.level} · Unit {currentTileEntry.unitNumber} · ডিকটেশন {currentIndex + 1}/{activeListLength}
+                                    <Headphones size={11} /> {currentTileEntry.level} · Unit {currentTileEntry.unitNumber} · Dictation {currentIndex + 1}/{activeListLength}
                                 </span>
                                 <button
                                     type="button"
                                     onClick={() => setShowDictationText(s => !s)}
                                     className="text-xs font-bold text-indigo-700 hover:underline cursor-pointer"
                                 >
-                                    {showDictationText ? 'উত্তর লুকান' : '👁️ অডিও টেক্সট দেখুন'}
+                                    {showDictationText ? 'উত্তর লুকান' : '👁️ Audio টেক্সট দেখুন'}
                                 </button>
                             </div>
 
                             <div className="rounded-2xl bg-gradient-to-br from-amber-50 to-white border border-amber-200 p-5 text-center space-y-3">
-                                <p className="text-xs font-bold text-amber-900">প্রথমে অডিও শুনুন, তারপর শুনে ইংরেজি বাক্যটি নিচে লিখুন:</p>
+                                <p className="text-xs font-bold text-amber-900">প্রথমে Audio শুনুন, তারপর শুনে ইংরেজি বাক্যটি নিচে লিখুন:</p>
                                 <button
                                     type="button"
                                     onClick={() => playAudio(currentTileEntry.item.targetEn)}
@@ -875,7 +875,7 @@ export default function SpokenPracticeArena({
                                         playingText === currentTileEntry.item.targetEn ? 'bg-indigo-700 ring-4 ring-indigo-200' : 'bg-indigo-600 hover:bg-indigo-700'
                                     }`}
                                 >
-                                    <Volume2 size={18} /> ব্রিটিশ অডিও শুনুন
+                                    <Volume2 size={18} /> ব্রিটিশ Audio শুনুন
                                 </button>
                                 <p className="text-xs font-semibold text-slate-600">বাংলা সূত্র: “{currentTileEntry.item.promptBn}”</p>
                             </div>
@@ -906,7 +906,7 @@ export default function SpokenPracticeArena({
 
                             {dictationStatus === 'wrong' && (
                                 <div className="rounded-xl bg-rose-50 border border-rose-200 p-3 text-xs font-extrabold text-rose-800">
-                                    ❌ বানান বা একটি শব্দ বাদ পড়েছে — অডিও আরেকবার শুনে চেষ্টা করুন!
+                                    ❌ বানান বা একটি শব্দ বাদ পড়েছে — Audio আরেকবার শুনে চেষ্টা করুন!
                                 </div>
                             )}
 
@@ -924,7 +924,7 @@ export default function SpokenPracticeArena({
                                         onClick={goNextItem}
                                         className="px-6 py-3 rounded-xl bg-emerald-600 text-white text-xs sm:text-sm font-black cursor-pointer"
                                     >
-                                        পরের অডিও →
+                                        পরের Audio →
                                     </button>
                                 ) : (
                                     <button
@@ -1042,7 +1042,7 @@ export default function SpokenPracticeArena({
                             {currentSpeakEntry.item.partnerLineEn && (
                                 <div className="rounded-2xl bg-[#FAF9F6] border border-slate-200 p-3.5 flex items-start justify-between gap-2">
                                     <div>
-                                        <span className="text-[10px] font-black uppercase text-slate-400 block mb-0.5">পার্টনার বলছে:</span>
+                                        <span className="text-[10px] font-black uppercase text-slate-400 block mb-0.5">Partner বলছে:</span>
                                         <p className="text-sm font-bold text-slate-900">{currentSpeakEntry.item.partnerLineEn}</p>
                                         <p className="text-xs font-medium text-slate-600 mt-0.5">{currentSpeakEntry.item.partnerLineBn}</p>
                                     </div>
@@ -1070,7 +1070,7 @@ export default function SpokenPracticeArena({
                                 <h3 className="text-lg sm:text-xl font-black text-slate-900 leading-snug">{currentSpeakEntry.item.targetEn}</h3>
                                 <p className="text-xs font-semibold text-slate-600">{currentSpeakEntry.item.targetBn}</p>
                                 <p className="text-[11px] font-bold text-teal-800 bg-teal-50 border border-teal-200 rounded-xl px-3 py-1.5">
-                                    🎯 টিপস: {currentSpeakEntry.item.tipBn}
+                                    🎯 Tips: {currentSpeakEntry.item.tipBn}
                                 </p>
                             </div>
 
@@ -1086,7 +1086,7 @@ export default function SpokenPracticeArena({
                                     }`}
                                 >
                                     <Mic size={18} />
-                                    {isListening ? 'শুনছি... এখনই বলুন' : '🎤 মাইক চেপে বলুন'}
+                                    {isListening ? 'শুনছি... এখনই বলুন' : '🎤 Mic চেপে বলুন'}
                                 </button>
                             </div>
 
@@ -1099,7 +1099,7 @@ export default function SpokenPracticeArena({
                             {speakResult && (
                                 <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 space-y-2.5">
                                     <div className="flex items-center justify-between">
-                                        <span className="text-xs font-black text-slate-700">উচ্চারণ স্কোর</span>
+                                        <span className="text-xs font-black text-slate-700">উচ্চারণ Score</span>
                                         <span className={`px-3 py-1 rounded-full text-xs font-black ${
                                             speakResult.score >= 80
                                                 ? 'bg-emerald-100 text-emerald-800'

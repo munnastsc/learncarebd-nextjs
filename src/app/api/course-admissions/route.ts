@@ -92,7 +92,7 @@ export async function POST(req: Request) {
 
         if (paymentMethod !== 'later' && !txIdRaw) {
             return NextResponse.json(
-                { error: 'পেমেন্ট সম্পন্ন করে Transaction ID লিখুন অথবা "পরে পেমেন্ট (সিট বুকিং)" সিলেক্ট করুন।' },
+                { error: 'Payment সম্পন্ন করে Transaction ID লিখুন অথবা "পরে Payment (সিট বুকিং)" সিলেক্ট করুন।' },
                 { status: 400 },
             );
         }
@@ -131,7 +131,7 @@ export async function POST(req: Request) {
             admission: { id: created.id, ...payload },
         });
     } catch (e: any) {
-        return NextResponse.json({ error: e.message || 'ভর্তি আবেদন সাবমিট করা যায়নি।' }, { status: 500 });
+        return NextResponse.json({ error: e.message || 'ভর্তি আবেদন Submit করা যায়নি।' }, { status: 500 });
     }
 }
 

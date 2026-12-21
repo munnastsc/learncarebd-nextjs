@@ -98,7 +98,7 @@ export default function ExamSubmissionsPage() {
                         </span>
                     </div>
                     <h1 className="text-2xl font-black text-slate-900 mt-1 flex items-center gap-2">
-                        <Award className="text-amber-500" size={24} /> Student Exam Submissions (১০০ মার্কস টেস্ট)
+                        <Award className="text-amber-500" size={24} /> Student Exam Submissions (১০০ মার্কস Test)
                     </h1>
                     <p className="text-xs text-slate-500 mt-0.5">
                         সকল শিক্ষার্থীর দেওয়া পরীক্ষা, প্রাপ্ত নম্বর, ভুলসমূহ ও দুর্বলতা বিশ্লেষণ।
@@ -129,7 +129,7 @@ export default function ExamSubmissionsPage() {
                     <p className="text-3xl font-black text-slate-900 mt-1">{totalExams} জন</p>
                 </div>
                 <div className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs">
-                    <p className="text-xs font-bold text-slate-500 uppercase tracking-wider">গড় স্কোর (Average)</p>
+                    <p className="text-xs font-bold text-slate-500 uppercase tracking-wider">গড় Score (Average)</p>
                     <p className="text-3xl font-black text-indigo-600 mt-1">{avgScore} / ১০০</p>
                 </div>
                 <div className="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs">
@@ -152,7 +152,7 @@ export default function ExamSubmissionsPage() {
                 </div>
 
                 <div className="flex items-center gap-2 w-full sm:w-auto">
-                    <span className="text-xs font-bold text-slate-500">গ্রেড ফিল্টার:</span>
+                    <span className="text-xs font-bold text-slate-500">গ্রেড Filter:</span>
                     <select
                         value={filterGrade}
                         onChange={(e) => setFilterGrade(e.target.value)}
@@ -174,8 +174,8 @@ export default function ExamSubmissionsPage() {
                         <thead>
                             <tr className="bg-slate-50/80 border-b border-slate-200 text-slate-500 uppercase tracking-wider font-bold">
                                 <th className="p-3.5">শিক্ষার্থীর নাম</th>
-                                <th className="p-3.5">স্কোর / ১০০</th>
-                                <th className="p-3.5">টেন্স / মোডাল</th>
+                                <th className="p-3.5">Score / ১০০</th>
+                                <th className="p-3.5">Tense / Modal</th>
                                 <th className="p-3.5">গ্রেড</th>
                                 <th className="p-3.5">সময়</th>
                                 <th className="p-3.5">তারিখ</th>
@@ -288,11 +288,11 @@ export default function ExamSubmissionsPage() {
                                     <p className="text-sm font-black text-slate-800 mt-1">{selectedSubmission.grade}</p>
                                 </div>
                                 <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
-                                    <p className="text-slate-400 font-bold">টেন্স স্কোর</p>
+                                    <p className="text-slate-400 font-bold">Tense Score</p>
                                     <p className="text-lg font-black text-emerald-600 mt-0.5">{selectedSubmission.tensesScore} / ৫০</p>
                                 </div>
                                 <div className="p-3 rounded-xl bg-slate-50 border border-slate-200">
-                                    <p className="text-slate-400 font-bold">মোডাল স্কোর</p>
+                                    <p className="text-slate-400 font-bold">Modal Score</p>
                                     <p className="text-lg font-black text-teal-600 mt-0.5">{selectedSubmission.modalsScore} / ৫০</p>
                                 </div>
                             </div>
@@ -330,7 +330,7 @@ export default function ExamSubmissionsPage() {
                                 </h4>
                                 {selectedSubmission.mistakes.length === 0 ? (
                                     <p className="text-emerald-700 font-bold p-4 bg-emerald-50 rounded-xl">
-                                        কোনো ভুল হয়নি! পারফেক্ট স্কোর।
+                                        কোনো ভুল হয়নি! পারফেক্ট Score।
                                     </p>
                                 ) : (
                                     selectedSubmission.mistakes.map((m, idx) => (

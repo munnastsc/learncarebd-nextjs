@@ -1,7 +1,9 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import Navbar from '../../../components/Navbar';
+import { PHONICS_BOOKS, PHONICS_OFFER_PRICE, PHONICS_REGULAR_PRICE } from '../../../lib/phonicsBooksMeta';
 import {
     Calendar, CheckCircle2, Sparkles, BookOpen,
     ArrowRight, ShieldCheck, Phone, MessageCircle,
@@ -45,7 +47,7 @@ const TOPIC_HEADLINES = [
         step: '০৫',
         icon: '📖',
         title: 'Books Reading (Standard Style)',
-        sub: 'সঠিক টোন ও স্মার্ট ভঙ্গিতে ইংরেজি বই পড়া',
+        sub: 'সঠিক টোন ও Smart ভঙ্গিতে ইংরেজি বই পড়া',
         color: 'border-amber-200 bg-amber-50/80',
         badge: 'bg-amber-600 text-white',
     },
@@ -102,7 +104,7 @@ export default function ReadingPronunciationCoursePage() {
             return;
         }
         if (paymentMethod !== 'later' && !txId.trim()) {
-            setError('পেমেন্ট করে Transaction ID দিন অথবা "পরে পেমেন্ট (সিট বুকিং)" অপশন বেছে নিন।');
+            setError('Payment করে Transaction ID দিন অথবা "পরে Payment (সিট বুকিং)" অপশন বেছে নিন।');
             return;
         }
 
@@ -142,7 +144,7 @@ export default function ReadingPronunciationCoursePage() {
 
             {/* Top Batch Offer Strip */}
             <div className="bg-gradient-to-r from-rose-600 via-amber-500 to-rose-600 text-white px-4 py-2 text-center text-xs sm:text-sm font-black shadow-xs">
-                🔥 স্পেশাল ৫০% ছাড়! রেগুলার ফি ৳৩,০০০ → মাত্র ৳১,৫০০ টাকা · নতুন ব্যাচ শুরু: ২১ জানুয়ারি ২০২৭
+                🔥 স্পেশাল ৫০% ছাড়! রেগুলার ফি ৳৩,০০০ → মাত্র ৳১,৫০০ টাকা · নতুন Batch শুরু: ২১ জানুয়ারি ২০২৭
             </div>
 
             {/* Hero Section */}
@@ -155,7 +157,7 @@ export default function ReadingPronunciationCoursePage() {
                         <div>
                             <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-500/15 px-3.5 py-1.5 text-[11px] sm:text-xs font-black text-emerald-300 mb-5">
                                 <Calendar size={14} />
-                                <span>নতুন ব্যাচ শুরু: আগামী ২১ জানুয়ারি ২০২৭ (লাইভ + রেকর্ডেড)</span>
+                                <span>নতুন Batch শুরু: আগামী ২১ জানুয়ারি ২০২৭ (Live + রেকর্ডেড)</span>
                             </div>
 
                             <h1 className="text-3xl sm:text-5xl font-black tracking-tight leading-[1.18]">
@@ -167,8 +169,8 @@ export default function ReadingPronunciationCoursePage() {
                             </h1>
 
                             <p className="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl">
-                                <strong className="text-white">যারা ইংরেজি দেখে ঠিকমতো রিডিং পড়তে পারেন না</strong> অথবা রিডিং পড়তে গিয়ে উচ্চারণে আটকে যান—একেবারে শুরু থেকে{' '}
-                                <strong className="text-amber-300">সঠিক উচ্চারণে Standard Style-এ ইংরেজি পড়া</strong> শেখার সম্পূর্ণ লাইভ কোর্স!
+                                <strong className="text-white">যারা ইংরেজি দেখে ঠিকমতো Reading পড়তে পারেন না</strong> অথবা Reading পড়তে গিয়ে উচ্চারণে আটকে যান—একেবারে শুরু থেকে{' '}
+                                <strong className="text-amber-300">সঠিক উচ্চারণে Standard Style-এ ইংরেজি পড়া</strong> শেখার সম্পূর্ণ Live Course!
                             </p>
 
                             {/* Highlights */}
@@ -179,7 +181,7 @@ export default function ReadingPronunciationCoursePage() {
                                     '✅ Pronunciation',
                                     '✅ All 44 IPA Sounds',
                                     '✅ Standard Books Reading',
-                                    '✅ লাইভ + রেকর্ডেড ক্লাস',
+                                    '✅ Live + রেকর্ডেড Class',
                                 ].map((tag) => (
                                     <div key={tag} className="rounded-xl bg-white/10 border border-white/10 px-3 py-2 text-slate-100">
                                         {tag}
@@ -200,8 +202,15 @@ export default function ReadingPronunciationCoursePage() {
                                     className="inline-flex items-center gap-2 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold px-5 py-3.5 text-sm transition"
                                 >
                                     <PlayCircle size={16} />
-                                    <span>ডেমো ক্লাস দেখুন</span>
+                                    <span>ডেমো Class দেখুন</span>
                                 </a>
+                                <Link
+                                    href="/dashboard/spoken-english/phonics-books"
+                                    className="inline-flex items-center gap-2 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black px-5 py-3.5 text-sm shadow-md transition"
+                                >
+                                    <BookOpen size={16} />
+                                    <span>৪টি Phonics বই (১০ পাতা ফ্রি)</span>
+                                </Link>
                             </div>
                         </div>
 
@@ -212,15 +221,15 @@ export default function ReadingPronunciationCoursePage() {
                             </div>
 
                             <h2 className="text-xl sm:text-2xl font-black text-slate-900">
-                                ব্যাচ সিট কনফার্মেশন ও ফি
+                                Batch সিট কনফার্মেশন ও ফি
                             </h2>
                             <p className="text-xs text-slate-500 mt-1">
-                                ২১ জানুয়ারির ব্যাচে আসন সংখ্যা সীমিত। আগে এলে আগে পাবেন ভিত্তিতে সিট নিশ্চিত করা হচ্ছে।
+                                ২১ জানুয়ারির Batch-এ আসন সংখ্যা সীমিত। আগে এলে আগে পাবেন ভিত্তিতে সিট নিশ্চিত করা হচ্ছে।
                             </p>
 
                             <div className="mt-5 rounded-2xl bg-slate-50 border border-slate-200 p-4 flex items-center justify-between">
                                 <div>
-                                    <p className="text-xs font-bold text-slate-400">নিয়মিত কোর্স ফি</p>
+                                    <p className="text-xs font-bold text-slate-400">নিয়মিত Course Fee</p>
                                     <p className="text-xl font-black text-slate-400 line-through">৳ ৩,০০০</p>
                                 </div>
                                 <div className="text-right">
@@ -234,19 +243,19 @@ export default function ReadingPronunciationCoursePage() {
                             <ul className="mt-5 space-y-2.5 text-xs sm:text-sm font-semibold text-slate-700">
                                 <li className="flex items-center gap-2">
                                     <CheckCircle2 size={16} className="text-emerald-600 shrink-0" />
-                                    শূন্য থেকে স্ট্যান্ডার্ড ইংরেজি বই পড়া ও ফ্লুয়েন্সি
+                                    শূন্য থেকে স্ট্যান্ডার্ড ইংরেজি বই পড়া ও Fluency
                                 </li>
                                 <li className="flex items-center gap-2">
                                     <CheckCircle2 size={16} className="text-emerald-600 shrink-0" />
-                                    Phonics, Phonetics ও ৪৪টি IPA চার্ট + অডিও গাইড
+                                    Phonics, Phonetics ও ৪৪টি IPA চার্ট + Audio Guide
                                 </li>
                                 <li className="flex items-center gap-2">
                                     <CheckCircle2 size={16} className="text-emerald-600 shrink-0" />
-                                    ভয়েস প্র্যাকটিস ফিডব্যাক ও পার্সোনাল কারেকশন
+                                    ভয়েস Practice ফিডব্যাক ও পার্সোনাল কারেকশন
                                 </li>
                                 <li className="flex items-center gap-2">
                                     <CheckCircle2 size={16} className="text-emerald-600 shrink-0" />
-                                    ক্লাস মিস করলে রেকর্ডেড ভিডিও ও PDF শিট
+                                    Class মিস করলে রেকর্ডেড Video ও PDF Sheet
                                 </li>
                             </ul>
 
@@ -270,7 +279,7 @@ export default function ReadingPronunciationCoursePage() {
                             🎯 মূল লক্ষ্য (Main Focus)
                         </span>
                         <h2 className="text-xl sm:text-3xl font-black text-slate-900 mt-3 leading-snug">
-                            যারা ইংরেজি দেখে ঠিকমতো রিডিং পড়তে পারেন না,<br className="hidden sm:inline" /> তাঁদের সঠিক উচ্চারণে ও Standard Style-এ ইংরেজি পড়া শেখার পূর্ণাঙ্গ সমাধান!
+                            যারা ইংরেজি দেখে ঠিকমতো Reading পড়তে পারেন না,<br className="hidden sm:inline" /> তাঁদের সঠিক উচ্চারণে ও Standard Style-এ ইংরেজি পড়া শেখার পূর্ণাঙ্গ সমাধান!
                         </h2>
                         <p className="text-xs sm:text-sm text-slate-600 mt-2 max-w-2xl mx-auto">
                             অক্ষরের ধ্বনি থেকে শুরু করে সঠিক ব্রিটিশ/স্ট্যান্ডার্ড উচ্চারণে যেকোনো ইংরেজি বই, আর্টিকেল ও লেখা সাবলীলভাবে পড়তে শিখবেন ধাপে ধাপে।
@@ -282,10 +291,10 @@ export default function ReadingPronunciationCoursePage() {
                         <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                             <div>
                                 <span className="inline-flex items-center gap-1.5 text-xs font-black text-rose-600 uppercase tracking-wider">
-                                    <PlayCircle size={15} /> ডেমো ক্লাস (How to Read English - 01)
+                                    <PlayCircle size={15} /> ডেমো Class (How to Read English - 01)
                                 </span>
                                 <h3 className="text-lg sm:text-2xl font-black text-slate-900">
-                                    ভর্তি হওয়ার আগে আমাদের ফ্রি ডেমো ক্লাসটি দেখে নিন
+                                    ভর্তি হওয়ার আগে আমাদের ফ্রি ডেমো Class-টি দেখে নিন
                                 </h3>
                             </div>
                             <a
@@ -307,7 +316,7 @@ export default function ReadingPronunciationCoursePage() {
                             />
                         </div>
                         <div className="mt-3 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs sm:text-sm font-bold text-amber-900 leading-relaxed">
-                            📌 বিশেষ দ্রষ্টব্য: এই কোর্সে শুধুমাত্র ভিডিওতে দেখানো বইটিই শেখানো হবে না — এটি কেবল একটি ডেমো ক্লাস মাত্র। পূর্ণ কোর্সে ধাপে ধাপে Phonics, Phonetics, Pronunciation, ৪৪টি IPA এবং স্ট্যান্ডার্ড স্টাইলে বিভিন্ন ধরনের ইংরেজি বই ও আর্টিকেল পড়া শেখানো হবে।
+                            📌 বিশেষ দ্রষ্টব্য: এই Course-এ শুধুমাত্র Video-তে দেখানো বইটিই শেখানো হবে না — এটি কেবল একটি ডেমো Class মাত্র। পূর্ণ Course-এ ধাপে ধাপে Phonics, Phonetics, Pronunciation, ৪৪টি IPA এবং স্ট্যান্ডার্ড স্টাইলে বিভিন্ন ধরনের ইংরেজি বই ও আর্টিকেল পড়া শেখানো হবে।
                         </div>
                     </div>
 
@@ -316,11 +325,11 @@ export default function ReadingPronunciationCoursePage() {
                         <div className="rounded-3xl border border-rose-200 bg-rose-50/70 p-5 sm:p-6 space-y-3">
                             <div className="flex items-center gap-2 text-rose-800">
                                 <XCircle size={20} className="shrink-0" />
-                                <h3 className="text-base sm:text-lg font-black">ইংরেজি রিডিং না পারলে যে ক্ষতি হয়</h3>
+                                <h3 className="text-base sm:text-lg font-black">ইংরেজি Reading না পারলে যে ক্ষতি হয়</h3>
                             </div>
                             <ul className="space-y-2 text-xs sm:text-sm font-semibold text-slate-700">
-                                <li className="bg-white/80 rounded-xl p-2.5 border border-rose-100">• চাকরি, অফিসের ফাইল বা জরুরি ইমেইল পড়ে বুঝতে না পারা</li>
-                                <li className="bg-white/80 rounded-xl p-2.5 border border-rose-100">• বিদেশ যাত্রা, IELTS বা অনলাইন ফর্ম পূরণে অন্যের ওপর নির্ভর থাকা</li>
+                                <li className="bg-white/80 rounded-xl p-2.5 border border-rose-100">• চাকরি, অফিসের File বা জরুরি ইমেইল পড়ে বুঝতে না পারা</li>
+                                <li className="bg-white/80 rounded-xl p-2.5 border border-rose-100">• বিদেশ যাত্রা, IELTS বা Online ফর্ম পূরণে অন্যের ওপর নির্ভর থাকা</li>
                                 <li className="bg-white/80 rounded-xl p-2.5 border border-rose-100">• সবার সামনে ইংরেজি পড়তে গিয়ে ভুল উচ্চারণে সংকোচ ও ভয় পাওয়া</li>
                                 <li className="bg-white/80 rounded-xl p-2.5 border border-rose-100">• সন্তান বা পরিবারের ছোটদের পড়াশোনা দেখিয়ে দিতে না পারা</li>
                             </ul>
@@ -329,14 +338,82 @@ export default function ReadingPronunciationCoursePage() {
                         <div className="rounded-3xl border border-emerald-200 bg-emerald-50/70 p-5 sm:p-6 space-y-3">
                             <div className="flex items-center gap-2 text-emerald-800">
                                 <CheckCircle2 size={20} className="shrink-0" />
-                                <h3 className="text-base sm:text-lg font-black">সঠিক উচ্চারণে রিডিং পারলে যেসব কাজে লাগে</h3>
+                                <h3 className="text-base sm:text-lg font-black">সঠিক উচ্চারণে Reading পারলে যেসব কাজে লাগে</h3>
                             </div>
                             <ul className="space-y-2 text-xs sm:text-sm font-semibold text-slate-700">
                                 <li className="bg-white/80 rounded-xl p-2.5 border border-emerald-100">• যেকোনো ইংরেজি বই, গল্প, আর্টিকেল ও সংবাদ নিজেই পড়তে পারবেন</li>
-                                <li className="bg-white/80 rounded-xl p-2.5 border border-emerald-100">• Standard Style উচ্চারণের কারণে স্পোকেন ইংলিশ দ্রুত সুন্দর হবে</li>
-                                <li className="bg-white/80 rounded-xl p-2.5 border border-emerald-100">• চাকরি, প্রমোশন, ফ্রিল্যান্সিং ও IELTS প্রস্তুতিতে এগিয়ে থাকবেন</li>
+                                <li className="bg-white/80 rounded-xl p-2.5 border border-emerald-100">• Standard Style উচ্চারণের কারণে স্পোকেন English দ্রুত সুন্দর হবে</li>
+                                <li className="bg-white/80 rounded-xl p-2.5 border border-emerald-100">• চাকরি, প্রমোশন, Freelancing ও IELTS প্রস্তুতিতে এগিয়ে থাকবেন</li>
                                 <li className="bg-white/80 rounded-xl p-2.5 border border-emerald-100">• ভুল হওয়ার ভয় দূর হয়ে আত্মবিশ্বাসের সাথে পড়তে ও বলতে পারবেন</li>
                             </ul>
+                        </div>
+                    </div>
+
+                    {/* LearnCare Illustrated 4-Book Phonics Digital Series (10 Pages Free Each + ৳199 One-Time Offer) */}
+                    <div className="rounded-3xl border-2 border-indigo-200 bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 text-white p-6 sm:p-8 shadow-xl space-y-6">
+                        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                            <div className="space-y-1.5">
+                                <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400/20 border border-amber-300/40 px-3 py-1 text-xs font-black text-amber-200">
+                                    📚 Interactive Phonics ৪-Book Series · প্রতি বইয়ে ১০ পাতা ফ্রি!
+                                </span>
+                                <h3 className="text-xl sm:text-3xl font-black leading-snug">
+                                    LearnCare Illustrated Phonics Books (Level 1 → Level 4)
+                                </h3>
+                                <p className="text-xs sm:text-sm text-slate-300 max-w-2xl">
+                                    ১,৩৫০+ আসল ব্রিটিশ MP3 Audio, লাইভ Sound-by-Sound Blending (/b/→/i/→/t/), ছবি, Tracing ও Interactive Quiz সহ ২৭০ পৃষ্ঠার সম্পূর্ণ ৪টি বই! প্রতিটি বইয়ের প্রথম ১০ পাতা একদম ফ্রি পড়ে দেখতে পারবেন।
+                                </p>
+                            </div>
+
+                            <div className="rounded-2xl bg-white text-slate-900 p-4 sm:p-5 shrink-0 space-y-2 border-2 border-amber-300">
+                                <div className="flex items-center justify-between gap-4">
+                                    <span className="text-xs font-black text-rose-700 bg-rose-50 px-2 py-0.5 rounded-full">
+                                        Phonics Books One-Time Offer
+                                    </span>
+                                    <span className="text-xs font-bold text-slate-400 line-through">৳{PHONICS_REGULAR_PRICE}</span>
+                                </div>
+                                <div className="flex items-baseline gap-2">
+                                    <span className="text-3xl font-black text-emerald-700">৳{PHONICS_OFFER_PRICE}</span>
+                                    <span className="text-xs font-bold text-slate-600">একবার পেমেন্টেই আজীবন!</span>
+                                </div>
+                                <div className="flex flex-wrap gap-2 pt-1">
+                                    <Link
+                                        href="/dashboard/spoken-english/phonics-books"
+                                        className="rounded-xl bg-slate-900 hover:bg-indigo-700 text-white px-4 py-2 text-xs font-black transition"
+                                    >
+                                        📖 ফ্রি ১০ পাতা পড়ুন →
+                                    </Link>
+                                    <Link
+                                        href="/dashboard/payment?plan=phonics"
+                                        className="rounded-xl bg-gradient-to-r from-rose-600 to-amber-500 text-white px-4 py-2 text-xs font-black transition hover:brightness-105"
+                                    >
+                                        🔓 ৳{PHONICS_OFFER_PRICE}-এ Unlock করুন
+                                    </Link>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                            {PHONICS_BOOKS.map(b => (
+                                <Link
+                                    key={b.id}
+                                    href="/dashboard/spoken-english/phonics-books"
+                                    className="rounded-2xl bg-white/10 hover:bg-white/15 border border-white/15 p-4 transition flex flex-col justify-between gap-2.5"
+                                >
+                                    <div className="space-y-1.5">
+                                        <div className="flex items-center justify-between gap-2">
+                                            <span className="text-[11px] font-black text-amber-300">{b.badge}</span>
+                                            <span className="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2 py-0.5 text-[10px] font-black text-emerald-200">
+                                                ১–১০ ফ্রি
+                                            </span>
+                                        </div>
+                                        <h4 className="text-sm font-black text-white leading-snug">{b.titleBn}</h4>
+                                        <p className="text-xs text-slate-300 leading-relaxed">{b.subtitleBn}</p>
+                                    </div>
+                                    <span className="text-xs font-black text-teal-300">
+                                        মোট {b.totalPages} পৃষ্ঠা · Audio সহ →
+                                    </span>
+                                </Link>
+                            ))}
                         </div>
                     </div>
                 </div>
@@ -350,10 +427,10 @@ export default function ReadingPronunciationCoursePage() {
                             <Layers size={12} /> Course Topics
                         </span>
                         <h2 className="text-2xl sm:text-4xl font-black text-slate-900 mt-2">
-                            এই কোর্সে যা যা শেখানো হবে
+                            এই Course-এ যা যা শেখানো হবে
                         </h2>
                         <p className="text-xs sm:text-sm text-slate-600 mt-1.5">
-                            একেবারে বেসিক থেকে স্ট্যান্ডার্ড স্টাইল রিডিং পর্যন্ত ৫টি মূল বিষয়:
+                            একেবারে Basic থেকে স্ট্যান্ডার্ড স্টাইল Reading পর্যন্ত ৫টি মূল বিষয়:
                         </p>
                     </div>
 
@@ -387,7 +464,7 @@ export default function ReadingPronunciationCoursePage() {
                             ভর্তি নিশ্চিত করতে ফর্মটি পূরণ করুন
                         </h2>
                         <p className="text-xs sm:text-sm text-slate-600 mt-2">
-                            পেমেন্ট করে Transaction ID দিন অথবা সিট বুক করে আমাদের WhatsApp টিমের সহায়তা নিন। আপনার সকল তথ্য নিরাপদে ওয়েবসাইটে সংরক্ষিত হবে।
+                            Payment করে Transaction ID দিন অথবা সিট বুক করে আমাদের WhatsApp টিমের সহায়তা নিন। আপনার সকল তথ্য নিরাপদে Website-এ সংরক্ষিত হবে।
                         </p>
                     </div>
 
@@ -404,13 +481,13 @@ export default function ReadingPronunciationCoursePage() {
                                     অভিনন্দন, {successData.studentName}! 🎉
                                 </h3>
                                 <p className="text-sm text-slate-600 mt-1">
-                                    আপনার ভর্তি আবেদন সফলভাবে ওয়েবসাইটে জমা হয়েছে। আমাদের টিম যাচাই করে আপনার WhatsApp ও ইমেইলে ২১ জানুয়ারি ব্যাচের জয়েনিং লিংক পাঠিয়ে দেবে।
+                                    আপনার ভর্তি আবেদন সফলভাবে Website-এ জমা হয়েছে। আমাদের টিম যাচাই করে আপনার WhatsApp ও ইমেইলে ২১ জানুয়ারি Batch-এর জয়েনিং Link পাঠিয়ে দেবে।
                                 </p>
                             </div>
 
                             <div className="rounded-2xl bg-[#FAF9F6] border border-slate-200 p-4 text-left text-xs sm:text-sm space-y-2">
                                 <div className="flex justify-between gap-2">
-                                    <span className="text-slate-500">কোর্স:</span>
+                                    <span className="text-slate-500">Course:</span>
                                     <span className="font-bold text-slate-900 text-right">Reading &amp; Pronunciation (21 Jan)</span>
                                 </div>
                                 <div className="flex justify-between gap-2">
@@ -426,7 +503,7 @@ export default function ReadingPronunciationCoursePage() {
                                     <span className="font-bold text-slate-900">{successData.profession}</span>
                                 </div>
                                 <div className="flex justify-between gap-2">
-                                    <span className="text-slate-500">কোর্স ফি (৫০% ছাড়ে):</span>
+                                    <span className="text-slate-500">Course Fee (৫০% ছাড়ে):</span>
                                     <span className="font-black text-emerald-700">৳১,৫০০ ({successData.txId})</span>
                                 </div>
                             </div>
@@ -467,7 +544,7 @@ export default function ReadingPronunciationCoursePage() {
                                         ১
                                     </span>
                                     <div>
-                                        <h3 className="text-lg font-black text-slate-900">পেমেন্ট পদ্ধতি নির্বাচন ও ফি পরিশোধ</h3>
+                                        <h3 className="text-lg font-black text-slate-900">Payment পদ্ধতি নির্বাচন ও ফি পরিশোধ</h3>
                                         <p className="text-xs text-slate-500">৫০% ছাড়ে মাত্র ১,৫০০ টাকা পরিশোধ করুন</p>
                                     </div>
                                 </div>
@@ -475,11 +552,11 @@ export default function ReadingPronunciationCoursePage() {
                                 {/* Fee Breakdown */}
                                 <div className="rounded-2xl bg-gradient-to-r from-indigo-50 to-emerald-50 border border-indigo-100 p-4 space-y-1.5 text-xs sm:text-sm">
                                     <div className="flex justify-between text-slate-600">
-                                        <span>রেগুলার কোর্স ফি</span>
+                                        <span>রেগুলার Course Fee</span>
                                         <span className="line-through font-bold">৳ ৩,০০০</span>
                                     </div>
                                     <div className="flex justify-between text-rose-600 font-bold">
-                                        <span>স্পেশাল ৫০% ডিসকাউন্ট (২১ জানুয়ারি ব্যাচ)</span>
+                                        <span>স্পেশাল ৫০% Discount (২১ জানুয়ারি Batch)</span>
                                         <span>- ৳ ১,৫০০</span>
                                     </div>
                                     <div className="pt-2 border-t border-indigo-200/70 flex justify-between items-center font-black text-slate-900 text-base">
@@ -494,7 +571,7 @@ export default function ReadingPronunciationCoursePage() {
                                         { id: 'bkash', label: 'bKash Payment', sub: 'Merchant · দ্রুত ভেরিফাই' },
                                         { id: 'nagad', label: 'Nagad Send Money', sub: 'পার্সোনাল/হেল্পলাইন' },
                                         { id: 'rocket', label: 'Rocket / Bank', sub: 'ব্যাংক বা রকেট' },
-                                        { id: 'later', label: 'সিট বুক (পরে পেমেন্ট)', sub: 'আগে আবেদন, পরে পে' },
+                                        { id: 'later', label: 'সিট বুক (পরে Payment)', sub: 'আগে আবেদন, পরে পে' },
                                     ] as const).map((pm) => (
                                         <button
                                             key={pm.id}
@@ -519,9 +596,9 @@ export default function ReadingPronunciationCoursePage() {
                                             <span className="font-black text-pink-700 uppercase">bKash Merchant Number</span>
                                             <span className="font-black text-lg text-pink-700 tracking-wide">01965056156</span>
                                         </div>
-                                        <p>১. বিকাশ অ্যাপ থেকে <strong>&quot;Make Payment&quot;</strong> (পেমেন্ট) অপশনে যান অথবা <strong>*247#</strong> ডায়াল করুন।</p>
+                                        <p>১. বিকাশ App থেকে <strong>&quot;Make Payment&quot;</strong> (Payment) অপশনে যান অথবা <strong>*247#</strong> ডায়াল করুন।</p>
                                         <p>২. নম্বর দিন: <strong>01965056156</strong> এবং পরিমাণ দিন: <strong>৳ ১,৫০০</strong>।</p>
-                                        <p>৩. পেমেন্ট শেষে প্রাপ্ত <strong>Transaction ID</strong> পাশের ফর্মে লিখে সাবমিট করুন।</p>
+                                        <p>৩. Payment শেষে প্রাপ্ত <strong>Transaction ID</strong> পাশের ফর্মে লিখে Submit করুন।</p>
                                     </div>
                                 )}
 
@@ -540,7 +617,7 @@ export default function ReadingPronunciationCoursePage() {
                                 {paymentMethod === 'later' && (
                                     <div className="rounded-2xl bg-emerald-50 border border-emerald-200 p-4 text-xs text-emerald-900 space-y-1.5">
                                         <p className="font-black">✅ আগে ফর্ম জমা দিয়ে ৫০% ছাড়ে আসন বুক রাখুন!</p>
-                                        <p>ফর্ম সাবমিট করলে আপনার তথ্য আমাদের সিস্টেমে সেভ হবে। এরপর ২১ জানুয়ারির আগেই বিকাশ বা WhatsApp-এর মাধ্যমে পেমেন্ট সম্পন্ন করে ভর্তি পাকা করতে পারবেন।</p>
+                                        <p>ফর্ম Submit করলে আপনার তথ্য আমাদের সিস্টেমে সেভ হবে। এরপর ২১ জানুয়ারির আগেই বিকাশ বা WhatsApp-এর মাধ্যমে Payment সম্পন্ন করে ভর্তি পাকা করতে পারবেন।</p>
                                     </div>
                                 )}
 
@@ -573,7 +650,7 @@ export default function ReadingPronunciationCoursePage() {
                                     </span>
                                     <div>
                                         <h3 className="text-lg font-black text-slate-900">ভর্তি ফর্ম (Admission Form)</h3>
-                                        <p className="text-xs text-slate-500">নিচের তথ্যগুলো পূরণ করে সাবমিট করুন</p>
+                                        <p className="text-xs text-slate-500">নিচের তথ্যগুলো পূরণ করে Submit করুন</p>
                                     </div>
                                 </div>
 
@@ -649,7 +726,7 @@ export default function ReadingPronunciationCoursePage() {
                                     <div className="grid sm:grid-cols-2 gap-3 pt-1">
                                         <div>
                                             <label className="block text-xs font-black text-slate-700 mb-1">
-                                                যে নম্বর থেকে পেমেন্ট করেছেন
+                                                যে নম্বর থেকে Payment করেছেন
                                             </label>
                                             <input
                                                 type="tel"
@@ -691,12 +768,12 @@ export default function ReadingPronunciationCoursePage() {
                                         {submitting
                                             ? 'আবেদন জমা হচ্ছে...'
                                             : paymentMethod === 'later'
-                                                ? 'সিট বুক করুন (৳১,৫০০ অফার লক)'
-                                                : 'ভর্তি আবেদন সাবমিট করুন (৳১,৫০০)'}
+                                                ? 'সিট বুক করুন (৳১,৫০০ Offer লক)'
+                                                : 'ভর্তি আবেদন Submit করুন (৳১,৫০০)'}
                                     </span>
                                 </button>
                                 <p className="text-[11px] text-center text-slate-400">
-                                    সাবমিট করলে আপনার নাম, WhatsApp, ইমেইল, পেশা ও পেমেন্ট তথ্য LearnCare Academy-র এডমিন ডেটাবেজে নিরাপদে জমা হবে।
+                                    Submit করলে আপনার নাম, WhatsApp, ইমেইল, পেশা ও Payment তথ্য LearnCare Academy-র এডমিন ডেটাবেজে নিরাপদে জমা হবে।
                                 </p>
                             </form>
                         </div>

@@ -76,7 +76,7 @@ function LoginForm() {
                 {/* Login/Signup Card */}
                 <div className="bg-slate-900/60 backdrop-blur-xl border border-slate-800/80 rounded-3xl p-8 shadow-2xl">
                     <h2 className="text-xl font-bold text-white mb-6">
-                        {isSignUp ? 'নতুন অ্যাকাউন্ট তৈরি করুন' : 'অ্যাকাউন্টে লগইন করুন'}
+                        {isSignUp ? 'নতুন অ্যাকাউন্ট তৈরি করুন' : 'অ্যাকাউন্টে Login করুন'}
                     </h2>
 
                     <form onSubmit={handleSubmit} className="space-y-4">
@@ -136,7 +136,7 @@ function LoginForm() {
                             disabled={loading || !email || !password}
                             className="w-full rounded-xl bg-indigo-600 hover:bg-indigo-500 py-3.5 text-sm font-black text-white disabled:opacity-50 disabled:cursor-not-allowed shadow-lg shadow-indigo-600/25 flex items-center justify-center gap-1.5 mt-2 transition-all"
                         >
-                            {loading ? 'অপেক্ষা করুন...' : isSignUp ? 'নিবন্ধন করুন (Sign Up)' : 'লগইন করুন (Login)'}
+                            {loading ? 'অপেক্ষা করুন...' : isSignUp ? 'নিবন্ধন করুন (Sign Up)' : 'Login করুন (Login)'}
                             {!loading && <ArrowRight size={16} />}
                         </button>
                     </form>
@@ -144,9 +144,9 @@ function LoginForm() {
                     {/* Quick helper note for paid users */}
                     {!isSignUp && (
                         <div className="mt-5 p-3.5 bg-indigo-950/40 border border-indigo-900/30 rounded-2xl text-[11px] text-indigo-300 leading-relaxed">
-                            💡 <b>বিকাশে পেমেন্ট করেছেন কিন্তু অ্যাকাউন্ট নেই?</b>
+                            💡 <b>বিকাশে Payment করেছেন কিন্তু অ্যাকাউন্ট নেই?</b>
                             <br />
-                            নিবন্ধন (Sign Up) অপশনে গিয়ে পেমেন্ট ফর্মের ইমেইলটি ব্যবহার করে অ্যাকাউন্ট তৈরি করুন। পেমেন্ট করা ট্রানজেকশন আইডির জন্য অ্যাকাউন্ট স্বয়ংক্রিয়ভাবে অ্যাক্টিভেট হয়ে যাবে!
+                            নিবন্ধন (Sign Up) অপশনে গিয়ে Payment ফর্মের ইমেইলটি ব্যবহার করে অ্যাকাউন্ট তৈরি করুন। Payment করা ট্রানজেকশন আইডির জন্য অ্যাকাউন্ট স্বয়ংক্রিয়ভাবে অ্যাক্টিভেট হয়ে যাবে!
                             <br />
                             *(অটো-তৈরি অ্যাকাউন্টের ক্ষেত্রে ডিফল্ট পাসওয়ার্ড: <b>123456</b>)*
                         </div>
@@ -162,7 +162,7 @@ function LoginForm() {
                             }}
                             className="text-xs font-bold text-indigo-400 hover:text-indigo-300 transition-colors"
                         >
-                            {isSignUp ? 'আগে থেকেই অ্যাকাউন্ট আছে? লগইন করুন' : 'নতুন অ্যাকাউন্ট তৈরি করতে চান? এখানে চাপুন'}
+                            {isSignUp ? 'আগে থেকেই অ্যাকাউন্ট আছে? Login করুন' : 'নতুন অ্যাকাউন্ট তৈরি করতে চান? এখানে চাপুন'}
                         </button>
                     </div>
                 </div>

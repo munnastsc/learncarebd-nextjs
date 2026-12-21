@@ -201,7 +201,7 @@ export default function SpokenLessonsPage() {
     const startRecording = (key: string, targetText: string) => {
         const SpeechRec = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
         if (!SpeechRec) {
-            alert('আপনার ব্রাউজারে ভয়েস রিকগনিশন সাপোর্ট নেই। Chrome বা Edge ব্রাউজার ব্যবহার করুন।');
+            alert('আপনার Browser-এ ভয়েস Recognition Support নেই। Chrome বা Edge Browser ব্যবহার করুন।');
             return;
         }
 
@@ -302,7 +302,7 @@ export default function SpokenLessonsPage() {
                         </div>
                         <div className="flex items-center gap-1.5 bg-indigo-50 border border-indigo-200 px-3 py-1 rounded-full text-xs font-black text-indigo-700 shadow-2xs">
                             <Trophy size={14} className="text-indigo-600" />
-                            <span>{completedLessons.length} / {SPOKEN_LESSONS.length} কমপ্লিট</span>
+                            <span>{completedLessons.length} / {SPOKEN_LESSONS.length} Complete</span>
                         </div>
                     </div>
                 </div>
@@ -311,12 +311,12 @@ export default function SpokenLessonsPage() {
                 <div className="flex flex-nowrap sm:flex-wrap overflow-x-auto no-scrollbar items-center gap-1.5 bg-white p-2 sm:p-2.5 rounded-2xl border border-slate-200 shadow-2xs">
                     <span className="shrink-0 text-xs font-black text-slate-400 px-2 uppercase tracking-wider">ধাপ:</span>
                     {[
-                        { id: 'all', label: 'সকল ২৮টি লেসন' },
+                        { id: 'all', label: 'সকল ২৮টি Lesson' },
                         { id: 'to-be', label: '১. To-Be (am/is/are, was/were)' },
                         { id: 'have-has', label: '২. মালিকানা (have/has, there is/are)' },
                         { id: 'tenses', label: '৩. সকল ১২টি Tenses' },
-                        { id: 'comparisons', label: '৪. টেন্সের তুলনা (Continuous vs Perfect, Past Simple vs Perfect)' },
-                        { id: 'modals', label: '৫. সকল মোডালস (can, could, should, must, may, might, shall)' },
+                        { id: 'comparisons', label: '৪. Tense-এর তুলনা (Continuous vs Perfect, Past Simple vs Perfect)' },
+                        { id: 'modals', label: '৫. সকল Modals (can, could, should, must, may, might, shall)' },
                         { id: 'power-structures', label: '৬. পাওয়ার স্ট্রাকচার্স ও Causatives (make, let, get)' },
                         { id: 'advanced', label: '৭. Be/Being/Been ও Conditionals (০, ১ম, ২য়, ৩য়)' }
                     ].map(tab => (
@@ -406,7 +406,7 @@ export default function SpokenLessonsPage() {
                                         }`}
                                     >
                                         <PlayCircle size={15} />
-                                        <span>{isAutoPlayingConv ? 'অডিও থামান' : 'Listen (Full Audio)'}</span>
+                                        <span>{isAutoPlayingConv ? 'Audio থামান' : 'Listen (Full Audio)'}</span>
                                     </button>
 
                                     <button
@@ -416,7 +416,7 @@ export default function SpokenLessonsPage() {
                                                 ? 'bg-emerald-50 border-emerald-200 text-emerald-700'
                                                 : 'bg-slate-100 border-slate-200 text-slate-600 hover:bg-slate-200'
                                         }`}
-                                        title={completedLessons.includes(currentLesson.id) ? 'লেসন সম্পন্ন' : 'সম্পন্ন মার্ক করুন'}
+                                        title={completedLessons.includes(currentLesson.id) ? 'Lesson সম্পন্ন' : 'সম্পন্ন মার্ক করুন'}
                                     >
                                         <CheckCircle2 size={16} />
                                     </button>
@@ -426,10 +426,10 @@ export default function SpokenLessonsPage() {
                             {/* Navigation Tabs (Conversations & 100 Q&As First) */}
                             <div className="flex flex-nowrap sm:flex-wrap overflow-x-auto no-scrollbar gap-1.5 pt-1 pb-0.5">
                                 {[
-                                    { id: 'conversation', label: '💬 ২০-লাইনের ডায়ালগ (Chat)', icon: MessageSquare },
+                                    { id: 'conversation', label: '💬 ২০-লাইনের Dialogue (Chat)', icon: MessageSquare },
                                     { id: 'qa', label: '❓ ১০০টি প্রশ্ন ও উত্তর (Q&A)', icon: HelpCircle },
                                     { id: 'variations', label: '🌟 ১০০টি ভিন্ন স্টাইলে বলা', icon: Lightbulb },
-                                    { id: 'fillgap', label: '✏️ ১০০টি গ্রামার কুইজ (Fill-in-gap)', icon: Sparkles },
+                                    { id: 'fillgap', label: '✏️ ১০০টি Grammar Quiz (Fill-in-gap)', icon: Sparkles },
                                     { id: 'stories', label: '📖 ১০টি গল্প ও বাক্য বড় করার কৌশল', icon: BookOpen },
                                     { id: 'transform', label: '🔄 ৬-ধাপের রূপান্তর (+, -, ?)', icon: Layers },
                                     { id: 'concept', label: '📘 কনসেপ্ট ও রুলস', icon: Award },
@@ -539,14 +539,14 @@ export default function SpokenLessonsPage() {
                                                             }`}
                                                         >
                                                             <Mic size={12} />
-                                                            <span>{isMicActive ? 'শুনছি...' : 'মাইক টেস্ট'}</span>
+                                                            <span>{isMicActive ? 'শুনছি...' : 'Mic Test'}</span>
                                                         </button>
 
                                                         {activePracticeKey === `conv-${tIdx}` && speechScore !== null && (
                                                             <span className={`text-[11px] font-black ${
                                                                 speechScore >= 70 ? 'text-emerald-600' : 'text-amber-600'
                                                             }`}>
-                                                                স্কোর: {speechScore}%
+                                                                Score: {speechScore}%
                                                             </span>
                                                         )}
                                                     </div>
@@ -601,7 +601,7 @@ export default function SpokenLessonsPage() {
 
                                 {/* Batch Navigation (1-25, 26-50, 51-75, 76-100) */}
                                 <div className="flex flex-wrap items-center justify-between gap-2 bg-slate-50 p-2.5 rounded-2xl border border-slate-200/80">
-                                    <span className="text-xs font-bold text-slate-500">ব্যাচ নির্বাচন:</span>
+                                    <span className="text-xs font-bold text-slate-500">Batch নির্বাচন:</span>
                                     <div className="flex flex-wrap gap-1.5">
                                         {[
                                             { b: 1, label: '১ - ২৫ (দৈনন্দিন রুটিন)' },
@@ -717,10 +717,10 @@ export default function SpokenLessonsPage() {
                                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-100">
                                     <div>
                                         <h3 className="text-base sm:text-lg font-black text-slate-800">
-                                            একই কথা বিভিন্নভাবে বলার ১০০টি স্মার্ট স্টাইল (Smart Variations)
+                                            একই কথা বিভিন্নভাবে বলার ১০০টি Smart স্টাইল (Smart Variations)
                                         </h3>
                                         <p className="text-xs text-slate-500 mt-0.5">
-                                            একটি সাধারণ কথাকে ৩-৪ রকম ভিন্ন টোন ও নেটিভ স্টাইলে বলার ১০০টি বাস্তব উদাহরণ
+                                            একটি সাধারণ কথাকে ৩-৪ রকম ভিন্ন টোন ও Native স্টাইলে বলার ১০০টি বাস্তব উদাহরণ
                                         </p>
                                     </div>
 
@@ -739,7 +739,7 @@ export default function SpokenLessonsPage() {
 
                                 {/* Batch Navigation */}
                                 <div className="flex flex-wrap items-center justify-between gap-2 bg-slate-50 p-2.5 rounded-2xl border border-slate-200/80">
-                                    <span className="text-xs font-bold text-slate-500">ব্যাচ:</span>
+                                    <span className="text-xs font-bold text-slate-500">Batch:</span>
                                     <div className="flex flex-wrap gap-1.5">
                                         {[
                                             { b: 1, label: '১ - ২৫' },
@@ -832,7 +832,7 @@ export default function SpokenLessonsPage() {
                                     <div>
                                         <div className="flex items-center gap-2">
                                             <h3 className="text-base sm:text-lg font-black text-slate-800">
-                                                ১০০টি গ্রামার কুইজ ও শূন্যস্থান পূরণ (Fill-in-the-gap)
+                                                ১০০টি Grammar Quiz ও শূন্যস্থান পূরণ (Fill-in-the-gap)
                                             </h3>
                                             <span className="text-xs font-black bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded-full">
                                                 ১০০টি ড্রিল
@@ -844,13 +844,13 @@ export default function SpokenLessonsPage() {
                                     </div>
 
                                     <div className="flex items-center gap-2 bg-emerald-50 border border-emerald-200 px-3.5 py-1.5 rounded-2xl text-xs font-black text-emerald-800">
-                                        <span>আপনার স্কোর: {fgScore} / {Object.keys(fgUserAnswers).length}</span>
+                                        <span>আপনার Score: {fgScore} / {Object.keys(fgUserAnswers).length}</span>
                                     </div>
                                 </div>
 
                                 {/* Batch Navigation */}
                                 <div className="flex flex-wrap items-center justify-between gap-2 bg-slate-50 p-2.5 rounded-2xl border border-slate-200/80">
-                                    <span className="text-xs font-bold text-slate-500">ব্যাচ:</span>
+                                    <span className="text-xs font-bold text-slate-500">Batch:</span>
                                     <div className="flex flex-wrap gap-1.5">
                                         {[
                                             { b: 1, label: '১ - ২৫' },
@@ -890,7 +890,7 @@ export default function SpokenLessonsPage() {
                                                 <div key={fgItem.id} className="p-5 rounded-2xl bg-slate-50/70 border border-slate-200/80 shadow-2xs space-y-3">
                                                     <div className="flex items-center justify-between">
                                                         <span className="text-xs font-black text-slate-500">
-                                                            কুইজ #{fgItem.num}
+                                                            Quiz #{fgItem.num}
                                                         </span>
                                                         {isAnswered && (
                                                             <button
@@ -973,7 +973,7 @@ export default function SpokenLessonsPage() {
                                         {currentLesson.title} - গল্প ও অনুবাদ কৌশল
                                     </h3>
                                     <p className="text-xs sm:text-sm text-purple-100/90 font-medium max-w-3xl">
-                                        গল্প ১-৫: বাংলা থেকে ইংরেজি অনুবাদের নিখুঁত বিশ্লেষণ, ছোট কথা থেকে বড় বাক্য তৈরির কৌশল এবং গুরুত্বপূর্ণ শব্দার্থ। গল্প ৬-১০: শুরু ও হিন্ট দেখে নিজে লিখে সমাধান মিলিয়ে নেওয়ার প্র্যাকটিস চ্যালেঞ্জ!
+                                        গল্প ১-৫: বাংলা থেকে ইংরেজি অনুবাদের নিখুঁত বিশ্লেষণ, ছোট কথা থেকে বড় বাক্য তৈরির কৌশল এবং গুরুত্বপূর্ণ শব্দার্থ। গল্প ৬-১০: শুরু ও Hint দেখে নিজে লিখে সমাধান মিলিয়ে নেওয়ার Practice চ্যালেঞ্জ!
                                     </p>
                                 </div>
 
@@ -984,7 +984,7 @@ export default function SpokenLessonsPage() {
                                             {[
                                                 { id: 'all', label: 'সকল ১০টি গল্প' },
                                                 { id: 'guided', label: 'গাইডসহ সম্পূর্ণ গল্প (১-৫)' },
-                                                { id: 'practice', label: 'প্র্যাকটিস চ্যালেঞ্জ (৬-১০)' }
+                                                { id: 'practice', label: 'Practice চ্যালেঞ্জ (৬-১০)' }
                                             ].map(f => (
                                                 <button
                                                     key={f.id}
@@ -1031,7 +1031,7 @@ export default function SpokenLessonsPage() {
                                                             ? isSelected ? 'bg-white/20 text-white' : 'bg-indigo-100 text-indigo-700'
                                                             : isSelected ? 'bg-emerald-400/30 text-white' : 'bg-emerald-100 text-emerald-700'
                                                     }`}>
-                                                        {st.type === 'guided' ? 'গাইড' : 'চ্যালেঞ্জ'}
+                                                        {st.type === 'guided' ? 'Guide' : 'চ্যালেঞ্জ'}
                                                     </span>
                                                 </button>
                                             );
@@ -1172,7 +1172,7 @@ export default function SpokenLessonsPage() {
                                                             <div className="bg-amber-50/80 p-4 rounded-2xl border border-amber-200/80 text-xs text-amber-900 font-medium leading-relaxed flex items-start gap-2.5">
                                                                 <Lightbulb className="text-amber-600 flex-shrink-0 mt-0.5" size={18} />
                                                                 <div>
-                                                                    <span className="font-black text-amber-800 block mb-0.5">ম্যাজিক ফর্মুলা নোট:</span>
+                                                                    <span className="font-black text-amber-800 block mb-0.5">ম্যাজিক Formula নোট:</span>
                                                                     {story.expansion.techniqueExplanation}
                                                                 </div>
                                                             </div>
@@ -1188,7 +1188,7 @@ export default function SpokenLessonsPage() {
                                                                         বাংলা থেকে ইংরেজি অনুবাদের প্রতিটি বাক্য (Sentence Breakdown)
                                                                     </h4>
                                                                     <p className="text-xs text-slate-500 font-medium">
-                                                                        প্রতিটি বাক্যের সঠিক ব্যাকরণ, উচ্চারণ গাইড এবং আইপিএ ফনেটিক্স
+                                                                        প্রতিটি বাক্যের সঠিক ব্যাকরণ, উচ্চারণ Guide এবং IPA ফনেটিক্স
                                                                     </p>
                                                                 </div>
                                                                 <span className="text-xs font-black bg-indigo-50 text-indigo-700 px-3 py-1 rounded-full border border-indigo-200">
@@ -1234,7 +1234,7 @@ export default function SpokenLessonsPage() {
                                                                         </div>
 
                                                                         <div className="text-xs text-slate-600 bg-white p-2.5 rounded-xl border border-slate-200/60 font-medium">
-                                                                            <span className="font-bold text-indigo-700">💡 গ্রামার রুল:</span> {item.grammarNote}
+                                                                            <span className="font-bold text-indigo-700">💡 Grammar রুল:</span> {item.grammarNote}
                                                                         </div>
                                                                     </div>
                                                                 ))}
@@ -1250,7 +1250,7 @@ export default function SpokenLessonsPage() {
                                                                     গল্পের গুরুত্বপূর্ণ শব্দভাণ্ডার, অর্থ ও স্পোকেনে বাস্তব প্রয়োগ (Vocabulary Cards)
                                                                 </h4>
                                                                 <p className="text-xs text-slate-500 font-medium">
-                                                                    প্রতিটি শব্দের পার্টস অফ স্পিচ, অর্থ এবং উদাহরণ বাক্য জোরে জোরে পড়ে আয়ত্ত করুন
+                                                                    প্রতিটি শব্দের পার্টস অফ Speech, অর্থ এবং উদাহরণ বাক্য জোরে জোরে পড়ে আয়ত্ত করুন
                                                                 </p>
                                                             </div>
 
@@ -1386,7 +1386,7 @@ export default function SpokenLessonsPage() {
                                                                     <span className="text-slate-700 font-medium">{story.hints.grammarClue}</span>
                                                                 </div>
                                                                 <div>
-                                                                    <span className="font-bold text-amber-800 block">কানেক্টর শব্দ:</span>
+                                                                    <span className="font-bold text-amber-800 block">Connector শব্দ:</span>
                                                                     <span className="text-slate-700 font-medium">{story.hints.connectors.join(', ')}</span>
                                                                 </div>
                                                             </div>
@@ -1433,7 +1433,7 @@ export default function SpokenLessonsPage() {
                                                                         className="flex items-center gap-1 px-3 py-1 rounded-xl bg-white text-xs font-bold text-emerald-700 border border-emerald-200 shadow-2xs transition"
                                                                     >
                                                                         <Volume2 size={14} />
-                                                                        <span>সমাধানের অডিও শুনুন</span>
+                                                                        <span>সমাধানের Audio শুনুন</span>
                                                                     </button>
                                                                 </div>
 
@@ -1468,7 +1468,7 @@ export default function SpokenLessonsPage() {
                             <div className="space-y-5">
                                 <div className="bg-gradient-to-r from-indigo-900 to-slate-900 text-white p-5 rounded-2xl flex items-center justify-between shadow-sm">
                                     <div>
-                                        <span className="text-xs font-black uppercase text-indigo-300 tracking-wider">স্পোকেন ফ্লুয়েন্সির মূল ফর্মুলা</span>
+                                        <span className="text-xs font-black uppercase text-indigo-300 tracking-wider">স্পোকেন ফ্লুয়েন্সির মূল Formula</span>
                                         <h3 className="text-base sm:text-lg font-black mt-0.5">যেকোনো একটি ভাবকে ৬টি রূপে তাৎক্ষণিক মুখে আনার পদ্ধতি:</h3>
                                         <p className="text-sm text-indigo-100 mt-1 font-medium">বিষয়: <span className="font-bold underline">{currentLesson.transformation6Way.baseConcept}</span></p>
                                     </div>
@@ -1593,11 +1593,64 @@ export default function SpokenLessonsPage() {
                                     </div>
 
                                     <div className="p-4 rounded-2xl bg-slate-100 border border-slate-300">
-                                        <h4 className="text-xs font-black text-slate-700 uppercase">৪. জাদুকরী ফর্মুলা (Formula Summary):</h4>
+                                        <h4 className="text-xs font-black text-slate-700 uppercase">৪. জাদুকরী Formula (Formula Summary):</h4>
                                         <p className="text-sm font-mono font-bold text-slate-900 mt-1">
                                             {currentLesson.concept.formulaSummary}
                                         </p>
                                     </div>
+
+                                    {/* 5. Spoken, School & IELTS Impact + Quick Word POS Breakdown */}
+                                    <div className="grid md:grid-cols-3 gap-3 pt-2">
+                                        <div className="p-4 rounded-2xl bg-teal-50/80 border border-teal-200 space-y-1">
+                                            <span className="text-xs font-black text-teal-900 block">🗣️ Spoken English-এ কাজ</span>
+                                            <p className="text-xs sm:text-sm text-slate-700 font-semibold leading-relaxed">
+                                                কথোপকথনে দ্রুত সঠিক Verb ও Word Form ব্যবহার করে আটকে যাওয়া ছাড়া কথা বলুন।
+                                            </p>
+                                        </div>
+                                        <div className="p-4 rounded-2xl bg-blue-50/80 border border-blue-200 space-y-1">
+                                            <span className="text-xs font-black text-blue-900 block">🏫 School / SSC / HSC / Exam</span>
+                                            <p className="text-xs sm:text-sm text-slate-700 font-semibold leading-relaxed">
+                                                Fill in the Gaps, Transformation ও Translation পরীক্ষায় স্ট্রাকচার ও POS দেখে নির্ভুল উত্তর দিন।
+                                            </p>
+                                        </div>
+                                        <div className="p-4 rounded-2xl bg-purple-50/80 border border-purple-200 space-y-1">
+                                            <span className="text-xs font-black text-purple-900 block">🎓 IELTS Band 7.5+ বুস্ট</span>
+                                            <p className="text-xs sm:text-sm text-slate-700 font-semibold leading-relaxed">
+                                                Speaking Part 2–3 ও Academic Writing-এ এই প্যাটার্ন ও Parts of Speech বদলে উচ্চ ব্যান্ড আনুন।
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    {currentLesson.realLifeSentences?.[0] && (
+                                        <div className="p-4 rounded-2xl bg-[#FAF9F6] border border-slate-200 space-y-2">
+                                            <div className="flex flex-wrap items-center justify-between gap-2">
+                                                <span className="text-xs font-black text-indigo-800">
+                                                    👆 চোখে আঙুল দিয়ে Word Slot বিশ্লেষণ (শুনতে Word-এ ট্যাপ করুন):
+                                                </span>
+                                                <Link
+                                                    href="/dashboard/spoken-english/pos-mastery"
+                                                    className="inline-flex items-center gap-1 rounded-xl bg-indigo-600 text-white px-3 py-1.5 text-xs font-black hover:bg-indigo-700 transition"
+                                                >
+                                                    🧊 3D POS & Word-Mark Lab ↗
+                                                </Link>
+                                            </div>
+                                            <div className="flex flex-wrap gap-2">
+                                                {currentLesson.realLifeSentences[0].en.split(/\s+/).map((tok, ti) => (
+                                                    <button
+                                                        key={ti}
+                                                        type="button"
+                                                        onClick={() => playAudio(tok)}
+                                                        className="px-3 py-1.5 rounded-xl bg-white border border-indigo-200 hover:border-indigo-500 text-sm font-black text-slate-900 cursor-pointer transition"
+                                                    >
+                                                        {tok}
+                                                    </button>
+                                                ))}
+                                            </div>
+                                            <p className="text-xs sm:text-sm text-slate-600 font-bold">
+                                                বাংলা: {currentLesson.realLifeSentences[0].bn}
+                                            </p>
+                                        </div>
+                                    )}
                                 </div>
                             </div>
                         )}
@@ -1609,7 +1662,7 @@ export default function SpokenLessonsPage() {
                             <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-2xs space-y-6">
                                 <div>
                                     <h3 className="text-base sm:text-lg font-black text-slate-900">
-                                        ইন্টারেক্টিভ সেন্টেন্স বিল্ডার (Sentence Builder)
+                                        Interactive Sentence বিল্ডার (Sentence Builder)
                                     </h3>
                                     <p className="text-xs sm:text-sm text-slate-500 mt-0.5">
                                         Subject, Verb ও Complement মিলিয়ে নিজে নিজে বাক্য তৈরি করুন এবং উচ্চারণ শুনুন

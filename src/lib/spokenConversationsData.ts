@@ -111,7 +111,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "en": "Hi, I don't think we've met yet. I'm Rafi.",
                 "bn": "হাই, মনে হয় আমাদের আগে পরিচয় হয়নি। আমি রাফি।",
-                "tip": "প্রথম পরিচয় শুরুর সবচেয়ে স্বাভাবিক ও স্মার্ট উপায়।"
+                "tip": "প্রথম পরিচয় শুরুর সবচেয়ে স্বাভাবিক ও Smart উপায়।"
             },
             {
                 "en": "Excuse me, mind if I join you at this table?",
@@ -193,28 +193,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Attendee / নতুন ব্যক্তি",
                 "en": "I'm attending the technology workshop. Are you in the tech industry too?",
-                "bn": "আমি টেকনোলজি ওয়ার্কশপে অংশ নিতে এসেছি। আপনিও কি টেক ইন্ডাস্ট্রিতে কাজ করছেন?",
+                "bn": "আমি টেকনোলজি Workshop-এ অংশ নিতে এসেছি। আপনিও কি টেক ইন্ডাস্ট্রিতে কাজ করছেন?",
                 "ipa": "/aɪm əˈtendɪŋ ðə tekˈnɒlədʒi ˈwɜːkʃɒp ɑː juː ɪn ðə tek ˈɪndəstri tuː/",
-                "bn_pron": "আইম অ্যাটেন্ডিং দ্য টেকনোলজি ওয়ার্কশপ। আর ইউ ইন দ্য টেক ইন্ডাস্ট্রি টু?",
+                "bn_pron": "আইম অ্যাটেন্ডিং দ্য টেকনোলজি Workshop। আর ইউ ইন দ্য টেক ইন্ডাস্ট্রি টু?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, i'm attending the technology workshop. are you in the tech industry too?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আমি টেকনোলজি ওয়ার্কশপে অংশ নিতে এসেছি। আপনিও কি টেক ইন্ডাস্ট্রিতে কাজ করছেন?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, আইম অ্যাটেন্ডিং দ্য টেকনোলজি ওয়ার্কশপ। আর ইউ ইন দ্য টেক ইন্ডাস্ট্রি টু?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আমি টেকনোলজি Workshop-এ অংশ নিতে এসেছি। আপনিও কি টেক ইন্ডাস্ট্রিতে কাজ করছেন?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, আইম অ্যাটেন্ডিং দ্য টেকনোলজি Workshop। আর ইউ ইন দ্য টেক ইন্ডাস্ট্রি টু?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, i'm attending the technology workshop. are you in the tech industry too?",
-                        "bn": "কথার ছলে: ভালো কথা, আমি টেকনোলজি ওয়ার্কশপে অংশ নিতে এসেছি। আপনিও কি টেক ইন্ডাস্ট্রিতে কাজ করছেন?",
-                        "bn_pron": "বাই দ্য ওয়ে, আইম অ্যাটেন্ডিং দ্য টেকনোলজি ওয়ার্কশপ। আর ইউ ইন দ্য টেক ইন্ডাস্ট্রি টু?"
+                        "bn": "কথার ছলে: ভালো কথা, আমি টেকনোলজি Workshop-এ অংশ নিতে এসেছি। আপনিও কি টেক ইন্ডাস্ট্রিতে কাজ করছেন?",
+                        "bn_pron": "বাই দ্য ওয়ে, আইম অ্যাটেন্ডিং দ্য টেকনোলজি Workshop। আর ইউ ইন দ্য টেক ইন্ডাস্ট্রি টু?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: i'm attending the technology workshop. are you in the tech industry too?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আমি টেকনোলজি ওয়ার্কশপে অংশ নিতে এসেছি। আপনিও কি টেক ইন্ডাস্ট্রিতে কাজ করছেন?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: আইম অ্যাটেন্ডিং দ্য টেকনোলজি ওয়ার্কশপ। আর ইউ ইন দ্য টেক ইন্ডাস্ট্রি টু?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আমি টেকনোলজি Workshop-এ অংশ নিতে এসেছি। আপনিও কি টেক ইন্ডাস্ট্রিতে কাজ করছেন?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: আইম অ্যাটেন্ডিং দ্য টেকনোলজি Workshop। আর ইউ ইন দ্য টেক ইন্ডাস্ট্রি টু?"
                     }
                 ]
             },
@@ -227,7 +227,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "হ্যাঁ, একদম ঠিক! আমি ঢাকায় ডিজিটাল প্রোডাক্ট ডিজাইনার হিসেবে কাজ করছি।",
                 "ipa": "/jes ɪɡˈzæktli aɪ wɜːk æz ə ˈdɪdʒɪtl ˈprɒdʌkt dɪˈzaɪnə ɪn ˈdɑːkə/",
                 "bn_pron": "ইয়েস, এক্স্যাক্টলি! আই ওয়ার্ক অ্যাজ আ ডিজিটাল প্রোডাক্ট ডিজাইনার ইন ঢাকা।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -245,7 +245,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -317,28 +317,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Attendee / নতুন ব্যক্তি",
                 "en": "I specialize in data analytics and business strategy.",
-                "bn": "আমি ডেটা অ্যানালিটিক্স ও বিজনেস স্ট্র্যাটেজি নিয়ে কাজ করছি।",
+                "bn": "আমি ডেটা অ্যানালিটিক্স ও বিজনেস Strategy নিয়ে কাজ করছি।",
                 "ipa": "/aɪ ˈspeʃəlaɪz ɪn ˈdeɪtə ˌænəˈlɪtɪks ænd ˈbɪznəs ˈstrætədʒi/",
-                "bn_pron": "আই স্পেশালাইজ ইন ডেইটা অ্যানালিটিক্স অ্যান্ড বিজনেস স্ট্র্যাটেজি।",
+                "bn_pron": "আই স্পেশালাইজ ইন ডেইটা অ্যানালিটিক্স অ্যান্ড বিজনেস Strategy।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i specialize in data analytics and business strategy.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমি ডেটা অ্যানালিটিক্স ও বিজনেস স্ট্র্যাটেজি নিয়ে কাজ করছি।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই স্পেশালাইজ ইন ডেইটা অ্যানালিটিক্স অ্যান্ড বিজনেস স্ট্র্যাটেজি।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমি ডেটা অ্যানালিটিক্স ও বিজনেস Strategy নিয়ে কাজ করছি।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই স্পেশালাইজ ইন ডেইটা অ্যানালিটিক্স অ্যান্ড বিজনেস Strategy।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i specialize in data analytics and business strategy.",
-                        "bn": "সত্যি বলতে: আমি ডেটা অ্যানালিটিক্স ও বিজনেস স্ট্র্যাটেজি নিয়ে কাজ করছি।",
-                        "bn_pron": "অনেস্টলি, আই স্পেশালাইজ ইন ডেইটা অ্যানালিটিক্স অ্যান্ড বিজনেস স্ট্র্যাটেজি।"
+                        "bn": "সত্যি বলতে: আমি ডেটা অ্যানালিটিক্স ও বিজনেস Strategy নিয়ে কাজ করছি।",
+                        "bn_pron": "অনেস্টলি, আই স্পেশালাইজ ইন ডেইটা অ্যানালিটিক্স অ্যান্ড বিজনেস Strategy।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i specialize in data analytics and business strategy.",
-                        "bn": "কোনো সন্দেহ নেই, আমি ডেটা অ্যানালিটিক্স ও বিজনেস স্ট্র্যাটেজি নিয়ে কাজ করছি।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই স্পেশালাইজ ইন ডেইটা অ্যানালিটিক্স অ্যান্ড বিজনেস স্ট্র্যাটেজি।"
+                        "bn": "কোনো সন্দেহ নেই, আমি ডেটা অ্যানালিটিক্স ও বিজনেস Strategy নিয়ে কাজ করছি।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই স্পেশালাইজ ইন ডেইটা অ্যানালিটিক্স অ্যান্ড বিজনেস Strategy।"
                     }
                 ]
             },
@@ -351,7 +351,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "খুবই চমৎকার! প্রোডাক্ট ডিজাইনে আমাদের সবসময়ই ডেটা ইনসাইটের খুব দরকার পড়ে।",
                 "ipa": "/ðæt ɪz ˈwʌndəfl wiː ˈdefɪnətli niːd ˈdeɪtə ˈɪnsaɪts ɪn ˈprɒdʌkt dɪˈzaɪn/",
                 "bn_pron": "দ্যাট ইয ওয়ান্ডারফুল! উই ডেফিনিটলি নিড ডেইটা ইনসাইটস ইন প্রোডাক্ট ডিজাইন।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -369,7 +369,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -410,28 +410,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Professional / সহকর্মী",
                 "en": "Here is my profile. Great meeting you, Rafi. Enjoy the session!",
-                "bn": "এই যে আমার প্রোফাইল। আপনার সাথে পরিচিত হয়ে দারুণ লাগল, রাফি। সেশনটি উপভোগ করুন!",
+                "bn": "এই যে আমার প্রোফাইল। আপনার সাথে পরিচিত হয়ে দারুণ লাগল, রাফি। Session-টি উপভোগ করুন!",
                 "ipa": "/hɪər ɪz maɪ ˈprəʊfaɪl ɡreɪt ˈmiːtɪŋ juː ˈræfi ɪnˈdʒɔɪ ðə ˈseʃn/",
-                "bn_pron": "হিয়ার ইয মাই প্রোফাইল। গ্রেট মিটিং ইউ, রাফি। এনজয় দ্য সেশন!",
+                "bn_pron": "হিয়ার ইয মাই প্রোফাইল। গ্রেট মিটিং ইউ, রাফি। এনজয় দ্য Session!",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that here is my profile. great meeting you, rafi. enjoy the session.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: এই যে আমার প্রোফাইল। আপনার সাথে পরিচিত হয়ে দারুণ লাগল, রাফি। সেশনটি উপভোগ করুন।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট হিয়ার ইয মাই প্রোফাইল। গ্রেট মিটিং ইউ, রাফি। এনজয় দ্য সেশন!"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: এই যে আমার প্রোফাইল। আপনার সাথে পরিচিত হয়ে দারুণ লাগল, রাফি। Session-টি উপভোগ করুন।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট হিয়ার ইয মাই প্রোফাইল। গ্রেট মিটিং ইউ, রাফি। এনজয় দ্য Session!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, here is my profile. great meeting you, rafi. enjoy the session.",
-                        "bn": "সত্যি বলতে: এই যে আমার প্রোফাইল। আপনার সাথে পরিচিত হয়ে দারুণ লাগল, রাফি। সেশনটি উপভোগ করুন।",
-                        "bn_pron": "অনেস্টলি, হিয়ার ইয মাই প্রোফাইল। গ্রেট মিটিং ইউ, রাফি। এনজয় দ্য সেশন!"
+                        "bn": "সত্যি বলতে: এই যে আমার প্রোফাইল। আপনার সাথে পরিচিত হয়ে দারুণ লাগল, রাফি। Session-টি উপভোগ করুন।",
+                        "bn_pron": "অনেস্টলি, হিয়ার ইয মাই প্রোফাইল। গ্রেট মিটিং ইউ, রাফি। এনজয় দ্য Session!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, here is my profile. great meeting you, rafi. enjoy the session.",
-                        "bn": "কোনো সন্দেহ নেই, এই যে আমার প্রোফাইল। আপনার সাথে পরিচিত হয়ে দারুণ লাগল, রাফি। সেশনটি উপভোগ করুন।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, হিয়ার ইয মাই প্রোফাইল। গ্রেট মিটিং ইউ, রাফি। এনজয় দ্য সেশন!"
+                        "bn": "কোনো সন্দেহ নেই, এই যে আমার প্রোফাইল। আপনার সাথে পরিচিত হয়ে দারুণ লাগল, রাফি। Session-টি উপভোগ করুন।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, হিয়ার ইয মাই প্রোফাইল। গ্রেট মিটিং ইউ, রাফি। এনজয় দ্য Session!"
                     }
                 ]
             }
@@ -468,7 +468,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "phrase": "What brings you here?",
                 "meaning": "কী উদ্দেশ্যে আসা বা এখানে কীভাবে এলেন?",
-                "context": "যেকোনো ইভেন্ট বা পার্টিতে পরিচিত হওয়ার সবচেয়ে স্মার্ট প্রশ্ন।"
+                "context": "যেকোনো ইভেন্ট বা পার্টিতে পরিচিত হওয়ার সবচেয়ে Smart প্রশ্ন।"
             },
             {
                 "phrase": "Small world!",
@@ -507,7 +507,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             "politenessTips": [
                 "কখনো 'Give me coffee' বলবেন না; বলুন 'Could I please get...' বা 'I would like...'",
                 "পার্সেল নিতে চাইলে বলুন 'To go' বা 'Takeaway', আর ভেতরে বসে খেতে চাইলে বলুন 'For here'।",
-                "পেমেন্টের পর বারিস্তাকে সুন্দর করে 'Thank you, have a great day!' বলুন।"
+                "Payment-এর পর বারিস্তাকে সুন্দর করে 'Thank you, have a great day!' বলুন।"
             ],
             "keyVocabulary": [
                 {
@@ -527,7 +527,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 },
                 {
                     "word": "Tap to pay",
-                    "meaning": "কন্ট্যাক্টলেস কার্ড দিয়ে বিল দেওয়া",
+                    "meaning": "কন্ট্যাক্টলেস Card দিয়ে বিল দেওয়া",
                     "pron": "ট্যাপ টু পেই"
                 }
             ]
@@ -763,7 +763,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -773,28 +773,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Barista / বারিস্তা",
                 "en": "Perfect. That comes to $8.20. Are you paying with cash or card?",
-                "bn": "নিখুঁত। সর্বমোট ৮ ডলার ২০ সেন্ট হয়েছে। ক্যাশে নাকি কার্ডে পেমেন্ট করবেন?",
+                "bn": "নিখুঁত। সর্বমোট ৮ ডলার ২০ সেন্ট হয়েছে। ক্যাশে নাকি Card-এ Payment করবেন?",
                 "ipa": "/ˈpɜːfɪkt ðæt kʌmz tuː eɪt ˈtwenti ɑː juː ˈpeɪɪŋ wɪð kæʃ ɔː kɑːd/",
-                "bn_pron": "পারফেক্ট। দ্যাট কামস টু এইট টোয়েন্টি। আর ইউ পেয়িং উইথ ক্যাশ অর কার্ড?",
+                "bn_pron": "পারফেক্ট। দ্যাট কামস টু এইট টোয়েন্টি। আর ইউ পেয়িং উইথ ক্যাশ অর Card?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, perfect. that comes to $8.20. are you paying with cash or card?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, নিখুঁত। সর্বমোট ৮ ডলার ২০ সেন্ট হয়েছে। ক্যাশে নাকি কার্ডে পেমেন্ট করবেন?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, পারফেক্ট। দ্যাট কামস টু এইট টোয়েন্টি। আর ইউ পেয়িং উইথ ক্যাশ অর কার্ড?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, নিখুঁত। সর্বমোট ৮ ডলার ২০ সেন্ট হয়েছে। ক্যাশে নাকি Card-এ Payment করবেন?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, পারফেক্ট। দ্যাট কামস টু এইট টোয়েন্টি। আর ইউ পেয়িং উইথ ক্যাশ অর Card?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, perfect. that comes to $8.20. are you paying with cash or card?",
-                        "bn": "কথার ছলে: ভালো কথা, নিখুঁত। সর্বমোট ৮ ডলার ২০ সেন্ট হয়েছে। ক্যাশে নাকি কার্ডে পেমেন্ট করবেন?",
-                        "bn_pron": "বাই দ্য ওয়ে, পারফেক্ট। দ্যাট কামস টু এইট টোয়েন্টি। আর ইউ পেয়িং উইথ ক্যাশ অর কার্ড?"
+                        "bn": "কথার ছলে: ভালো কথা, নিখুঁত। সর্বমোট ৮ ডলার ২০ সেন্ট হয়েছে। ক্যাশে নাকি Card-এ Payment করবেন?",
+                        "bn_pron": "বাই দ্য ওয়ে, পারফেক্ট। দ্যাট কামস টু এইট টোয়েন্টি। আর ইউ পেয়িং উইথ ক্যাশ অর Card?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: perfect. that comes to $8.20. are you paying with cash or card?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—নিখুঁত। সর্বমোট ৮ ডলার ২০ সেন্ট হয়েছে। ক্যাশে নাকি কার্ডে পেমেন্ট করবেন?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: পারফেক্ট। দ্যাট কামস টু এইট টোয়েন্টি। আর ইউ পেয়িং উইথ ক্যাশ অর কার্ড?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—নিখুঁত। সর্বমোট ৮ ডলার ২০ সেন্ট হয়েছে। ক্যাশে নাকি Card-এ Payment করবেন?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: পারফেক্ট। দ্যাট কামস টু এইট টোয়েন্টি। আর ইউ পেয়িং উইথ ক্যাশ অর Card?"
                     }
                 ]
             },
@@ -804,28 +804,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Customer / ক্রেতা",
                 "en": "Card, please. Can I just tap right here?",
-                "bn": "কার্ডে দেব, প্লিজ। আমি কি এখানে ট্যাপ করলেই হবে?",
+                "bn": "Card-এ দেব, প্লিজ। আমি কি এখানে ট্যাপ করলেই হবে?",
                 "ipa": "/kɑːd pliːz kæn aɪ dʒʌst tæp raɪt hɪə/",
-                "bn_pron": "কার্ড, প্লীয। ক্যান আই জাস্ট ট্যাপ রাইট হিয়ার?",
+                "bn_pron": "Card, প্লীয। ক্যান আই জাস্ট ট্যাপ রাইট হিয়ার?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, card, please. can i just tap right here?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, কার্ডে দেব, প্লিজ। আমি কি এখানে ট্যাপ করলেই হবে?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, কার্ড, প্লীয। ক্যান আই জাস্ট ট্যাপ রাইট হিয়ার?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, Card-এ দেব, প্লিজ। আমি কি এখানে ট্যাপ করলেই হবে?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, Card, প্লীয। ক্যান আই জাস্ট ট্যাপ রাইট হিয়ার?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, card, please. can i just tap right here?",
-                        "bn": "কথার ছলে: ভালো কথা, কার্ডে দেব, প্লিজ। আমি কি এখানে ট্যাপ করলেই হবে?",
-                        "bn_pron": "বাই দ্য ওয়ে, কার্ড, প্লীয। ক্যান আই জাস্ট ট্যাপ রাইট হিয়ার?"
+                        "bn": "কথার ছলে: ভালো কথা, Card-এ দেব, প্লিজ। আমি কি এখানে ট্যাপ করলেই হবে?",
+                        "bn_pron": "বাই দ্য ওয়ে, Card, প্লীয। ক্যান আই জাস্ট ট্যাপ রাইট হিয়ার?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: card, please. can i just tap right here?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—কার্ডে দেব, প্লিজ। আমি কি এখানে ট্যাপ করলেই হবে?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: কার্ড, প্লীয। ক্যান আই জাস্ট ট্যাপ রাইট হিয়ার?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—Card-এ দেব, প্লিজ। আমি কি এখানে ট্যাপ করলেই হবে?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: Card, প্লীয। ক্যান আই জাস্ট ট্যাপ রাইট হিয়ার?"
                     }
                 ]
             },
@@ -856,7 +856,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             }
@@ -902,8 +902,8 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "phrase": "Keep the change",
-                "meaning": "বাকি খুচরা টাকাটি টিপস হিসেবে রেখে দিন",
-                "context": "ক্যাফে বা ট্যাক্সি ড্রাইভারকে টিপস দেওয়ার সময়।"
+                "meaning": "বাকি খুচরা টাকাটি Tips হিসেবে রেখে দিন",
+                "context": "ক্যাফে বা ট্যাক্সি ড্রাইভারকে Tips দেওয়ার সময়।"
             }
         ]
     },
@@ -965,7 +965,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Pardon me, I think I'm a bit lost. Is Oxford Street nearby?",
-                "bn": "মাফ করবেন, মনে হয় আমি পথ হারিয়েছি। অক্সফোর্ড স্ট্রিট কি কাছেই?",
+                "bn": "মাফ করবেন, মনে হয় আমি পথ হারিয়েছি। Oxford স্ট্রিট কি কাছেই?",
                 "tip": "নম্রভাবে পথ হারানোর কথা প্রকাশ করার উপায়।"
             },
             {
@@ -1015,7 +1015,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "অবশ্যই! এই রাস্তা ধরে ট্রাফিক লাইট পর্যন্ত সোজা দুই ব্লক এগিয়ে যান।",
                 "ipa": "/ʃʊə ɡəʊ streɪt daʊn ðɪs rəʊd fɔː tuː blɒks ənˈtɪl ðə ˈtræfɪk laɪt/",
                 "bn_pron": "শুয়ার! গো স্ট্রেইট ডাউন দিস রোড ফর টু ব্লকস আনটিল দ্য ট্রাফিক লাইট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -1077,7 +1077,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "সুপারমার্কেটের কাছে বামে মোড় নিয়ে গ্র্যান্ড এভিনিউতে উঠবেন।",
                 "ipa": "/tɜːn left æt ðə ˈsuːpəmɑːkɪt ˈɒntuː ɡrænd ˈævənjuː/",
                 "bn_pron": "টার্ন লেফট অ্যাট দ্য সুপারমার্কেট, অনটু গ্র্যান্ড অ্যাভিনিউ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -1139,7 +1139,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "হ্যাঁ, মাত্র পাঁচ মিনিটের হাঁটা পথ। বড় কাঁচের ঘড়ি টাওয়ারটি দেখতে পাবেন।",
                 "ipa": "/jes dʒʌst ə faɪv ˈmɪnɪt wɔːk juːl siː ðə bɪɡ ɡlɑːs klɒk ˈtaʊə/",
                 "bn_pron": "ইয়েস, জাস্ট আ ফাইভ মিনিট ওয়াক। ইউল সি দ্য বিগ গ্লাস ক্লক টাওয়ার।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -1157,7 +1157,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -1201,7 +1201,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "একদম ঠিক! প্রধান স্টেশন গেটটি ঠিক সেই ঘড়ির নিচেই অবস্থিত।",
                 "ipa": "/ɪɡˈzæktli ðə meɪn ˈsteɪʃn ˈentrəns ɪz raɪt ˈʌndə ðæt klɒk/",
                 "bn_pron": "এক্স্যাক্টলি! দ্য মেইন স্টেশন এন্ট্রান্স ইয রাইট আন্ডার দ্যাট ক্লক।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -1219,7 +1219,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -1340,7 +1340,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "level": "Easy",
         "category": "Shopping",
         "imageUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "পোশাকের শোরুমে পছন্দের জ্যাকেট বা জামার মাপ খোঁজা, ট্রায়াল রুমে পরা এবং ডিসকাউন্ট নিয়ে সেলস স্টাফের সাথে কথা বলা।",
+        "sceneDescription": "পোশাকের শোরুমে পছন্দের জ্যাকেট বা জামার মাপ খোঁজা, ট্রায়াল রুমে পরা এবং Discount নিয়ে সেলস স্টাফের সাথে কথা বলা।",
         "briefing": {
             "setting": "পোশাকের আউটলেট (Clothing Store)",
             "roleA": {
@@ -1395,8 +1395,8 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Are these winter jackets currently on discount?",
-                "bn": "এই শীতের জ্যাকেটগুলোতে কি এখন কোনো ডিসকাউন্ট চলছে?",
-                "tip": "অফিসিয়াল ডিসকাউন্ট জানার বাক্য।"
+                "bn": "এই শীতের জ্যাকেটগুলোতে কি এখন কোনো Discount চলছে?",
+                "tip": "অফিসিয়াল Discount জানার বাক্য।"
             }
         ],
         "dialogue": [
@@ -1437,28 +1437,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Assistant / স্টাফ",
                 "en": "Let me check our stock room for you. Yes, here is a Medium in navy blue!",
-                "bn": "আমি একটু স্টক রুমে চেক করে দেখছি। হ্যাঁ, এই যে নেভি ব্লু রঙে মিডিয়াম সাইজ আছে!",
+                "bn": "আমি একটু স্টক রুমে Check করে দেখছি। হ্যাঁ, এই যে নেভি ব্লু রঙে মিডিয়াম সাইজ আছে!",
                 "ipa": "/let miː tʃek ˈaʊə stɒk ruːm fɔː juː jes hɪər ɪz ə ˈmiːdiəm ɪn ˈneɪvi bluː/",
-                "bn_pron": "লেট মি চেক আওয়ার স্টক রুম ফর ইউ। ইয়েস, হিয়ার ইয আ মিডিয়াম ইন নেভি ব্লু!",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "লেট মি Check আওয়ার স্টক রুম ফর ইউ। ইয়েস, হিয়ার ইয আ মিডিয়াম ইন নেভি ব্লু!",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that let me check our stock room for you. yes, here is a medium in navy blue.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমি একটু স্টক রুমে চেক করে দেখছি। হ্যাঁ, এই যে নেভি ব্লু রঙে মিডিয়াম সাইজ আছে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট লেট মি চেক আওয়ার স্টক রুম ফর ইউ। ইয়েস, হিয়ার ইয আ মিডিয়াম ইন নেভি ব্লু!"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমি একটু স্টক রুমে Check করে দেখছি। হ্যাঁ, এই যে নেভি ব্লু রঙে মিডিয়াম সাইজ আছে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট লেট মি Check আওয়ার স্টক রুম ফর ইউ। ইয়েস, হিয়ার ইয আ মিডিয়াম ইন নেভি ব্লু!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, let me check our stock room for you. yes, here is a medium in navy blue.",
-                        "bn": "সত্যি বলতে: আমি একটু স্টক রুমে চেক করে দেখছি। হ্যাঁ, এই যে নেভি ব্লু রঙে মিডিয়াম সাইজ আছে।",
-                        "bn_pron": "অনেস্টলি, লেট মি চেক আওয়ার স্টক রুম ফর ইউ। ইয়েস, হিয়ার ইয আ মিডিয়াম ইন নেভি ব্লু!"
+                        "bn": "সত্যি বলতে: আমি একটু স্টক রুমে Check করে দেখছি। হ্যাঁ, এই যে নেভি ব্লু রঙে মিডিয়াম সাইজ আছে।",
+                        "bn_pron": "অনেস্টলি, লেট মি Check আওয়ার স্টক রুম ফর ইউ। ইয়েস, হিয়ার ইয আ মিডিয়াম ইন নেভি ব্লু!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -1502,7 +1502,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "ট্রায়াল রুমগুলো ঠিক এই কোণা ঘুরে আপনার বাম দিকে রয়েছে।",
                 "ipa": "/ðə ˈfɪtɪŋ ruːmz ɑː raɪt əˈraʊnd ðə ˈkɔːnər ɒn jɔː left/",
                 "bn_pron": "দ্য ফিটিং রুমস আর রাইট অ্যারাউন্ড দ্য কর্নার অন ইউর লেফট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -1613,7 +1613,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -1654,7 +1654,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Shopper / ক্রেতা",
                 "en": "This fits like a glove! It's so comfortable. Is it on sale today?",
-                "bn": "এটা একদম নিখুঁত ফিট হয়েছে! খুব আরামদায়ক। আজ কি এটা কোনো ডিসকাউন্টে আছে?",
+                "bn": "এটা একদম নিখুঁত ফিট হয়েছে! খুব আরামদায়ক। আজ কি এটা কোনো Discount-এ আছে?",
                 "ipa": "/ðɪs fɪts laɪk ə ɡlʌv ɪts səʊ ˈkʌmftəbl ɪz ɪt ɒn seɪl təˈdeɪ/",
                 "bn_pron": "দিস ফিটস লাইক আ গ্লাভ! ইটস সো কমফোর্টেবল। ইজ ইট অন সেইল টুডেই?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
@@ -1662,19 +1662,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, this fits like a glove! it's so comfortable. is it on sale today?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, এটা একদম নিখুঁত ফিট হয়েছে! খুব আরামদায়ক। আজ কি এটা কোনো ডিসকাউন্টে আছে?",
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, এটা একদম নিখুঁত ফিট হয়েছে! খুব আরামদায়ক। আজ কি এটা কোনো Discount-এ আছে?",
                         "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, দিস ফিটস লাইক আ গ্লাভ! ইটস সো কমফোর্টেবল। ইজ ইট অন সেইল টুডেই?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, this fits like a glove! it's so comfortable. is it on sale today?",
-                        "bn": "কথার ছলে: ভালো কথা, এটা একদম নিখুঁত ফিট হয়েছে! খুব আরামদায়ক। আজ কি এটা কোনো ডিসকাউন্টে আছে?",
+                        "bn": "কথার ছলে: ভালো কথা, এটা একদম নিখুঁত ফিট হয়েছে! খুব আরামদায়ক। আজ কি এটা কোনো Discount-এ আছে?",
                         "bn_pron": "বাই দ্য ওয়ে, দিস ফিটস লাইক আ গ্লাভ! ইটস সো কমফোর্টেবল। ইজ ইট অন সেইল টুডেই?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: this fits like a glove! it's so comfortable. is it on sale today?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—এটা একদম নিখুঁত ফিট হয়েছে! খুব আরামদায়ক। আজ কি এটা কোনো ডিসকাউন্টে আছে?",
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—এটা একদম নিখুঁত ফিট হয়েছে! খুব আরামদায়ক। আজ কি এটা কোনো Discount-এ আছে?",
                         "bn_pron": "কুইক কোয়েশ্চেন: দিস ফিটস লাইক আ গ্লাভ! ইটস সো কমফোর্টেবল। ইজ ইট অন সেইল টুডেই?"
                     }
                 ]
@@ -1685,7 +1685,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Assistant / স্টাফ",
                 "en": "Yes! All outerwear is 20% off at the cash register.",
-                "bn": "হ্যাঁ! ক্যাশ কাউন্টারে সব জ্যাকেটের ওপর ২০% ডিসকাউন্ট পাওয়া যাবে।",
+                "bn": "হ্যাঁ! ক্যাশ কাউন্টারে সব জ্যাকেটের ওপর ২০% Discount পাওয়া যাবে।",
                 "ipa": "/jes ɔːl ˈaʊtəweər ɪz ˈtwenti pəˈsent ɒf æt ðə kæʃ ˈredʒɪstə/",
                 "bn_pron": "ইয়েস! অল আউটারওয়্যার ইজ টোয়েন্টি পার্সেন্ট অফ অ্যাট দ্য ক্যাশ রেজিস্টার।",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
@@ -1693,20 +1693,20 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that yes! all outerwear is 20% off at the cash register.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: হ্যাঁ! ক্যাশ কাউন্টারে সব জ্যাকেটের ওপর ২০% ডিসকাউন্ট পাওয়া যাবে।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: হ্যাঁ! ক্যাশ কাউন্টারে সব জ্যাকেটের ওপর ২০% Discount পাওয়া যাবে।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট ইয়েস! অল আউটারওয়্যার ইজ টোয়েন্টি পার্সেন্ট অফ অ্যাট দ্য ক্যাশ রেজিস্টার।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, yes! all outerwear is 20% off at the cash register.",
-                        "bn": "সত্যি বলতে: হ্যাঁ! ক্যাশ কাউন্টারে সব জ্যাকেটের ওপর ২০% ডিসকাউন্ট পাওয়া যাবে।",
+                        "bn": "সত্যি বলতে: হ্যাঁ! ক্যাশ কাউন্টারে সব জ্যাকেটের ওপর ২০% Discount পাওয়া যাবে।",
                         "bn_pron": "অনেস্টলি, ইয়েস! অল আউটারওয়্যার ইজ টোয়েন্টি পার্সেন্ট অফ অ্যাট দ্য ক্যাশ রেজিস্টার।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             }
@@ -1865,7 +1865,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "শুভ সন্ধ্যা! হ্যাঁ, জানালার পাশে এই টেবিলটিতে আসুন। এই যে আপনাদের মেন্যু।",
                 "ipa": "/ɡʊd ˈiːvnɪŋ jes raɪt ðɪs weɪ baɪ ðə ˈwɪndəʊ hɪər ɑː jɔː ˈmenjuːz/",
                 "bn_pron": "গুড ইভনিং! ইয়েস, রাইট দিস ওয়ে বাই দ্য উইন্ডো। হিয়ার আর ইউর মেন্যুস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -1883,7 +1883,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -1927,7 +1927,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আজ রাতে লেমন বাটারে গার্লিক অ্যাসপ্যারাগাসের সাথে গ্রিলড স্যামন মাছ রয়েছে।",
                 "ipa": "/təˈnaɪt wiː hæv ɡrɪld ˈsæmən wɪð ˈɡɑːlɪk əˈspærəɡəs ænd ˈlemən ˈbʌtə/",
                 "bn_pron": "টুনাইট উই হ্যাভ গ্রিলড স্যামন উইথ গার্লিক অ্যাসপ্যারাগাস অ্যান্ড লেমন বাটার।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -2110,28 +2110,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Waiter / ওয়েটার",
                 "en": "Of course! I have split it into two equal cards. Take your time!",
-                "bn": "অবশ্যই! আমি দুইটি কার্ডের জন্য সমানভাবে ভাগ করে দিচ্ছি। সময় নিয়ে পেমেন্ট করুন!",
+                "bn": "অবশ্যই! আমি দুইটি Card-এর জন্য সমানভাবে ভাগ করে দিচ্ছি। সময় নিয়ে Payment করুন!",
                 "ipa": "/ɒv kɔːs aɪ hæv splɪt ɪt ˈɪntuː tuː ˈiːkwəl kɑːdz teɪk jɔː taɪm/",
-                "bn_pron": "অফ কোর্স! আই হ্যাভ স্প্লিট ইট ইনটু টু ইকুয়াল কার্ডস। টেক ইউর টাইম!",
+                "bn_pron": "অফ Course! আই হ্যাভ স্প্লিট ইট ইনটু টু ইকুয়াল কার্ডস। টেক ইউর টাইম!",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that of course! i have split it into two equal cards. take your time.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: অবশ্যই! আমি দুইটি কার্ডের জন্য সমানভাবে ভাগ করে দিচ্ছি। সময় নিয়ে পেমেন্ট করুন।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট অফ কোর্স! আই হ্যাভ স্প্লিট ইট ইনটু টু ইকুয়াল কার্ডস। টেক ইউর টাইম!"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: অবশ্যই! আমি দুইটি Card-এর জন্য সমানভাবে ভাগ করে দিচ্ছি। সময় নিয়ে Payment করুন।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট অফ Course! আই হ্যাভ স্প্লিট ইট ইনটু টু ইকুয়াল কার্ডস। টেক ইউর টাইম!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, of course! i have split it into two equal cards. take your time.",
-                        "bn": "সত্যি বলতে: অবশ্যই! আমি দুইটি কার্ডের জন্য সমানভাবে ভাগ করে দিচ্ছি। সময় নিয়ে পেমেন্ট করুন।",
-                        "bn_pron": "অনেস্টলি, অফ কোর্স! আই হ্যাভ স্প্লিট ইট ইনটু টু ইকুয়াল কার্ডস। টেক ইউর টাইম!"
+                        "bn": "সত্যি বলতে: অবশ্যই! আমি দুইটি Card-এর জন্য সমানভাবে ভাগ করে দিচ্ছি। সময় নিয়ে Payment করুন।",
+                        "bn_pron": "অনেস্টলি, অফ Course! আই হ্যাভ স্প্লিট ইট ইনটু টু ইকুয়াল কার্ডস। টেক ইউর টাইম!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, of course! i have split it into two equal cards. take your time.",
-                        "bn": "কোনো সন্দেহ নেই, অবশ্যই! আমি দুইটি কার্ডের জন্য সমানভাবে ভাগ করে দিচ্ছি। সময় নিয়ে পেমেন্ট করুন।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, অফ কোর্স! আই হ্যাভ স্প্লিট ইট ইনটু টু ইকুয়াল কার্ডস। টেক ইউর টাইম!"
+                        "bn": "কোনো সন্দেহ নেই, অবশ্যই! আমি দুইটি Card-এর জন্য সমানভাবে ভাগ করে দিচ্ছি। সময় নিয়ে Payment করুন।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, অফ Course! আই হ্যাভ স্প্লিট ইট ইনটু টু ইকুয়াল কার্ডস। টেক ইউর টাইম!"
                     }
                 ]
             }
@@ -2143,7 +2143,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Does the total bill include the service charge or gratuity?",
-                "bn": "মোট বিলের সাথে কি সার্ভিস চার্জ বা টিপস অন্তর্ভুক্ত আছে?"
+                "bn": "মোট বিলের সাথে কি সার্ভিস চার্জ বা Tips অন্তর্ভুক্ত আছে?"
             },
             {
                 "en": "Could you bring a clean fork and extra napkins?",
@@ -2352,7 +2352,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আমি একটু আপনার গলাটি পরীক্ষা করে দেখি। হাঁ করুন এবং 'আহ' বলুন।",
                 "ipa": "/let miː teɪk ə kwɪk lʊk æt jɔː θrəʊt pliːz ˈəʊpən waɪd ænd seɪ ɑː/",
                 "bn_pron": "লেট মি টেক আ কুইক লুক অ্যাট ইউর থ্রোট। প্লীয ওপেন ওয়াইড অ্যান্ড সেই আহ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -2414,7 +2414,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "হ্যাঁ, আপনার টনসিল বেশ লাল হয়ে ফুলে উঠেছে। এটা একটি ব্যাকটেরিয়াল ইনফেকশন।",
                 "ipa": "/jes jɔː ˈtɒnslz ɑː kwaɪt red ænd ɪnˈfleɪmd ɪts ə bækˈtɪəriəl ɪnˈfekʃn/",
                 "bn_pron": "ইয়েস, ইউর টনসিলস আর কোয়াইট রেড অ্যান্ড ইনফ্লেইমড। ইটস আ ব্যাকটেরিয়াল ইনফেকশন।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -2432,7 +2432,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -2473,28 +2473,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Doctor / চিকিৎসক",
                 "en": "Don't worry, it's very treatable. I'm prescribing a 5-day antibiotic course.",
-                "bn": "চিন্তা করবেন না, এটি সহজেই নিরাময়যোগ্য। আমি ৫ দিনের অ্যান্টিবায়োটিক কোর্স লিখে দিচ্ছি।",
+                "bn": "চিন্তা করবেন না, এটি সহজেই নিরাময়যোগ্য। আমি ৫ দিনের অ্যান্টিবায়োটিক Course লিখে দিচ্ছি।",
                 "ipa": "/dəʊnt ˈwʌri ɪts ˈveri ˈtriːtəbl aɪm prɪˈskraɪbɪŋ ə faɪv deɪ ˌæntibaɪˈɒtɪk kɔːs/",
-                "bn_pron": "ডোন্ট ওয়ারি, ইটস ভেরি ট্রিটেবল। আইম প্রেসক্রাইবিং আ ফাইভ ডেই অ্যান্টিবায়োটিক কোর্স।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "ডোন্ট ওয়ারি, ইটস ভেরি ট্রিটেবল। আইম প্রেসক্রাইবিং আ ফাইভ ডেই অ্যান্টিবায়োটিক Course।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that don't worry, it's very treatable. i'm prescribing a 5-day antibiotic course.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: চিন্তা করবেন না, এটি সহজেই নিরাময়যোগ্য। আমি ৫ দিনের অ্যান্টিবায়োটিক কোর্স লিখে দিচ্ছি।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ডোন্ট ওয়ারি, ইটস ভেরি ট্রিটেবল। আইম প্রেসক্রাইবিং আ ফাইভ ডেই অ্যান্টিবায়োটিক কোর্স।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: চিন্তা করবেন না, এটি সহজেই নিরাময়যোগ্য। আমি ৫ দিনের অ্যান্টিবায়োটিক Course লিখে দিচ্ছি।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ডোন্ট ওয়ারি, ইটস ভেরি ট্রিটেবল। আইম প্রেসক্রাইবিং আ ফাইভ ডেই অ্যান্টিবায়োটিক Course।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, don't worry, it's very treatable. i'm prescribing a 5-day antibiotic course.",
-                        "bn": "সত্যি বলতে: চিন্তা করবেন না, এটি সহজেই নিরাময়যোগ্য। আমি ৫ দিনের অ্যান্টিবায়োটিক কোর্স লিখে দিচ্ছি।",
-                        "bn_pron": "অনেস্টলি, ডোন্ট ওয়ারি, ইটস ভেরি ট্রিটেবল। আইম প্রেসক্রাইবিং আ ফাইভ ডেই অ্যান্টিবায়োটিক কোর্স।"
+                        "bn": "সত্যি বলতে: চিন্তা করবেন না, এটি সহজেই নিরাময়যোগ্য। আমি ৫ দিনের অ্যান্টিবায়োটিক Course লিখে দিচ্ছি।",
+                        "bn_pron": "অনেস্টলি, ডোন্ট ওয়ারি, ইটস ভেরি ট্রিটেবল। আইম প্রেসক্রাইবিং আ ফাইভ ডেই অ্যান্টিবায়োটিক Course।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, don't worry, it's very treatable. i'm prescribing a 5-day antibiotic course.",
-                        "bn": "কোনো সন্দেহ নেই, চিন্তা করবেন না, এটি সহজেই নিরাময়যোগ্য। আমি ৫ দিনের অ্যান্টিবায়োটিক কোর্স লিখে দিচ্ছি।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ডোন্ট ওয়ারি, ইটস ভেরি ট্রিটেবল। আইম প্রেসক্রাইবিং আ ফাইভ ডেই অ্যান্টিবায়োটিক কোর্স।"
+                        "bn": "কোনো সন্দেহ নেই, চিন্তা করবেন না, এটি সহজেই নিরাময়যোগ্য। আমি ৫ দিনের অ্যান্টিবায়োটিক Course লিখে দিচ্ছি।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ডোন্ট ওয়ারি, ইটস ভেরি ট্রিটেবল। আইম প্রেসক্রাইবিং আ ফাইভ ডেই অ্যান্টিবায়োটিক Course।"
                     }
                 ]
             },
@@ -2611,24 +2611,24 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "id": "conv-07-checking-into-a-hotel-room",
         "number": 7,
         "title": "Checking into a Hotel Room",
-        "titleBn": "হোটেলে রুম বুকিং ও চেক-ইন করা",
+        "titleBn": "হোটেলে রুম বুকিং ও Check-ইন করা",
         "level": "Easy",
         "category": "Travel",
         "imageUrl": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "আন্তর্জাতিক হোটেলে চেক-ইন কাউন্টারে নিজের রিজার্ভেশন দেখানো, রুমের চাবি নেওয়া, ওয়াইফাই ও ব্রেকফাস্ট টাইমিং জানার কথপোকথন।",
+        "sceneDescription": "আন্তর্জাতিক হোটেলে Check-ইন কাউন্টারে নিজের রিজার্ভেশন দেখানো, রুমের চাবি নেওয়া, ওয়াইফাই ও ব্রেকফাস্ট টাইমিং জানার কথপোকথন।",
         "briefing": {
             "setting": "হোটেল রিসিপশন ডেস্ক (Hotel Reception Desk)",
             "roleA": {
                 "name": "Guest",
                 "titleBn": "হোটেল গেস্ট / অতিথি",
-                "descBn": "অনলাইন বুকিংয়ের নাম ও পাসপোর্ট দেখিয়ে চেক-ইন করছেন"
+                "descBn": "Online বুকিংয়ের নাম ও পাসপোর্ট দেখিয়ে Check-ইন করছেন"
             },
             "roleB": {
                 "name": "Receptionist",
                 "titleBn": "রিসিপশনিস্ট / ফ্রন্ট ডেস্ক",
                 "descBn": "রুমের চাবি বুঝিয়ে দিচ্ছেন এবং ব্রেকফাস্টের নিয়ম জানাচ্ছেন"
             },
-            "overviewBn": "হোটেলে চেক-ইন করার সময় বুকিং কনফার্মেশন কোড, পাসপোর্ট/আইডি এবং ক্রেডিট কার্ড দেখানো লাগে। রুম কোন ফ্লোরে (On the 8th floor), ব্রেকফাস্ট কয়টায় (Complimentary breakfast) এবং চেক-আউট কয়টায় তা জানা জরুরি।",
+            "overviewBn": "হোটেলে Check-ইন করার সময় বুকিং কনফার্মেশন কোড, পাসপোর্ট/আইডি এবং ক্রেডিট Card দেখানো লাগে। রুম কোন ফ্লোরে (On the 8th floor), ব্রেকফাস্ট কয়টায় (Complimentary breakfast) এবং Check-আউট কয়টায় তা জানা জরুরি।",
             "politenessTips": [
                 "রিসিপশনে হাসিমুখে বলুন: 'Hello, I have a reservation under the name [Your Name].'",
                 "পাসপোর্ট দেওয়ার সময় বলুন: 'Here is my passport and booking confirmation.'",
@@ -2642,7 +2642,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 },
                 {
                     "word": "Key card",
-                    "meaning": "রুমের ডিজিটাল চাবি কার্ড",
+                    "meaning": "রুমের ডিজিটাল চাবি Card",
                     "pron": "কী কার্ড"
                 },
                 {
@@ -2661,17 +2661,17 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "en": "Good afternoon! I have a reservation under Rafi Ahmed.",
                 "bn": "শুভ অপরাহ্ন! রাফি আহমেদ নামে আমার একটি রুম বুকিং আছে।",
-                "tip": "চেক-ইন শুরুর সবচেয়ে মার্জিত বাক্য।"
+                "tip": "Check-ইন শুরুর সবচেয়ে মার্জিত বাক্য।"
             },
             {
                 "en": "Hello! Is it possible to check in a bit earlier today?",
-                "bn": "হ্যালো! আজ কি কিছুটা আগে চেক-ইন করা সম্ভব হবে?",
-                "tip": "আর্লি চেক-ইন চাওয়ার উপায়।"
+                "bn": "হ্যালো! আজ কি কিছুটা আগে Check-ইন করা সম্ভব হবে?",
+                "tip": "আর্লি Check-ইন চাওয়ার উপায়।"
             },
             {
                 "en": "Hi, could you check my booking confirmation from Expedia?",
                 "bn": "হাই, এক্সপিডিয়া থেকে করা আমার বুকিং কনফার্মেশনটি কি একটু দেখবেন?",
-                "tip": "অনলাইন বুকিং দেখানোর বাক্য।"
+                "tip": "Online বুকিং দেখানোর বাক্য।"
             }
         ],
         "dialogue": [
@@ -2681,28 +2681,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Guest / অতিথি",
                 "en": "Good afternoon! I'd like to check in. I have a reservation under Rafi Ahmed.",
-                "bn": "শুভ অপরাহ্ন! আমি চেক-ইন করতে চাচ্ছি। রাফি আহমেদ নামে আমার একটি বুকিং রয়েছে।",
+                "bn": "শুভ অপরাহ্ন! আমি Check-ইন করতে চাচ্ছি। রাফি আহমেদ নামে আমার একটি বুকিং রয়েছে।",
                 "ipa": "/ɡʊd ˌɑːftəˈnuːn aɪd laɪk tuː tʃek ɪn aɪ hæv ə ˌrezəˈveɪʃn ˈʌndə ˈræfi ˈɑːmed/",
-                "bn_pron": "গুড আফটারনুন! আইড লাইক টু চেক ইন। আই হ্যাভ আ রিজার্ভেশন আন্ডার রাফি আহমেদ।",
+                "bn_pron": "গুড আফটারনুন! আইড লাইক টু Check ইন। আই হ্যাভ আ রিজার্ভেশন আন্ডার রাফি আহমেদ।",
                 "continuationTip": "💡 শুরুর কৌশল: একবারে কাজের কথায় না গিয়ে বিনয়ের সাথে পরিস্থিতির প্রেক্ষাপট তুলে ধরে কথা শুরু করা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that good afternoon! i'd like to check in. i have a reservation under rafi ahmed.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: শুভ অপরাহ্ন! আমি চেক-ইন করতে চাচ্ছি। রাফি আহমেদ নামে আমার একটি বুকিং রয়েছে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট গুড আফটারনুন! আইড লাইক টু চেক ইন। আই হ্যাভ আ রিজার্ভেশন আন্ডার রাফি আহমেদ।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: শুভ অপরাহ্ন! আমি Check-ইন করতে চাচ্ছি। রাফি আহমেদ নামে আমার একটি বুকিং রয়েছে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট গুড আফটারনুন! আইড লাইক টু Check ইন। আই হ্যাভ আ রিজার্ভেশন আন্ডার রাফি আহমেদ।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Hey, ! I'd like to check in. I have a reservation under Rafi Ahmed!",
-                        "bn": "ঘরোয়া ভাব: আরে, শুভ অপরাহ্ন! আমি চেক-ইন করতে চাচ্ছি। রাফি আহমেদ নামে আমার একটি বুকিং রয়েছে!",
-                        "bn_pron": "হেই, গুড আফটারনুন! আইড লাইক টু চেক ইন। আই হ্যাভ আ রিজার্ভেশন আন্ডার রাফি আহমেদ।"
+                        "bn": "ঘরোয়া ভাব: আরে, শুভ অপরাহ্ন! আমি Check-ইন করতে চাচ্ছি। রাফি আহমেদ নামে আমার একটি বুকিং রয়েছে!",
+                        "bn_pron": "হেই, গুড আফটারনুন! আইড লাইক টু Check ইন। আই হ্যাভ আ রিজার্ভেশন আন্ডার রাফি আহমেদ।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, good afternoon! i'd like to check in. i have a reservation under rafi ahmed.",
-                        "bn": "কোনো সন্দেহ নেই, শুভ অপরাহ্ন! আমি চেক-ইন করতে চাচ্ছি। রাফি আহমেদ নামে আমার একটি বুকিং রয়েছে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, গুড আফটারনুন! আইড লাইক টু চেক ইন। আই হ্যাভ আ রিজার্ভেশন আন্ডার রাফি আহমেদ।"
+                        "bn": "কোনো সন্দেহ নেই, শুভ অপরাহ্ন! আমি Check-ইন করতে চাচ্ছি। রাফি আহমেদ নামে আমার একটি বুকিং রয়েছে।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, গুড আফটারনুন! আইড লাইক টু Check ইন। আই হ্যাভ আ রিজার্ভেশন আন্ডার রাফি আহমেদ।"
                     }
                 ]
             },
@@ -2839,7 +2839,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "অবশ্যই! আমি আপনাকে অষ্টম তলায় সিটি ভিউসহ ৮১২ নম্বর রুমটি দিয়ে দিচ্ছি।",
                 "ipa": "/ˈsɜːtnli aɪv əˈsaɪnd juː ruːm eɪt twelv ɒn ðə eɪtθ flɔː wɪð ə ˈsɪti vjuː/",
                 "bn_pron": "সার্টেনলি! আইভ অ্যাসাইন্ড ইউ রুম এইট টুয়েলভ অন দ্য এইথ ফ্লোর উইথ আ সিটি ভিউ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -2901,7 +2901,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "দ্বিতীয় তলার ডাইনিং হলে সকাল ৬:৩০ থেকে ১০:০০টা পর্যন্ত কমপ্লিমেন্টারি ব্রেকফাস্ট থাকে।",
                 "ipa": "/ˌkɒmplɪˈmentri ˈbrekfəst ɪz sɜːvd frəm sɪks ˈθɜːti tuː ten eɪ em ɪn ðə ˈsekənd flɔː ˈdaɪnɪŋ hɔːl/",
                 "bn_pron": "কমপ্লিমেন্টারি ব্রেকফাস্ট ইজ সার্ভড ফ্রম সিক্স থার্টি টু টেন এএম ইন দ্য সেকেন্ড ফ্লোর ডাইনিং হল।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -2960,28 +2960,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Receptionist / ফ্রন্ট ডেস্ক",
                 "en": "It's printed right inside this key card sleeve. Check-out is at 11 AM. Enjoy your stay!",
-                "bn": "এই চাবি কার্ডের কভারের ভেতরেই প্রিন্ট করা আছে। চেক-আউট সকাল ১১টায়। আপনার অবস্থান আনন্দদায়ক হোক!",
+                "bn": "এই চাবি Card-এর কভারের ভেতরেই Print করা আছে। Check-আউট সকাল ১১টায়। আপনার অবস্থান আনন্দদায়ক হোক!",
                 "ipa": "/ɪts ˈprɪntɪd raɪt ɪnˈsaɪd ðɪs kiː kɑːd sliːv tʃek aʊt ɪz æt ɪˈlevn eɪ em ɪnˈdʒɔɪ jɔː steɪ/",
-                "bn_pron": "ইটস প্রিন্টেড রাইট ইনসাইড দিস কী কার্ড স্লিভ। চেক-আউট ইজ অ্যাট ইলেভেন এএম। এনজয় ইউর স্টেই!",
+                "bn_pron": "ইটস প্রিন্টেড রাইট ইনসাইড দিস কী Card স্লিভ। Check-আউট ইজ অ্যাট ইলেভেন এএম। এনজয় ইউর স্টেই!",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that it's printed right inside this key card sleeve. check-out is at 11 am. enjoy your stay.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: এই চাবি কার্ডের কভারের ভেতরেই প্রিন্ট করা আছে। চেক-আউট সকাল ১১টায়। আপনার অবস্থান আনন্দদায়ক হোক।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইটস প্রিন্টেড রাইট ইনসাইড দিস কী কার্ড স্লিভ। চেক-আউট ইজ অ্যাট ইলেভেন এএম। এনজয় ইউর স্টেই!"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: এই চাবি Card-এর কভারের ভেতরেই Print করা আছে। Check-আউট সকাল ১১টায়। আপনার অবস্থান আনন্দদায়ক হোক।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইটস প্রিন্টেড রাইট ইনসাইড দিস কী Card স্লিভ। Check-আউট ইজ অ্যাট ইলেভেন এএম। এনজয় ইউর স্টেই!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, it's printed right inside this key card sleeve. check-out is at 11 am. enjoy your stay.",
-                        "bn": "সত্যি বলতে: এই চাবি কার্ডের কভারের ভেতরেই প্রিন্ট করা আছে। চেক-আউট সকাল ১১টায়। আপনার অবস্থান আনন্দদায়ক হোক।",
-                        "bn_pron": "অনেস্টলি, ইটস প্রিন্টেড রাইট ইনসাইড দিস কী কার্ড স্লিভ। চেক-আউট ইজ অ্যাট ইলেভেন এএম। এনজয় ইউর স্টেই!"
+                        "bn": "সত্যি বলতে: এই চাবি Card-এর কভারের ভেতরেই Print করা আছে। Check-আউট সকাল ১১টায়। আপনার অবস্থান আনন্দদায়ক হোক।",
+                        "bn_pron": "অনেস্টলি, ইটস প্রিন্টেড রাইট ইনসাইড দিস কী Card স্লিভ। Check-আউট ইজ অ্যাট ইলেভেন এএম। এনজয় ইউর স্টেই!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, it's printed right inside this key card sleeve. check-out is at 11 am. enjoy your stay.",
-                        "bn": "কোনো সন্দেহ নেই, এই চাবি কার্ডের কভারের ভেতরেই প্রিন্ট করা আছে। চেক-আউট সকাল ১১টায়। আপনার অবস্থান আনন্দদায়ক হোক।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইটস প্রিন্টেড রাইট ইনসাইড দিস কী কার্ড স্লিভ। চেক-আউট ইজ অ্যাট ইলেভেন এএম। এনজয় ইউর স্টেই!"
+                        "bn": "কোনো সন্দেহ নেই, এই চাবি Card-এর কভারের ভেতরেই Print করা আছে। Check-আউট সকাল ১১টায়। আপনার অবস্থান আনন্দদায়ক হোক।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইটস প্রিন্টেড রাইট ইনসাইড দিস কী Card স্লিভ। Check-আউট ইজ অ্যাট ইলেভেন এএম। এনজয় ইউর স্টেই!"
                     }
                 ]
             }
@@ -2989,7 +2989,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Can I leave my luggage with the concierge after check-out tomorrow?",
-                "bn": "কাল চেক-আউটের পর কি আমার লাগেজ কনসিয়ার্জের কাছে রেখে যেতে পারব?"
+                "bn": "কাল Check-আউটের পর কি আমার লাগেজ কনসিয়ার্জের কাছে রেখে যেতে পারব?"
             },
             {
                 "en": "Is room service available 24 hours a day?",
@@ -3040,7 +3040,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "level": "Easy",
         "category": "Social",
         "imageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "অনেকদিন পর পুরনো বন্ধুকে হঠাৎ ফোন করে কেমন আছে তা জানা, ক্যারিয়ার ও পরিবার নিয়ে আড্ডা দেওয়া এবং সামনাসামনি দেখা করার প্ল্যান করা।",
+        "sceneDescription": "অনেকদিন পর পুরনো বন্ধুকে হঠাৎ ফোন করে কেমন আছে তা জানা, ক্যারিয়ার ও পরিবার নিয়ে আড্ডা দেওয়া এবং সামনাসামনি দেখা করার Plan করা।",
         "briefing": {
             "setting": "ফোনে আড্ডা (Casual Phone Call)",
             "roleA": {
@@ -3292,28 +3292,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Friend A / তানভীর",
                 "en": "We just launched our mobile app last month, and users are loving it!",
-                "bn": "আমরা গত মাসেই আমাদের মোবাইল অ্যাপ লঞ্চ করেছি, এবং ইউজাররা দারুণ পছন্দ করছে!",
+                "bn": "আমরা গত মাসেই আমাদের মোবাইল App লঞ্চ করেছি, এবং ইউজাররা দারুণ পছন্দ করছে!",
                 "ipa": "/wiː dʒʌst lɔːntʃt ˈaʊə ˈməʊbaɪl æp lɑːst mʌnθ ænd ˈjuːzəz ɑː ˈlʌvɪŋ ɪt/",
-                "bn_pron": "উই জাস্ট লঞ্চড আওয়ার মোবাইল অ্যাপ লাস্ট মান্থ, অ্যান্ড ইউজার্স আর লাভিং ইট!",
+                "bn_pron": "উই জাস্ট লঞ্চড আওয়ার মোবাইল App লাস্ট মান্থ, অ্যান্ড ইউজার্স আর লাভিং ইট!",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that we just launched our mobile app last month, and users are loving it.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমরা গত মাসেই আমাদের মোবাইল অ্যাপ লঞ্চ করেছি, এবং ইউজাররা দারুণ পছন্দ করছে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট উই জাস্ট লঞ্চড আওয়ার মোবাইল অ্যাপ লাস্ট মান্থ, অ্যান্ড ইউজার্স আর লাভিং ইট!"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমরা গত মাসেই আমাদের মোবাইল App লঞ্চ করেছি, এবং ইউজাররা দারুণ পছন্দ করছে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট উই জাস্ট লঞ্চড আওয়ার মোবাইল App লাস্ট মান্থ, অ্যান্ড ইউজার্স আর লাভিং ইট!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, we just launched our mobile app last month, and users are loving it.",
-                        "bn": "সত্যি বলতে: আমরা গত মাসেই আমাদের মোবাইল অ্যাপ লঞ্চ করেছি, এবং ইউজাররা দারুণ পছন্দ করছে।",
-                        "bn_pron": "অনেস্টলি, উই জাস্ট লঞ্চড আওয়ার মোবাইল অ্যাপ লাস্ট মান্থ, অ্যান্ড ইউজার্স আর লাভিং ইট!"
+                        "bn": "সত্যি বলতে: আমরা গত মাসেই আমাদের মোবাইল App লঞ্চ করেছি, এবং ইউজাররা দারুণ পছন্দ করছে।",
+                        "bn_pron": "অনেস্টলি, উই জাস্ট লঞ্চড আওয়ার মোবাইল App লাস্ট মান্থ, অ্যান্ড ইউজার্স আর লাভিং ইট!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, we just launched our mobile app last month, and users are loving it.",
-                        "bn": "কোনো সন্দেহ নেই, আমরা গত মাসেই আমাদের মোবাইল অ্যাপ লঞ্চ করেছি, এবং ইউজাররা দারুণ পছন্দ করছে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, উই জাস্ট লঞ্চড আওয়ার মোবাইল অ্যাপ লাস্ট মান্থ, অ্যান্ড ইউজার্স আর লাভিং ইট!"
+                        "bn": "কোনো সন্দেহ নেই, আমরা গত মাসেই আমাদের মোবাইল App লঞ্চ করেছি, এবং ইউজাররা দারুণ পছন্দ করছে।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, উই জাস্ট লঞ্চড আওয়ার মোবাইল App লাস্ট মান্থ, অ্যান্ড ইউজার্স আর লাভিং ইট!"
                     }
                 ]
             },
@@ -3326,7 +3326,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "এ তো বিরাট খবর! তোর জন্য খুব গর্ব হচ্ছে রে। আমাদের কিন্তু একটা সেলিব্রেশন করা উচিত।",
                 "ipa": "/ðæts hjuːdʒ njuːz aɪm səʊ praʊd ɒv juː wiː ˈrɪəli niːd tuː ˈselɪbreɪt/",
                 "bn_pron": "দ্যাটস হিউজ নিউজ! আইম সো প্রাউড অফ ইউ। উই রিয়ালি নিড টু সেলিব্রেট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -3414,15 +3414,15 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Do you still keep in touch with anyone from our university batch?",
-                "bn": "আমাদের ভার্সিটি ব্যাচের কারো সাথে কি এখনো তোর যোগাযোগ আছে?"
+                "bn": "আমাদের ভার্সিটি Batch-এর কারো সাথে কি এখনো তোর যোগাযোগ আছে?"
             },
             {
                 "en": "Shall I bring my laptop along so I can demo the new app to you?",
-                "bn": "আমি কি ল্যাপটপ নিয়ে আসব যাতে তোকে অ্যাপের ডেমো দেখাতে পারি?"
+                "bn": "আমি কি ল্যাপটপ নিয়ে আসব যাতে তোকে App-এর ডেমো দেখাতে পারি?"
             },
             {
                 "en": "Text me the location link on WhatsApp so I don't forget, okay?",
-                "bn": "লোকেশনটা একটু হোয়াটসঅ্যাপে পাঠিয়ে দিস যাতে ভুলে না যাই, ঠিক আছে?"
+                "bn": "লোকেশনটা একটু WhatsApp-এ পাঠিয়ে দিস যাতে ভুলে না যাই, ঠিক আছে?"
             }
         ],
         "closers": [
@@ -3476,7 +3476,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             "roleB": {
                 "name": "Helpdesk Officer",
                 "titleBn": "হেল্পডেস্ক অফিসার",
-                "descBn": "লক্ষণ লিখে নিচ্ছেন ও স্টেশনের সিসিটিভি চেক করছেন"
+                "descBn": "লক্ষণ লিখে নিচ্ছেন ও স্টেশনের সিসিটিভি Check করছেন"
             },
             "overviewBn": "হারানো জিনিস খোঁজার সময় আকার, রঙ (Black leather), ব্র্যান্ড (Samsonite) এবং ভেতরের জিনিসপত্রের তালিকা (Laptop, charger, wallet) ইংরেজিতে স্পষ্ট করে বলতে পারলে উদ্ধার করা অনেক সহজ হয়।",
             "politenessTips": [
@@ -3655,28 +3655,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Passenger / যাত্রী",
                 "en": "It's a black SwissGear backpack. Inside there is a silver Dell laptop and my notebook.",
-                "bn": "এটি একটি কালো সুইসগিয়ার ব্যাকপ্যাক। ভেতরে সিলভার রঙের ডেল ল্যাপটপ আর নোটবুক আছে।",
+                "bn": "এটি একটি কালো সুইসগিয়ার ব্যাকপ্যাক। ভেতরে সিলভার রঙের ডেল ল্যাপটপ আর Notebook আছে।",
                 "ipa": "/ɪts ə blæk swɪs ɡɪə ˈbækpæk ɪnˈsaɪd ðeər ɪz ə ˈsɪlvə del ˈlæptɒp ænd maɪ ˈnəʊtbʊk/",
-                "bn_pron": "ইটস আ ব্ল্যাক সুইসগিয়ার ব্যাকপ্যাক। ইনসাইড দেয়ার ইজ আ সিলভার ডেল ল্যাপটপ অ্যান্ড মাই নোটবুক।",
+                "bn_pron": "ইটস আ ব্ল্যাক সুইসগিয়ার ব্যাকপ্যাক। ইনসাইড দেয়ার ইজ আ সিলভার ডেল ল্যাপটপ অ্যান্ড মাই Notebook।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that it's a black swissgear backpack. inside there is a silver dell laptop and my notebook.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: এটি একটি কালো সুইসগিয়ার ব্যাকপ্যাক। ভেতরে সিলভার রঙের ডেল ল্যাপটপ আর নোটবুক আছে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইটস আ ব্ল্যাক সুইসগিয়ার ব্যাকপ্যাক। ইনসাইড দেয়ার ইজ আ সিলভার ডেল ল্যাপটপ অ্যান্ড মাই নোটবুক।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: এটি একটি কালো সুইসগিয়ার ব্যাকপ্যাক। ভেতরে সিলভার রঙের ডেল ল্যাপটপ আর Notebook আছে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইটস আ ব্ল্যাক সুইসগিয়ার ব্যাকপ্যাক। ইনসাইড দেয়ার ইজ আ সিলভার ডেল ল্যাপটপ অ্যান্ড মাই Notebook।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, it's a black swissgear backpack. inside there is a silver dell laptop and my notebook.",
-                        "bn": "সত্যি বলতে: এটি একটি কালো সুইসগিয়ার ব্যাকপ্যাক। ভেতরে সিলভার রঙের ডেল ল্যাপটপ আর নোটবুক আছে।",
-                        "bn_pron": "অনেস্টলি, ইটস আ ব্ল্যাক সুইসগিয়ার ব্যাকপ্যাক। ইনসাইড দেয়ার ইজ আ সিলভার ডেল ল্যাপটপ অ্যান্ড মাই নোটবুক।"
+                        "bn": "সত্যি বলতে: এটি একটি কালো সুইসগিয়ার ব্যাকপ্যাক। ভেতরে সিলভার রঙের ডেল ল্যাপটপ আর Notebook আছে।",
+                        "bn_pron": "অনেস্টলি, ইটস আ ব্ল্যাক সুইসগিয়ার ব্যাকপ্যাক। ইনসাইড দেয়ার ইজ আ সিলভার ডেল ল্যাপটপ অ্যান্ড মাই Notebook।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, it's a black swissgear backpack. inside there is a silver dell laptop and my notebook.",
-                        "bn": "কোনো সন্দেহ নেই, এটি একটি কালো সুইসগিয়ার ব্যাকপ্যাক। ভেতরে সিলভার রঙের ডেল ল্যাপটপ আর নোটবুক আছে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইটস আ ব্ল্যাক সুইসগিয়ার ব্যাকপ্যাক। ইনসাইড দেয়ার ইজ আ সিলভার ডেল ল্যাপটপ অ্যান্ড মাই নোটবুক।"
+                        "bn": "কোনো সন্দেহ নেই, এটি একটি কালো সুইসগিয়ার ব্যাকপ্যাক। ভেতরে সিলভার রঙের ডেল ল্যাপটপ আর Notebook আছে।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইটস আ ব্ল্যাক সুইসগিয়ার ব্যাকপ্যাক। ইনসাইড দেয়ার ইজ আ সিলভার ডেল ল্যাপটপ অ্যান্ড মাই Notebook।"
                     }
                 ]
             },
@@ -3738,7 +3738,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -3751,7 +3751,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আমি টার্মিনাল স্টেশনের ক্লিনিং ক্রুকে এখনই ওয়্যারলেসে মেসেজ দিচ্ছি।",
                 "ipa": "/let miː ˈreɪdiəʊ ðə ˈkliːnɪŋ kruː æt ðə ˈtɜːmɪnl ˈsteɪʃn raɪt əˈweɪ/",
                 "bn_pron": "লেট মি রেডিও দ্য ক্লিনিং ক্রু অ্যাট দ্য টার্মিনাল স্টেশন রাইট অ্যাওয়ে।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -3839,7 +3839,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Will I need to show my ID card when claiming the bag?",
-                "bn": "ব্যাগটি বুঝে নেওয়ার সময় কি আমার আইডি কার্ড দেখাতে হবে?"
+                "bn": "ব্যাগটি বুঝে নেওয়ার সময় কি আমার আইডি Card দেখাতে হবে?"
             },
             {
                 "en": "Is there a handling or storage fee for lost items?",
@@ -3990,7 +3990,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আমি সম্প্রতি অ্যাকোস্টিক গিটার বাজানো শিখেছি। এটা মানসিক ক্লান্তি দূর করতে দারুণ সাহায্য করে!",
                 "ipa": "/aɪv ˈriːsntli pɪkt ʌp ˈpleɪɪŋ ðə əˈkuːstɪk ɡɪˈtɑː ɪt ˈrɪəli helps miː diːˈstres/",
                 "bn_pron": "আইভ রিসেন্টলি পিকড আপ প্লেইং দ্য অ্যাকোস্টিক গিটার। ইট রিয়ালি হেল্পস মি ডি-স্ট্রেস!",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -4049,28 +4049,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Maya / মায়া",
                 "en": "About six months now. I can play a few basic chords and songs. What about you?",
-                "bn": "প্রায় ছয় মাস হলো। কিছু বেসিক কর্ড আর গান বাজাতে পারি। তোমার কী শখ?",
+                "bn": "প্রায় ছয় মাস হলো। কিছু Basic কর্ড আর গান বাজাতে পারি। তোমার কী শখ?",
                 "ipa": "/əˈbaʊt sɪks mʌnθs naʊ aɪ kæn pleɪ ə fjuː ˈbeɪsɪk kɔːdz ænd sɒŋz wɒt əˈbaʊt juː/",
-                "bn_pron": "অ্যাবাউট সিক্স মান্থস নাও। আই ক্যান প্লে আ ফিউ বেসিক কর্ডস অ্যান্ড সংস। ওয়াট অ্যাবাউট ইউ?",
+                "bn_pron": "অ্যাবাউট সিক্স মান্থস নাও। আই ক্যান প্লে আ ফিউ Basic কর্ডস অ্যান্ড সংস। ওয়াট অ্যাবাউট ইউ?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, about six months now. i can play a few basic chords and songs. what about you?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, প্রায় ছয় মাস হলো। কিছু বেসিক কর্ড আর গান বাজাতে পারি। তোমার কী শখ?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, অ্যাবাউট সিক্স মান্থস নাও। আই ক্যান প্লে আ ফিউ বেসিক কর্ডস অ্যান্ড সংস। ওয়াট অ্যাবাউট ইউ?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, প্রায় ছয় মাস হলো। কিছু Basic কর্ড আর গান বাজাতে পারি। তোমার কী শখ?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, অ্যাবাউট সিক্স মান্থস নাও। আই ক্যান প্লে আ ফিউ Basic কর্ডস অ্যান্ড সংস। ওয়াট অ্যাবাউট ইউ?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, about six months now. i can play a few basic chords and songs. what about you?",
-                        "bn": "কথার ছলে: ভালো কথা, প্রায় ছয় মাস হলো। কিছু বেসিক কর্ড আর গান বাজাতে পারি। তোমার কী শখ?",
-                        "bn_pron": "বাই দ্য ওয়ে, অ্যাবাউট সিক্স মান্থস নাও। আই ক্যান প্লে আ ফিউ বেসিক কর্ডস অ্যান্ড সংস। ওয়াট অ্যাবাউট ইউ?"
+                        "bn": "কথার ছলে: ভালো কথা, প্রায় ছয় মাস হলো। কিছু Basic কর্ড আর গান বাজাতে পারি। তোমার কী শখ?",
+                        "bn_pron": "বাই দ্য ওয়ে, অ্যাবাউট সিক্স মান্থস নাও। আই ক্যান প্লে আ ফিউ Basic কর্ডস অ্যান্ড সংস। ওয়াট অ্যাবাউট ইউ?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: about six months now. i can play a few basic chords and songs. what about you?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—প্রায় ছয় মাস হলো। কিছু বেসিক কর্ড আর গান বাজাতে পারি। তোমার কী শখ?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: অ্যাবাউট সিক্স মান্থস নাও। আই ক্যান প্লে আ ফিউ বেসিক কর্ডস অ্যান্ড সংস। ওয়াট অ্যাবাউট ইউ?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—প্রায় ছয় মাস হলো। কিছু Basic কর্ড আর গান বাজাতে পারি। তোমার কী শখ?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: অ্যাবাউট সিক্স মান্থস নাও। আই ক্যান প্লে আ ফিউ Basic কর্ডস অ্যান্ড সংস। ওয়াট অ্যাবাউট ইউ?"
                     }
                 ]
             },
@@ -4176,7 +4176,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "ন্যাচারাল লাইটের ছবিগুলো সবসময়ই একদম জীবন্ত আর স্বপ্নিল দেখায়!",
                 "ipa": "/ˈnætʃrəl laɪt ˈfəʊtəʊz ˈɔːlweɪz lʊk səʊ ɔːˈθentɪk ænd ˈdriːmi/",
                 "bn_pron": "ন্যাচারাল লাইট ফটোজ অলওয়েজ লুক সো অথেন্টিক অ্যান্ড ড্রিমি!",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -4264,7 +4264,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Do you post your photos online on Instagram or 500px?",
-                "bn": "তুমি কি তোমার ছবিগুলো ইনস্টাগ্রাম বা অনলাইনে পোস্ট করো?"
+                "bn": "তুমি কি তোমার ছবিগুলো ইনস্টাগ্রাম বা Online-এ পোস্ট করো?"
             },
             {
                 "en": "What genre of music do you like playing on guitar?",
@@ -4282,11 +4282,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Keep practicing those chords! Can't wait to hear you play.",
-                "bn": "কর্ডগুলো প্র্যাকটিস করতে থাকো! তোমার গান শোনার অপেক্ষায় রইলাম।"
+                "bn": "কর্ডগুলো Practice করতে থাকো! তোমার গান শোনার অপেক্ষায় রইলাম।"
             },
             {
                 "en": "Let's definitely plan that photo session soon. Take care!",
-                "bn": "আমরা দ্রুতই সেই ফটোসেশনের প্ল্যান করব। ভালো থেকো!"
+                "bn": "আমরা দ্রুতই সেই ফটোসেশনের Plan করব। ভালো থেকো!"
             }
         ],
         "nativePhrases": [
@@ -4326,7 +4326,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             "roleB": {
                 "name": "Store Clerk",
                 "titleBn": "স্টোরকর্মী (Clerk)",
-                "descBn": "আইল নম্বর ও ডিসকাউন্ট বুঝিয়ে দিচ্ছেন"
+                "descBn": "আইল নম্বর ও Discount বুঝিয়ে দিচ্ছেন"
             },
             "overviewBn": "বিদেশে সুপারমার্কেটে বিভিন্ন আইল (Aisle 4, Aisle 7), অর্গানিক ও ডেইরি সেকশন এবং সেলফ-চেকআউট কাউন্টার থাকে। 'Which aisle is...?' বলে সরাসরি প্রশ্ন করলে সময় বাঁচে।",
             "politenessTips": [
@@ -4415,7 +4415,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "হ্যালো! রান্নার তেল আর পাস্তা রয়েছে ৪ নম্বর আইলের ঠিক মাঝখানের তাকে।",
                 "ipa": "/həˈləʊ ˈkʊkɪŋ ɔɪlz ænd ˈpæstə ɑːr ɪn aɪl fɔː raɪt ɒn ðə ˈmɪdl ʃelf/",
                 "bn_pron": "হ্যালো! কুকিং অয়েলস অ্যান্ড পাস্তা আর ইন আইল ফোর, রাইট অন দ্য মিডল শেলফ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -4477,7 +4477,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "হ্যাঁ, আছে। সেগুলো ২ নম্বর আইলের হেলথ ফুড সেকশনে সাজানো রয়েছে।",
                 "ipa": "/jes wiː duː ðəʊz ɑː ləʊˈkeɪtɪd ɪn ðə helθ fuːd ˈsekʃn ɪn aɪl tuː/",
                 "bn_pron": "ইয়েস, উই ডু। দোজ আর লোকেটেড ইন দ্য হেলথ ফুড সেকশন ইন আইল টু।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -4495,7 +4495,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -4505,7 +4505,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Shopper / ক্রেতা",
                 "en": "Are there any buy-one-get-one deals running this week?",
-                "bn": "এই সপ্তাহে কি কোনো বাই-ওয়ান-গেট-ওয়ান অফার বা ছাড় চলছে?",
+                "bn": "এই সপ্তাহে কি কোনো বাই-ওয়ান-গেট-ওয়ান Offer বা ছাড় চলছে?",
                 "ipa": "/ɑː ðeər ˈeni baɪ wʌn ɡet wʌn diːlz ˈrʌnɪŋ ðɪs wiːk/",
                 "bn_pron": "আর দেয়ার এনি বাই-ওয়ান-গেট-ওয়ান ডিলস রানিং দিস উইক?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
@@ -4513,19 +4513,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, are there any buy-one-get-one deals running this week?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, এই সপ্তাহে কি কোনো বাই-ওয়ান-গেট-ওয়ান অফার বা ছাড় চলছে?",
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, এই সপ্তাহে কি কোনো বাই-ওয়ান-গেট-ওয়ান Offer বা ছাড় চলছে?",
                         "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, আর দেয়ার এনি বাই-ওয়ান-গেট-ওয়ান ডিলস রানিং দিস উইক?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, are there any buy-one-get-one deals running this week?",
-                        "bn": "কথার ছলে: ভালো কথা, এই সপ্তাহে কি কোনো বাই-ওয়ান-গেট-ওয়ান অফার বা ছাড় চলছে?",
+                        "bn": "কথার ছলে: ভালো কথা, এই সপ্তাহে কি কোনো বাই-ওয়ান-গেট-ওয়ান Offer বা ছাড় চলছে?",
                         "bn_pron": "বাই দ্য ওয়ে, আর দেয়ার এনি বাই-ওয়ান-গেট-ওয়ান ডিলস রানিং দিস উইক?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: are there any buy-one-get-one deals running this week?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—এই সপ্তাহে কি কোনো বাই-ওয়ান-গেট-ওয়ান অফার বা ছাড় চলছে?",
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—এই সপ্তাহে কি কোনো বাই-ওয়ান-গেট-ওয়ান Offer বা ছাড় চলছে?",
                         "bn_pron": "কুইক কোয়েশ্চেন: আর দেয়ার এনি বাই-ওয়ান-গেট-ওয়ান ডিলস রানিং দিস উইক?"
                     }
                 ]
@@ -4538,26 +4538,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Yes! All dairy milk and Greek yogurts have a 20% discount sticker today.",
                 "bn": "হ্যাঁ! ডেইরি মিল্ক আর গ্রীক দইয়ের ওপর আজ ২০% ছাড়ের স্টিকার লাগানো আছে।",
                 "ipa": "/jes ɔːl ˈdeəri mɪlk ænd ɡriːk ˈjɒɡəts hæv ə ˈtwenti pəˈsent ˈdɪskaʊnt ˈstɪkə təˈdeɪ/",
-                "bn_pron": "ইয়েস! অল ডেইরি মিল্ক অ্যান্ড গ্রীক ইয়োগার্টস হ্যাভ আ টোয়েন্টি পার্সেন্ট ডিসকাউন্ট স্টিকার।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "ইয়েস! অল ডেইরি মিল্ক অ্যান্ড গ্রীক ইয়োগার্টস হ্যাভ আ টোয়েন্টি পার্সেন্ট Discount স্টিকার।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that yes! all dairy milk and greek yogurts have a 20% discount sticker today.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: হ্যাঁ! ডেইরি মিল্ক আর গ্রীক দইয়ের ওপর আজ ২০% ছাড়ের স্টিকার লাগানো আছে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইয়েস! অল ডেইরি মিল্ক অ্যান্ড গ্রীক ইয়োগার্টস হ্যাভ আ টোয়েন্টি পার্সেন্ট ডিসকাউন্ট স্টিকার।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইয়েস! অল ডেইরি মিল্ক অ্যান্ড গ্রীক ইয়োগার্টস হ্যাভ আ টোয়েন্টি পার্সেন্ট Discount স্টিকার।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, yes! all dairy milk and greek yogurts have a 20% discount sticker today.",
                         "bn": "সত্যি বলতে: হ্যাঁ! ডেইরি মিল্ক আর গ্রীক দইয়ের ওপর আজ ২০% ছাড়ের স্টিকার লাগানো আছে।",
-                        "bn_pron": "অনেস্টলি, ইয়েস! অল ডেইরি মিল্ক অ্যান্ড গ্রীক ইয়োগার্টস হ্যাভ আ টোয়েন্টি পার্সেন্ট ডিসকাউন্ট স্টিকার।"
+                        "bn_pron": "অনেস্টলি, ইয়েস! অল ডেইরি মিল্ক অ্যান্ড গ্রীক ইয়োগার্টস হ্যাভ আ টোয়েন্টি পার্সেন্ট Discount স্টিকার।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -4588,7 +4588,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -4840,7 +4840,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "অবশ্যই! আপনার ব্যাগগুলো পেছনের সিটে বা ট্রাঙ্কে রাখুন। উঠে পড়ুন!",
                 "ipa": "/ʃʊə θɪŋ pʊt jɔː bæɡz ɪn ðə bæk siːt ɔː trʌŋk hɒp raɪt ɪn/",
                 "bn_pron": "শুয়ার থিং! পুট ইউর ব্যাগস ইন দ্য ব্যাক সিট অর ট্রাঙ্ক। হপ রাইট ইন!",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -4902,7 +4902,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "মূল রাস্তায় বেশ জ্যাম, তবে আমরা যদি এলিভেটেড টোল এক্সপ্রেসওয়ে দিয়ে যাই তবে ৩০ মিনিটেই পৌঁছে যাব।",
                 "ipa": "/meɪn striːt ɪz klɒɡd bʌt ɪf wiː teɪk ðə ˈelɪveɪtɪd təʊl ɪkˈspresweɪ wiːl meɪk ɪt ɪn ˈθɜːti ˈmɪnɪts/",
                 "bn_pron": "মেইন স্ট্রিট ইজ ক্লগড, বাট ইফ উই টেক দ্য এলিভেটেড টোল এক্সপ্রেসওয়ে, উইল মেইক ইট ইন থার্টি মিনিটস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -4951,7 +4951,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -5026,7 +5026,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "এই যে আমরা টার্মিনাল ২ ডিপার্চার গেটে পৌঁছে গেছি। মোট ভাড়া ২৮ ডলার আর ৩ ডলার টোল।",
                 "ipa": "/hɪə wiː ɑːr æt ˈtɜːmɪnl tuː dɪˈpɑːtʃəz ɡeɪt ˈtəʊtl feər ɪz ˈtwenti eɪt plʌs θriː təʊl/",
                 "bn_pron": "হিয়ার উই আর অ্যাট টার্মিনাল টু ডিপার্চার্স গেট। টোটাল ফেয়ার ইজ টোয়েন্টি এইট প্লাস থ্রি টোল।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -5054,7 +5054,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Passenger / যাত্রী",
                 "en": "Here is $35 cash. Please keep the change as your tip for the speedy drive!",
-                "bn": "এই নিন ৩৫ ডলার ক্যাশ। দ্রুত ড্রাইভ করার জন্য বাকি টাকাটি টিপস হিসেবে রেখে দিন!",
+                "bn": "এই নিন ৩৫ ডলার ক্যাশ। দ্রুত ড্রাইভ করার জন্য বাকি টাকাটি Tips হিসেবে রেখে দিন!",
                 "ipa": "/hɪər ɪz ˈθɜːti faɪv kæʃ pliːz kiːp ðə tʃeɪndʒ æz jɔː tɪp fɔː ðə ˈspiːdi draɪv/",
                 "bn_pron": "হিয়ার ইয থার্টি ফাইভ ক্যাশ। প্লীয কীপ দ্য চেইঞ্জ অ্যাজ ইউর টিপ ফর দ্য স্পিডি ড্রাইভ!",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
@@ -5062,19 +5062,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that here is $35 cash. please keep the change as your tip for the speedy drive.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: এই নিন ৩৫ ডলার ক্যাশ। দ্রুত ড্রাইভ করার জন্য বাকি টাকাটি টিপস হিসেবে রেখে দিন।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: এই নিন ৩৫ ডলার ক্যাশ। দ্রুত ড্রাইভ করার জন্য বাকি টাকাটি Tips হিসেবে রেখে দিন।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট হিয়ার ইয থার্টি ফাইভ ক্যাশ। প্লীয কীপ দ্য চেইঞ্জ অ্যাজ ইউর টিপ ফর দ্য স্পিডি ড্রাইভ!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, here is $35 cash. please keep the change as your tip for the speedy drive.",
-                        "bn": "সত্যি বলতে: এই নিন ৩৫ ডলার ক্যাশ। দ্রুত ড্রাইভ করার জন্য বাকি টাকাটি টিপস হিসেবে রেখে দিন।",
+                        "bn": "সত্যি বলতে: এই নিন ৩৫ ডলার ক্যাশ। দ্রুত ড্রাইভ করার জন্য বাকি টাকাটি Tips হিসেবে রেখে দিন।",
                         "bn_pron": "অনেস্টলি, হিয়ার ইয থার্টি ফাইভ ক্যাশ। প্লীয কীপ দ্য চেইঞ্জ অ্যাজ ইউর টিপ ফর দ্য স্পিডি ড্রাইভ!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, here is $35 cash. please keep the change as your tip for the speedy drive.",
-                        "bn": "কোনো সন্দেহ নেই, এই নিন ৩৫ ডলার ক্যাশ। দ্রুত ড্রাইভ করার জন্য বাকি টাকাটি টিপস হিসেবে রেখে দিন।",
+                        "bn": "কোনো সন্দেহ নেই, এই নিন ৩৫ ডলার ক্যাশ। দ্রুত ড্রাইভ করার জন্য বাকি টাকাটি Tips হিসেবে রেখে দিন।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, হিয়ার ইয থার্টি ফাইভ ক্যাশ। প্লীয কীপ দ্য চেইঞ্জ অ্যাজ ইউর টিপ ফর দ্য স্পিডি ড্রাইভ!"
                     }
                 ]
@@ -5122,7 +5122,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Do you accept credit card tap on the dashboard terminal?",
-                "bn": "ড্যাশবোর্ডের টার্মিনালে কি ক্রেডিট কার্ড ট্যাপ পেমেন্ট নেওয়া যাবে?"
+                "bn": "Dashboard-এর টার্মিনালে কি ক্রেডিট Card ট্যাপ Payment নেওয়া যাবে?"
             }
         ],
         "closers": [
@@ -5388,26 +5388,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Let me check her calendar. Yes! She has an opening at 4:30 PM this Thursday.",
                 "bn": "আমি একটু ওনার শিডিউল দেখছি। হ্যাঁ! এই বৃহস্পতিবার বিকেল ৪:৩০ মিনিটে একটি স্লট খালি আছে।",
                 "ipa": "/let miː tʃek hɜː ˈkælɪndə jes ʃiː hæz ən ˈəʊpnɪŋ æt fɔː ˈθɜːti piː em ðɪs ˈθɜːzdeɪ/",
-                "bn_pron": "লেট মি চেক হার ক্যালেন্ডার। ইয়েস! শি হ্যাজ অ্যান ওপেনিং অ্যাট ফোর থার্টি পিএম দিস থার্সডে।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "লেট মি Check হার ক্যালেন্ডার। ইয়েস! শি হ্যাজ অ্যান ওপেনিং অ্যাট ফোর থার্টি পিএম দিস থার্সডে।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that let me check her calendar. yes! she has an opening at 4:30 pm this thursday.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: আমি একটু ওনার শিডিউল দেখছি। হ্যাঁ! এই বৃহস্পতিবার বিকেল ৪:৩০ মিনিটে একটি স্লট খালি আছে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট লেট মি চেক হার ক্যালেন্ডার। ইয়েস! শি হ্যাজ অ্যান ওপেনিং অ্যাট ফোর থার্টি পিএম দিস থার্সডে।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট লেট মি Check হার ক্যালেন্ডার। ইয়েস! শি হ্যাজ অ্যান ওপেনিং অ্যাট ফোর থার্টি পিএম দিস থার্সডে।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, let me check her calendar. yes! she has an opening at 4:30 pm this thursday.",
                         "bn": "সত্যি বলতে: আমি একটু ওনার শিডিউল দেখছি। হ্যাঁ! এই বৃহস্পতিবার বিকেল ৪:৩০ মিনিটে একটি স্লট খালি আছে।",
-                        "bn_pron": "অনেস্টলি, লেট মি চেক হার ক্যালেন্ডার। ইয়েস! শি হ্যাজ অ্যান ওপেনিং অ্যাট ফোর থার্টি পিএম দিস থার্সডে।"
+                        "bn_pron": "অনেস্টলি, লেট মি Check হার ক্যালেন্ডার। ইয়েস! শি হ্যাজ অ্যান ওপেনিং অ্যাট ফোর থার্টি পিএম দিস থার্সডে।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -5543,7 +5543,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Does your clinic accept private health insurance cards?",
-                "bn": "আপনাদের ক্লিনিকে কি প্রাইভেট হেলথ ইন্স্যুরেন্স কার্ড গ্রহণ করা হয়?"
+                "bn": "আপনাদের ক্লিনিকে কি প্রাইভেট হেলথ ইন্স্যুরেন্স Card গ্রহণ করা হয়?"
             },
             {
                 "en": "What is your cancellation policy if an emergency comes up?",
@@ -5590,7 +5590,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "level": "Easy",
         "category": "Services",
         "imageUrl": "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "ব্যাংকের শাখায় গিয়ে নতুন সেভিংস অ্যাকাউন্ট খোলার জন্য প্রয়োজনীয় কাগজপত্র, ডেবিট কার্ড ও মোবাইল অ্যাপের নিয়ম জানা।",
+        "sceneDescription": "ব্যাংকের শাখায় গিয়ে নতুন সেভিংস অ্যাকাউন্ট খোলার জন্য প্রয়োজনীয় কাগজপত্র, ডেবিট Card ও মোবাইল App-এর নিয়ম জানা।",
         "briefing": {
             "setting": "ব্যাংক ডেস্ক (Bank Branch Customer Desk)",
             "roleA": {
@@ -5607,7 +5607,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             "politenessTips": [
                 "অফিসারের টেবিলে গিয়ে বলুন: 'Good morning, I would like to open a savings account today.'",
                 "কাগজপত্র দেওয়ার সময় বলুন: 'Here are my identity documents and utility bill.'",
-                "অনলাইন ব্যাংকিংয়ের ব্যাপারে জিজ্ঞাসা করুন: 'Is internet and mobile banking activated automatically?'"
+                "Online ব্যাংকিংয়ের ব্যাপারে জিজ্ঞাসা করুন: 'Is internet and mobile banking activated automatically?'"
             ],
             "keyVocabulary": [
                 {
@@ -5627,7 +5627,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 },
                 {
                     "word": "Debit card & Pin",
-                    "meaning": "ডেবিট কার্ড ও গোপন পিন কোড",
+                    "meaning": "ডেবিট Card ও গোপন পিন কোড",
                     "pron": "ডেবিট কার্ড অ্যান্ড পিন"
                 }
             ]
@@ -5720,26 +5720,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Yes, I brought my National ID card, passport size photos, and an electricity utility bill.",
                 "bn": "হ্যাঁ, আমি জাতীয় পরিচয়পত্র, পাসপোর্ট সাইজের ছবি এবং বিদ্যুৎ বিলের কপি নিয়ে এসেছি।",
                 "ipa": "/jes aɪ brɔːt maɪ ˈnæʃnəl aɪˈdiː kɑːd ˈpɑːspɔːt saɪz ˈfəʊtəʊz ænd ən ɪlekˈtrɪsəti juːˈtɪləti bɪl/",
-                "bn_pron": "ইয়েস, আই ব্রট মাই ন্যাশনাল আইডি কার্ড, পাসপোর্ট সাইজ ফটোজ অ্যান্ড অ্যান ইলেকট্রিসিটি ইউটিলিটি বিল।",
+                "bn_pron": "ইয়েস, আই ব্রট মাই ন্যাশনাল আইডি Card, পাসপোর্ট সাইজ ফটোজ অ্যান্ড অ্যান ইলেকট্রিসিটি ইউটিলিটি বিল।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that yes, i brought my national id card, passport size photos, and an electricity utility bill.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: হ্যাঁ, আমি জাতীয় পরিচয়পত্র, পাসপোর্ট সাইজের ছবি এবং বিদ্যুৎ বিলের কপি নিয়ে এসেছি।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইয়েস, আই ব্রট মাই ন্যাশনাল আইডি কার্ড, পাসপোর্ট সাইজ ফটোজ অ্যান্ড অ্যান ইলেকট্রিসিটি ইউটিলিটি বিল।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইয়েস, আই ব্রট মাই ন্যাশনাল আইডি Card, পাসপোর্ট সাইজ ফটোজ অ্যান্ড অ্যান ইলেকট্রিসিটি ইউটিলিটি বিল।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, yes, i brought my national id card, passport size photos, and an electricity utility bill.",
                         "bn": "সত্যি বলতে: হ্যাঁ, আমি জাতীয় পরিচয়পত্র, পাসপোর্ট সাইজের ছবি এবং বিদ্যুৎ বিলের কপি নিয়ে এসেছি।",
-                        "bn_pron": "অনেস্টলি, ইয়েস, আই ব্রট মাই ন্যাশনাল আইডি কার্ড, পাসপোর্ট সাইজ ফটোজ অ্যান্ড অ্যান ইলেকট্রিসিটি ইউটিলিটি বিল।"
+                        "bn_pron": "অনেস্টলি, ইয়েস, আই ব্রট মাই ন্যাশনাল আইডি Card, পাসপোর্ট সাইজ ফটোজ অ্যান্ড অ্যান ইলেকট্রিসিটি ইউটিলিটি বিল।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -5749,28 +5749,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Officer / কর্মকর্তা",
                 "en": "Excellent, everything is in order. Would you also like a Visa contactless debit card?",
-                "bn": "চমৎকার, সব কাগজপত্র একদম ঠিকঠাক আছে। আপনি কি সাথে একটি ভিসা কন্ট্যাক্টলেস ডেবিট কার্ডও নিতে চান?",
+                "bn": "চমৎকার, সব কাগজপত্র একদম ঠিকঠাক আছে। আপনি কি সাথে একটি ভিসা কন্ট্যাক্টলেস ডেবিট Card-ও নিতে চান?",
                 "ipa": "/ˈeksələnt ˈevriθɪŋ ɪz ɪn ˈɔːdə wʊd juː ˈɔːlsəʊ laɪk ə ˈviːzə ˈkɒntæktləs ˈdebɪt kɑːd/",
-                "bn_pron": "এক্সেলেন্ট, এভরিথিং ইজ ইন অর্ডার। উড ইউ অলসো লাইক আ ভিসা কন্ট্যাক্টলেস ডেবিট কার্ড?",
+                "bn_pron": "এক্সেলেন্ট, এভরিথিং ইজ ইন অর্ডার। উড ইউ অলসো লাইক আ ভিসা কন্ট্যাক্টলেস ডেবিট Card?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, excellent, everything is in order. would you also like a visa contactless debit card?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, চমৎকার, সব কাগজপত্র একদম ঠিকঠাক আছে। আপনি কি সাথে একটি ভিসা কন্ট্যাক্টলেস ডেবিট কার্ডও নিতে চান?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, এক্সেলেন্ট, এভরিথিং ইজ ইন অর্ডার। উড ইউ অলসো লাইক আ ভিসা কন্ট্যাক্টলেস ডেবিট কার্ড?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, চমৎকার, সব কাগজপত্র একদম ঠিকঠাক আছে। আপনি কি সাথে একটি ভিসা কন্ট্যাক্টলেস ডেবিট Card-ও নিতে চান?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, এক্সেলেন্ট, এভরিথিং ইজ ইন অর্ডার। উড ইউ অলসো লাইক আ ভিসা কন্ট্যাক্টলেস ডেবিট Card?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, excellent, everything is in order. would you also like a visa contactless debit card?",
-                        "bn": "কথার ছলে: ভালো কথা, চমৎকার, সব কাগজপত্র একদম ঠিকঠাক আছে। আপনি কি সাথে একটি ভিসা কন্ট্যাক্টলেস ডেবিট কার্ডও নিতে চান?",
-                        "bn_pron": "বাই দ্য ওয়ে, এক্সেলেন্ট, এভরিথিং ইজ ইন অর্ডার। উড ইউ অলসো লাইক আ ভিসা কন্ট্যাক্টলেস ডেবিট কার্ড?"
+                        "bn": "কথার ছলে: ভালো কথা, চমৎকার, সব কাগজপত্র একদম ঠিকঠাক আছে। আপনি কি সাথে একটি ভিসা কন্ট্যাক্টলেস ডেবিট Card-ও নিতে চান?",
+                        "bn_pron": "বাই দ্য ওয়ে, এক্সেলেন্ট, এভরিথিং ইজ ইন অর্ডার। উড ইউ অলসো লাইক আ ভিসা কন্ট্যাক্টলেস ডেবিট Card?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: excellent, everything is in order. would you also like a visa contactless debit card?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—চমৎকার, সব কাগজপত্র একদম ঠিকঠাক আছে। আপনি কি সাথে একটি ভিসা কন্ট্যাক্টলেস ডেবিট কার্ডও নিতে চান?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: এক্সেলেন্ট, এভরিথিং ইজ ইন অর্ডার। উড ইউ অলসো লাইক আ ভিসা কন্ট্যাক্টলেস ডেবিট কার্ড?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—চমৎকার, সব কাগজপত্র একদম ঠিকঠাক আছে। আপনি কি সাথে একটি ভিসা কন্ট্যাক্টলেস ডেবিট Card-ও নিতে চান?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: এক্সেলেন্ট, এভরিথিং ইজ ইন অর্ডার। উড ইউ অলসো লাইক আ ভিসা কন্ট্যাক্টলেস ডেবিট Card?"
                     }
                 ]
             },
@@ -5780,28 +5780,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Customer / গ্রাহক",
                 "en": "Yes please! Can I use the debit card for international online transactions?",
-                "bn": "হ্যাঁ প্লিজ! ডেবিট কার্ডটি কি আন্তর্জাতিক অনলাইন কেনাকাটায় ব্যবহার করা যাবে?",
+                "bn": "হ্যাঁ প্লিজ! ডেবিট Card-টি কি আন্তর্জাতিক Online কেনাকাটায় ব্যবহার করা যাবে?",
                 "ipa": "/jes pliːz kæn aɪ juːz ðə ˈdebɪt kɑːd fɔːr ˌɪntəˈnæʃnəl ˈɒnlaɪn trænˈzækʃnz/",
-                "bn_pron": "ইয়েস প্লীয! ক্যান আই ইউজ দ্য ডেবিট কার্ড ফর ইন্টারন্যাশনাল অনলাইন ট্রানজ্যাকশনস?",
+                "bn_pron": "ইয়েস প্লীয! ক্যান আই ইউজ দ্য ডেবিট Card ফর ইন্টারন্যাশনাল Online ট্রানজ্যাকশনস?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, yes please! can i use the debit card for international online transactions?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, হ্যাঁ প্লিজ! ডেবিট কার্ডটি কি আন্তর্জাতিক অনলাইন কেনাকাটায় ব্যবহার করা যাবে?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ইয়েস প্লীয! ক্যান আই ইউজ দ্য ডেবিট কার্ড ফর ইন্টারন্যাশনাল অনলাইন ট্রানজ্যাকশনস?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, হ্যাঁ প্লিজ! ডেবিট Card-টি কি আন্তর্জাতিক Online কেনাকাটায় ব্যবহার করা যাবে?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ইয়েস প্লীয! ক্যান আই ইউজ দ্য ডেবিট Card ফর ইন্টারন্যাশনাল Online ট্রানজ্যাকশনস?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, yes please! can i use the debit card for international online transactions?",
-                        "bn": "কথার ছলে: ভালো কথা, হ্যাঁ প্লিজ! ডেবিট কার্ডটি কি আন্তর্জাতিক অনলাইন কেনাকাটায় ব্যবহার করা যাবে?",
-                        "bn_pron": "বাই দ্য ওয়ে, ইয়েস প্লীয! ক্যান আই ইউজ দ্য ডেবিট কার্ড ফর ইন্টারন্যাশনাল অনলাইন ট্রানজ্যাকশনস?"
+                        "bn": "কথার ছলে: ভালো কথা, হ্যাঁ প্লিজ! ডেবিট Card-টি কি আন্তর্জাতিক Online কেনাকাটায় ব্যবহার করা যাবে?",
+                        "bn_pron": "বাই দ্য ওয়ে, ইয়েস প্লীয! ক্যান আই ইউজ দ্য ডেবিট Card ফর ইন্টারন্যাশনাল Online ট্রানজ্যাকশনস?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: yes please! can i use the debit card for international online transactions?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—হ্যাঁ প্লিজ! ডেবিট কার্ডটি কি আন্তর্জাতিক অনলাইন কেনাকাটায় ব্যবহার করা যাবে?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: ইয়েস প্লীয! ক্যান আই ইউজ দ্য ডেবিট কার্ড ফর ইন্টারন্যাশনাল অনলাইন ট্রানজ্যাকশনস?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—হ্যাঁ প্লিজ! ডেবিট Card-টি কি আন্তর্জাতিক Online কেনাকাটায় ব্যবহার করা যাবে?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: ইয়েস প্লীয! ক্যান আই ইউজ দ্য ডেবিট Card ফর ইন্টারন্যাশনাল Online ট্রানজ্যাকশনস?"
                     }
                 ]
             },
@@ -5814,7 +5814,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "হ্যাঁ, পাসপোর্ট অ্যান্ডোর্সমেন্ট সম্পন্ন করার সাথে সাথেই ডুয়েল কারেন্সি লেনদেন চালু হয়ে যাবে।",
                 "ipa": "/jes wʌns juː ɪnˈdɔːs jɔː ˈpɑːspɔːt ˌɪntəˈnæʃnəl ˈdjuːəl ˈkʌrənsi trænˈzækʃnz ɑːr ˈæktɪv/",
                 "bn_pron": "ইয়েস, ওয়ান্স ইউ এনডোর্স ইউর পাসপোর্ট, ইন্টারন্যাশনাল ডুয়েল কারেন্সি ট্রানজ্যাকশনস আর অ্যাক্টিভ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -5832,7 +5832,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -5876,7 +5876,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "সর্বনিম্ন উদ্বোধনী জমা ১,০০০ টাকা, যা আপনার অ্যাকাউন্টের ব্যালেন্সেই জমা থাকবে।",
                 "ipa": "/ðə ˈmɪnɪməm ˈəʊpnɪŋ dɪˈpɒzɪt ɪz wʌn ˈθaʊznd ˈtɑːkə wɪtʃ rɪˈmeɪnz ɪn jɔːr əˈveɪləbl ˈbæləns/",
                 "bn_pron": "দ্য মিনিমাম ওপেনিং ডিপোজিট ইজ ওয়ান থাউজেন্ড টাকা, উইচ রিমেইন্স ইন ইউর অ্যাভেইলেবল ব্যালেন্স।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -5935,28 +5935,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Officer / কর্মকর্তা",
                 "en": "Please sign here and here. Your account is ready, and your debit card will arrive in 3 days!",
-                "bn": "অনুগ্রহ করে এখানে এবং এখানে স্বাক্ষর করুন। আপনার হিসাব খোলা সম্পন্ন, আর ৩ দিনের মধ্যেই কার্ড চলে আসবে!",
+                "bn": "অনুগ্রহ করে এখানে এবং এখানে স্বাক্ষর করুন। আপনার হিসাব খোলা সম্পন্ন, আর ৩ দিনের মধ্যেই Card চলে আসবে!",
                 "ipa": "/pliːz saɪn hɪər ænd hɪə jɔːr əˈkaʊnt ɪz ˈredi ænd jɔː ˈdebɪt kɑːd wɪl əˈraɪv ɪn θriː deɪz/",
-                "bn_pron": "প্লীয সাইন হিয়ার অ্যান্ড হিয়ার। ইউর অ্যাকাউন্ট ইজ রেডি, অ্যান্ড ইউর ডেবিট কার্ড উইল অ্যারাইভ ইন থ্রি ডেইজ!",
+                "bn_pron": "প্লীয সাইন হিয়ার অ্যান্ড হিয়ার। ইউর অ্যাকাউন্ট ইজ রেডি, অ্যান্ড ইউর ডেবিট Card উইল অ্যারাইভ ইন থ্রি ডেইজ!",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that please sign here and here. your account is ready, and your debit card will arrive in 3 days.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: অনুগ্রহ করে এখানে এবং এখানে স্বাক্ষর করুন। আপনার হিসাব খোলা সম্পন্ন, আর ৩ দিনের মধ্যেই কার্ড চলে আসবে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট প্লীয সাইন হিয়ার অ্যান্ড হিয়ার। ইউর অ্যাকাউন্ট ইজ রেডি, অ্যান্ড ইউর ডেবিট কার্ড উইল অ্যারাইভ ইন থ্রি ডেইজ!"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: অনুগ্রহ করে এখানে এবং এখানে স্বাক্ষর করুন। আপনার হিসাব খোলা সম্পন্ন, আর ৩ দিনের মধ্যেই Card চলে আসবে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট প্লীয সাইন হিয়ার অ্যান্ড হিয়ার। ইউর অ্যাকাউন্ট ইজ রেডি, অ্যান্ড ইউর ডেবিট Card উইল অ্যারাইভ ইন থ্রি ডেইজ!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, please sign here and here. your account is ready, and your debit card will arrive in 3 days.",
-                        "bn": "সত্যি বলতে: অনুগ্রহ করে এখানে এবং এখানে স্বাক্ষর করুন। আপনার হিসাব খোলা সম্পন্ন, আর ৩ দিনের মধ্যেই কার্ড চলে আসবে।",
-                        "bn_pron": "অনেস্টলি, প্লীয সাইন হিয়ার অ্যান্ড হিয়ার। ইউর অ্যাকাউন্ট ইজ রেডি, অ্যান্ড ইউর ডেবিট কার্ড উইল অ্যারাইভ ইন থ্রি ডেইজ!"
+                        "bn": "সত্যি বলতে: অনুগ্রহ করে এখানে এবং এখানে স্বাক্ষর করুন। আপনার হিসাব খোলা সম্পন্ন, আর ৩ দিনের মধ্যেই Card চলে আসবে।",
+                        "bn_pron": "অনেস্টলি, প্লীয সাইন হিয়ার অ্যান্ড হিয়ার। ইউর অ্যাকাউন্ট ইজ রেডি, অ্যান্ড ইউর ডেবিট Card উইল অ্যারাইভ ইন থ্রি ডেইজ!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, please sign here and here. your account is ready, and your debit card will arrive in 3 days.",
-                        "bn": "কোনো সন্দেহ নেই, অনুগ্রহ করে এখানে এবং এখানে স্বাক্ষর করুন। আপনার হিসাব খোলা সম্পন্ন, আর ৩ দিনের মধ্যেই কার্ড চলে আসবে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, প্লীয সাইন হিয়ার অ্যান্ড হিয়ার। ইউর অ্যাকাউন্ট ইজ রেডি, অ্যান্ড ইউর ডেবিট কার্ড উইল অ্যারাইভ ইন থ্রি ডেইজ!"
+                        "bn": "কোনো সন্দেহ নেই, অনুগ্রহ করে এখানে এবং এখানে স্বাক্ষর করুন। আপনার হিসাব খোলা সম্পন্ন, আর ৩ দিনের মধ্যেই Card চলে আসবে।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, প্লীয সাইন হিয়ার অ্যান্ড হিয়ার। ইউর অ্যাকাউন্ট ইজ রেডি, অ্যান্ড ইউর ডেবিট Card উইল অ্যারাইভ ইন থ্রি ডেইজ!"
                     }
                 ]
             }
@@ -5964,7 +5964,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "How can I set up the mobile banking password after receiving the card?",
-                "bn": "কার্ড পাওয়ার পর মোবাইল ব্যাংকিং পাসওয়ার্ড কীভাবে সেট করব?"
+                "bn": "Card পাওয়ার পর মোবাইল ব্যাংকিং পাসওয়ার্ড কীভাবে Set করব?"
             },
             {
                 "en": "What is the daily cash withdrawal limit at ATM booths?",
@@ -6114,26 +6114,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Tell me about it! And of course, today is the one day I left my umbrella at home.",
                 "bn": "আর বলবেন না! আর ঠিক আজকের দিনেই আমি ছাতাটা বাসায় ফেলে এসেছি।",
                 "ipa": "/tel miː əˈbaʊt ɪt ænd ɒv kɔːs təˈdeɪ ɪz ðə wʌn deɪ aɪ left maɪ ʌmˈbrelə æt həʊm/",
-                "bn_pron": "টেল মি অ্যাবাউট ইট! অ্যান্ড অফ কোর্স, টুডেই ইজ দ্য ওয়ান ডেই আই লেফট মাই আমব্রেলা অ্যাট হোম।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "টেল মি অ্যাবাউট ইট! অ্যান্ড অফ Course, টুডেই ইজ দ্য ওয়ান ডেই আই লেফট মাই আমব্রেলা অ্যাট হোম।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that tell me about it! and of course, today is the one day i left my umbrella at home.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: আর বলবেন না! আর ঠিক আজকের দিনেই আমি ছাতাটা বাসায় ফেলে এসেছি।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট টেল মি অ্যাবাউট ইট! অ্যান্ড অফ কোর্স, টুডেই ইজ দ্য ওয়ান ডেই আই লেফট মাই আমব্রেলা অ্যাট হোম।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট টেল মি অ্যাবাউট ইট! অ্যান্ড অফ Course, টুডেই ইজ দ্য ওয়ান ডেই আই লেফট মাই আমব্রেলা অ্যাট হোম।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, tell me about it! and of course, today is the one day i left my umbrella at home.",
                         "bn": "সত্যি বলতে: আর বলবেন না! আর ঠিক আজকের দিনেই আমি ছাতাটা বাসায় ফেলে এসেছি।",
-                        "bn_pron": "অনেস্টলি, টেল মি অ্যাবাউট ইট! অ্যান্ড অফ কোর্স, টুডেই ইজ দ্য ওয়ান ডেই আই লেফট মাই আমব্রেলা অ্যাট হোম।"
+                        "bn_pron": "অনেস্টলি, টেল মি অ্যাবাউট ইট! অ্যান্ড অফ Course, টুডেই ইজ দ্য ওয়ান ডেই আই লেফট মাই আমব্রেলা অ্যাট হোম।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, tell me about it! and of course, today is the one day i left my umbrella at home.",
                         "bn": "কোনো সন্দেহ নেই, আর বলবেন না! আর ঠিক আজকের দিনেই আমি ছাতাটা বাসায় ফেলে এসেছি।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, টেল মি অ্যাবাউট ইট! অ্যান্ড অফ কোর্স, টুডেই ইজ দ্য ওয়ান ডেই আই লেফট মাই আমব্রেলা অ্যাট হোম।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, টেল মি অ্যাবাউট ইট! অ্যান্ড অফ Course, টুডেই ইজ দ্য ওয়ান ডেই আই লেফট মাই আমব্রেলা অ্যাট হোম।"
                     }
                 ]
             },
@@ -6177,7 +6177,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "মেঘের গর্জনটা শুনুন! এই রে, মুষলধারে বৃষ্টি নেমে গেল।",
                 "ipa": "/ˈlɪsn tuː ðæt ˈθʌndə hɪə kʌmz ðə ˈdaʊnpɔː/",
                 "bn_pron": "লিসেন টু দ্যাট থান্ডার! হিয়ার কামস দ্য ডাউনপোর।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -6236,28 +6236,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Commuter B / সুমন",
                 "en": "Did your weather forecast app predict this much rain today?",
-                "bn": "আপনার আবহাওয়ার অ্যাপে কি আজ এত বৃষ্টির কোনো পূর্বাভাস ছিল?",
+                "bn": "আপনার আবহাওয়ার App-এ কি আজ এত বৃষ্টির কোনো পূর্বাভাস ছিল?",
                 "ipa": "/dɪd jɔː ˈweðə ˈfɔːkɑːst æp prɪˈdɪkt ðɪs mʌtʃ reɪn təˈdeɪ/",
-                "bn_pron": "ডিড ইউর ওয়েদার ফোরকাস্ট অ্যাপ প্রেডিক্ট দিস মাচ রেইন টুডেই?",
+                "bn_pron": "ডিড ইউর ওয়েদার ফোরকাস্ট App প্রেডিক্ট দিস মাচ রেইন টুডেই?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, did your weather forecast app predict this much rain today?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আপনার আবহাওয়ার অ্যাপে কি আজ এত বৃষ্টির কোনো পূর্বাভাস ছিল?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ডিড ইউর ওয়েদার ফোরকাস্ট অ্যাপ প্রেডিক্ট দিস মাচ রেইন টুডেই?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আপনার আবহাওয়ার App-এ কি আজ এত বৃষ্টির কোনো পূর্বাভাস ছিল?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ডিড ইউর ওয়েদার ফোরকাস্ট App প্রেডিক্ট দিস মাচ রেইন টুডেই?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, did your weather forecast app predict this much rain today?",
-                        "bn": "কথার ছলে: ভালো কথা, আপনার আবহাওয়ার অ্যাপে কি আজ এত বৃষ্টির কোনো পূর্বাভাস ছিল?",
-                        "bn_pron": "বাই দ্য ওয়ে, ডিড ইউর ওয়েদার ফোরকাস্ট অ্যাপ প্রেডিক্ট দিস মাচ রেইন টুডেই?"
+                        "bn": "কথার ছলে: ভালো কথা, আপনার আবহাওয়ার App-এ কি আজ এত বৃষ্টির কোনো পূর্বাভাস ছিল?",
+                        "bn_pron": "বাই দ্য ওয়ে, ডিড ইউর ওয়েদার ফোরকাস্ট App প্রেডিক্ট দিস মাচ রেইন টুডেই?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: did your weather forecast app predict this much rain today?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আপনার আবহাওয়ার অ্যাপে কি আজ এত বৃষ্টির কোনো পূর্বাভাস ছিল?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: ডিড ইউর ওয়েদার ফোরকাস্ট অ্যাপ প্রেডিক্ট দিস মাচ রেইন টুডেই?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আপনার আবহাওয়ার App-এ কি আজ এত বৃষ্টির কোনো পূর্বাভাস ছিল?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: ডিড ইউর ওয়েদার ফোরকাস্ট App প্রেডিক্ট দিস মাচ রেইন টুডেই?"
                     }
                 ]
             },
@@ -6301,7 +6301,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "অন্তত তাপমাত্রা কিছুটা কমেছে। কয়েক সপ্তাহের তীব্র গরমের পর শীতল বাতাসটা দারুণ লাগছে।",
                 "ipa": "/æt liːst ðə ˈtemprətʃə drɒpt ðə kuːl briːz fiːlz ˈwʌndəfl ˈɑːftə wiːks ɒv hiːt/",
                 "bn_pron": "অ্যাট লিস্ট দ্য টেম্পারেচার ড্রপড। দ্য কুল ব্রীজ ফিলস ওয়ান্ডারফুল আফটার উইকস অফ হিট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -6440,7 +6440,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "level": "Easy",
         "category": "Services",
         "imageUrl": "https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "বিদেশে পৌঁছে বা নতুন শহরে গিয়ে মোবাইল দোকানে ট্রাভেলার প্রিপেইড সিম বা ই-সিম ও হাইস্পিড ডাটা প্ল্যান কেনার কথোপকথন।",
+        "sceneDescription": "বিদেশে পৌঁছে বা নতুন শহরে গিয়ে মোবাইল দোকানে ট্রাভেলার প্রিপেইড সিম বা ই-সিম ও হাইস্পিড ডাটা Plan কেনার কথোপকথন।",
         "briefing": {
             "setting": "টেলিকম স্টোর কাউন্টার (Telecom Store Counter)",
             "roleA": {
@@ -6456,13 +6456,13 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             "overviewBn": "বিদেশে এয়ারপোর্টে নেমে সিম কেনার সময় ফিজিক্যাল সিম নাকি ই-সিম (eSIM), ডাটা লিমিট (Unlimited 5G or 30GB), কলিং মিনিট এবং পাসপোর্ট রেজিস্ট্রেশন আলোচনা করতে হয়।",
             "politenessTips": [
                 "দোকানে গিয়ে বলুন: 'Hi, I'm looking for a prepaid tourist SIM with good data coverage.'",
-                "ই-সিম সাপোর্ট জানতে বলুন: 'Does my phone support an eSIM QR code activation?'",
+                "ই-সিম Support জানতে বলুন: 'Does my phone support an eSIM QR code activation?'",
                 "অ্যাক্টিভেশন সময় জিজ্ঞাসা করুন: 'How soon will the data and calling service be activated?'"
             ],
             "keyVocabulary": [
                 {
                     "word": "Prepaid SIM / eSIM",
-                    "meaning": "প্রিপেইড সিম কার্ড বা ডিজিটাল ই-সিম",
+                    "meaning": "প্রিপেইড সিম Card বা ডিজিটাল ই-সিম",
                     "pron": "প্রিপেইড সিম / ই-সিম"
                 },
                 {
@@ -6506,28 +6506,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Customer / ক্রেতা",
                 "en": "Hello! I just arrived in town and I need a prepaid SIM card with plenty of data.",
-                "bn": "হ্যালো! আমি এইমাত্র শহরে এসেছি এবং প্রচুর ডাটা সহ একটি প্রিপেইড সিম কার্ড দরকার।",
+                "bn": "হ্যালো! আমি এইমাত্র শহরে এসেছি এবং প্রচুর ডাটা সহ একটি প্রিপেইড সিম Card দরকার।",
                 "ipa": "/həˈləʊ aɪ dʒʌst əˈraɪvd ɪn taʊn ænd aɪ niːd ə ˌpriːˈpeɪd sɪm kɑːd wɪð ˈplenti ɒv ˈdeɪtə/",
-                "bn_pron": "হ্যালো! আই জাস্ট অ্যারাইভড ইন টাউন অ্যান্ড আই নিড আ প্রিপেইড সিম কার্ড উইথ প্লেন্টি অফ ডেইটা।",
+                "bn_pron": "হ্যালো! আই জাস্ট অ্যারাইভড ইন টাউন অ্যান্ড আই নিড আ প্রিপেইড সিম Card উইথ প্লেন্টি অফ ডেইটা।",
                 "continuationTip": "💡 শুরুর কৌশল: একবারে কাজের কথায় না গিয়ে বিনয়ের সাথে পরিস্থিতির প্রেক্ষাপট তুলে ধরে কথা শুরু করা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Good day, ! I just arrived in town and I need a prepaid SIM card with plenty of data.",
-                        "bn": "মার্জিত অভিবাদন: হ্যালো! আমি এইমাত্র শহরে এসেছি এবং প্রচুর ডাটা সহ একটি প্রিপেইড সিম কার্ড দরকার।",
-                        "bn_pron": "গুড ডে, হ্যালো! আই জাস্ট অ্যারাইভড ইন টাউন অ্যান্ড আই নিড আ প্রিপেইড সিম কার্ড উইথ প্লেন্টি অফ ডেইটা।"
+                        "bn": "মার্জিত অভিবাদন: হ্যালো! আমি এইমাত্র শহরে এসেছি এবং প্রচুর ডাটা সহ একটি প্রিপেইড সিম Card দরকার।",
+                        "bn_pron": "গুড ডে, হ্যালো! আই জাস্ট অ্যারাইভড ইন টাউন অ্যান্ড আই নিড আ প্রিপেইড সিম Card উইথ প্লেন্টি অফ ডেইটা।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, hello! i just arrived in town and i need a prepaid sim card with plenty of data.",
-                        "bn": "সত্যি বলতে: হ্যালো! আমি এইমাত্র শহরে এসেছি এবং প্রচুর ডাটা সহ একটি প্রিপেইড সিম কার্ড দরকার।",
-                        "bn_pron": "অনেস্টলি, হ্যালো! আই জাস্ট অ্যারাইভড ইন টাউন অ্যান্ড আই নিড আ প্রিপেইড সিম কার্ড উইথ প্লেন্টি অফ ডেইটা।"
+                        "bn": "সত্যি বলতে: হ্যালো! আমি এইমাত্র শহরে এসেছি এবং প্রচুর ডাটা সহ একটি প্রিপেইড সিম Card দরকার।",
+                        "bn_pron": "অনেস্টলি, হ্যালো! আই জাস্ট অ্যারাইভড ইন টাউন অ্যান্ড আই নিড আ প্রিপেইড সিম Card উইথ প্লেন্টি অফ ডেইটা।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, hello! i just arrived in town and i need a prepaid sim card with plenty of data.",
-                        "bn": "কোনো সন্দেহ নেই, হ্যালো! আমি এইমাত্র শহরে এসেছি এবং প্রচুর ডাটা সহ একটি প্রিপেইড সিম কার্ড দরকার।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, হ্যালো! আই জাস্ট অ্যারাইভড ইন টাউন অ্যান্ড আই নিড আ প্রিপেইড সিম কার্ড উইথ প্লেন্টি অফ ডেইটা।"
+                        "bn": "কোনো সন্দেহ নেই, হ্যালো! আমি এইমাত্র শহরে এসেছি এবং প্রচুর ডাটা সহ একটি প্রিপেইড সিম Card দরকার।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, হ্যালো! আই জাস্ট অ্যারাইভড ইন টাউন অ্যান্ড আই নিড আ প্রিপেইড সিম Card উইথ প্লেন্টি অফ ডেইটা।"
                     }
                 ]
             },
@@ -6537,28 +6537,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Sales Rep / বিক্রেতা",
                 "en": "Welcome! How long will you be staying, and does your phone support eSIM?",
-                "bn": "স্বাগতম! আপনি কতদিন থাকবেন এবং আপনার ফোনে কি ই-সিম সাপোর্ট করে?",
+                "bn": "স্বাগতম! আপনি কতদিন থাকবেন এবং আপনার ফোনে কি ই-সিম Support করে?",
                 "ipa": "/ˈwelkəm haʊ lɒŋ wɪl juː biː ˈsteɪɪŋ ænd dʌz jɔː fəʊn səˈpɔːt ˈiːsɪm/",
-                "bn_pron": "ওয়েলকাম! হাউ লং উইল ইউ বি স্টেইং, অ্যান্ড ডাজ ইউর ফোন সাপোর্ট ই-সিম?",
+                "bn_pron": "ওয়েলকাম! হাউ লং উইল ইউ বি স্টেইং, অ্যান্ড ডাজ ইউর ফোন Support ই-সিম?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, welcome! how long will you be staying, and does your phone support esim?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, স্বাগতম! আপনি কতদিন থাকবেন এবং আপনার ফোনে কি ই-সিম সাপোর্ট করে?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ওয়েলকাম! হাউ লং উইল ইউ বি স্টেইং, অ্যান্ড ডাজ ইউর ফোন সাপোর্ট ই-সিম?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, স্বাগতম! আপনি কতদিন থাকবেন এবং আপনার ফোনে কি ই-সিম Support করে?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ওয়েলকাম! হাউ লং উইল ইউ বি স্টেইং, অ্যান্ড ডাজ ইউর ফোন Support ই-সিম?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, welcome! how long will you be staying, and does your phone support esim?",
-                        "bn": "কথার ছলে: ভালো কথা, স্বাগতম! আপনি কতদিন থাকবেন এবং আপনার ফোনে কি ই-সিম সাপোর্ট করে?",
-                        "bn_pron": "বাই দ্য ওয়ে, ওয়েলকাম! হাউ লং উইল ইউ বি স্টেইং, অ্যান্ড ডাজ ইউর ফোন সাপোর্ট ই-সিম?"
+                        "bn": "কথার ছলে: ভালো কথা, স্বাগতম! আপনি কতদিন থাকবেন এবং আপনার ফোনে কি ই-সিম Support করে?",
+                        "bn_pron": "বাই দ্য ওয়ে, ওয়েলকাম! হাউ লং উইল ইউ বি স্টেইং, অ্যান্ড ডাজ ইউর ফোন Support ই-সিম?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: welcome! how long will you be staying, and does your phone support esim?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—স্বাগতম! আপনি কতদিন থাকবেন এবং আপনার ফোনে কি ই-সিম সাপোর্ট করে?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: ওয়েলকাম! হাউ লং উইল ইউ বি স্টেইং, অ্যান্ড ডাজ ইউর ফোন সাপোর্ট ই-সিম?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—স্বাগতম! আপনি কতদিন থাকবেন এবং আপনার ফোনে কি ই-সিম Support করে?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: ওয়েলকাম! হাউ লং উইল ইউ বি স্টেইং, অ্যান্ড ডাজ ইউর ফোন Support ই-সিম?"
                     }
                 ]
             },
@@ -6589,7 +6589,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -6599,28 +6599,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Sales Rep / বিক্রেতা",
                 "en": "Great! We have a 30-day Tourist Plan with 40GB of 5G data and unlimited local calls.",
-                "bn": "দারুণ! আমাদের ৩০ দিনের ট্যুরিস্ট প্ল্যান আছে যাতে ৪০ জিবি 5G ডাটা আর আনলিমিটেড লোকাল কল রয়েছে।",
+                "bn": "দারুণ! আমাদের ৩০ দিনের ট্যুরিস্ট Plan আছে যাতে ৪০ জিবি 5G ডাটা আর আনলিমিটেড লোকাল কল রয়েছে।",
                 "ipa": "/ɡreɪt wiː hæv ə ˈθɜːti deɪ ˈtʊərɪst plæn wɪð ˈfɔːti ˈɡɪɡəbaɪts ɒv faɪv dʒiː ˈdeɪtə/",
-                "bn_pron": "গ্রেট! উই হ্যাভ আ থার্টি ডেই ট্যুরিস্ট প্ল্যান উইথ ফোরটি জিবি অফ ফাইভ জি ডেইটা।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "গ্রেট! উই হ্যাভ আ থার্টি ডেই ট্যুরিস্ট Plan উইথ ফোরটি জিবি অফ ফাইভ জি ডেইটা।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that great! we have a 30-day tourist plan with 40gb of 5g data and unlimited local calls.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: দারুণ! আমাদের ৩০ দিনের ট্যুরিস্ট প্ল্যান আছে যাতে ৪০ জিবি 5G ডাটা আর আনলিমিটেড লোকাল কল রয়েছে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট গ্রেট! উই হ্যাভ আ থার্টি ডেই ট্যুরিস্ট প্ল্যান উইথ ফোরটি জিবি অফ ফাইভ জি ডেইটা।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: দারুণ! আমাদের ৩০ দিনের ট্যুরিস্ট Plan আছে যাতে ৪০ জিবি 5G ডাটা আর আনলিমিটেড লোকাল কল রয়েছে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট গ্রেট! উই হ্যাভ আ থার্টি ডেই ট্যুরিস্ট Plan উইথ ফোরটি জিবি অফ ফাইভ জি ডেইটা।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, great! we have a 30-day tourist plan with 40gb of 5g data and unlimited local calls.",
-                        "bn": "সত্যি বলতে: দারুণ! আমাদের ৩০ দিনের ট্যুরিস্ট প্ল্যান আছে যাতে ৪০ জিবি 5G ডাটা আর আনলিমিটেড লোকাল কল রয়েছে।",
-                        "bn_pron": "অনেস্টলি, গ্রেট! উই হ্যাভ আ থার্টি ডেই ট্যুরিস্ট প্ল্যান উইথ ফোরটি জিবি অফ ফাইভ জি ডেইটা।"
+                        "bn": "সত্যি বলতে: দারুণ! আমাদের ৩০ দিনের ট্যুরিস্ট Plan আছে যাতে ৪০ জিবি 5G ডাটা আর আনলিমিটেড লোকাল কল রয়েছে।",
+                        "bn_pron": "অনেস্টলি, গ্রেট! উই হ্যাভ আ থার্টি ডেই ট্যুরিস্ট Plan উইথ ফোরটি জিবি অফ ফাইভ জি ডেইটা।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, great! we have a 30-day tourist plan with 40gb of 5g data and unlimited local calls.",
-                        "bn": "কোনো সন্দেহ নেই, দারুণ! আমাদের ৩০ দিনের ট্যুরিস্ট প্ল্যান আছে যাতে ৪০ জিবি 5G ডাটা আর আনলিমিটেড লোকাল কল রয়েছে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, গ্রেট! উই হ্যাভ আ থার্টি ডেই ট্যুরিস্ট প্ল্যান উইথ ফোরটি জিবি অফ ফাইভ জি ডেইটা।"
+                        "bn": "কোনো সন্দেহ নেই, দারুণ! আমাদের ৩০ দিনের ট্যুরিস্ট Plan আছে যাতে ৪০ জিবি 5G ডাটা আর আনলিমিটেড লোকাল কল রয়েছে।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, গ্রেট! উই হ্যাভ আ থার্টি ডেই ট্যুরিস্ট Plan উইথ ফোরটি জিবি অফ ফাইভ জি ডেইটা।"
                     }
                 ]
             },
@@ -6664,7 +6664,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "হ্যাঁ, এতে ৫০টিরও বেশি দেশে কথা বলার জন্য ১০০ আন্তর্জাতিক মিনিট রয়েছে।",
                 "ipa": "/jes ɪt ɪnˈkluːdz wʌn ˈhʌndrəd ˌɪntəˈnæʃnəl ˈkɔːlɪŋ ˈmɪnɪts tuː ˈəʊvə ˈfɪfti ˈkʌntriz/",
                 "bn_pron": "ইয়েস, ইট ইনক্লুডস ওয়ান হান্ড্রেড ইন্টারন্যাশনাল কলিং মিনিটস টু ওভার ফিফটি কান্ট্রিজ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -6682,7 +6682,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -6726,7 +6726,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "ট্যাক্সসহ মোট ২৫ ডলার পড়বে। সিমটি রেজিস্টার করতে শুধু আপনার পাসপোর্টটি লাগবে।",
                 "ipa": "/ɪt ɪz ˈtwenti faɪv tæks ɪnˈkluːdɪd aɪ wɪl dʒʌst niːd jɔː ˈpɑːspɔːt tuː ˈredʒɪstə ðə ˈnʌmbə/",
                 "bn_pron": "ইট ইজ টোয়েন্টি ফাইভ ট্যাক্স ইনক্লুডেড। আই উইল জাস্ট নিড ইউর পাসপোর্ট টু রেজিস্টার দ্য নাম্বার।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -6754,28 +6754,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Customer / ক্রেতা",
                 "en": "Here is my passport. Can you guide me through scanning the eSIM QR code?",
-                "bn": "এই নিন আমার পাসপোর্ট। ই-সিমের কিউআর কোড স্ক্যান করতে আমাকে একটু গাইড করবেন?",
+                "bn": "এই নিন আমার পাসপোর্ট। ই-সিমের কিউআর কোড স্ক্যান করতে আমাকে একটু Guide করবেন?",
                 "ipa": "/hɪər ɪz maɪ ˈpɑːspɔːt kæn juː ɡaɪd miː θruː ˈskænɪŋ ðə ˈiːsɪm kjuː ɑː kəʊd/",
-                "bn_pron": "হিয়ার ইয মাই পাসপোর্ট। ক্যান ইউ গাইড মি থ্রু স্ক্যানিং দ্য ই-সিম কিউআর কোড?",
+                "bn_pron": "হিয়ার ইয মাই পাসপোর্ট। ক্যান ইউ Guide মি থ্রু স্ক্যানিং দ্য ই-সিম কিউআর কোড?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, here is my passport. can you guide me through scanning the esim qr code?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, এই নিন আমার পাসপোর্ট। ই-সিমের কিউআর কোড স্ক্যান করতে আমাকে একটু গাইড করবেন?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, হিয়ার ইয মাই পাসপোর্ট। ক্যান ইউ গাইড মি থ্রু স্ক্যানিং দ্য ই-সিম কিউআর কোড?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, এই নিন আমার পাসপোর্ট। ই-সিমের কিউআর কোড স্ক্যান করতে আমাকে একটু Guide করবেন?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, হিয়ার ইয মাই পাসপোর্ট। ক্যান ইউ Guide মি থ্রু স্ক্যানিং দ্য ই-সিম কিউআর কোড?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, here is my passport. can you guide me through scanning the esim qr code?",
-                        "bn": "কথার ছলে: ভালো কথা, এই নিন আমার পাসপোর্ট। ই-সিমের কিউআর কোড স্ক্যান করতে আমাকে একটু গাইড করবেন?",
-                        "bn_pron": "বাই দ্য ওয়ে, হিয়ার ইয মাই পাসপোর্ট। ক্যান ইউ গাইড মি থ্রু স্ক্যানিং দ্য ই-সিম কিউআর কোড?"
+                        "bn": "কথার ছলে: ভালো কথা, এই নিন আমার পাসপোর্ট। ই-সিমের কিউআর কোড স্ক্যান করতে আমাকে একটু Guide করবেন?",
+                        "bn_pron": "বাই দ্য ওয়ে, হিয়ার ইয মাই পাসপোর্ট। ক্যান ইউ Guide মি থ্রু স্ক্যানিং দ্য ই-সিম কিউআর কোড?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: here is my passport. can you guide me through scanning the esim qr code?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—এই নিন আমার পাসপোর্ট। ই-সিমের কিউআর কোড স্ক্যান করতে আমাকে একটু গাইড করবেন?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: হিয়ার ইয মাই পাসপোর্ট। ক্যান ইউ গাইড মি থ্রু স্ক্যানিং দ্য ই-সিম কিউআর কোড?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—এই নিন আমার পাসপোর্ট। ই-সিমের কিউআর কোড স্ক্যান করতে আমাকে একটু Guide করবেন?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: হিয়ার ইয মাই পাসপোর্ট। ক্যান ইউ Guide মি থ্রু স্ক্যানিং দ্য ই-সিম কিউআর কোড?"
                     }
                 ]
             },
@@ -6785,28 +6785,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Sales Rep / বিক্রেতা",
                 "en": "Just point your camera at this QR card and tap 'Add Cellular Plan'. You're fully connected now!",
-                "bn": "ক্যামেরাটি এই কিউআর কার্ডে ধরুন এবং 'Add Cellular Plan'-এ ট্যাপ করুন। ব্যস, আপনি এখন সংযুক্ত!",
+                "bn": "ক্যামেরাটি এই কিউআর Card-এ ধরুন এবং 'Add Cellular Plan'-এ ট্যাপ করুন। ব্যস, আপনি এখন সংযুক্ত!",
                 "ipa": "/dʒʌst pɔɪnt jɔː ˈkæmərə æt ðɪs kjuː ɑː kɑːd ænd tæp æd ˈseljələ plæn jɔː ˈfʊli kəˈnektɪd naʊ/",
-                "bn_pron": "জাস্ট পয়েন্ট ইউর ক্যামেরা অ্যাট দিস কিউআর কার্ড অ্যান্ড ট্যাপ অ্যাড সেলুলার প্ল্যান। ইউর ফুলি কানেক্টেড নাও!",
+                "bn_pron": "জাস্ট Point ইউর ক্যামেরা অ্যাট দিস কিউআর Card অ্যান্ড ট্যাপ অ্যাড সেলুলার Plan। ইউর ফুলি কানেক্টেড নাও!",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that just point your camera at this qr card and tap 'add cellular plan'. you're fully connected now.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: ক্যামেরাটি এই কিউআর কার্ডে ধরুন এবং 'Add Cellular Plan'-এ ট্যাপ করুন। ব্যস, আপনি এখন সংযুক্ত।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট জাস্ট পয়েন্ট ইউর ক্যামেরা অ্যাট দিস কিউআর কার্ড অ্যান্ড ট্যাপ অ্যাড সেলুলার প্ল্যান। ইউর ফুলি কানেক্টেড নাও!"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: ক্যামেরাটি এই কিউআর Card-এ ধরুন এবং 'Add Cellular Plan'-এ ট্যাপ করুন। ব্যস, আপনি এখন সংযুক্ত।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট জাস্ট Point ইউর ক্যামেরা অ্যাট দিস কিউআর Card অ্যান্ড ট্যাপ অ্যাড সেলুলার Plan। ইউর ফুলি কানেক্টেড নাও!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, just point your camera at this qr card and tap 'add cellular plan'. you're fully connected now.",
-                        "bn": "সত্যি বলতে: ক্যামেরাটি এই কিউআর কার্ডে ধরুন এবং 'Add Cellular Plan'-এ ট্যাপ করুন। ব্যস, আপনি এখন সংযুক্ত।",
-                        "bn_pron": "অনেস্টলি, জাস্ট পয়েন্ট ইউর ক্যামেরা অ্যাট দিস কিউআর কার্ড অ্যান্ড ট্যাপ অ্যাড সেলুলার প্ল্যান। ইউর ফুলি কানেক্টেড নাও!"
+                        "bn": "সত্যি বলতে: ক্যামেরাটি এই কিউআর Card-এ ধরুন এবং 'Add Cellular Plan'-এ ট্যাপ করুন। ব্যস, আপনি এখন সংযুক্ত।",
+                        "bn_pron": "অনেস্টলি, জাস্ট Point ইউর ক্যামেরা অ্যাট দিস কিউআর Card অ্যান্ড ট্যাপ অ্যাড সেলুলার Plan। ইউর ফুলি কানেক্টেড নাও!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, just point your camera at this qr card and tap 'add cellular plan'. you're fully connected now.",
-                        "bn": "কোনো সন্দেহ নেই, ক্যামেরাটি এই কিউআর কার্ডে ধরুন এবং 'Add Cellular Plan'-এ ট্যাপ করুন। ব্যস, আপনি এখন সংযুক্ত।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, জাস্ট পয়েন্ট ইউর ক্যামেরা অ্যাট দিস কিউআর কার্ড অ্যান্ড ট্যাপ অ্যাড সেলুলার প্ল্যান। ইউর ফুলি কানেক্টেড নাও!"
+                        "bn": "কোনো সন্দেহ নেই, ক্যামেরাটি এই কিউআর Card-এ ধরুন এবং 'Add Cellular Plan'-এ ট্যাপ করুন। ব্যস, আপনি এখন সংযুক্ত।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, জাস্ট Point ইউর ক্যামেরা অ্যাট দিস কিউআর Card অ্যান্ড ট্যাপ অ্যাড সেলুলার Plan। ইউর ফুলি কানেক্টেড নাও!"
                     }
                 ]
             }
@@ -6814,11 +6814,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "How do I check my remaining data balance and validity?",
-                "bn": "আমার অবশিষ্ট ডাটা ব্যালেন্স ও মেয়াদ কীভাবে চেক করব?"
+                "bn": "আমার অবশিষ্ট ডাটা ব্যালেন্স ও মেয়াদ কীভাবে Check করব?"
             },
             {
                 "en": "Can I easily top up or recharge more gigabytes through your website?",
-                "bn": "ওয়েবসাইট থেকে কি সহজেই আরও ডাটা রিচার্জ বা টপ-আপ করা যাবে?"
+                "bn": "Website থেকে কি সহজেই আরও ডাটা রিচার্জ বা টপ-আপ করা যাবে?"
             },
             {
                 "en": "Does this plan permit personal mobile hotspot tethering to my laptop?",
@@ -6865,7 +6865,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "level": "Easy",
         "category": "Professional",
         "imageUrl": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "অফিসে নতুন প্রজেক্টে ডেটা কুয়েরি বা প্রেজেন্টেশন স্লাইড নিয়ে আটকে গেলে সিনিয়র সহকর্মীর কাছে সময় নিয়ে বিনয়ের সাথে পরামর্শ নেওয়া।",
+        "sceneDescription": "অফিসে নতুন প্রজেক্টে ডেটা কুয়েরি বা Presentation স্লাইড নিয়ে আটকে গেলে সিনিয়র সহকর্মীর কাছে সময় নিয়ে বিনয়ের সাথে পরামর্শ নেওয়া।",
         "briefing": {
             "setting": "অফিস ওয়ার্কস্টেশন (Office Collaborative Workstation)",
             "roleA": {
@@ -7088,26 +7088,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Index the date column first, and use a Common Table Expression (CTE) instead.",
                 "bn": "প্রথমে তারিখের কলামটি ইনডেক্স করো, আর সাব-কুয়েরির বদলে একটি CTE ব্যবহার করো।",
                 "ipa": "/ˈɪndeks ðə deɪt ˈkɒləm fɜːst ænd juːz ə ˈkɒmən ˈteɪbl ɪkˈspreʃn ɪnˈsted/",
-                "bn_pron": "ইনডেক্স দ্য ডেইট কলাম ফার্স্ট, অ্যান্ড ইউজ আ কমন টেইবল এক্সপ্রেশন ইনস্টেড।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "ইনডেক্স দ্য ডেইট কলাম ফার্স্ট, অ্যান্ড ইউজ আ কমন টেইবল Expression ইনস্টেড।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that index the date column first, and use a common table expression (cte) instead.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: প্রথমে তারিখের কলামটি ইনডেক্স করো, আর সাব-কুয়েরির বদলে একটি CTE ব্যবহার করো।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইনডেক্স দ্য ডেইট কলাম ফার্স্ট, অ্যান্ড ইউজ আ কমন টেইবল এক্সপ্রেশন ইনস্টেড।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইনডেক্স দ্য ডেইট কলাম ফার্স্ট, অ্যান্ড ইউজ আ কমন টেইবল Expression ইনস্টেড।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, index the date column first, and use a common table expression (cte) instead.",
                         "bn": "সত্যি বলতে: প্রথমে তারিখের কলামটি ইনডেক্স করো, আর সাব-কুয়েরির বদলে একটি CTE ব্যবহার করো।",
-                        "bn_pron": "অনেস্টলি, ইনডেক্স দ্য ডেইট কলাম ফার্স্ট, অ্যান্ড ইউজ আ কমন টেইবল এক্সপ্রেশন ইনস্টেড।"
+                        "bn_pron": "অনেস্টলি, ইনডেক্স দ্য ডেইট কলাম ফার্স্ট, অ্যান্ড ইউজ আ কমন টেইবল Expression ইনস্টেড।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, index the date column first, and use a common table expression (cte) instead.",
                         "bn": "কোনো সন্দেহ নেই, প্রথমে তারিখের কলামটি ইনডেক্স করো, আর সাব-কুয়েরির বদলে একটি CTE ব্যবহার করো।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইনডেক্স দ্য ডেইট কলাম ফার্স্ট, অ্যান্ড ইউজ আ কমন টেইবল এক্সপ্রেশন ইনস্টেড।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইনডেক্স দ্য ডেইট কলাম ফার্স্ট, অ্যান্ড ইউজ আ কমন টেইবল Expression ইনস্টেড।"
                     }
                 ]
             },
@@ -7119,26 +7119,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Let me test that quickly... Wow! It returned all 50,000 rows in just three seconds!",
                 "bn": "আমি একটু ঝটপট চালিয়ে দেখি... ওয়াও! মাত্র তিন সেকেন্ডেই পুরো ৫০,০০০ ডাটা চলে এসেছে!",
                 "ipa": "/let miː test ðæt ˈkwɪkli waʊ ɪt rɪˈtɜːnd ɔːl ˈfɪfti ˈθaʊznd rəʊz ɪn dʒʌst θriː ˈsekəndz/",
-                "bn_pron": "লেট মি টেস্ট দ্যাট কুইকলি... ওয়াও! ইট রিটার্নড অল ফিফটি থাউজেন্ড রোজ ইন জাস্ট থ্রি সেকেন্ডস!",
+                "bn_pron": "লেট মি Test দ্যাট কুইকলি... ওয়াও! ইট রিটার্নড অল ফিফটি থাউজেন্ড রোজ ইন জাস্ট থ্রি সেকেন্ডস!",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that let me test that quickly... wow! it returned all 50,000 rows in just three seconds.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: আমি একটু ঝটপট চালিয়ে দেখি... ওয়াও! মাত্র তিন সেকেন্ডেই পুরো ৫০,০০০ ডাটা চলে এসেছে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট লেট মি টেস্ট দ্যাট কুইকলি... ওয়াও! ইট রিটার্নড অল ফিফটি থাউজেন্ড রোজ ইন জাস্ট থ্রি সেকেন্ডস!"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট লেট মি Test দ্যাট কুইকলি... ওয়াও! ইট রিটার্নড অল ফিফটি থাউজেন্ড রোজ ইন জাস্ট থ্রি সেকেন্ডস!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, let me test that quickly... wow! it returned all 50,000 rows in just three seconds.",
                         "bn": "সত্যি বলতে: আমি একটু ঝটপট চালিয়ে দেখি... ওয়াও! মাত্র তিন সেকেন্ডেই পুরো ৫০,০০০ ডাটা চলে এসেছে।",
-                        "bn_pron": "অনেস্টলি, লেট মি টেস্ট দ্যাট কুইকলি... ওয়াও! ইট রিটার্নড অল ফিফটি থাউজেন্ড রোজ ইন জাস্ট থ্রি সেকেন্ডস!"
+                        "bn_pron": "অনেস্টলি, লেট মি Test দ্যাট কুইকলি... ওয়াও! ইট রিটার্নড অল ফিফটি থাউজেন্ড রোজ ইন জাস্ট থ্রি সেকেন্ডস!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, let me test that quickly... wow! it returned all 50,000 rows in just three seconds.",
                         "bn": "কোনো সন্দেহ নেই, আমি একটু ঝটপট চালিয়ে দেখি... ওয়াও! মাত্র তিন সেকেন্ডেই পুরো ৫০,০০০ ডাটা চলে এসেছে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, লেট মি টেস্ট দ্যাট কুইকলি... ওয়াও! ইট রিটার্নড অল ফিফটি থাউজেন্ড রোজ ইন জাস্ট থ্রি সেকেন্ডস!"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, লেট মি Test দ্যাট কুইকলি... ওয়াও! ইট রিটার্নড অল ফিফটি থাউজেন্ড রোজ ইন জাস্ট থ্রি সেকেন্ডস!"
                     }
                 ]
             },
@@ -7151,7 +7151,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "দারুণ! প্রোপার ইনডেক্সিং এবং পরিচ্ছন্ন কুয়েরি আর্কিটেকচারের শক্তি এটাই।",
                 "ipa": "/buːm ðæts ðə ˈpaʊər ɒv ˈprɒpər ˈɪndeksɪŋ ænd kliːn ˈkwɪəri ˈɑːkɪtektʃə/",
                 "bn_pron": "বুম! দ্যাটস দ্য পাওয়ার অফ প্রোপার ইনডেক্সিং অ্যান্ড ক্লিন কুয়েরি আর্কিটেকচার।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -7239,7 +7239,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Could you share the SQL documentation article you referenced?",
-                "bn": "আপনি যে এসকিউএল ডকুমেন্টেশনের কথা বললেন সেটার লিঙ্ক কি শেয়ার করবেন?"
+                "bn": "আপনি যে এসকিউএল ডকুমেন্টেশনের কথা বললেন সেটার Link কি শেয়ার করবেন?"
             },
             {
                 "en": "Would you mind if I include this performance optimization in our sprint demo?",
@@ -7268,7 +7268,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "phrase": "Pick your brain",
                 "meaning": "কোনো অভিজ্ঞ ব্যক্তির বুদ্ধি বা পরামর্শ নেওয়া",
-                "context": "পরামর্শ চাওয়ার অত্যন্ত মার্জিত প্রফেশনাল এক্সপ্রেশন।"
+                "context": "পরামর্শ চাওয়ার অত্যন্ত মার্জিত প্রফেশনাল Expression।"
             },
             {
                 "phrase": "My door is always open",
@@ -7335,7 +7335,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "starters": [
             {
                 "en": "Hey Zubair, what are your plans for this Friday evening?",
-                "bn": "আরে জুবায়ের, এই শুক্রবার সন্ধ্যায় তোর কি কোনো প্ল্যান আছে?",
+                "bn": "আরে জুবায়ের, এই শুক্রবার সন্ধ্যায় তোর কি কোনো Plan আছে?",
                 "tip": "দাওয়াত দেওয়ার আগে শিডিউল জানার সেরা প্রশ্ন।"
             },
             {
@@ -7387,7 +7387,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Friend / জুবায়ের",
                 "en": "Hey Imran! Yes, I don't have anything planned. What's cookin'?",
-                "bn": "আরে ইমরান! হ্যাঁ, তেমন কোনো প্ল্যান নেই। কী ব্যাপার বল তো?",
+                "bn": "আরে ইমরান! হ্যাঁ, তেমন কোনো Plan নেই। কী ব্যাপার বল তো?",
                 "ipa": "/heɪ ˈɪmrɑːn jes aɪ dəʊnt hæv ˈeniθɪŋ plænd wɒts ˈkʊkɪn/",
                 "bn_pron": "হেই ইমরান! ইয়েস, আই ডোন্ট হ্যাভ এনিথিং প্ল্যান্ড। ওয়াটস কুকিন?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
@@ -7395,19 +7395,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Good day, Imran! Yes, I don't have anything planned. What's cookin'.",
-                        "bn": "মার্জিত অভিবাদন: আরে ইমরান! হ্যাঁ, তেমন কোনো প্ল্যান নেই। কী ব্যাপার বল তো।",
+                        "bn": "মার্জিত অভিবাদন: আরে ইমরান! হ্যাঁ, তেমন কোনো Plan নেই। কী ব্যাপার বল তো।",
                         "bn_pron": "গুড ডে, হেই ইমরান! ইয়েস, আই ডোন্ট হ্যাভ এনিথিং প্ল্যান্ড। ওয়াটস কুকিন?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, hey imran! yes, i don't have anything planned. what's cookin'?",
-                        "bn": "কথার ছলে: ভালো কথা, আরে ইমরান! হ্যাঁ, তেমন কোনো প্ল্যান নেই। কী ব্যাপার বল তো?",
+                        "bn": "কথার ছলে: ভালো কথা, আরে ইমরান! হ্যাঁ, তেমন কোনো Plan নেই। কী ব্যাপার বল তো?",
                         "bn_pron": "বাই দ্য ওয়ে, হেই ইমরান! ইয়েস, আই ডোন্ট হ্যাভ এনিথিং প্ল্যান্ড। ওয়াটস কুকিন?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: hey imran! yes, i don't have anything planned. what's cookin'?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আরে ইমরান! হ্যাঁ, তেমন কোনো প্ল্যান নেই। কী ব্যাপার বল তো?",
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আরে ইমরান! হ্যাঁ, তেমন কোনো Plan নেই। কী ব্যাপার বল তো?",
                         "bn_pron": "কুইক কোয়েশ্চেন: হেই ইমরান! ইয়েস, আই ডোন্ট হ্যাভ এনিথিং প্ল্যান্ড। ওয়াটস কুকিন?"
                     }
                 ]
@@ -7452,7 +7452,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "১০০% আসছি আমি! তোর হাতের কাচ্চি বিরিয়ানি কেউ কখনোই মিস করে না।",
                 "ipa": "/kaʊnt miː ɪn wʌn ˈhʌndrəd pəˈsent ˈnəʊbədi kæn seɪ nəʊ tuː jɔː ˈhəʊmmeɪd bɪrˈjɑːni/",
                 "bn_pron": "কাউন্ট মি ইন ওয়ান হান্ড্রেড পার্সেন্ট! নোবডি ক্যান সেই নো টু ইউর হোমমেইড বিরিয়ানি।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -7514,7 +7514,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "কোনো খাবারের বাধা নেই রে! আমি একদম খাঁটি ঐতিহ্যবাহী ঝাল ঝাল খাবার দারুণ ভালোবাসি।",
                 "ipa": "/nəʊ ˈdaɪətəri rɪˈstrɪkʃnz æt ɔːl aɪ lʌv ɔːˈθentɪk ˈspaɪsi trəˈdɪʃənl ˈfleɪvəz/",
                 "bn_pron": "নো ডায়েটারি রেস্ট্রিকশনস অ্যাট অল! আই লাভ অথেন্টিক স্পাইসি ট্র্যাডিশনাল ফ্লেভার্স।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -7656,7 +7656,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             }
@@ -7765,7 +7765,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Hi, I saw your rental listing on the property website. Is the unit still available?",
-                "bn": "হাই, রিয়েল এস্টেট সাইটে আপনার ফ্ল্যাটের বিজ্ঞাপনটি দেখেছি। এটি কি এখনো ভাড়ার জন্য খালি?",
+                "bn": "হাই, রিয়েল এস্টেট Site-এ আপনার ফ্ল্যাটের বিজ্ঞাপনটি দেখেছি। এটি কি এখনো ভাড়ার জন্য খালি?",
                 "tip": "বিজ্ঞাপন নিয়ে প্রশ্ন করার বাক্য।"
             },
             {
@@ -7815,7 +7815,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "শুভ অপরাহ্ন! স্বাগতম। দেখতেই পাচ্ছেন, ড্রয়িংরুমে প্রচুর প্রাকৃতিক আলো ও বাতাস আসে।",
                 "ipa": "/ɡʊd ˌɑːftəˈnuːn ˈwelkəm æz juː kæn siː ðə ˈlɪvɪŋ ruːm rɪˈsiːvz ˈplenti ɒv ˈnætʃrəl ˈsʌnlaɪt/",
                 "bn_pron": "গুড আফটারনুন! ওয়েলকাম। অ্যাজ ইউ ক্যান সি, দ্য লিভিং রুম রিসিভস প্লেন্টি অফ ন্যাচারাল সানলাইট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -7877,7 +7877,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "এটি ১,২৫০ স্কয়ার ফিট, যাতে দুইটি মাস্টার বেডরুম, দুইটি অ্যাটাচড বাথরুম ও আধুনিক কিচেন রয়েছে।",
                 "ipa": "/ɪt ɪz wʌn ˈθaʊznd tuː ˈhʌndrəd ˈfɪfti skweə fiːt wɪð tuː ˈmɑːstə ˈbedruːmz/",
                 "bn_pron": "ইট ইজ ওয়ান থাউজেন্ড টু হান্ড্রেড ফিফটি স্কয়ার ফিট উইথ টু মাস্টার বেডরুমস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -7939,7 +7939,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "মাসিক ভাড়া ২৫,০০০ টাকা। পানি ও ভবনের সার্বক্ষণিক নিরাপত্তার খরচ সার্ভিস চার্জের মধ্যে অন্তর্ভুক্ত।",
                 "ipa": "/ðə ˈmʌnθli rent ɪz ˈtwenti faɪv ˈθaʊznd ˈtɑːkə ˈwɔːtər ænd ˈbɪldɪŋ sɪˈkjʊərəti ɑː ˈkʌvəd/",
                 "bn_pron": "দ্য মান্থলি রেন্ট ইজ টোয়েন্টি ফাইভ থাউজেন্ড টাকা। ওয়াটার অ্যান্ড বিল্ডিং সিকিউরিটি আর কাভার্ড।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -7998,28 +7998,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Landlord / বাড়িওয়ালা",
                 "en": "Yes, both have dedicated smart prepaid digital meters so you only pay for what you consume.",
-                "bn": "হ্যাঁ, দুটোরই আলাদা স্মার্ট প্রিপেইড মিটার আছে, তাই যা খরচ করবেন কেবল তারই বিল দেবেন।",
+                "bn": "হ্যাঁ, দুটোরই আলাদা Smart প্রিপেইড মিটার আছে, তাই যা খরচ করবেন কেবল তারই বিল দেবেন।",
                 "ipa": "/jes bəʊθ hæv ˈdedɪkeɪtɪd smɑːt ˌpriːˈpeɪd ˈdɪdʒɪtl ˈmiːtəz səʊ juː ˈəʊnli peɪ fɔː wɒt juː kənˈsjuːm/",
-                "bn_pron": "ইয়েস, বোথ হ্যাভ ডেডিকেটেড স্মার্ট প্রিপেইড ডিজিটাল মিটার্স।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "ইয়েস, বোথ হ্যাভ ডেডিকেটেড Smart প্রিপেইড ডিজিটাল মিটার্স।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that yes, both have dedicated smart prepaid digital meters so you only pay for what you consume.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: হ্যাঁ, দুটোরই আলাদা স্মার্ট প্রিপেইড মিটার আছে, তাই যা খরচ করবেন কেবল তারই বিল দেবেন।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইয়েস, বোথ হ্যাভ ডেডিকেটেড স্মার্ট প্রিপেইড ডিজিটাল মিটার্স।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: হ্যাঁ, দুটোরই আলাদা Smart প্রিপেইড মিটার আছে, তাই যা খরচ করবেন কেবল তারই বিল দেবেন।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইয়েস, বোথ হ্যাভ ডেডিকেটেড Smart প্রিপেইড ডিজিটাল মিটার্স।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, yes, both have dedicated smart prepaid digital meters so you only pay for what you consume.",
-                        "bn": "সত্যি বলতে: হ্যাঁ, দুটোরই আলাদা স্মার্ট প্রিপেইড মিটার আছে, তাই যা খরচ করবেন কেবল তারই বিল দেবেন।",
-                        "bn_pron": "অনেস্টলি, ইয়েস, বোথ হ্যাভ ডেডিকেটেড স্মার্ট প্রিপেইড ডিজিটাল মিটার্স।"
+                        "bn": "সত্যি বলতে: হ্যাঁ, দুটোরই আলাদা Smart প্রিপেইড মিটার আছে, তাই যা খরচ করবেন কেবল তারই বিল দেবেন।",
+                        "bn_pron": "অনেস্টলি, ইয়েস, বোথ হ্যাভ ডেডিকেটেড Smart প্রিপেইড ডিজিটাল মিটার্স।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -8151,7 +8151,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             "roleB": {
                 "name": "Service Desk",
                 "titleBn": "কাস্টমার সার্ভিস কর্মী (Staff)",
-                "descBn": "রিসিট যাচাই করে ডিভাইস টেস্ট করে নতুন বক্স বদলে দিচ্ছেন"
+                "descBn": "রিসিট যাচাই করে ডিভাইস Test করে নতুন বক্স বদলে দিচ্ছেন"
             },
             "overviewBn": "কোনো ত্রুটিযুক্ত পণ্য ফেরত দিতে গেলে শান্তভাবে সমস্যা বুঝিয়ে বলা (The left earbud is completely silent), রিসিট দেখানো (Here is my original purchase receipt) এবং এক্সচেঞ্জ বা রিফান্ড চাওয়া খুব দরকারি।",
             "politenessTips": [
@@ -8227,7 +8227,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -8351,7 +8351,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -8361,28 +8361,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Staff / কর্মী",
                 "en": "Let me plug it into our test bench to verify... Yes, you're right, the left pin has a loose contact.",
-                "bn": "আমি একটু আমাদের টেস্ট বেঞ্চে প্লাগ করে পরীক্ষা করি... হ্যাঁ, আপনি একদম ঠিক বলেছেন, বাম পিনে লুজ কানেকশন আছে।",
+                "bn": "আমি একটু আমাদের Test বেঞ্চে প্লাগ করে পরীক্ষা করি... হ্যাঁ, আপনি একদম ঠিক বলেছেন, বাম পিনে লুজ কানেকশন আছে।",
                 "ipa": "/let miː plʌɡ ɪt ˈɪntuː ˈaʊə test bentʃ tuː ˈverɪfaɪ jes jɔː raɪt ðə left pɪn hæz ə luːs ˈkɒntækt/",
-                "bn_pron": "লেট মি প্লাগ ইট ইনটু আওয়ার টেস্ট বেঞ্চ টু ভেরিফাই... ইয়েস, ইউর রাইট, দ্য লেফট পিন হ্যাজ আ লুজ কন্ট্যাক্ট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "লেট মি প্লাগ ইট ইনটু আওয়ার Test বেঞ্চ টু ভেরিফাই... ইয়েস, ইউর রাইট, দ্য লেফট পিন হ্যাজ আ লুজ কন্ট্যাক্ট।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that let me plug it into our test bench to verify... yes, you're right, the left pin has a loose contact.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমি একটু আমাদের টেস্ট বেঞ্চে প্লাগ করে পরীক্ষা করি... হ্যাঁ, আপনি একদম ঠিক বলেছেন, বাম পিনে লুজ কানেকশন আছে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট লেট মি প্লাগ ইট ইনটু আওয়ার টেস্ট বেঞ্চ টু ভেরিফাই... ইয়েস, ইউর রাইট, দ্য লেফট পিন হ্যাজ আ লুজ কন্ট্যাক্ট।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমি একটু আমাদের Test বেঞ্চে প্লাগ করে পরীক্ষা করি... হ্যাঁ, আপনি একদম ঠিক বলেছেন, বাম পিনে লুজ কানেকশন আছে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট লেট মি প্লাগ ইট ইনটু আওয়ার Test বেঞ্চ টু ভেরিফাই... ইয়েস, ইউর রাইট, দ্য লেফট পিন হ্যাজ আ লুজ কন্ট্যাক্ট।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, let me plug it into our test bench to verify... yes, you're right, the left pin has a loose contact.",
-                        "bn": "সত্যি বলতে: আমি একটু আমাদের টেস্ট বেঞ্চে প্লাগ করে পরীক্ষা করি... হ্যাঁ, আপনি একদম ঠিক বলেছেন, বাম পিনে লুজ কানেকশন আছে।",
-                        "bn_pron": "অনেস্টলি, লেট মি প্লাগ ইট ইনটু আওয়ার টেস্ট বেঞ্চ টু ভেরিফাই... ইয়েস, ইউর রাইট, দ্য লেফট পিন হ্যাজ আ লুজ কন্ট্যাক্ট।"
+                        "bn": "সত্যি বলতে: আমি একটু আমাদের Test বেঞ্চে প্লাগ করে পরীক্ষা করি... হ্যাঁ, আপনি একদম ঠিক বলেছেন, বাম পিনে লুজ কানেকশন আছে।",
+                        "bn_pron": "অনেস্টলি, লেট মি প্লাগ ইট ইনটু আওয়ার Test বেঞ্চ টু ভেরিফাই... ইয়েস, ইউর রাইট, দ্য লেফট পিন হ্যাজ আ লুজ কন্ট্যাক্ট।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -8394,26 +8394,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Would it be possible to get an immediate replacement unit?",
                 "bn": "আমাকে কি সাথে সাথে একটি নতুন ইনট্যাক্ট পিস বদলে দেওয়া সম্ভব হবে?",
                 "ipa": "/wʊd ɪt biː ˈpɒsəbl tuː ɡet ən ɪˈmiːdiət rɪˈpleɪsmənt ˈjuːnɪt/",
-                "bn_pron": "উড ইট বি পসিবল টু গেট অ্যান ইমিডিয়েট রিপ্লেসমেন্ট ইউনিট?",
+                "bn_pron": "উড ইট বি পসিবল টু গেট অ্যান ইমিডিয়েট রিপ্লেসমেন্ট Unit?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, would it be possible to get an immediate replacement unit?",
                         "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আমাকে কি সাথে সাথে একটি নতুন ইনট্যাক্ট পিস বদলে দেওয়া সম্ভব হবে?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, উড ইট বি পসিবল টু গেট অ্যান ইমিডিয়েট রিপ্লেসমেন্ট ইউনিট?"
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, উড ইট বি পসিবল টু গেট অ্যান ইমিডিয়েট রিপ্লেসমেন্ট Unit?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, would it be possible to get an immediate replacement unit?",
                         "bn": "কথার ছলে: ভালো কথা, আমাকে কি সাথে সাথে একটি নতুন ইনট্যাক্ট পিস বদলে দেওয়া সম্ভব হবে?",
-                        "bn_pron": "বাই দ্য ওয়ে, উড ইট বি পসিবল টু গেট অ্যান ইমিডিয়েট রিপ্লেসমেন্ট ইউনিট?"
+                        "bn_pron": "বাই দ্য ওয়ে, উড ইট বি পসিবল টু গেট অ্যান ইমিডিয়েট রিপ্লেসমেন্ট Unit?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: would it be possible to get an immediate replacement unit?",
                         "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আমাকে কি সাথে সাথে একটি নতুন ইনট্যাক্ট পিস বদলে দেওয়া সম্ভব হবে?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: উড ইট বি পসিবল টু গেট অ্যান ইমিডিয়েট রিপ্লেসমেন্ট ইউনিট?"
+                        "bn_pron": "কুইক কোয়েশ্চেন: উড ইট বি পসিবল টু গেট অ্যান ইমিডিয়েট রিপ্লেসমেন্ট Unit?"
                     }
                 ]
             },
@@ -8454,28 +8454,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Customer / ক্রেতা",
                 "en": "Can we quickly test the new one right here before I head out?",
-                "bn": "আমি চলে যাওয়ার আগে কি নতুনটি এখানেই একবার টেস্ট করে নেওয়া যাবে?",
+                "bn": "আমি চলে যাওয়ার আগে কি নতুনটি এখানেই একবার Test করে নেওয়া যাবে?",
                 "ipa": "/kæn wiː ˈkwɪkli test ðə njuː wʌn raɪt hɪə bɪˈfɔːr aɪ hed aʊt/",
-                "bn_pron": "ক্যান উই কুইকলি টেস্ট দ্য নিউ ওয়ান রাইট হিয়ার বিফোর আই হেড আউট?",
+                "bn_pron": "ক্যান উই কুইকলি Test দ্য নিউ ওয়ান রাইট হিয়ার বিফোর আই হেড আউট?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, can we quickly test the new one right here before i head out?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আমি চলে যাওয়ার আগে কি নতুনটি এখানেই একবার টেস্ট করে নেওয়া যাবে?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ক্যান উই কুইকলি টেস্ট দ্য নিউ ওয়ান রাইট হিয়ার বিফোর আই হেড আউট?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আমি চলে যাওয়ার আগে কি নতুনটি এখানেই একবার Test করে নেওয়া যাবে?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ক্যান উই কুইকলি Test দ্য নিউ ওয়ান রাইট হিয়ার বিফোর আই হেড আউট?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, can we quickly test the new one right here before i head out?",
-                        "bn": "কথার ছলে: ভালো কথা, আমি চলে যাওয়ার আগে কি নতুনটি এখানেই একবার টেস্ট করে নেওয়া যাবে?",
-                        "bn_pron": "বাই দ্য ওয়ে, ক্যান উই কুইকলি টেস্ট দ্য নিউ ওয়ান রাইট হিয়ার বিফোর আই হেড আউট?"
+                        "bn": "কথার ছলে: ভালো কথা, আমি চলে যাওয়ার আগে কি নতুনটি এখানেই একবার Test করে নেওয়া যাবে?",
+                        "bn_pron": "বাই দ্য ওয়ে, ক্যান উই কুইকলি Test দ্য নিউ ওয়ান রাইট হিয়ার বিফোর আই হেড আউট?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: can we quickly test the new one right here before i head out?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আমি চলে যাওয়ার আগে কি নতুনটি এখানেই একবার টেস্ট করে নেওয়া যাবে?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: ক্যান উই কুইকলি টেস্ট দ্য নিউ ওয়ান রাইট হিয়ার বিফোর আই হেড আউট?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আমি চলে যাওয়ার আগে কি নতুনটি এখানেই একবার Test করে নেওয়া যাবে?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: ক্যান উই কুইকলি Test দ্য নিউ ওয়ান রাইট হিয়ার বিফোর আই হেড আউট?"
                     }
                 ]
             },
@@ -8485,28 +8485,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Staff / কর্মী",
                 "en": "By all means! Let's unseal it together. Audio is crisp in both ears! Here is your updated warranty card.",
-                "bn": "অবশ্যই! চলুন একসাথে সিল খুলি। দুটো কানেই নিখুঁত সাউন্ড আসছে! এই যে আপনার নতুন ওয়ারেন্টি কার্ড।",
+                "bn": "অবশ্যই! চলুন একসাথে সিল খুলি। দুটো কানেই নিখুঁত সাউন্ড আসছে! এই যে আপনার নতুন ওয়ারেন্টি Card।",
                 "ipa": "/baɪ ɔːl miːnz lets ʌnˈsiːl ɪt təˈɡeðə ˈɔːdiəʊ ɪz krɪsp ɪn bəʊθ ɪəz hɪər ɪz jɔːr ʌpˈdeɪtɪd ˈwɒrənti kɑːd/",
-                "bn_pron": "বাই অল মিনস! লেটস আনসিল ইট টুগেদার। অডিও ইজ ক্রিস্প ইন বোথ ইয়ার্স! হিয়ার ইয ইউর আপডেটেড ওয়ারেন্টি কার্ড।",
+                "bn_pron": "বাই অল মিনস! লেটস আনসিল ইট টুগেদার। Audio ইজ ক্রিস্প ইন বোথ ইয়ার্স! হিয়ার ইয ইউর আপডেটেড ওয়ারেন্টি Card।",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that by all means! let's unseal it together. audio is crisp in both ears! here is your updated warranty card.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: অবশ্যই! চলুন একসাথে সিল খুলি। দুটো কানেই নিখুঁত সাউন্ড আসছে! এই যে আপনার নতুন ওয়ারেন্টি কার্ড।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট বাই অল মিনস! লেটস আনসিল ইট টুগেদার। অডিও ইজ ক্রিস্প ইন বোথ ইয়ার্স! হিয়ার ইয ইউর আপডেটেড ওয়ারেন্টি কার্ড।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: অবশ্যই! চলুন একসাথে সিল খুলি। দুটো কানেই নিখুঁত সাউন্ড আসছে! এই যে আপনার নতুন ওয়ারেন্টি Card।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট বাই অল মিনস! লেটস আনসিল ইট টুগেদার। Audio ইজ ক্রিস্প ইন বোথ ইয়ার্স! হিয়ার ইয ইউর আপডেটেড ওয়ারেন্টি Card।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, by all means! let's unseal it together. audio is crisp in both ears! here is your updated warranty card.",
-                        "bn": "সত্যি বলতে: অবশ্যই! চলুন একসাথে সিল খুলি। দুটো কানেই নিখুঁত সাউন্ড আসছে! এই যে আপনার নতুন ওয়ারেন্টি কার্ড।",
-                        "bn_pron": "অনেস্টলি, বাই অল মিনস! লেটস আনসিল ইট টুগেদার। অডিও ইজ ক্রিস্প ইন বোথ ইয়ার্স! হিয়ার ইয ইউর আপডেটেড ওয়ারেন্টি কার্ড।"
+                        "bn": "সত্যি বলতে: অবশ্যই! চলুন একসাথে সিল খুলি। দুটো কানেই নিখুঁত সাউন্ড আসছে! এই যে আপনার নতুন ওয়ারেন্টি Card।",
+                        "bn_pron": "অনেস্টলি, বাই অল মিনস! লেটস আনসিল ইট টুগেদার। Audio ইজ ক্রিস্প ইন বোথ ইয়ার্স! হিয়ার ইয ইউর আপডেটেড ওয়ারেন্টি Card।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, by all means! let's unseal it together. audio is crisp in both ears! here is your updated warranty card.",
-                        "bn": "কোনো সন্দেহ নেই, অবশ্যই! চলুন একসাথে সিল খুলি। দুটো কানেই নিখুঁত সাউন্ড আসছে! এই যে আপনার নতুন ওয়ারেন্টি কার্ড।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, বাই অল মিনস! লেটস আনসিল ইট টুগেদার। অডিও ইজ ক্রিস্প ইন বোথ ইয়ার্স! হিয়ার ইয ইউর আপডেটেড ওয়ারেন্টি কার্ড।"
+                        "bn": "কোনো সন্দেহ নেই, অবশ্যই! চলুন একসাথে সিল খুলি। দুটো কানেই নিখুঁত সাউন্ড আসছে! এই যে আপনার নতুন ওয়ারেন্টি Card।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, বাই অল মিনস! লেটস আনসিল ইট টুগেদার। Audio ইজ ক্রিস্প ইন বোথ ইয়ার্স! হিয়ার ইয ইউর আপডেটেড ওয়ারেন্টি Card।"
                     }
                 ]
             }
@@ -8514,7 +8514,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "How many months of manufacturer warranty remain on this new replacement?",
-                "bn": "এই নতুন ইউনিটটির ওপর প্রস্তুতকারকের কত মাসের ওয়ারেন্টি বাকি থাকবে?"
+                "bn": "এই নতুন Unit-টির ওপর প্রস্তুতকারকের কত মাসের ওয়ারেন্টি বাকি থাকবে?"
             },
             {
                 "en": "If I ever face another issue, do I bring it back to this same store?",
@@ -8536,7 +8536,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "All tested and working great now. Goodbye!",
-                "bn": "টেস্ট করা শেষ, এখন চমৎকার কাজ করছে। বিদায়!"
+                "bn": "Test করা শেষ, এখন চমৎকার কাজ করছে। বিদায়!"
             }
         ],
         "nativePhrases": [
@@ -8561,13 +8561,13 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "id": "conv-21-job-interview-background-strengths",
         "number": 21,
         "title": "Job Interview: Background & Strengths",
-        "titleBn": "চাকরির ইন্টারভিউ: নিজের দক্ষতা ও অভিজ্ঞতা তুলে ধরা",
+        "titleBn": "চাকরির Interview: নিজের দক্ষতা ও অভিজ্ঞতা তুলে ধরা",
         "level": "Intermediate",
         "category": "Professional",
         "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "চাকরির ইন্টারভিউ বোর্ডে নিজের প্রজেক্ট অভিজ্ঞতা, দলগত কাজের দক্ষতা এবং চাপ সামলানোর ক্ষমতা তুলে ধরার বাস্তব কথপোকথন।",
+        "sceneDescription": "চাকরির Interview বোর্ডে নিজের প্রজেক্ট অভিজ্ঞতা, দলগত কাজের দক্ষতা এবং চাপ সামলানোর ক্ষমতা তুলে ধরার বাস্তব কথপোকথন।",
         "briefing": {
-            "setting": "ইন্টারভিউ রুম (Executive Interview Boardroom)",
+            "setting": "Interview রুম (Executive Interview Boardroom)",
             "roleA": {
                 "name": "Interviewer",
                 "titleBn": "ইন্টারভিউয়ার / হায়ারার",
@@ -8578,11 +8578,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "titleBn": "চাকরিপ্রার্থী / ক্যান্ডিডেট",
                 "descBn": "স্পষ্ট ও আত্মবিশ্বাসের সাথে নিজের অবদান ও অর্জন জানাচ্ছেন"
             },
-            "overviewBn": "জব ইন্টারভিউতে 'Walk me through your background', 'What are your greatest strengths?' এবং 'How do you handle deadlines?' ইত্যাদি প্রশ্নের উত্তর স্ট্রাকচার্ডভাবে (STAR মেথড) দেওয়ার কৌশল অনুশীলন করতে হয়।",
+            "overviewBn": "জব Interview-তে 'Walk me through your background', 'What are your greatest strengths?' এবং 'How do you handle deadlines?' ইত্যাদি প্রশ্নের উত্তর স্ট্রাকচার্ডভাবে (STAR মেথড) দেওয়ার কৌশল অনুশীলন করতে হয়।",
             "politenessTips": [
                 "আত্মবিশ্বাসের সাথে চোখে চোখ রেখে সোজা হয়ে বসুন।",
                 "শুধু দাবি না করে সুনির্দিষ্ট উদাহরণ দিন: 'For example, in my previous role, I reduced loading time by 40%.'",
-                "ইন্টারভিউ শেষে ধন্যবাদ জানিয়ে প্রশ্ন করুন: 'What does success look like in this role over the first six months?'"
+                "Interview শেষে ধন্যবাদ জানিয়ে প্রশ্ন করুন: 'What does success look like in this role over the first six months?'"
             ],
             "keyVocabulary": [
                 {
@@ -8611,7 +8611,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "en": "Good morning, thank you so much for inviting me for this interview opportunity.",
                 "bn": "শুভ সকাল, এই ইন্টারভিউয়ের সুযোগে আমাকে আমন্ত্রণ জানানোর জন্য অনেক ধন্যবাদ।",
-                "tip": "ইন্টারভিউ শুরু করার আদর্শ সূচনা।"
+                "tip": "Interview শুরু করার আদর্শ সূচনা।"
             },
             {
                 "en": "I'm very excited about this role and how my background aligns with your team's mission.",
@@ -8665,7 +8665,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "শুভ সকাল! গত পাঁচ বছর ধরে আমি ফুল-স্ট্যাক ওয়েব অ্যাপ্লিকেশন এবং স্কেলেবল সফটওয়্যার সিস্টেমে দক্ষতার সাথে কাজ করছি।",
                 "ipa": "/ɡʊd ˈmɔːnɪŋ aɪ hæv spent ðə lɑːst faɪv jɪəz ˈspeʃəlaɪzɪŋ ɪn fʊl stæk web ˌæplɪˈkeɪʃnz/",
                 "bn_pron": "গুড মর্নিং! আই হ্যাভ স্পেন্ট দ্য লাস্ট ফাইভ ইয়ার্স স্পেশালাইজিং ইন ফুল স্ট্যাক ওয়েব অ্যাপ্লিকেশনস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -8727,7 +8727,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আমার সবচেয়ে বড় শক্তি হলো জটিল সমস্যা সমাধানের দক্ষতা এবং টেকনিক্যাল কাজের সাথে ব্যবসায়িক লক্ষ্যের চমৎকার সমন্বয় ঘটানো।",
                 "ipa": "/maɪ ˈɡreɪtɪst streŋθ ɪz maɪ ˈprɒbləm ˈsɒlvɪŋ əˈbɪləti ænd ˈbrɪdʒɪŋ ˈteknɪkl ˈdiːteɪlz wɪð ˈbɪznəs ɡəʊlz/",
                 "bn_pron": "মাই গ্রেটেস্ট স্ট্রেংথ ইজ মাই প্রবলেম সলভিং অ্যাবিলিটি অ্যান্ড ব্রিজিং টেকনিক্যাল ডিটেইলস উইথ বিজনেস গোলস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -8786,28 +8786,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Candidate / প্রার্থী",
                 "en": "During our Black Friday product launch, our payment gateway failed. I quickly diagnosed the latency bottleneck and deployed a failover server within 15 minutes.",
-                "bn": "ব্ল্যাক ফ্রাইডে লঞ্চের সময় আমাদের পেমেন্ট গেটওয়ে ডাউন হয়েছিল। আমি দ্রুত সমস্যার উৎস শনাক্ত করে ১৫ মিনিটের মধ্যে ব্যাকআপ সার্ভার চালু করি।",
+                "bn": "ব্ল্যাক ফ্রাইডে লঞ্চের সময় আমাদের Payment গেটওয়ে ডাউন হয়েছিল। আমি দ্রুত সমস্যার উৎস শনাক্ত করে ১৫ মিনিটের মধ্যে ব্যাকআপ সার্ভার চালু করি।",
                 "ipa": "/ˈdjʊərɪŋ ˈaʊə blæk ˈfraɪdeɪ ˈprɒdʌkt lɔːntʃ ˈaʊə ˈpeɪmənt ˈɡeɪtweɪ feɪld aɪ ˈkwɪkli ˈdaɪəɡnəʊzd ðə ˈleɪtənsi/",
-                "bn_pron": "ডিউরিং আওয়ার ব্ল্যাক ফ্রাইডে প্রোডাক্ট লঞ্চ, আওয়ার পেমেন্ট গেইটওয়ে ফেইল্ড। আই কুইকলি ডায়াগনোজড দ্য লেটেন্সি।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "ডিউরিং আওয়ার ব্ল্যাক ফ্রাইডে প্রোডাক্ট লঞ্চ, আওয়ার Payment গেইটওয়ে ফেইল্ড। আই কুইকলি ডায়াগনোজড দ্য লেটেন্সি।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that during our black friday product launch, our payment gateway failed. i quickly diagnosed the latency bottleneck and deployed a failover server within 15 minutes.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: ব্ল্যাক ফ্রাইডে লঞ্চের সময় আমাদের পেমেন্ট গেটওয়ে ডাউন হয়েছিল। আমি দ্রুত সমস্যার উৎস শনাক্ত করে ১৫ মিনিটের মধ্যে ব্যাকআপ সার্ভার চালু করি।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ডিউরিং আওয়ার ব্ল্যাক ফ্রাইডে প্রোডাক্ট লঞ্চ, আওয়ার পেমেন্ট গেইটওয়ে ফেইল্ড। আই কুইকলি ডায়াগনোজড দ্য লেটেন্সি।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: ব্ল্যাক ফ্রাইডে লঞ্চের সময় আমাদের Payment গেটওয়ে ডাউন হয়েছিল। আমি দ্রুত সমস্যার উৎস শনাক্ত করে ১৫ মিনিটের মধ্যে ব্যাকআপ সার্ভার চালু করি।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ডিউরিং আওয়ার ব্ল্যাক ফ্রাইডে প্রোডাক্ট লঞ্চ, আওয়ার Payment গেইটওয়ে ফেইল্ড। আই কুইকলি ডায়াগনোজড দ্য লেটেন্সি।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, during our black friday product launch, our payment gateway failed. i quickly diagnosed the latency bottleneck and deployed a failover server within 15 minutes.",
-                        "bn": "সত্যি বলতে: ব্ল্যাক ফ্রাইডে লঞ্চের সময় আমাদের পেমেন্ট গেটওয়ে ডাউন হয়েছিল। আমি দ্রুত সমস্যার উৎস শনাক্ত করে ১৫ মিনিটের মধ্যে ব্যাকআপ সার্ভার চালু করি।",
-                        "bn_pron": "অনেস্টলি, ডিউরিং আওয়ার ব্ল্যাক ফ্রাইডে প্রোডাক্ট লঞ্চ, আওয়ার পেমেন্ট গেইটওয়ে ফেইল্ড। আই কুইকলি ডায়াগনোজড দ্য লেটেন্সি।"
+                        "bn": "সত্যি বলতে: ব্ল্যাক ফ্রাইডে লঞ্চের সময় আমাদের Payment গেটওয়ে ডাউন হয়েছিল। আমি দ্রুত সমস্যার উৎস শনাক্ত করে ১৫ মিনিটের মধ্যে ব্যাকআপ সার্ভার চালু করি।",
+                        "bn_pron": "অনেস্টলি, ডিউরিং আওয়ার ব্ল্যাক ফ্রাইডে প্রোডাক্ট লঞ্চ, আওয়ার Payment গেইটওয়ে ফেইল্ড। আই কুইকলি ডায়াগনোজড দ্য লেটেন্সি।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, during our black friday product launch, our payment gateway failed. i quickly diagnosed the latency bottleneck and deployed a failover server within 15 minutes.",
-                        "bn": "কোনো সন্দেহ নেই, ব্ল্যাক ফ্রাইডে লঞ্চের সময় আমাদের পেমেন্ট গেটওয়ে ডাউন হয়েছিল। আমি দ্রুত সমস্যার উৎস শনাক্ত করে ১৫ মিনিটের মধ্যে ব্যাকআপ সার্ভার চালু করি।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ডিউরিং আওয়ার ব্ল্যাক ফ্রাইডে প্রোডাক্ট লঞ্চ, আওয়ার পেমেন্ট গেইটওয়ে ফেইল্ড। আই কুইকলি ডায়াগনোজড দ্য লেটেন্সি।"
+                        "bn": "কোনো সন্দেহ নেই, ব্ল্যাক ফ্রাইডে লঞ্চের সময় আমাদের Payment গেটওয়ে ডাউন হয়েছিল। আমি দ্রুত সমস্যার উৎস শনাক্ত করে ১৫ মিনিটের মধ্যে ব্যাকআপ সার্ভার চালু করি।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ডিউরিং আওয়ার ব্ল্যাক ফ্রাইডে প্রোডাক্ট লঞ্চ, আওয়ার Payment গেইটওয়ে ফেইল্ড। আই কুইকলি ডায়াগনোজড দ্য লেটেন্সি।"
                     }
                 ]
             },
@@ -8851,7 +8851,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আমি গঠনমূলক সমালোচনাকে উন্নতির সেরা মাধ্যম হিসেবে স্বাগত জানাই, এবং ব্যক্তিগত মতের চেয়ে সবসময় ডেটার ওপর গুরুত্ব দিই।",
                 "ipa": "/aɪ ˈwelkəm kənˈstrʌktɪv ˈfiːdbæk æz ə ˈkætəlɪst fɔː ɡrəʊθ ænd aɪ ˈfəʊkəs ɒn ˈdeɪtə ˈrɑːðə ðæn ˈpɜːsənl əˈpɪnjənz/",
                 "bn_pron": "আই ওয়েলকাম কনস্ট্রাক্টিভ ফিডব্যাক অ্যাজ আ ক্যাটালিস্ট ফর গ্রোথ, অ্যান্ড আই ফোকাস অন ডেইটা।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -8939,11 +8939,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "What is the expected compensation range for this level?",
-                "bn": "এই লেভেলের জন্য নির্ধারিত বেতন স্কেল বা সুবিধা কেমন?"
+                "bn": "এই Level-এর জন্য নির্ধারিত বেতন স্কেল বা সুবিধা কেমন?"
             },
             {
                 "en": "Does the engineering team operate on a hybrid or fully remote schedule?",
-                "bn": "ইঞ্জিনিয়ারিং টিম কি হাইব্রিড নাকি সম্পূর্ণ রিমোট মোডে কাজ করে?"
+                "bn": "ইঞ্জিনিয়ারিং টিম কি হাইব্রিড নাকি সম্পূর্ণ রিমোট Mode-এ কাজ করে?"
             },
             {
                 "en": "When can I expect to hear back regarding the next interview round?",
@@ -8968,7 +8968,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "phrase": "Hit the ground running",
                 "meaning": "কাজে যোগ দিয়েই কোনো সময় নষ্ট না করে পূর্ণ গতিতে পারফর্ম করা",
-                "context": "ইন্টারভিউতে নিজের প্রস্তুতি বোঝাতে।"
+                "context": "Interview-তে নিজের প্রস্তুতি বোঝাতে।"
             },
             {
                 "phrase": "Think on your feet",
@@ -9003,7 +9003,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "titleBn": "অংশীদার / সহকর্মী (Reza)",
                 "descBn": "বাস্তবায়নের সময়সীমা ও আরওআই (ROI) নিয়ে প্রশ্ন করছেন"
             },
-            "overviewBn": "মিটিংয়ে প্রেজেন্টেশন দেওয়ার সময় পয়েন্টগুলো স্পষ্টভাবে বলা (Today I'd like to pitch...), সুবিধা তুলে ধরা (This will save 15 hours a week), এবং প্রশ্নের উত্তর আত্মবিশ্বাসের সাথে দেওয়া অত্যন্ত দরকারি।",
+            "overviewBn": "মিটিংয়ে Presentation দেওয়ার সময় Point-গুলো স্পষ্টভাবে বলা (Today I'd like to pitch...), সুবিধা তুলে ধরা (This will save 15 hours a week), এবং প্রশ্নের উত্তর আত্মবিশ্বাসের সাথে দেওয়া অত্যন্ত দরকারি।",
             "politenessTips": [
                 "শুরুতে মনোযোগ আকর্ষণ করতে বলুন: 'Thank you all for joining. Today I'm excited to present our Q3 automation initiative.'",
                 "পরিসংখ্যান তুলে ধরুন: 'As you can see on slide 4, our pilot reduced processing time by 35%.'",
@@ -9090,7 +9090,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "শুভ সকাল ফারহান। আমাদের বর্তমান তিন দিনের কাজের বিলম্ব এটি কীভাবে সমাধান করবে তা শুনতে আগ্রহী।",
                 "ipa": "/ˈmɔːnɪŋ fɑːˈhɑːn wiː ɑː ˈveri kiːn tuː hɪə haʊ ðɪs əˈdresɪz ˈaʊə ˈkʌrənt θriː deɪ ˈtɜːnəraʊnd dɪˈleɪ/",
                 "bn_pron": "মর্নিং ফারহান। উই আর ভেরি কিন টু হিয়ার হাউ দিস অ্যাড্রেসেস আওয়ার কারেন্ট থ্রি ডেই টার্নঅ্যারাউন্ড ডিলে।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -9151,26 +9151,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "What kind of time savings are we projecting once this goes live?",
                 "bn": "এটি চালু হওয়ার পর আমরা ঠিক কতখানি সময় বাঁচাতে পারব বলে প্রজেকশন দেখাচ্ছে?",
                 "ipa": "/wɒt kaɪnd ɒv taɪm ˈseɪvɪŋz ɑː wiː prəˈdʒektɪŋ wʌns ðɪs ɡəʊz laɪv/",
-                "bn_pron": "ওয়াট কাইন্ড অফ টাইম সেভিংস আর উই প্রজেক্টিং ওয়ান্স দিস গোজ লাইভ?",
+                "bn_pron": "ওয়াট কাইন্ড অফ টাইম সেভিংস আর উই প্রজেক্টিং ওয়ান্স দিস গোজ Live?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, what kind of time savings are we projecting once this goes live?",
                         "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, এটি চালু হওয়ার পর আমরা ঠিক কতখানি সময় বাঁচাতে পারব বলে প্রজেকশন দেখাচ্ছে?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ওয়াট কাইন্ড অফ টাইম সেভিংস আর উই প্রজেক্টিং ওয়ান্স দিস গোজ লাইভ?"
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ওয়াট কাইন্ড অফ টাইম সেভিংস আর উই প্রজেক্টিং ওয়ান্স দিস গোজ Live?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, what kind of time savings are we projecting once this goes live?",
                         "bn": "কথার ছলে: ভালো কথা, এটি চালু হওয়ার পর আমরা ঠিক কতখানি সময় বাঁচাতে পারব বলে প্রজেকশন দেখাচ্ছে?",
-                        "bn_pron": "বাই দ্য ওয়ে, ওয়াট কাইন্ড অফ টাইম সেভিংস আর উই প্রজেক্টিং ওয়ান্স দিস গোজ লাইভ?"
+                        "bn_pron": "বাই দ্য ওয়ে, ওয়াট কাইন্ড অফ টাইম সেভিংস আর উই প্রজেক্টিং ওয়ান্স দিস গোজ Live?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: what kind of time savings are we projecting once this goes live?",
                         "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—এটি চালু হওয়ার পর আমরা ঠিক কতখানি সময় বাঁচাতে পারব বলে প্রজেকশন দেখাচ্ছে?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: ওয়াট কাইন্ড অফ টাইম সেভিংস আর উই প্রজেক্টিং ওয়ান্স দিস গোজ লাইভ?"
+                        "bn_pron": "কুইক কোয়েশ্চেন: ওয়াট কাইন্ড অফ টাইম সেভিংস আর উই প্রজেক্টিং ওয়ান্স দিস গোজ Live?"
                     }
                 ]
             },
@@ -9335,28 +9335,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Stakeholder / রেজা",
                 "en": "I'm fully on board. Let's greenlight the testing phase immediately. Excellent presentation Farhan!",
-                "bn": "আমি সম্পূর্ণরূপে সম্মত। টেস্টিং পর্বের জন্য এখনই অনুমোদন দিয়ে দেওয়া হোক। দারুণ প্রেজেন্টেশন ফারহান!",
+                "bn": "আমি সম্পূর্ণরূপে সম্মত। টেস্টিং পর্বের জন্য এখনই অনুমোদন দিয়ে দেওয়া হোক। দারুণ Presentation ফারহান!",
                 "ipa": "/aɪm ˈfʊli ɒn bɔːd lets ˈɡriːnlaɪt ðə ˈtestɪŋ feɪz ɪˈmiːdiətli ˈeksələnt ˌpreznˈteɪʃn fɑːˈhɑːn/",
-                "bn_pron": "আইম ফুলি অন বোর্ড। লেটস গ্রীনলাইট দ্য টেস্টিং ফেইজ ইমিডিয়েটলি। এক্সেলেন্ট প্রেজেন্টেশন ফারহান!",
+                "bn_pron": "আইম ফুলি অন বোর্ড। লেটস গ্রীনলাইট দ্য টেস্টিং ফেইজ ইমিডিয়েটলি। এক্সেলেন্ট Presentation ফারহান!",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i'm fully on board. let's greenlight the testing phase immediately. excellent presentation farhan.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমি সম্পূর্ণরূপে সম্মত। টেস্টিং পর্বের জন্য এখনই অনুমোদন দিয়ে দেওয়া হোক। দারুণ প্রেজেন্টেশন ফারহান।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আইম ফুলি অন বোর্ড। লেটস গ্রীনলাইট দ্য টেস্টিং ফেইজ ইমিডিয়েটলি। এক্সেলেন্ট প্রেজেন্টেশন ফারহান!"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমি সম্পূর্ণরূপে সম্মত। টেস্টিং পর্বের জন্য এখনই অনুমোদন দিয়ে দেওয়া হোক। দারুণ Presentation ফারহান।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আইম ফুলি অন বোর্ড। লেটস গ্রীনলাইট দ্য টেস্টিং ফেইজ ইমিডিয়েটলি। এক্সেলেন্ট Presentation ফারহান!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i'm fully on board. let's greenlight the testing phase immediately. excellent presentation farhan.",
-                        "bn": "সত্যি বলতে: আমি সম্পূর্ণরূপে সম্মত। টেস্টিং পর্বের জন্য এখনই অনুমোদন দিয়ে দেওয়া হোক। দারুণ প্রেজেন্টেশন ফারহান।",
-                        "bn_pron": "অনেস্টলি, আইম ফুলি অন বোর্ড। লেটস গ্রীনলাইট দ্য টেস্টিং ফেইজ ইমিডিয়েটলি। এক্সেলেন্ট প্রেজেন্টেশন ফারহান!"
+                        "bn": "সত্যি বলতে: আমি সম্পূর্ণরূপে সম্মত। টেস্টিং পর্বের জন্য এখনই অনুমোদন দিয়ে দেওয়া হোক। দারুণ Presentation ফারহান।",
+                        "bn_pron": "অনেস্টলি, আইম ফুলি অন বোর্ড। লেটস গ্রীনলাইট দ্য টেস্টিং ফেইজ ইমিডিয়েটলি। এক্সেলেন্ট Presentation ফারহান!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i'm fully on board. let's greenlight the testing phase immediately. excellent presentation farhan.",
-                        "bn": "কোনো সন্দেহ নেই, আমি সম্পূর্ণরূপে সম্মত। টেস্টিং পর্বের জন্য এখনই অনুমোদন দিয়ে দেওয়া হোক। দারুণ প্রেজেন্টেশন ফারহান।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আইম ফুলি অন বোর্ড। লেটস গ্রীনলাইট দ্য টেস্টিং ফেইজ ইমিডিয়েটলি। এক্সেলেন্ট প্রেজেন্টেশন ফারহান!"
+                        "bn": "কোনো সন্দেহ নেই, আমি সম্পূর্ণরূপে সম্মত। টেস্টিং পর্বের জন্য এখনই অনুমোদন দিয়ে দেওয়া হোক। দারুণ Presentation ফারহান।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আইম ফুলি অন বোর্ড। লেটস গ্রীনলাইট দ্য টেস্টিং ফেইজ ইমিডিয়েটলি। এক্সেলেন্ট Presentation ফারহান!"
                     }
                 ]
             }
@@ -9364,11 +9364,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Will the support staff require comprehensive training sessions before launch?",
-                "bn": "চালু করার আগে কাস্টমার সাপোর্ট কর্মীদের কি প্রশিক্ষণের প্রয়োজন হবে?"
+                "bn": "চালু করার আগে কাস্টমার Support কর্মীদের কি প্রশিক্ষণের প্রয়োজন হবে?"
             },
             {
                 "en": "Can we prepare a backup manual rollback plan in case of unexpected edge cases?",
-                "bn": "কোনো অপ্রত্যাশিত সমস্যার জন্য কি ম্যানুয়াল ব্যাকআপ প্ল্যান প্রস্তুত রাখা যায়?"
+                "bn": "কোনো অপ্রত্যাশিত সমস্যার জন্য কি ম্যানুয়াল ব্যাকআপ Plan প্রস্তুত রাখা যায়?"
             },
             {
                 "en": "Could you circulate these presentation slides via email to the leadership team?",
@@ -9417,7 +9417,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80",
         "sceneDescription": "মিটিংয়ে ম্যানেজারের কোনো সিদ্ধান্তের সাথে বিনয়ের সাথে দ্বিমত প্রকাশ করে বিকল্প বাস্তবসম্মত সমাধান দেওয়ার পেশাদার কৌশল।",
         "briefing": {
-            "setting": "টিম স্ট্র্যাটেজি মিটিং (Team Strategy Meeting)",
+            "setting": "টিম Strategy মিটিং (Team Strategy Meeting)",
             "roleA": {
                 "name": "Manager",
                 "titleBn": "ম্যানেজার (Tariq)",
@@ -9533,7 +9533,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -9577,7 +9577,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আমরা যদি টেস্টিং সময় অর্ধেকে নামিয়ে আনি, তবে গ্রাহকদের কাছে ত্রুটিযুক্ত নিরাপত্তা ঝুঁকি সহ রিলিজ দেওয়ার বড় ঝুঁকি তৈরি হবে।",
                 "ipa": "/ɪf wiː kʌt ðə ˈtestɪŋ ˈsaɪkl ɪn hɑːf wiː rɪsk rɪˈliːsɪŋ ʌnˈpætʃt sɪˈkjʊərəti ˌvʌlnərəˈbɪlətiz/",
                 "bn_pron": "ইফ উই কাট দ্য টেস্টিং সাইকেল ইন হাফ, উই রিস্ক রিলিজিং আনপ্যাচড সিকিউরিটি ভালনারেবিলিটিজ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -9700,26 +9700,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Exactly. And the beta group will help us catch real-world edge cases ahead of time.",
                 "bn": "একদম ঠিক। আর বেটা ইউজাররাই সময়ের আগেই বাস্তব জীবনের খুঁটিনাটি ভুলগুলো ধরিয়ে দিতে সাহায্য করবে।",
                 "ipa": "/ɪɡˈzæktli ænd ðə ˈbiːtə ɡruːp wɪl help ʌs kætʃ ˈrɪəl wɜːld edʒ ˈkeɪsɪz əˈhed ɒv taɪm/",
-                "bn_pron": "এক্স্যাক্টলি। অ্যান্ড দ্য বেটা গ্রুপ উইল হেল্প আস ক্যাচ রিয়্যাল ওয়ার্ল্ড এজ কেইসেস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "এক্স্যাক্টলি। অ্যান্ড দ্য বেটা Group উইল হেল্প আস ক্যাচ রিয়্যাল ওয়ার্ল্ড এজ কেইসেস।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that exactly. and the beta group will help us catch real-world edge cases ahead of time.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: একদম ঠিক। আর বেটা ইউজাররাই সময়ের আগেই বাস্তব জীবনের খুঁটিনাটি ভুলগুলো ধরিয়ে দিতে সাহায্য করবে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট এক্স্যাক্টলি। অ্যান্ড দ্য বেটা গ্রুপ উইল হেল্প আস ক্যাচ রিয়্যাল ওয়ার্ল্ড এজ কেইসেস।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট এক্স্যাক্টলি। অ্যান্ড দ্য বেটা Group উইল হেল্প আস ক্যাচ রিয়্যাল ওয়ার্ল্ড এজ কেইসেস।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, exactly. and the beta group will help us catch real-world edge cases ahead of time.",
                         "bn": "সত্যি বলতে: একদম ঠিক। আর বেটা ইউজাররাই সময়ের আগেই বাস্তব জীবনের খুঁটিনাটি ভুলগুলো ধরিয়ে দিতে সাহায্য করবে।",
-                        "bn_pron": "অনেস্টলি, এক্স্যাক্টলি। অ্যান্ড দ্য বেটা গ্রুপ উইল হেল্প আস ক্যাচ রিয়্যাল ওয়ার্ল্ড এজ কেইসেস।"
+                        "bn_pron": "অনেস্টলি, এক্স্যাক্টলি। অ্যান্ড দ্য বেটা Group উইল হেল্প আস ক্যাচ রিয়্যাল ওয়ার্ল্ড এজ কেইসেস।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -9731,26 +9731,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "I really appreciate you speaking up with data instead of remaining silent, Nadia. That's true leadership.",
                 "bn": "চুপ না থেকে ডেটা সহকারে কথা বলার জন্য আমি তোমার সাহসের প্রশংসা করছি নাদিয়া। এটাই প্রকৃত লিডারশিপ।",
                 "ipa": "/aɪ ˈrɪəli əˈpriːʃieɪt juː ˈspiːkɪŋ ʌp wɪð ˈdeɪtə ɪnˈsted ɒv rɪˈmeɪnɪŋ ˈsaɪlənt ˈnɑːdiə/",
-                "bn_pron": "আই রিয়ালি অ্যাপ্রিশিয়েট ইউ স্পিকিং আপ উইথ ডেইটা ইনস্টেড অফ রিমেইনিং সাইলেন্ট।",
+                "bn_pron": "আই রিয়ালি অ্যাপ্রিশিয়েট ইউ Speaking আপ উইথ ডেইটা ইনস্টেড অফ রিমেইনিং সাইলেন্ট।",
                 "continuationTip": "💡 ইমোশনাল ভ্যালিডেশন: অপর পক্ষের বক্তব্য বা অনুভূতির প্রতি সহমর্মিতা ও শ্রদ্ধা জানিয়ে আস্থা তৈরি করা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i really appreciate you speaking up with data instead of remaining silent, nadia. that's true leadership.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: চুপ না থেকে ডেটা সহকারে কথা বলার জন্য আমি তোমার সাহসের প্রশংসা করছি নাদিয়া। এটাই প্রকৃত লিডারশিপ।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই রিয়ালি অ্যাপ্রিশিয়েট ইউ স্পিকিং আপ উইথ ডেইটা ইনস্টেড অফ রিমেইনিং সাইলেন্ট।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই রিয়ালি অ্যাপ্রিশিয়েট ইউ Speaking আপ উইথ ডেইটা ইনস্টেড অফ রিমেইনিং সাইলেন্ট।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i really appreciate you speaking up with data instead of remaining silent, nadia. that's true leadership.",
                         "bn": "সত্যি বলতে: চুপ না থেকে ডেটা সহকারে কথা বলার জন্য আমি তোমার সাহসের প্রশংসা করছি নাদিয়া। এটাই প্রকৃত লিডারশিপ।",
-                        "bn_pron": "অনেস্টলি, আই রিয়ালি অ্যাপ্রিশিয়েট ইউ স্পিকিং আপ উইথ ডেইটা ইনস্টেড অফ রিমেইনিং সাইলেন্ট।"
+                        "bn_pron": "অনেস্টলি, আই রিয়ালি অ্যাপ্রিশিয়েট ইউ Speaking আপ উইথ ডেইটা ইনস্টেড অফ রিমেইনিং সাইলেন্ট।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i really appreciate you speaking up with data instead of remaining silent, nadia. that's true leadership.",
                         "bn": "কোনো সন্দেহ নেই, চুপ না থেকে ডেটা সহকারে কথা বলার জন্য আমি তোমার সাহসের প্রশংসা করছি নাদিয়া। এটাই প্রকৃত লিডারশিপ।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই রিয়ালি অ্যাপ্রিশিয়েট ইউ স্পিকিং আপ উইথ ডেইটা ইনস্টেড অফ রিমেইনিং সাইলেন্ট।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই রিয়ালি অ্যাপ্রিশিয়েট ইউ Speaking আপ উইথ ডেইটা ইনস্টেড অফ রিমেইনিং সাইলেন্ট।"
                     }
                 ]
             },
@@ -9840,9 +9840,9 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "level": "Intermediate",
         "category": "Travel",
         "imageUrl": "https://images.unsplash.com/photo-1530521954074-e64f6810b32d?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "আন্তর্জাতিক বিমানবন্দরে এয়ারলাইন্সের চেক-ইন ডেস্কে গিয়ে পাসপোর্ট দেখানো, লাগেজ ওজন করানো, উইন্ডো সিট চাওয়া ও বোর্ডিং গেট জানার দৃশ্যপট।",
+        "sceneDescription": "আন্তর্জাতিক বিমানবন্দরে এয়ারলাইন্সের Check-ইন ডেস্কে গিয়ে পাসপোর্ট দেখানো, লাগেজ ওজন করানো, উইন্ডো সিট চাওয়া ও বোর্ডিং গেট জানার দৃশ্যপট।",
         "briefing": {
-            "setting": "এয়ারপোর্ট চেক-ইন কাউন্টার (Airport Check-in Counter)",
+            "setting": "এয়ারপোর্ট Check-ইন কাউন্টার (Airport Check-in Counter)",
             "roleA": {
                 "name": "Passenger",
                 "titleBn": "বিমানযাত্রী (Passenger)",
@@ -9851,7 +9851,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             "roleB": {
                 "name": "Check-in Agent",
                 "titleBn": "এয়ারলাইন স্টাফ (Agent)",
-                "descBn": "পাসপোর্ট চেক করে লাগেজ ওজন করছেন ও বোর্ডিং পাস দিচ্ছেন"
+                "descBn": "পাসপোর্ট Check করে লাগেজ ওজন করছেন ও বোর্ডিং পাস দিচ্ছেন"
             },
             "overviewBn": "এয়ারপোর্টে পাসপোর্ট ও ভিসা দেখানো, চেকড লাগেজ (Checked luggage vs Carry-on baggage) ওজন করা, সিট পছন্দ করা (Window or aisle seat) এবং বোর্ডিং টাইম ও গেট নম্বর নিশ্চিত করা অপরিহার্য।",
             "politenessTips": [
@@ -9885,12 +9885,12 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "starters": [
             {
                 "en": "Good morning, I'd like to check in for the Qatar Airways flight to London.",
-                "bn": "শুভ সকাল, আমি লন্ডনের কাতার এয়ারওয়েজ ফ্লাইটের জন্য চেক-ইন করতে চাই।",
-                "tip": "চেক-ইন কাউন্টারে সূচনা বাক্য।"
+                "bn": "শুভ সকাল, আমি লন্ডনের কাতার এয়ারওয়েজ ফ্লাইটের জন্য Check-ইন করতে চাই।",
+                "tip": "Check-ইন কাউন্টারে সূচনা বাক্য।"
             },
             {
                 "en": "Hello, I have completed online check-in and just need to drop off my checked luggage.",
-                "bn": "হ্যালো, আমি অনলাইনে চেক-ইন করেছি, শুধু লাগেজ জমা দিতে এসেছি।",
+                "bn": "হ্যালো, আমি Online-এ Check-ইন করেছি, শুধু লাগেজ জমা দিতে এসেছি।",
                 "tip": "ব্যাগ ড্রপের বাক্য।"
             },
             {
@@ -9906,7 +9906,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Passenger / যাত্রী",
                 "en": "Good morning! I'm checking in for British Airways flight 142 to London Heathrow.",
-                "bn": "শুভ সকাল! আমি লন্ডন হিথ্রোগামী ব্রিটিশ এয়ারওয়েজের ১৪২ নম্বর ফ্লাইটের চেক-ইন করতে এসেছি।",
+                "bn": "শুভ সকাল! আমি লন্ডন হিথ্রোগামী ব্রিটিশ এয়ারওয়েজের ১৪২ নম্বর ফ্লাইটের Check-ইন করতে এসেছি।",
                 "ipa": "/ɡʊd ˈmɔːnɪŋ aɪm ˈtʃekɪŋ ɪn fɔː ˈbrɪtɪʃ ˈeəweɪz flaɪt wʌn fɔː tuː tuː ˈlʌndən ˈhiːθrəʊ/",
                 "bn_pron": "গুড মর্নিং! আইম চেকিং ইন ফর ব্রিটিশ এয়ারওয়েজ ফ্লাইট ওয়ান ফোর টু টু লন্ডন হিথ্রো।",
                 "continuationTip": "💡 শুরুর কৌশল: একবারে কাজের কথায় না গিয়ে বিনয়ের সাথে পরিস্থিতির প্রেক্ষাপট তুলে ধরে কথা শুরু করা হয়েছে।",
@@ -9914,19 +9914,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that good morning! i'm checking in for british airways flight 142 to london heathrow.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: শুভ সকাল! আমি লন্ডন হিথ্রোগামী ব্রিটিশ এয়ারওয়েজের ১৪২ নম্বর ফ্লাইটের চেক-ইন করতে এসেছি।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: শুভ সকাল! আমি লন্ডন হিথ্রোগামী ব্রিটিশ এয়ারওয়েজের ১৪২ নম্বর ফ্লাইটের Check-ইন করতে এসেছি।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট গুড মর্নিং! আইম চেকিং ইন ফর ব্রিটিশ এয়ারওয়েজ ফ্লাইট ওয়ান ফোর টু টু লন্ডন হিথ্রো।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Hey, ! I'm checking in for British Airways flight 142 to London Heathrow!",
-                        "bn": "ঘরোয়া ভাব: আরে, শুভ সকাল! আমি লন্ডন হিথ্রোগামী ব্রিটিশ এয়ারওয়েজের ১৪২ নম্বর ফ্লাইটের চেক-ইন করতে এসেছি!",
+                        "bn": "ঘরোয়া ভাব: আরে, শুভ সকাল! আমি লন্ডন হিথ্রোগামী ব্রিটিশ এয়ারওয়েজের ১৪২ নম্বর ফ্লাইটের Check-ইন করতে এসেছি!",
                         "bn_pron": "হেই, গুড মর্নিং! আইম চেকিং ইন ফর ব্রিটিশ এয়ারওয়েজ ফ্লাইট ওয়ান ফোর টু টু লন্ডন হিথ্রো।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, good morning! i'm checking in for british airways flight 142 to london heathrow.",
-                        "bn": "কোনো সন্দেহ নেই, শুভ সকাল! আমি লন্ডন হিথ্রোগামী ব্রিটিশ এয়ারওয়েজের ১৪২ নম্বর ফ্লাইটের চেক-ইন করতে এসেছি।",
+                        "bn": "কোনো সন্দেহ নেই, শুভ সকাল! আমি লন্ডন হিথ্রোগামী ব্রিটিশ এয়ারওয়েজের ১৪২ নম্বর ফ্লাইটের Check-ইন করতে এসেছি।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, গুড মর্নিং! আইম চেকিং ইন ফর ব্রিটিশ এয়ারওয়েজ ফ্লাইট ওয়ান ফোর টু টু লন্ডন হিথ্রো।"
                     }
                 ]
@@ -9968,7 +9968,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Passenger / যাত্রী",
                 "en": "Here is my passport with the UK visa stamp. Do you need my printed e-ticket?",
-                "bn": "এই যে ইউকে ভিসা স্ট্যাম্পসহ আমার পাসপোর্ট। আমার প্রিন্ট করা ই-টিকিট কি লাগবে?",
+                "bn": "এই যে ইউকে ভিসা স্ট্যাম্পসহ আমার পাসপোর্ট। আমার Print করা ই-টিকিট কি লাগবে?",
                 "ipa": "/hɪər ɪz maɪ ˈpɑːspɔːt wɪð ðə juː keɪ ˈviːzə stæmp duː juː niːd maɪ ˈprɪntɪd ˈiːtɪkɪt/",
                 "bn_pron": "হিয়ার ইয মাই পাসপোর্ট উইথ দ্য ইউকে ভিসা স্ট্যাম্প। ডু ইউ নিড মাই প্রিন্টেড ই-টিকেট?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
@@ -9976,19 +9976,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, here is my passport with the uk visa stamp. do you need my printed e-ticket?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, এই যে ইউকে ভিসা স্ট্যাম্পসহ আমার পাসপোর্ট। আমার প্রিন্ট করা ই-টিকিট কি লাগবে?",
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, এই যে ইউকে ভিসা স্ট্যাম্পসহ আমার পাসপোর্ট। আমার Print করা ই-টিকিট কি লাগবে?",
                         "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, হিয়ার ইয মাই পাসপোর্ট উইথ দ্য ইউকে ভিসা স্ট্যাম্প। ডু ইউ নিড মাই প্রিন্টেড ই-টিকেট?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, here is my passport with the uk visa stamp. do you need my printed e-ticket?",
-                        "bn": "কথার ছলে: ভালো কথা, এই যে ইউকে ভিসা স্ট্যাম্পসহ আমার পাসপোর্ট। আমার প্রিন্ট করা ই-টিকিট কি লাগবে?",
+                        "bn": "কথার ছলে: ভালো কথা, এই যে ইউকে ভিসা স্ট্যাম্পসহ আমার পাসপোর্ট। আমার Print করা ই-টিকিট কি লাগবে?",
                         "bn_pron": "বাই দ্য ওয়ে, হিয়ার ইয মাই পাসপোর্ট উইথ দ্য ইউকে ভিসা স্ট্যাম্প। ডু ইউ নিড মাই প্রিন্টেড ই-টিকেট?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: here is my passport with the uk visa stamp. do you need my printed e-ticket?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—এই যে ইউকে ভিসা স্ট্যাম্পসহ আমার পাসপোর্ট। আমার প্রিন্ট করা ই-টিকিট কি লাগবে?",
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—এই যে ইউকে ভিসা স্ট্যাম্পসহ আমার পাসপোর্ট। আমার Print করা ই-টিকিট কি লাগবে?",
                         "bn_pron": "কুইক কোয়েশ্চেন: হিয়ার ইয মাই পাসপোর্ট উইথ দ্য ইউকে ভিসা স্ট্যাম্প। ডু ইউ নিড মাই প্রিন্টেড ই-টিকেট?"
                     }
                 ]
@@ -9999,7 +9999,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Agent / স্টাফ",
                 "en": "The passport is sufficient! How many bags are you checking in today?",
-                "bn": "পাসপোর্টই যথেষ্ট! আজ কতগুলো বড় লাগেজ বিমানে চেক-ইন করতে দিচ্ছেন?",
+                "bn": "পাসপোর্টই যথেষ্ট! আজ কতগুলো বড় লাগেজ বিমানে Check-ইন করতে দিচ্ছেন?",
                 "ipa": "/ðə ˈpɑːspɔːt ɪz səˈfɪʃnt haʊ ˈmeni bæɡz ɑː juː ˈtʃekɪŋ ɪn təˈdeɪ/",
                 "bn_pron": "দ্য পাসপোর্ট ইজ সাফিশিয়েন্ট! হাউ মেনি ব্যাগস আর ইউ চেকিং ইন টুডেই?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
@@ -10007,19 +10007,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, the passport is sufficient! how many bags are you checking in today?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, পাসপোর্টই যথেষ্ট! আজ কতগুলো বড় লাগেজ বিমানে চেক-ইন করতে দিচ্ছেন?",
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, পাসপোর্টই যথেষ্ট! আজ কতগুলো বড় লাগেজ বিমানে Check-ইন করতে দিচ্ছেন?",
                         "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, দ্য পাসপোর্ট ইজ সাফিশিয়েন্ট! হাউ মেনি ব্যাগস আর ইউ চেকিং ইন টুডেই?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, the passport is sufficient! how many bags are you checking in today?",
-                        "bn": "কথার ছলে: ভালো কথা, পাসপোর্টই যথেষ্ট! আজ কতগুলো বড় লাগেজ বিমানে চেক-ইন করতে দিচ্ছেন?",
+                        "bn": "কথার ছলে: ভালো কথা, পাসপোর্টই যথেষ্ট! আজ কতগুলো বড় লাগেজ বিমানে Check-ইন করতে দিচ্ছেন?",
                         "bn_pron": "বাই দ্য ওয়ে, দ্য পাসপোর্ট ইজ সাফিশিয়েন্ট! হাউ মেনি ব্যাগস আর ইউ চেকিং ইন টুডেই?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: the passport is sufficient! how many bags are you checking in today?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—পাসপোর্টই যথেষ্ট! আজ কতগুলো বড় লাগেজ বিমানে চেক-ইন করতে দিচ্ছেন?",
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—পাসপোর্টই যথেষ্ট! আজ কতগুলো বড় লাগেজ বিমানে Check-ইন করতে দিচ্ছেন?",
                         "bn_pron": "কুইক কোয়েশ্চেন: দ্য পাসপোর্ট ইজ সাফিশিয়েন্ট! হাউ মেনি ব্যাগস আর ইউ চেকিং ইন টুডেই?"
                     }
                 ]
@@ -10063,26 +10063,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Please place the suitcase on the scale. 21.5 kg—well under our 23 kg allowance!",
                 "bn": "অনুগ্রহ করে স্যুটকেসটি স্কেলের ওপর রাখুন। ২১.৫ কেজি—আমাদের ২৩ কেজি সীমার মধ্যেই আছে!",
                 "ipa": "/pliːz pleɪs ðə ˈsuːtkeɪs ɒn ðə skeɪl ˈtwenti wʌn pɔɪnt faɪv ˈkɪləɡræmz wel ˈʌndə/",
-                "bn_pron": "প্লীয প্লেস দ্য স্যুটকেস অন দ্য স্কেল। টোয়েন্টি ওয়ান পয়েন্ট ফাইভ কেজি।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "প্লীয প্লেস দ্য স্যুটকেস অন দ্য স্কেল। টোয়েন্টি ওয়ান Point ফাইভ কেজি।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that please place the suitcase on the scale. 21.5 kg—well under our 23 kg allowance.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: অনুগ্রহ করে স্যুটকেসটি স্কেলের ওপর রাখুন। ২১.৫ কেজি—আমাদের ২৩ কেজি সীমার মধ্যেই আছে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট প্লীয প্লেস দ্য স্যুটকেস অন দ্য স্কেল। টোয়েন্টি ওয়ান পয়েন্ট ফাইভ কেজি।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট প্লীয প্লেস দ্য স্যুটকেস অন দ্য স্কেল। টোয়েন্টি ওয়ান Point ফাইভ কেজি।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, please place the suitcase on the scale. 21.5 kg—well under our 23 kg allowance.",
                         "bn": "সত্যি বলতে: অনুগ্রহ করে স্যুটকেসটি স্কেলের ওপর রাখুন। ২১.৫ কেজি—আমাদের ২৩ কেজি সীমার মধ্যেই আছে।",
-                        "bn_pron": "অনেস্টলি, প্লীয প্লেস দ্য স্যুটকেস অন দ্য স্কেল। টোয়েন্টি ওয়ান পয়েন্ট ফাইভ কেজি।"
+                        "bn_pron": "অনেস্টলি, প্লীয প্লেস দ্য স্যুটকেস অন দ্য স্কেল। টোয়েন্টি ওয়ান Point ফাইভ কেজি।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, please place the suitcase on the scale. 21.5 kg—well under our 23 kg allowance.",
                         "bn": "কোনো সন্দেহ নেই, অনুগ্রহ করে স্যুটকেসটি স্কেলের ওপর রাখুন। ২১.৫ কেজি—আমাদের ২৩ কেজি সীমার মধ্যেই আছে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, প্লীয প্লেস দ্য স্যুটকেস অন দ্য স্কেল। টোয়েন্টি ওয়ান পয়েন্ট ফাইভ কেজি।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, প্লীয প্লেস দ্য স্যুটকেস অন দ্য স্কেল। টোয়েন্টি ওয়ান Point ফাইভ কেজি।"
                     }
                 ]
             },
@@ -10126,7 +10126,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "হ্যাঁ! আমি আপনাকে ১৪A সিটটি দিয়ে দিচ্ছি, যা চমৎকার দৃশ্যসহ জানালার সিট।",
                 "ipa": "/jes aɪ hæv əˈsaɪnd juː siːt ˌfɔːˈtiːn eɪ ə ˈwɪndəʊ siːt wɪð ɡreɪt wɪŋ ˈklɪərəns/",
                 "bn_pron": "ইয়েস! আই হ্যাভ অ্যাসাইন্ড ইউ সিট ফোরটিন এ, আ উইন্ডো সিট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -10144,7 +10144,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -10228,7 +10228,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "closers": [
             {
                 "en": "Thank you for the friendly and seamless check-in service!",
-                "bn": "আন্তরিক ও ঝামেলাহীন চেক-ইন সেবার জন্য অনেক ধন্যবাদ!"
+                "bn": "আন্তরিক ও ঝামেলাহীন Check-ইন সেবার জন্য অনেক ধন্যবাদ!"
             },
             {
                 "en": "I'll head over to immigration and security right away. Goodbye!",
@@ -10248,7 +10248,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "phrase": "Safe travels",
                 "meaning": "আপনার যাত্রা নিরাপদ ও আনন্দদায়ক হোক",
-                "context": "যাত্রীদের বিদায় জানানোর ঐতিহ্যবাহী নেটিভ বাক্য।"
+                "context": "যাত্রীদের বিদায় জানানোর ঐতিহ্যবাহী Native বাক্য।"
             },
             {
                 "phrase": "Clear security",
@@ -10489,7 +10489,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "হ্যাঁ, অবশ্যই। আমরা ফ্রি শাটল সার্ভিস সহ ম্যারিয়ট এয়ারপোর্ট হোটেলে একটি কমপ্লিমেন্টারি রুমের ব্যবস্থা করছি।",
                 "ipa": "/jes ˌæbsəˈluːtli wiː wɪl prəˈvaɪd ə ˌkɒmplɪˈmentri ruːm æt ðə ˈmæriət ˈeəpɔːt həʊˈtel/",
                 "bn_pron": "ইয়েস, অ্যাবসলিউটলি। উই উইল প্রোভাইড আ কমপ্লিমেন্টারি রুম অ্যাট দ্য ম্যারিয়ট এয়ারপোর্ট হোটেল।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -10507,7 +10507,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -10551,7 +10551,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "এই যে ৩০ ডলার মূল্যের দুইটি মিল ভাউচার, যা হোটেল রেস্তোরাঁ বা এয়ারপোর্টের যেকোনো দোকানে ব্যবহারযোগ্য।",
                 "ipa": "/hɪər ɑː tuː miːl ˈvaʊtʃəz ˈvæljuːd æt ˈθɜːti ˈdɒləz iːtʃ ˈvælɪd æt ðə həʊˈtel ˈrestrɒnt/",
                 "bn_pron": "হিয়ার আর টু মিল ভাউচার্স ভ্যালুড অ্যাট থার্টি ডলার্স ইচ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -10579,7 +10579,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Passenger / যাত্রী",
                 "en": "Will my checked baggage automatically transfer to tomorrow morning's flight?",
-                "bn": "আমার চেক-ইন করা বড় লাগেজটি কি কাল সকালের ফ্লাইটে স্বয়ংক্রিয়ভাবে চলে যাবে?",
+                "bn": "আমার Check-ইন করা বড় লাগেজটি কি কাল সকালের ফ্লাইটে স্বয়ংক্রিয়ভাবে চলে যাবে?",
                 "ipa": "/wɪl maɪ tʃekt ˈbæɡɪdʒ ˌɔːtəˈmætɪkli trænsˈfɜː tuː təˈmɒrəʊz ˈmɔːnɪŋz flaɪt/",
                 "bn_pron": "উইল মাই চেকড ব্যাগেজ অটোমেটিক্যালি ট্রান্সফার টু টুমরোজ মর্নিংস ফ্লাইট?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
@@ -10587,19 +10587,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, will my checked baggage automatically transfer to tomorrow morning's flight?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আমার চেক-ইন করা বড় লাগেজটি কি কাল সকালের ফ্লাইটে স্বয়ংক্রিয়ভাবে চলে যাবে?",
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আমার Check-ইন করা বড় লাগেজটি কি কাল সকালের ফ্লাইটে স্বয়ংক্রিয়ভাবে চলে যাবে?",
                         "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, উইল মাই চেকড ব্যাগেজ অটোমেটিক্যালি ট্রান্সফার টু টুমরোজ মর্নিংস ফ্লাইট?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, will my checked baggage automatically transfer to tomorrow morning's flight?",
-                        "bn": "কথার ছলে: ভালো কথা, আমার চেক-ইন করা বড় লাগেজটি কি কাল সকালের ফ্লাইটে স্বয়ংক্রিয়ভাবে চলে যাবে?",
+                        "bn": "কথার ছলে: ভালো কথা, আমার Check-ইন করা বড় লাগেজটি কি কাল সকালের ফ্লাইটে স্বয়ংক্রিয়ভাবে চলে যাবে?",
                         "bn_pron": "বাই দ্য ওয়ে, উইল মাই চেকড ব্যাগেজ অটোমেটিক্যালি ট্রান্সফার টু টুমরোজ মর্নিংস ফ্লাইট?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: will my checked baggage automatically transfer to tomorrow morning's flight?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আমার চেক-ইন করা বড় লাগেজটি কি কাল সকালের ফ্লাইটে স্বয়ংক্রিয়ভাবে চলে যাবে?",
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আমার Check-ইন করা বড় লাগেজটি কি কাল সকালের ফ্লাইটে স্বয়ংক্রিয়ভাবে চলে যাবে?",
                         "bn_pron": "কুইক কোয়েশ্চেন: উইল মাই চেকড ব্যাগেজ অটোমেটিক্যালি ট্রান্সফার টু টুমরোজ মর্নিংস ফ্লাইট?"
                     }
                 ]
@@ -10631,7 +10631,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             }
@@ -10700,8 +10700,8 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             "roleB": {
                 "name": "Support Agent",
-                "titleBn": "কাস্টমার সাপোর্ট রিপ্রেজেন্টেটিভ",
-                "descBn": "রাউটার রিস্টার্ট করিয়ে লাইন চেক করছেন ও কমপ্লেন টিকিট খুলছেন"
+                "titleBn": "কাস্টমার Support রিপ্রেজেন্টেটিভ",
+                "descBn": "রাউটার রিস্টার্ট করিয়ে লাইন Check করছেন ও কমপ্লেন টিকিট খুলছেন"
             },
             "overviewBn": "ইন্টারনেট না থাকলে সংযোগ বিচ্ছিন্ন (Broadband outage / Los light blinking red), রাউটার রিবুট করা (Power cycle / restart the router) এবং টিকিট ট্র্যাকিং নম্বর নেওয়া জরুরি প্র্যাকটিক্যাল দক্ষতা।",
             "politenessTips": [
@@ -10736,7 +10736,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "en": "Hello, I'm calling to report a complete broadband outage at my residence.",
                 "bn": "হ্যালো, আমার বাসার ইন্টারনেট সম্পূর্ণ বন্ধ হয়ে যাওয়ায় অভিযোগ জানাতে কল করেছি।",
-                "tip": "সাপোর্ট সেন্টারে কথা শুরুর স্পষ্ট বাক্য।"
+                "tip": "Support সেন্টারে কথা শুরুর স্পষ্ট বাক্য।"
             },
             {
                 "en": "Hi, my Wi-Fi router shows a blinking red LOS light. Is there an area-wide outage?",
@@ -10745,7 +10745,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Could you run a quick line diagnostic on account number CUST-90210?",
-                "bn": "আমার কাস্টমার অ্যাকাউন্টে কি একটি দ্রুত লাইন ডায়াগনস্টিক টেস্ট চালাবেন?",
+                "bn": "আমার কাস্টমার অ্যাকাউন্টে কি একটি দ্রুত লাইন ডায়াগনস্টিক Test চালাবেন?",
                 "tip": "ডায়াগনস্টিক পরীক্ষার অনুরোধ।"
             }
         ],
@@ -10785,7 +10785,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "id": "2",
                 "speaker": "Agent",
                 "role": "B",
-                "roleTitle": "Agent / সাপোর্ট কর্মী",
+                "roleTitle": "Agent / Support কর্মী",
                 "en": "Good morning! I apologize for the disruption. May I have your registered Customer ID or phone number?",
                 "bn": "শুভ সকাল! বিঘ্ন ঘটার জন্য ক্ষমা চেয়ে নিচ্ছি। আপনার নিবন্ধিত কাস্টমার আইডি বা ফোন নম্বরটি কি পেতে পারি?",
                 "ipa": "/ɡʊd ˈmɔːnɪŋ aɪ əˈpɒlədʒaɪz fɔː ðə dɪsˈrʌpʃn meɪ aɪ hæv jɔː ˈredʒɪstəd ˈkʌstəmər aɪˈdiː/",
@@ -10847,7 +10847,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "id": "4",
                 "speaker": "Agent",
                 "role": "B",
-                "roleTitle": "Agent / সাপোর্ট কর্মী",
+                "roleTitle": "Agent / Support কর্মী",
                 "en": "Thank you Mr. Hossain. What lights are currently visible on your optical fiber ONU router?",
                 "bn": "ধন্যবাদ জনাব হোসেন। আপনার ফাইবার অপটিক রাউটারে বর্তমানে কোন কোন বাতি জ্বলছে?",
                 "ipa": "/θæŋk juː ˈmɪstə hʊˈseɪn wɒt laɪts ɑː ˈkʌrəntli ˈvɪzəbl ɒn jɔːr ˈɒptɪkl ˈfaɪbər ˈruːtə/",
@@ -10909,12 +10909,12 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "id": "6",
                 "speaker": "Agent",
                 "role": "B",
-                "roleTitle": "Agent / সাপোর্ট কর্মী",
+                "roleTitle": "Agent / Support কর্মী",
                 "en": "A blinking red LOS means the optical laser signal from the street distribution box has been cut or interrupted.",
                 "bn": "লাল এলওএস বাতির অর্থ হলো রাস্তার মূল বক্স থেকে আসা ফাইবার অপটিক তারে সংযোগ বিচ্ছিন্ন হয়েছে।",
                 "ipa": "/ə ˈblɪŋkɪŋ red el əʊ es miːnz ðə ˈɒptɪkl ˈleɪzə ˈsɪɡnl frəm ðə striːt ˌdɪstrɪˈbjuːʃn bɒks/",
                 "bn_pron": "আ ব্লিঙ্কিং রেড এল ও এস মিনস দ্য অপটিক্যাল লেজার সিগন্যাল হ্যাজ বিন কাট অর ইন্টারাপ্টেড।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -10944,26 +10944,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "I work remotely from home and have critical video meetings today. How quickly can a technician inspect it?",
                 "bn": "আমি বাসা থেকে রিমোট জব করি এবং আজ গুরুত্বপূর্ণ মিটিং আছে। টেকনিশিয়ান কত দ্রুত এসে দেখতে পারবেন?",
                 "ipa": "/aɪ wɜːk rɪˈməʊtli frəm həʊm ænd hæv ˈkrɪtɪkl ˈvɪdiəʊ ˈmiːtɪŋz təˈdeɪ haʊ ˈkwɪkli kæn ə tekˈnɪʃn/",
-                "bn_pron": "আই ওয়ার্ক রিমোটলি ফ্রম হোম অ্যান্ড হ্যাভ ক্রিটিক্যাল ভিডিও মিটিংস টুডেই।",
+                "bn_pron": "আই ওয়ার্ক রিমোটলি ফ্রম হোম অ্যান্ড হ্যাভ ক্রিটিক্যাল Video মিটিংস টুডেই।",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, i work remotely from home and have critical video meetings today. how quickly can a technician inspect it?",
                         "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আমি বাসা থেকে রিমোট জব করি এবং আজ গুরুত্বপূর্ণ মিটিং আছে। টেকনিশিয়ান কত দ্রুত এসে দেখতে পারবেন?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, আই ওয়ার্ক রিমোটলি ফ্রম হোম অ্যান্ড হ্যাভ ক্রিটিক্যাল ভিডিও মিটিংস টুডেই।"
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, আই ওয়ার্ক রিমোটলি ফ্রম হোম অ্যান্ড হ্যাভ ক্রিটিক্যাল Video মিটিংস টুডেই।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, i work remotely from home and have critical video meetings today. how quickly can a technician inspect it?",
                         "bn": "কথার ছলে: ভালো কথা, আমি বাসা থেকে রিমোট জব করি এবং আজ গুরুত্বপূর্ণ মিটিং আছে। টেকনিশিয়ান কত দ্রুত এসে দেখতে পারবেন?",
-                        "bn_pron": "বাই দ্য ওয়ে, আই ওয়ার্ক রিমোটলি ফ্রম হোম অ্যান্ড হ্যাভ ক্রিটিক্যাল ভিডিও মিটিংস টুডেই।"
+                        "bn_pron": "বাই দ্য ওয়ে, আই ওয়ার্ক রিমোটলি ফ্রম হোম অ্যান্ড হ্যাভ ক্রিটিক্যাল Video মিটিংস টুডেই।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: i work remotely from home and have critical video meetings today. how quickly can a technician inspect it?",
                         "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আমি বাসা থেকে রিমোট জব করি এবং আজ গুরুত্বপূর্ণ মিটিং আছে। টেকনিশিয়ান কত দ্রুত এসে দেখতে পারবেন?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: আই ওয়ার্ক রিমোটলি ফ্রম হোম অ্যান্ড হ্যাভ ক্রিটিক্যাল ভিডিও মিটিংস টুডেই।"
+                        "bn_pron": "কুইক কোয়েশ্চেন: আই ওয়ার্ক রিমোটলি ফ্রম হোম অ্যান্ড হ্যাভ ক্রিটিক্যাল Video মিটিংস টুডেই।"
                     }
                 ]
             },
@@ -10971,12 +10971,12 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "id": "8",
                 "speaker": "Agent",
                 "role": "B",
-                "roleTitle": "Agent / সাপোর্ট কর্মী",
+                "roleTitle": "Agent / Support কর্মী",
                 "en": "I am escalating this as a high-priority ticket. Our field engineer team in Banani will visit within two hours.",
                 "bn": "আমি এটিকে হাই-প্রায়োরিটি টিকিট হিসেবে এস্কেলেট করছি। বনানীর ফিল্ড টিম দুই ঘণ্টার মধ্যেই আপনার ঠিকানায় পৌঁছাবে।",
                 "ipa": "/aɪ æm ˈeskəleɪtɪŋ ðɪs æz ə haɪ praɪˈɒrəti ˈtɪkɪt ˈaʊə fiːld ˌendʒɪˈnɪə tiːm wɪl ˈvɪzɪt wɪˈðɪn tuː ˈaʊəz/",
                 "bn_pron": "আই এম এস্কেলেইটিং দিস অ্যাজ আ হাই প্রায়োরিটি টিকিট। ফিল্ড টিম উইল ভিজিট উইদিন টু আওয়ার্স।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -11033,7 +11033,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "id": "10",
                 "speaker": "Agent",
                 "role": "B",
-                "roleTitle": "Agent / সাপোর্ট কর্মী",
+                "roleTitle": "Agent / Support কর্মী",
                 "en": "Your ticket number is TKT-8831. I've sent you an SMS confirmation with the technician's direct phone number.",
                 "bn": "আপনার টিকিট নম্বর TKT-8831। টেকনিশিয়ানের সরাসরি নম্বর সহ একটি এসএমএস আমি আপনার ফোনে পাঠিয়ে দিয়েছি।",
                 "ipa": "/jɔː ˈtɪkɪt ˈnʌmbər ɪz tiː keɪ tiː eɪt eɪt θriː wʌn aɪv sent juː ən es em es ˌkɒnfəˈmeɪʃn/",
@@ -11064,7 +11064,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Will I receive bill credits for the hours the internet service was unavailable?",
-                "bn": "ইন্টারনেট বন্ধ থাকার সময়ের জন্য কি বিলে কোনো ডিসকাউন্ট বা ক্রেডিট সমন্বয় করা হবে?"
+                "bn": "ইন্টারনেট বন্ধ থাকার সময়ের জন্য কি বিলে কোনো Discount বা ক্রেডিট সমন্বয় করা হবে?"
             },
             {
                 "en": "Can I receive an automated text alert as soon as the line is restored?",
@@ -11093,7 +11093,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "phrase": "Escalate the issue",
                 "meaning": "সমস্যাটিকে উচ্চতর বিভাগে বা জরুরি তালিকায় পাঠানো",
-                "context": "কাস্টমার সাপোর্টে দ্রুত সমাধানের জন্য।"
+                "context": "কাস্টমার Support-এ দ্রুত সমাধানের জন্য।"
             },
             {
                 "phrase": "Up and running",
@@ -11128,7 +11128,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "titleBn": "অসম্মতি জ্ঞাপনকারী (Kamrul)",
                 "descBn": "পূর্বনির্ধারিত পারিবারিক ব্যস্ততার কথা জানিয়ে শুভেচ্ছা জানাচ্ছেন"
             },
-            "overviewBn": "কারো দাওয়াত সরাসরি 'No' না বলে আগে ধন্যবাদ দেওয়া (Thank you so much for the invite), কারণ সংক্ষেপে স্পষ্ট করা (I have a prior family commitment), এবং বিকল্প হিসেবে পরে দেখা করার অফার দেওয়া (Can I take a raincheck?) ভদ্রতার প্রতীক।",
+            "overviewBn": "কারো দাওয়াত সরাসরি 'No' না বলে আগে ধন্যবাদ দেওয়া (Thank you so much for the invite), কারণ সংক্ষেপে স্পষ্ট করা (I have a prior family commitment), এবং বিকল্প হিসেবে পরে দেখা করার Offer দেওয়া (Can I take a raincheck?) ভদ্রতার প্রতীক।",
             "politenessTips": [
                 "আগে আন্তরিক ধন্যবাদ জানান: 'I'm so touched that you invited me!'",
                 "অক্ষমতা প্রকাশ করে দুঃখ প্রকাশ করুন: 'Unfortunately, I have a prior family obligation on Saturday.'",
@@ -11277,7 +11277,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "শুনেই মন ভালো হয়ে গেল, যার কারণে এটা বলা আমার জন্য আরও কঠিন লাগছে, তবে আমি উপস্থিত থাকতে পারছি না।",
                 "ipa": "/ðæt saʊndz ɪnˈkredəbl wɪtʃ meɪks ɪt ˈiːvn ˈhɑːdə tuː seɪ ðɪs bʌt aɪ wəʊnt biː ˈeɪbl tuː meɪk ɪt/",
                 "bn_pron": "দ্যাট সাউন্ডস ইনক্রেডিবল, বাট আই ওন্ট বি এবল টু মেইক ইট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -11339,7 +11339,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "সব ঠিক আছে, কিন্তু ঠিক ওই দিন সন্ধ্যায় আমার বাবা-মায়ের ৪০তম বিবাহবার্ষিকীর পারিবারিক ডিনার রয়েছে।",
                 "ipa": "/ˈevriθɪŋ ɪz faɪn bʌt ɪts maɪ ˈpeərənts ˈfɔːtiəθ ˈwedɪŋ ˌænɪˈvɜːsəri ˈdɪnə ðæt ɪɡˈzækt ˈiːvnɪŋ/",
                 "bn_pron": "এভরিথিং ইজ ফাইন, বাট ইটস মাই প্যারেন্টস ফোর্টিয়েথ ওয়েডিং অ্যানিভার্সারি ডিনার।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -11388,7 +11388,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -11400,26 +11400,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Thank you for being so understanding! Could I take a rain check and treat you to lunch next Tuesday?",
                 "bn": "আমার পরিস্থিতি বোঝার জন্য অনেক ধন্যবাদ রে! এই দাওয়াতটা তোলা রইল, আগামী মঙ্গলবার তোকে লাঞ্চ খাওয়াচ্ছি আমি?",
                 "ipa": "/θæŋk juː fɔː ˈbiːɪŋ səʊ ˌʌndəˈstændɪŋ kʊd aɪ teɪk ə reɪn tʃek ænd triːt juː tuː lʌntʃ nekst ˈtjuːzdeɪ/",
-                "bn_pron": "থ্যাংক ইউ ফর বিয়িং সো আন্ডারস্ট্যান্ডিং! কুড আই টেক আ রেইন চেক অ্যান্ড ট্রিট ইউ?",
+                "bn_pron": "থ্যাংক ইউ ফর বিয়িং সো আন্ডারস্ট্যান্ডিং! কুড আই টেক আ রেইন Check অ্যান্ড ট্রিট ইউ?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, thank you for being so understanding! could i take a rain check and treat you to lunch next tuesday?",
                         "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আমার পরিস্থিতি বোঝার জন্য অনেক ধন্যবাদ রে! এই দাওয়াতটা তোলা রইল, আগামী মঙ্গলবার তোকে লাঞ্চ খাওয়াচ্ছি আমি?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, থ্যাংক ইউ ফর বিয়িং সো আন্ডারস্ট্যান্ডিং! কুড আই টেক আ রেইন চেক অ্যান্ড ট্রিট ইউ?"
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, থ্যাংক ইউ ফর বিয়িং সো আন্ডারস্ট্যান্ডিং! কুড আই টেক আ রেইন Check অ্যান্ড ট্রিট ইউ?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, thank you for being so understanding! could i take a rain check and treat you to lunch next tuesday?",
                         "bn": "কথার ছলে: ভালো কথা, আমার পরিস্থিতি বোঝার জন্য অনেক ধন্যবাদ রে! এই দাওয়াতটা তোলা রইল, আগামী মঙ্গলবার তোকে লাঞ্চ খাওয়াচ্ছি আমি?",
-                        "bn_pron": "বাই দ্য ওয়ে, থ্যাংক ইউ ফর বিয়িং সো আন্ডারস্ট্যান্ডিং! কুড আই টেক আ রেইন চেক অ্যান্ড ট্রিট ইউ?"
+                        "bn_pron": "বাই দ্য ওয়ে, থ্যাংক ইউ ফর বিয়িং সো আন্ডারস্ট্যান্ডিং! কুড আই টেক আ রেইন Check অ্যান্ড ট্রিট ইউ?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: thank you for being so understanding! could i take a rain check and treat you to lunch next tuesday?",
                         "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আমার পরিস্থিতি বোঝার জন্য অনেক ধন্যবাদ রে! এই দাওয়াতটা তোলা রইল, আগামী মঙ্গলবার তোকে লাঞ্চ খাওয়াচ্ছি আমি?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: থ্যাংক ইউ ফর বিয়িং সো আন্ডারস্ট্যান্ডিং! কুড আই টেক আ রেইন চেক অ্যান্ড ট্রিট ইউ?"
+                        "bn_pron": "কুইক কোয়েশ্চেন: থ্যাংক ইউ ফর বিয়িং সো আন্ডারস্ট্যান্ডিং! কুড আই টেক আ রেইন Check অ্যান্ড ট্রিট ইউ?"
                     }
                 ]
             },
@@ -11431,26 +11431,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "I'd love that! Tuesday lunch sounds like a plan. We'll have a private catch-up session.",
                 "bn": "আমি ভীষণ খুশি হব! মঙ্গলবার দুপুরে লাঞ্চ তাহলে পাকা হলো। আমরা দুজন মিলে জমিয়ে আড্ডা দেব।",
                 "ipa": "/aɪd lʌv ðæt ˈtjuːzdeɪ lʌntʃ saʊndz laɪk ə plæn wiːl hæv ə ˈpraɪvət ˈkætʃʌp ˈseʃn/",
-                "bn_pron": "আইড লাভ দ্যাট! টিউজডে লাঞ্চ সাউন্ডস লাইক আ প্ল্যান।",
+                "bn_pron": "আইড লাভ দ্যাট! টিউজডে লাঞ্চ সাউন্ডস লাইক আ Plan।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i'd love that! tuesday lunch sounds like a plan. we'll have a private catch-up session.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: আমি ভীষণ খুশি হব! মঙ্গলবার দুপুরে লাঞ্চ তাহলে পাকা হলো। আমরা দুজন মিলে জমিয়ে আড্ডা দেব।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আইড লাভ দ্যাট! টিউজডে লাঞ্চ সাউন্ডস লাইক আ প্ল্যান।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আইড লাভ দ্যাট! টিউজডে লাঞ্চ সাউন্ডস লাইক আ Plan।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i'd love that! tuesday lunch sounds like a plan. we'll have a private catch-up session.",
                         "bn": "সত্যি বলতে: আমি ভীষণ খুশি হব! মঙ্গলবার দুপুরে লাঞ্চ তাহলে পাকা হলো। আমরা দুজন মিলে জমিয়ে আড্ডা দেব।",
-                        "bn_pron": "অনেস্টলি, আইড লাভ দ্যাট! টিউজডে লাঞ্চ সাউন্ডস লাইক আ প্ল্যান।"
+                        "bn_pron": "অনেস্টলি, আইড লাভ দ্যাট! টিউজডে লাঞ্চ সাউন্ডস লাইক আ Plan।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i'd love that! tuesday lunch sounds like a plan. we'll have a private catch-up session.",
                         "bn": "কোনো সন্দেহ নেই, আমি ভীষণ খুশি হব! মঙ্গলবার দুপুরে লাঞ্চ তাহলে পাকা হলো। আমরা দুজন মিলে জমিয়ে আড্ডা দেব।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আইড লাভ দ্যাট! টিউজডে লাঞ্চ সাউন্ডস লাইক আ প্ল্যান।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আইড লাভ দ্যাট! টিউজডে লাঞ্চ সাউন্ডস লাইক আ Plan।"
                     }
                 ]
             },
@@ -11481,7 +11481,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             }
@@ -11540,13 +11540,13 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "level": "Intermediate",
         "category": "Professional",
         "imageUrl": "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "আন্তর্জাতিক ক্লায়েন্টের সাথে জুম কলে ওয়েব ডেভেলপমেন্ট প্রজেক্টের বাজেট, ডেলিভারি ডেট এবং স্কোপ অব ওয়ার্ক নিয়ে সম্মানজনক দরকষাকষির কথপোকথন।",
+        "sceneDescription": "আন্তর্জাতিক ক্লায়েন্টের সাথে Zoom কলে ওয়েব ডেভেলপমেন্ট প্রজেক্টের বাজেট, ডেলিভারি ডেট এবং স্কোপ অব ওয়ার্ক নিয়ে সম্মানজনক দরকষাকষির কথপোকথন।",
         "briefing": {
-            "setting": "অনলাইন জুম মিটিং (Freelance Client Video Call)",
+            "setting": "Online Zoom মিটিং (Freelance Client Video Call)",
             "roleA": {
                 "name": "Freelancer",
                 "titleBn": "ফ্রিল্যান্স কনসালটেন্ট (Nafis)",
-                "descBn": "ওয়েবসাইট রিডিজাইনের জন্য $১,৫০০ কোটেশন দিয়েছেন"
+                "descBn": "Website রিডিজাইনের জন্য $১,৫০০ কোটেশন দিয়েছেন"
             },
             "roleB": {
                 "name": "Client",
@@ -11557,7 +11557,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             "politenessTips": [
                 "বাজেট কম বললে মূল্য কমিয়ে দেবেন না, স্কোপ সমন্বয় করুন: 'If your budget is capped at $1,200, we can omit the automated blog migration.'",
                 "কাজের মান তুলে ধরুন: 'My rate reflects custom responsive design and high SEO performance.'",
-                "পেমেন্ট মাইলস্টোন স্পষ্ট করুন: 'We can structure this with a 50% deposit and 50% upon final launch.'"
+                "Payment মাইলস্টোন স্পষ্ট করুন: 'We can structure this with a 50% deposit and 50% upon final launch.'"
             ],
             "keyVocabulary": [
                 {
@@ -11572,7 +11572,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 },
                 {
                     "word": "Deliverables",
-                    "meaning": "ক্লায়েন্টকে হস্তান্তরযোগ্য কাজের চূড়ান্ত ফাইল",
+                    "meaning": "ক্লায়েন্টকে হস্তান্তরযোগ্য কাজের চূড়ান্ত File",
                     "pron": "ডেলিভারেবলস"
                 },
                 {
@@ -11606,28 +11606,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Freelancer / নাফিস",
                 "en": "Hello David, great to speak with you today! Did you have a chance to review the website redesign proposal?",
-                "bn": "হ্যালো ডেভিড, আপনার সাথে কথা বলে ভালো লাগল! ওয়েবসাইট রিডিজাইনের প্রস্তাবনাটি কি দেখার সুযোগ হয়েছিল?",
+                "bn": "হ্যালো ডেভিড, আপনার সাথে কথা বলে ভালো লাগল! Website রিডিজাইনের প্রস্তাবনাটি কি দেখার সুযোগ হয়েছিল?",
                 "ipa": "/həˈləʊ ˈdeɪvɪd ɡreɪt tuː spiːk wɪð juː təˈdeɪ dɪd juː hæv ə tʃɑːns tuː rɪˈvjuː ðə ˈwebsaɪt ˌriːdɪˈzaɪn prəˈpəʊzl/",
-                "bn_pron": "হ্যালো ডেভিড, গ্রেট টু স্পিক উইথ ইউ টুডেই! ডিড ইউ হ্যাভ আ চান্স টু রিভিউ দ্য প্রপোজাল?",
+                "bn_pron": "হ্যালো ডেভিড, গ্রেট টু স্পিক উইথ ইউ টুডেই! ডিড ইউ হ্যাভ আ চান্স টু Review দ্য প্রপোজাল?",
                 "continuationTip": "💡 শুরুর কৌশল: একবারে কাজের কথায় না গিয়ে বিনয়ের সাথে পরিস্থিতির প্রেক্ষাপট তুলে ধরে কথা শুরু করা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Good day, David, great to speak with you today! Did you have a chance to review the website redesign proposal.",
-                        "bn": "মার্জিত অভিবাদন: হ্যালো ডেভিড, আপনার সাথে কথা বলে ভালো লাগল! ওয়েবসাইট রিডিজাইনের প্রস্তাবনাটি কি দেখার সুযোগ হয়েছিল।",
-                        "bn_pron": "গুড ডে, হ্যালো ডেভিড, গ্রেট টু স্পিক উইথ ইউ টুডেই! ডিড ইউ হ্যাভ আ চান্স টু রিভিউ দ্য প্রপোজাল?"
+                        "bn": "মার্জিত অভিবাদন: হ্যালো ডেভিড, আপনার সাথে কথা বলে ভালো লাগল! Website রিডিজাইনের প্রস্তাবনাটি কি দেখার সুযোগ হয়েছিল।",
+                        "bn_pron": "গুড ডে, হ্যালো ডেভিড, গ্রেট টু স্পিক উইথ ইউ টুডেই! ডিড ইউ হ্যাভ আ চান্স টু Review দ্য প্রপোজাল?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, hello david, great to speak with you today! did you have a chance to review the website redesign proposal?",
-                        "bn": "কথার ছলে: ভালো কথা, হ্যালো ডেভিড, আপনার সাথে কথা বলে ভালো লাগল! ওয়েবসাইট রিডিজাইনের প্রস্তাবনাটি কি দেখার সুযোগ হয়েছিল?",
-                        "bn_pron": "বাই দ্য ওয়ে, হ্যালো ডেভিড, গ্রেট টু স্পিক উইথ ইউ টুডেই! ডিড ইউ হ্যাভ আ চান্স টু রিভিউ দ্য প্রপোজাল?"
+                        "bn": "কথার ছলে: ভালো কথা, হ্যালো ডেভিড, আপনার সাথে কথা বলে ভালো লাগল! Website রিডিজাইনের প্রস্তাবনাটি কি দেখার সুযোগ হয়েছিল?",
+                        "bn_pron": "বাই দ্য ওয়ে, হ্যালো ডেভিড, গ্রেট টু স্পিক উইথ ইউ টুডেই! ডিড ইউ হ্যাভ আ চান্স টু Review দ্য প্রপোজাল?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: hello david, great to speak with you today! did you have a chance to review the website redesign proposal?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—হ্যালো ডেভিড, আপনার সাথে কথা বলে ভালো লাগল! ওয়েবসাইট রিডিজাইনের প্রস্তাবনাটি কি দেখার সুযোগ হয়েছিল?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: হ্যালো ডেভিড, গ্রেট টু স্পিক উইথ ইউ টুডেই! ডিড ইউ হ্যাভ আ চান্স টু রিভিউ দ্য প্রপোজাল?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—হ্যালো ডেভিড, আপনার সাথে কথা বলে ভালো লাগল! Website রিডিজাইনের প্রস্তাবনাটি কি দেখার সুযোগ হয়েছিল?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: হ্যালো ডেভিড, গ্রেট টু স্পিক উইথ ইউ টুডেই! ডিড ইউ হ্যাভ আ চান্স টু Review দ্য প্রপোজাল?"
                     }
                 ]
             },
@@ -11658,7 +11658,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -11670,26 +11670,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "I appreciate your transparency David. What target budget did your team have in mind for this initial phase?",
                 "bn": "আপনার খোলামেলা বক্তব্যের জন্য ধন্যবাদ ডেভিড। এই প্রথম পর্বের জন্য আপনাদের টিমের কেমন বাজেট নির্ধারিত ছিল?",
                 "ipa": "/aɪ əˈpriːʃieɪt jɔː trænsˈpærənsi ˈdeɪvɪd wɒt ˈtɑːɡɪt ˈbʌdʒɪt dɪd jɔː tiːm hæv ɪn maɪnd/",
-                "bn_pron": "আই অ্যাপ্রিশিয়েট ইউর ট্রান্সপারেন্সি ডেভিড। ওয়াট টার্গেট বাজেট ডিড ইউর টিম হ্যাভ ইন মাইন্ড?",
+                "bn_pron": "আই অ্যাপ্রিশিয়েট ইউর ট্রান্সপারেন্সি ডেভিড। ওয়াট Target বাজেট ডিড ইউর টিম হ্যাভ ইন মাইন্ড?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, i appreciate your transparency david. what target budget did your team have in mind for this initial phase?",
                         "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আপনার খোলামেলা বক্তব্যের জন্য ধন্যবাদ ডেভিড। এই প্রথম পর্বের জন্য আপনাদের টিমের কেমন বাজেট নির্ধারিত ছিল?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, আই অ্যাপ্রিশিয়েট ইউর ট্রান্সপারেন্সি ডেভিড। ওয়াট টার্গেট বাজেট ডিড ইউর টিম হ্যাভ ইন মাইন্ড?"
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, আই অ্যাপ্রিশিয়েট ইউর ট্রান্সপারেন্সি ডেভিড। ওয়াট Target বাজেট ডিড ইউর টিম হ্যাভ ইন মাইন্ড?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, i appreciate your transparency david. what target budget did your team have in mind for this initial phase?",
                         "bn": "কথার ছলে: ভালো কথা, আপনার খোলামেলা বক্তব্যের জন্য ধন্যবাদ ডেভিড। এই প্রথম পর্বের জন্য আপনাদের টিমের কেমন বাজেট নির্ধারিত ছিল?",
-                        "bn_pron": "বাই দ্য ওয়ে, আই অ্যাপ্রিশিয়েট ইউর ট্রান্সপারেন্সি ডেভিড। ওয়াট টার্গেট বাজেট ডিড ইউর টিম হ্যাভ ইন মাইন্ড?"
+                        "bn_pron": "বাই দ্য ওয়ে, আই অ্যাপ্রিশিয়েট ইউর ট্রান্সপারেন্সি ডেভিড। ওয়াট Target বাজেট ডিড ইউর টিম হ্যাভ ইন মাইন্ড?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: i appreciate your transparency david. what target budget did your team have in mind for this initial phase?",
                         "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আপনার খোলামেলা বক্তব্যের জন্য ধন্যবাদ ডেভিড। এই প্রথম পর্বের জন্য আপনাদের টিমের কেমন বাজেট নির্ধারিত ছিল?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: আই অ্যাপ্রিশিয়েট ইউর ট্রান্সপারেন্সি ডেভিড। ওয়াট টার্গেট বাজেট ডিড ইউর টিম হ্যাভ ইন মাইন্ড?"
+                        "bn_pron": "কুইক কোয়েশ্চেন: আই অ্যাপ্রিশিয়েট ইউর ট্রান্সপারেন্সি ডেভিড। ওয়াট Target বাজেট ডিড ইউর টিম হ্যাভ ইন মাইন্ড?"
                     }
                 ]
             },
@@ -11761,7 +11761,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Client / ডেভিড",
                 "en": "What scope adjustments would you recommend to keep the core functionality intact?",
-                "bn": "মূল ফিচারগুলো ঠিক রেখে কাজের পরিধিতে ঠিক কী ধরনের পরিবর্তনের প্রস্তাব করছ তুমি?",
+                "bn": "মূল Feature-গুলো ঠিক রেখে কাজের পরিধিতে ঠিক কী ধরনের পরিবর্তনের প্রস্তাব করছ তুমি?",
                 "ipa": "/wɒt skəʊp əˈdʒʌstmənts wʊd juː ˌrekəˈmend tuː kiːp ðə kɔː ˌfʌŋkʃəˈnæləti ɪnˈtækt/",
                 "bn_pron": "ওয়াট স্কোপ অ্যাডজাস্টমেন্টস উড ইউ রেকমেন্ড টু কীপ দ্য কোর ফাংশনালিটি ইনট্যাক্ট?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
@@ -11769,19 +11769,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, what scope adjustments would you recommend to keep the core functionality intact?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, মূল ফিচারগুলো ঠিক রেখে কাজের পরিধিতে ঠিক কী ধরনের পরিবর্তনের প্রস্তাব করছ তুমি?",
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, মূল Feature-গুলো ঠিক রেখে কাজের পরিধিতে ঠিক কী ধরনের পরিবর্তনের প্রস্তাব করছ তুমি?",
                         "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ওয়াট স্কোপ অ্যাডজাস্টমেন্টস উড ইউ রেকমেন্ড টু কীপ দ্য কোর ফাংশনালিটি ইনট্যাক্ট?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, what scope adjustments would you recommend to keep the core functionality intact?",
-                        "bn": "কথার ছলে: ভালো কথা, মূল ফিচারগুলো ঠিক রেখে কাজের পরিধিতে ঠিক কী ধরনের পরিবর্তনের প্রস্তাব করছ তুমি?",
+                        "bn": "কথার ছলে: ভালো কথা, মূল Feature-গুলো ঠিক রেখে কাজের পরিধিতে ঠিক কী ধরনের পরিবর্তনের প্রস্তাব করছ তুমি?",
                         "bn_pron": "বাই দ্য ওয়ে, ওয়াট স্কোপ অ্যাডজাস্টমেন্টস উড ইউ রেকমেন্ড টু কীপ দ্য কোর ফাংশনালিটি ইনট্যাক্ট?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: what scope adjustments would you recommend to keep the core functionality intact?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—মূল ফিচারগুলো ঠিক রেখে কাজের পরিধিতে ঠিক কী ধরনের পরিবর্তনের প্রস্তাব করছ তুমি?",
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—মূল Feature-গুলো ঠিক রেখে কাজের পরিধিতে ঠিক কী ধরনের পরিবর্তনের প্রস্তাব করছ তুমি?",
                         "bn_pron": "কুইক কোয়েশ্চেন: ওয়াট স্কোপ অ্যাডজাস্টমেন্টস উড ইউ রেকমেন্ড টু কীপ দ্য কোর ফাংশনালিটি ইনট্যাক্ট?"
                     }
                 ]
@@ -11825,26 +11825,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "That makes complete sense! The CRM is not essential for day-one launch. That's a fair compromise.",
                 "bn": "একদম যুক্তিযুক্ত কথা! প্রথম দিনের লঞ্চের জন্য সিআরএম অপরিহার্য নয়। এটি একটি চমৎকার ভারসাম্যপূর্ণ সমাধান।",
                 "ipa": "/ðæt meɪks kəmˈpliːt sens ðə siː ɑːr em ɪz nɒt ɪˈsenʃl fɔː deɪ wʌn lɔːntʃ ðæts ə feə ˈkɒmprəmaɪz/",
-                "bn_pron": "দ্যাট মেইকস কমপ্লিট সেন্স! দ্য সিআরএম ইজ নট এসেনশিয়াল ফর ডেই ওয়ান লঞ্চ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "দ্যাট মেইকস Complete সেন্স! দ্য সিআরএম ইজ নট এসেনশিয়াল ফর ডেই ওয়ান লঞ্চ।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that that makes complete sense! the crm is not essential for day-one launch. that's a fair compromise.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: একদম যুক্তিযুক্ত কথা! প্রথম দিনের লঞ্চের জন্য সিআরএম অপরিহার্য নয়। এটি একটি চমৎকার ভারসাম্যপূর্ণ সমাধান।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট দ্যাট মেইকস কমপ্লিট সেন্স! দ্য সিআরএম ইজ নট এসেনশিয়াল ফর ডেই ওয়ান লঞ্চ।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট দ্যাট মেইকস Complete সেন্স! দ্য সিআরএম ইজ নট এসেনশিয়াল ফর ডেই ওয়ান লঞ্চ।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, that makes complete sense! the crm is not essential for day-one launch. that's a fair compromise.",
                         "bn": "সত্যি বলতে: একদম যুক্তিযুক্ত কথা! প্রথম দিনের লঞ্চের জন্য সিআরএম অপরিহার্য নয়। এটি একটি চমৎকার ভারসাম্যপূর্ণ সমাধান।",
-                        "bn_pron": "অনেস্টলি, দ্যাট মেইকস কমপ্লিট সেন্স! দ্য সিআরএম ইজ নট এসেনশিয়াল ফর ডেই ওয়ান লঞ্চ।"
+                        "bn_pron": "অনেস্টলি, দ্যাট মেইকস Complete সেন্স! দ্য সিআরএম ইজ নট এসেনশিয়াল ফর ডেই ওয়ান লঞ্চ।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, that makes complete sense! the crm is not essential for day-one launch. that's a fair compromise.",
                         "bn": "কোনো সন্দেহ নেই, একদম যুক্তিযুক্ত কথা! প্রথম দিনের লঞ্চের জন্য সিআরএম অপরিহার্য নয়। এটি একটি চমৎকার ভারসাম্যপূর্ণ সমাধান।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, দ্যাট মেইকস কমপ্লিট সেন্স! দ্য সিআরএম ইজ নট এসেনশিয়াল ফর ডেই ওয়ান লঞ্চ।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, দ্যাট মেইকস Complete সেন্স! দ্য সিআরএম ইজ নট এসেনশিয়াল ফর ডেই ওয়ান লঞ্চ।"
                     }
                 ]
             },
@@ -11854,28 +11854,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Freelancer / নাফিস",
                 "en": "Awesome! We can structure the payment as 50% upfront deposit to begin, and 50% upon final sign-off.",
-                "bn": "দারুণ! পেমেন্টের ক্ষেত্রে কাজ শুরুর জন্য ৫০% অগ্রিম ডিপোজিট এবং কাজ সম্পূর্ণ বুঝিয়ে দেওয়ার পর বাকি ৫০% নেওয়া যেতে পারে।",
+                "bn": "দারুণ! Payment-এর ক্ষেত্রে কাজ শুরুর জন্য ৫০% অগ্রিম ডিপোজিট এবং কাজ সম্পূর্ণ বুঝিয়ে দেওয়ার পর বাকি ৫০% নেওয়া যেতে পারে।",
                 "ipa": "/ˈɔːsəm wiː kæn ˈstrʌktʃə ðə ˈpeɪmənt æz ˈfɪfti pəˈsent ˈʌpfrʌnt dɪˈpɒzɪt tuː bɪˈɡɪn ænd ˈfɪfti/",
-                "bn_pron": "অসাম! উই ক্যান স্ট্রাকচার দ্য পেমেন্ট অ্যাজ ফিফটি পার্সেন্ট আপফ্রন্ট ডিপোজিট।",
+                "bn_pron": "অসাম! উই ক্যান Structure দ্য Payment অ্যাজ ফিফটি পার্সেন্ট আপফ্রন্ট ডিপোজিট।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that awesome! we can structure the payment as 50% upfront deposit to begin, and 50% upon final sign-off.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: দারুণ! পেমেন্টের ক্ষেত্রে কাজ শুরুর জন্য ৫০% অগ্রিম ডিপোজিট এবং কাজ সম্পূর্ণ বুঝিয়ে দেওয়ার পর বাকি ৫০% নেওয়া যেতে পারে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট অসাম! উই ক্যান স্ট্রাকচার দ্য পেমেন্ট অ্যাজ ফিফটি পার্সেন্ট আপফ্রন্ট ডিপোজিট।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: দারুণ! Payment-এর ক্ষেত্রে কাজ শুরুর জন্য ৫০% অগ্রিম ডিপোজিট এবং কাজ সম্পূর্ণ বুঝিয়ে দেওয়ার পর বাকি ৫০% নেওয়া যেতে পারে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট অসাম! উই ক্যান Structure দ্য Payment অ্যাজ ফিফটি পার্সেন্ট আপফ্রন্ট ডিপোজিট।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, awesome! we can structure the payment as 50% upfront deposit to begin, and 50% upon final sign-off.",
-                        "bn": "সত্যি বলতে: দারুণ! পেমেন্টের ক্ষেত্রে কাজ শুরুর জন্য ৫০% অগ্রিম ডিপোজিট এবং কাজ সম্পূর্ণ বুঝিয়ে দেওয়ার পর বাকি ৫০% নেওয়া যেতে পারে।",
-                        "bn_pron": "অনেস্টলি, অসাম! উই ক্যান স্ট্রাকচার দ্য পেমেন্ট অ্যাজ ফিফটি পার্সেন্ট আপফ্রন্ট ডিপোজিট।"
+                        "bn": "সত্যি বলতে: দারুণ! Payment-এর ক্ষেত্রে কাজ শুরুর জন্য ৫০% অগ্রিম ডিপোজিট এবং কাজ সম্পূর্ণ বুঝিয়ে দেওয়ার পর বাকি ৫০% নেওয়া যেতে পারে।",
+                        "bn_pron": "অনেস্টলি, অসাম! উই ক্যান Structure দ্য Payment অ্যাজ ফিফটি পার্সেন্ট আপফ্রন্ট ডিপোজিট।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, awesome! we can structure the payment as 50% upfront deposit to begin, and 50% upon final sign-off.",
-                        "bn": "কোনো সন্দেহ নেই, দারুণ! পেমেন্টের ক্ষেত্রে কাজ শুরুর জন্য ৫০% অগ্রিম ডিপোজিট এবং কাজ সম্পূর্ণ বুঝিয়ে দেওয়ার পর বাকি ৫০% নেওয়া যেতে পারে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, অসাম! উই ক্যান স্ট্রাকচার দ্য পেমেন্ট অ্যাজ ফিফটি পার্সেন্ট আপফ্রন্ট ডিপোজিট।"
+                        "bn": "কোনো সন্দেহ নেই, দারুণ! Payment-এর ক্ষেত্রে কাজ শুরুর জন্য ৫০% অগ্রিম ডিপোজিট এবং কাজ সম্পূর্ণ বুঝিয়ে দেওয়ার পর বাকি ৫০% নেওয়া যেতে পারে।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, অসাম! উই ক্যান Structure দ্য Payment অ্যাজ ফিফটি পার্সেন্ট আপফ্রন্ট ডিপোজিট।"
                     }
                 ]
             },
@@ -11906,7 +11906,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             }
@@ -11922,17 +11922,17 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Will you be providing weekly asynchronous video updates via Loom?",
-                "bn": "লুম ভিডিওর মাধ্যমে কি প্রতি সপ্তাহে কাজের অগ্রগতির আপডেট শেয়ার করবেন?"
+                "bn": "লুম Video-র মাধ্যমে কি প্রতি সপ্তাহে কাজের অগ্রগতির আপডেট শেয়ার করবেন?"
             }
         ],
         "closers": [
             {
                 "en": "Thank you David! I'll revise the contract and send the invoice link today.",
-                "bn": "ধন্যবাদ ডেভিড! আমি আজই কন্ট্রাক্ট সংশোধন করে ইনভয়েস লিংক পাঠিয়ে দেব।"
+                "bn": "ধন্যবাদ ডেভিড! আমি আজই কন্ট্রাক্ট সংশোধন করে ইনভয়েস Link পাঠিয়ে দেব।"
             },
             {
                 "en": "Excited to partner on this project and elevate your online presence!",
-                "bn": "এই প্রজেক্টে আপনাদের সাথে কাজ করতে এবং ওয়েবসাইটটিকে বিশ্বমানের রূপ দিতে মুখিয়ে আছি!"
+                "bn": "এই প্রজেক্টে আপনাদের সাথে কাজ করতে এবং Website-টিকে বিশ্বমানের রূপ দিতে মুখিয়ে আছি!"
             },
             {
                 "en": "Have a wonderful week ahead David. Let's build something great!",
@@ -11961,7 +11961,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "id": "conv-29-discussing-weekend-plans-road-trip",
         "number": 29,
         "title": "Discussing Weekend Plans & Road Trip",
-        "titleBn": "ছুটির দিনে বন্ধুদের সাথে ভ্রমণের রুট প্ল্যান করা",
+        "titleBn": "ছুটির দিনে বন্ধুদের সাথে ভ্রমণের রুট Plan করা",
         "level": "Intermediate",
         "category": "Social",
         "imageUrl": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80",
@@ -11978,7 +11978,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "titleBn": "সহযাত্রী বন্ধু (Sami)",
                 "descBn": "গাড়ি ড্রাইভ শেয়ার ও ক্যাম্পিং গিয়ার গোছানোর দায়িত্ব নিচ্ছেন"
             },
-            "overviewBn": "রোড ট্রিপের প্ল্যান করার সময় রওনা হওয়ার সময় (Hit the road early), গাড়ি চালানো ভাগাভাগি (Take turns driving), জ্বালানি খরচ শেয়ার (Split the gas money) এবং স্পটিফাই প্লেলিস্ট আলোচনা করতে হয়।",
+            "overviewBn": "রোড ট্রিপের Plan করার সময় রওনা হওয়ার সময় (Hit the road early), গাড়ি চালানো ভাগাভাগি (Take turns driving), জ্বালানি খরচ শেয়ার (Split the gas money) এবং স্পটিফাই প্লেলিস্ট আলোচনা করতে হয়।",
             "politenessTips": [
                 "ভ্রমণের প্রস্তাব দিয়ে বলুন: 'Are you guys up for a scenic road trip this long weekend?'",
                 "ড্রাইভিং ভাগাভাগি নিশ্চিত করুন: 'We should take turns behind the wheel so nobody gets exhausted.'",
@@ -12065,7 +12065,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আমি তো ১০০% রাজি! সাম্প্রতিক বৃষ্টির পর চা বাগানগুলো এখন অবিশ্বাস্য সবুজ আর মনোরম দেখাচ্ছে।",
                 "ipa": "/aɪ æm wʌn ˈhʌndrəd pəˈsent ɪn ðə tiː ˈɡɑːdnz mʌst lʊk ˈbreθteɪkɪŋli ɡriːn/",
                 "bn_pron": "আই অ্যাম ওয়ান হান্ড্রেড পার্সেন্ট ইন! দ্য টি গার্ডেনস মাস্ট লুক ব্রেথটেকিংলি গ্রিন।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -12126,26 +12126,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Smart move. My SUV is newly serviced, so we can take my car. Can you share the driving with me?",
                 "bn": "বুদ্ধিমানের মতো সিদ্ধান্ত। আমার এসইউভি সদ্য সার্ভিসিং করানো হয়েছে, তাই আমার গাড়িতেই যাওয়া যায়। ড্রাইভিংয়ে সঙ্গ দিবি তো?",
                 "ipa": "/smɑːt muːv maɪ ˌes juː ˈviː ɪz ˈnjuːli ˈsɜːvɪst səʊ wiː kæn teɪk maɪ kɑː kæn juː ʃeə ðə ˈdraɪvɪŋ/",
-                "bn_pron": "স্মার্ট মুভ। মাই এসইউভি ইজ নিউলি সার্ভিসড। ক্যান ইউ শেয়ার দ্য ড্রাইভিং?",
+                "bn_pron": "Smart মুভ। মাই এসইউভি ইজ নিউলি সার্ভিসড। ক্যান ইউ শেয়ার দ্য ড্রাইভিং?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, smart move. my suv is newly serviced, so we can take my car. can you share the driving with me?",
                         "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, বুদ্ধিমানের মতো সিদ্ধান্ত। আমার এসইউভি সদ্য সার্ভিসিং করানো হয়েছে, তাই আমার গাড়িতেই যাওয়া যায়। ড্রাইভিংয়ে সঙ্গ দিবি তো?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, স্মার্ট মুভ। মাই এসইউভি ইজ নিউলি সার্ভিসড। ক্যান ইউ শেয়ার দ্য ড্রাইভিং?"
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, Smart মুভ। মাই এসইউভি ইজ নিউলি সার্ভিসড। ক্যান ইউ শেয়ার দ্য ড্রাইভিং?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, smart move. my suv is newly serviced, so we can take my car. can you share the driving with me?",
                         "bn": "কথার ছলে: ভালো কথা, বুদ্ধিমানের মতো সিদ্ধান্ত। আমার এসইউভি সদ্য সার্ভিসিং করানো হয়েছে, তাই আমার গাড়িতেই যাওয়া যায়। ড্রাইভিংয়ে সঙ্গ দিবি তো?",
-                        "bn_pron": "বাই দ্য ওয়ে, স্মার্ট মুভ। মাই এসইউভি ইজ নিউলি সার্ভিসড। ক্যান ইউ শেয়ার দ্য ড্রাইভিং?"
+                        "bn_pron": "বাই দ্য ওয়ে, Smart মুভ। মাই এসইউভি ইজ নিউলি সার্ভিসড। ক্যান ইউ শেয়ার দ্য ড্রাইভিং?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: smart move. my suv is newly serviced, so we can take my car. can you share the driving with me?",
                         "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—বুদ্ধিমানের মতো সিদ্ধান্ত। আমার এসইউভি সদ্য সার্ভিসিং করানো হয়েছে, তাই আমার গাড়িতেই যাওয়া যায়। ড্রাইভিংয়ে সঙ্গ দিবি তো?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: স্মার্ট মুভ। মাই এসইউভি ইজ নিউলি সার্ভিসড। ক্যান ইউ শেয়ার দ্য ড্রাইভিং?"
+                        "bn_pron": "কুইক কোয়েশ্চেন: Smart মুভ। মাই এসইউভি ইজ নিউলি সার্ভিসড। ক্যান ইউ শেয়ার দ্য ড্রাইভিং?"
                     }
                 ]
             },
@@ -12176,7 +12176,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -12552,7 +12552,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "পুরো টিমের আন্তরিক প্রচেষ্টা এবং তোমার চমৎকার মার্কেটিং অ্যানালিটিক্স ছাড়া আমি একা কখনোই এটা অর্জন করতে পারতাম না।",
                 "ipa": "/aɪ ˈkʊdnt hæv pʊld ɪt ɒf wɪˈðaʊt ðə ˌdedɪˈkeɪʃn ɒv ðə ɪnˈtaɪə tiːm/",
                 "bn_pron": "আই কুডন্ট হ্যাভ পুলড ইট অফ উইদাউট দ্য ডেডিকেশন অফ দ্য এনটায়ার টিম।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -12614,7 +12614,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আমি আমাদের দক্ষিণ-পূর্ব এশিয়ার আঞ্চলিক অফিসগুলোর তদারকি করব এবং নতুন এআই ইন্টিগ্রেশন বিভাগ গড়ে তুলব।",
                 "ipa": "/aɪl biː ˌəʊvəˈsiːɪŋ ˈaʊə saʊθˈiːst ˈeɪʒn ˈriːdʒənl ˈɒfɪsɪz ænd ˈbɪldɪŋ ˈaʊə njuː eɪ aɪ ˌɪntɪˈɡreɪʃn/",
                 "bn_pron": "আইল বি ওভারসিয়িং আওয়ার সাউথইস্ট এশিয়ান রিজিওনাল অফিসেস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -12663,7 +12663,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -12772,7 +12772,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Let's organize a personalized card and gift from the entire floor!",
-                "bn": "পুরো ফ্লোরের সহকর্মীদের পক্ষ থেকে চলো একটি শুভেচ্ছা কার্ড আর উপহারের ব্যবস্থা করি!"
+                "bn": "পুরো ফ্লোরের সহকর্মীদের পক্ষ থেকে চলো একটি শুভেচ্ছা Card আর উপহারের ব্যবস্থা করি!"
             }
         ],
         "closers": [
@@ -12933,7 +12933,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -12977,7 +12977,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "সত্যিই তাই রে। দুই বছর ধরে জানপ্রাণ দিয়ে প্রজেক্টটাতে কাজ করেছিলাম, আর এখন পরবর্তী ক্যারিয়ার নিয়ে আমি সম্পূর্ণ দিশেহারা।",
                 "ipa": "/ɪt ˈrɪəli ɪz aɪ pɔːd maɪ hɑːt ænd səʊl ˈɪntuː ðæt ˈprɒdʌkt fɔː tuː jɪəz ænd naʊ aɪ fiːl kəmˈpliːtli lɒst/",
                 "bn_pron": "ইট রিয়ালি ইজ। আই পোর্ড মাই হার্ট অ্যান্ড সোল ইনটু দ্যাট প্রোডাক্ট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -13039,7 +13039,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "বাসার ভাড়া আর মাসিক খরচের কথা ভেবে দুশ্চিন্তা হচ্ছে, আর নিজের যোগ্যতা নিয়েও কেমন যেন সংশয় জন্মাচ্ছে রে।",
                 "ipa": "/aɪm strest əˈbaʊt rent ænd bɪlz ænd aɪ kiːp ˈkwestʃənɪŋ maɪ self wɜːθ/",
                 "bn_pron": "আইম স্ট্রেসড অ্যাবাউট রেন্ট অ্যান্ড বিলস, অ্যান্ড আই কীপ কোয়েশ্চেনিং মাই সেলফ ওর্থ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -13254,11 +13254,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "titleBn": "সমঝদার দর্শক (Lina)",
                 "descBn": "ভিজ্যুয়াল ভালো লাগলেও শেষ অঙ্কের প্লটহোল ও পেসিং নিয়ে প্রশ্ন তুলছেন"
             },
-            "overviewBn": "শিল্পকর্ম নিয়ে বিতর্ক করার সময় মত প্রকাশের এক্সপ্রেশন ('In my opinion', 'The cinematography was jaw-dropping', 'On the other hand, the pacing dragged in the second act') দারুণ ভূমিকা রাখে।",
+            "overviewBn": "শিল্পকর্ম নিয়ে বিতর্ক করার সময় মত প্রকাশের Expression ('In my opinion', 'The cinematography was jaw-dropping', 'On the other hand, the pacing dragged in the second act') দারুণ ভূমিকা রাখে।",
             "politenessTips": [
                 "অপরের মতামতের প্রতি শ্রদ্ধা জানিয়ে শুরু করুন: 'I definitely agree the visuals were stunning, but...'",
                 "নির্দিষ্ট বিষয় ধরে যুক্তি দিন: 'The plot twist felt slightly unearned in the third act.'",
-                "রেটিং বা স্কোর দিন: 'Overall, I'd give it a solid 8 out of 10.'"
+                "রেটিং বা Score দিন: 'Overall, I'd give it a solid 8 out of 10.'"
             ],
             "keyVocabulary": [
                 {
@@ -13340,26 +13340,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "I did! Visually and sonically, it was an absolute masterclass. Ludwig Göransson's soundtrack was breathtaking.",
                 "bn": "হ্যাঁ দেখেছি! ভিজ্যুয়াল আর সাউন্ড ডিজাইনের দিক থেকে এটি এক মাস্টারপিস ছিল। বিশেষ করে ব্যাকগ্রাউন্ড মিউজিকটা ছিল গায়ে কাঁটা দেওয়ার মতো।",
                 "ipa": "/aɪ dɪd ˈvɪʒuəli ænd ˈsɒnɪkli ɪt wɒz ən ˈæbsəluːt ˈmɑːstəklɑːs ˈsaʊndtræk wɒz ˈbreθteɪkɪŋ/",
-                "bn_pron": "আই ডিড! ভিজ্যুয়ালি অ্যান্ড সনিকালি ইট ওয়াজ অ্যান অ্যাবসলিউট মাস্টারক্লাস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "আই ডিড! ভিজ্যুয়ালি অ্যান্ড সনিকালি ইট ওয়াজ অ্যান অ্যাবসলিউট Masterclass।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i did! visually and sonically, it was an absolute masterclass. ludwig göransson's soundtrack was breathtaking.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: হ্যাঁ দেখেছি! ভিজ্যুয়াল আর সাউন্ড ডিজাইনের দিক থেকে এটি এক মাস্টারপিস ছিল। বিশেষ করে ব্যাকগ্রাউন্ড মিউজিকটা ছিল গায়ে কাঁটা দেওয়ার মতো।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই ডিড! ভিজ্যুয়ালি অ্যান্ড সনিকালি ইট ওয়াজ অ্যান অ্যাবসলিউট মাস্টারক্লাস।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই ডিড! ভিজ্যুয়ালি অ্যান্ড সনিকালি ইট ওয়াজ অ্যান অ্যাবসলিউট Masterclass।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i did! visually and sonically, it was an absolute masterclass. ludwig göransson's soundtrack was breathtaking.",
                         "bn": "সত্যি বলতে: হ্যাঁ দেখেছি! ভিজ্যুয়াল আর সাউন্ড ডিজাইনের দিক থেকে এটি এক মাস্টারপিস ছিল। বিশেষ করে ব্যাকগ্রাউন্ড মিউজিকটা ছিল গায়ে কাঁটা দেওয়ার মতো।",
-                        "bn_pron": "অনেস্টলি, আই ডিড! ভিজ্যুয়ালি অ্যান্ড সনিকালি ইট ওয়াজ অ্যান অ্যাবসলিউট মাস্টারক্লাস।"
+                        "bn_pron": "অনেস্টলি, আই ডিড! ভিজ্যুয়ালি অ্যান্ড সনিকালি ইট ওয়াজ অ্যান অ্যাবসলিউট Masterclass।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i did! visually and sonically, it was an absolute masterclass. ludwig göransson's soundtrack was breathtaking.",
                         "bn": "কোনো সন্দেহ নেই, হ্যাঁ দেখেছি! ভিজ্যুয়াল আর সাউন্ড ডিজাইনের দিক থেকে এটি এক মাস্টারপিস ছিল। বিশেষ করে ব্যাকগ্রাউন্ড মিউজিকটা ছিল গায়ে কাঁটা দেওয়ার মতো।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই ডিড! ভিজ্যুয়ালি অ্যান্ড সনিকালি ইট ওয়াজ অ্যান অ্যাবসলিউট মাস্টারক্লাস।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই ডিড! ভিজ্যুয়ালি অ্যান্ড সনিকালি ইট ওয়াজ অ্যান অ্যাবসলিউট Masterclass।"
                     }
                 ]
             },
@@ -13369,28 +13369,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Film Buff / তাহসিন",
                 "en": "The Trinity test scene was pure cinematic poetry! The silence before the blast shockwave gave me actual chills.",
-                "bn": "ট্রিনিটি টেস্টের দৃশ্যটি ছিল চলচ্চিত্রের খাঁটি কবিতা! বিস্ফোরণের শকওয়েভের আগের নিস্তব্ধতা আমার গায়ে কাঁটা দিয়েছিল।",
+                "bn": "ট্রিনিটি Test-এর দৃশ্যটি ছিল চলচ্চিত্রের খাঁটি কবিতা! বিস্ফোরণের শকওয়েভের আগের নিস্তব্ধতা আমার গায়ে কাঁটা দিয়েছিল।",
                 "ipa": "/ðə ˈtrɪnəti test siːn wɒz pjʊə ˌsɪnəˈmætɪk ˈpəʊətri ðə ˈsaɪləns bɪˈfɔː ðə blɑːst ˈʃɒkweɪv ɡeɪv miː ˈæktʃuəl tʃɪlz/",
-                "bn_pron": "দ্য ট্রিনিটি টেস্ট সিন ওয়াজ পিওর সিনেমাটিক পোয়েট্রি! দ্য সাইলেন্স গ্যাভ মি চিলস।",
+                "bn_pron": "দ্য ট্রিনিটি Test সিন ওয়াজ পিওর সিনেমাটিক পোয়েট্রি! দ্য সাইলেন্স গ্যাভ মি চিলস।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that the trinity test scene was pure cinematic poetry! the silence before the blast shockwave gave me actual chills.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: ট্রিনিটি টেস্টের দৃশ্যটি ছিল চলচ্চিত্রের খাঁটি কবিতা! বিস্ফোরণের শকওয়েভের আগের নিস্তব্ধতা আমার গায়ে কাঁটা দিয়েছিল।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট দ্য ট্রিনিটি টেস্ট সিন ওয়াজ পিওর সিনেমাটিক পোয়েট্রি! দ্য সাইলেন্স গ্যাভ মি চিলস।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: ট্রিনিটি Test-এর দৃশ্যটি ছিল চলচ্চিত্রের খাঁটি কবিতা! বিস্ফোরণের শকওয়েভের আগের নিস্তব্ধতা আমার গায়ে কাঁটা দিয়েছিল।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট দ্য ট্রিনিটি Test সিন ওয়াজ পিওর সিনেমাটিক পোয়েট্রি! দ্য সাইলেন্স গ্যাভ মি চিলস।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, the trinity test scene was pure cinematic poetry! the silence before the blast shockwave gave me actual chills.",
-                        "bn": "সত্যি বলতে: ট্রিনিটি টেস্টের দৃশ্যটি ছিল চলচ্চিত্রের খাঁটি কবিতা! বিস্ফোরণের শকওয়েভের আগের নিস্তব্ধতা আমার গায়ে কাঁটা দিয়েছিল।",
-                        "bn_pron": "অনেস্টলি, দ্য ট্রিনিটি টেস্ট সিন ওয়াজ পিওর সিনেমাটিক পোয়েট্রি! দ্য সাইলেন্স গ্যাভ মি চিলস।"
+                        "bn": "সত্যি বলতে: ট্রিনিটি Test-এর দৃশ্যটি ছিল চলচ্চিত্রের খাঁটি কবিতা! বিস্ফোরণের শকওয়েভের আগের নিস্তব্ধতা আমার গায়ে কাঁটা দিয়েছিল।",
+                        "bn_pron": "অনেস্টলি, দ্য ট্রিনিটি Test সিন ওয়াজ পিওর সিনেমাটিক পোয়েট্রি! দ্য সাইলেন্স গ্যাভ মি চিলস।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, the trinity test scene was pure cinematic poetry! the silence before the blast shockwave gave me actual chills.",
-                        "bn": "কোনো সন্দেহ নেই, ট্রিনিটি টেস্টের দৃশ্যটি ছিল চলচ্চিত্রের খাঁটি কবিতা! বিস্ফোরণের শকওয়েভের আগের নিস্তব্ধতা আমার গায়ে কাঁটা দিয়েছিল।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, দ্য ট্রিনিটি টেস্ট সিন ওয়াজ পিওর সিনেমাটিক পোয়েট্রি! দ্য সাইলেন্স গ্যাভ মি চিলস।"
+                        "bn": "কোনো সন্দেহ নেই, ট্রিনিটি Test-এর দৃশ্যটি ছিল চলচ্চিত্রের খাঁটি কবিতা! বিস্ফোরণের শকওয়েভের আগের নিস্তব্ধতা আমার গায়ে কাঁটা দিয়েছিল।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, দ্য ট্রিনিটি Test সিন ওয়াজ পিওর সিনেমাটিক পোয়েট্রি! দ্য সাইলেন্স গ্যাভ মি চিলস।"
                     }
                 ]
             },
@@ -13465,7 +13465,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "ওনার অভিনয় নিশ্চিতভাবেই অস্কার পাওয়ার মতো। তবে সময়ের তিনটি সমান্তরাল টাইমলাইন সামনে-পেছনে লাফানোর কারণে সাধারণ দর্শক সহজেই খেই হারিয়ে ফেলতে পারে।",
                 "ipa": "/hɪz ˈæktɪŋ wɒz ɪnˈdiːd ˈɒskə ˈwɜːði bʌt wɪð θriː nɒn ˈlɪniə ˈtaɪmlaɪnz ˈdʒʌmpɪŋ bæk ænd fɔːθ/",
                 "bn_pron": "হিজ অ্যাক্টিং ওয়াজ ইনডিড অস্কার ওর্দি। বাট উইথ থ্রি নন-লিনিয়ার টাইমলাইনস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -13557,26 +13557,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "I'd give it a solid 9.5 out of 10. A landmark historical epic. What about you?",
                 "bn": "আমি একে অনায়াসে ৯.৫ দেব। একটি ঐতিহাসিক মহাকাব্যিক সিনেমা। তোমার রেটিং কত?",
                 "ipa": "/aɪd ɡɪv ɪt ə ˈsɒlɪd naɪn pɔɪnt faɪv aʊt ɒv ten ə ˈlændmɑːk hɪˈstɒrɪkl ˈepɪk wɒt əˈbaʊt juː/",
-                "bn_pron": "আইড গিভ ইট আ সলিড নাইন পয়েন্ট ফাইভ আউট অফ টেন। ওয়াট অ্যাবাউট ইউ?",
+                "bn_pron": "আইড গিভ ইট আ সলিড নাইন Point ফাইভ আউট অফ টেন। ওয়াট অ্যাবাউট ইউ?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, i'd give it a solid 9.5 out of 10. a landmark historical epic. what about you?",
                         "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আমি একে অনায়াসে ৯.৫ দেব। একটি ঐতিহাসিক মহাকাব্যিক সিনেমা। তোমার রেটিং কত?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, আইড গিভ ইট আ সলিড নাইন পয়েন্ট ফাইভ আউট অফ টেন। ওয়াট অ্যাবাউট ইউ?"
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, আইড গিভ ইট আ সলিড নাইন Point ফাইভ আউট অফ টেন। ওয়াট অ্যাবাউট ইউ?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, i'd give it a solid 9.5 out of 10. a landmark historical epic. what about you?",
                         "bn": "কথার ছলে: ভালো কথা, আমি একে অনায়াসে ৯.৫ দেব। একটি ঐতিহাসিক মহাকাব্যিক সিনেমা। তোমার রেটিং কত?",
-                        "bn_pron": "বাই দ্য ওয়ে, আইড গিভ ইট আ সলিড নাইন পয়েন্ট ফাইভ আউট অফ টেন। ওয়াট অ্যাবাউট ইউ?"
+                        "bn_pron": "বাই দ্য ওয়ে, আইড গিভ ইট আ সলিড নাইন Point ফাইভ আউট অফ টেন। ওয়াট অ্যাবাউট ইউ?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: i'd give it a solid 9.5 out of 10. a landmark historical epic. what about you?",
                         "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আমি একে অনায়াসে ৯.৫ দেব। একটি ঐতিহাসিক মহাকাব্যিক সিনেমা। তোমার রেটিং কত?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: আইড গিভ ইট আ সলিড নাইন পয়েন্ট ফাইভ আউট অফ টেন। ওয়াট অ্যাবাউট ইউ?"
+                        "bn_pron": "কুইক কোয়েশ্চেন: আইড গিভ ইট আ সলিড নাইন Point ফাইভ আউট অফ টেন। ওয়াট অ্যাবাউট ইউ?"
                     }
                 ]
             },
@@ -13588,26 +13588,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "A respectable 8.5 for me! Flawless craft and sound, just slightly overlong. A must-watch regardless!",
                 "bn": "আমার পক্ষ থেকে সম্মানজনক ৮.৫! নির্মাণশৈলী ও শব্দ নিখুঁত, শুধু একটু বেশি দীর্ঘ। যাই হোক, এটা অবশ্য দেখার মতো সিনেমা!",
                 "ipa": "/ə rɪˈspektəbl eɪt pɔɪnt faɪv fɔː miː ˈflɔːləs krɑːft ænd saʊnd dʒʌst ˈslaɪtli ˌəʊvəˈlɒŋ ə mʌst wɒtʃ rɪˈɡɑːdləs/",
-                "bn_pron": "আ রেসপেক্টেবল এইট পয়েন্ট ফাইভ ফর মি! ফ্ললেস ক্রাফট অ্যান্ড সাউন্ড।",
+                "bn_pron": "আ রেসপেক্টেবল এইট Point ফাইভ ফর মি! ফ্ললেস ক্রাফট অ্যান্ড সাউন্ড।",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that a respectable 8.5 for me! flawless craft and sound, just slightly overlong. a must-watch regardless.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: আমার পক্ষ থেকে সম্মানজনক ৮.৫! নির্মাণশৈলী ও শব্দ নিখুঁত, শুধু একটু বেশি দীর্ঘ। যাই হোক, এটা অবশ্য দেখার মতো সিনেমা।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আ রেসপেক্টেবল এইট পয়েন্ট ফাইভ ফর মি! ফ্ললেস ক্রাফট অ্যান্ড সাউন্ড।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আ রেসপেক্টেবল এইট Point ফাইভ ফর মি! ফ্ললেস ক্রাফট অ্যান্ড সাউন্ড।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, a respectable 8.5 for me! flawless craft and sound, just slightly overlong. a must-watch regardless.",
                         "bn": "সত্যি বলতে: আমার পক্ষ থেকে সম্মানজনক ৮.৫! নির্মাণশৈলী ও শব্দ নিখুঁত, শুধু একটু বেশি দীর্ঘ। যাই হোক, এটা অবশ্য দেখার মতো সিনেমা।",
-                        "bn_pron": "অনেস্টলি, আ রেসপেক্টেবল এইট পয়েন্ট ফাইভ ফর মি! ফ্ললেস ক্রাফট অ্যান্ড সাউন্ড।"
+                        "bn_pron": "অনেস্টলি, আ রেসপেক্টেবল এইট Point ফাইভ ফর মি! ফ্ললেস ক্রাফট অ্যান্ড সাউন্ড।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, a respectable 8.5 for me! flawless craft and sound, just slightly overlong. a must-watch regardless.",
                         "bn": "কোনো সন্দেহ নেই, আমার পক্ষ থেকে সম্মানজনক ৮.৫! নির্মাণশৈলী ও শব্দ নিখুঁত, শুধু একটু বেশি দীর্ঘ। যাই হোক, এটা অবশ্য দেখার মতো সিনেমা।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আ রেসপেক্টেবল এইট পয়েন্ট ফাইভ ফর মি! ফ্ললেস ক্রাফট অ্যান্ড সাউন্ড।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আ রেসপেক্টেবল এইট Point ফাইভ ফর মি! ফ্ললেস ক্রাফট অ্যান্ড সাউন্ড।"
                     }
                 ]
             }
@@ -13666,9 +13666,9 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "level": "Intermediate",
         "category": "Services",
         "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "ফুড ডেলিভারি অ্যাপে খাবার আসার পর দেখা গেল বিফ বার্গারের বদলে চিকেন বার্গার এবং ফ্রেঞ্চ ফ্রাই মিসিং—রেস্তোরাঁর হেল্পলাইনে কল করে দ্রুত সংশোধনের কথোপকথন।",
+        "sceneDescription": "ফুড ডেলিভারি App-এ খাবার আসার পর দেখা গেল বিফ বার্গারের বদলে চিকেন বার্গার এবং ফ্রেঞ্চ ফ্রাই মিসিং—রেস্তোরাঁর হেল্পলাইনে কল করে দ্রুত সংশোধনের কথোপকথন।",
         "briefing": {
-            "setting": "রেস্তোরাঁ ডেলিভারি সাপোর্ট কল (Delivery Customer Helpline)",
+            "setting": "রেস্তোরাঁ ডেলিভারি Support কল (Delivery Customer Helpline)",
             "roleA": {
                 "name": "Hungry Customer",
                 "titleBn": "গ্রাহক (Farid)",
@@ -13828,7 +13828,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আহা! মনে হচ্ছে ডেলিভারি রাইডার নেওয়ার সময় অন্য এক কাস্টমারের ব্যাগের সাথে অদলবদল করে ফেলেছে। আমি টিকিটটি দেখছি।",
                 "ipa": "/əʊ dɪər ɪt lʊks laɪk ðə dɪˈlɪvəri ˈkʊriə swɒpt bæɡz wɪð əˈnʌðə ˈkʌstəmər æt ˈpɪkʌp/",
                 "bn_pron": "ওহ ডিয়ার! ইট লুকস লাইক দ্য ডেলিভারি কুরিয়ার সোয়াপড ব্যাগস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -13890,7 +13890,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আমি এই সেকেন্ডেই আমাদের শেফকে দিয়ে অগ্রাধিকার ভিত্তিতে তাজা বিফ বার্গার তৈরি করাচ্ছি। ভাজতে ৮ মিনিট লাগবে।",
                 "ipa": "/aɪ æm ˈhævɪŋ ˈaʊə ʃef prɪˈpeə jɔː freʃ biːf ˈbɜːɡəz ɒn praɪˈɒrəti raɪt ðɪs ˈsekənd/",
                 "bn_pron": "আই অ্যাম হ্যাভিং আওয়ার শেফ প্রিপেয়ার ফ্রেশ বিফ বার্গার্স অন প্রায়োরিটি।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -14040,11 +14040,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Can you text me the rider's live GPS tracking link?",
-                "bn": "রাইডারের লাইভ জিপিএস ট্র্যাকিং লিংকটি কি আমাকে মেসেজে পাঠানো যাবে?"
+                "bn": "রাইডারের Live জিপিএস ট্র্যাকিং Link-টি কি আমাকে মেসেজে পাঠানো যাবে?"
             },
             {
                 "en": "Will you also credit my delivery app wallet for the delay?",
-                "bn": "দেরির ক্ষতিপূরণ হিসেবে কি অ্যাপের ওয়ালেটে কোনো ক্রেডিট পয়েন্ট যোগ হবে?"
+                "bn": "দেরির ক্ষতিপূরণ হিসেবে কি App-এর ওয়ালেটে কোনো ক্রেডিট Point যোগ হবে?"
             },
             {
                 "en": "Could you provide your direct name in case the rider gets lost in our lane?",
@@ -14091,7 +14091,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "level": "Intermediate",
         "category": "Daily Life",
         "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "ফিটনেস জিমে নতুন ভর্তি হয়ে ট্রেইনারের কাছ থেকে প্রোপার স্কোয়াট ও ডেডলিফট ফরম শেখা, ইনজুরি এড়ানো এবং ৩ দিনের ওয়ার্কআউট স্প্লিট জানার কথপোকথন।",
+        "sceneDescription": "ফিটনেস জিমে নতুন ভর্তি হয়ে Trainer-এর কাছ থেকে প্রোপার স্কোয়াট ও ডেডলিফট ফরম শেখা, ইনজুরি এড়ানো এবং ৩ দিনের ওয়ার্কআউট স্প্লিট জানার কথপোকথন।",
         "briefing": {
             "setting": "ফিটনেস জিম ফ্লোর (Gym Weight Room)",
             "roleA": {
@@ -14101,12 +14101,12 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             "roleB": {
                 "name": "Gym Trainer",
-                "titleBn": "ফিটনেস ট্রেইনার (Coach Alex)",
+                "titleBn": "ফিটনেস Trainer (Coach Alex)",
                 "descBn": "ভুল ভঙ্গি শুধরে দিচ্ছেন ও ওয়ার্ম-আপ রুটিন বোঝাচ্ছেন"
             },
-            "overviewBn": "জিমে এক্সারসাইজ ফরম (Proper posture/form), সেট ও রেপস (3 sets of 10 reps), পেশির ক্লান্তি (Muscle soreness vs injury), এবং হাইড্রেটেড থাকা ইংরেজিতে সাবলীলভাবে বলতে পারা দরকার।",
+            "overviewBn": "জিমে এক্সারসাইজ ফরম (Proper posture/form), Set ও রেপস (3 sets of 10 reps), পেশির ক্লান্তি (Muscle soreness vs injury), এবং হাইড্রেটেড থাকা ইংরেজিতে সাবলীলভাবে বলতে পারা দরকার।",
             "politenessTips": [
-                "ট্রেইনারকে বলতে পারেন: 'Coach, could you critique my squat posture to make sure I don't injure my lower back?'",
+                "Trainer-কে বলতে পারেন: 'Coach, could you critique my squat posture to make sure I don't injure my lower back?'",
                 "ওজন স্পট করতে অনুরোধ করুন: 'Could you please spot me on this last heavy bench press set?'",
                 "পরামর্শের জন্য ধন্যবাদ জানান: 'Thank you for correcting my foot placement!'"
             ],
@@ -14123,7 +14123,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 },
                 {
                     "word": "Sets and reps",
-                    "meaning": "ব্যায়ামের সেট এবং প্রতি সেটে উঠানোর সংখ্যা (পুনরাবৃত্তি)",
+                    "meaning": "ব্যায়ামের Set এবং প্রতি Set-এ উঠানোর সংখ্যা (পুনরাবৃত্তি)",
                     "pron": "সেটস অ্যান্ড রেপস"
                 },
                 {
@@ -14191,7 +14191,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "খুশি হয়েই দেখব তানভীর! ভারী ওজনের আগে সবসময়ই সঠিক ভঙ্গি জরুরি। প্রথমে খালি গায়ে পাঁচটি বডিওয়েট স্কোয়াট দিয়ে দেখাও।",
                 "ipa": "/ˈɡlædli tænˈvɪə seɪf fɔːm ˈɔːlweɪz kʌmz bɪˈfɔː ˈhevi weɪt ʃəʊ miː faɪv ˈbɒdiweɪt reps fɜːst/",
                 "bn_pron": "গ্ল্যাডলি তানভীর! সেইফ ফর্ম অলওয়েজ কামস বিফোর হেভি ওয়েইট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -14253,7 +14253,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "গভীরতা ঠিক আছে, তবে ওঠার সময় হাঁটু ভেতরের দিকে দুমড়ে যাচ্ছে। পায়ের পাতা ৩০ ডিগ্রিতে ছড়িয়ে হাঁটু বাইরের দিকে ঠেলো।",
                 "ipa": "/jɔː depθ ɪz ɡʊd bʌt jɔː niːz ɑː ˈkeɪvɪŋ ˈɪnwədz ˈslaɪtli kiːp jɔː təʊz fleəd aʊt/",
                 "bn_pron": "ইউর ডেপথ ইজ গুড, বাট ইউর নীজ আর কেইভিং ইনওয়ার্ডস স্লাইটলি।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -14315,7 +14315,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "একদম নিখুঁত! এটা ছিল ছবির মতো পারফেক্ট স্কোয়াট। পুরো মুভমেন্টের সময় পেট শক্ত এবং বুক সোজা রাখবে।",
                 "ipa": "/ˈbɪŋɡəʊ ðæt wɒz ə ˈpɪktʃə ˈpɜːfɪkt skwɒt kiːp jɔː kɔː taɪt ænd tʃest ˈʌpraɪt/",
                 "bn_pron": "বিঙ্গো! দ্যাট ওয়াজ আ পিকচার-পারফেক্ট স্কোয়াট। কীপ ইউর কোর টাইট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -14343,28 +14343,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Member / তানভীর",
                 "en": "How many sets and reps should I perform as a beginner building baseline strength?",
-                "bn": "বেসিক শক্তি তৈরির জন্য একজন নতুন হিসেবে আমার কত সেট এবং কত রেপস দেওয়া উচিত?",
+                "bn": "Basic শক্তি তৈরির জন্য একজন নতুন হিসেবে আমার কত Set এবং কত রেপস দেওয়া উচিত?",
                 "ipa": "/haʊ ˈmeni sets ænd reps ʃʊd aɪ pəˈfɔːm æz ə bɪˈɡɪnə ˈbɪldɪŋ ˈbeɪslaɪn streŋθ/",
-                "bn_pron": "হাউ মেনি সেটস অ্যান্ড রেপস শুড আই পারফর্ম অ্যাজ আ বিগিনার?",
+                "bn_pron": "হাউ মেনি সেটস অ্যান্ড রেপস শুড আই পারফর্ম অ্যাজ আ Beginner?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, how many sets and reps should i perform as a beginner building baseline strength?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, বেসিক শক্তি তৈরির জন্য একজন নতুন হিসেবে আমার কত সেট এবং কত রেপস দেওয়া উচিত?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, হাউ মেনি সেটস অ্যান্ড রেপস শুড আই পারফর্ম অ্যাজ আ বিগিনার?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, Basic শক্তি তৈরির জন্য একজন নতুন হিসেবে আমার কত Set এবং কত রেপস দেওয়া উচিত?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, হাউ মেনি সেটস অ্যান্ড রেপস শুড আই পারফর্ম অ্যাজ আ Beginner?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, how many sets and reps should i perform as a beginner building baseline strength?",
-                        "bn": "কথার ছলে: ভালো কথা, বেসিক শক্তি তৈরির জন্য একজন নতুন হিসেবে আমার কত সেট এবং কত রেপস দেওয়া উচিত?",
-                        "bn_pron": "বাই দ্য ওয়ে, হাউ মেনি সেটস অ্যান্ড রেপস শুড আই পারফর্ম অ্যাজ আ বিগিনার?"
+                        "bn": "কথার ছলে: ভালো কথা, Basic শক্তি তৈরির জন্য একজন নতুন হিসেবে আমার কত Set এবং কত রেপস দেওয়া উচিত?",
+                        "bn_pron": "বাই দ্য ওয়ে, হাউ মেনি সেটস অ্যান্ড রেপস শুড আই পারফর্ম অ্যাজ আ Beginner?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: how many sets and reps should i perform as a beginner building baseline strength?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—বেসিক শক্তি তৈরির জন্য একজন নতুন হিসেবে আমার কত সেট এবং কত রেপস দেওয়া উচিত?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: হাউ মেনি সেটস অ্যান্ড রেপস শুড আই পারফর্ম অ্যাজ আ বিগিনার?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—Basic শক্তি তৈরির জন্য একজন নতুন হিসেবে আমার কত Set এবং কত রেপস দেওয়া উচিত?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: হাউ মেনি সেটস অ্যান্ড রেপস শুড আই পারফর্ম অ্যাজ আ Beginner?"
                     }
                 ]
             },
@@ -14374,27 +14374,27 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Coach / কোচ",
                 "en": "Aim for three sets of 8 to 10 reps with a controlled 2-second descent. Rest 90 seconds between sets.",
-                "bn": "ধীরে ধীরে ২ সেকেন্ড ধরে নিচে নেমে ৮ থেকে ১০ রেপসের মোট ৩টি সেট দাও। প্রতি সেটের মাঝে ৯০ সেকেন্ড বিশ্রাম নেবে।",
+                "bn": "ধীরে ধীরে ২ সেকেন্ড ধরে নিচে নেমে ৮ থেকে ১০ রেপসের মোট ৩টি Set দাও। প্রতি Set-এর মাঝে ৯০ সেকেন্ড বিশ্রাম নেবে।",
                 "ipa": "/eɪm fɔː θriː sets ɒv eɪt tuː ten reps wɪð ə kənˈtrəʊld tuː ˈsekənd dɪˈsent/",
                 "bn_pron": "এইম ফর থ্রি সেটস অফ এইট টু টেন রেপস উইথ আ কন্ট্রোল্ড ডিসেন্ট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that aim for three sets of 8 to 10 reps with a controlled 2-second descent. rest 90 seconds between sets.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: ধীরে ধীরে ২ সেকেন্ড ধরে নিচে নেমে ৮ থেকে ১০ রেপসের মোট ৩টি সেট দাও। প্রতি সেটের মাঝে ৯০ সেকেন্ড বিশ্রাম নেবে।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: ধীরে ধীরে ২ সেকেন্ড ধরে নিচে নেমে ৮ থেকে ১০ রেপসের মোট ৩টি Set দাও। প্রতি Set-এর মাঝে ৯০ সেকেন্ড বিশ্রাম নেবে।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট এইম ফর থ্রি সেটস অফ এইট টু টেন রেপস উইথ আ কন্ট্রোল্ড ডিসেন্ট।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, aim for three sets of 8 to 10 reps with a controlled 2-second descent. rest 90 seconds between sets.",
-                        "bn": "সত্যি বলতে: ধীরে ধীরে ২ সেকেন্ড ধরে নিচে নেমে ৮ থেকে ১০ রেপসের মোট ৩টি সেট দাও। প্রতি সেটের মাঝে ৯০ সেকেন্ড বিশ্রাম নেবে।",
+                        "bn": "সত্যি বলতে: ধীরে ধীরে ২ সেকেন্ড ধরে নিচে নেমে ৮ থেকে ১০ রেপসের মোট ৩টি Set দাও। প্রতি Set-এর মাঝে ৯০ সেকেন্ড বিশ্রাম নেবে।",
                         "bn_pron": "অনেস্টলি, এইম ফর থ্রি সেটস অফ এইট টু টেন রেপস উইথ আ কন্ট্রোল্ড ডিসেন্ট।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, aim for three sets of 8 to 10 reps with a controlled 2-second descent. rest 90 seconds between sets.",
-                        "bn": "কোনো সন্দেহ নেই, ধীরে ধীরে ২ সেকেন্ড ধরে নিচে নেমে ৮ থেকে ১০ রেপসের মোট ৩টি সেট দাও। প্রতি সেটের মাঝে ৯০ সেকেন্ড বিশ্রাম নেবে।",
+                        "bn": "কোনো সন্দেহ নেই, ধীরে ধীরে ২ সেকেন্ড ধরে নিচে নেমে ৮ থেকে ১০ রেপসের মোট ৩টি Set দাও। প্রতি Set-এর মাঝে ৯০ সেকেন্ড বিশ্রাম নেবে।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, এইম ফর থ্রি সেটস অফ এইট টু টেন রেপস উইথ আ কন্ট্রোল্ড ডিসেন্ট।"
                     }
                 ]
@@ -14518,7 +14518,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "imageUrl": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=800&q=80",
         "sceneDescription": "মাসিক বেতন পাওয়ার পর ড্রয়িংরুমে বসে জীবনসঙ্গী বা বন্ধুর সাথে ৫০-৩০-২০ বাজেট রুল, ইমার্জেন্সি ফান্ড এবং ইনডেক্স ফান্ডে সঞ্চয় নিয়ে গঠনমূলক আলোচনা।",
         "briefing": {
-            "setting": "ড্রয়িংরুমের প্ল্যানিং সেশন (Cozy Home Study Desk)",
+            "setting": "ড্রয়িংরুমের প্ল্যানিং Session (Cozy Home Study Desk)",
             "roleA": {
                 "name": "Planner",
                 "titleBn": "অর্থপরিকল্পক (Imtiaz)",
@@ -14526,8 +14526,8 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             "roleB": {
                 "name": "Partner",
-                "titleBn": "পার্টনার বা বন্ধু (Samira)",
-                "descBn": "দৈনন্দিন অপ্রয়োজনীয় সাবস্ক্রিপশন ও ফুড ডেলিভারি কমানোর প্ল্যান করছেন"
+                "titleBn": "Partner বা বন্ধু (Samira)",
+                "descBn": "দৈনন্দিন অপ্রয়োজনীয় Subscription ও ফুড ডেলিভারি কমানোর Plan করছেন"
             },
             "overviewBn": "টাকা-পয়সা ও বাজেট নিয়ে কথা বলার সময় ইনকাম ও এক্সপেন্স (Income vs Expenses), জরুরি তহবিল (Emergency fund), এবং ভবিষ্যৎ বিনিয়োগ (Index funds / Savings) স্পষ্ট ইংরেজি পরিভাষায় প্রকাশ করা আধুনিক জীবনের অন্যতম দক্ষতা।",
             "politenessTips": [
@@ -14584,26 +14584,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Samira, now that our monthly paychecks have arrived, let's review our household budget for next month.",
                 "bn": "সামীরা, যেহেতু আমাদের দুজনের মাসিক বেতন অ্যাকাউন্টে ঢুকেছে, চলো সামনের মাসের পারিবারিক বাজেটটা একটু সাজাই।",
                 "ipa": "/səˈmɪərə naʊ ðæt ˈaʊə ˈmʌnθli ˈpeɪtʃeks hæv əˈraɪvd lets rɪˈvjuː ˈaʊə ˈhaʊshəʊld ˈbʌdʒɪt/",
-                "bn_pron": "সামীরা, নাও দ্যাট আওয়ার মান্থলি পেইচেকস হ্যাভ অ্যারাইভড, লেটস রিভিউ আওয়ার বাজেট।",
+                "bn_pron": "সামীরা, নাও দ্যাট আওয়ার মান্থলি পেইচেকস হ্যাভ অ্যারাইভড, লেটস Review আওয়ার বাজেট।",
                 "continuationTip": "💡 শুরুর কৌশল: একবারে কাজের কথায় না গিয়ে বিনয়ের সাথে পরিস্থিতির প্রেক্ষাপট তুলে ধরে কথা শুরু করা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that samira, now that our monthly paychecks have arrived, let's review our household budget for next month.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: সামীরা, যেহেতু আমাদের দুজনের মাসিক বেতন অ্যাকাউন্টে ঢুকেছে, চলো সামনের মাসের পারিবারিক বাজেটটা একটু সাজাই।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট সামীরা, নাও দ্যাট আওয়ার মান্থলি পেইচেকস হ্যাভ অ্যারাইভড, লেটস রিভিউ আওয়ার বাজেট।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট সামীরা, নাও দ্যাট আওয়ার মান্থলি পেইচেকস হ্যাভ অ্যারাইভড, লেটস Review আওয়ার বাজেট।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, samira, now that our monthly paychecks have arrived, let's review our household budget for next month.",
                         "bn": "সত্যি বলতে: সামীরা, যেহেতু আমাদের দুজনের মাসিক বেতন অ্যাকাউন্টে ঢুকেছে, চলো সামনের মাসের পারিবারিক বাজেটটা একটু সাজাই।",
-                        "bn_pron": "অনেস্টলি, সামীরা, নাও দ্যাট আওয়ার মান্থলি পেইচেকস হ্যাভ অ্যারাইভড, লেটস রিভিউ আওয়ার বাজেট।"
+                        "bn_pron": "অনেস্টলি, সামীরা, নাও দ্যাট আওয়ার মান্থলি পেইচেকস হ্যাভ অ্যারাইভড, লেটস Review আওয়ার বাজেট।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, samira, now that our monthly paychecks have arrived, let's review our household budget for next month.",
                         "bn": "কোনো সন্দেহ নেই, সামীরা, যেহেতু আমাদের দুজনের মাসিক বেতন অ্যাকাউন্টে ঢুকেছে, চলো সামনের মাসের পারিবারিক বাজেটটা একটু সাজাই।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, সামীরা, নাও দ্যাট আওয়ার মান্থলি পেইচেকস হ্যাভ অ্যারাইভড, লেটস রিভিউ আওয়ার বাজেট।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, সামীরা, নাও দ্যাট আওয়ার মান্থলি পেইচেকস হ্যাভ অ্যারাইভড, লেটস Review আওয়ার বাজেট।"
                     }
                 ]
             },
@@ -14616,7 +14616,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "দারুণ আইডিয়া। ব্যাংক স্টেটমেন্টে দেখলাম, গত মাসে আমাদের ফুড ডেলিভারি আর উবার রাইডের খরচ ২৫% বেড়ে গিয়েছিল।",
                 "ipa": "/ɡreɪt aɪˈdɪə ˈlʊkɪŋ æt ˈaʊə bæŋk ˈsteɪtmənt ˈaʊə fuːd dɪˈlɪvəri ænd raɪd ˈʃeərɪŋ ɪkˈspensɪz spaɪkt/",
                 "bn_pron": "গ্রেট আইডিয়া। আওয়ার ফুড ডেলিভারি অ্যান্ড রাইড শেয়ারিং এক্সপেন্সেস স্পাইকড।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -14644,7 +14644,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Imtiaz / ইমতিয়াজ",
                 "en": "I noticed that too. What if we adopt the classic 50-30-20 budgeting principle starting this month?",
-                "bn": "আমিও ওটা খেয়াল করেছি। এই মাস থেকে আমরা যদি বিখ্যাত ৫০-৩০-২০ বাজেটিং ফর্মুলা মেনে চলি কেমন হয়?",
+                "bn": "আমিও ওটা খেয়াল করেছি। এই মাস থেকে আমরা যদি বিখ্যাত ৫০-৩০-২০ বাজেটিং Formula মেনে চলি কেমন হয়?",
                 "ipa": "/aɪ ˈnəʊtɪst ðæt tuː wɒt ɪf wiː əˈdɒpt ðə ˈklæsɪk ˈfɪfti ˈθɜːti ˈtwenti ˈbʌdʒɪtɪŋ ˈprɪnsəpl/",
                 "bn_pron": "আই নোটিসড দ্যাট টু। ওয়াট ইফ উই অ্যাডপ্ট দ্য ক্লাসিক ফিফটি থার্টি টোয়েন্টি প্রিন্সিপল?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
@@ -14652,19 +14652,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, i noticed that too. what if we adopt the classic 50-30-20 budgeting principle starting this month?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আমিও ওটা খেয়াল করেছি। এই মাস থেকে আমরা যদি বিখ্যাত ৫০-৩০-২০ বাজেটিং ফর্মুলা মেনে চলি কেমন হয়?",
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, আমিও ওটা খেয়াল করেছি। এই মাস থেকে আমরা যদি বিখ্যাত ৫০-৩০-২০ বাজেটিং Formula মেনে চলি কেমন হয়?",
                         "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, আই নোটিসড দ্যাট টু। ওয়াট ইফ উই অ্যাডপ্ট দ্য ক্লাসিক ফিফটি থার্টি টোয়েন্টি প্রিন্সিপল?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, i noticed that too. what if we adopt the classic 50-30-20 budgeting principle starting this month?",
-                        "bn": "কথার ছলে: ভালো কথা, আমিও ওটা খেয়াল করেছি। এই মাস থেকে আমরা যদি বিখ্যাত ৫০-৩০-২০ বাজেটিং ফর্মুলা মেনে চলি কেমন হয়?",
+                        "bn": "কথার ছলে: ভালো কথা, আমিও ওটা খেয়াল করেছি। এই মাস থেকে আমরা যদি বিখ্যাত ৫০-৩০-২০ বাজেটিং Formula মেনে চলি কেমন হয়?",
                         "bn_pron": "বাই দ্য ওয়ে, আই নোটিসড দ্যাট টু। ওয়াট ইফ উই অ্যাডপ্ট দ্য ক্লাসিক ফিফটি থার্টি টোয়েন্টি প্রিন্সিপল?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: i noticed that too. what if we adopt the classic 50-30-20 budgeting principle starting this month?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আমিও ওটা খেয়াল করেছি। এই মাস থেকে আমরা যদি বিখ্যাত ৫০-৩০-২০ বাজেটিং ফর্মুলা মেনে চলি কেমন হয়?",
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—আমিও ওটা খেয়াল করেছি। এই মাস থেকে আমরা যদি বিখ্যাত ৫০-৩০-২০ বাজেটিং Formula মেনে চলি কেমন হয়?",
                         "bn_pron": "কুইক কোয়েশ্চেন: আই নোটিসড দ্যাট টু। ওয়াট ইফ উই অ্যাডপ্ট দ্য ক্লাসিক ফিফটি থার্টি টোয়েন্টি প্রিন্সিপল?"
                     }
                 ]
@@ -14789,7 +14789,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -14802,7 +14802,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "শেয়ার বাজারের ঝুঁকি নেওয়ার মানসিক চাপ ছাড়াই দীর্ঘমেয়াদে ইনডেক্স ফান্ড চমৎকার চক্রবৃদ্ধি প্রবৃদ্ধি নিশ্চিত করে।",
                 "ipa": "/ˈɪndeks fʌndz prəˈvaɪd kənˈsɪstənt ˈkɒmpaʊnd ɡrəʊθ ˈəʊvə ðə lɒŋ rʌn/",
                 "bn_pron": "ইনডেক্স ফান্ডস প্রোভাইড কনসিস্টেন্ট কম্পাউন্ড গ্রোথ ওভার দ্য লং রান।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -14832,26 +14832,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Exactly. Let's set up an automated bank transfer on payday so we 'pay ourselves first' before spending.",
                 "bn": "ঠিক তাই। বেতন পাওয়ার দিনেই চলো অটোমেটিক ব্যাংক ট্রান্সফার চালু করে দিই, যাতে খরচের আগেই সঞ্চয় নিশ্চিত হয়ে যায়।",
                 "ipa": "/ɪɡˈzæktli lets set ʌp ən ˈɔːtəmeɪtɪd bæŋk trænsˈfɜːr ɒn ˈpeɪdeɪ səʊ wiː peɪ ˌaʊəˈselvz fɜːst/",
-                "bn_pron": "এক্স্যাক্টলি। লেটস সেট আপ অ্যান অটোমেটেড ব্যাংক ট্রান্সফার অন পেইডেই।",
+                "bn_pron": "এক্স্যাক্টলি। লেটস Set আপ অ্যান অটোমেটেড ব্যাংক ট্রান্সফার অন পেইডেই।",
                 "continuationTip": "💡 উইন-উইন প্রস্তাব: গঠনমূলক সমাধানের দিকে কথা এগিয়ে নিয়ে উভয়ের সম্মত হওয়া সহজ করা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that exactly. let's set up an automated bank transfer on payday so we 'pay ourselves first' before spending.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: ঠিক তাই। বেতন পাওয়ার দিনেই চলো অটোমেটিক ব্যাংক ট্রান্সফার চালু করে দিই, যাতে খরচের আগেই সঞ্চয় নিশ্চিত হয়ে যায়।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট এক্স্যাক্টলি। লেটস সেট আপ অ্যান অটোমেটেড ব্যাংক ট্রান্সফার অন পেইডেই।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট এক্স্যাক্টলি। লেটস Set আপ অ্যান অটোমেটেড ব্যাংক ট্রান্সফার অন পেইডেই।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, exactly. let's set up an automated bank transfer on payday so we 'pay ourselves first' before spending.",
                         "bn": "সত্যি বলতে: ঠিক তাই। বেতন পাওয়ার দিনেই চলো অটোমেটিক ব্যাংক ট্রান্সফার চালু করে দিই, যাতে খরচের আগেই সঞ্চয় নিশ্চিত হয়ে যায়।",
-                        "bn_pron": "অনেস্টলি, এক্স্যাক্টলি। লেটস সেট আপ অ্যান অটোমেটেড ব্যাংক ট্রান্সফার অন পেইডেই।"
+                        "bn_pron": "অনেস্টলি, এক্স্যাক্টলি। লেটস Set আপ অ্যান অটোমেটেড ব্যাংক ট্রান্সফার অন পেইডেই।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -14890,7 +14890,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Should we cancel unused streaming subscriptions like Netflix or Spotify Family?",
-                "bn": "অব্যবহৃত যেসব স্ট্রিমিং সাবস্ক্রিপশন আছে সেগুলো কি বাতিল করে দেওয়া উচিত?"
+                "bn": "অব্যবহৃত যেসব স্ট্রিমিং Subscription আছে সেগুলো কি বাতিল করে দেওয়া উচিত?"
             },
             {
                 "en": "What percentage of our portfolio should be allocated toward precious metals like gold?",
@@ -14898,7 +14898,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Let's review our budget monthly on the first Sunday of every month to stay accountable.",
-                "bn": "জবাবদিহিতা বজায় রাখতে প্রতি মাসের প্রথম রবিবারে চলো আমরা বাজেট রিভিউ করি।"
+                "bn": "জবাবদিহিতা বজায় রাখতে প্রতি মাসের প্রথম রবিবারে চলো আমরা বাজেট Review করি।"
             }
         ],
         "closers": [
@@ -14908,7 +14908,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Setting up the automated savings transfer right now on my phone. Done!",
-                "bn": "মোবাইল ব্যাংকিং অ্যাপে অটোমেটেড ট্রান্সফার এইমাত্র সেট করে ফেললাম। ডান!"
+                "bn": "মোবাইল ব্যাংকিং App-এ অটোমেটেড ট্রান্সফার এইমাত্র Set করে ফেললাম। ডান!"
             },
             {
                 "en": "Here's to financial independence and stress-free living! Cheers.",
@@ -14986,7 +14986,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "starters": [
             {
                 "en": "Hey Zeeshan, do you have five minutes to chat in private? I'd love to clear the air about yesterday's presentation.",
-                "bn": "হেই জীশান, একটু একান্তে কথা বলার মতো ৫ মিনিট সময় হবে? গতকালের প্রেজেন্টেশন নিয়ে ভুল বোঝাবুঝিটা দূর করতে চাই।",
+                "bn": "হেই জীশান, একটু একান্তে কথা বলার মতো ৫ মিনিট সময় হবে? গতকালের Presentation নিয়ে ভুল বোঝাবুঝিটা দূর করতে চাই।",
                 "tip": "ভুল বোঝাবুঝি দূর করার সেরা সূচনা।"
             },
             {
@@ -15007,7 +15007,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Naveed / নাভীদ",
                 "en": "Hey Zeeshan, thanks for stepping into this meeting room with me. I wanted to clear the air about yesterday's client pitch.",
-                "bn": "হেই জীশান, আমার সাথে মিটিং রুমে আসার জন্য ধন্যবাদ। গতকালের ক্লায়েন্ট প্রেজেন্টেশনের ভুল বোঝাবুঝিটা একটু পরিষ্কার করতে চাই।",
+                "bn": "হেই জীশান, আমার সাথে মিটিং রুমে আসার জন্য ধন্যবাদ। গতকালের ক্লায়েন্ট Presentation-এর ভুল বোঝাবুঝিটা একটু পরিষ্কার করতে চাই।",
                 "ipa": "/heɪ ziːˈʃɑːn θæŋks fɔː ˈstepɪŋ ˈɪntuː ðɪs ˈmiːtɪŋ ruːm wɪð miː aɪ ˈwɒntɪd tuː klɪə ðə eə/",
                 "bn_pron": "হেই জীশান, থ্যাংকস ফর স্টেপিং ইনটু দিস মিটিং রুম। আই ওয়ান্টেড টু ক্লিয়ার দ্য এয়ার।",
                 "continuationTip": "💡 শুরুর কৌশল: একবারে কাজের কথায় না গিয়ে বিনয়ের সাথে পরিস্থিতির প্রেক্ষাপট তুলে ধরে কথা শুরু করা হয়েছে।",
@@ -15015,7 +15015,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Good day, Zeeshan, thanks for stepping into this meeting room with me. I wanted to clear the air about yesterday's client pitch.",
-                        "bn": "মার্জিত অভিবাদন: হেই জীশান, আমার সাথে মিটিং রুমে আসার জন্য ধন্যবাদ। গতকালের ক্লায়েন্ট প্রেজেন্টেশনের ভুল বোঝাবুঝিটা একটু পরিষ্কার করতে চাই।",
+                        "bn": "মার্জিত অভিবাদন: হেই জীশান, আমার সাথে মিটিং রুমে আসার জন্য ধন্যবাদ। গতকালের ক্লায়েন্ট Presentation-এর ভুল বোঝাবুঝিটা একটু পরিষ্কার করতে চাই।",
                         "bn_pron": "গুড ডে, হেই জীশান, থ্যাংকস ফর স্টেপিং ইনটু দিস মিটিং রুম। আই ওয়ান্টেড টু ক্লিয়ার দ্য এয়ার।"
                     },
                     {
@@ -15028,7 +15028,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -15131,28 +15131,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Naveed / নাভীদ",
                 "en": "The client suddenly fired an unexpected discount question, and in the heat of the moment I reacted instinctively instead of passing the mic to you.",
-                "bn": "ক্লায়েন্ট হঠাৎ ডিসকাউন্ট নিয়ে অপ্রত্যাশিত প্রশ্ন করায় ওই মুহূর্তের তাড়নায় তোমাকে সুযোগ না দিয়ে আমি নিজে স্বয়ংক্রিয়ভাবে উত্তর দিয়ে ফেলেছিলাম।",
+                "bn": "ক্লায়েন্ট হঠাৎ Discount নিয়ে অপ্রত্যাশিত প্রশ্ন করায় ওই মুহূর্তের তাড়নায় তোমাকে সুযোগ না দিয়ে আমি নিজে স্বয়ংক্রিয়ভাবে উত্তর দিয়ে ফেলেছিলাম।",
                 "ipa": "/ðə ˈklaɪənt ˈsʌdənli ˈfaɪəd ən ˌʌnɪkˈspektɪd ˈdɪskaʊnt ˈkwestʃən ænd ɪn ðə hiːt ɒv ðə ˈməʊmənt/",
-                "bn_pron": "দ্য ক্লায়েন্ট সাডেনলি ফায়ার্ড অ্যান আনএক্সপেক্টেড ডিসকাউন্ট কোশ্চেন।",
+                "bn_pron": "দ্য ক্লায়েন্ট সাডেনলি ফায়ার্ড অ্যান আনএক্সপেক্টেড Discount কোশ্চেন।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that the client suddenly fired an unexpected discount question, and in the heat of the moment i reacted instinctively instead of passing the mic to you.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: ক্লায়েন্ট হঠাৎ ডিসকাউন্ট নিয়ে অপ্রত্যাশিত প্রশ্ন করায় ওই মুহূর্তের তাড়নায় তোমাকে সুযোগ না দিয়ে আমি নিজে স্বয়ংক্রিয়ভাবে উত্তর দিয়ে ফেলেছিলাম।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট দ্য ক্লায়েন্ট সাডেনলি ফায়ার্ড অ্যান আনএক্সপেক্টেড ডিসকাউন্ট কোশ্চেন।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: ক্লায়েন্ট হঠাৎ Discount নিয়ে অপ্রত্যাশিত প্রশ্ন করায় ওই মুহূর্তের তাড়নায় তোমাকে সুযোগ না দিয়ে আমি নিজে স্বয়ংক্রিয়ভাবে উত্তর দিয়ে ফেলেছিলাম।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট দ্য ক্লায়েন্ট সাডেনলি ফায়ার্ড অ্যান আনএক্সপেক্টেড Discount কোশ্চেন।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, the client suddenly fired an unexpected discount question, and in the heat of the moment i reacted instinctively instead of passing the mic to you.",
-                        "bn": "সত্যি বলতে: ক্লায়েন্ট হঠাৎ ডিসকাউন্ট নিয়ে অপ্রত্যাশিত প্রশ্ন করায় ওই মুহূর্তের তাড়নায় তোমাকে সুযোগ না দিয়ে আমি নিজে স্বয়ংক্রিয়ভাবে উত্তর দিয়ে ফেলেছিলাম।",
-                        "bn_pron": "অনেস্টলি, দ্য ক্লায়েন্ট সাডেনলি ফায়ার্ড অ্যান আনএক্সপেক্টেড ডিসকাউন্ট কোশ্চেন।"
+                        "bn": "সত্যি বলতে: ক্লায়েন্ট হঠাৎ Discount নিয়ে অপ্রত্যাশিত প্রশ্ন করায় ওই মুহূর্তের তাড়নায় তোমাকে সুযোগ না দিয়ে আমি নিজে স্বয়ংক্রিয়ভাবে উত্তর দিয়ে ফেলেছিলাম।",
+                        "bn_pron": "অনেস্টলি, দ্য ক্লায়েন্ট সাডেনলি ফায়ার্ড অ্যান আনএক্সপেক্টেড Discount কোশ্চেন।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, the client suddenly fired an unexpected discount question, and in the heat of the moment i reacted instinctively instead of passing the mic to you.",
-                        "bn": "কোনো সন্দেহ নেই, ক্লায়েন্ট হঠাৎ ডিসকাউন্ট নিয়ে অপ্রত্যাশিত প্রশ্ন করায় ওই মুহূর্তের তাড়নায় তোমাকে সুযোগ না দিয়ে আমি নিজে স্বয়ংক্রিয়ভাবে উত্তর দিয়ে ফেলেছিলাম।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, দ্য ক্লায়েন্ট সাডেনলি ফায়ার্ড অ্যান আনএক্সপেক্টেড ডিসকাউন্ট কোশ্চেন।"
+                        "bn": "কোনো সন্দেহ নেই, ক্লায়েন্ট হঠাৎ Discount নিয়ে অপ্রত্যাশিত প্রশ্ন করায় ওই মুহূর্তের তাড়নায় তোমাকে সুযোগ না দিয়ে আমি নিজে স্বয়ংক্রিয়ভাবে উত্তর দিয়ে ফেলেছিলাম।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, দ্য ক্লায়েন্ট সাডেনলি ফায়ার্ড অ্যান আনএক্সপেক্টেড Discount কোশ্চেন।"
                     }
                 ]
             },
@@ -15165,7 +15165,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "বুঝতে পেরেছি। বড় মিটিংয়ে এমন তাৎক্ষণিক প্রতিক্রিয়া হতেই পারে। মনমরা না থেকে আমিও আরও স্বাভাবিকভাবে কথাটি তুলে ধরতে পারতাম।",
                 "ipa": "/aɪ siː ɪn haɪ steɪks ˈmiːtɪŋz kwɪk riˈækʃnz ˈhæpən aɪ kʊd hæv ˈɔːlsəʊ ˌɪntəˈviːnd mɔː ˈsmuːðli/",
                 "bn_pron": "আই সি। ইন হাই-স্টেকস মিটিংস, কুইক রিঅ্যাকশনস হ্যাপেন।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -15195,26 +15195,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "How can we structure future meetings so we operate as a completely unified, bulletproof tag-team?",
                 "bn": "ভবিষ্যতের মিটিংগুলোতে আমরা কীভাবে প্রস্তুত থাকতে পারি যাতে আমরা দুজন নিখুঁত ও চমৎকার টিম হিসেবে পারফর্ম করতে পারি?",
                 "ipa": "/haʊ kæn wiː ˈstrʌktʃə ˈfjuːtʃə ˈmiːtɪŋz səʊ wiː ˈɒpəreɪt æz ə kəmˈpliːtli ˈjuːnɪfaɪd ˈbʊlɪtpruːf tæɡ tiːm/",
-                "bn_pron": "হাউ ক্যান উই স্ট্রাকচার ফিউচার মিটিংস সো উই অপারেট অ্যাজ আ ইউনিফাইড ট্যাগ-টিম?",
+                "bn_pron": "হাউ ক্যান উই Structure ফিউচার মিটিংস সো উই অপারেট অ্যাজ আ ইউনিফাইড ট্যাগ-টিম?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, how can we structure future meetings so we operate as a completely unified, bulletproof tag-team?",
                         "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, ভবিষ্যতের মিটিংগুলোতে আমরা কীভাবে প্রস্তুত থাকতে পারি যাতে আমরা দুজন নিখুঁত ও চমৎকার টিম হিসেবে পারফর্ম করতে পারি?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, হাউ ক্যান উই স্ট্রাকচার ফিউচার মিটিংস সো উই অপারেট অ্যাজ আ ইউনিফাইড ট্যাগ-টিম?"
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, হাউ ক্যান উই Structure ফিউচার মিটিংস সো উই অপারেট অ্যাজ আ ইউনিফাইড ট্যাগ-টিম?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, how can we structure future meetings so we operate as a completely unified, bulletproof tag-team?",
                         "bn": "কথার ছলে: ভালো কথা, ভবিষ্যতের মিটিংগুলোতে আমরা কীভাবে প্রস্তুত থাকতে পারি যাতে আমরা দুজন নিখুঁত ও চমৎকার টিম হিসেবে পারফর্ম করতে পারি?",
-                        "bn_pron": "বাই দ্য ওয়ে, হাউ ক্যান উই স্ট্রাকচার ফিউচার মিটিংস সো উই অপারেট অ্যাজ আ ইউনিফাইড ট্যাগ-টিম?"
+                        "bn_pron": "বাই দ্য ওয়ে, হাউ ক্যান উই Structure ফিউচার মিটিংস সো উই অপারেট অ্যাজ আ ইউনিফাইড ট্যাগ-টিম?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: how can we structure future meetings so we operate as a completely unified, bulletproof tag-team?",
                         "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—ভবিষ্যতের মিটিংগুলোতে আমরা কীভাবে প্রস্তুত থাকতে পারি যাতে আমরা দুজন নিখুঁত ও চমৎকার টিম হিসেবে পারফর্ম করতে পারি?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: হাউ ক্যান উই স্ট্রাকচার ফিউচার মিটিংস সো উই অপারেট অ্যাজ আ ইউনিফাইড ট্যাগ-টিম?"
+                        "bn_pron": "কুইক কোয়েশ্চেন: হাউ ক্যান উই Structure ফিউচার মিটিংস সো উই অপারেট অ্যাজ আ ইউনিফাইড ট্যাগ-টিম?"
                     }
                 ]
             },
@@ -15224,7 +15224,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Zeeshan / জীশান",
                 "en": "Let's do a 10-minute role demarcation dry-run before every pitch: I'll lead commercials, you lead product architecture.",
-                "bn": "প্রতিটি প্রেজেন্টেশনের আগে চলো ১০ মিনিটের রিহার্সাল করি: আমি কমার্শিয়াল দিক সামলাব, তুমি টেকনিক্যাল আর্কিটেকচার সামলাবে।",
+                "bn": "প্রতিটি Presentation-এর আগে চলো ১০ মিনিটের রিহার্সাল করি: আমি কমার্শিয়াল দিক সামলাব, তুমি টেকনিক্যাল আর্কিটেকচার সামলাবে।",
                 "ipa": "/lets duː ə ten ˈmɪnɪt rəʊl ˌdiːmɑːˈkeɪʃn draɪ rʌn bɪˈfɔːr ˈevri pɪtʃ aɪl liːd kəˈmɜːʃlz/",
                 "bn_pron": "লেটস ডু আ টেন মিনিট ড্রাই-রান বিফোর এভরি পিচ। আইল লিড কমার্শিয়ালস।",
                 "continuationTip": "💡 উইন-উইন প্রস্তাব: গঠনমূলক সমাধানের দিকে কথা এগিয়ে নিয়ে উভয়ের সম্মত হওয়া সহজ করা হয়েছে।",
@@ -15232,19 +15232,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that let's do a 10-minute role demarcation dry-run before every pitch: i'll lead commercials, you lead product architecture.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: প্রতিটি প্রেজেন্টেশনের আগে চলো ১০ মিনিটের রিহার্সাল করি: আমি কমার্শিয়াল দিক সামলাব, তুমি টেকনিক্যাল আর্কিটেকচার সামলাবে।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: প্রতিটি Presentation-এর আগে চলো ১০ মিনিটের রিহার্সাল করি: আমি কমার্শিয়াল দিক সামলাব, তুমি টেকনিক্যাল আর্কিটেকচার সামলাবে।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট লেটস ডু আ টেন মিনিট ড্রাই-রান বিফোর এভরি পিচ। আইল লিড কমার্শিয়ালস।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, let's do a 10-minute role demarcation dry-run before every pitch: i'll lead commercials, you lead product architecture.",
-                        "bn": "সত্যি বলতে: প্রতিটি প্রেজেন্টেশনের আগে চলো ১০ মিনিটের রিহার্সাল করি: আমি কমার্শিয়াল দিক সামলাব, তুমি টেকনিক্যাল আর্কিটেকচার সামলাবে।",
+                        "bn": "সত্যি বলতে: প্রতিটি Presentation-এর আগে চলো ১০ মিনিটের রিহার্সাল করি: আমি কমার্শিয়াল দিক সামলাব, তুমি টেকনিক্যাল আর্কিটেকচার সামলাবে।",
                         "bn_pron": "অনেস্টলি, লেটস ডু আ টেন মিনিট ড্রাই-রান বিফোর এভরি পিচ। আইল লিড কমার্শিয়ালস।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, let's do a 10-minute role demarcation dry-run before every pitch: i'll lead commercials, you lead product architecture.",
-                        "bn": "কোনো সন্দেহ নেই, প্রতিটি প্রেজেন্টেশনের আগে চলো ১০ মিনিটের রিহার্সাল করি: আমি কমার্শিয়াল দিক সামলাব, তুমি টেকনিক্যাল আর্কিটেকচার সামলাবে।",
+                        "bn": "কোনো সন্দেহ নেই, প্রতিটি Presentation-এর আগে চলো ১০ মিনিটের রিহার্সাল করি: আমি কমার্শিয়াল দিক সামলাব, তুমি টেকনিক্যাল আর্কিটেকচার সামলাবে।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, লেটস ডু আ টেন মিনিট ড্রাই-রান বিফোর এভরি পিচ। আইল লিড কমার্শিয়ালস।"
                     }
                 ]
@@ -15307,7 +15307,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             }
@@ -15319,7 +15319,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Could we create a shared bullet-point document for next Tuesday's follow-up presentation?",
-                "bn": "পরবর্তী মঙ্গলবারের প্রেজেন্টেশনের জন্য কি আমরা শেয়ার্ড ডকুমেন্টে দায়িত্ব ভাগ করে রাখতে পারি?"
+                "bn": "পরবর্তী মঙ্গলবারের Presentation-এর জন্য কি আমরা শেয়ার্ড ডকুমেন্টে দায়িত্ব ভাগ করে রাখতে পারি?"
             },
             {
                 "en": "Would you like me to send an email clarifying the pricing schedule to the client today?",
@@ -15362,17 +15362,17 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "id": "conv-37-discussing-a-salary-raise-with-manager",
         "number": 37,
         "title": "Discussing a Salary Raise with Manager",
-        "titleBn": "ম্যানেজারের সাথে পারফরম্যান্স ও বেতন বৃদ্ধির সেশন",
+        "titleBn": "ম্যানেজারের সাথে পারফরম্যান্স ও বেতন বৃদ্ধির Session",
         "level": "Intermediate",
         "category": "Professional",
         "imageUrl": "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "বাৎসরিক পারফরম্যান্স রিভিউতে নিজের কাজের অর্জন, অতিরিক্ত দায়িত্ব এবং মার্কেট ডেটা তুলে ধরে ম্যানেজারের সাথে সম্মানজনকভাবে বেতন সমন্বয়ের আলোচনা।",
+        "sceneDescription": "বাৎসরিক পারফরম্যান্স Review-তে নিজের কাজের অর্জন, অতিরিক্ত দায়িত্ব এবং মার্কেট ডেটা তুলে ধরে ম্যানেজারের সাথে সম্মানজনকভাবে বেতন সমন্বয়ের আলোচনা।",
         "briefing": {
             "setting": "ম্যানেজারের কনফারেন্স রুম (One-on-One Appraisal Room)",
             "roleA": {
                 "name": "Employee",
                 "titleBn": "কর্মী (Shakil)",
-                "descBn": "বিগত এক বছরের টার্গেট ছাড়িয়ে যাওয়া অর্জন ও ১৫% বেতন বৃদ্ধির প্রস্তাব দিচ্ছেন"
+                "descBn": "বিগত এক বছরের Target ছাড়িয়ে যাওয়া অর্জন ও ১৫% বেতন বৃদ্ধির প্রস্তাব দিচ্ছেন"
             },
             "roleB": {
                 "name": "Manager",
@@ -15411,7 +15411,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "starters": [
             {
                 "en": "Good afternoon Mr. Harris, thank you for scheduling this one-on-one performance review.",
-                "bn": "শুভ অপরাহ্ন হ্যারিস সাহেব, এই ওয়ান-অন-ওয়ান পারফরম্যান্স রিভিউ সেশন দেওয়ার জন্য ধন্যবাদ।",
+                "bn": "শুভ অপরাহ্ন হ্যারিস সাহেব, এই ওয়ান-অন-ওয়ান পারফরম্যান্স Review Session দেওয়ার জন্য ধন্যবাদ।",
                 "tip": "মূল্যায়নের আনুষ্ঠানিক সূচনা বাক্য।"
             },
             {
@@ -15466,7 +15466,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "শুভ অপরাহ্ন শাকিল। এই বছর তোমার কাজ ছিল অসাধারণ, তাই তোমার ভাবনাগুলো শুনতে আমি খুব আগ্রহী।",
                 "ipa": "/ɡʊd ˌɑːftəˈnuːn ʃəˈkiːl juːv hæd ə ˈstændaʊt jɪə səʊ aɪm ˈveri ˈiːɡə tuː hɪə jɔː θɔːts/",
                 "bn_pron": "গুড আফটারনুন শাকিল। ইউভ হ্যাড আ স্ট্যান্ডআউট ইয়ার। আইম ইগার টু হিয়ার ইউর থটস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -15525,28 +15525,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Manager / হ্যারিস",
                 "en": "The leadership team took notice of that. You've stepped up as a natural mentor to the junior developers as well.",
-                "bn": "লিডারশিপ টিম সেটা বিশেষভাবে খেয়াল করেছে। তুমি একই সাথে জুনিয়র ডেভেলপারদের মেন্টর হিসেবেও চমৎকার ভূমিকা রেখেছো।",
+                "bn": "লিডারশিপ টিম সেটা বিশেষভাবে খেয়াল করেছে। তুমি একই সাথে জুনিয়র ডেভেলপারদের Mentor হিসেবেও চমৎকার ভূমিকা রেখেছো।",
                 "ipa": "/ðə ˈliːdəʃɪp tiːm tʊk ˈnəʊtɪs ɒv ðæt juːv stept ʌp æz ə ˈnætʃrəl ˈmentɔː tuː ðə ˈdʒuːnjə dɪˈveləpəz/",
-                "bn_pron": "দ্য লিডারশিপ টিম টুক নোটিস অফ দ্যাট। ইউভ স্টেপড আপ অ্যাজ আ মেন্টর টু জুনিয়রস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "দ্য লিডারশিপ টিম টুক নোটিস অফ দ্যাট। ইউভ স্টেপড আপ অ্যাজ আ Mentor টু জুনিয়রস।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that the leadership team took notice of that. you've stepped up as a natural mentor to the junior developers as well.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: লিডারশিপ টিম সেটা বিশেষভাবে খেয়াল করেছে। তুমি একই সাথে জুনিয়র ডেভেলপারদের মেন্টর হিসেবেও চমৎকার ভূমিকা রেখেছো।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট দ্য লিডারশিপ টিম টুক নোটিস অফ দ্যাট। ইউভ স্টেপড আপ অ্যাজ আ মেন্টর টু জুনিয়রস।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: লিডারশিপ টিম সেটা বিশেষভাবে খেয়াল করেছে। তুমি একই সাথে জুনিয়র ডেভেলপারদের Mentor হিসেবেও চমৎকার ভূমিকা রেখেছো।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট দ্য লিডারশিপ টিম টুক নোটিস অফ দ্যাট। ইউভ স্টেপড আপ অ্যাজ আ Mentor টু জুনিয়রস।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, the leadership team took notice of that. you've stepped up as a natural mentor to the junior developers as well.",
-                        "bn": "সত্যি বলতে: লিডারশিপ টিম সেটা বিশেষভাবে খেয়াল করেছে। তুমি একই সাথে জুনিয়র ডেভেলপারদের মেন্টর হিসেবেও চমৎকার ভূমিকা রেখেছো।",
-                        "bn_pron": "অনেস্টলি, দ্য লিডারশিপ টিম টুক নোটিস অফ দ্যাট। ইউভ স্টেপড আপ অ্যাজ আ মেন্টর টু জুনিয়রস।"
+                        "bn": "সত্যি বলতে: লিডারশিপ টিম সেটা বিশেষভাবে খেয়াল করেছে। তুমি একই সাথে জুনিয়র ডেভেলপারদের Mentor হিসেবেও চমৎকার ভূমিকা রেখেছো।",
+                        "bn_pron": "অনেস্টলি, দ্য লিডারশিপ টিম টুক নোটিস অফ দ্যাট। ইউভ স্টেপড আপ অ্যাজ আ Mentor টু জুনিয়রস।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, the leadership team took notice of that. you've stepped up as a natural mentor to the junior developers as well.",
-                        "bn": "কোনো সন্দেহ নেই, লিডারশিপ টিম সেটা বিশেষভাবে খেয়াল করেছে। তুমি একই সাথে জুনিয়র ডেভেলপারদের মেন্টর হিসেবেও চমৎকার ভূমিকা রেখেছো।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, দ্য লিডারশিপ টিম টুক নোটিস অফ দ্যাট। ইউভ স্টেপড আপ অ্যাজ আ মেন্টর টু জুনিয়রস।"
+                        "bn": "কোনো সন্দেহ নেই, লিডারশিপ টিম সেটা বিশেষভাবে খেয়াল করেছে। তুমি একই সাথে জুনিয়র ডেভেলপারদের Mentor হিসেবেও চমৎকার ভূমিকা রেখেছো।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, দ্য লিডারশিপ টিম টুক নোটিস অফ দ্যাট। ইউভ স্টেপড আপ অ্যাজ আ Mentor টু জুনিয়রস।"
                     }
                 ]
             },
@@ -15590,7 +15590,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "১৫% বেশ বড় একটি বৃদ্ধি, তবে তোমার পরিমাপযোগ্য সাফল্য এবং টিমে ধরে রাখার গুরুত্ব বিবেচনা করলে এটি নিশ্চিতভাবেই পাওয়ার দাবি রাখে।",
                 "ipa": "/ˌfɪfˈtiːn pəˈsent ɪz ə ˈmiːnɪŋfl dʒʌmp bʌt jɔː ˈmeʒərəbl ˈɪmpækt ænd rɪˈtenʃn ˈvæljuː/",
                 "bn_pron": "ফিফটিন পার্সেন্ট ইজ আ মিনিংফুল জাম্প, বাট ইউর মেযারেবল ইমপ্যাক্ট ওয়ারেন্টস সিরিয়াস কনসিডারেশন।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -15620,26 +15620,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "I've compiled a one-page summary highlighting the cost savings and client retention figures from my projects for your review.",
                 "bn": "আপনার মূল্যায়নের সুবিধার জন্য আমার প্রজেক্টগুলো থেকে আসা খরচ সাশ্রয় ও ক্লায়েন্ট ধরে রাখার হিসাবের এক পাতার একটি সামারি এনেছি।",
                 "ipa": "/aɪv kəmˈpaɪld ə wʌn peɪdʒ ˈsʌməri ˈhaɪlaɪtɪŋ ðə kɒst ˈseɪvɪŋz ænd ˈklaɪənt rɪˈtenʃn ˈfɪɡəz/",
-                "bn_pron": "আইভ কম্পাইল্ড আ ওয়ান পেইজ সামারি হাইলাইটিং দ্য কস্ট সেভিংস অ্যান্ড ক্লায়েন্ট রিটেনশন।",
+                "bn_pron": "আইভ কম্পাইল্ড আ ওয়ান Page সামারি হাইলাইটিং দ্য কস্ট সেভিংস অ্যান্ড ক্লায়েন্ট রিটেনশন।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i've compiled a one-page summary highlighting the cost savings and client retention figures from my projects for your review.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: আপনার মূল্যায়নের সুবিধার জন্য আমার প্রজেক্টগুলো থেকে আসা খরচ সাশ্রয় ও ক্লায়েন্ট ধরে রাখার হিসাবের এক পাতার একটি সামারি এনেছি।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আইভ কম্পাইল্ড আ ওয়ান পেইজ সামারি হাইলাইটিং দ্য কস্ট সেভিংস অ্যান্ড ক্লায়েন্ট রিটেনশন।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আইভ কম্পাইল্ড আ ওয়ান Page সামারি হাইলাইটিং দ্য কস্ট সেভিংস অ্যান্ড ক্লায়েন্ট রিটেনশন।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i've compiled a one-page summary highlighting the cost savings and client retention figures from my projects for your review.",
                         "bn": "সত্যি বলতে: আপনার মূল্যায়নের সুবিধার জন্য আমার প্রজেক্টগুলো থেকে আসা খরচ সাশ্রয় ও ক্লায়েন্ট ধরে রাখার হিসাবের এক পাতার একটি সামারি এনেছি।",
-                        "bn_pron": "অনেস্টলি, আইভ কম্পাইল্ড আ ওয়ান পেইজ সামারি হাইলাইটিং দ্য কস্ট সেভিংস অ্যান্ড ক্লায়েন্ট রিটেনশন।"
+                        "bn_pron": "অনেস্টলি, আইভ কম্পাইল্ড আ ওয়ান Page সামারি হাইলাইটিং দ্য কস্ট সেভিংস অ্যান্ড ক্লায়েন্ট রিটেনশন।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i've compiled a one-page summary highlighting the cost savings and client retention figures from my projects for your review.",
                         "bn": "কোনো সন্দেহ নেই, আপনার মূল্যায়নের সুবিধার জন্য আমার প্রজেক্টগুলো থেকে আসা খরচ সাশ্রয় ও ক্লায়েন্ট ধরে রাখার হিসাবের এক পাতার একটি সামারি এনেছি।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আইভ কম্পাইল্ড আ ওয়ান পেইজ সামারি হাইলাইটিং দ্য কস্ট সেভিংস অ্যান্ড ক্লায়েন্ট রিটেনশন।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আইভ কম্পাইল্ড আ ওয়ান Page সামারি হাইলাইটিং দ্য কস্ট সেভিংস অ্যান্ড ক্লায়েন্ট রিটেনশন।"
                     }
                 ]
             },
@@ -15713,26 +15713,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "I will submit this proposal with my strongest recommendation today. Expect official HR confirmation by Friday!",
                 "bn": "আমি আজই আমার জোরালো সুপারিশ সহ এই প্রস্তাব জমা দিচ্ছি। আশা করছি শুক্রবারের মধ্যেই এইচআরের অফিসিয়াল চিঠি পেয়ে যাবে!",
                 "ipa": "/aɪ wɪl səbˈmɪt ðɪs prəˈpəʊzl wɪð maɪ ˈstrɒŋɡɪst ˌrekəmenˈdeɪʃn təˈdeɪ ɪkˈspekt əˈfɪʃl eɪtʃ ɑː ˌkɒnfəˈmeɪʃn/",
-                "bn_pron": "আই উইল সাবমিট দিস প্রপোজাল উইথ মাই স্ট্রংগেস্ট রেকমেন্ডেশন টুডেই। এক্সপেক্ট কনফার্মেশন বাই ফ্রাইডে!",
+                "bn_pron": "আই উইল Submit দিস প্রপোজাল উইথ মাই স্ট্রংগেস্ট রেকমেন্ডেশন টুডেই। এক্সপেক্ট কনফার্মেশন বাই ফ্রাইডে!",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i will submit this proposal with my strongest recommendation today. expect official hr confirmation by friday.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: আমি আজই আমার জোরালো সুপারিশ সহ এই প্রস্তাব জমা দিচ্ছি। আশা করছি শুক্রবারের মধ্যেই এইচআরের অফিসিয়াল চিঠি পেয়ে যাবে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই উইল সাবমিট দিস প্রপোজাল উইথ মাই স্ট্রংগেস্ট রেকমেন্ডেশন টুডেই। এক্সপেক্ট কনফার্মেশন বাই ফ্রাইডে!"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই উইল Submit দিস প্রপোজাল উইথ মাই স্ট্রংগেস্ট রেকমেন্ডেশন টুডেই। এক্সপেক্ট কনফার্মেশন বাই ফ্রাইডে!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i will submit this proposal with my strongest recommendation today. expect official hr confirmation by friday.",
                         "bn": "সত্যি বলতে: আমি আজই আমার জোরালো সুপারিশ সহ এই প্রস্তাব জমা দিচ্ছি। আশা করছি শুক্রবারের মধ্যেই এইচআরের অফিসিয়াল চিঠি পেয়ে যাবে।",
-                        "bn_pron": "অনেস্টলি, আই উইল সাবমিট দিস প্রপোজাল উইথ মাই স্ট্রংগেস্ট রেকমেন্ডেশন টুডেই। এক্সপেক্ট কনফার্মেশন বাই ফ্রাইডে!"
+                        "bn_pron": "অনেস্টলি, আই উইল Submit দিস প্রপোজাল উইথ মাই স্ট্রংগেস্ট রেকমেন্ডেশন টুডেই। এক্সপেক্ট কনফার্মেশন বাই ফ্রাইডে!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i will submit this proposal with my strongest recommendation today. expect official hr confirmation by friday.",
                         "bn": "কোনো সন্দেহ নেই, আমি আজই আমার জোরালো সুপারিশ সহ এই প্রস্তাব জমা দিচ্ছি। আশা করছি শুক্রবারের মধ্যেই এইচআরের অফিসিয়াল চিঠি পেয়ে যাবে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই উইল সাবমিট দিস প্রপোজাল উইথ মাই স্ট্রংগেস্ট রেকমেন্ডেশন টুডেই। এক্সপেক্ট কনফার্মেশন বাই ফ্রাইডে!"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই উইল Submit দিস প্রপোজাল উইথ মাই স্ট্রংগেস্ট রেকমেন্ডেশন টুডেই। এক্সপেক্ট কনফার্মেশন বাই ফ্রাইডে!"
                     }
                 ]
             }
@@ -15748,7 +15748,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Are there additional leadership certifications the company would sponsor for my growth?",
-                "bn": "আমার উন্নতির জন্য কোম্পানি কি কোনো অ্যাডভান্সড লিডারশিপ সার্টিফিকেশনের খরচ বহন করবে?"
+                "bn": "আমার উন্নতির জন্য কোম্পানি কি কোনো Advanced লিডারশিপ সার্টিফিকেশনের খরচ বহন করবে?"
             }
         ],
         "closers": [
@@ -15802,7 +15802,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             "roleB": {
                 "name": "Police Officer",
                 "titleBn": "পুলিশ অফিসার (Officer Miller)",
-                "descBn": "বিবরণ লিখে সিসিটিভি ফুটেজ চেক করছেন ও পুলিশ কেস রিপোর্ট দিচ্ছেন"
+                "descBn": "বিবরণ লিখে সিসিটিভি ফুটেজ Check করছেন ও পুলিশ কেস রিপোর্ট দিচ্ছেন"
             },
             "overviewBn": "বিদেশে কোনো জিনিস চুরি বা হারালে তাৎক্ষণিক পুলিশ রিপোর্ট (Police report / Crime reference number) নেওয়া অত্যন্ত জরুরি। কারণ নতুন পাসপোর্ট ইস্যু এবং ট্রাভেল ইন্স্যুরেন্স ক্লেইম করতে এই পুলিশ রিপোর্টটি বাধ্যতামূলক।",
             "politenessTips": [
@@ -15828,7 +15828,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 },
                 {
                     "word": "CCTV surveillance footage",
-                    "meaning": "সিসিটিভি ক্যামেরার নজরদারি ভিডিও",
+                    "meaning": "সিসিটিভি ক্যামেরার নজরদারি Video",
                     "pron": "সিসিটিভি সার্ভেইল্যান্স ফুটেজ"
                 }
             ]
@@ -15983,26 +15983,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "I was purchasing an express metro ticket at Kiosk 3 on Platform 2. I set my bag between my feet, and when I looked down after printing, it was gone.",
                 "bn": "আমি ২ নম্বর প্ল্যাটফর্মের ৩ নম্বর কিয়স্কে মেট্রো টিকিট কাটছিলাম। পায়ের মাঝে ব্যাগটি রেখেছিলাম, টিকিট বের হওয়ার পর নিচে তাকিয়ে দেখি ব্যাগ নেই।",
                 "ipa": "/aɪ wɒz ˈpɜːtʃəsɪŋ ən ɪkˈspres ˈmetrəʊ ˈtɪkɪt æt ˈkiːɒsk θriː ɒn ˈplætfɔːm tuː/",
-                "bn_pron": "আই ওয়াজ পারচেসিং অ্যান এক্সপ্রেস মেট্রো টিকেট। আই সেট মাই ব্যাগ বিটুইন মাই ফিট।",
+                "bn_pron": "আই ওয়াজ পারচেসিং অ্যান এক্সপ্রেস মেট্রো টিকেট। আই Set মাই ব্যাগ বিটুইন মাই ফিট।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i was purchasing an express metro ticket at kiosk 3 on platform 2. i set my bag between my feet, and when i looked down after printing, it was gone.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: আমি ২ নম্বর প্ল্যাটফর্মের ৩ নম্বর কিয়স্কে মেট্রো টিকিট কাটছিলাম। পায়ের মাঝে ব্যাগটি রেখেছিলাম, টিকিট বের হওয়ার পর নিচে তাকিয়ে দেখি ব্যাগ নেই।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই ওয়াজ পারচেসিং অ্যান এক্সপ্রেস মেট্রো টিকেট। আই সেট মাই ব্যাগ বিটুইন মাই ফিট।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই ওয়াজ পারচেসিং অ্যান এক্সপ্রেস মেট্রো টিকেট। আই Set মাই ব্যাগ বিটুইন মাই ফিট।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i was purchasing an express metro ticket at kiosk 3 on platform 2. i set my bag between my feet, and when i looked down after printing, it was gone.",
                         "bn": "সত্যি বলতে: আমি ২ নম্বর প্ল্যাটফর্মের ৩ নম্বর কিয়স্কে মেট্রো টিকিট কাটছিলাম। পায়ের মাঝে ব্যাগটি রেখেছিলাম, টিকিট বের হওয়ার পর নিচে তাকিয়ে দেখি ব্যাগ নেই।",
-                        "bn_pron": "অনেস্টলি, আই ওয়াজ পারচেসিং অ্যান এক্সপ্রেস মেট্রো টিকেট। আই সেট মাই ব্যাগ বিটুইন মাই ফিট।"
+                        "bn_pron": "অনেস্টলি, আই ওয়াজ পারচেসিং অ্যান এক্সপ্রেস মেট্রো টিকেট। আই Set মাই ব্যাগ বিটুইন মাই ফিট।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i was purchasing an express metro ticket at kiosk 3 on platform 2. i set my bag between my feet, and when i looked down after printing, it was gone.",
                         "bn": "কোনো সন্দেহ নেই, আমি ২ নম্বর প্ল্যাটফর্মের ৩ নম্বর কিয়স্কে মেট্রো টিকিট কাটছিলাম। পায়ের মাঝে ব্যাগটি রেখেছিলাম, টিকিট বের হওয়ার পর নিচে তাকিয়ে দেখি ব্যাগ নেই।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই ওয়াজ পারচেসিং অ্যান এক্সপ্রেস মেট্রো টিকেট। আই সেট মাই ব্যাগ বিটুইন মাই ফিট।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই ওয়াজ পারচেসিং অ্যান এক্সপ্রেস মেট্রো টিকেট। আই Set মাই ব্যাগ বিটুইন মাই ফিট।"
                     }
                 ]
             },
@@ -16076,26 +16076,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "I have radioed transit security to review the platform camera recordings for that timestamp immediately.",
                 "bn": "আমি ওই নির্দিষ্ট সময়ের প্ল্যাটফর্মের ক্যামেরা রেকর্ডিং এখনই পর্যালোচনার জন্য ট্রানজিট সিকিউরিটিকে ওয়্যারলেসে নির্দেশ দিয়েছি।",
                 "ipa": "/aɪ hæv ˈreɪdiəʊd ˈtrænzɪt sɪˈkjʊərəti tuː rɪˈvjuː ðə ˈplætfɔːm ˈkæmərə rɪˈkɔːdɪŋz fɔː ðæt ˈtaɪmstæmp/",
-                "bn_pron": "আই হ্যাভ রেডিওড ট্রানজিট সিকিউরিটি টু রিভিউ দ্য প্ল্যাটফর্ম ক্যামেরা রেকর্ডিং।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "আই হ্যাভ রেডিওড ট্রানজিট সিকিউরিটি টু Review দ্য প্ল্যাটফর্ম ক্যামেরা রেকর্ডিং।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i have radioed transit security to review the platform camera recordings for that timestamp immediately.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: আমি ওই নির্দিষ্ট সময়ের প্ল্যাটফর্মের ক্যামেরা রেকর্ডিং এখনই পর্যালোচনার জন্য ট্রানজিট সিকিউরিটিকে ওয়্যারলেসে নির্দেশ দিয়েছি।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই হ্যাভ রেডিওড ট্রানজিট সিকিউরিটি টু রিভিউ দ্য প্ল্যাটফর্ম ক্যামেরা রেকর্ডিং।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই হ্যাভ রেডিওড ট্রানজিট সিকিউরিটি টু Review দ্য প্ল্যাটফর্ম ক্যামেরা রেকর্ডিং।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i have radioed transit security to review the platform camera recordings for that timestamp immediately.",
                         "bn": "সত্যি বলতে: আমি ওই নির্দিষ্ট সময়ের প্ল্যাটফর্মের ক্যামেরা রেকর্ডিং এখনই পর্যালোচনার জন্য ট্রানজিট সিকিউরিটিকে ওয়্যারলেসে নির্দেশ দিয়েছি।",
-                        "bn_pron": "অনেস্টলি, আই হ্যাভ রেডিওড ট্রানজিট সিকিউরিটি টু রিভিউ দ্য প্ল্যাটফর্ম ক্যামেরা রেকর্ডিং।"
+                        "bn_pron": "অনেস্টলি, আই হ্যাভ রেডিওড ট্রানজিট সিকিউরিটি টু Review দ্য প্ল্যাটফর্ম ক্যামেরা রেকর্ডিং।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i have radioed transit security to review the platform camera recordings for that timestamp immediately.",
                         "bn": "কোনো সন্দেহ নেই, আমি ওই নির্দিষ্ট সময়ের প্ল্যাটফর্মের ক্যামেরা রেকর্ডিং এখনই পর্যালোচনার জন্য ট্রানজিট সিকিউরিটিকে ওয়্যারলেসে নির্দেশ দিয়েছি।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই হ্যাভ রেডিওড ট্রানজিট সিকিউরিটি টু রিভিউ দ্য প্ল্যাটফর্ম ক্যামেরা রেকর্ডিং।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই হ্যাভ রেডিওড ট্রানজিট সিকিউরিটি টু Review দ্য প্ল্যাটফর্ম ক্যামেরা রেকর্ডিং।"
                     }
                 ]
             },
@@ -16165,7 +16165,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Have you blocked your stolen debit and credit cards via your mobile banking apps?",
-                "bn": "আপনি কি আপনার মোবাইল ব্যাংকিং অ্যাপ দিয়ে চুরি হওয়া কার্ডগুলো ব্লক করেছেন?"
+                "bn": "আপনি কি আপনার মোবাইল ব্যাংকিং App দিয়ে চুরি হওয়া Card-গুলো ব্লক করেছেন?"
             },
             {
                 "en": "Is the Bangladesh Embassy located within walking distance from this police station?",
@@ -16199,7 +16199,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "phrase": "Cover all the bases",
                 "meaning": "সম্ভাব্য সব প্রয়োজনীয় পদক্ষেপ নিখুঁতভাবে গ্রহণ করা",
-                "context": "কার্ড ব্লক ও রিপোর্ট ফাইলিংয়ে।"
+                "context": "Card ব্লক ও রিপোর্ট ফাইলিংয়ে।"
             },
             {
                 "phrase": "Keep you posted",
@@ -16248,7 +16248,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 },
                 {
                     "word": "Doctor's medical note",
-                    "meaning": "চিকিৎসকের দেওয়া ছুটির সার্টিফিকেট বা প্রেসক্রিপশন",
+                    "meaning": "চিকিৎসকের দেওয়া ছুটির Certificate বা প্রেসক্রিপশন",
                     "pron": "ডক্টরস মেডিকেল নোট"
                 },
                 {
@@ -16489,7 +16489,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -16499,28 +16499,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Manager / সালমা",
                 "en": "Excellent. I will approve your sick leave in our HR portal right away. Focus completely on resting and recovery.",
-                "bn": "চমৎকার। আমি এখনই আমাদের এইচআর পোর্টালে তোমার দুই দিনের ছুটি অ্যাপ্রুভ করে দিচ্ছি। তুমি শুধু বিশ্রামে মনোযোগ দাও।",
+                "bn": "চমৎকার। আমি এখনই আমাদের এইচআর Portal-এ তোমার দুই দিনের ছুটি অ্যাপ্রুভ করে দিচ্ছি। তুমি শুধু বিশ্রামে মনোযোগ দাও।",
                 "ipa": "/ˈeksələnt aɪ wɪl əˈpruːv jɔː sɪk liːv ɪn ˈaʊər eɪtʃ ɑː ˈpɔːtl raɪt əˈweɪ ˈfəʊkəs kəmˈpliːtli ɒn ˈrestɪŋ/",
-                "bn_pron": "এক্সেলেন্ট। আই উইল অ্যাপ্রুভ ইউর সিক লিভ ইন আওয়ার এইচআর পোর্টাল।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "এক্সেলেন্ট। আই উইল অ্যাপ্রুভ ইউর সিক লিভ ইন আওয়ার এইচআর Portal।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that excellent. i will approve your sick leave in our hr portal right away. focus completely on resting and recovery.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: চমৎকার। আমি এখনই আমাদের এইচআর পোর্টালে তোমার দুই দিনের ছুটি অ্যাপ্রুভ করে দিচ্ছি। তুমি শুধু বিশ্রামে মনোযোগ দাও।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট এক্সেলেন্ট। আই উইল অ্যাপ্রুভ ইউর সিক লিভ ইন আওয়ার এইচআর পোর্টাল।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: চমৎকার। আমি এখনই আমাদের এইচআর Portal-এ তোমার দুই দিনের ছুটি অ্যাপ্রুভ করে দিচ্ছি। তুমি শুধু বিশ্রামে মনোযোগ দাও।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট এক্সেলেন্ট। আই উইল অ্যাপ্রুভ ইউর সিক লিভ ইন আওয়ার এইচআর Portal।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, excellent. i will approve your sick leave in our hr portal right away. focus completely on resting and recovery.",
-                        "bn": "সত্যি বলতে: চমৎকার। আমি এখনই আমাদের এইচআর পোর্টালে তোমার দুই দিনের ছুটি অ্যাপ্রুভ করে দিচ্ছি। তুমি শুধু বিশ্রামে মনোযোগ দাও।",
-                        "bn_pron": "অনেস্টলি, এক্সেলেন্ট। আই উইল অ্যাপ্রুভ ইউর সিক লিভ ইন আওয়ার এইচআর পোর্টাল।"
+                        "bn": "সত্যি বলতে: চমৎকার। আমি এখনই আমাদের এইচআর Portal-এ তোমার দুই দিনের ছুটি অ্যাপ্রুভ করে দিচ্ছি। তুমি শুধু বিশ্রামে মনোযোগ দাও।",
+                        "bn_pron": "অনেস্টলি, এক্সেলেন্ট। আই উইল অ্যাপ্রুভ ইউর সিক লিভ ইন আওয়ার এইচআর Portal।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, excellent. i will approve your sick leave in our hr portal right away. focus completely on resting and recovery.",
-                        "bn": "কোনো সন্দেহ নেই, চমৎকার। আমি এখনই আমাদের এইচআর পোর্টালে তোমার দুই দিনের ছুটি অ্যাপ্রুভ করে দিচ্ছি। তুমি শুধু বিশ্রামে মনোযোগ দাও।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, এক্সেলেন্ট। আই উইল অ্যাপ্রুভ ইউর সিক লিভ ইন আওয়ার এইচআর পোর্টাল।"
+                        "bn": "কোনো সন্দেহ নেই, চমৎকার। আমি এখনই আমাদের এইচআর Portal-এ তোমার দুই দিনের ছুটি অ্যাপ্রুভ করে দিচ্ছি। তুমি শুধু বিশ্রামে মনোযোগ দাও।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, এক্সেলেন্ট। আই উইল অ্যাপ্রুভ ইউর সিক লিভ ইন আওয়ার এইচআর Portal।"
                     }
                 ]
             },
@@ -16530,28 +16530,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Employee / মেহেদী",
                 "en": "I will upload the doctor's prescription note to the HR portal once I return from the clinic.",
-                "bn": "ডাক্তারখানা থেকে ফেরার পর আমি প্রেসক্রিপশনের কপিটি এইচআর পোর্টালে আপলোড করে দেব আপু।",
+                "bn": "ডাক্তারখানা থেকে ফেরার পর আমি প্রেসক্রিপশনের কপিটি এইচআর Portal-এ Upload করে দেব আপু।",
                 "ipa": "/aɪ wɪl ʌpˈləʊd ðə ˈdɒktəz prɪˈskrɪpʃn nəʊt tuː ðɪ eɪtʃ ɑː ˈpɔːtl wʌns aɪ rɪˈtɜːn frəm ðə ˈklɪnɪk/",
-                "bn_pron": "আই উইল আপলোড দ্য ডক্টরস প্রেসক্রিপশন নোট টু দ্য এইচআর পোর্টাল।",
+                "bn_pron": "আই উইল Upload দ্য ডক্টরস প্রেসক্রিপশন নোট টু দ্য এইচআর Portal।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i will upload the doctor's prescription note to the hr portal once i return from the clinic.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: ডাক্তারখানা থেকে ফেরার পর আমি প্রেসক্রিপশনের কপিটি এইচআর পোর্টালে আপলোড করে দেব আপু।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই উইল আপলোড দ্য ডক্টরস প্রেসক্রিপশন নোট টু দ্য এইচআর পোর্টাল।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: ডাক্তারখানা থেকে ফেরার পর আমি প্রেসক্রিপশনের কপিটি এইচআর Portal-এ Upload করে দেব আপু।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই উইল Upload দ্য ডক্টরস প্রেসক্রিপশন নোট টু দ্য এইচআর Portal।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i will upload the doctor's prescription note to the hr portal once i return from the clinic.",
-                        "bn": "সত্যি বলতে: ডাক্তারখানা থেকে ফেরার পর আমি প্রেসক্রিপশনের কপিটি এইচআর পোর্টালে আপলোড করে দেব আপু।",
-                        "bn_pron": "অনেস্টলি, আই উইল আপলোড দ্য ডক্টরস প্রেসক্রিপশন নোট টু দ্য এইচআর পোর্টাল।"
+                        "bn": "সত্যি বলতে: ডাক্তারখানা থেকে ফেরার পর আমি প্রেসক্রিপশনের কপিটি এইচআর Portal-এ Upload করে দেব আপু।",
+                        "bn_pron": "অনেস্টলি, আই উইল Upload দ্য ডক্টরস প্রেসক্রিপশন নোট টু দ্য এইচআর Portal।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i will upload the doctor's prescription note to the hr portal once i return from the clinic.",
-                        "bn": "কোনো সন্দেহ নেই, ডাক্তারখানা থেকে ফেরার পর আমি প্রেসক্রিপশনের কপিটি এইচআর পোর্টালে আপলোড করে দেব আপু।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই উইল আপলোড দ্য ডক্টরস প্রেসক্রিপশন নোট টু দ্য এইচআর পোর্টাল।"
+                        "bn": "কোনো সন্দেহ নেই, ডাক্তারখানা থেকে ফেরার পর আমি প্রেসক্রিপশনের কপিটি এইচআর Portal-এ Upload করে দেব আপু।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই উইল Upload দ্য ডক্টরস প্রেসক্রিপশন নোট টু দ্য এইচআর Portal।"
                     }
                 ]
             },
@@ -16590,7 +16590,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Should I set an 'Out of Office' auto-responder on my work email?",
-                "bn": "অফিসের ইমেইলে কি একটি 'Out of Office' স্বয়ংক্রিয় মেসেজ সেট করে রাখব?"
+                "bn": "অফিসের ইমেইলে কি একটি 'Out of Office' স্বয়ংক্রিয় মেসেজ Set করে রাখব?"
             },
             {
                 "en": "Do you need me to forward the client slide deck to Tanvir's email directly?",
@@ -16598,7 +16598,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "I will send you a brief WhatsApp text on Thursday evening regarding my readiness for Friday.",
-                "bn": "শুক্রবারে অফিসে যোগ দিতে পারব কি না তা জানিয়ে বৃহস্পতিবার সন্ধ্যায় একটি হোয়াটসঅ্যাপ মেসেজ দেব।"
+                "bn": "শুক্রবারে অফিসে যোগ দিতে পারব কি না তা জানিয়ে বৃহস্পতিবার সন্ধ্যায় একটি WhatsApp মেসেজ দেব।"
             }
         ],
         "closers": [
@@ -16692,7 +16692,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "en": "Before we both head to the airport, let's make sure our contact details are synchronized.",
                 "bn": "আমরা এয়ারপোর্টে রওনা দেওয়ার আগে চলুন আমাদের যোগাযোগের মাধ্যমগুলো অদলবদল করে নিই।",
-                "tip": "কন্ট্যাক্ট শেয়ার করার স্মার্ট উপায়।"
+                "tip": "কন্ট্যাক্ট শেয়ার করার Smart উপায়।"
             },
             {
                 "en": "I'm genuinely looking forward to exploring synergies between our two teams in the near future.",
@@ -16738,28 +16738,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Elena / এলেনা",
                 "en": "Likewise, Kazi! Our brainstorming session on cross-border logistics was easily the highlight of my entire conference.",
-                "bn": "আমারও ঠিক একই অনুভূতি কাজী! ক্রস-বর্ডার লজিস্টিকস নিয়ে আমাদের ব্রেইনস্টর্মিং সেশনটি ছিল পুরো কনফারেন্সের সবচেয়ে সেরা অভিজ্ঞতা।",
+                "bn": "আমারও ঠিক একই অনুভূতি কাজী! ক্রস-বর্ডার লজিস্টিকস নিয়ে আমাদের ব্রেইনস্টর্মিং Session-টি ছিল পুরো কনফারেন্সের সবচেয়ে সেরা অভিজ্ঞতা।",
                 "ipa": "/ˈlaɪkwaɪz ˈkɑːzi ˈaʊə ˈbreɪnstɔːmɪŋ ˈseʃn ɒn krɒs ˈbɔːdə ləˈdʒɪstɪks wɒz ˈiːzɪli ðə ˈhaɪlaɪt/",
-                "bn_pron": "লাইকওয়াইজ কাজী! আওয়ার ব্রেইনস্টর্মিং সেশন ওয়াজ ইজিলি দ্য হাইলাইট অফ মাই কনফারেন্স।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "লাইকওয়াইজ কাজী! আওয়ার ব্রেইনস্টর্মিং Session ওয়াজ ইজিলি দ্য হাইলাইট অফ মাই কনফারেন্স।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that likewise, kazi! our brainstorming session on cross-border logistics was easily the highlight of my entire conference.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমারও ঠিক একই অনুভূতি কাজী! ক্রস-বর্ডার লজিস্টিকস নিয়ে আমাদের ব্রেইনস্টর্মিং সেশনটি ছিল পুরো কনফারেন্সের সবচেয়ে সেরা অভিজ্ঞতা।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট লাইকওয়াইজ কাজী! আওয়ার ব্রেইনস্টর্মিং সেশন ওয়াজ ইজিলি দ্য হাইলাইট অফ মাই কনফারেন্স।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমারও ঠিক একই অনুভূতি কাজী! ক্রস-বর্ডার লজিস্টিকস নিয়ে আমাদের ব্রেইনস্টর্মিং Session-টি ছিল পুরো কনফারেন্সের সবচেয়ে সেরা অভিজ্ঞতা।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট লাইকওয়াইজ কাজী! আওয়ার ব্রেইনস্টর্মিং Session ওয়াজ ইজিলি দ্য হাইলাইট অফ মাই কনফারেন্স।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, likewise, kazi! our brainstorming session on cross-border logistics was easily the highlight of my entire conference.",
-                        "bn": "সত্যি বলতে: আমারও ঠিক একই অনুভূতি কাজী! ক্রস-বর্ডার লজিস্টিকস নিয়ে আমাদের ব্রেইনস্টর্মিং সেশনটি ছিল পুরো কনফারেন্সের সবচেয়ে সেরা অভিজ্ঞতা।",
-                        "bn_pron": "অনেস্টলি, লাইকওয়াইজ কাজী! আওয়ার ব্রেইনস্টর্মিং সেশন ওয়াজ ইজিলি দ্য হাইলাইট অফ মাই কনফারেন্স।"
+                        "bn": "সত্যি বলতে: আমারও ঠিক একই অনুভূতি কাজী! ক্রস-বর্ডার লজিস্টিকস নিয়ে আমাদের ব্রেইনস্টর্মিং Session-টি ছিল পুরো কনফারেন্সের সবচেয়ে সেরা অভিজ্ঞতা।",
+                        "bn_pron": "অনেস্টলি, লাইকওয়াইজ কাজী! আওয়ার ব্রেইনস্টর্মিং Session ওয়াজ ইজিলি দ্য হাইলাইট অফ মাই কনফারেন্স।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, likewise, kazi! our brainstorming session on cross-border logistics was easily the highlight of my entire conference.",
-                        "bn": "কোনো সন্দেহ নেই, আমারও ঠিক একই অনুভূতি কাজী! ক্রস-বর্ডার লজিস্টিকস নিয়ে আমাদের ব্রেইনস্টর্মিং সেশনটি ছিল পুরো কনফারেন্সের সবচেয়ে সেরা অভিজ্ঞতা।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, লাইকওয়াইজ কাজী! আওয়ার ব্রেইনস্টর্মিং সেশন ওয়াজ ইজিলি দ্য হাইলাইট অফ মাই কনফারেন্স।"
+                        "bn": "কোনো সন্দেহ নেই, আমারও ঠিক একই অনুভূতি কাজী! ক্রস-বর্ডার লজিস্টিকস নিয়ে আমাদের ব্রেইনস্টর্মিং Session-টি ছিল পুরো কনফারেন্সের সবচেয়ে সেরা অভিজ্ঞতা।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, লাইকওয়াইজ কাজী! আওয়ার ব্রেইনস্টর্মিং Session ওয়াজ ইজিলি দ্য হাইলাইট অফ মাই কনফারেন্স।"
                     }
                 ]
             },
@@ -16800,28 +16800,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Elena / এলেনা",
                 "en": "I'm very active on LinkedIn and WhatsApp. Let's scan our LinkedIn QR codes right now!",
-                "bn": "আমি লিংকডইন আর হোয়াটসঅ্যাপে খুব সক্রিয়। চলুন এখনই আমাদের লিংকডইনের কিউআর কোড স্ক্যান করে কানেক্ট হই!",
+                "bn": "আমি লিংকডইন আর WhatsApp-এ খুব সক্রিয়। চলুন এখনই আমাদের লিংকডইনের কিউআর কোড স্ক্যান করে কানেক্ট হই!",
                 "ipa": "/aɪm ˈveri ˈæktɪv ɒn ˌlɪŋktˈɪn ænd wɒtsˈæp lets skæn ˈaʊə ˌlɪŋktˈɪn kjuː ɑː kəʊdz raɪt naʊ/",
-                "bn_pron": "আইম ভেরি অ্যাক্টিভ অন লিংকডইন অ্যান্ড হোয়াটসঅ্যাপ। লেটস স্ক্যান আওয়ার কিউআর কোডস নাও!",
+                "bn_pron": "আইম ভেরি অ্যাক্টিভ অন লিংকডইন অ্যান্ড WhatsApp। লেটস স্ক্যান আওয়ার কিউআর কোডস নাও!",
                 "continuationTip": "💡 উইন-উইন প্রস্তাব: গঠনমূলক সমাধানের দিকে কথা এগিয়ে নিয়ে উভয়ের সম্মত হওয়া সহজ করা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i'm very active on linkedin and whatsapp. let's scan our linkedin qr codes right now.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমি লিংকডইন আর হোয়াটসঅ্যাপে খুব সক্রিয়। চলুন এখনই আমাদের লিংকডইনের কিউআর কোড স্ক্যান করে কানেক্ট হই।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আইম ভেরি অ্যাক্টিভ অন লিংকডইন অ্যান্ড হোয়াটসঅ্যাপ। লেটস স্ক্যান আওয়ার কিউআর কোডস নাও!"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমি লিংকডইন আর WhatsApp-এ খুব সক্রিয়। চলুন এখনই আমাদের লিংকডইনের কিউআর কোড স্ক্যান করে কানেক্ট হই।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আইম ভেরি অ্যাক্টিভ অন লিংকডইন অ্যান্ড WhatsApp। লেটস স্ক্যান আওয়ার কিউআর কোডস নাও!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i'm very active on linkedin and whatsapp. let's scan our linkedin qr codes right now.",
-                        "bn": "সত্যি বলতে: আমি লিংকডইন আর হোয়াটসঅ্যাপে খুব সক্রিয়। চলুন এখনই আমাদের লিংকডইনের কিউআর কোড স্ক্যান করে কানেক্ট হই।",
-                        "bn_pron": "অনেস্টলি, আইম ভেরি অ্যাক্টিভ অন লিংকডইন অ্যান্ড হোয়াটসঅ্যাপ। লেটস স্ক্যান আওয়ার কিউআর কোডস নাও!"
+                        "bn": "সত্যি বলতে: আমি লিংকডইন আর WhatsApp-এ খুব সক্রিয়। চলুন এখনই আমাদের লিংকডইনের কিউআর কোড স্ক্যান করে কানেক্ট হই।",
+                        "bn_pron": "অনেস্টলি, আইম ভেরি অ্যাক্টিভ অন লিংকডইন অ্যান্ড WhatsApp। লেটস স্ক্যান আওয়ার কিউআর কোডস নাও!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i'm very active on linkedin and whatsapp. let's scan our linkedin qr codes right now.",
-                        "bn": "কোনো সন্দেহ নেই, আমি লিংকডইন আর হোয়াটসঅ্যাপে খুব সক্রিয়। চলুন এখনই আমাদের লিংকডইনের কিউআর কোড স্ক্যান করে কানেক্ট হই।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আইম ভেরি অ্যাক্টিভ অন লিংকডইন অ্যান্ড হোয়াটসঅ্যাপ। লেটস স্ক্যান আওয়ার কিউআর কোডস নাও!"
+                        "bn": "কোনো সন্দেহ নেই, আমি লিংকডইন আর WhatsApp-এ খুব সক্রিয়। চলুন এখনই আমাদের লিংকডইনের কিউআর কোড স্ক্যান করে কানেক্ট হই।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আইম ভেরি অ্যাক্টিভ অন লিংকডইন অ্যান্ড WhatsApp। লেটস স্ক্যান আওয়ার কিউআর কোডস নাও!"
                     }
                 ]
             },
@@ -16831,28 +16831,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Kazi / কাজী",
                 "en": "Connected! And here is my business card with my direct WhatsApp and personal email.",
-                "bn": "যুক্ত হয়ে গেলাম! আর এই যে আমার ভিজিটিং কার্ড, যাতে সরাসরি হোয়াটসঅ্যাপ ও ব্যক্তিগত ইমেইল দেওয়া আছে।",
+                "bn": "যুক্ত হয়ে গেলাম! আর এই যে আমার ভিজিটিং Card, যাতে সরাসরি WhatsApp ও ব্যক্তিগত ইমেইল দেওয়া আছে।",
                 "ipa": "/kəˈnektɪd ænd hɪər ɪz maɪ ˈbɪznəs kɑːd wɪð maɪ dɪˈrekt wɒtsˈæp ænd ˈpɜːsənl ˈiːmeɪl/",
-                "bn_pron": "কানেক্টেড! অ্যান্ড হিয়ার ইয মাই বিজনেস কার্ড উইথ মাই ডিরেক্ট হোয়াটসঅ্যাপ অ্যান্ড পার্সোনাল ইমেইল।",
+                "bn_pron": "কানেক্টেড! অ্যান্ড হিয়ার ইয মাই বিজনেস Card উইথ মাই ডিরেক্ট WhatsApp অ্যান্ড পার্সোনাল ইমেইল।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that connected! and here is my business card with my direct whatsapp and personal email.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: যুক্ত হয়ে গেলাম! আর এই যে আমার ভিজিটিং কার্ড, যাতে সরাসরি হোয়াটসঅ্যাপ ও ব্যক্তিগত ইমেইল দেওয়া আছে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট কানেক্টেড! অ্যান্ড হিয়ার ইয মাই বিজনেস কার্ড উইথ মাই ডিরেক্ট হোয়াটসঅ্যাপ অ্যান্ড পার্সোনাল ইমেইল।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: যুক্ত হয়ে গেলাম! আর এই যে আমার ভিজিটিং Card, যাতে সরাসরি WhatsApp ও ব্যক্তিগত ইমেইল দেওয়া আছে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট কানেক্টেড! অ্যান্ড হিয়ার ইয মাই বিজনেস Card উইথ মাই ডিরেক্ট WhatsApp অ্যান্ড পার্সোনাল ইমেইল।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, connected! and here is my business card with my direct whatsapp and personal email.",
-                        "bn": "সত্যি বলতে: যুক্ত হয়ে গেলাম! আর এই যে আমার ভিজিটিং কার্ড, যাতে সরাসরি হোয়াটসঅ্যাপ ও ব্যক্তিগত ইমেইল দেওয়া আছে।",
-                        "bn_pron": "অনেস্টলি, কানেক্টেড! অ্যান্ড হিয়ার ইয মাই বিজনেস কার্ড উইথ মাই ডিরেক্ট হোয়াটসঅ্যাপ অ্যান্ড পার্সোনাল ইমেইল।"
+                        "bn": "সত্যি বলতে: যুক্ত হয়ে গেলাম! আর এই যে আমার ভিজিটিং Card, যাতে সরাসরি WhatsApp ও ব্যক্তিগত ইমেইল দেওয়া আছে।",
+                        "bn_pron": "অনেস্টলি, কানেক্টেড! অ্যান্ড হিয়ার ইয মাই বিজনেস Card উইথ মাই ডিরেক্ট WhatsApp অ্যান্ড পার্সোনাল ইমেইল।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, connected! and here is my business card with my direct whatsapp and personal email.",
-                        "bn": "কোনো সন্দেহ নেই, যুক্ত হয়ে গেলাম! আর এই যে আমার ভিজিটিং কার্ড, যাতে সরাসরি হোয়াটসঅ্যাপ ও ব্যক্তিগত ইমেইল দেওয়া আছে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, কানেক্টেড! অ্যান্ড হিয়ার ইয মাই বিজনেস কার্ড উইথ মাই ডিরেক্ট হোয়াটসঅ্যাপ অ্যান্ড পার্সোনাল ইমেইল।"
+                        "bn": "কোনো সন্দেহ নেই, যুক্ত হয়ে গেলাম! আর এই যে আমার ভিজিটিং Card, যাতে সরাসরি WhatsApp ও ব্যক্তিগত ইমেইল দেওয়া আছে।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, কানেক্টেড! অ্যান্ড হিয়ার ইয মাই বিজনেস Card উইথ মাই ডিরেক্ট WhatsApp অ্যান্ড পার্সোনাল ইমেইল।"
                     }
                 ]
             },
@@ -16945,7 +16945,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -17007,7 +17007,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             }
@@ -17019,7 +17019,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "I will tag you in our group networking photo on LinkedIn tomorrow morning.",
-                "bn": "কাল সকালে লিংকডইনে আমাদের গ্রুপ ফটোতে আমি আপনাকে ট্যাগ করে দেব।"
+                "bn": "কাল সকালে লিংকডইনে আমাদের Group ফটোতে আমি আপনাকে ট্যাগ করে দেব।"
             },
             {
                 "en": "Let me know whenever you arrive safely back home after your flight.",
@@ -17225,7 +17225,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আহ হ্যাঁ! তিন নম্বর সকেটে মার্কাস ওটা পেয়েছিল। সে নিরাপদে রাখার জন্য ম্যানেজার ড্রয়ারে জমা দিয়ে গেছে। আমি এনে দিচ্ছি।",
                 "ipa": "/ɑː jes ˈmɑːkəs faʊnd ðæt plʌɡd bɪˈniːθ ˈsɒkɪt θriː hiː ˈhændɪd ɪt tuː miː fɔː ˈseɪfˌkiːpɪŋ ɪn ˈaʊə ˈmænɪdʒə drɔː/",
                 "bn_pron": "আহ ইয়েস! মার্কাস ফাউন্ড দ্যাট প্লাগড বিনিথ সকেট থ্রি। হি হ্যান্ডেড ইট টু মি ফর সেইফকিপিং।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -17243,7 +17243,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -17253,28 +17253,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Customer / রহিম",
                 "en": "Oh, what a huge relief! I have an urgent client presentation in two hours and my battery was down to ten percent.",
-                "bn": "ওহ, কী যে স্বস্তি পেলাম! দুই ঘণ্টা পরেই আমার ক্লায়েন্ট প্রেজেন্টেশন আর ল্যাপটপের চার্জ নেমে এসেছিল ১০ শতাংশে।",
+                "bn": "ওহ, কী যে স্বস্তি পেলাম! দুই ঘণ্টা পরেই আমার ক্লায়েন্ট Presentation আর ল্যাপটপের চার্জ নেমে এসেছিল ১০ শতাংশে।",
                 "ipa": "/əʊ wɒt ə hjuːdʒ rɪˈliːf aɪ hæv ən ˈɜːdʒənt ˈklaɪənt ˌpreznˈteɪʃn ɪn tuː ˈaʊəz ænd maɪ ˈbætəri wɒz daʊn tuː ten pəˈsent/",
-                "bn_pron": "ওহ, হোয়াট আ হিউজ রিলিফ! আই হ্যাভ অ্যান আর্জেন্ট ক্লায়েন্ট প্রেজেন্টেশন ইন টু আওয়ার্স।",
+                "bn_pron": "ওহ, হোয়াট আ হিউজ রিলিফ! আই হ্যাভ অ্যান আর্জেন্ট ক্লায়েন্ট Presentation ইন টু আওয়ার্স।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that oh, what a huge relief! i have an urgent client presentation in two hours and my battery was down to ten percent.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: ওহ, কী যে স্বস্তি পেলাম! দুই ঘণ্টা পরেই আমার ক্লায়েন্ট প্রেজেন্টেশন আর ল্যাপটপের চার্জ নেমে এসেছিল ১০ শতাংশে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ওহ, হোয়াট আ হিউজ রিলিফ! আই হ্যাভ অ্যান আর্জেন্ট ক্লায়েন্ট প্রেজেন্টেশন ইন টু আওয়ার্স।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: ওহ, কী যে স্বস্তি পেলাম! দুই ঘণ্টা পরেই আমার ক্লায়েন্ট Presentation আর ল্যাপটপের চার্জ নেমে এসেছিল ১০ শতাংশে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ওহ, হোয়াট আ হিউজ রিলিফ! আই হ্যাভ অ্যান আর্জেন্ট ক্লায়েন্ট Presentation ইন টু আওয়ার্স।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, oh, what a huge relief! i have an urgent client presentation in two hours and my battery was down to ten percent.",
-                        "bn": "সত্যি বলতে: ওহ, কী যে স্বস্তি পেলাম! দুই ঘণ্টা পরেই আমার ক্লায়েন্ট প্রেজেন্টেশন আর ল্যাপটপের চার্জ নেমে এসেছিল ১০ শতাংশে।",
-                        "bn_pron": "অনেস্টলি, ওহ, হোয়াট আ হিউজ রিলিফ! আই হ্যাভ অ্যান আর্জেন্ট ক্লায়েন্ট প্রেজেন্টেশন ইন টু আওয়ার্স।"
+                        "bn": "সত্যি বলতে: ওহ, কী যে স্বস্তি পেলাম! দুই ঘণ্টা পরেই আমার ক্লায়েন্ট Presentation আর ল্যাপটপের চার্জ নেমে এসেছিল ১০ শতাংশে।",
+                        "bn_pron": "অনেস্টলি, ওহ, হোয়াট আ হিউজ রিলিফ! আই হ্যাভ অ্যান আর্জেন্ট ক্লায়েন্ট Presentation ইন টু আওয়ার্স।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, oh, what a huge relief! i have an urgent client presentation in two hours and my battery was down to ten percent.",
-                        "bn": "কোনো সন্দেহ নেই, ওহ, কী যে স্বস্তি পেলাম! দুই ঘণ্টা পরেই আমার ক্লায়েন্ট প্রেজেন্টেশন আর ল্যাপটপের চার্জ নেমে এসেছিল ১০ শতাংশে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ওহ, হোয়াট আ হিউজ রিলিফ! আই হ্যাভ অ্যান আর্জেন্ট ক্লায়েন্ট প্রেজেন্টেশন ইন টু আওয়ার্স।"
+                        "bn": "কোনো সন্দেহ নেই, ওহ, কী যে স্বস্তি পেলাম! দুই ঘণ্টা পরেই আমার ক্লায়েন্ট Presentation আর ল্যাপটপের চার্জ নেমে এসেছিল ১০ শতাংশে।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ওহ, হোয়াট আ হিউজ রিলিফ! আই হ্যাভ অ্যান আর্জেন্ট ক্লায়েন্ট Presentation ইন টু আওয়ার্স।"
                     }
                 ]
             },
@@ -17349,7 +17349,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "শুধু এই লাইনে আপনার নামের প্রথম অক্ষর আর ফোন নম্বরটি লিখে দিন প্লিজ। এতে আপনার এবং আমাদের স্টাফ উভয়েরই নিরাপত্তা থাকে।",
                 "ipa": "/dʒʌst jɔːr ɪˈnɪʃl ænd fəʊn ˈnʌmbər ɒn ðɪs laɪn raɪt hɪə pliːz ɪt prəˈtekts bəʊθ juː ænd ˈaʊə stɑːf/",
                 "bn_pron": "জাস্ট ইউর ইনিশিয়াল অ্যান্ড ফোন নাম্বার অন দিস লাইন রাইট হিয়ার, প্লিজ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -17408,28 +17408,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Supervisor / এমিলি",
                 "en": "It is always our pleasure to help. Best of luck with your client presentation, and we hope to see you again soon!",
-                "bn": "আপনাকে সাহায্য করতে পেরে আমাদেরও ভালো লাগছে। আপনার প্রেজেন্টেশন অনেক ভালো হোক, আশা করি শীঘ্রই আবার দেখা হবে!",
+                "bn": "আপনাকে সাহায্য করতে পেরে আমাদেরও ভালো লাগছে। আপনার Presentation অনেক ভালো হোক, আশা করি শীঘ্রই আবার দেখা হবে!",
                 "ipa": "/ɪt ɪz ˈɔːlweɪz ˈaʊə ˈpleʒə tuː help best ɒv lʌk wɪð jɔː ˈklaɪənt ˌpreznˈteɪʃn ænd wiː həʊp tuː siː juː əˈɡen suːn/",
-                "bn_pron": "ইট ইজ অলওয়েজ আওয়ার প্লেজার টু হেল্প। বেস্ট অফ লাক উইথ ইউর ক্লায়েন্ট প্রেজেন্টেশন!",
+                "bn_pron": "ইট ইজ অলওয়েজ আওয়ার প্লেজার টু হেল্প। বেস্ট অফ লাক উইথ ইউর ক্লায়েন্ট Presentation!",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that it is always our pleasure to help. best of luck with your client presentation, and we hope to see you again soon.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: আপনাকে সাহায্য করতে পেরে আমাদেরও ভালো লাগছে। আপনার প্রেজেন্টেশন অনেক ভালো হোক, আশা করি শীঘ্রই আবার দেখা হবে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইট ইজ অলওয়েজ আওয়ার প্লেজার টু হেল্প। বেস্ট অফ লাক উইথ ইউর ক্লায়েন্ট প্রেজেন্টেশন!"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: আপনাকে সাহায্য করতে পেরে আমাদেরও ভালো লাগছে। আপনার Presentation অনেক ভালো হোক, আশা করি শীঘ্রই আবার দেখা হবে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইট ইজ অলওয়েজ আওয়ার প্লেজার টু হেল্প। বেস্ট অফ লাক উইথ ইউর ক্লায়েন্ট Presentation!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, it is always our pleasure to help. best of luck with your client presentation, and we hope to see you again soon.",
-                        "bn": "সত্যি বলতে: আপনাকে সাহায্য করতে পেরে আমাদেরও ভালো লাগছে। আপনার প্রেজেন্টেশন অনেক ভালো হোক, আশা করি শীঘ্রই আবার দেখা হবে।",
-                        "bn_pron": "অনেস্টলি, ইট ইজ অলওয়েজ আওয়ার প্লেজার টু হেল্প। বেস্ট অফ লাক উইথ ইউর ক্লায়েন্ট প্রেজেন্টেশন!"
+                        "bn": "সত্যি বলতে: আপনাকে সাহায্য করতে পেরে আমাদেরও ভালো লাগছে। আপনার Presentation অনেক ভালো হোক, আশা করি শীঘ্রই আবার দেখা হবে।",
+                        "bn_pron": "অনেস্টলি, ইট ইজ অলওয়েজ আওয়ার প্লেজার টু হেল্প। বেস্ট অফ লাক উইথ ইউর ক্লায়েন্ট Presentation!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, it is always our pleasure to help. best of luck with your client presentation, and we hope to see you again soon.",
-                        "bn": "কোনো সন্দেহ নেই, আপনাকে সাহায্য করতে পেরে আমাদেরও ভালো লাগছে। আপনার প্রেজেন্টেশন অনেক ভালো হোক, আশা করি শীঘ্রই আবার দেখা হবে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইট ইজ অলওয়েজ আওয়ার প্লেজার টু হেল্প। বেস্ট অফ লাক উইথ ইউর ক্লায়েন্ট প্রেজেন্টেশন!"
+                        "bn": "কোনো সন্দেহ নেই, আপনাকে সাহায্য করতে পেরে আমাদেরও ভালো লাগছে। আপনার Presentation অনেক ভালো হোক, আশা করি শীঘ্রই আবার দেখা হবে।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইট ইজ অলওয়েজ আওয়ার প্লেজার টু হেল্প। বেস্ট অফ লাক উইথ ইউর ক্লায়েন্ট Presentation!"
                     }
                 ]
             }
@@ -17584,26 +17584,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Hello Tanvir. Of course! You have been a wonderful tenant this past year, but as you know, building maintenance and insurance costs went up considerably.",
                 "bn": "হ্যালো তানভীর। অবশ্যই! গত এক বছর তুমি খুব চমৎকার ভাড়াটিয়া ছিলে, তবে তুমি তো জানোই, বিল্ডিং রক্ষণাবেক্ষণ আর ইন্স্যুরেন্স খরচ অনেক বেড়েছে।",
                 "ipa": "/həˈləʊ tænˈvɪər ɒv kɔːs juː hæv biːn ə ˈwʌndəfl ˈtenənt ðɪs pɑːst jɪər bʌt æz juː nəʊ/",
-                "bn_pron": "হ্যালো তানভীর। অফ কোর্স! ইউ হ্যাভ বিন আ ওয়ান্ডারফুল টেন্যান্ট দিস পাস্ট ইয়ার।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "হ্যালো তানভীর। অফ Course! ইউ হ্যাভ বিন আ ওয়ান্ডারফুল টেন্যান্ট দিস পাস্ট ইয়ার।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Good day, Tanvir. Of course! You have been a wonderful tenant this past year, but as you know, building maintenance and insurance costs went up considerably.",
                         "bn": "মার্জিত অভিবাদন: হ্যালো তানভীর। অবশ্যই! গত এক বছর তুমি খুব চমৎকার ভাড়াটিয়া ছিলে, তবে তুমি তো জানোই, বিল্ডিং রক্ষণাবেক্ষণ আর ইন্স্যুরেন্স খরচ অনেক বেড়েছে।",
-                        "bn_pron": "গুড ডে, হ্যালো তানভীর। অফ কোর্স! ইউ হ্যাভ বিন আ ওয়ান্ডারফুল টেন্যান্ট দিস পাস্ট ইয়ার।"
+                        "bn_pron": "গুড ডে, হ্যালো তানভীর। অফ Course! ইউ হ্যাভ বিন আ ওয়ান্ডারফুল টেন্যান্ট দিস পাস্ট ইয়ার।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, hello tanvir. of course! you have been a wonderful tenant this past year, but as you know, building maintenance and insurance costs went up considerably.",
                         "bn": "সত্যি বলতে: হ্যালো তানভীর। অবশ্যই! গত এক বছর তুমি খুব চমৎকার ভাড়াটিয়া ছিলে, তবে তুমি তো জানোই, বিল্ডিং রক্ষণাবেক্ষণ আর ইন্স্যুরেন্স খরচ অনেক বেড়েছে।",
-                        "bn_pron": "অনেস্টলি, হ্যালো তানভীর। অফ কোর্স! ইউ হ্যাভ বিন আ ওয়ান্ডারফুল টেন্যান্ট দিস পাস্ট ইয়ার।"
+                        "bn_pron": "অনেস্টলি, হ্যালো তানভীর। অফ Course! ইউ হ্যাভ বিন আ ওয়ান্ডারফুল টেন্যান্ট দিস পাস্ট ইয়ার।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, hello tanvir. of course! you have been a wonderful tenant this past year, but as you know, building maintenance and insurance costs went up considerably.",
                         "bn": "কোনো সন্দেহ নেই, হ্যালো তানভীর। অবশ্যই! গত এক বছর তুমি খুব চমৎকার ভাড়াটিয়া ছিলে, তবে তুমি তো জানোই, বিল্ডিং রক্ষণাবেক্ষণ আর ইন্স্যুরেন্স খরচ অনেক বেড়েছে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, হ্যালো তানভীর। অফ কোর্স! ইউ হ্যাভ বিন আ ওয়ান্ডারফুল টেন্যান্ট দিস পাস্ট ইয়ার।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, হ্যালো তানভীর। অফ Course! ইউ হ্যাভ বিন আ ওয়ান্ডারফুল টেন্যান্ট দিস পাস্ট ইয়ার।"
                     }
                 ]
             },
@@ -17647,7 +17647,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "এই এলাকার একই রকম দুই রুমের ফ্ল্যাটগুলো বর্তমানে তোমার চেয়ে প্রায় পনেরো শতাংশ বেশি ভাড়ায় চলছে।",
                 "ipa": "/ˈsɪmələ tuː ˈbedruːm ˈjuːnɪts ɪn ðɪs ˈneɪbəhʊd ɑː ˈkʌrəntli ˈrentɪŋ fɔː ˈfɪftiːn pəˈsent ˈhaɪə/",
                 "bn_pron": "সিমিলার টু-বেডরুম ইউনিটস ইন দিস নেইবারহুড আর কারেন্টলি রেন্টিং ফর ফিফটিন পার্সেন্ট হায়ার।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -17708,26 +17708,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "You make a very valid point there, Tanvir. Turnovers are certainly costly and stressful for me.",
                 "bn": "তুমি একটা খাঁটি কথা বলেছ তানভীর। ভাড়াটিয়া বদলানো আমার জন্যও বেশ খরচের এবং ঝামেলার ব্যাপার।",
                 "ipa": "/juː meɪk ə ˈveri ˈvælɪd pɔɪnt ðeə tænˈvɪə ˈtɜːnˌəʊvəz ɑː ˈsɜːtnli ˈkɒstli ænd ˈstresfl fɔː miː/",
-                "bn_pron": "ইউ মেক আ ভেরি ভ্যালিড পয়েন্ট দেয়ার, তানভীর। টার্নওভার্স আর সার্টেনলি কস্টলি অ্যান্ড স্ট্রেসফুল ফর মি।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "ইউ মেক আ ভেরি ভ্যালিড Point দেয়ার, তানভীর। টার্নওভার্স আর সার্টেনলি কস্টলি অ্যান্ড স্ট্রেসফুল ফর মি।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that you make a very valid point there, tanvir. turnovers are certainly costly and stressful for me.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: তুমি একটা খাঁটি কথা বলেছ তানভীর। ভাড়াটিয়া বদলানো আমার জন্যও বেশ খরচের এবং ঝামেলার ব্যাপার।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইউ মেক আ ভেরি ভ্যালিড পয়েন্ট দেয়ার, তানভীর। টার্নওভার্স আর সার্টেনলি কস্টলি অ্যান্ড স্ট্রেসফুল ফর মি।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইউ মেক আ ভেরি ভ্যালিড Point দেয়ার, তানভীর। টার্নওভার্স আর সার্টেনলি কস্টলি অ্যান্ড স্ট্রেসফুল ফর মি।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, you make a very valid point there, tanvir. turnovers are certainly costly and stressful for me.",
                         "bn": "সত্যি বলতে: তুমি একটা খাঁটি কথা বলেছ তানভীর। ভাড়াটিয়া বদলানো আমার জন্যও বেশ খরচের এবং ঝামেলার ব্যাপার।",
-                        "bn_pron": "অনেস্টলি, ইউ মেক আ ভেরি ভ্যালিড পয়েন্ট দেয়ার, তানভীর। টার্নওভার্স আর সার্টেনলি কস্টলি অ্যান্ড স্ট্রেসফুল ফর মি।"
+                        "bn_pron": "অনেস্টলি, ইউ মেক আ ভেরি ভ্যালিড Point দেয়ার, তানভীর। টার্নওভার্স আর সার্টেনলি কস্টলি অ্যান্ড স্ট্রেসফুল ফর মি।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, you make a very valid point there, tanvir. turnovers are certainly costly and stressful for me.",
                         "bn": "কোনো সন্দেহ নেই, তুমি একটা খাঁটি কথা বলেছ তানভীর। ভাড়াটিয়া বদলানো আমার জন্যও বেশ খরচের এবং ঝামেলার ব্যাপার।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইউ মেক আ ভেরি ভ্যালিড পয়েন্ট দেয়ার, তানভীর। টার্নওভার্স আর সার্টেনলি কস্টলি অ্যান্ড স্ট্রেসফুল ফর মি।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইউ মেক আ ভেরি ভ্যালিড Point দেয়ার, তানভীর। টার্নওভার্স আর সার্টেনলি কস্টলি অ্যান্ড স্ট্রেসফুল ফর মি।"
                     }
                 ]
             },
@@ -17758,7 +17758,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -17770,26 +17770,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "A guaranteed two-year occupancy with zero vacancy gives me tremendous peace of mind. Would you agree to three point five percent?",
                 "bn": "ফাঁকা থাকার ঝুঁকি ছাড়া টানা দুই বছর নিশ্চিত ভাড়া আমার জন্য অনেক বড় মানসিক স্বস্তি। তুমি কি ৩.৫ শতাংশ বৃদ্ধিতে রাজি আছো?",
                 "ipa": "/ə ˌɡærənˈtiːd tuː jɪər ˈɒkjəpənsi wɪð ˈzɪərəʊ ˈveɪkənsi ɡɪvz miː trɪˈmendəs piːs ɒv maɪnd wʊd juː əˈɡriː tuː θriː pɔɪnt faɪv pəˈsent/",
-                "bn_pron": "আ গ্যারান্টিড টু-ইয়ার অকুপ্যান্সি উইথ জিরো ভেকেন্সি গিভস মি ট্রিমেন্ডাস পিস অফ মাইন্ড। উড ইউ এগ্রি টু থ্রি পয়েন্ট ফাইভ পার্সেন্ট?",
+                "bn_pron": "আ গ্যারান্টিড টু-ইয়ার অকুপ্যান্সি উইথ জিরো ভেকেন্সি গিভস মি ট্রিমেন্ডাস পিস অফ মাইন্ড। উড ইউ এগ্রি টু থ্রি Point ফাইভ পার্সেন্ট?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, a guaranteed two-year occupancy with zero vacancy gives me tremendous peace of mind. would you agree to three point five percent?",
                         "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, ফাঁকা থাকার ঝুঁকি ছাড়া টানা দুই বছর নিশ্চিত ভাড়া আমার জন্য অনেক বড় মানসিক স্বস্তি। তুমি কি ৩.৫ শতাংশ বৃদ্ধিতে রাজি আছো?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, আ গ্যারান্টিড টু-ইয়ার অকুপ্যান্সি উইথ জিরো ভেকেন্সি গিভস মি ট্রিমেন্ডাস পিস অফ মাইন্ড। উড ইউ এগ্রি টু থ্রি পয়েন্ট ফাইভ পার্সেন্ট?"
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, আ গ্যারান্টিড টু-ইয়ার অকুপ্যান্সি উইথ জিরো ভেকেন্সি গিভস মি ট্রিমেন্ডাস পিস অফ মাইন্ড। উড ইউ এগ্রি টু থ্রি Point ফাইভ পার্সেন্ট?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, a guaranteed two-year occupancy with zero vacancy gives me tremendous peace of mind. would you agree to three point five percent?",
                         "bn": "কথার ছলে: ভালো কথা, ফাঁকা থাকার ঝুঁকি ছাড়া টানা দুই বছর নিশ্চিত ভাড়া আমার জন্য অনেক বড় মানসিক স্বস্তি। তুমি কি ৩.৫ শতাংশ বৃদ্ধিতে রাজি আছো?",
-                        "bn_pron": "বাই দ্য ওয়ে, আ গ্যারান্টিড টু-ইয়ার অকুপ্যান্সি উইথ জিরো ভেকেন্সি গিভস মি ট্রিমেন্ডাস পিস অফ মাইন্ড। উড ইউ এগ্রি টু থ্রি পয়েন্ট ফাইভ পার্সেন্ট?"
+                        "bn_pron": "বাই দ্য ওয়ে, আ গ্যারান্টিড টু-ইয়ার অকুপ্যান্সি উইথ জিরো ভেকেন্সি গিভস মি ট্রিমেন্ডাস পিস অফ মাইন্ড। উড ইউ এগ্রি টু থ্রি Point ফাইভ পার্সেন্ট?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: a guaranteed two-year occupancy with zero vacancy gives me tremendous peace of mind. would you agree to three point five percent?",
                         "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—ফাঁকা থাকার ঝুঁকি ছাড়া টানা দুই বছর নিশ্চিত ভাড়া আমার জন্য অনেক বড় মানসিক স্বস্তি। তুমি কি ৩.৫ শতাংশ বৃদ্ধিতে রাজি আছো?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: আ গ্যারান্টিড টু-ইয়ার অকুপ্যান্সি উইথ জিরো ভেকেন্সি গিভস মি ট্রিমেন্ডাস পিস অফ মাইন্ড। উড ইউ এগ্রি টু থ্রি পয়েন্ট ফাইভ পার্সেন্ট?"
+                        "bn_pron": "কুইক কোয়েশ্চেন: আ গ্যারান্টিড টু-ইয়ার অকুপ্যান্সি উইথ জিরো ভেকেন্সি গিভস মি ট্রিমেন্ডাস পিস অফ মাইন্ড। উড ইউ এগ্রি টু থ্রি Point ফাইভ পার্সেন্ট?"
                     }
                 ]
             },
@@ -17801,26 +17801,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Three point five percent sounds fair, provided you can also send someone to look at the master bathroom radiator before winter.",
                 "bn": "৩.৫ শতাংশ বৃদ্ধি আমার কাছে যৌক্তিক মনে হচ্ছে, তবে শর্ত হচ্ছে শীত আসার আগেই মাস্টার বাথরুমের রেডিয়েটরটি ঠিক করার লোক পাঠাতে হবে।",
                 "ipa": "/θriː pɔɪnt faɪv pəˈsent saʊndz feə prəˈvaɪdɪd juː kæn ˈɔːlsəʊ send ˈsʌmwʌn tuː lʊk æt ðə ˈmɑːstə ˈbɑːθruːm ˈreɪdieɪtə/",
-                "bn_pron": "থ্রি পয়েন্ট ফাইভ পার্সেন্ট সাউন্ডস ফেয়ার, প্রোভাইডেড ইউ ক্যান অলসো সেন্ড সামওয়ান টু ফিক্স দ্য বাথরুম রেডিয়েটর।",
+                "bn_pron": "থ্রি Point ফাইভ পার্সেন্ট সাউন্ডস ফেয়ার, প্রোভাইডেড ইউ ক্যান অলসো সেন্ড সামওয়ান টু ফিক্স দ্য বাথরুম রেডিয়েটর।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that three point five percent sounds fair, provided you can also send someone to look at the master bathroom radiator before winter.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: ৩.৫ শতাংশ বৃদ্ধি আমার কাছে যৌক্তিক মনে হচ্ছে, তবে শর্ত হচ্ছে শীত আসার আগেই মাস্টার বাথরুমের রেডিয়েটরটি ঠিক করার লোক পাঠাতে হবে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট থ্রি পয়েন্ট ফাইভ পার্সেন্ট সাউন্ডস ফেয়ার, প্রোভাইডেড ইউ ক্যান অলসো সেন্ড সামওয়ান টু ফিক্স দ্য বাথরুম রেডিয়েটর।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট থ্রি Point ফাইভ পার্সেন্ট সাউন্ডস ফেয়ার, প্রোভাইডেড ইউ ক্যান অলসো সেন্ড সামওয়ান টু ফিক্স দ্য বাথরুম রেডিয়েটর।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, three point five percent sounds fair, provided you can also send someone to look at the master bathroom radiator before winter.",
                         "bn": "সত্যি বলতে: ৩.৫ শতাংশ বৃদ্ধি আমার কাছে যৌক্তিক মনে হচ্ছে, তবে শর্ত হচ্ছে শীত আসার আগেই মাস্টার বাথরুমের রেডিয়েটরটি ঠিক করার লোক পাঠাতে হবে।",
-                        "bn_pron": "অনেস্টলি, থ্রি পয়েন্ট ফাইভ পার্সেন্ট সাউন্ডস ফেয়ার, প্রোভাইডেড ইউ ক্যান অলসো সেন্ড সামওয়ান টু ফিক্স দ্য বাথরুম রেডিয়েটর।"
+                        "bn_pron": "অনেস্টলি, থ্রি Point ফাইভ পার্সেন্ট সাউন্ডস ফেয়ার, প্রোভাইডেড ইউ ক্যান অলসো সেন্ড সামওয়ান টু ফিক্স দ্য বাথরুম রেডিয়েটর।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, three point five percent sounds fair, provided you can also send someone to look at the master bathroom radiator before winter.",
                         "bn": "কোনো সন্দেহ নেই, ৩.৫ শতাংশ বৃদ্ধি আমার কাছে যৌক্তিক মনে হচ্ছে, তবে শর্ত হচ্ছে শীত আসার আগেই মাস্টার বাথরুমের রেডিয়েটরটি ঠিক করার লোক পাঠাতে হবে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, থ্রি পয়েন্ট ফাইভ পার্সেন্ট সাউন্ডস ফেয়ার, প্রোভাইডেড ইউ ক্যান অলসো সেন্ড সামওয়ান টু ফিক্স দ্য বাথরুম রেডিয়েটর।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, থ্রি Point ফাইভ পার্সেন্ট সাউন্ডস ফেয়ার, প্রোভাইডেড ইউ ক্যান অলসো সেন্ড সামওয়ান টু ফিক্স দ্য বাথরুম রেডিয়েটর।"
                     }
                 ]
             },
@@ -17830,7 +17830,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Landlord / বাড়িওয়ালা",
                 "en": "Deal! I will book the plumber for this Thursday and draft the updated two-year agreement for you to sign electronically.",
-                "bn": "চুক্তি পাকা! আমি এই বৃহস্পতিবার প্লাম্বার বুক করে দিচ্ছি এবং আপনার অনলাইনে সই করার জন্য দুই বছরের নতুন চুক্তি ড্রাফট করে পাঠাচ্ছি।",
+                "bn": "চুক্তি পাকা! আমি এই বৃহস্পতিবার প্লাম্বার বুক করে দিচ্ছি এবং আপনার Online-এ সই করার জন্য দুই বছরের নতুন চুক্তি ড্রাফট করে পাঠাচ্ছি।",
                 "ipa": "/diːl aɪ wɪl bʊk ðə ˈplʌmə fɔː ðɪs ˈθɜːzdeɪ ænd drɑːft ðɪ ʌpˈdeɪtɪd tuː jɪər əˈɡriːmənt/",
                 "bn_pron": "ডিল! আই উইল বুক দ্য প্লাম্বার ফর দিস থার্সডে অ্যান্ড ড্রাফট দি আপডেটেড এগ্রিমেন্ট।",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
@@ -17838,20 +17838,20 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that deal! i will book the plumber for this thursday and draft the updated two-year agreement for you to sign electronically.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: চুক্তি পাকা! আমি এই বৃহস্পতিবার প্লাম্বার বুক করে দিচ্ছি এবং আপনার অনলাইনে সই করার জন্য দুই বছরের নতুন চুক্তি ড্রাফট করে পাঠাচ্ছি।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: চুক্তি পাকা! আমি এই বৃহস্পতিবার প্লাম্বার বুক করে দিচ্ছি এবং আপনার Online-এ সই করার জন্য দুই বছরের নতুন চুক্তি ড্রাফট করে পাঠাচ্ছি।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট ডিল! আই উইল বুক দ্য প্লাম্বার ফর দিস থার্সডে অ্যান্ড ড্রাফট দি আপডেটেড এগ্রিমেন্ট।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, deal! i will book the plumber for this thursday and draft the updated two-year agreement for you to sign electronically.",
-                        "bn": "সত্যি বলতে: চুক্তি পাকা! আমি এই বৃহস্পতিবার প্লাম্বার বুক করে দিচ্ছি এবং আপনার অনলাইনে সই করার জন্য দুই বছরের নতুন চুক্তি ড্রাফট করে পাঠাচ্ছি।",
+                        "bn": "সত্যি বলতে: চুক্তি পাকা! আমি এই বৃহস্পতিবার প্লাম্বার বুক করে দিচ্ছি এবং আপনার Online-এ সই করার জন্য দুই বছরের নতুন চুক্তি ড্রাফট করে পাঠাচ্ছি।",
                         "bn_pron": "অনেস্টলি, ডিল! আই উইল বুক দ্য প্লাম্বার ফর দিস থার্সডে অ্যান্ড ড্রাফট দি আপডেটেড এগ্রিমেন্ট।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             }
@@ -17877,7 +17877,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "I'll review and sign the contract as soon as it arrives in my inbox.",
-                "bn": "ইনবক্সে চুক্তি আসা মাত্রই আমি রিভিউ করে সই করে দেব।"
+                "bn": "ইনবক্সে চুক্তি আসা মাত্রই আমি Review করে সই করে দেব।"
             },
             {
                 "en": "Appreciate your prompt support! Talk soon.",
@@ -17910,9 +17910,9 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "level": "Intermediate",
         "category": "Professional",
         "imageUrl": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "কর্পোরেট অফিসে হঠাৎ নীল স্ক্রিন (Blue Screen of Death) এসে ল্যাপটপ বন্ধ হয়ে যাওয়া এবং জরুরি প্রজেক্ট ফাইল উদ্ধারের জন্য আইটি স্পেশালিস্টের সাথে ধাপে ধাপে সমস্যা সমাধান করা।",
+        "sceneDescription": "কর্পোরেট অফিসে হঠাৎ নীল স্ক্রিন (Blue Screen of Death) এসে ল্যাপটপ বন্ধ হয়ে যাওয়া এবং জরুরি প্রজেক্ট File উদ্ধারের জন্য আইটি স্পেশালিস্টের সাথে ধাপে ধাপে সমস্যা সমাধান করা।",
         "briefing": {
-            "setting": "কোম্পানির আইটি সাপোর্ট ডেস্ক বা রিমোট স্ক্রিন-শেয়ার সেশন (IT Helpdesk)",
+            "setting": "কোম্পানির আইটি Support ডেস্ক বা রিমোট স্ক্রিন-শেয়ার Session (IT Helpdesk)",
             "roleA": {
                 "name": "Stressed Employee",
                 "titleBn": "কর্মকর্তা (Nadia)",
@@ -17923,10 +17923,10 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "titleBn": "আইটি ইঞ্জিনিয়ার (Liam)",
                 "descBn": "ধীরে ধীরে হার্ডওয়্যার ডায়াগনস্টিক চালিয়ে ডেটা ব্যাকআপ নিশ্চিত করছেন"
             },
-            "overviewBn": "প্রযুক্তিগত কোনো সমস্যায় টেক সাপোর্টকে নির্ভুল লক্ষণ বলা দরকার—কী সফটওয়্যার চলছিল, কোনো এরর কোড ছিল কিনা, বা অদ্ভুত শব্দ হয়েছিল কিনা। এতে আইটি বিশেষজ্ঞ দ্রুত সমাধান করতে পারেন।",
+            "overviewBn": "প্রযুক্তিগত কোনো সমস্যায় টেক Support-কে নির্ভুল লক্ষণ বলা দরকার—কী সফটওয়্যার চলছিল, কোনো এরর কোড ছিল কিনা, বা অদ্ভুত শব্দ হয়েছিল কিনা। এতে আইটি বিশেষজ্ঞ দ্রুত সমাধান করতে পারেন।",
             "politenessTips": [
                 "আগে কী ঘটেছিল তা শান্তভাবে বর্ণনা করুন: 'I was running the financial model and got a sudden blue screen.'",
-                "অযথা উল্টাপাল্টা বাটন চাপার আগে আইটির নির্দেশ শুনুন: 'Should I force restart or leave the screen as is?'",
+                "অযথা উল্টাপাল্টা Button চাপার আগে আইটির নির্দেশ শুনুন: 'Should I force restart or leave the screen as is?'",
                 "ডেটা সেভ থাকলে প্রশংসা করুন: 'You saved my entire presentation today!'"
             ],
             "keyVocabulary": [
@@ -17947,7 +17947,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 },
                 {
                     "word": "Safe mode",
-                    "meaning": "সিস্টেম মেরামতের জন্য ন্যূনতম মোড",
+                    "meaning": "সিস্টেম মেরামতের জন্য ন্যূনতম Mode",
                     "pron": "সেইফ মোড"
                 }
             ]
@@ -18097,7 +18097,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Employee / নাদিয়া",
                 "en": "Yes, it is plugged in. More importantly, are my quarterly financial forecast files safe? I have a board meeting at four PM!",
-                "bn": "হ্যাঁ, চার্জার লাগানো আছে। সবচেয়ে জরুরি কথা—আমার ত্রৈমাসিক ফিন্যান্সিয়াল ফোরকাস্ট ফাইলগুলো কি অক্ষত আছে? বিকেল চারটায় আমার বোর্ড মিটিং!",
+                "bn": "হ্যাঁ, চার্জার লাগানো আছে। সবচেয়ে জরুরি কথা—আমার ত্রৈমাসিক ফিন্যান্সিয়াল ফোরকাস্ট File-গুলো কি অক্ষত আছে? বিকেল চারটায় আমার বোর্ড মিটিং!",
                 "ipa": "/jes ɪt ɪz plʌɡd ɪn mɔːr ɪmˈpɔːtntli ɑː maɪ ˈkwɔːtəli faɪˈnænʃl ˈfɔːkɑːst faɪlz seɪf/",
                 "bn_pron": "ইয়েস, ইট ইজ প্লাগড ইন। আর মাই কোয়ার্টারলি ফোরকাস্ট ফাইলস সেইফ? আই হ্যাভ আ বোর্ড মিটিং অ্যাট ফোর পিএম!",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
@@ -18105,19 +18105,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, yes, it is plugged in. more importantly, are my quarterly financial forecast files safe? i have a board meeting at four pm?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, হ্যাঁ, চার্জার লাগানো আছে। সবচেয়ে জরুরি কথা—আমার ত্রৈমাসিক ফিন্যান্সিয়াল ফোরকাস্ট ফাইলগুলো কি অক্ষত আছে? বিকেল চারটায় আমার বোর্ড মিটিং?",
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, হ্যাঁ, চার্জার লাগানো আছে। সবচেয়ে জরুরি কথা—আমার ত্রৈমাসিক ফিন্যান্সিয়াল ফোরকাস্ট File-গুলো কি অক্ষত আছে? বিকেল চারটায় আমার বোর্ড মিটিং?",
                         "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ইয়েস, ইট ইজ প্লাগড ইন। আর মাই কোয়ার্টারলি ফোরকাস্ট ফাইলস সেইফ? আই হ্যাভ আ বোর্ড মিটিং অ্যাট ফোর পিএম!"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, yes, it is plugged in. more importantly, are my quarterly financial forecast files safe? i have a board meeting at four pm?",
-                        "bn": "কথার ছলে: ভালো কথা, হ্যাঁ, চার্জার লাগানো আছে। সবচেয়ে জরুরি কথা—আমার ত্রৈমাসিক ফিন্যান্সিয়াল ফোরকাস্ট ফাইলগুলো কি অক্ষত আছে? বিকেল চারটায় আমার বোর্ড মিটিং?",
+                        "bn": "কথার ছলে: ভালো কথা, হ্যাঁ, চার্জার লাগানো আছে। সবচেয়ে জরুরি কথা—আমার ত্রৈমাসিক ফিন্যান্সিয়াল ফোরকাস্ট File-গুলো কি অক্ষত আছে? বিকেল চারটায় আমার বোর্ড মিটিং?",
                         "bn_pron": "বাই দ্য ওয়ে, ইয়েস, ইট ইজ প্লাগড ইন। আর মাই কোয়ার্টারলি ফোরকাস্ট ফাইলস সেইফ? আই হ্যাভ আ বোর্ড মিটিং অ্যাট ফোর পিএম!"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: yes, it is plugged in. more importantly, are my quarterly financial forecast files safe? i have a board meeting at four pm?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—হ্যাঁ, চার্জার লাগানো আছে। সবচেয়ে জরুরি কথা—আমার ত্রৈমাসিক ফিন্যান্সিয়াল ফোরকাস্ট ফাইলগুলো কি অক্ষত আছে? বিকেল চারটায় আমার বোর্ড মিটিং?",
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—হ্যাঁ, চার্জার লাগানো আছে। সবচেয়ে জরুরি কথা—আমার ত্রৈমাসিক ফিন্যান্সিয়াল ফোরকাস্ট File-গুলো কি অক্ষত আছে? বিকেল চারটায় আমার বোর্ড মিটিং?",
                         "bn_pron": "কুইক কোয়েশ্চেন: ইয়েস, ইট ইজ প্লাগড ইন। আর মাই কোয়ার্টারলি ফোরকাস্ট ফাইলস সেইফ? আই হ্যাভ আ বোর্ড মিটিং অ্যাট ফোর পিএম!"
                     }
                 ]
@@ -18128,27 +18128,27 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "IT Specialist / লিয়াম",
                 "en": "Relax—all company Documents folders auto-sync to OneDrive every five minutes. Let me log you into a loaner laptop right now.",
-                "bn": "একদম দুশ্চিন্তা করো না—কোম্পানির সব ডকুমেন্টস ফোল্ডার প্রতি পাঁচ মিনিট পর পর স্বয়ংক্রিয়ভাবে ওয়ানড্রাইভে সিঙ্ক হয়। আমি এখনই তোমাকে একটি ব্যাকআপ ল্যাপটপে লগইন করিয়ে দিচ্ছি।",
+                "bn": "একদম দুশ্চিন্তা করো না—কোম্পানির সব ডকুমেন্টস ফোল্ডার প্রতি পাঁচ মিনিট পর পর স্বয়ংক্রিয়ভাবে ওয়ানড্রাইভে সিঙ্ক হয়। আমি এখনই তোমাকে একটি ব্যাকআপ ল্যাপটপে Login করিয়ে দিচ্ছি।",
                 "ipa": "/rɪˈlæks ɔːl ˈkʌmpəni ˈdɒkjumənts ˈfəʊldəz ˈɔːtəʊ sɪŋk tuː ˈwʌndraɪv ˈevri faɪv ˈmɪnɪts/",
                 "bn_pron": "রিল্যাক্স—অল ডকুমেন্টস ফোল্ডার্স অটো-সিঙ্ক টু ওয়ানড্রাইভ। লেট মি লগ ইউ ইনটু আ লোনার ল্যাপটপ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that relax—all company documents folders auto-sync to onedrive every five minutes. let me log you into a loaner laptop right now.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: একদম দুশ্চিন্তা করো না—কোম্পানির সব ডকুমেন্টস ফোল্ডার প্রতি পাঁচ মিনিট পর পর স্বয়ংক্রিয়ভাবে ওয়ানড্রাইভে সিঙ্ক হয়। আমি এখনই তোমাকে একটি ব্যাকআপ ল্যাপটপে লগইন করিয়ে দিচ্ছি।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: একদম দুশ্চিন্তা করো না—কোম্পানির সব ডকুমেন্টস ফোল্ডার প্রতি পাঁচ মিনিট পর পর স্বয়ংক্রিয়ভাবে ওয়ানড্রাইভে সিঙ্ক হয়। আমি এখনই তোমাকে একটি ব্যাকআপ ল্যাপটপে Login করিয়ে দিচ্ছি।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট রিল্যাক্স—অল ডকুমেন্টস ফোল্ডার্স অটো-সিঙ্ক টু ওয়ানড্রাইভ। লেট মি লগ ইউ ইনটু আ লোনার ল্যাপটপ।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, relax—all company documents folders auto-sync to onedrive every five minutes. let me log you into a loaner laptop right now.",
-                        "bn": "সত্যি বলতে: একদম দুশ্চিন্তা করো না—কোম্পানির সব ডকুমেন্টস ফোল্ডার প্রতি পাঁচ মিনিট পর পর স্বয়ংক্রিয়ভাবে ওয়ানড্রাইভে সিঙ্ক হয়। আমি এখনই তোমাকে একটি ব্যাকআপ ল্যাপটপে লগইন করিয়ে দিচ্ছি।",
+                        "bn": "সত্যি বলতে: একদম দুশ্চিন্তা করো না—কোম্পানির সব ডকুমেন্টস ফোল্ডার প্রতি পাঁচ মিনিট পর পর স্বয়ংক্রিয়ভাবে ওয়ানড্রাইভে সিঙ্ক হয়। আমি এখনই তোমাকে একটি ব্যাকআপ ল্যাপটপে Login করিয়ে দিচ্ছি।",
                         "bn_pron": "অনেস্টলি, রিল্যাক্স—অল ডকুমেন্টস ফোল্ডার্স অটো-সিঙ্ক টু ওয়ানড্রাইভ। লেট মি লগ ইউ ইনটু আ লোনার ল্যাপটপ।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, relax—all company documents folders auto-sync to onedrive every five minutes. let me log you into a loaner laptop right now.",
-                        "bn": "কোনো সন্দেহ নেই, একদম দুশ্চিন্তা করো না—কোম্পানির সব ডকুমেন্টস ফোল্ডার প্রতি পাঁচ মিনিট পর পর স্বয়ংক্রিয়ভাবে ওয়ানড্রাইভে সিঙ্ক হয়। আমি এখনই তোমাকে একটি ব্যাকআপ ল্যাপটপে লগইন করিয়ে দিচ্ছি।",
+                        "bn": "কোনো সন্দেহ নেই, একদম দুশ্চিন্তা করো না—কোম্পানির সব ডকুমেন্টস ফোল্ডার প্রতি পাঁচ মিনিট পর পর স্বয়ংক্রিয়ভাবে ওয়ানড্রাইভে সিঙ্ক হয়। আমি এখনই তোমাকে একটি ব্যাকআপ ল্যাপটপে Login করিয়ে দিচ্ছি।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, রিল্যাক্স—অল ডকুমেন্টস ফোল্ডার্স অটো-সিঙ্ক টু ওয়ানড্রাইভ। লেট মি লগ ইউ ইনটু আ লোনার ল্যাপটপ।"
                     }
                 ]
@@ -18193,7 +18193,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "হ্যাঁ, সোজা ২৪ নম্বর ডেস্কে চলে এসো। আমি তোমার প্রয়োজনীয় সব সফটওয়্যার কনফিগার করে হুবহু একই মডেলের একটা থিংকপ্যাড রেডি করে রেখেছি।",
                 "ipa": "/jes kʌm streɪt tuː desk ˈtwenti fɔːr aɪ ɔːlˈredi prɪˈpeəd ən aɪˈdentɪkl ˈθɪŋkpæd/",
                 "bn_pron": "ইয়েস, কাম স্ট্রেইট টু ডেস্ক টুয়েন্টি ফোর। আই অলরেডি প্রিপেয়ার্ড অ্যান আইডেন্টিক্যাল থিংকপ্যাড।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -18211,7 +18211,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -18221,7 +18221,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Employee / নাদিয়া",
                 "en": "You are literally a lifesaver, Liam! I will be down in two minutes with my badge.",
-                "bn": "তুমি সত্যি আমার জীবন বাঁচিয়ে দিলে লিয়াম! আমি আইডি কার্ড নিয়ে দুই মিনিটেই নিচে আসছি।",
+                "bn": "তুমি সত্যি আমার জীবন বাঁচিয়ে দিলে লিয়াম! আমি আইডি Card নিয়ে দুই মিনিটেই নিচে আসছি।",
                 "ipa": "/juː ɑː ˈlɪtərəli ə ˈlaɪfˌseɪvə ˈliːəm aɪ wɪl biː daʊn ɪn tuː ˈmɪnɪts wɪð maɪ bædʒ/",
                 "bn_pron": "ইউ আর লিটারালি আ লাইফসেভার, লিয়াম! আই উইল বি ডাউন ইন টু মিনিটস উইথ মাই ব্যাজ।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
@@ -18229,19 +18229,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that you are literally a lifesaver, liam! i will be down in two minutes with my badge.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: তুমি সত্যি আমার জীবন বাঁচিয়ে দিলে লিয়াম! আমি আইডি কার্ড নিয়ে দুই মিনিটেই নিচে আসছি।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: তুমি সত্যি আমার জীবন বাঁচিয়ে দিলে লিয়াম! আমি আইডি Card নিয়ে দুই মিনিটেই নিচে আসছি।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট ইউ আর লিটারালি আ লাইফসেভার, লিয়াম! আই উইল বি ডাউন ইন টু মিনিটস উইথ মাই ব্যাজ।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, you are literally a lifesaver, liam! i will be down in two minutes with my badge.",
-                        "bn": "সত্যি বলতে: তুমি সত্যি আমার জীবন বাঁচিয়ে দিলে লিয়াম! আমি আইডি কার্ড নিয়ে দুই মিনিটেই নিচে আসছি।",
+                        "bn": "সত্যি বলতে: তুমি সত্যি আমার জীবন বাঁচিয়ে দিলে লিয়াম! আমি আইডি Card নিয়ে দুই মিনিটেই নিচে আসছি।",
                         "bn_pron": "অনেস্টলি, ইউ আর লিটারালি আ লাইফসেভার, লিয়াম! আই উইল বি ডাউন ইন টু মিনিটস উইথ মাই ব্যাজ।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, you are literally a lifesaver, liam! i will be down in two minutes with my badge.",
-                        "bn": "কোনো সন্দেহ নেই, তুমি সত্যি আমার জীবন বাঁচিয়ে দিলে লিয়াম! আমি আইডি কার্ড নিয়ে দুই মিনিটেই নিচে আসছি।",
+                        "bn": "কোনো সন্দেহ নেই, তুমি সত্যি আমার জীবন বাঁচিয়ে দিলে লিয়াম! আমি আইডি Card নিয়ে দুই মিনিটেই নিচে আসছি।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইউ আর লিটারালি আ লাইফসেভার, লিয়াম! আই উইল বি ডাউন ইন টু মিনিটস উইথ মাই ব্যাজ।"
                     }
                 ]
@@ -18252,7 +18252,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "IT Specialist / লিয়াম",
                 "en": "See you in a moment. We will run diagnostics on your drive while you ace that board presentation!",
-                "bn": "একটু পরই দেখা হচ্ছে। তুমি ওদিকে বোর্ড মিটিংয়ে দারুণ প্রেজেন্টেশন দাও, আর আমরা এদিকে তোমার ড্রাইভ ঠিক করে রাখছি!",
+                "bn": "একটু পরই দেখা হচ্ছে। তুমি ওদিকে বোর্ড মিটিংয়ে দারুণ Presentation দাও, আর আমরা এদিকে তোমার ড্রাইভ ঠিক করে রাখছি!",
                 "ipa": "/siː juː ɪn ə ˈməʊmənt wiː wɪl rʌn ˌdaɪəɡˈnɒstɪks ɒn jɔː draɪv waɪl juː eɪs ðæt bɔːd ˌpreznˈteɪʃn/",
                 "bn_pron": "সি ইউ ইন আ মোমেন্ট। উই উইল রান ডায়াগনস্টিকস অন ইউর ড্রাইভ।",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
@@ -18260,19 +18260,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that see you in a moment. we will run diagnostics on your drive while you ace that board presentation.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: একটু পরই দেখা হচ্ছে। তুমি ওদিকে বোর্ড মিটিংয়ে দারুণ প্রেজেন্টেশন দাও, আর আমরা এদিকে তোমার ড্রাইভ ঠিক করে রাখছি।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: একটু পরই দেখা হচ্ছে। তুমি ওদিকে বোর্ড মিটিংয়ে দারুণ Presentation দাও, আর আমরা এদিকে তোমার ড্রাইভ ঠিক করে রাখছি।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট সি ইউ ইন আ মোমেন্ট। উই উইল রান ডায়াগনস্টিকস অন ইউর ড্রাইভ।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, see you in a moment. we will run diagnostics on your drive while you ace that board presentation.",
-                        "bn": "সত্যি বলতে: একটু পরই দেখা হচ্ছে। তুমি ওদিকে বোর্ড মিটিংয়ে দারুণ প্রেজেন্টেশন দাও, আর আমরা এদিকে তোমার ড্রাইভ ঠিক করে রাখছি।",
+                        "bn": "সত্যি বলতে: একটু পরই দেখা হচ্ছে। তুমি ওদিকে বোর্ড মিটিংয়ে দারুণ Presentation দাও, আর আমরা এদিকে তোমার ড্রাইভ ঠিক করে রাখছি।",
                         "bn_pron": "অনেস্টলি, সি ইউ ইন আ মোমেন্ট। উই উইল রান ডায়াগনস্টিকস অন ইউর ড্রাইভ।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, see you in a moment. we will run diagnostics on your drive while you ace that board presentation.",
-                        "bn": "কোনো সন্দেহ নেই, একটু পরই দেখা হচ্ছে। তুমি ওদিকে বোর্ড মিটিংয়ে দারুণ প্রেজেন্টেশন দাও, আর আমরা এদিকে তোমার ড্রাইভ ঠিক করে রাখছি।",
+                        "bn": "কোনো সন্দেহ নেই, একটু পরই দেখা হচ্ছে। তুমি ওদিকে বোর্ড মিটিংয়ে দারুণ Presentation দাও, আর আমরা এদিকে তোমার ড্রাইভ ঠিক করে রাখছি।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, সি ইউ ইন আ মোমেন্ট। উই উইল রান ডায়াগনস্টিকস অন ইউর ড্রাইভ।"
                     }
                 ]
@@ -18281,7 +18281,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Will my browser bookmarks and Outlook signatures sync automatically too?",
-                "bn": "আমার ব্রাউজারের বুকমার্ক আর আউটলুকের সিগনেচারও কি স্বয়ংক্রিয়ভাবে সিঙ্ক হবে?"
+                "bn": "আমার Browser-এর বুকমার্ক আর আউটলুকের সিগনেচারও কি স্বয়ংক্রিয়ভাবে সিঙ্ক হবে?"
             },
             {
                 "en": "How long do you think the hardware diagnostics will take?",
@@ -18315,7 +18315,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "phrase": "Ace it",
                 "meaning": "চমৎকারভাবে সফল হওয়া",
-                "context": "কোনো পরীক্ষা, ইন্টারভিউ বা মিটিংয়ে চমৎকার পারফর্ম করার শুভকামনা।"
+                "context": "কোনো পরীক্ষা, Interview বা মিটিংয়ে চমৎকার পারফর্ম করার শুভকামনা।"
             },
             {
                 "phrase": "Thermal throttling",
@@ -18328,11 +18328,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "id": "conv-44-parent-teacher-meeting-progress",
         "number": 44,
         "title": "Parent-Teacher Conference: Academic & Social Progress",
-        "titleBn": "প্যারেন্ট-টিচার মিটিংয়ে সন্তানের পড়াশোনা ও আচার-আচরণ নিয়ে আলোচনা",
+        "titleBn": "প্যারেন্ট-Teacher মিটিংয়ে সন্তানের পড়াশোনা ও আচার-আচরণ নিয়ে আলোচনা",
         "level": "Intermediate",
         "category": "Social",
         "imageUrl": "https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "আন্তর্জাতিক বা ইংলিশ মিডিয়াম স্কুলের প্যারেন্ট-টিচার মিটিংয়ে শিক্ষকের সাথে বসে সন্তানের গণিতে মেধা, ক্লাসরুমে সহপাঠীদের সাথে যোগাযোগ ও মনোযোগ বৃদ্ধির উপায় নিয়ে গঠনমূলক আলোচনা।",
+        "sceneDescription": "আন্তর্জাতিক বা English মিডিয়াম স্কুলের প্যারেন্ট-Teacher মিটিংয়ে শিক্ষকের সাথে বসে সন্তানের গণিতে মেধা, ক্লাসরুমে সহপাঠীদের সাথে যোগাযোগ ও মনোযোগ বৃদ্ধির উপায় নিয়ে গঠনমূলক আলোচনা।",
         "briefing": {
             "setting": "স্কুলের মনোরম ক্লাসরুম (Grade 6 Classroom)",
             "roleA": {
@@ -18345,11 +18345,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "titleBn": "শ্রেণি শিক্ষক (Mrs. Bennett)",
                 "descBn": "ছাত্রের শক্তি ও যেসব বিষয়ে আরেকটু নজর দেওয়া দরকার তা শেয়ার করছেন"
             },
-            "overviewBn": "প্যারেন্ট-টিচার মিটিংয়ে শুধু অভিযোগ না শুনে শিক্ষকের মূল্যায়নের প্রশংসা করা এবং বাড়ি ও স্কুল কীভাবে যৌথভাবে কাজ করে বাচ্চার অগ্রগতি ঘটাতে পারে তা নিয়ে খোলাখুলি কথা বলতে হয়।",
+            "overviewBn": "প্যারেন্ট-Teacher মিটিংয়ে শুধু অভিযোগ না শুনে শিক্ষকের মূল্যায়নের প্রশংসা করা এবং বাড়ি ও স্কুল কীভাবে যৌথভাবে কাজ করে বাচ্চার অগ্রগতি ঘটাতে পারে তা নিয়ে খোলাখুলি কথা বলতে হয়।",
             "politenessTips": [
                 "শিক্ষকের উদ্যোগকে সাধুবাদ জানান: 'Thank you for giving Ayan such thoughtful attention.'",
                 "বাচ্চার সীমাবদ্ধতা নিয়ে খোলাখুলি জিজ্ঞাসা করুন: 'Where does he seem to struggle the most during group work?'",
-                "বাড়িতে কীভাবে সাপোর্ট দেওয়া যায় তা জানতে চান: 'What specific daily routine can we reinforce at home?'"
+                "বাড়িতে কীভাবে Support দেওয়া যায় তা জানতে চান: 'What specific daily routine can we reinforce at home?'"
             ],
             "keyVocabulary": [
                 {
@@ -18426,27 +18426,27 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Teacher / শিক্ষক",
                 "en": "Welcome, Mrs. Farhana! Please have a seat. Ayan is a genuine delight to teach. His analytical thinking in STEM subjects is truly ahead of his grade level.",
-                "bn": "স্বাগতম, মিসেস ফারহানা! অনুগ্রহ করে বসুন। আয়ানকে পড়ানো সত্যি খুব আনন্দের। বিজ্ঞান ও গণিত বিষয়ে তার বিশ্লেষণ ক্ষমতা তার ক্লাসের তুলনায় সত্যিই বেশ পরিণত।",
+                "bn": "স্বাগতম, মিসেস ফারহানা! অনুগ্রহ করে বসুন। আয়ানকে পড়ানো সত্যি খুব আনন্দের। বিজ্ঞান ও গণিত বিষয়ে তার বিশ্লেষণ ক্ষমতা তার Class-এর তুলনায় সত্যিই বেশ পরিণত।",
                 "ipa": "/ˈwelkəm ˈmɪsɪz fɑːˈhɑːnə pliːz hæv ə siːt ˈaɪən ɪz ə ˈdʒenjuɪn dɪˈlaɪt tuː tiːtʃ/",
                 "bn_pron": "ওয়েলকাম, মিসেস ফারহানা! প্লিজ হ্যাভ আ সিট। আয়ান ইজ আ জেনুইন ডিলাইট টু টিচ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that welcome, mrs. farhana! please have a seat. ayan is a genuine delight to teach. his analytical thinking in stem subjects is truly ahead of his grade level.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: স্বাগতম, মিসেস ফারহানা! অনুগ্রহ করে বসুন। আয়ানকে পড়ানো সত্যি খুব আনন্দের। বিজ্ঞান ও গণিত বিষয়ে তার বিশ্লেষণ ক্ষমতা তার ক্লাসের তুলনায় সত্যিই বেশ পরিণত।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: স্বাগতম, মিসেস ফারহানা! অনুগ্রহ করে বসুন। আয়ানকে পড়ানো সত্যি খুব আনন্দের। বিজ্ঞান ও গণিত বিষয়ে তার বিশ্লেষণ ক্ষমতা তার Class-এর তুলনায় সত্যিই বেশ পরিণত।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট ওয়েলকাম, মিসেস ফারহানা! প্লিজ হ্যাভ আ সিট। আয়ান ইজ আ জেনুইন ডিলাইট টু টিচ।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, welcome, mrs. farhana! please have a seat. ayan is a genuine delight to teach. his analytical thinking in stem subjects is truly ahead of his grade level.",
-                        "bn": "সত্যি বলতে: স্বাগতম, মিসেস ফারহানা! অনুগ্রহ করে বসুন। আয়ানকে পড়ানো সত্যি খুব আনন্দের। বিজ্ঞান ও গণিত বিষয়ে তার বিশ্লেষণ ক্ষমতা তার ক্লাসের তুলনায় সত্যিই বেশ পরিণত।",
+                        "bn": "সত্যি বলতে: স্বাগতম, মিসেস ফারহানা! অনুগ্রহ করে বসুন। আয়ানকে পড়ানো সত্যি খুব আনন্দের। বিজ্ঞান ও গণিত বিষয়ে তার বিশ্লেষণ ক্ষমতা তার Class-এর তুলনায় সত্যিই বেশ পরিণত।",
                         "bn_pron": "অনেস্টলি, ওয়েলকাম, মিসেস ফারহানা! প্লিজ হ্যাভ আ সিট। আয়ান ইজ আ জেনুইন ডিলাইট টু টিচ।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, welcome, mrs. farhana! please have a seat. ayan is a genuine delight to teach. his analytical thinking in stem subjects is truly ahead of his grade level.",
-                        "bn": "কোনো সন্দেহ নেই, স্বাগতম, মিসেস ফারহানা! অনুগ্রহ করে বসুন। আয়ানকে পড়ানো সত্যি খুব আনন্দের। বিজ্ঞান ও গণিত বিষয়ে তার বিশ্লেষণ ক্ষমতা তার ক্লাসের তুলনায় সত্যিই বেশ পরিণত।",
+                        "bn": "কোনো সন্দেহ নেই, স্বাগতম, মিসেস ফারহানা! অনুগ্রহ করে বসুন। আয়ানকে পড়ানো সত্যি খুব আনন্দের। বিজ্ঞান ও গণিত বিষয়ে তার বিশ্লেষণ ক্ষমতা তার Class-এর তুলনায় সত্যিই বেশ পরিণত।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, ওয়েলকাম, মিসেস ফারহানা! প্লিজ হ্যাভ আ সিট। আয়ান ইজ আ জেনুইন ডিলাইট টু টিচ।"
                     }
                 ]
@@ -18491,7 +18491,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আপনি একদম ঠিক লক্ষ্য করেছেন। আয়ানের চিন্তার গতি তার হাতের লেখার চেয়ে দ্রুত, যার ফলে বড় কোনো রচনায় বসলে সে অধৈর্য হয়ে পড়ে। সে তাড়াহুড়ো করে বর্ণনামূলক অংশগুলো বাদ দিয়ে যায়।",
                 "ipa": "/juː əbˈzɜːvd kəˈrektli ˈaɪən θɪŋks mʌtʃ ˈfɑːstə ðæn hiː raɪts wɪtʃ ˈkɔːzɪz hɪm tuː fiːl ɪmˈpeɪʃnt/",
                 "bn_pron": "ইউ অবজার্ভড কারেক্টলি। আয়ান থিঙ্কস মাচ ফাস্টার দ্যান হি রাইটস, হুইচ কজেস হিম টু ফিল ইমপেশেন্ট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -18552,26 +18552,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "I recommend mind-mapping! Before writing, have him sketch a quick visual diagram with three supporting adjectives for each paragraph. It grounds his focus wonderfully.",
                 "bn": "আমি মাইন্ড-ম্যাপিংয়ের পরামর্শ দেব! লেখার আগে প্রতিটি প্যারার জন্য তিনটি করে সুন্দর বিশেষণ দিয়ে একটা ছোট ছবি বা ডায়াগ্রাম আঁকতে দিন। এতে তার মনোযোগ দারুণভাবে স্থির হবে।",
                 "ipa": "/aɪ ˌrekəˈmend maɪnd ˈmæpɪŋ bɪˈfɔː ˈraɪtɪŋ hæv hɪm sketʃ ə kwɪk ˈvɪʒuəl ˈdaɪəɡræm/",
-                "bn_pron": "আই রেকমেন্ড মাইন্ড-ম্যাপিং! বিফোর রাইটিং, হ্যাভ হিম স্কেচ আ কুইক ভিজ্যুয়াল ডায়াগ্রাম।",
+                "bn_pron": "আই রেকমেন্ড মাইন্ড-ম্যাপিং! বিফোর Writing, হ্যাভ হিম স্কেচ আ কুইক ভিজ্যুয়াল ডায়াগ্রাম।",
                 "continuationTip": "💡 উইন-উইন প্রস্তাব: গঠনমূলক সমাধানের দিকে কথা এগিয়ে নিয়ে উভয়ের সম্মত হওয়া সহজ করা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i recommend mind-mapping! before writing, have him sketch a quick visual diagram with three supporting adjectives for each paragraph. it grounds his focus wonderfully.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: আমি মাইন্ড-ম্যাপিংয়ের পরামর্শ দেব! লেখার আগে প্রতিটি প্যারার জন্য তিনটি করে সুন্দর বিশেষণ দিয়ে একটা ছোট ছবি বা ডায়াগ্রাম আঁকতে দিন। এতে তার মনোযোগ দারুণভাবে স্থির হবে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই রেকমেন্ড মাইন্ড-ম্যাপিং! বিফোর রাইটিং, হ্যাভ হিম স্কেচ আ কুইক ভিজ্যুয়াল ডায়াগ্রাম।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট আই রেকমেন্ড মাইন্ড-ম্যাপিং! বিফোর Writing, হ্যাভ হিম স্কেচ আ কুইক ভিজ্যুয়াল ডায়াগ্রাম।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i recommend mind-mapping! before writing, have him sketch a quick visual diagram with three supporting adjectives for each paragraph. it grounds his focus wonderfully.",
                         "bn": "সত্যি বলতে: আমি মাইন্ড-ম্যাপিংয়ের পরামর্শ দেব! লেখার আগে প্রতিটি প্যারার জন্য তিনটি করে সুন্দর বিশেষণ দিয়ে একটা ছোট ছবি বা ডায়াগ্রাম আঁকতে দিন। এতে তার মনোযোগ দারুণভাবে স্থির হবে।",
-                        "bn_pron": "অনেস্টলি, আই রেকমেন্ড মাইন্ড-ম্যাপিং! বিফোর রাইটিং, হ্যাভ হিম স্কেচ আ কুইক ভিজ্যুয়াল ডায়াগ্রাম।"
+                        "bn_pron": "অনেস্টলি, আই রেকমেন্ড মাইন্ড-ম্যাপিং! বিফোর Writing, হ্যাভ হিম স্কেচ আ কুইক ভিজ্যুয়াল ডায়াগ্রাম।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i recommend mind-mapping! before writing, have him sketch a quick visual diagram with three supporting adjectives for each paragraph. it grounds his focus wonderfully.",
                         "bn": "কোনো সন্দেহ নেই, আমি মাইন্ড-ম্যাপিংয়ের পরামর্শ দেব! লেখার আগে প্রতিটি প্যারার জন্য তিনটি করে সুন্দর বিশেষণ দিয়ে একটা ছোট ছবি বা ডায়াগ্রাম আঁকতে দিন। এতে তার মনোযোগ দারুণভাবে স্থির হবে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই রেকমেন্ড মাইন্ড-ম্যাপিং! বিফোর রাইটিং, হ্যাভ হিম স্কেচ আ কুইক ভিজ্যুয়াল ডায়াগ্রাম।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই রেকমেন্ড মাইন্ড-ম্যাপিং! বিফোর Writing, হ্যাভ হিম স্কেচ আ কুইক ভিজ্যুয়াল ডায়াগ্রাম।"
                     }
                 ]
             },
@@ -18583,26 +18583,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "That sounds wonderfully actionable! We will start doing that fifteen minutes every evening. How is his social interaction during group projects?",
                 "bn": "উপায়টা সত্যিই খুব সহজ ও কার্যকর মনে হচ্ছে! আমরা প্রতিদিন সন্ধ্যায় পনেরো মিনিট করে এটি অনুশীলন করাব। দলগত কাজে সহপাঠীদের সাথে ওর মেলামেশা কেমন?",
                 "ipa": "/ðæt saʊndz ˈwʌndəfəli ˈækʃənəbl wiː wɪl stɑːt ˈduːɪŋ ðæt ˈfɪftiːn ˈmɪnɪts ˈevri ˈiːvnɪŋ/",
-                "bn_pron": "দ্যাট সাউন্ডস ওয়ান্ডারফুলি অ্যাকশনেবল! হাউ ইজ হিজ সোশ্যাল ইন্টারঅ্যাকশন ডিউরিং গ্রুপ প্রজেক্টস?",
+                "bn_pron": "দ্যাট সাউন্ডস ওয়ান্ডারফুলি অ্যাকশনেবল! হাউ ইজ হিজ সোশ্যাল ইন্টারঅ্যাকশন ডিউরিং Group প্রজেক্টস?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, that sounds wonderfully actionable! we will start doing that fifteen minutes every evening. how is his social interaction during group projects?",
                         "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, উপায়টা সত্যিই খুব সহজ ও কার্যকর মনে হচ্ছে! আমরা প্রতিদিন সন্ধ্যায় পনেরো মিনিট করে এটি অনুশীলন করাব। দলগত কাজে সহপাঠীদের সাথে ওর মেলামেশা কেমন?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, দ্যাট সাউন্ডস ওয়ান্ডারফুলি অ্যাকশনেবল! হাউ ইজ হিজ সোশ্যাল ইন্টারঅ্যাকশন ডিউরিং গ্রুপ প্রজেক্টস?"
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, দ্যাট সাউন্ডস ওয়ান্ডারফুলি অ্যাকশনেবল! হাউ ইজ হিজ সোশ্যাল ইন্টারঅ্যাকশন ডিউরিং Group প্রজেক্টস?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, that sounds wonderfully actionable! we will start doing that fifteen minutes every evening. how is his social interaction during group projects?",
                         "bn": "কথার ছলে: ভালো কথা, উপায়টা সত্যিই খুব সহজ ও কার্যকর মনে হচ্ছে! আমরা প্রতিদিন সন্ধ্যায় পনেরো মিনিট করে এটি অনুশীলন করাব। দলগত কাজে সহপাঠীদের সাথে ওর মেলামেশা কেমন?",
-                        "bn_pron": "বাই দ্য ওয়ে, দ্যাট সাউন্ডস ওয়ান্ডারফুলি অ্যাকশনেবল! হাউ ইজ হিজ সোশ্যাল ইন্টারঅ্যাকশন ডিউরিং গ্রুপ প্রজেক্টস?"
+                        "bn_pron": "বাই দ্য ওয়ে, দ্যাট সাউন্ডস ওয়ান্ডারফুলি অ্যাকশনেবল! হাউ ইজ হিজ সোশ্যাল ইন্টারঅ্যাকশন ডিউরিং Group প্রজেক্টস?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: that sounds wonderfully actionable! we will start doing that fifteen minutes every evening. how is his social interaction during group projects?",
                         "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—উপায়টা সত্যিই খুব সহজ ও কার্যকর মনে হচ্ছে! আমরা প্রতিদিন সন্ধ্যায় পনেরো মিনিট করে এটি অনুশীলন করাব। দলগত কাজে সহপাঠীদের সাথে ওর মেলামেশা কেমন?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: দ্যাট সাউন্ডস ওয়ান্ডারফুলি অ্যাকশনেবল! হাউ ইজ হিজ সোশ্যাল ইন্টারঅ্যাকশন ডিউরিং গ্রুপ প্রজেক্টস?"
+                        "bn_pron": "কুইক কোয়েশ্চেন: দ্যাট সাউন্ডস ওয়ান্ডারফুলি অ্যাকশনেবল! হাউ ইজ হিজ সোশ্যাল ইন্টারঅ্যাকশন ডিউরিং Group প্রজেক্টস?"
                     }
                 ]
             },
@@ -18615,7 +18615,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "সে সবার খুব প্রিয় এবং অমায়িক। শুরুতে দলগত আলোচনায় সে নিজেই সব কথা বলতে চাইত, তবে এখন সে অন্য বন্ধুদের কথা মনোযোগ দিয়ে শোনা এবং তাদের আইডিয়াকে সম্মান জানানো শিখেছে।",
                 "ipa": "/hiː ɪz ˈveri ˈpɒpjələ ænd kaɪnd ɪˈnɪʃəli hiː ˈtendɪd tuː ˈdɒmɪneɪt tiːm dɪˈskʌʃnz/",
                 "bn_pron": "হি ইজ ভেরি পপুলার অ্যান্ড কাইন্ড। ইনিশিয়ালি হি টেন্ডেড টু ডমিনেট, বাট হি হ্যাজ লার্নড টু লিসেন।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -18674,28 +18674,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Teacher / শিক্ষক",
                 "en": "It is truly a collaborative partnership. Let us stay closely connected on the school portal, and I'll send an update in four weeks!",
-                "bn": "অভিভাবক ও শিক্ষকের সম্মিলিত উদ্যোগেই তো বাচ্চার আসল বিকাশ। চলুন স্কুলের অ্যাপে নিয়মিত যোগাযোগ রাখি, চার সপ্তাহ পর আমি আবার আপডেট জানাব!",
+                "bn": "অভিভাবক ও শিক্ষকের সম্মিলিত উদ্যোগেই তো বাচ্চার আসল বিকাশ। চলুন স্কুলের App-এ নিয়মিত যোগাযোগ রাখি, চার সপ্তাহ পর আমি আবার আপডেট জানাব!",
                 "ipa": "/ɪt ɪz ˈtruːli ə kəˈlæbərətɪv ˈpɑːtnəʃɪp let ʌs steɪ ˈkləʊsli kəˈnektɪd ɒn ðə skuːl ˈpɔːtl/",
-                "bn_pron": "ইট ইজ ট্রুলি আ কোলাবোরেটিভ পার্টনারশিপ। লেট আস স্টে কানেক্টেড অন দ্য স্কুল পোর্টাল।",
+                "bn_pron": "ইট ইজ ট্রুলি আ কোলাবোরেটিভ পার্টনারশিপ। লেট আস স্টে কানেক্টেড অন দ্য স্কুল Portal।",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that it is truly a collaborative partnership. let us stay closely connected on the school portal, and i'll send an update in four weeks.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: অভিভাবক ও শিক্ষকের সম্মিলিত উদ্যোগেই তো বাচ্চার আসল বিকাশ। চলুন স্কুলের অ্যাপে নিয়মিত যোগাযোগ রাখি, চার সপ্তাহ পর আমি আবার আপডেট জানাব।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইট ইজ ট্রুলি আ কোলাবোরেটিভ পার্টনারশিপ। লেট আস স্টে কানেক্টেড অন দ্য স্কুল পোর্টাল।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: অভিভাবক ও শিক্ষকের সম্মিলিত উদ্যোগেই তো বাচ্চার আসল বিকাশ। চলুন স্কুলের App-এ নিয়মিত যোগাযোগ রাখি, চার সপ্তাহ পর আমি আবার আপডেট জানাব।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইট ইজ ট্রুলি আ কোলাবোরেটিভ পার্টনারশিপ। লেট আস স্টে কানেক্টেড অন দ্য স্কুল Portal।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, it is truly a collaborative partnership. let us stay closely connected on the school portal, and i'll send an update in four weeks.",
-                        "bn": "সত্যি বলতে: অভিভাবক ও শিক্ষকের সম্মিলিত উদ্যোগেই তো বাচ্চার আসল বিকাশ। চলুন স্কুলের অ্যাপে নিয়মিত যোগাযোগ রাখি, চার সপ্তাহ পর আমি আবার আপডেট জানাব।",
-                        "bn_pron": "অনেস্টলি, ইট ইজ ট্রুলি আ কোলাবোরেটিভ পার্টনারশিপ। লেট আস স্টে কানেক্টেড অন দ্য স্কুল পোর্টাল।"
+                        "bn": "সত্যি বলতে: অভিভাবক ও শিক্ষকের সম্মিলিত উদ্যোগেই তো বাচ্চার আসল বিকাশ। চলুন স্কুলের App-এ নিয়মিত যোগাযোগ রাখি, চার সপ্তাহ পর আমি আবার আপডেট জানাব।",
+                        "bn_pron": "অনেস্টলি, ইট ইজ ট্রুলি আ কোলাবোরেটিভ পার্টনারশিপ। লেট আস স্টে কানেক্টেড অন দ্য স্কুল Portal।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, it is truly a collaborative partnership. let us stay closely connected on the school portal, and i'll send an update in four weeks.",
-                        "bn": "কোনো সন্দেহ নেই, অভিভাবক ও শিক্ষকের সম্মিলিত উদ্যোগেই তো বাচ্চার আসল বিকাশ। চলুন স্কুলের অ্যাপে নিয়মিত যোগাযোগ রাখি, চার সপ্তাহ পর আমি আবার আপডেট জানাব।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইট ইজ ট্রুলি আ কোলাবোরেটিভ পার্টনারশিপ। লেট আস স্টে কানেক্টেড অন দ্য স্কুল পোর্টাল।"
+                        "bn": "কোনো সন্দেহ নেই, অভিভাবক ও শিক্ষকের সম্মিলিত উদ্যোগেই তো বাচ্চার আসল বিকাশ। চলুন স্কুলের App-এ নিয়মিত যোগাযোগ রাখি, চার সপ্তাহ পর আমি আবার আপডেট জানাব।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইট ইজ ট্রুলি আ কোলাবোরেটিভ পার্টনারশিপ। লেট আস স্টে কানেক্টেড অন দ্য স্কুল Portal।"
                     }
                 ]
             }
@@ -18731,7 +18731,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "nativePhrases": [
             {
                 "phrase": "Ahead of the curve",
-                "meaning": "বয়স বা ক্লাসের অন্যদের চেয়ে এগিয়ে থাকা",
+                "meaning": "বয়স বা Class-এর অন্যদের চেয়ে এগিয়ে থাকা",
                 "context": "মেধা বা পারফরম্যান্সে প্রত্যাশার চেয়ে ভালো করার প্রশংসা।"
             },
             {
@@ -18879,28 +18879,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Customer / কাজী",
                 "en": "Yes, here is my biometric passport, and this official invoice includes their institution SWIFT code, transit number, and my student ID reference.",
-                "bn": "হ্যাঁ, এই যে আমার বায়োমেট্রিক পাসপোর্ট, আর এই অফিসিয়াল চালানে তাদের সুইফট কোড, ট্রানজিট নম্বর এবং আমার স্টুডেন্ট আইডি রেফারেন্স উল্লেখ আছে।",
+                "bn": "হ্যাঁ, এই যে আমার বায়োমেট্রিক পাসপোর্ট, আর এই অফিসিয়াল চালানে তাদের সুইফট কোড, ট্রানজিট নম্বর এবং আমার Student আইডি রেফারেন্স উল্লেখ আছে।",
                 "ipa": "/jes hɪər ɪz maɪ ˌbaɪəʊˈmetrɪk ˈpɑːspɔːt ænd ðɪs əˈfɪʃl ˈɪnvɔɪs ɪnˈkluːdz ðeər ˌɪnstɪˈtjuːʃn swɪft kəʊd/",
-                "bn_pron": "ইয়েস, হিয়ার ইজ মাই পাসপোর্ট, অ্যান্ড দিস ইনভয়েস ইনক্লুডস দেয়ার সুইফট কোড অ্যান্ড স্টুডেন্ট আইডি।",
+                "bn_pron": "ইয়েস, হিয়ার ইজ মাই পাসপোর্ট, অ্যান্ড দিস ইনভয়েস ইনক্লুডস দেয়ার সুইফট কোড অ্যান্ড Student আইডি।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that yes, here is my biometric passport, and this official invoice includes their institution swift code, transit number, and my student id reference.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: হ্যাঁ, এই যে আমার বায়োমেট্রিক পাসপোর্ট, আর এই অফিসিয়াল চালানে তাদের সুইফট কোড, ট্রানজিট নম্বর এবং আমার স্টুডেন্ট আইডি রেফারেন্স উল্লেখ আছে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইয়েস, হিয়ার ইজ মাই পাসপোর্ট, অ্যান্ড দিস ইনভয়েস ইনক্লুডস দেয়ার সুইফট কোড অ্যান্ড স্টুডেন্ট আইডি।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: হ্যাঁ, এই যে আমার বায়োমেট্রিক পাসপোর্ট, আর এই অফিসিয়াল চালানে তাদের সুইফট কোড, ট্রানজিট নম্বর এবং আমার Student আইডি রেফারেন্স উল্লেখ আছে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ইয়েস, হিয়ার ইজ মাই পাসপোর্ট, অ্যান্ড দিস ইনভয়েস ইনক্লুডস দেয়ার সুইফট কোড অ্যান্ড Student আইডি।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, yes, here is my biometric passport, and this official invoice includes their institution swift code, transit number, and my student id reference.",
-                        "bn": "সত্যি বলতে: হ্যাঁ, এই যে আমার বায়োমেট্রিক পাসপোর্ট, আর এই অফিসিয়াল চালানে তাদের সুইফট কোড, ট্রানজিট নম্বর এবং আমার স্টুডেন্ট আইডি রেফারেন্স উল্লেখ আছে।",
-                        "bn_pron": "অনেস্টলি, ইয়েস, হিয়ার ইজ মাই পাসপোর্ট, অ্যান্ড দিস ইনভয়েস ইনক্লুডস দেয়ার সুইফট কোড অ্যান্ড স্টুডেন্ট আইডি।"
+                        "bn": "সত্যি বলতে: হ্যাঁ, এই যে আমার বায়োমেট্রিক পাসপোর্ট, আর এই অফিসিয়াল চালানে তাদের সুইফট কোড, ট্রানজিট নম্বর এবং আমার Student আইডি রেফারেন্স উল্লেখ আছে।",
+                        "bn_pron": "অনেস্টলি, ইয়েস, হিয়ার ইজ মাই পাসপোর্ট, অ্যান্ড দিস ইনভয়েস ইনক্লুডস দেয়ার সুইফট কোড অ্যান্ড Student আইডি।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -18912,26 +18912,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Excellent documentation. Our spot exchange rate from British Pounds to Canadian Dollars is currently one point seven two, with a flat fifteen-pound transfer fee.",
                 "bn": "খুব গোছানো কাগজপত্র। ব্রিটিশ পাউন্ড থেকে কানাডিয়ান ডলারে আমাদের বর্তমান স্পট এক্সচেঞ্জ রেট ১.৭২, এবং ফ্ল্যাট ট্রান্সফার ফি ১৫ পাউন্ড।",
                 "ipa": "/ˈeksələnt ˌdɒkjumenˈteɪʃn ˈaʊə spɒt ɪksˈtʃeɪndʒ reɪt frəm ˈbrɪtɪʃ paʊndz tuː kəˈneɪdiən ˈdɒləz ɪz ˈkʌrəntli/",
-                "bn_pron": "এক্সেলেন্ট ডকুমেন্টেশন। আওয়ার স্পট এক্সচেঞ্জ রেট ইজ ওয়ান পয়েন্ট সেভেন্টি টু, উইথ আ ফিফটিন পাউন্ড ফি।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "এক্সেলেন্ট ডকুমেন্টেশন। আওয়ার স্পট এক্সচেঞ্জ রেট ইজ ওয়ান Point সেভেন্টি টু, উইথ আ ফিফটিন পাউন্ড ফি।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that excellent documentation. our spot exchange rate from british pounds to canadian dollars is currently one point seven two, with a flat fifteen-pound transfer fee.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: খুব গোছানো কাগজপত্র। ব্রিটিশ পাউন্ড থেকে কানাডিয়ান ডলারে আমাদের বর্তমান স্পট এক্সচেঞ্জ রেট ১.৭২, এবং ফ্ল্যাট ট্রান্সফার ফি ১৫ পাউন্ড।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট এক্সেলেন্ট ডকুমেন্টেশন। আওয়ার স্পট এক্সচেঞ্জ রেট ইজ ওয়ান পয়েন্ট সেভেন্টি টু, উইথ আ ফিফটিন পাউন্ড ফি।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট এক্সেলেন্ট ডকুমেন্টেশন। আওয়ার স্পট এক্সচেঞ্জ রেট ইজ ওয়ান Point সেভেন্টি টু, উইথ আ ফিফটিন পাউন্ড ফি।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, excellent documentation. our spot exchange rate from british pounds to canadian dollars is currently one point seven two, with a flat fifteen-pound transfer fee.",
                         "bn": "সত্যি বলতে: খুব গোছানো কাগজপত্র। ব্রিটিশ পাউন্ড থেকে কানাডিয়ান ডলারে আমাদের বর্তমান স্পট এক্সচেঞ্জ রেট ১.৭২, এবং ফ্ল্যাট ট্রান্সফার ফি ১৫ পাউন্ড।",
-                        "bn_pron": "অনেস্টলি, এক্সেলেন্ট ডকুমেন্টেশন। আওয়ার স্পট এক্সচেঞ্জ রেট ইজ ওয়ান পয়েন্ট সেভেন্টি টু, উইথ আ ফিফটিন পাউন্ড ফি।"
+                        "bn_pron": "অনেস্টলি, এক্সেলেন্ট ডকুমেন্টেশন। আওয়ার স্পট এক্সচেঞ্জ রেট ইজ ওয়ান Point সেভেন্টি টু, উইথ আ ফিফটিন পাউন্ড ফি।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, excellent documentation. our spot exchange rate from british pounds to canadian dollars is currently one point seven two, with a flat fifteen-pound transfer fee.",
                         "bn": "কোনো সন্দেহ নেই, খুব গোছানো কাগজপত্র। ব্রিটিশ পাউন্ড থেকে কানাডিয়ান ডলারে আমাদের বর্তমান স্পট এক্সচেঞ্জ রেট ১.৭২, এবং ফ্ল্যাট ট্রান্সফার ফি ১৫ পাউন্ড।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, এক্সেলেন্ট ডকুমেন্টেশন। আওয়ার স্পট এক্সচেঞ্জ রেট ইজ ওয়ান পয়েন্ট সেভেন্টি টু, উইথ আ ফিফটিন পাউন্ড ফি।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, এক্সেলেন্ট ডকুমেন্টেশন। আওয়ার স্পট এক্সচেঞ্জ রেট ইজ ওয়ান Point সেভেন্টি টু, উইথ আ ফিফটিন পাউন্ড ফি।"
                     }
                 ]
             },
@@ -19003,28 +19003,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Customer / কাজী",
                 "en": "That is wonderful. Please ensure my student number 'UT-8492' is entered into the payment reference field so the finance department reconciles it accurately.",
-                "bn": "খুবই চমৎকার। অনুগ্রহ করে পেমেন্ট রেফারেন্সের ঘরে আমার স্টুডেন্ট নম্বর 'UT-8492' লিখে দিন যাতে তাদের ফিন্যান্স ডিপার্টমেন্ট সহজেই টাকাটা মেলাতে পারে।",
+                "bn": "খুবই চমৎকার। অনুগ্রহ করে Payment রেফারেন্সের ঘরে আমার Student নম্বর 'UT-8492' লিখে দিন যাতে তাদের ফিন্যান্স ডিপার্টমেন্ট সহজেই টাকাটা মেলাতে পারে।",
                 "ipa": "/ðæt ɪz ˈwʌndəfl pliːz ɪnˈʃʊə maɪ ˈstjuːdnt ˈnʌmbər ɪz ˈentəd ˈɪntuː ðə ˈpeɪmənt ˈrefrəns fiːld/",
-                "bn_pron": "দ্যাট ইজ ওয়ান্ডারফুল। প্লিজ এনশিওর মাই স্টুডেন্ট নাম্বার ইজ এন্টার্ড ইনটু দ্য রেফারেন্স ফিল্ড।",
+                "bn_pron": "দ্যাট ইজ ওয়ান্ডারফুল। প্লিজ এনশিওর মাই Student নাম্বার ইজ এন্টার্ড ইনটু দ্য রেফারেন্স ফিল্ড।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that that is wonderful. please ensure my student number 'ut-8492' is entered into the payment reference field so the finance department reconciles it accurately.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: খুবই চমৎকার। অনুগ্রহ করে পেমেন্ট রেফারেন্সের ঘরে আমার স্টুডেন্ট নম্বর 'UT-8492' লিখে দিন যাতে তাদের ফিন্যান্স ডিপার্টমেন্ট সহজেই টাকাটা মেলাতে পারে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট দ্যাট ইজ ওয়ান্ডারফুল। প্লিজ এনশিওর মাই স্টুডেন্ট নাম্বার ইজ এন্টার্ড ইনটু দ্য রেফারেন্স ফিল্ড।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: খুবই চমৎকার। অনুগ্রহ করে Payment রেফারেন্সের ঘরে আমার Student নম্বর 'UT-8492' লিখে দিন যাতে তাদের ফিন্যান্স ডিপার্টমেন্ট সহজেই টাকাটা মেলাতে পারে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট দ্যাট ইজ ওয়ান্ডারফুল। প্লিজ এনশিওর মাই Student নাম্বার ইজ এন্টার্ড ইনটু দ্য রেফারেন্স ফিল্ড।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, that is wonderful. please ensure my student number 'ut-8492' is entered into the payment reference field so the finance department reconciles it accurately.",
-                        "bn": "সত্যি বলতে: খুবই চমৎকার। অনুগ্রহ করে পেমেন্ট রেফারেন্সের ঘরে আমার স্টুডেন্ট নম্বর 'UT-8492' লিখে দিন যাতে তাদের ফিন্যান্স ডিপার্টমেন্ট সহজেই টাকাটা মেলাতে পারে।",
-                        "bn_pron": "অনেস্টলি, দ্যাট ইজ ওয়ান্ডারফুল। প্লিজ এনশিওর মাই স্টুডেন্ট নাম্বার ইজ এন্টার্ড ইনটু দ্য রেফারেন্স ফিল্ড।"
+                        "bn": "সত্যি বলতে: খুবই চমৎকার। অনুগ্রহ করে Payment রেফারেন্সের ঘরে আমার Student নম্বর 'UT-8492' লিখে দিন যাতে তাদের ফিন্যান্স ডিপার্টমেন্ট সহজেই টাকাটা মেলাতে পারে।",
+                        "bn_pron": "অনেস্টলি, দ্যাট ইজ ওয়ান্ডারফুল। প্লিজ এনশিওর মাই Student নাম্বার ইজ এন্টার্ড ইনটু দ্য রেফারেন্স ফিল্ড।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, that is wonderful. please ensure my student number 'ut-8492' is entered into the payment reference field so the finance department reconciles it accurately.",
-                        "bn": "কোনো সন্দেহ নেই, খুবই চমৎকার। অনুগ্রহ করে পেমেন্ট রেফারেন্সের ঘরে আমার স্টুডেন্ট নম্বর 'UT-8492' লিখে দিন যাতে তাদের ফিন্যান্স ডিপার্টমেন্ট সহজেই টাকাটা মেলাতে পারে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, দ্যাট ইজ ওয়ান্ডারফুল। প্লিজ এনশিওর মাই স্টুডেন্ট নাম্বার ইজ এন্টার্ড ইনটু দ্য রেফারেন্স ফিল্ড।"
+                        "bn": "কোনো সন্দেহ নেই, খুবই চমৎকার। অনুগ্রহ করে Payment রেফারেন্সের ঘরে আমার Student নম্বর 'UT-8492' লিখে দিন যাতে তাদের ফিন্যান্স ডিপার্টমেন্ট সহজেই টাকাটা মেলাতে পারে।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, দ্যাট ইজ ওয়ান্ডারফুল। প্লিজ এনশিওর মাই Student নাম্বার ইজ এন্টার্ড ইনটু দ্য রেফারেন্স ফিল্ড।"
                     }
                 ]
             },
@@ -19034,28 +19034,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Bank Officer / জেমস",
                 "en": "Done. I have typed it in verbatim. Please review the details on this pin-pad terminal and tap 'Approve' to authorize the debited amount.",
-                "bn": "হয়ে গেছে। আমি অক্ষরে অক্ষরে মিলিয়ে লিখেছি। অনুগ্রহ করে স্ক্রিনের বিবরণগুলো মিলিয়ে দেখুন এবং অনুমোদনের জন্য 'Approve' বাটনে চাপ দিন।",
+                "bn": "হয়ে গেছে। আমি অক্ষরে অক্ষরে মিলিয়ে লিখেছি। অনুগ্রহ করে স্ক্রিনের বিবরণগুলো মিলিয়ে দেখুন এবং অনুমোদনের জন্য 'Approve' Button-এ চাপ দিন।",
                 "ipa": "/dʌn aɪ hæv taɪpt ɪt ɪn vɜːˈbeɪtɪm pliːz rɪˈvjuː ðə ˈdiːteɪlz ɒn ðɪs pɪn pæd ˈtɜːmɪnl ænd tæp əˈpruːv/",
-                "bn_pron": "ডান। আই হ্যাভ টাইপড ইট ইন ভার্ব্যাটিম। প্লিজ রিভিউ দ্য ডিটেলস অন দ্য টার্মিনাল অ্যান্ড ট্যাপ এপ্রুভ।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "ডান। আই হ্যাভ টাইপড ইট ইন ভার্ব্যাটিম। প্লিজ Review দ্য ডিটেলস অন দ্য টার্মিনাল অ্যান্ড ট্যাপ এপ্রুভ।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that done. i have typed it in verbatim. please review the details on this pin-pad terminal and tap 'approve' to authorize the debited amount.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: হয়ে গেছে। আমি অক্ষরে অক্ষরে মিলিয়ে লিখেছি। অনুগ্রহ করে স্ক্রিনের বিবরণগুলো মিলিয়ে দেখুন এবং অনুমোদনের জন্য 'Approve' বাটনে চাপ দিন।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ডান। আই হ্যাভ টাইপড ইট ইন ভার্ব্যাটিম। প্লিজ রিভিউ দ্য ডিটেলস অন দ্য টার্মিনাল অ্যান্ড ট্যাপ এপ্রুভ।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: হয়ে গেছে। আমি অক্ষরে অক্ষরে মিলিয়ে লিখেছি। অনুগ্রহ করে স্ক্রিনের বিবরণগুলো মিলিয়ে দেখুন এবং অনুমোদনের জন্য 'Approve' Button-এ চাপ দিন।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ডান। আই হ্যাভ টাইপড ইট ইন ভার্ব্যাটিম। প্লিজ Review দ্য ডিটেলস অন দ্য টার্মিনাল অ্যান্ড ট্যাপ এপ্রুভ।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, done. i have typed it in verbatim. please review the details on this pin-pad terminal and tap 'approve' to authorize the debited amount.",
-                        "bn": "সত্যি বলতে: হয়ে গেছে। আমি অক্ষরে অক্ষরে মিলিয়ে লিখেছি। অনুগ্রহ করে স্ক্রিনের বিবরণগুলো মিলিয়ে দেখুন এবং অনুমোদনের জন্য 'Approve' বাটনে চাপ দিন।",
-                        "bn_pron": "অনেস্টলি, ডান। আই হ্যাভ টাইপড ইট ইন ভার্ব্যাটিম। প্লিজ রিভিউ দ্য ডিটেলস অন দ্য টার্মিনাল অ্যান্ড ট্যাপ এপ্রুভ।"
+                        "bn": "সত্যি বলতে: হয়ে গেছে। আমি অক্ষরে অক্ষরে মিলিয়ে লিখেছি। অনুগ্রহ করে স্ক্রিনের বিবরণগুলো মিলিয়ে দেখুন এবং অনুমোদনের জন্য 'Approve' Button-এ চাপ দিন।",
+                        "bn_pron": "অনেস্টলি, ডান। আই হ্যাভ টাইপড ইট ইন ভার্ব্যাটিম। প্লিজ Review দ্য ডিটেলস অন দ্য টার্মিনাল অ্যান্ড ট্যাপ এপ্রুভ।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, done. i have typed it in verbatim. please review the details on this pin-pad terminal and tap 'approve' to authorize the debited amount.",
-                        "bn": "কোনো সন্দেহ নেই, হয়ে গেছে। আমি অক্ষরে অক্ষরে মিলিয়ে লিখেছি। অনুগ্রহ করে স্ক্রিনের বিবরণগুলো মিলিয়ে দেখুন এবং অনুমোদনের জন্য 'Approve' বাটনে চাপ দিন।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ডান। আই হ্যাভ টাইপড ইট ইন ভার্ব্যাটিম। প্লিজ রিভিউ দ্য ডিটেলস অন দ্য টার্মিনাল অ্যান্ড ট্যাপ এপ্রুভ।"
+                        "bn": "কোনো সন্দেহ নেই, হয়ে গেছে। আমি অক্ষরে অক্ষরে মিলিয়ে লিখেছি। অনুগ্রহ করে স্ক্রিনের বিবরণগুলো মিলিয়ে দেখুন এবং অনুমোদনের জন্য 'Approve' Button-এ চাপ দিন।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ডান। আই হ্যাভ টাইপড ইট ইন ভার্ব্যাটিম। প্লিজ Review দ্য ডিটেলস অন দ্য টার্মিনাল অ্যান্ড ট্যাপ এপ্রুভ।"
                     }
                 ]
             },
@@ -19065,28 +19065,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Customer / কাজী",
                 "en": "Approved! Could you please stamp and print two copies of the official SWIFT transfer certificate for my student visa records?",
-                "bn": "অনুমোদন দিয়ে দিলাম! আমার স্টুডেন্ট ভিসার রেকর্ডের জন্য অফিসিয়াল সুইফট ট্রান্সফার সনদের দুই কপি কি সিল দিয়ে প্রিন্ট করে দেবেন?",
+                "bn": "অনুমোদন দিয়ে দিলাম! আমার Student ভিসার রেকর্ডের জন্য অফিসিয়াল সুইফট ট্রান্সফার সনদের দুই কপি কি সিল দিয়ে Print করে দেবেন?",
                 "ipa": "/əˈpruːvd kʊd juː pliːz stæmp ænd prɪnt tuː ˈkɒpiz ɒv ði əˈfɪʃl swɪft ˈtrænsfɜː səˈtɪfɪkət/",
-                "bn_pron": "এপ্রুভড! কুড ইউ প্লিজ স্ট্যাম্প অ্যান্ড প্রিন্ট টু কপিস অফ দ্য সুইফট সার্টিফিকেট?",
+                "bn_pron": "এপ্রুভড! কুড ইউ প্লিজ স্ট্যাম্প অ্যান্ড Print টু কপিস অফ দ্য সুইফট Certificate?",
                 "continuationTip": "💡 ফলো-আপ প্রশ্ন: আগের কথার সূত্র ধরে নতুন তথ্য জানার জন্য তাৎক্ষণিক প্রশ্ন জুড়ে দিয়ে আলোচনা সচল রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, approved! could you please stamp and print two copies of the official swift transfer certificate for my student visa records?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, অনুমোদন দিয়ে দিলাম! আমার স্টুডেন্ট ভিসার রেকর্ডের জন্য অফিসিয়াল সুইফট ট্রান্সফার সনদের দুই কপি কি সিল দিয়ে প্রিন্ট করে দেবেন?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, এপ্রুভড! কুড ইউ প্লিজ স্ট্যাম্প অ্যান্ড প্রিন্ট টু কপিস অফ দ্য সুইফট সার্টিফিকেট?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, অনুমোদন দিয়ে দিলাম! আমার Student ভিসার রেকর্ডের জন্য অফিসিয়াল সুইফট ট্রান্সফার সনদের দুই কপি কি সিল দিয়ে Print করে দেবেন?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, এপ্রুভড! কুড ইউ প্লিজ স্ট্যাম্প অ্যান্ড Print টু কপিস অফ দ্য সুইফট Certificate?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, approved! could you please stamp and print two copies of the official swift transfer certificate for my student visa records?",
-                        "bn": "কথার ছলে: ভালো কথা, অনুমোদন দিয়ে দিলাম! আমার স্টুডেন্ট ভিসার রেকর্ডের জন্য অফিসিয়াল সুইফট ট্রান্সফার সনদের দুই কপি কি সিল দিয়ে প্রিন্ট করে দেবেন?",
-                        "bn_pron": "বাই দ্য ওয়ে, এপ্রুভড! কুড ইউ প্লিজ স্ট্যাম্প অ্যান্ড প্রিন্ট টু কপিস অফ দ্য সুইফট সার্টিফিকেট?"
+                        "bn": "কথার ছলে: ভালো কথা, অনুমোদন দিয়ে দিলাম! আমার Student ভিসার রেকর্ডের জন্য অফিসিয়াল সুইফট ট্রান্সফার সনদের দুই কপি কি সিল দিয়ে Print করে দেবেন?",
+                        "bn_pron": "বাই দ্য ওয়ে, এপ্রুভড! কুড ইউ প্লিজ স্ট্যাম্প অ্যান্ড Print টু কপিস অফ দ্য সুইফট Certificate?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: approved! could you please stamp and print two copies of the official swift transfer certificate for my student visa records?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—অনুমোদন দিয়ে দিলাম! আমার স্টুডেন্ট ভিসার রেকর্ডের জন্য অফিসিয়াল সুইফট ট্রান্সফার সনদের দুই কপি কি সিল দিয়ে প্রিন্ট করে দেবেন?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: এপ্রুভড! কুড ইউ প্লিজ স্ট্যাম্প অ্যান্ড প্রিন্ট টু কপিস অফ দ্য সুইফট সার্টিফিকেট?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—অনুমোদন দিয়ে দিলাম! আমার Student ভিসার রেকর্ডের জন্য অফিসিয়াল সুইফট ট্রান্সফার সনদের দুই কপি কি সিল দিয়ে Print করে দেবেন?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: এপ্রুভড! কুড ইউ প্লিজ স্ট্যাম্প অ্যান্ড Print টু কপিস অফ দ্য সুইফট Certificate?"
                     }
                 ]
             },
@@ -19096,28 +19096,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Bank Officer / জেমস",
                 "en": "Here are your stamped receipts, containing the UTR tracking number. You can upload this directly to your university portal right now!",
-                "bn": "এই যে আপনার সিলযুক্ত রসিদ, যাতে ইউটিআর ট্র্যাকিং নম্বর আছে। আপনি এটি এখনই সরাসরি আপনার বিশ্ববিদ্যালয়ের পোর্টালে আপলোড করে দিতে পারেন!",
+                "bn": "এই যে আপনার সিলযুক্ত রসিদ, যাতে ইউটিআর ট্র্যাকিং নম্বর আছে। আপনি এটি এখনই সরাসরি আপনার বিশ্ববিদ্যালয়ের Portal-এ Upload করে দিতে পারেন!",
                 "ipa": "/hɪər ɑː jɔː stæmpt rɪˈsiːts kənˈteɪnɪŋ ðə juː-tiː-ɑː ˈtrækɪŋ ˈnʌmbə juː kæn ʌpˈləʊd ðɪs dɪˈrektli/",
-                "bn_pron": "হিয়ার আর ইউর স্ট্যাম্পড রিসিটস। ইউ ক্যান আপলোড দিস ডিরেক্টলি টু ইউর পোর্টাল।",
+                "bn_pron": "হিয়ার আর ইউর স্ট্যাম্পড রিসিটস। ইউ ক্যান Upload দিস ডিরেক্টলি টু ইউর Portal।",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that here are your stamped receipts, containing the utr tracking number. you can upload this directly to your university portal right now.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: এই যে আপনার সিলযুক্ত রসিদ, যাতে ইউটিআর ট্র্যাকিং নম্বর আছে। আপনি এটি এখনই সরাসরি আপনার বিশ্ববিদ্যালয়ের পোর্টালে আপলোড করে দিতে পারেন।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট হিয়ার আর ইউর স্ট্যাম্পড রিসিটস। ইউ ক্যান আপলোড দিস ডিরেক্টলি টু ইউর পোর্টাল।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: এই যে আপনার সিলযুক্ত রসিদ, যাতে ইউটিআর ট্র্যাকিং নম্বর আছে। আপনি এটি এখনই সরাসরি আপনার বিশ্ববিদ্যালয়ের Portal-এ Upload করে দিতে পারেন।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট হিয়ার আর ইউর স্ট্যাম্পড রিসিটস। ইউ ক্যান Upload দিস ডিরেক্টলি টু ইউর Portal।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, here are your stamped receipts, containing the utr tracking number. you can upload this directly to your university portal right now.",
-                        "bn": "সত্যি বলতে: এই যে আপনার সিলযুক্ত রসিদ, যাতে ইউটিআর ট্র্যাকিং নম্বর আছে। আপনি এটি এখনই সরাসরি আপনার বিশ্ববিদ্যালয়ের পোর্টালে আপলোড করে দিতে পারেন।",
-                        "bn_pron": "অনেস্টলি, হিয়ার আর ইউর স্ট্যাম্পড রিসিটস। ইউ ক্যান আপলোড দিস ডিরেক্টলি টু ইউর পোর্টাল।"
+                        "bn": "সত্যি বলতে: এই যে আপনার সিলযুক্ত রসিদ, যাতে ইউটিআর ট্র্যাকিং নম্বর আছে। আপনি এটি এখনই সরাসরি আপনার বিশ্ববিদ্যালয়ের Portal-এ Upload করে দিতে পারেন।",
+                        "bn_pron": "অনেস্টলি, হিয়ার আর ইউর স্ট্যাম্পড রিসিটস। ইউ ক্যান Upload দিস ডিরেক্টলি টু ইউর Portal।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, here are your stamped receipts, containing the utr tracking number. you can upload this directly to your university portal right now.",
-                        "bn": "কোনো সন্দেহ নেই, এই যে আপনার সিলযুক্ত রসিদ, যাতে ইউটিআর ট্র্যাকিং নম্বর আছে। আপনি এটি এখনই সরাসরি আপনার বিশ্ববিদ্যালয়ের পোর্টালে আপলোড করে দিতে পারেন।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, হিয়ার আর ইউর স্ট্যাম্পড রিসিটস। ইউ ক্যান আপলোড দিস ডিরেক্টলি টু ইউর পোর্টাল।"
+                        "bn": "কোনো সন্দেহ নেই, এই যে আপনার সিলযুক্ত রসিদ, যাতে ইউটিআর ট্র্যাকিং নম্বর আছে। আপনি এটি এখনই সরাসরি আপনার বিশ্ববিদ্যালয়ের Portal-এ Upload করে দিতে পারেন।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, হিয়ার আর ইউর স্ট্যাম্পড রিসিটস। ইউ ক্যান Upload দিস ডিরেক্টলি টু ইউর Portal।"
                     }
                 ]
             }
@@ -19129,7 +19129,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Is it possible to save this university profile as a recurring beneficiary in my online banking app?",
-                "bn": "আমার মোবাইল ব্যাংকিং অ্যাপে এই বিশ্ববিদ্যালয়ের অ্যাকাউন্টটি কি বেনিফিশিয়ারি হিসেবে সেভ রাখা যাবে?"
+                "bn": "আমার মোবাইল ব্যাংকিং App-এ এই বিশ্ববিদ্যালয়ের অ্যাকাউন্টটি কি বেনিফিশিয়ারি হিসেবে সেভ রাখা যাবে?"
             },
             {
                 "en": "What should I do if the funds do not reflect on their end by Friday morning?",
@@ -19159,7 +19159,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "phrase": "Clear into the account",
                 "meaning": "ব্যাংক অ্যাকাউন্টে টাকা সফলভাবে জমা হওয়া",
-                "context": "চেক বা আন্তর্জাতিক ফান্ড ট্রান্সফার সম্পন্ন হওয়া।"
+                "context": "Check বা আন্তর্জাতিক ফান্ড ট্রান্সফার সম্পন্ন হওয়া।"
             },
             {
                 "phrase": "Spot exchange rate",
@@ -19172,11 +19172,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "id": "conv-46-gym-membership-fitness-consultation",
         "number": 46,
         "title": "Gym Membership & Personal Training Consultation",
-        "titleBn": "জিমে নতুন মেম্বারশিপ ও ট্রেইনারের সাথে ফিটনেস প্ল্যান আলোচনা",
+        "titleBn": "জিমে নতুন মেম্বারশিপ ও Trainer-এর সাথে ফিটনেস Plan আলোচনা",
         "level": "Easy",
         "category": "Daily Life",
         "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "আধুনিক ফিটনেস সেন্টারে গিয়ে নিজের ওজন কমানো ও পেশি গঠনের লক্ষ্য অনুযায়ী জিম সাবস্ক্রিপশন, ট্রেইনার প্যাকেজ এবং জিম সুবিধার বিস্তারিত জেনে নেওয়া।",
+        "sceneDescription": "আধুনিক ফিটনেস সেন্টারে গিয়ে নিজের ওজন কমানো ও পেশি গঠনের লক্ষ্য অনুযায়ী জিম Subscription, Trainer প্যাকেজ এবং জিম সুবিধার বিস্তারিত জেনে নেওয়া।",
         "briefing": {
             "setting": "একটি প্রিমিয়াম ফিটনেস ক্লাবের রিসেপশন লাউঞ্জ (Fitness Club Reception)",
             "roleA": {
@@ -19189,11 +19189,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "titleBn": "ফিটনেস কনসালট্যান্ট (Chloe)",
                 "descBn": "মেম্বারশিপ প্যাকেজ ও পার্সোনাল ট্রেইনিং শিডিউল বোঝাচ্ছেন"
             },
-            "overviewBn": "জিমে ভর্তি হওয়ার সময় নিজের ফিটনেস গোল (Weight loss, muscle gain, stamina), আগের কোনো ইনজুরি আছে কিনা, এবং কত দিন সপ্তাহে আসা সম্ভব তা স্পষ্টভাবে বলা দরকার। এতে ট্রেইনার সঠিক রুটিন দিতে পারেন।",
+            "overviewBn": "জিমে ভর্তি হওয়ার সময় নিজের ফিটনেস Goal (Weight loss, muscle gain, stamina), আগের কোনো ইনজুরি আছে কিনা, এবং কত দিন সপ্তাহে আসা সম্ভব তা স্পষ্টভাবে বলা দরকার। এতে Trainer সঠিক রুটিন দিতে পারেন।",
             "politenessTips": [
                 "নিজের স্বাস্থ্যগত অবস্থা স্পষ্ট করুন: 'I work long desk hours and suffer from mild lower back stiffness.'",
                 "হিডেন ফি আছে কিনা আগে জেনে নিন: 'Does your monthly fee cover locker rooms, sauna, and group classes?'",
-                "ট্রায়াল সেশনের সুযোগ আছে কিনা জিজ্ঞাসা করুন: 'Could I try a complimentary one-day pass before committing annually?'"
+                "ট্রায়াল Session-এর সুযোগ আছে কিনা জিজ্ঞাসা করুন: 'Could I try a complimentary one-day pass before committing annually?'"
             ],
             "keyVocabulary": [
                 {
@@ -19270,28 +19270,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Consultant / ক্লোয়ি",
                 "en": "Welcome to IronFit, Samir! We offer two flexible tiers: Standard Access for forty-five pounds a month, and Platinum for sixty, which includes unlimited sauna, steam room, and all studio yoga classes.",
-                "bn": "আইরনফিটে স্বাগতম, সমীর! আমাদের দুটি নমনীয় মেম্বারশিপ আছে: মাসে ৪৫ পাউন্ডের স্ট্যান্ডার্ড অ্যাক্সেস, এবং ৬০ পাউন্ডের প্ল্যাটিনাম—যাতে আনলিমিটেড সনা, স্টিম রুম এবং সব যোগব্যায়াম ক্লাস অন্তর্ভুক্ত।",
+                "bn": "আইরনফিটে স্বাগতম, সমীর! আমাদের দুটি নমনীয় মেম্বারশিপ আছে: মাসে ৪৫ পাউন্ডের স্ট্যান্ডার্ড অ্যাক্সেস, এবং ৬০ পাউন্ডের প্ল্যাটিনাম—যাতে আনলিমিটেড সনা, স্টিম রুম এবং সব যোগব্যায়াম Class অন্তর্ভুক্ত।",
                 "ipa": "/ˈwelkəm tuː ˈaɪənfɪt səˈmɪə wiː ˈɒfə tuː ˈfleksəbl tɪəz ˈstændəd ˈækses fɔː ˈfɔːti faɪv paʊndz/",
-                "bn_pron": "ওয়েলকাম টু আয়রনফিট! উই অফার টু ফ্লেক্সিবল টিয়ার্স: স্ট্যান্ডার্ড ফর ফোর্টি ফাইভ, অ্যান্ড প্ল্যাটিনাম ফর সিক্সটি।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "bn_pron": "ওয়েলকাম টু আয়রনফিট! উই Offer টু ফ্লেক্সিবল টিয়ার্স: স্ট্যান্ডার্ড ফর ফোর্টি ফাইভ, অ্যান্ড প্ল্যাটিনাম ফর সিক্সটি।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that welcome to ironfit, samir! we offer two flexible tiers: standard access for forty-five pounds a month, and platinum for sixty, which includes unlimited sauna, steam room, and all studio yoga classes.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: আইরনফিটে স্বাগতম, সমীর! আমাদের দুটি নমনীয় মেম্বারশিপ আছে: মাসে ৪৫ পাউন্ডের স্ট্যান্ডার্ড অ্যাক্সেস, এবং ৬০ পাউন্ডের প্ল্যাটিনাম—যাতে আনলিমিটেড সনা, স্টিম রুম এবং সব যোগব্যায়াম ক্লাস অন্তর্ভুক্ত।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ওয়েলকাম টু আয়রনফিট! উই অফার টু ফ্লেক্সিবল টিয়ার্স: স্ট্যান্ডার্ড ফর ফোর্টি ফাইভ, অ্যান্ড প্ল্যাটিনাম ফর সিক্সটি।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: আইরনফিটে স্বাগতম, সমীর! আমাদের দুটি নমনীয় মেম্বারশিপ আছে: মাসে ৪৫ পাউন্ডের স্ট্যান্ডার্ড অ্যাক্সেস, এবং ৬০ পাউন্ডের প্ল্যাটিনাম—যাতে আনলিমিটেড সনা, স্টিম রুম এবং সব যোগব্যায়াম Class অন্তর্ভুক্ত।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট ওয়েলকাম টু আয়রনফিট! উই Offer টু ফ্লেক্সিবল টিয়ার্স: স্ট্যান্ডার্ড ফর ফোর্টি ফাইভ, অ্যান্ড প্ল্যাটিনাম ফর সিক্সটি।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, welcome to ironfit, samir! we offer two flexible tiers: standard access for forty-five pounds a month, and platinum for sixty, which includes unlimited sauna, steam room, and all studio yoga classes.",
-                        "bn": "সত্যি বলতে: আইরনফিটে স্বাগতম, সমীর! আমাদের দুটি নমনীয় মেম্বারশিপ আছে: মাসে ৪৫ পাউন্ডের স্ট্যান্ডার্ড অ্যাক্সেস, এবং ৬০ পাউন্ডের প্ল্যাটিনাম—যাতে আনলিমিটেড সনা, স্টিম রুম এবং সব যোগব্যায়াম ক্লাস অন্তর্ভুক্ত।",
-                        "bn_pron": "অনেস্টলি, ওয়েলকাম টু আয়রনফিট! উই অফার টু ফ্লেক্সিবল টিয়ার্স: স্ট্যান্ডার্ড ফর ফোর্টি ফাইভ, অ্যান্ড প্ল্যাটিনাম ফর সিক্সটি।"
+                        "bn": "সত্যি বলতে: আইরনফিটে স্বাগতম, সমীর! আমাদের দুটি নমনীয় মেম্বারশিপ আছে: মাসে ৪৫ পাউন্ডের স্ট্যান্ডার্ড অ্যাক্সেস, এবং ৬০ পাউন্ডের প্ল্যাটিনাম—যাতে আনলিমিটেড সনা, স্টিম রুম এবং সব যোগব্যায়াম Class অন্তর্ভুক্ত।",
+                        "bn_pron": "অনেস্টলি, ওয়েলকাম টু আয়রনফিট! উই Offer টু ফ্লেক্সিবল টিয়ার্স: স্ট্যান্ডার্ড ফর ফোর্টি ফাইভ, অ্যান্ড প্ল্যাটিনাম ফর সিক্সটি।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, welcome to ironfit, samir! we offer two flexible tiers: standard access for forty-five pounds a month, and platinum for sixty, which includes unlimited sauna, steam room, and all studio yoga classes.",
-                        "bn": "কোনো সন্দেহ নেই, আইরনফিটে স্বাগতম, সমীর! আমাদের দুটি নমনীয় মেম্বারশিপ আছে: মাসে ৪৫ পাউন্ডের স্ট্যান্ডার্ড অ্যাক্সেস, এবং ৬০ পাউন্ডের প্ল্যাটিনাম—যাতে আনলিমিটেড সনা, স্টিম রুম এবং সব যোগব্যায়াম ক্লাস অন্তর্ভুক্ত।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ওয়েলকাম টু আয়রনফিট! উই অফার টু ফ্লেক্সিবল টিয়ার্স: স্ট্যান্ডার্ড ফর ফোর্টি ফাইভ, অ্যান্ড প্ল্যাটিনাম ফর সিক্সটি।"
+                        "bn": "কোনো সন্দেহ নেই, আইরনফিটে স্বাগতম, সমীর! আমাদের দুটি নমনীয় মেম্বারশিপ আছে: মাসে ৪৫ পাউন্ডের স্ট্যান্ডার্ড অ্যাক্সেস, এবং ৬০ পাউন্ডের প্ল্যাটিনাম—যাতে আনলিমিটেড সনা, স্টিম রুম এবং সব যোগব্যায়াম Class অন্তর্ভুক্ত।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, ওয়েলকাম টু আয়রনফিট! উই Offer টু ফ্লেক্সিবল টিয়ার্স: স্ট্যান্ডার্ড ফর ফোর্টি ফাইভ, অ্যান্ড প্ল্যাটিনাম ফর সিক্সটি।"
                     }
                 ]
             },
@@ -19332,27 +19332,27 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Consultant / ক্লোয়ি",
                 "en": "That is extremely common among tech professionals. Every new member receives a complimentary one-on-one fitness assessment with a certified trainer to evaluate your posture and core strength.",
-                "bn": "আইটি প্রফেশনালদের মধ্যে এই সমস্যা অত্যন্ত সাধারণ। প্রতিটি নতুন সদস্য একজন সার্টিফাইড ট্রেইনারের সাথে ফ্রি ফিটনেস অ্যাসেসমেন্ট পান যাতে শরীরের পশ্চার ও কোর শক্তি পরিমাপ করা হয়।",
+                "bn": "আইটি প্রফেশনালদের মধ্যে এই সমস্যা অত্যন্ত সাধারণ। প্রতিটি নতুন সদস্য একজন সার্টিফাইড Trainer-এর সাথে ফ্রি ফিটনেস অ্যাসেসমেন্ট পান যাতে শরীরের পশ্চার ও কোর শক্তি পরিমাপ করা হয়।",
                 "ipa": "/ðæt ɪz ɪkˈstriːmli ˈkɒmən əˈmʌŋ tek prəˈfeʃənlz ˈevri njuː ˈmembə rɪˈsiːvz ə ˌkɒmplɪˈmentri wʌn-ɒn-wʌn ˈfɪtnəs əˈsesmənt/",
                 "bn_pron": "দ্যাট ইজ এক্সট্রিমলি কমন। এভরি নিউ মেম্বার রিসিভস আ কমপ্লিমেন্টারি ওয়ান-অন-ওয়ান অ্যাসেসমেন্ট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that that is extremely common among tech professionals. every new member receives a complimentary one-on-one fitness assessment with a certified trainer to evaluate your posture and core strength.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: আইটি প্রফেশনালদের মধ্যে এই সমস্যা অত্যন্ত সাধারণ। প্রতিটি নতুন সদস্য একজন সার্টিফাইড ট্রেইনারের সাথে ফ্রি ফিটনেস অ্যাসেসমেন্ট পান যাতে শরীরের পশ্চার ও কোর শক্তি পরিমাপ করা হয়।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: আইটি প্রফেশনালদের মধ্যে এই সমস্যা অত্যন্ত সাধারণ। প্রতিটি নতুন সদস্য একজন সার্টিফাইড Trainer-এর সাথে ফ্রি ফিটনেস অ্যাসেসমেন্ট পান যাতে শরীরের পশ্চার ও কোর শক্তি পরিমাপ করা হয়।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট দ্যাট ইজ এক্সট্রিমলি কমন। এভরি নিউ মেম্বার রিসিভস আ কমপ্লিমেন্টারি ওয়ান-অন-ওয়ান অ্যাসেসমেন্ট।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, that is extremely common among tech professionals. every new member receives a complimentary one-on-one fitness assessment with a certified trainer to evaluate your posture and core strength.",
-                        "bn": "সত্যি বলতে: আইটি প্রফেশনালদের মধ্যে এই সমস্যা অত্যন্ত সাধারণ। প্রতিটি নতুন সদস্য একজন সার্টিফাইড ট্রেইনারের সাথে ফ্রি ফিটনেস অ্যাসেসমেন্ট পান যাতে শরীরের পশ্চার ও কোর শক্তি পরিমাপ করা হয়।",
+                        "bn": "সত্যি বলতে: আইটি প্রফেশনালদের মধ্যে এই সমস্যা অত্যন্ত সাধারণ। প্রতিটি নতুন সদস্য একজন সার্টিফাইড Trainer-এর সাথে ফ্রি ফিটনেস অ্যাসেসমেন্ট পান যাতে শরীরের পশ্চার ও কোর শক্তি পরিমাপ করা হয়।",
                         "bn_pron": "অনেস্টলি, দ্যাট ইজ এক্সট্রিমলি কমন। এভরি নিউ মেম্বার রিসিভস আ কমপ্লিমেন্টারি ওয়ান-অন-ওয়ান অ্যাসেসমেন্ট।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, that is extremely common among tech professionals. every new member receives a complimentary one-on-one fitness assessment with a certified trainer to evaluate your posture and core strength.",
-                        "bn": "কোনো সন্দেহ নেই, আইটি প্রফেশনালদের মধ্যে এই সমস্যা অত্যন্ত সাধারণ। প্রতিটি নতুন সদস্য একজন সার্টিফাইড ট্রেইনারের সাথে ফ্রি ফিটনেস অ্যাসেসমেন্ট পান যাতে শরীরের পশ্চার ও কোর শক্তি পরিমাপ করা হয়।",
+                        "bn": "কোনো সন্দেহ নেই, আইটি প্রফেশনালদের মধ্যে এই সমস্যা অত্যন্ত সাধারণ। প্রতিটি নতুন সদস্য একজন সার্টিফাইড Trainer-এর সাথে ফ্রি ফিটনেস অ্যাসেসমেন্ট পান যাতে শরীরের পশ্চার ও কোর শক্তি পরিমাপ করা হয়।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, দ্যাট ইজ এক্সট্রিমলি কমন। এভরি নিউ মেম্বার রিসিভস আ কমপ্লিমেন্টারি ওয়ান-অন-ওয়ান অ্যাসেসমেন্ট।"
                     }
                 ]
@@ -19397,7 +19397,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "সবচেয়ে বেশি ভিড় থাকে বিকেল সাড়ে পাঁচটা থেকে সাড়ে সাতটার মধ্যে। আপনি যদি সকাল নয়টার আগে অথবা দুপুরের লাঞ্চের সময় আসতে পারেন, তবে ওয়েট সেকশন চমৎকার ফাঁকা থাকে।",
                 "ipa": "/piːk rʌʃ ɪz bɪˈtwiːn faɪv ˈθɜːti ænd ˈsevən ˈθɜːti ɪn ði ˈiːvnɪŋ ɪf juː kæn treɪn bɪˈfɔː naɪn/",
                 "bn_pron": "পিক রাশ ইজ বিটুইন ফাইভ থার্টি অ্যান্ড সেভেন থার্টি। মর্নিং অ্যান্ড লাঞ্চ টাইম ইজ ওয়ান্ডারফুলি কোয়াইট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -19456,27 +19456,27 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Consultant / ক্লোয়ি",
                 "en": "Our memberships operate on a rolling monthly direct debit. You can freeze or cancel anytime with just thirty days' notice on our mobile app.",
-                "bn": "আমাদের মেম্বারশিপ প্রতি মাসে ডিরেক্ট ডেবিটে চলে। আমাদের মোবাইল অ্যাপে মাত্র ৩০ দিনের নোটিশ দিয়ে আপনি যেকোনো সময় মেম্বারশিপ স্থগিত বা বাতিল করতে পারেন।",
+                "bn": "আমাদের মেম্বারশিপ প্রতি মাসে ডিরেক্ট ডেবিটে চলে। আমাদের মোবাইল App-এ মাত্র ৩০ দিনের নোটিশ দিয়ে আপনি যেকোনো সময় মেম্বারশিপ স্থগিত বা বাতিল করতে পারেন।",
                 "ipa": "/ˈaʊə ˈmembəʃɪps ˈɒpəreɪt ɒn ə ˈrəʊlɪŋ ˈmʌnθli daɪˈrekt ˈdebɪt juː kæn friːz ɔː ˈkænsl ˈenitaɪm/",
                 "bn_pron": "ইট অপারেটস অন আ রোলিং মান্থলি ডেবিট। ইউ ক্যান ফ্রিজ অর ক্যানসেল উইথ থার্টি ডেজ নোটিস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that our memberships operate on a rolling monthly direct debit. you can freeze or cancel anytime with just thirty days' notice on our mobile app.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমাদের মেম্বারশিপ প্রতি মাসে ডিরেক্ট ডেবিটে চলে। আমাদের মোবাইল অ্যাপে মাত্র ৩০ দিনের নোটিশ দিয়ে আপনি যেকোনো সময় মেম্বারশিপ স্থগিত বা বাতিল করতে পারেন।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমাদের মেম্বারশিপ প্রতি মাসে ডিরেক্ট ডেবিটে চলে। আমাদের মোবাইল App-এ মাত্র ৩০ দিনের নোটিশ দিয়ে আপনি যেকোনো সময় মেম্বারশিপ স্থগিত বা বাতিল করতে পারেন।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট ইট অপারেটস অন আ রোলিং মান্থলি ডেবিট। ইউ ক্যান ফ্রিজ অর ক্যানসেল উইথ থার্টি ডেজ নোটিস।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, our memberships operate on a rolling monthly direct debit. you can freeze or cancel anytime with just thirty days' notice on our mobile app.",
-                        "bn": "সত্যি বলতে: আমাদের মেম্বারশিপ প্রতি মাসে ডিরেক্ট ডেবিটে চলে। আমাদের মোবাইল অ্যাপে মাত্র ৩০ দিনের নোটিশ দিয়ে আপনি যেকোনো সময় মেম্বারশিপ স্থগিত বা বাতিল করতে পারেন।",
+                        "bn": "সত্যি বলতে: আমাদের মেম্বারশিপ প্রতি মাসে ডিরেক্ট ডেবিটে চলে। আমাদের মোবাইল App-এ মাত্র ৩০ দিনের নোটিশ দিয়ে আপনি যেকোনো সময় মেম্বারশিপ স্থগিত বা বাতিল করতে পারেন।",
                         "bn_pron": "অনেস্টলি, ইট অপারেটস অন আ রোলিং মান্থলি ডেবিট। ইউ ক্যান ফ্রিজ অর ক্যানসেল উইথ থার্টি ডেজ নোটিস।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, our memberships operate on a rolling monthly direct debit. you can freeze or cancel anytime with just thirty days' notice on our mobile app.",
-                        "bn": "কোনো সন্দেহ নেই, আমাদের মেম্বারশিপ প্রতি মাসে ডিরেক্ট ডেবিটে চলে। আমাদের মোবাইল অ্যাপে মাত্র ৩০ দিনের নোটিশ দিয়ে আপনি যেকোনো সময় মেম্বারশিপ স্থগিত বা বাতিল করতে পারেন।",
+                        "bn": "কোনো সন্দেহ নেই, আমাদের মেম্বারশিপ প্রতি মাসে ডিরেক্ট ডেবিটে চলে। আমাদের মোবাইল App-এ মাত্র ৩০ দিনের নোটিশ দিয়ে আপনি যেকোনো সময় মেম্বারশিপ স্থগিত বা বাতিল করতে পারেন।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, ইট অপারেটস অন আ রোলিং মান্থলি ডেবিট। ইউ ক্যান ফ্রিজ অর ক্যানসেল উইথ থার্টি ডেজ নোটিস।"
                     }
                 ]
@@ -19508,7 +19508,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -19518,7 +19518,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Consultant / ক্লোয়ি",
                 "en": "Fantastic decision! Here is your digital RFID entry pass on your phone, and I have booked your trainer induction for tomorrow at eight AM.",
-                "bn": "চমৎকার সিদ্ধান্ত! এই যে আপনার ফোনের ডিজিটাল আরএফআইডি এন্ট্রি পাস, এবং আগামীকাল সকাল আটটায় আপনার ট্রেইনার ওরিয়েন্টেশন বুক করে দিলাম।",
+                "bn": "চমৎকার সিদ্ধান্ত! এই যে আপনার ফোনের ডিজিটাল আরএফআইডি এন্ট্রি পাস, এবং আগামীকাল সকাল আটটায় আপনার Trainer ওরিয়েন্টেশন বুক করে দিলাম।",
                 "ipa": "/fænˈtæstɪk dɪˈsɪʒn hɪər ɪz jɔː ˈdɪdʒɪtl ɑːr-ef-aɪ-diː ˈentri pɑːs ɒn jɔː fəʊn/",
                 "bn_pron": "ফ্যান্টাস্টিক ডিসিশন! হিয়ার ইজ ইউর আরএফআইডি পাস, অ্যান্ড ইউর ইনডাকশন ইজ বুকড ফর টুমরো।",
                 "continuationTip": "💡 সমাপ্তির কৌশল (Warm Closer): আন্তরিক কৃতজ্ঞতা ও শুভকামনা জানিয়ে ভবিষ্যতে আবার কথা বলার সুযোগ রাখা হয়েছে।",
@@ -19526,19 +19526,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that fantastic decision! here is your digital rfid entry pass on your phone, and i have booked your trainer induction for tomorrow at eight am.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: চমৎকার সিদ্ধান্ত! এই যে আপনার ফোনের ডিজিটাল আরএফআইডি এন্ট্রি পাস, এবং আগামীকাল সকাল আটটায় আপনার ট্রেইনার ওরিয়েন্টেশন বুক করে দিলাম।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: চমৎকার সিদ্ধান্ত! এই যে আপনার ফোনের ডিজিটাল আরএফআইডি এন্ট্রি পাস, এবং আগামীকাল সকাল আটটায় আপনার Trainer ওরিয়েন্টেশন বুক করে দিলাম।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট ফ্যান্টাস্টিক ডিসিশন! হিয়ার ইজ ইউর আরএফআইডি পাস, অ্যান্ড ইউর ইনডাকশন ইজ বুকড ফর টুমরো।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, fantastic decision! here is your digital rfid entry pass on your phone, and i have booked your trainer induction for tomorrow at eight am.",
-                        "bn": "সত্যি বলতে: চমৎকার সিদ্ধান্ত! এই যে আপনার ফোনের ডিজিটাল আরএফআইডি এন্ট্রি পাস, এবং আগামীকাল সকাল আটটায় আপনার ট্রেইনার ওরিয়েন্টেশন বুক করে দিলাম।",
+                        "bn": "সত্যি বলতে: চমৎকার সিদ্ধান্ত! এই যে আপনার ফোনের ডিজিটাল আরএফআইডি এন্ট্রি পাস, এবং আগামীকাল সকাল আটটায় আপনার Trainer ওরিয়েন্টেশন বুক করে দিলাম।",
                         "bn_pron": "অনেস্টলি, ফ্যান্টাস্টিক ডিসিশন! হিয়ার ইজ ইউর আরএফআইডি পাস, অ্যান্ড ইউর ইনডাকশন ইজ বুকড ফর টুমরো।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, fantastic decision! here is your digital rfid entry pass on your phone, and i have booked your trainer induction for tomorrow at eight am.",
-                        "bn": "কোনো সন্দেহ নেই, চমৎকার সিদ্ধান্ত! এই যে আপনার ফোনের ডিজিটাল আরএফআইডি এন্ট্রি পাস, এবং আগামীকাল সকাল আটটায় আপনার ট্রেইনার ওরিয়েন্টেশন বুক করে দিলাম।",
+                        "bn": "কোনো সন্দেহ নেই, চমৎকার সিদ্ধান্ত! এই যে আপনার ফোনের ডিজিটাল আরএফআইডি এন্ট্রি পাস, এবং আগামীকাল সকাল আটটায় আপনার Trainer ওরিয়েন্টেশন বুক করে দিলাম।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, ফ্যান্টাস্টিক ডিসিশন! হিয়ার ইজ ইউর আরএফআইডি পাস, অ্যান্ড ইউর ইনডাকশন ইজ বুকড ফর টুমরো।"
                     }
                 ]
@@ -19551,11 +19551,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Are towels and filtered water dispensers provided on every floor?",
-                "bn": "প্রতি ফ্লোরে কি তোয়ালে আর ফিল্টার করা পানির ডিসপেনসার আছে?"
+                "bn": "প্রতি ফ্লোরে কি তোয়ালে আর Filter করা পানির ডিসপেনসার আছে?"
             },
             {
                 "en": "Can I bring a guest friend once a month with the Platinum plan?",
-                "bn": "প্ল্যাটিনাম প্ল্যানে কি মাসে একদিন কোনো বন্ধুকে ফ্রি গেস্ট হিসেবে আনতে পারব?"
+                "bn": "প্ল্যাটিনাম Plan-এ কি মাসে একদিন কোনো বন্ধুকে ফ্রি গেস্ট হিসেবে আনতে পারব?"
             }
         ],
         "closers": [
@@ -19581,7 +19581,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             {
                 "phrase": "Zero lock-in contract",
                 "meaning": "কোনো নির্দিষ্ট মেয়াদের বাধ্যবাধকতাহীন চুক্তি",
-                "context": "ভোক্তা যখন ইচ্ছা কোনো জরিমানা ছাড়া সাবস্ক্রিপশন বাতিল করতে পারেন।"
+                "context": "ভোক্তা যখন ইচ্ছা কোনো জরিমানা ছাড়া Subscription বাতিল করতে পারেন।"
             },
             {
                 "phrase": "Peak rush",
@@ -19594,11 +19594,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "id": "conv-47-event-catering-custom-menu",
         "number": 47,
         "title": "Event Catering Booking & Custom Dietary Menu",
-        "titleBn": "অনুষ্ঠানের জন্য ক্যাটারিং বুকিং ও বিশেষ মেনু নির্ধারণ",
+        "titleBn": "অনুষ্ঠানের জন্য ক্যাটারিং বুকিং ও বিশেষ Menu নির্ধারণ",
         "level": "Intermediate",
         "category": "Services",
         "imageUrl": "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=800&q=80",
-        "sceneDescription": "পারিবারিক বিয়ে বা কর্পোরেট সেলিব্রেশনের জন্য ৬০ জন অতিথির ক্যাটারিং সার্ভিসে হালাল, ভেজিটেরিয়ান ও গ্লুটেন-ফ্রি খাবারের সমন্বয়ে পারফেক্ট মেনু ও ডেকোরেশন ফাইনাল করা।",
+        "sceneDescription": "পারিবারিক বিয়ে বা কর্পোরেট সেলিব্রেশনের জন্য ৬০ জন অতিথির ক্যাটারিং সার্ভিসে হালাল, ভেজিটেরিয়ান ও গ্লুটেন-ফ্রি খাবারের সমন্বয়ে পারফেক্ট Menu ও ডেকোরেশন ফাইনাল করা।",
         "briefing": {
             "setting": "একটি স্বনামধন্য বুটিক ক্যাটারিং কোম্পানির টেস্টিং রুম (Catering Studio Tasting Room)",
             "roleA": {
@@ -19609,7 +19609,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             "roleB": {
                 "name": "Executive Chef / Manager",
                 "titleBn": "হেড ক্যাটারার (Chef Antoine)",
-                "descBn": "মেনুর স্বাদ চেখে দেখাচ্ছেন ও পরিবেশন পরিকল্পনা করছেন"
+                "descBn": "Menu-র স্বাদ চেখে দেখাচ্ছেন ও পরিবেশন পরিকল্পনা করছেন"
             },
             "overviewBn": "ক্যাটারিং অর্ডারের সময় অতিথিদের ফুড অ্যালার্জি (Nut allergy, gluten intolerance, lactose) এবং ডায়টারি রেস্ট্রিকশন (Halal, Vegan) স্পষ্ট করা জরুরি। সেই সাথে সার্ভিং স্টাফ, কাটলারি ও টেবিলওয়্যার অন্তর্ভুক্ত কিনা তা জেনে নেওয়া আবশ্যক।",
             "politenessTips": [
@@ -19635,7 +19635,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 },
                 {
                     "word": "Tasting session",
-                    "meaning": "চূড়ান্ত অর্ডারের আগে খাবার চেখে দেখার সেশন",
+                    "meaning": "চূড়ান্ত অর্ডারের আগে খাবার চেখে দেখার Session",
                     "pron": "টেস্টিং সেশন"
                 }
             ]
@@ -19643,7 +19643,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "starters": [
             {
                 "en": "Good afternoon Chef Antoine. We are so excited for today's menu tasting session.",
-                "bn": "শুভ দুপুর শেফ আঁতোয়ান। আজকের মেনু চেখে দেখার সেশনের জন্য আমরা খুব রোমাঞ্চিত।"
+                "bn": "শুভ দুপুর শেফ আঁতোয়ান। আজকের Menu চেখে দেখার Session-এর জন্য আমরা খুব রোমাঞ্চিত।"
             },
             {
                 "en": "Hello, we are planning a milestone anniversary dinner for fifty guests next month.",
@@ -19692,28 +19692,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Caterer / শেফ আঁতোয়ান",
                 "en": "Welcome, Sadia! It is an honor. Please taste both starters while warm. Before we finalize the three courses, what specific dietary considerations should we accommodate?",
-                "bn": "স্বাগতম, সাদিও! এটা আমার জন্য সম্মানের। গরম গরম থাকতেই দুটি স্টার্টার চেখে দেখুন। তিন ধাপের মেইন কোর্স চূড়ান্ত করার আগে, আপনার অতিথিদের কী কী বিশেষ খাদ্যাভ্যাস আমাদের খেয়াল রাখতে হবে?",
+                "bn": "স্বাগতম, সাদিও! এটা আমার জন্য সম্মানের। গরম গরম থাকতেই দুটি স্টার্টার চেখে দেখুন। তিন ধাপের মেইন Course চূড়ান্ত করার আগে, আপনার অতিথিদের কী কী বিশেষ খাদ্যাভ্যাস আমাদের খেয়াল রাখতে হবে?",
                 "ipa": "/ˈwelkəm səˈdiːə ɪt ɪz ən ˈɒnə pliːz teɪst bəʊθ ˈstɑːtəz waɪl wɔːm bɪˈfɔː wiː ˈfaɪnəlaɪz/",
-                "bn_pron": "ওয়েলকাম, সাদিও! প্লিজ টেস্ট বোথ স্টার্টারস। হোয়াট স্পেসিফিক ডায়েটারি কনসিডারেশনস শুড উই একমোডেট?",
+                "bn_pron": "ওয়েলকাম, সাদিও! প্লিজ Test বোথ স্টার্টারস। হোয়াট স্পেসিফিক ডায়েটারি কনসিডারেশনস শুড উই একমোডেট?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, welcome, sadia! it is an honor. please taste both starters while warm. before we finalize the three courses, what specific dietary considerations should we accommodate?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, স্বাগতম, সাদিও! এটা আমার জন্য সম্মানের। গরম গরম থাকতেই দুটি স্টার্টার চেখে দেখুন। তিন ধাপের মেইন কোর্স চূড়ান্ত করার আগে, আপনার অতিথিদের কী কী বিশেষ খাদ্যাভ্যাস আমাদের খেয়াল রাখতে হবে?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ওয়েলকাম, সাদিও! প্লিজ টেস্ট বোথ স্টার্টারস। হোয়াট স্পেসিফিক ডায়েটারি কনসিডারেশনস শুড উই একমোডেট?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, স্বাগতম, সাদিও! এটা আমার জন্য সম্মানের। গরম গরম থাকতেই দুটি স্টার্টার চেখে দেখুন। তিন ধাপের মেইন Course চূড়ান্ত করার আগে, আপনার অতিথিদের কী কী বিশেষ খাদ্যাভ্যাস আমাদের খেয়াল রাখতে হবে?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, ওয়েলকাম, সাদিও! প্লিজ Test বোথ স্টার্টারস। হোয়াট স্পেসিফিক ডায়েটারি কনসিডারেশনস শুড উই একমোডেট?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, welcome, sadia! it is an honor. please taste both starters while warm. before we finalize the three courses, what specific dietary considerations should we accommodate?",
-                        "bn": "কথার ছলে: ভালো কথা, স্বাগতম, সাদিও! এটা আমার জন্য সম্মানের। গরম গরম থাকতেই দুটি স্টার্টার চেখে দেখুন। তিন ধাপের মেইন কোর্স চূড়ান্ত করার আগে, আপনার অতিথিদের কী কী বিশেষ খাদ্যাভ্যাস আমাদের খেয়াল রাখতে হবে?",
-                        "bn_pron": "বাই দ্য ওয়ে, ওয়েলকাম, সাদিও! প্লিজ টেস্ট বোথ স্টার্টারস। হোয়াট স্পেসিফিক ডায়েটারি কনসিডারেশনস শুড উই একমোডেট?"
+                        "bn": "কথার ছলে: ভালো কথা, স্বাগতম, সাদিও! এটা আমার জন্য সম্মানের। গরম গরম থাকতেই দুটি স্টার্টার চেখে দেখুন। তিন ধাপের মেইন Course চূড়ান্ত করার আগে, আপনার অতিথিদের কী কী বিশেষ খাদ্যাভ্যাস আমাদের খেয়াল রাখতে হবে?",
+                        "bn_pron": "বাই দ্য ওয়ে, ওয়েলকাম, সাদিও! প্লিজ Test বোথ স্টার্টারস। হোয়াট স্পেসিফিক ডায়েটারি কনসিডারেশনস শুড উই একমোডেট?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: welcome, sadia! it is an honor. please taste both starters while warm. before we finalize the three courses, what specific dietary considerations should we accommodate?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—স্বাগতম, সাদিও! এটা আমার জন্য সম্মানের। গরম গরম থাকতেই দুটি স্টার্টার চেখে দেখুন। তিন ধাপের মেইন কোর্স চূড়ান্ত করার আগে, আপনার অতিথিদের কী কী বিশেষ খাদ্যাভ্যাস আমাদের খেয়াল রাখতে হবে?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: ওয়েলকাম, সাদিও! প্লিজ টেস্ট বোথ স্টার্টারস। হোয়াট স্পেসিফিক ডায়েটারি কনসিডারেশনস শুড উই একমোডেট?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—স্বাগতম, সাদিও! এটা আমার জন্য সম্মানের। গরম গরম থাকতেই দুটি স্টার্টার চেখে দেখুন। তিন ধাপের মেইন Course চূড়ান্ত করার আগে, আপনার অতিথিদের কী কী বিশেষ খাদ্যাভ্যাস আমাদের খেয়াল রাখতে হবে?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: ওয়েলকাম, সাদিও! প্লিজ Test বোথ স্টার্টারস। হোয়াট স্পেসিফিক ডায়েটারি কনসিডারেশনস শুড উই একমোডেট?"
                     }
                 ]
             },
@@ -19757,7 +19757,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "একদম নিশ্চিন্ত থাকুন, আমাদের সব প্রিমিয়াম মাংস এইচএমসি-স্বীকৃত বিশ্বস্ত সাপ্লায়ার থেকে নেওয়া হয়। আর সিলিয়াক অতিথিদের জন্য আমরা আলাদা জীবাণুমুক্ত কিচেন স্টেশনে রান্না করি যাতে সামান্য গ্লুটেনও না মেশে।",
                 "ipa": "/rest əˈʃʊəd ɔːl ˈaʊə ˈpriːmiəm miːt ɪz sɔːst frəm ˈsɜːtɪfaɪd səˈplaɪəz/",
                 "bn_pron": "রেস্ট অ্যাশিওর্ড, অল আওয়ার মিট ইজ হালাল সার্টিফাইড। উই প্রিপেয়ার সিলিয়াক মিলস ইন সেপারেট কিচেনস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -19785,28 +19785,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Host / সাদিয়া",
                 "en": "That gives me tremendous confidence in your safety standards. For the main entree, between the slow-braised beef short ribs and rosemary chicken, which pairs better with winter vegetables?",
-                "bn": "খাবারের সুরক্ষার ব্যাপারে আপনাদের এই সতর্কতা আমাকে অনেক স্বস্তি দিল। মেইন কোর্সে ধীরে ধীরে সেদ্ধ করা বিফ শর্ট রিবস আর রোজমেরি চিকেন—শীতের সবজির সাথে কোনটা বেশি ভালো জমবে?",
+                "bn": "খাবারের সুরক্ষার ব্যাপারে আপনাদের এই সতর্কতা আমাকে অনেক স্বস্তি দিল। মেইন Course-এ ধীরে ধীরে সেদ্ধ করা বিফ শর্ট রিবস আর রোজমেরি চিকেন—শীতের সবজির সাথে কোনটা বেশি ভালো জমবে?",
                 "ipa": "/ðæt ɡɪvz miː trɪˈmendəs ˈkɒnfɪdəns ɪn jɔː ˈseɪfti ˈstændədz fɔː ðə meɪn ˈɒntreɪ/",
-                "bn_pron": "দ্যাট গিভস মি ট্রিমেন্ডাস কনফিডেন্স। হুইচ মেইন এন্ট্রে পেয়ার্স বেটার উইথ উইন্টার ভেজিটেবলস?",
+                "bn_pron": "দ্যাট গিভস মি ট্রিমেন্ডাস Confidence। হুইচ মেইন এন্ট্রে পেয়ার্স বেটার উইথ উইন্টার ভেজিটেবলস?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, that gives me tremendous confidence in your safety standards. for the main entree, between the slow-braised beef short ribs and rosemary chicken, which pairs better with winter vegetables?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, খাবারের সুরক্ষার ব্যাপারে আপনাদের এই সতর্কতা আমাকে অনেক স্বস্তি দিল। মেইন কোর্সে ধীরে ধীরে সেদ্ধ করা বিফ শর্ট রিবস আর রোজমেরি চিকেন—শীতের সবজির সাথে কোনটা বেশি ভালো জমবে?",
-                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, দ্যাট গিভস মি ট্রিমেন্ডাস কনফিডেন্স। হুইচ মেইন এন্ট্রে পেয়ার্স বেটার উইথ উইন্টার ভেজিটেবলস?"
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, খাবারের সুরক্ষার ব্যাপারে আপনাদের এই সতর্কতা আমাকে অনেক স্বস্তি দিল। মেইন Course-এ ধীরে ধীরে সেদ্ধ করা বিফ শর্ট রিবস আর রোজমেরি চিকেন—শীতের সবজির সাথে কোনটা বেশি ভালো জমবে?",
+                        "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, দ্যাট গিভস মি ট্রিমেন্ডাস Confidence। হুইচ মেইন এন্ট্রে পেয়ার্স বেটার উইথ উইন্টার ভেজিটেবলস?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, that gives me tremendous confidence in your safety standards. for the main entree, between the slow-braised beef short ribs and rosemary chicken, which pairs better with winter vegetables?",
-                        "bn": "কথার ছলে: ভালো কথা, খাবারের সুরক্ষার ব্যাপারে আপনাদের এই সতর্কতা আমাকে অনেক স্বস্তি দিল। মেইন কোর্সে ধীরে ধীরে সেদ্ধ করা বিফ শর্ট রিবস আর রোজমেরি চিকেন—শীতের সবজির সাথে কোনটা বেশি ভালো জমবে?",
-                        "bn_pron": "বাই দ্য ওয়ে, দ্যাট গিভস মি ট্রিমেন্ডাস কনফিডেন্স। হুইচ মেইন এন্ট্রে পেয়ার্স বেটার উইথ উইন্টার ভেজিটেবলস?"
+                        "bn": "কথার ছলে: ভালো কথা, খাবারের সুরক্ষার ব্যাপারে আপনাদের এই সতর্কতা আমাকে অনেক স্বস্তি দিল। মেইন Course-এ ধীরে ধীরে সেদ্ধ করা বিফ শর্ট রিবস আর রোজমেরি চিকেন—শীতের সবজির সাথে কোনটা বেশি ভালো জমবে?",
+                        "bn_pron": "বাই দ্য ওয়ে, দ্যাট গিভস মি ট্রিমেন্ডাস Confidence। হুইচ মেইন এন্ট্রে পেয়ার্স বেটার উইথ উইন্টার ভেজিটেবলস?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: that gives me tremendous confidence in your safety standards. for the main entree, between the slow-braised beef short ribs and rosemary chicken, which pairs better with winter vegetables?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—খাবারের সুরক্ষার ব্যাপারে আপনাদের এই সতর্কতা আমাকে অনেক স্বস্তি দিল। মেইন কোর্সে ধীরে ধীরে সেদ্ধ করা বিফ শর্ট রিবস আর রোজমেরি চিকেন—শীতের সবজির সাথে কোনটা বেশি ভালো জমবে?",
-                        "bn_pron": "কুইক কোয়েশ্চেন: দ্যাট গিভস মি ট্রিমেন্ডাস কনফিডেন্স। হুইচ মেইন এন্ট্রে পেয়ার্স বেটার উইথ উইন্টার ভেজিটেবলস?"
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—খাবারের সুরক্ষার ব্যাপারে আপনাদের এই সতর্কতা আমাকে অনেক স্বস্তি দিল। মেইন Course-এ ধীরে ধীরে সেদ্ধ করা বিফ শর্ট রিবস আর রোজমেরি চিকেন—শীতের সবজির সাথে কোনটা বেশি ভালো জমবে?",
+                        "bn_pron": "কুইক কোয়েশ্চেন: দ্যাট গিভস মি ট্রিমেন্ডাস Confidence। হুইচ মেইন এন্ট্রে পেয়ার্স বেটার উইথ উইন্টার ভেজিটেবলস?"
                     }
                 ]
             },
@@ -19819,7 +19819,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "শর্ট রিবসগুলো ডালিমের রসে টানা বারো ঘণ্টা ধরে মৃদু আঁচে রান্না করা হয়, মুখে দিলে একদম মাখনের মতো মিলিয়ে যায়। আমাদের অভিজ্ঞতায়, যে কোনো বড় অনুষ্ঠানে অতিথিরা এর ভীষণ প্রশংসা করেন।",
                 "ipa": "/ðə ʃɔːt rɪbz ɑː breɪzd fɔː twelv ˈaʊəz ɪn rɪtʃ ˈpɒmɪɡrænɪt ʒuː ænd melt laɪk ˈbʌtə/",
                 "bn_pron": "দ্য শর্ট রিবস আর ব্লেইজড ফর টুয়েলভ আওয়ার্স অ্যান্ড মেল্ট লাইক বাটার। গেস্টস রেইভ অ্যাবাউট ইট!",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -19849,26 +19849,26 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "en": "Mmm, this taste test confirms it—the meat is extraordinarily tender! Let's lock in the braised short ribs as our primary entree.",
                 "bn": "হুম, খেয়েই প্রমাণ পেলাম—মাংসটা সত্যিই অসাধারণ নরম ও রসালো! চলুন আমাদের মূল প্রধান খাবার হিসেবে এই ব্রেজড শর্ট রিবসকেই ফাইনাল করি।",
                 "ipa": "/ðɪs teɪst test kənˈfɜːmz ɪt ðə miːt ɪz ɪkˈstrɔːdnrəli ˈtendə lets lɒk ɪn ðə breɪzd ʃɔːt rɪbz/",
-                "bn_pron": "দিস টেস্ট কনফার্মস ইট—দ্য মিট ইজ এক্সট্রাঅর্ডিন্যারিলি টেন্ডার! লেটস লক ইন দ্য শর্ট রিবস।",
+                "bn_pron": "দিস Test কনফার্মস ইট—দ্য মিট ইজ এক্সট্রাঅর্ডিন্যারিলি টেন্ডার! লেটস লক ইন দ্য শর্ট রিবস।",
                 "continuationTip": "💡 উইন-উইন প্রস্তাব: গঠনমূলক সমাধানের দিকে কথা এগিয়ে নিয়ে উভয়ের সম্মত হওয়া সহজ করা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that mmm, this taste test confirms it—the meat is extraordinarily tender! let's lock in the braised short ribs as our primary entree.",
                         "bn": "বিনয়ের সাথে উল্লেখ্য: হুম, খেয়েই প্রমাণ পেলাম—মাংসটা সত্যিই অসাধারণ নরম ও রসালো! চলুন আমাদের মূল প্রধান খাবার হিসেবে এই ব্রেজড শর্ট রিবসকেই ফাইনাল করি।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট দিস টেস্ট কনফার্মস ইট—দ্য মিট ইজ এক্সট্রাঅর্ডিন্যারিলি টেন্ডার! লেটস লক ইন দ্য শর্ট রিবস।"
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট দিস Test কনফার্মস ইট—দ্য মিট ইজ এক্সট্রাঅর্ডিন্যারিলি টেন্ডার! লেটস লক ইন দ্য শর্ট রিবস।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, mmm, this taste test confirms it—the meat is extraordinarily tender! let's lock in the braised short ribs as our primary entree.",
                         "bn": "সত্যি বলতে: হুম, খেয়েই প্রমাণ পেলাম—মাংসটা সত্যিই অসাধারণ নরম ও রসালো! চলুন আমাদের মূল প্রধান খাবার হিসেবে এই ব্রেজড শর্ট রিবসকেই ফাইনাল করি।",
-                        "bn_pron": "অনেস্টলি, দিস টেস্ট কনফার্মস ইট—দ্য মিট ইজ এক্সট্রাঅর্ডিন্যারিলি টেন্ডার! লেটস লক ইন দ্য শর্ট রিবস।"
+                        "bn_pron": "অনেস্টলি, দিস Test কনফার্মস ইট—দ্য মিট ইজ এক্সট্রাঅর্ডিন্যারিলি টেন্ডার! লেটস লক ইন দ্য শর্ট রিবস।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, mmm, this taste test confirms it—the meat is extraordinarily tender! let's lock in the braised short ribs as our primary entree.",
                         "bn": "কোনো সন্দেহ নেই, হুম, খেয়েই প্রমাণ পেলাম—মাংসটা সত্যিই অসাধারণ নরম ও রসালো! চলুন আমাদের মূল প্রধান খাবার হিসেবে এই ব্রেজড শর্ট রিবসকেই ফাইনাল করি।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, দিস টেস্ট কনফার্মস ইট—দ্য মিট ইজ এক্সট্রাঅর্ডিন্যারিলি টেন্ডার! লেটস লক ইন দ্য শর্ট রিবস।"
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, দিস Test কনফার্মস ইট—দ্য মিট ইজ এক্সট্রাঅর্ডিন্যারিলি টেন্ডার! লেটস লক ইন দ্য শর্ট রিবস।"
                     }
                 ]
             },
@@ -20033,10 +20033,10 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "titleBn": "এয়ারলাইন ম্যানেজার (Sarah)",
                 "descBn": "বিকল্প ফ্লাইট খুঁজে টিকিট রি-ইস্যু করছেন"
             },
-            "overviewBn": "ফ্লাইট বাতিল হলে চিৎকার-চেঁচামেচি না করে শান্ত অথচ দৃঢ়ভাবে আন্তর্জাতিক এভিয়েশন অধিকার (যেমন UK261 / EU261 রুলস) অনুযায়ী খাবার, হোটেল থাকার ব্যবস্থা এবং পার্টনার এয়ারলাইন্সে সরাসরি ট্রান্সফারের দাবি জানাতে হয়।",
+            "overviewBn": "ফ্লাইট বাতিল হলে চিৎকার-চেঁচামেচি না করে শান্ত অথচ দৃঢ়ভাবে আন্তর্জাতিক এভিয়েশন অধিকার (যেমন UK261 / EU261 রুলস) অনুযায়ী খাবার, হোটেল থাকার ব্যবস্থা এবং Partner এয়ারলাইন্সে সরাসরি ট্রান্সফারের দাবি জানাতে হয়।",
             "politenessTips": [
                 "কর্মীদের ওপর রাগ না দেখিয়ে শান্তভাবে বলুন: 'I understand this disruption is stressful for you too, but I urgently need to reach New York today.'",
-                "পার্টনার এয়ারলাইন্সের সিট দেখতে অনুরোধ করুন: 'Could you please check availability on your SkyTeam / Oneworld alliance partner flights?'",
+                "Partner এয়ারলাইন্সের সিট দেখতে অনুরোধ করুন: 'Could you please check availability on your SkyTeam / Oneworld alliance partner flights?'",
                 "হোটেল ও ভাউচার নিশ্চিত করুন: 'Under passenger duty of care regulations, will the airline provide dinner vouchers and overnight accommodation?'"
             ],
             "keyVocabulary": [
@@ -20145,28 +20145,28 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Passenger / তারিক",
                 "en": "Here is my passport and boarding stub. The app suggested putting me on tomorrow afternoon's flight, but that completely defeats my purpose of traveling.",
-                "bn": "এই যে আমার পাসপোর্ট আর বোর্ডিং পাসের অংশ। অ্যাপে দেখাচ্ছে আমাকে নাকি কাল দুপুরের ফ্লাইটে নেওয়া হবে, কিন্তু ততক্ষণে আমার ভ্রমণের আসল উদ্দেশ্যই ব্যর্থ হয়ে যাবে।",
+                "bn": "এই যে আমার পাসপোর্ট আর বোর্ডিং পাসের অংশ। App-এ দেখাচ্ছে আমাকে নাকি কাল দুপুরের ফ্লাইটে নেওয়া হবে, কিন্তু ততক্ষণে আমার ভ্রমণের আসল উদ্দেশ্যই ব্যর্থ হয়ে যাবে।",
                 "ipa": "/hɪər ɪz maɪ ˈpɑːspɔːt ænd ˈbɔːdɪŋ stʌb ði æp səˈdʒestɪd ˈpʊtɪŋ miː ɒn təˈmɒrəʊ ˌɑːftəˈnuːn/",
-                "bn_pron": "হিয়ার ইজ মাই পাসপোর্ট। দ্য অ্যাপ সাজেস্টেড টুমরো আফটারনুন, বাট দ্যাট ডিফিটস মাই পারপাস।",
+                "bn_pron": "হিয়ার ইজ মাই পাসপোর্ট। দ্য App সাজেস্টেড টুমরো আফটারনুন, বাট দ্যাট ডিফিটস মাই পারপাস।",
                 "continuationTip": "💡 উইন-উইন প্রস্তাব: গঠনমূলক সমাধানের দিকে কথা এগিয়ে নিয়ে উভয়ের সম্মত হওয়া সহজ করা হয়েছে।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that here is my passport and boarding stub. the app suggested putting me on tomorrow afternoon's flight, but that completely defeats my purpose of traveling.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: এই যে আমার পাসপোর্ট আর বোর্ডিং পাসের অংশ। অ্যাপে দেখাচ্ছে আমাকে নাকি কাল দুপুরের ফ্লাইটে নেওয়া হবে, কিন্তু ততক্ষণে আমার ভ্রমণের আসল উদ্দেশ্যই ব্যর্থ হয়ে যাবে।",
-                        "bn_pron": "আই উড লাইক টু নোট দ্যাট হিয়ার ইজ মাই পাসপোর্ট। দ্য অ্যাপ সাজেস্টেড টুমরো আফটারনুন, বাট দ্যাট ডিফিটস মাই পারপাস।"
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: এই যে আমার পাসপোর্ট আর বোর্ডিং পাসের অংশ। App-এ দেখাচ্ছে আমাকে নাকি কাল দুপুরের ফ্লাইটে নেওয়া হবে, কিন্তু ততক্ষণে আমার ভ্রমণের আসল উদ্দেশ্যই ব্যর্থ হয়ে যাবে।",
+                        "bn_pron": "আই উড লাইক টু নোট দ্যাট হিয়ার ইজ মাই পাসপোর্ট। দ্য App সাজেস্টেড টুমরো আফটারনুন, বাট দ্যাট ডিফিটস মাই পারপাস।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, here is my passport and boarding stub. the app suggested putting me on tomorrow afternoon's flight, but that completely defeats my purpose of traveling.",
-                        "bn": "সত্যি বলতে: এই যে আমার পাসপোর্ট আর বোর্ডিং পাসের অংশ। অ্যাপে দেখাচ্ছে আমাকে নাকি কাল দুপুরের ফ্লাইটে নেওয়া হবে, কিন্তু ততক্ষণে আমার ভ্রমণের আসল উদ্দেশ্যই ব্যর্থ হয়ে যাবে।",
-                        "bn_pron": "অনেস্টলি, হিয়ার ইজ মাই পাসপোর্ট। দ্য অ্যাপ সাজেস্টেড টুমরো আফটারনুন, বাট দ্যাট ডিফিটস মাই পারপাস।"
+                        "bn": "সত্যি বলতে: এই যে আমার পাসপোর্ট আর বোর্ডিং পাসের অংশ। App-এ দেখাচ্ছে আমাকে নাকি কাল দুপুরের ফ্লাইটে নেওয়া হবে, কিন্তু ততক্ষণে আমার ভ্রমণের আসল উদ্দেশ্যই ব্যর্থ হয়ে যাবে।",
+                        "bn_pron": "অনেস্টলি, হিয়ার ইজ মাই পাসপোর্ট। দ্য App সাজেস্টেড টুমরো আফটারনুন, বাট দ্যাট ডিফিটস মাই পারপাস।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, here is my passport and boarding stub. the app suggested putting me on tomorrow afternoon's flight, but that completely defeats my purpose of traveling.",
-                        "bn": "কোনো সন্দেহ নেই, এই যে আমার পাসপোর্ট আর বোর্ডিং পাসের অংশ। অ্যাপে দেখাচ্ছে আমাকে নাকি কাল দুপুরের ফ্লাইটে নেওয়া হবে, কিন্তু ততক্ষণে আমার ভ্রমণের আসল উদ্দেশ্যই ব্যর্থ হয়ে যাবে।",
-                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, হিয়ার ইজ মাই পাসপোর্ট। দ্য অ্যাপ সাজেস্টেড টুমরো আফটারনুন, বাট দ্যাট ডিফিটস মাই পারপাস।"
+                        "bn": "কোনো সন্দেহ নেই, এই যে আমার পাসপোর্ট আর বোর্ডিং পাসের অংশ। App-এ দেখাচ্ছে আমাকে নাকি কাল দুপুরের ফ্লাইটে নেওয়া হবে, কিন্তু ততক্ষণে আমার ভ্রমণের আসল উদ্দেশ্যই ব্যর্থ হয়ে যাবে।",
+                        "bn_pron": "নো ডাউট অ্যাবাউট ইট, হিয়ার ইজ মাই পাসপোর্ট। দ্য App সাজেস্টেড টুমরো আফটারনুন, বাট দ্যাট ডিফিটস মাই পারপাস।"
                     }
                 ]
             },
@@ -20176,7 +20176,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "B",
                 "roleTitle": "Duty Manager / সারাহ",
                 "en": "I understand your urgency. The automated rebooker only checks direct BA flights. Let me look into our alliance partners like American Airlines and Virgin Atlantic.",
-                "bn": "আমি আপনার তাগিদ বুঝতে পারছি। স্বয়ংক্রিয় সিস্টেম কেবল আমাদের সরাসরি ফ্লাইটগুলো খোঁজে। আমাকে একটু আমাদের পার্টনার আমেরিকান এয়ারলাইন্স বা ভার্জিন আটলান্টিকের সিট দেখতে দিন।",
+                "bn": "আমি আপনার তাগিদ বুঝতে পারছি। স্বয়ংক্রিয় সিস্টেম কেবল আমাদের সরাসরি ফ্লাইটগুলো খোঁজে। আমাকে একটু আমাদের Partner আমেরিকান এয়ারলাইন্স বা ভার্জিন আটলান্টিকের সিট দেখতে দিন।",
                 "ipa": "/aɪ ˌʌndəˈstænd jɔːr ˈɜːdʒənsi ði ˈɔːtəmeɪtɪd ˌriːˈbʊkə ˈəʊnli tʃeks daɪˈrekt biː-eɪ flaɪts/",
                 "bn_pron": "আই আন্ডারস্ট্যান্ড ইউর আর্জেন্সি। লেট মি লুক ইনটু আমেরিকান এয়ারলাইন্স অ্যান্ড ভার্জিন আটলান্টিক।",
                 "continuationTip": "💡 ইমোশনাল ভ্যালিডেশন: অপর পক্ষের বক্তব্য বা অনুভূতির প্রতি সহমর্মিতা ও শ্রদ্ধা জানিয়ে আস্থা তৈরি করা হয়েছে।",
@@ -20184,19 +20184,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i understand your urgency. the automated rebooker only checks direct ba flights. let me look into our alliance partners like american airlines and virgin atlantic.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমি আপনার তাগিদ বুঝতে পারছি। স্বয়ংক্রিয় সিস্টেম কেবল আমাদের সরাসরি ফ্লাইটগুলো খোঁজে। আমাকে একটু আমাদের পার্টনার আমেরিকান এয়ারলাইন্স বা ভার্জিন আটলান্টিকের সিট দেখতে দিন।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: আমি আপনার তাগিদ বুঝতে পারছি। স্বয়ংক্রিয় সিস্টেম কেবল আমাদের সরাসরি ফ্লাইটগুলো খোঁজে। আমাকে একটু আমাদের Partner আমেরিকান এয়ারলাইন্স বা ভার্জিন আটলান্টিকের সিট দেখতে দিন।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট আই আন্ডারস্ট্যান্ড ইউর আর্জেন্সি। লেট মি লুক ইনটু আমেরিকান এয়ারলাইন্স অ্যান্ড ভার্জিন আটলান্টিক।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i understand your urgency. the automated rebooker only checks direct ba flights. let me look into our alliance partners like american airlines and virgin atlantic.",
-                        "bn": "সত্যি বলতে: আমি আপনার তাগিদ বুঝতে পারছি। স্বয়ংক্রিয় সিস্টেম কেবল আমাদের সরাসরি ফ্লাইটগুলো খোঁজে। আমাকে একটু আমাদের পার্টনার আমেরিকান এয়ারলাইন্স বা ভার্জিন আটলান্টিকের সিট দেখতে দিন।",
+                        "bn": "সত্যি বলতে: আমি আপনার তাগিদ বুঝতে পারছি। স্বয়ংক্রিয় সিস্টেম কেবল আমাদের সরাসরি ফ্লাইটগুলো খোঁজে। আমাকে একটু আমাদের Partner আমেরিকান এয়ারলাইন্স বা ভার্জিন আটলান্টিকের সিট দেখতে দিন।",
                         "bn_pron": "অনেস্টলি, আই আন্ডারস্ট্যান্ড ইউর আর্জেন্সি। লেট মি লুক ইনটু আমেরিকান এয়ারলাইন্স অ্যান্ড ভার্জিন আটলান্টিক।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i understand your urgency. the automated rebooker only checks direct ba flights. let me look into our alliance partners like american airlines and virgin atlantic.",
-                        "bn": "কোনো সন্দেহ নেই, আমি আপনার তাগিদ বুঝতে পারছি। স্বয়ংক্রিয় সিস্টেম কেবল আমাদের সরাসরি ফ্লাইটগুলো খোঁজে। আমাকে একটু আমাদের পার্টনার আমেরিকান এয়ারলাইন্স বা ভার্জিন আটলান্টিকের সিট দেখতে দিন।",
+                        "bn": "কোনো সন্দেহ নেই, আমি আপনার তাগিদ বুঝতে পারছি। স্বয়ংক্রিয় সিস্টেম কেবল আমাদের সরাসরি ফ্লাইটগুলো খোঁজে। আমাকে একটু আমাদের Partner আমেরিকান এয়ারলাইন্স বা ভার্জিন আটলান্টিকের সিট দেখতে দিন।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই আন্ডারস্ট্যান্ড ইউর আর্জেন্সি। লেট মি লুক ইনটু আমেরিকান এয়ারলাইন্স অ্যান্ড ভার্জিন আটলান্টিক।"
                     }
                 ]
@@ -20207,7 +20207,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Passenger / তারিক",
                 "en": "I would be immensely grateful if you could transfer my seat to American Airlines flight AA-105 departing at nine forty-five tonight. I noticed online they have two open seats.",
-                "bn": "রাত ৯টা ৪৫ মিনিটে ছেড়ে যাওয়া আমেরিকান এয়ারলাইন্সের AA-105 ফ্লাইটে যদি আমার সিটটা ট্রান্সফার করে দিতে পারেন তবে আমি চিরকৃতজ্ঞ থাকব। অনলাইনে দেখলাম তাদের দুটি সিট খালি আছে।",
+                "bn": "রাত ৯টা ৪৫ মিনিটে ছেড়ে যাওয়া আমেরিকান এয়ারলাইন্সের AA-105 ফ্লাইটে যদি আমার সিটটা ট্রান্সফার করে দিতে পারেন তবে আমি চিরকৃতজ্ঞ থাকব। Online-এ দেখলাম তাদের দুটি সিট খালি আছে।",
                 "ipa": "/aɪ wʊd biː ɪˈmensli ˈɡreɪtfl ɪf juː kʊd trænsˈfɜː maɪ siːt tuː əˈmerɪkən ˈeəlaɪnz/",
                 "bn_pron": "আই উড বি ইমেন্সলি গ্রেটফুল ইফ ইউ কুড ট্রান্সফার মাই সিট টু আমেরিকান এয়ারলাইন্স ডিপার্টিং টুনাইট।",
                 "continuationTip": "💡 প্রেক্ষাপট সংযোগ: আগের বক্তব্যের ওপর দাঁড়িয়ে নতুন প্রয়োজনীয় তথ্য যোগ করে কথোপকথনের পরিধি বাড়ানো হয়েছে।",
@@ -20215,19 +20215,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "I would like to note that i would be immensely grateful if you could transfer my seat to american airlines flight aa-105 departing at nine forty-five tonight. i noticed online they have two open seats.",
-                        "bn": "বিনয়ের সাথে উল্লেখ্য: রাত ৯টা ৪৫ মিনিটে ছেড়ে যাওয়া আমেরিকান এয়ারলাইন্সের AA-105 ফ্লাইটে যদি আমার সিটটা ট্রান্সফার করে দিতে পারেন তবে আমি চিরকৃতজ্ঞ থাকব। অনলাইনে দেখলাম তাদের দুটি সিট খালি আছে।",
+                        "bn": "বিনয়ের সাথে উল্লেখ্য: রাত ৯টা ৪৫ মিনিটে ছেড়ে যাওয়া আমেরিকান এয়ারলাইন্সের AA-105 ফ্লাইটে যদি আমার সিটটা ট্রান্সফার করে দিতে পারেন তবে আমি চিরকৃতজ্ঞ থাকব। Online-এ দেখলাম তাদের দুটি সিট খালি আছে।",
                         "bn_pron": "আই উড লাইক টু নোট দ্যাট আই উড বি ইমেন্সলি গ্রেটফুল ইফ ইউ কুড ট্রান্সফার মাই সিট টু আমেরিকান এয়ারলাইন্স ডিপার্টিং টুনাইট।"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "Honestly, i would be immensely grateful if you could transfer my seat to american airlines flight aa-105 departing at nine forty-five tonight. i noticed online they have two open seats.",
-                        "bn": "সত্যি বলতে: রাত ৯টা ৪৫ মিনিটে ছেড়ে যাওয়া আমেরিকান এয়ারলাইন্সের AA-105 ফ্লাইটে যদি আমার সিটটা ট্রান্সফার করে দিতে পারেন তবে আমি চিরকৃতজ্ঞ থাকব। অনলাইনে দেখলাম তাদের দুটি সিট খালি আছে।",
+                        "bn": "সত্যি বলতে: রাত ৯টা ৪৫ মিনিটে ছেড়ে যাওয়া আমেরিকান এয়ারলাইন্সের AA-105 ফ্লাইটে যদি আমার সিটটা ট্রান্সফার করে দিতে পারেন তবে আমি চিরকৃতজ্ঞ থাকব। Online-এ দেখলাম তাদের দুটি সিট খালি আছে।",
                         "bn_pron": "অনেস্টলি, আই উড বি ইমেন্সলি গ্রেটফুল ইফ ইউ কুড ট্রান্সফার মাই সিট টু আমেরিকান এয়ারলাইন্স ডিপার্টিং টুনাইট।"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, i would be immensely grateful if you could transfer my seat to american airlines flight aa-105 departing at nine forty-five tonight. i noticed online they have two open seats.",
-                        "bn": "কোনো সন্দেহ নেই, রাত ৯টা ৪৫ মিনিটে ছেড়ে যাওয়া আমেরিকান এয়ারলাইন্সের AA-105 ফ্লাইটে যদি আমার সিটটা ট্রান্সফার করে দিতে পারেন তবে আমি চিরকৃতজ্ঞ থাকব। অনলাইনে দেখলাম তাদের দুটি সিট খালি আছে।",
+                        "bn": "কোনো সন্দেহ নেই, রাত ৯টা ৪৫ মিনিটে ছেড়ে যাওয়া আমেরিকান এয়ারলাইন্সের AA-105 ফ্লাইটে যদি আমার সিটটা ট্রান্সফার করে দিতে পারেন তবে আমি চিরকৃতজ্ঞ থাকব। Online-এ দেখলাম তাদের দুটি সিট খালি আছে।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, আই উড বি ইমেন্সলি গ্রেটফুল ইফ ইউ কুড ট্রান্সফার মাই সিট টু আমেরিকান এয়ারলাইন্স ডিপার্টিং টুনাইট।"
                     }
                 ]
@@ -20241,7 +20241,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আমি এখনই দেখছি... হ্যাঁ! আমাদের এয়ারলাইন সিস্টেমে সিটটি খালি দেখাচ্ছে। সিটটি অন্য কারও বুক হওয়ার আগেই আমি এটি আপনার নামে কনফার্ম করে নিচ্ছি।",
                 "ipa": "/ˈtʃekɪŋ naʊ jes slɒt ɪz ˈʃəʊɪŋ ˈəʊpən ɪn ˈaʊər ˈɪntəlaɪn ˈtɪkɪtɪŋ ˈsɪstəm aɪ æm ˈkæptʃərɪŋ ðæt siːt/",
                 "bn_pron": "চেকিং নাও... ইয়েস! আই অ্যাম ক্যাপচারিং দ্যাট সিট রাইট নাও বিফোর ইট সেলস আউট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -20259,7 +20259,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -20269,7 +20269,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Passenger / তারিক",
                 "en": "That is phenomenal work, Sarah! What about my checked luggage? Will it be rerouted seamlessly onto the American flight?",
-                "bn": "অসাধারণ কাজ করেছেন সারাহ! আমার চেক-ইন করা লাগেজের কী হবে? ওটা কি স্বয়ংক্রিয়ভাবে আমেরিকান এয়ারলাইন্সের ফ্লাইটে ট্রান্সফার হয়ে যাবে?",
+                "bn": "অসাধারণ কাজ করেছেন সারাহ! আমার Check-ইন করা লাগেজের কী হবে? ওটা কি স্বয়ংক্রিয়ভাবে আমেরিকান এয়ারলাইন্সের ফ্লাইটে ট্রান্সফার হয়ে যাবে?",
                 "ipa": "/ðæt ɪz fəˈnɒmɪnl wɜːk ˈseərə wɒt əˈbaʊt maɪ tʃekt ˈlʌɡɪdʒ wɪl ɪt biː ˌriːˈruːtɪd ˈsiːmləsli/",
                 "bn_pron": "দ্যাট ইজ ফেনোমেনাল ওয়ার্ক! হোয়াট অ্যাবাউট মাই লাগেজ? উইল ইট বি রিরুটেড সিমলেসলি?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
@@ -20277,19 +20277,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, that is phenomenal work, sarah! what about my checked luggage? will it be rerouted seamlessly onto the american flight?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, অসাধারণ কাজ করেছেন সারাহ! আমার চেক-ইন করা লাগেজের কী হবে? ওটা কি স্বয়ংক্রিয়ভাবে আমেরিকান এয়ারলাইন্সের ফ্লাইটে ট্রান্সফার হয়ে যাবে?",
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, অসাধারণ কাজ করেছেন সারাহ! আমার Check-ইন করা লাগেজের কী হবে? ওটা কি স্বয়ংক্রিয়ভাবে আমেরিকান এয়ারলাইন্সের ফ্লাইটে ট্রান্সফার হয়ে যাবে?",
                         "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, দ্যাট ইজ ফেনোমেনাল ওয়ার্ক! হোয়াট অ্যাবাউট মাই লাগেজ? উইল ইট বি রিরুটেড সিমলেসলি?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, that is phenomenal work, sarah! what about my checked luggage? will it be rerouted seamlessly onto the american flight?",
-                        "bn": "কথার ছলে: ভালো কথা, অসাধারণ কাজ করেছেন সারাহ! আমার চেক-ইন করা লাগেজের কী হবে? ওটা কি স্বয়ংক্রিয়ভাবে আমেরিকান এয়ারলাইন্সের ফ্লাইটে ট্রান্সফার হয়ে যাবে?",
+                        "bn": "কথার ছলে: ভালো কথা, অসাধারণ কাজ করেছেন সারাহ! আমার Check-ইন করা লাগেজের কী হবে? ওটা কি স্বয়ংক্রিয়ভাবে আমেরিকান এয়ারলাইন্সের ফ্লাইটে ট্রান্সফার হয়ে যাবে?",
                         "bn_pron": "বাই দ্য ওয়ে, দ্যাট ইজ ফেনোমেনাল ওয়ার্ক! হোয়াট অ্যাবাউট মাই লাগেজ? উইল ইট বি রিরুটেড সিমলেসলি?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: that is phenomenal work, sarah! what about my checked luggage? will it be rerouted seamlessly onto the american flight?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—অসাধারণ কাজ করেছেন সারাহ! আমার চেক-ইন করা লাগেজের কী হবে? ওটা কি স্বয়ংক্রিয়ভাবে আমেরিকান এয়ারলাইন্সের ফ্লাইটে ট্রান্সফার হয়ে যাবে?",
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—অসাধারণ কাজ করেছেন সারাহ! আমার Check-ইন করা লাগেজের কী হবে? ওটা কি স্বয়ংক্রিয়ভাবে আমেরিকান এয়ারলাইন্সের ফ্লাইটে ট্রান্সফার হয়ে যাবে?",
                         "bn_pron": "কুইক কোয়েশ্চেন: দ্যাট ইজ ফেনোমেনাল ওয়ার্ক! হোয়াট অ্যাবাউট মাই লাগেজ? উইল ইট বি রিরুটেড সিমলেসলি?"
                     }
                 ]
@@ -20303,7 +20303,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আমি সিস্টেমে আপনার লাগেজ ট্যাগটি AA-105 ফ্লাইটের সাথে যুক্ত করে দিয়েছি। আপনার দুটি স্যুটকেসই নিউইয়র্কের টার্মিনাল আটের চার নম্বর বেল্টে গিয়ে পৌঁছাবে।",
                 "ipa": "/aɪ hæv ɪˌlekˈtrɒnɪkli ˌdiːˈrektɪd jɔː ˈbæɡɪdʒ tæɡ tuː flaɪt bəʊθ jɔː ˈsuːtkeɪsɪz wɪl əˈraɪv/",
                 "bn_pron": "আই হ্যাভ ইলেকট্রনিক্যালি রিডিরেক্টেড ইউর ব্যাগেজ ট্যাগ। বোথ সুটকেসেস উইল অ্যারাইভ ইন নিউইয়র্ক।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -20391,11 +20391,11 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Do I need to go through security again, or can I stay airside?",
-                "bn": "আমাকে কি আবার সিকিউরিটি চেক পার হতে হবে, নাকি এয়ারসাইডেই থাকতে পারব?"
+                "bn": "আমাকে কি আবার সিকিউরিটি Check পার হতে হবে, নাকি এয়ারসাইডেই থাকতে পারব?"
             },
             {
                 "en": "How do I claim EU261 compensation for the mechanical cancellation later?",
-                "bn": "যান্ত্রিক ত্রুটির কারণে বাতিলের ক্ষতিপূরণ দাবি আমি পরে কীভাবে অনলাইনে জমা দেব?"
+                "bn": "যান্ত্রিক ত্রুটির কারণে বাতিলের ক্ষতিপূরণ দাবি আমি পরে কীভাবে Online-এ জমা দেব?"
             },
             {
                 "en": "Could you confirm my frequent flyer mileage number is recorded on the new ticket?",
@@ -20424,12 +20424,12 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "phrase": "Airside",
-                "meaning": "সিকিউরিটি ও পাসপোর্ট চেক পার হওয়ার পরের ট্রানজিট এলাকা",
+                "meaning": "সিকিউরিটি ও পাসপোর্ট Check পার হওয়ার পরের ট্রানজিট এলাকা",
                 "context": "বিমানবন্দরের ভেতরের লাউঞ্জ ও গেটের এলাকা।"
             },
             {
                 "phrase": "Interline ticketing",
-                "meaning": "এক এয়ারলাইন্স থেকে অন্য পার্টনার এয়ারলাইন্সে টিকিট রি-ইস্যু করা",
+                "meaning": "এক এয়ারলাইন্স থেকে অন্য Partner এয়ারলাইন্সে টিকিট রি-ইস্যু করা",
                 "context": "যাত্রীকে জরুরি ভিত্তিতে অন্য এয়ারলাইন্সের বিমানে পাঠানোর প্রযুক্তি।"
             }
         ]
@@ -20601,7 +20601,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "ঠিক তাই! আপনি যদি নিচের বাঁদিকের কোণায় একটু ভালো করে লক্ষ্য করেন, দেখবেন পুরু তেলের রঙের আবরণের মধ্যে আসল খবরের কাগজের টুকরো বসানো আছে।",
                 "ipa": "/ɪɡˈzæktli ɪf juː lʊk ˈkləʊsli æt ðə ˈbɒtəm left ˈkɔːnə ðeər ɪz ˈæktʃuəl ˈnjuːzˌpeɪpə ˈklɪpɪŋz/",
                 "bn_pron": "এক্সাক্টলি! দেয়ার ইজ অ্যাকচুয়াল নিউজপেপার ক্লিপিংস এমবেডেড ইনটু দ্য অয়েল টেক্সচার।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -20619,7 +20619,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -20725,7 +20725,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "লন্ডনে স্বাগতম! তাহলে কিন্তু চারতলার রথকো রুম কোনোভাবেই মিস করবেন না—পুরো বিল্ডিংয়ের মধ্যে ওখানকার আলোর পরিবেশ সবচেয়ে অপার্থিব ও প্রশান্তিময়।",
                 "ipa": "/ˈwelkəm tuː ˈlʌndən ɪn ðæt keɪs juː ˈdefɪnətli ˈkænɒt mɪs ðə ˈrɒθkəʊ ruːm ɒn ðə fɔːθ flɔː/",
                 "bn_pron": "ওয়েলকাম টু লন্ডন! ইউ ক্যাননট মিস দ্য রথকো রুম অন দ্য ফোর্থ ফ্লোর।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -20743,7 +20743,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -20917,7 +20917,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "Hey, I felt things got slightly tense during the client presentation, and I wanted to check in personally.",
-                "bn": "আরে, ক্লায়েন্ট প্রেজেন্টেশনের সময় পরিবেশটা একটু অস্বস্তিকর লেগেছিল, তাই ব্যক্তিগতভাবে একটু খোঁজ নিতে এলাম।"
+                "bn": "আরে, ক্লায়েন্ট Presentation-এর সময় পরিবেশটা একটু অস্বস্তিকর লেগেছিল, তাই ব্যক্তিগতভাবে একটু খোঁজ নিতে এলাম।"
             }
         ],
         "dialogue": [
@@ -20927,7 +20927,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Colleague / সালমান",
                 "en": "Hey Jessica, thanks for stepping into the huddle room with me. I felt that our communication got a bit wires-crossed during Thursday's roadmap presentation, and I wanted to talk it through openly.",
-                "bn": "আরে জেসিকা, আমার সাথে একটু এই মিটিং রুমে বসার জন্য ধন্যবাদ। বৃহস্পতিবারের রোডম্যাপ প্রেজেন্টেশনের সময় আমাদের কথায় মনে হয় কিছুটা ভুল বোঝাবুঝি হয়েছিল, তাই বিষয়টা খোলামেলা আলোচনা করতে চেয়েছিলাম।",
+                "bn": "আরে জেসিকা, আমার সাথে একটু এই মিটিং রুমে বসার জন্য ধন্যবাদ। বৃহস্পতিবারের রোডম্যাপ Presentation-এর সময় আমাদের কথায় মনে হয় কিছুটা ভুল বোঝাবুঝি হয়েছিল, তাই বিষয়টা খোলামেলা আলোচনা করতে চেয়েছিলাম।",
                 "ipa": "/heɪ ˈdʒesɪkə θæŋks fɔː ˈstepɪŋ ˈɪntuː ðə ˈhʌdl ruːm wɪð miː aɪ felt ðæt ˈaʊə kəˌmjuːnɪˈkeɪʃn ɡɒt ə bɪt waɪəz krɒst/",
                 "bn_pron": "হেই জেসিকা, থ্যাংকস ফর স্টেপিং ইনটু দ্য রুম। আই ফেল্ট আওয়ার কমিউনিকেশন গট আ বিট ওয়্যারস ক্রসড।",
                 "continuationTip": "💡 শুরুর কৌশল: একবারে কাজের কথায় না গিয়ে বিনয়ের সাথে পরিস্থিতির প্রেক্ষাপট তুলে ধরে কথা শুরু করা হয়েছে।",
@@ -20935,7 +20935,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Good day, Jessica, thanks for stepping into the huddle room with me. I felt that our communication got a bit wires-crossed during Thursday's roadmap presentation, and I wanted to talk it through openly.",
-                        "bn": "মার্জিত অভিবাদন: আরে জেসিকা, আমার সাথে একটু এই মিটিং রুমে বসার জন্য ধন্যবাদ। বৃহস্পতিবারের রোডম্যাপ প্রেজেন্টেশনের সময় আমাদের কথায় মনে হয় কিছুটা ভুল বোঝাবুঝি হয়েছিল, তাই বিষয়টা খোলামেলা আলোচনা করতে চেয়েছিলাম।",
+                        "bn": "মার্জিত অভিবাদন: আরে জেসিকা, আমার সাথে একটু এই মিটিং রুমে বসার জন্য ধন্যবাদ। বৃহস্পতিবারের রোডম্যাপ Presentation-এর সময় আমাদের কথায় মনে হয় কিছুটা ভুল বোঝাবুঝি হয়েছিল, তাই বিষয়টা খোলামেলা আলোচনা করতে চেয়েছিলাম।",
                         "bn_pron": "গুড ডে, হেই জেসিকা, থ্যাংকস ফর স্টেপিং ইনটু দ্য রুম। আই ফেল্ট আওয়ার কমিউনিকেশন গট আ বিট ওয়্যারস ক্রসড।"
                     },
                     {
@@ -20947,7 +20947,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "No doubt about it, hey jessica, thanks for stepping into the huddle room with me. i felt that our communication got a bit wires-crossed during thursday's roadmap presentation, and i wanted to talk it through openly.",
-                        "bn": "কোনো সন্দেহ নেই, আরে জেসিকা, আমার সাথে একটু এই মিটিং রুমে বসার জন্য ধন্যবাদ। বৃহস্পতিবারের রোডম্যাপ প্রেজেন্টেশনের সময় আমাদের কথায় মনে হয় কিছুটা ভুল বোঝাবুঝি হয়েছিল, তাই বিষয়টা খোলামেলা আলোচনা করতে চেয়েছিলাম।",
+                        "bn": "কোনো সন্দেহ নেই, আরে জেসিকা, আমার সাথে একটু এই মিটিং রুমে বসার জন্য ধন্যবাদ। বৃহস্পতিবারের রোডম্যাপ Presentation-এর সময় আমাদের কথায় মনে হয় কিছুটা ভুল বোঝাবুঝি হয়েছিল, তাই বিষয়টা খোলামেলা আলোচনা করতে চেয়েছিলাম।",
                         "bn_pron": "নো ডাউট অ্যাবাউট ইট, হেই জেসিকা, থ্যাংকস ফর স্টেপিং ইনটু দ্য রুম। আই ফেল্ট আওয়ার কমিউনিকেশন গট আ বিট ওয়্যারস ক্রসড।"
                     }
                 ]
@@ -21051,7 +21051,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "role": "A",
                 "roleTitle": "Colleague / সালমান",
                 "en": "I hold your product leadership in very high regard. Moving forward, how about we hold a ten-minute pre-alignment sync before any leadership presentation?",
-                "bn": "প্রোডাক্ট লিডার হিসেবে তোমার যোগ্যতার প্রতি আমার গভীর শ্রদ্ধা রয়েছে। ভবিষ্যতে এমন ঝামেলা এড়াতে বড় কোনো প্রেজেন্টেশনের আগে কি আমরা দশ মিনিটের একটি ছোট্ট অভ্যন্তরীণ আলোচনা করে নিতে পারি?",
+                "bn": "প্রোডাক্ট লিডার হিসেবে তোমার যোগ্যতার প্রতি আমার গভীর শ্রদ্ধা রয়েছে। ভবিষ্যতে এমন ঝামেলা এড়াতে বড় কোনো Presentation-এর আগে কি আমরা দশ মিনিটের একটি ছোট্ট অভ্যন্তরীণ আলোচনা করে নিতে পারি?",
                 "ipa": "/aɪ həʊld jɔː ˈprɒdʌkt ˈliːdəʃɪp ɪn ˈveri haɪ rɪˈɡɑːd ˈmuːvɪŋ ˈfɔːwəd haʊ əˈbaʊt wiː həʊld ə ten ˈmɪnɪt ˌpriː əˈlaɪnmənt sɪŋk/",
                 "bn_pron": "আই হোল্ড ইউর লিডারশিপ ইন ভেরি হাই রিগার্ড। হাউ অ্যাবাউট উই হোল্ড আ টেন মিনিট প্রি-অ্যালাইনমেন্ট সিঙ্ক?",
                 "continuationTip": "💡 ওপেন-এন্ডেড হুক: শুধু 'Yes/No' না চেয়ে প্রশ্ন করে অপর পক্ষকে বিস্তারিত তথ্য দেওয়ার সুযোগ করে দেওয়া হয়েছে।",
@@ -21059,19 +21059,19 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
                         "en": "Could you kindly clarify, i hold your product leadership in very high regard. moving forward, how about we hold a ten-minute pre-alignment sync before any leadership presentation?",
-                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, প্রোডাক্ট লিডার হিসেবে তোমার যোগ্যতার প্রতি আমার গভীর শ্রদ্ধা রয়েছে। ভবিষ্যতে এমন ঝামেলা এড়াতে বড় কোনো প্রেজেন্টেশনের আগে কি আমরা দশ মিনিটের একটি ছোট্ট অভ্যন্তরীণ আলোচনা করে নিতে পারি?",
+                        "bn": "মার্জিত জানতে চাওয়া: অনুগ্রহ করে কি বলবেন, প্রোডাক্ট লিডার হিসেবে তোমার যোগ্যতার প্রতি আমার গভীর শ্রদ্ধা রয়েছে। ভবিষ্যতে এমন ঝামেলা এড়াতে বড় কোনো Presentation-এর আগে কি আমরা দশ মিনিটের একটি ছোট্ট অভ্যন্তরীণ আলোচনা করে নিতে পারি?",
                         "bn_pron": "কুড ইউ কাইন্ডলি ক্ল্যারিফাই, আই হোল্ড ইউর লিডারশিপ ইন ভেরি হাই রিগার্ড। হাউ অ্যাবাউট উই হোল্ড আ টেন মিনিট প্রি-অ্যালাইনমেন্ট সিঙ্ক?"
                     },
                     {
                         "style": "Casual (ঘরোয়া ও বন্ধুদের সাথে)",
                         "en": "By the way, i hold your product leadership in very high regard. moving forward, how about we hold a ten-minute pre-alignment sync before any leadership presentation?",
-                        "bn": "কথার ছলে: ভালো কথা, প্রোডাক্ট লিডার হিসেবে তোমার যোগ্যতার প্রতি আমার গভীর শ্রদ্ধা রয়েছে। ভবিষ্যতে এমন ঝামেলা এড়াতে বড় কোনো প্রেজেন্টেশনের আগে কি আমরা দশ মিনিটের একটি ছোট্ট অভ্যন্তরীণ আলোচনা করে নিতে পারি?",
+                        "bn": "কথার ছলে: ভালো কথা, প্রোডাক্ট লিডার হিসেবে তোমার যোগ্যতার প্রতি আমার গভীর শ্রদ্ধা রয়েছে। ভবিষ্যতে এমন ঝামেলা এড়াতে বড় কোনো Presentation-এর আগে কি আমরা দশ মিনিটের একটি ছোট্ট অভ্যন্তরীণ আলোচনা করে নিতে পারি?",
                         "bn_pron": "বাই দ্য ওয়ে, আই হোল্ড ইউর লিডারশিপ ইন ভেরি হাই রিগার্ড। হাউ অ্যাবাউট উই হোল্ড আ টেন মিনিট প্রি-অ্যালাইনমেন্ট সিঙ্ক?"
                     },
                     {
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Quick question: i hold your product leadership in very high regard. moving forward, how about we hold a ten-minute pre-alignment sync before any leadership presentation?",
-                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—প্রোডাক্ট লিডার হিসেবে তোমার যোগ্যতার প্রতি আমার গভীর শ্রদ্ধা রয়েছে। ভবিষ্যতে এমন ঝামেলা এড়াতে বড় কোনো প্রেজেন্টেশনের আগে কি আমরা দশ মিনিটের একটি ছোট্ট অভ্যন্তরীণ আলোচনা করে নিতে পারি?",
+                        "bn": "সংক্ষেপে সরাসরি: চটজলদি এক প্রশ্ন—প্রোডাক্ট লিডার হিসেবে তোমার যোগ্যতার প্রতি আমার গভীর শ্রদ্ধা রয়েছে। ভবিষ্যতে এমন ঝামেলা এড়াতে বড় কোনো Presentation-এর আগে কি আমরা দশ মিনিটের একটি ছোট্ট অভ্যন্তরীণ আলোচনা করে নিতে পারি?",
                         "bn_pron": "কুইক কোয়েশ্চেন: আই হোল্ড ইউর লিডারশিপ ইন ভেরি হাই রিগার্ড। হাউ অ্যাবাউট উই হোল্ড আ টেন মিনিট প্রি-অ্যালাইনমেন্ট সিঙ্ক?"
                     }
                 ]
@@ -21085,7 +21085,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "এটা চমৎকার হবে। কোনো মতবিরোধ থাকলে আগেই বন্ধ দরজার পেছনে নিজেদের মধ্যে ঠিক করে নিলে পরিচালকদের সামনে আমরা সবসময় একটি ঐক্যবদ্ধ টিম হিসেবে দাঁড়াতে পারব।",
                 "ipa": "/ðæt wʊd biː fænˈtæstɪk ɪf wiː ˈaɪən aʊt ˈeni dɪˈskrepənsiz bɪˈhaɪnd kləʊzd dɔːz fɜːst wiː wɪl ˈɔːlweɪz prɪˈzent/",
                 "bn_pron": "দ্যাট উড বি ফ্যান্টাস্টিক। উই উইল অলওয়েজ প্রেজেন্ট আ ইউনিফাইড ফ্রন্ট টু দ্য এক্সিকিউটিভস।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -21134,7 +21134,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                         "style": "Native / Short (সংক্ষেপ ও আধুনিক)",
                         "en": "Totally agree, sounds like a solid plan!",
                         "bn": "একদম সহমত, চমৎকার পরিকল্পনা!",
-                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড প্ল্যান!"
+                        "bn_pron": "টোটালি এগ্রি, সাউন্ডস লাইক আ সলিড Plan!"
                     }
                 ]
             },
@@ -21147,7 +21147,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
                 "bn": "আমি কথা দিচ্ছি করব, এবং তোমার কাছ থেকেও আমি একই খোলামেলা আচরণ প্রত্যাশা করি। পারস্পরিক অকপটতার মাধ্যমেই তো সেরা কর্মপরিবেশ গড়ে ওঠে।",
                 "ipa": "/aɪ ˈprɒmɪs aɪ wɪl ænd aɪ ɪkˈspekt juː tuː duː ðə seɪm fɔː miː ˈmjuːtʃuəl ˈkændər ɪz haʊ ɡreɪt ˈwɜːkɪŋ/",
                 "bn_pron": "আই প্রমিস আই উইল। মিউচুয়াল ক্যান্ডার ইজ হাউ গ্রেট ওয়ার্কিং রিলেশনশিপস আর বিল্ট।",
-                "continuationTip": "💡 এক্টিভ লিসেনিং: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
+                "continuationTip": "💡 এক্টিভ Listening: মনোযোগ দিয়ে শুনে ইতিবাচক সাড়া দেওয়া হয়েছে যাতে বক্তা কথা বলতে স্বাচ্ছন্দ্যবোধ করেন।",
                 "alternatives": [
                     {
                         "style": "Formal (মার্জিত ও অফিসিয়াল)",
@@ -21235,7 +21235,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
         "followUps": [
             {
                 "en": "Should we set up a shared document to jot down any pre-meeting talking points?",
-                "bn": "মিটিংয়ের আগের মূল পয়েন্টগুলো টুকে রাখার জন্য কি একটি শেয়ার্ড গুগল ডক খুলে নেব?"
+                "bn": "মিটিংয়ের আগের মূল Point-গুলো টুকে রাখার জন্য কি একটি শেয়ার্ড গুগল ডক খুলে নেব?"
             },
             {
                 "en": "Do you want to co-present the Q3 roadmap slides at next Monday's all-hands?",
@@ -21243,7 +21243,7 @@ export const SITUATIONAL_CONVERSATIONS: SituationalConversation[] = [
             },
             {
                 "en": "How are you feeling about the revised timeline for the mobile app redesign?",
-                "bn": "মোবাইল অ্যাপ নতুন করে ডিজাইনের সংশোধিত সময়সীমা নিয়ে তোমার কী মতামত?"
+                "bn": "মোবাইল App নতুন করে ডিজাইনের সংশোধিত সময়সীমা নিয়ে তোমার কী মতামত?"
             }
         ],
         "closers": [

@@ -31,7 +31,7 @@ export default function SoundPracticePage() {
 
   function choose(word: string) {
     if (word !== item.example) {
-      setFeedback('আবার শুনুন। কোন শব্দটি মডেল অডিওতে উচ্চারণ করা হয়েছে?');
+      setFeedback('আবার শুনুন। কোন শব্দটি মডেল Audio-তে উচ্চারণ করা হয়েছে?');
       return;
     }
     setRevealed(true);
@@ -41,7 +41,7 @@ export default function SoundPracticePage() {
       localStorage.setItem(key, JSON.stringify(next));
       setFeedback('সঠিক! এবার শব্দটি মুখে বলুন।');
     } catch {
-      setFeedback('সঠিক! তবে এই ব্রাউজারে ফল সংরক্ষণ করা যায়নি।');
+      setFeedback('সঠিক! তবে এই Browser-এ ফল সংরক্ষণ করা যায়নি।');
     }
   }
 
@@ -59,17 +59,17 @@ export default function SoundPracticePage() {
       <p>আগে অক্ষর ও ধ্বনি চিনুন, তারপর ধ্বনি জুড়ে শব্দ পড়ুন। A–Z-তে প্রতিটি অক্ষরের একটি সাধারণ শব্দের উদাহরণ আছে—ইংরেজিতে একই অক্ষরের একাধিক ধ্বনি হতে পারে।</p>
       <Link className="font-semibold text-indigo-800 underline" href="/learn/foundations">ধ্বনি জোড়া দেওয়ার পাঠ →</Link> · <Link className="font-semibold text-indigo-800 underline" href="/learn/foundations/ipa">৪৪টি IPA sound →</Link>
     </header>
-    <nav className="flex flex-wrap gap-2" aria-label="প্র্যাকটিসের ধরন">
+    <nav className="flex flex-wrap gap-2" aria-label="Practice-এর ধরন">
       <button className={button} aria-pressed={section === 'alphabet'} onClick={() => { setSection('alphabet'); go(0); }}>A–Z</button>
       <button className={button} aria-pressed={section === 'patterns'} onClick={() => { setSection('patterns'); go(0); }}>বানানের ধরন</button>
     </nav>
-    <label className="block">কার্ড বেছে নিন
+    <label className="block">Card বেছে নিন
       <select className="mt-1 sm:mt-0 sm:ml-2 w-full sm:w-auto max-w-full rounded border px-2 py-2" value={index} onChange={(event) => go(Number(event.currentTarget.value))}>
         {cards.map((entry, position) => <option key={cardKey(entry)} value={position}>{entry.spelling} — {entry.example}</option>)}
       </select>
     </label>
     <section className="space-y-4 rounded-xl border border-indigo-200 bg-white p-5">
-      <p>কার্ড {index + 1}/{cards.length} · অনুশীলন সম্পন্ন {cards.filter((entry) => completed.includes(cardKey(entry))).length}</p>
+      <p>Card {index + 1}/{cards.length} · অনুশীলন সম্পন্ন {cards.filter((entry) => completed.includes(cardKey(entry))).length}</p>
       <h2 className="text-3xl font-bold text-indigo-900" lang="en">{item.spelling} → /{item.ipa}/</h2>
       <p>{spellingHint(item)}</p>
       {revealed && <p><strong lang="en">{item.example}</strong> — {item.meaning}</p>}
@@ -84,8 +84,8 @@ export default function SoundPracticePage() {
       <div className="flex flex-wrap gap-2">{examples.map(word => <button key={word} className={button} lang="en" onClick={() => choose(word)}>{word}</button>)}</div>
       <p role="status">{feedback}</p>
       <div className="flex flex-wrap gap-2">
-        <button className={button} disabled={index === 0} onClick={() => go(index - 1)}>আগের কার্ড</button>
-        <button className={button} disabled={index === cards.length - 1} onClick={() => go(index + 1)}>পরের কার্ড</button>
+        <button className={button} disabled={index === 0} onClick={() => go(index - 1)}>আগের Card</button>
+        <button className={button} disabled={index === cards.length - 1} onClick={() => go(index + 1)}>পরের Card</button>
       </div>
     </section>
   </main>;

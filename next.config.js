@@ -16,6 +16,7 @@ const nextConfig = {
     // Include data/ directory in serverless function bundle (for Vercel)
     outputFileTracingIncludes: {
         '/api/chat': ['./data/**/*'],
+        '/api/phonics-books/[bookId]': ['./data/phonics-books/**/*'],
     },
     async rewrites() {
         return [

@@ -159,9 +159,9 @@ export default function OnlineTestPage() {
         if (percent >= 90) {
             complimentText = `অসাধারণ ও অবিশ্বাস্য পারফরম্যান্স! আপনি ১০০ নম্বরের কঠিন পরীক্ষায় ${percent}% মার্কস পেয়ে টপ মাস্টার ক্যাটাগরিতে স্থান পেয়েছেন। Tenses এবং Modals-এর বাস্তব প্রয়োগে আপনার দখল অত্যন্ত প্রশংসনীয়!`;
         } else if (percent >= 80) {
-            complimentText = `চমৎকার ফলাফল! আপনার ইংরেজি ব্যাকরণের ভিত্তি বেশ সুদৃঢ়। বিশেষ করে ${tensesCorrect >= 40 ? 'টেন্সের বাক্য রূপান্তর' : 'মোডাল ব্যবহারের সূক্ষ্ম প্রয়োগ'}-এ আপনি দুর্দান্ত দক্ষতা দেখিয়েছেন। অল্প কিছু ভুলের সংশোধন করলেই আপনি ১০০% পারফেক্ট হতে পারবেন!`;
+            complimentText = `চমৎকার ফলাফল! আপনার ইংরেজি ব্যাকরণের ভিত্তি বেশ সুদৃঢ়। বিশেষ করে ${tensesCorrect >= 40 ? 'Tense-এর বাক্য রূপান্তর' : 'Modal ব্যবহারের সূক্ষ্ম প্রয়োগ'}-এ আপনি দুর্দান্ত দক্ষতা দেখিয়েছেন। অল্প কিছু ভুলের সংশোধন করলেই আপনি ১০০% পারফেক্ট হতে পারবেন!`;
         } else if (percent >= 65) {
-            complimentText = `খুবই ভালো চেষ্টা! আপনার মধ্যে সাবলীল ইংরেজি বলার মতো পর্যাপ্ত সম্ভাবনা রয়েছে। বেশিরভাগ মৌলিক প্রশ্নের উত্তর আপনি নিখুঁতভাবে দিয়েছেন। শুধু কিছু জটিল পারফেক্ট মোডাল ও অতীতের বাক্য গঠনে একটু সচেতন হলে আপনি ৮০+ স্কোর করতে পারবেন।`;
+            complimentText = `খুবই ভালো চেষ্টা! আপনার মধ্যে সাবলীল ইংরেজি বলার মতো পর্যাপ্ত সম্ভাবনা রয়েছে। বেশিরভাগ মৌলিক প্রশ্নের উত্তর আপনি নিখুঁতভাবে দিয়েছেন। শুধু কিছু জটিল পারফেক্ট Modal ও অতীতের বাক্য গঠনে একটু সচেতন হলে আপনি ৮০+ Score করতে পারবেন।`;
         } else {
             complimentText = `পরীক্ষাটি সম্পন্ন করায় আপনাকে সাধুবাদ জানাই! আপনি ইতোমধ্যে বেশ কিছু গুরুত্বপূর্ণ রুল আয়ত্ত করেছেন। নিচে প্রদর্শিত ভুলগুলো ও ব্যাখ্যাগুলো ভালো করে রিভিশন দিলে খুব শীঘ্রই আপনার আত্মবিশ্বাস দ্বিগুণ হয়ে যাবে!`;
         }
@@ -218,12 +218,12 @@ export default function OnlineTestPage() {
                         <div>
                             <div className="flex items-center gap-2">
                                 <span className="text-[10px] font-black uppercase tracking-wider text-amber-800 bg-amber-50 px-2 py-0.5 rounded border border-amber-200">
-                                    স্পোকেন ১০০ মার্কস মেগা টেস্ট
+                                    স্পোকেন ১০০ মার্কস Mega Test
                                 </span>
                                 <span className="text-xs text-slate-500 hidden sm:inline">LearnCare Academy</span>
                             </div>
                             <h1 className="text-sm sm:text-base font-black text-slate-900 flex items-center gap-2 mt-0.5">
-                                <Trophy className="text-amber-500" size={17} /> ১০০টি Tenses ও Modal Verbs অনলাইন ডায়াগনস্টিক টেস্ট
+                                <Trophy className="text-amber-500" size={17} /> ১০০টি Tenses ও Modal Verbs Online ডায়াগনস্টিক Test
                             </h1>
                         </div>
                     </div>
@@ -251,7 +251,7 @@ export default function OnlineTestPage() {
                                 className="bg-emerald-600 hover:bg-emerald-500 text-white font-black text-xs px-4 py-2 rounded-xl transition shadow-md shadow-emerald-900/40 flex items-center gap-1.5 cursor-pointer"
                             >
                                 <Send size={13} />
-                                <span>{isSubmitting ? 'মূল্যায়ন হচ্ছে...' : 'সাবমিট করুন'}</span>
+                                <span>{isSubmitting ? 'মূল্যায়ন হচ্ছে...' : 'Submit করুন'}</span>
                             </button>
                         </div>
                     )}
@@ -278,12 +278,12 @@ export default function OnlineTestPage() {
                             </div>
 
                             <h2 className="text-3xl sm:text-4xl font-black text-white leading-tight">
-                                ১০০ মার্কসের আল্টিমেট স্পোকেন ইংলিশ টেস্ট
+                                ১০০ মার্কসের আল্টিমেট স্পোকেন English Test
                             </h2>
 
                             <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                                এই পরীক্ষায় <strong>৯টি টেন্স</strong> (Present, Past, Future: Simple, Continuous, Perfect) এবং 
-                                <strong> Had better ও Would rather বাদ দিয়ে বাকি সকল গুরুত্বপূর্ণ মোডাল ভার্বস</strong>-এর বাস্তব প্রয়োগ পরীক্ষা করা হবে।
+                                এই পরীক্ষায় <strong>৯টি Tense</strong> (Present, Past, Future: Simple, Continuous, Perfect) এবং 
+                                <strong> Had better ও Would rather বাদ দিয়ে বাকি সকল গুরুত্বপূর্ণ Modal Verbs</strong>-এর বাস্তব প্রয়োগ পরীক্ষা করা হবে।
                                 বাক্যগুলো বাস্তব জীবনের মতো সংক্ষিপ্ত ও সাবলীল।
                             </p>
 
@@ -299,7 +299,7 @@ export default function OnlineTestPage() {
                                 </div>
                                 <div className="bg-white/5 border border-white/10 rounded-2xl p-4">
                                     <p className="font-bold text-cyan-300">৩. এআই মার্কস ও ফিডব্যাক</p>
-                                    <p className="text-slate-400 mt-1">সাবমিট করলেই সঠিক উত্তর, ভুল ব্যাখ্যা ও দুর্বলতা চার্ট।</p>
+                                    <p className="text-slate-400 mt-1">Submit করলেই সঠিক উত্তর, ভুল ব্যাখ্যা ও দুর্বলতা চার্ট।</p>
                                 </div>
                             </div>
 
@@ -307,7 +307,7 @@ export default function OnlineTestPage() {
                             <div className="pt-4 space-y-4 max-w-md">
                                 <div>
                                     <label className="block text-xs font-bold text-slate-300 mb-1.5">
-                                        আপনার নাম লিখুন (রেজাল্ট শিটে দেখাবে):
+                                        আপনার নাম লিখুন (রেজাল্ট Sheet-এ দেখাবে):
                                     </label>
                                     <input
                                         type="text"
@@ -497,7 +497,7 @@ export default function OnlineTestPage() {
                     <div className="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm space-y-3">
                         <div className="flex items-center justify-between">
                             <h4 className="text-xs font-black text-slate-900 uppercase tracking-wider flex items-center gap-1.5">
-                                <Bookmark size={14} className="text-indigo-600" /> প্রশ্ন প্যানেল (১ - ১০০) — সরাসরি লাফ দিতে ক্লিক করুন
+                                <Bookmark size={14} className="text-indigo-600" /> প্রশ্ন প্যানেল (১ - ১০০) — সরাসরি লাফ দিতে Click করুন
                             </h4>
                             <span className="text-xs text-slate-500 font-bold">
                                 {answeredCount} টি উত্তর দেওয়া হয়েছে
@@ -541,7 +541,7 @@ export default function OnlineTestPage() {
                                     🏆 ডায়াগনস্টিক পরীক্ষার চূড়ান্ত ফলাফল
                                 </span>
                                 <h2 className="text-2xl sm:text-3xl font-black text-white mt-2">
-                                    {submissionResult.studentName}-এর ফলাফল শিট
+                                    {submissionResult.studentName}-এর ফলাফল Sheet
                                 </h2>
                                 <p className="text-xs sm:text-sm text-slate-300 mt-1">
                                     সময় লেগেছে: {Math.floor(submissionResult.timeTakenSeconds / 60)} মিনিট {submissionResult.timeTakenSeconds % 60} সেকেন্ড
@@ -564,11 +564,11 @@ export default function OnlineTestPage() {
                         {/* Breakdown Pills */}
                         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
                             <div className="bg-white/5 border border-white/10 rounded-2xl p-4">
-                                <p className="text-slate-400 font-bold">টেন্স স্কোর (৫০-এ)</p>
+                                <p className="text-slate-400 font-bold">Tense Score (৫০-এ)</p>
                                 <p className="text-xl font-black text-emerald-400 mt-0.5">{submissionResult.tensesScore} / ৫০</p>
                             </div>
                             <div className="bg-white/5 border border-white/10 rounded-2xl p-4">
-                                <p className="text-slate-400 font-bold">মোডাল স্কোর (৫০-এ)</p>
+                                <p className="text-slate-400 font-bold">Modal Score (৫০-এ)</p>
                                 <p className="text-xl font-black text-teal-400 mt-0.5">{submissionResult.modalsScore} / ৫০</p>
                             </div>
                             <div className="bg-white/5 border border-white/10 rounded-2xl p-4">
@@ -613,7 +613,7 @@ export default function OnlineTestPage() {
                                 onClick={() => window.print()}
                                 className="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs border border-white/20 transition flex items-center gap-2 cursor-pointer"
                             >
-                                <Printer size={15} /> রেজাল্ট শিট প্রিন্ট / সেভ করুন
+                                <Printer size={15} /> রেজাল্ট Sheet Print / সেভ করুন
                             </button>
                             <button
                                 onClick={handleStartExam}

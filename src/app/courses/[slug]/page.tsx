@@ -110,7 +110,7 @@ export default function CourseDetailsPage() {
                         </h1>
 
                         <p className="text-sm md:text-base text-slate-600 max-w-2xl leading-relaxed mb-8">
-                            এটি কোনো সাধারণ কোর্স নয়। এটি আপনার গন্তব্যে পৌঁছানোর একটি সম্পূর্ণ যাত্রা — আপনার পাশে থেকে, প্রতিটি পদক্ষেপে। ব্যক্তিগত গাইডেন্স ও ওয়ান-অন-ওয়ান সেশনের মাধ্যমে আপনার জড়তা দূর করার নিশ্চয়তা।
+                            এটি কোনো সাধারণ Course নয়। এটি আপনার গন্তব্যে পৌঁছানোর একটি সম্পূর্ণ যাত্রা — আপনার পাশে থেকে, প্রতিটি পদক্ষেপে। ব্যক্তিগত গাইডেন্স ও ওয়ান-অন-ওয়ান Session-এর মাধ্যমে আপনার জড়তা দূর করার নিশ্চয়তা।
                         </p>
 
                         <div className="flex flex-wrap items-center gap-6 pt-6 border-t border-slate-100">
@@ -164,7 +164,7 @@ export default function CourseDetailsPage() {
                         </h1>
 
                         <p className="text-sm md:text-base text-slate-600 max-w-2xl leading-relaxed mb-8">
-                            সঠিক ব্রিটিশ উচ্চারণ এবং স্মার্ট স্পোকেন ইংলিশ শিখুন ঘরে বসেই। ৯০ দিনের ইন্টেনসিভ বুটক্যাম্প।
+                            সঠিক ব্রিটিশ উচ্চারণ এবং Smart স্পোকেন English শিখুন ঘরে বসেই। ৯০ দিনের ইন্টেনসিভ বুটক্যাম্প।
                         </p>
 
                         <div className="flex flex-wrap items-center gap-6 pt-6 border-t border-slate-100">
@@ -236,7 +236,7 @@ export default function CourseDetailsPage() {
     return (
         <div className="min-h-screen bg-[#f8fafc] text-slate-900 flex flex-col justify-center items-center px-4">
             <h1 className="text-xl font-bold mb-2">Course not found</h1>
-            <p className="text-xs text-slate-500 mb-6">এই কোর্সটি খুঁজে পাওয়া যায়নি।</p>
+            <p className="text-xs text-slate-500 mb-6">এই Course-টি খুঁজে পাওয়া যায়নি।</p>
             <Link href="/" className="rounded-xl bg-teal-600 px-5 py-2.5 text-xs font-bold text-white hover:bg-teal-500 transition">
                 Return to Home
             </Link>

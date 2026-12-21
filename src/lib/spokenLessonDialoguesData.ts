@@ -11,7 +11,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Are you ready for the class?",
-            "bn": "তুমি কি ক্লাসের জন্য প্রস্তুত?",
+            "bn": "তুমি কি Class-এর জন্য প্রস্তুত?",
             "ipa": "/ɑː/ /juː/ /ˈredi/ /for/ /ðə/ /class/?",
             "bn_pron": "আর ইউ রেডি for দ্য class?"
         },
@@ -344,7 +344,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "B",
             "en": "No, but I have my debit card.",
-            "bn": "না, তবে আমার কাছে ডেবিট কার্ড আছে।",
+            "bn": "না, তবে আমার কাছে ডেবিট Card আছে।",
             "ipa": "/no/ /but/ /aɪ/ /hæv/ /my/ /debit/ /card/",
             "bn_pron": "নো but আই হ্যাভ মাই debit card।"
         },
@@ -372,7 +372,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "B",
             "en": "Yes, I have one quick question about grammar.",
-            "bn": "হ্যাঁ, গ্রামার নিয়ে আমার একটি ছোট প্রশ্ন আছে।",
+            "bn": "হ্যাঁ, Grammar নিয়ে আমার একটি ছোট প্রশ্ন আছে।",
             "ipa": "/jes/ /aɪ/ /hæv/ /one/ /quick/ /question/ /about/ /grammar/",
             "bn_pron": "ইয়েস আই হ্যাভ one quick question about grammar।"
         },
@@ -665,7 +665,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
             "en": "Do you speak English with your friends?",
             "bn": "তুমি কি বন্ধুদের সাথে ইংরেজিতে কথা বলো?",
             "ipa": "/duː/ /juː/ /speak/ /english/ /with/ /your/ /friends/?",
-            "bn_pron": "ডু ইউ স্পিক ইংলিশ with ইওর friends?"
+            "bn_pron": "ডু ইউ স্পিক English with ইওর friends?"
         },
         {
             "speaker": "B",
@@ -728,9 +728,9 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "B",
             "en": "I am practicing spoken English dialogues.",
-            "bn": "আমি স্পোকেন ইংলিশ ডায়ালগ প্র্যাকটিস করছি।",
+            "bn": "আমি স্পোকেন English Dialogue Practice করছি।",
             "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /dialogues/",
-            "bn_pron": "আই অ্যাম practicing spoken ইংলিশ dialogues।"
+            "bn_pron": "আই অ্যাম practicing spoken English dialogues।"
         },
         {
             "speaker": "A",
@@ -933,7 +933,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Why did you miss the morning class?",
-            "bn": "তুমি সকালের ক্লাস মিস করেছিলে কেন?",
+            "bn": "তুমি সকালের Class মিস করেছিলে কেন?",
             "ipa": "/waɪ/ /did/ /juː/ /miss/ /ðə/ /morning/ /class/?",
             "bn_pron": "হোয়াই ডিড ইউ miss দ্য মর্নিং class?"
         },
@@ -982,7 +982,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "B",
             "en": "Yes, the live music was outstanding.",
-            "bn": "হ্যাঁ, লাইভ গানগুলো অসাধারণ ছিল।",
+            "bn": "হ্যাঁ, Live গানগুলো অসাধারণ ছিল।",
             "ipa": "/jes/ /ðə/ /live/ /music/ /was/ /outstanding/",
             "bn_pron": "ইয়েস দ্য live music was outstanding।"
         },
@@ -996,7 +996,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "B",
             "en": "I paid only fifteen hundred taka on sale.",
-            "bn": "অফারে মাত্র পনেরোশ টাকা দিয়েছিলাম।",
+            "bn": "Offer-এ মাত্র পনেরোশ টাকা দিয়েছিলাম।",
             "ipa": "/aɪ/ /paid/ /only/ /fifteen/ /hundred/ /taka/ /on/ /sale/",
             "bn_pron": "আই paid only fifteen hundred taka on sale।"
         }
@@ -1131,16 +1131,16 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "What have you learned from this module?",
-            "bn": "এই মডিউল থেকে তুমি কী শিখেছো?",
+            "bn": "এই Module থেকে তুমি কী শিখেছো?",
             "ipa": "/wɒt/ /hæv/ /juː/ /learned/ /from/ /this/ /module/?",
             "bn_pron": "হোয়াট হ্যাভ ইউ learned from this module?"
         },
         {
             "speaker": "B",
             "en": "I have gained immense confidence in spoken English.",
-            "bn": "আমি স্পোকেন ইংলিশে প্রচুর আত্মবিশ্বাস পেয়েছি।",
+            "bn": "আমি স্পোকেন English-এ প্রচুর আত্মবিশ্বাস পেয়েছি।",
             "ipa": "/aɪ/ /hæv/ /gained/ /immense/ /confidence/ /in/ /spoken/ /english/",
-            "bn_pron": "আই হ্যাভ gained immense confidence in spoken ইংলিশ।"
+            "bn_pron": "আই হ্যাভ gained immense confidence in spoken English।"
         }
     ],
     "lesson-09-future-will-going-to": [
@@ -1168,7 +1168,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "B",
             "en": "I am going to study for the IELTS test.",
-            "bn": "আমি আইইএলটিএস পরীক্ষার জন্য পড়তে যাচ্ছি।",
+            "bn": "আমি IELTS পরীক্ষার জন্য পড়তে যাচ্ছি।",
             "ipa": "/aɪ/ /am/ /going/ /to/ /study/ /for/ /ðə/ /ielts/ /test/",
             "bn_pron": "আই অ্যাম going টু study for দ্য ielts test।"
         },
@@ -1238,7 +1238,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "B",
             "en": "Yes, I am going to attend the morning session.",
-            "bn": "হ্যাঁ, আমি সকালের সেশনে উপস্থিত থাকব।",
+            "bn": "হ্যাঁ, আমি সকালের Session-এ উপস্থিত থাকব।",
             "ipa": "/jes/ /aɪ/ /am/ /going/ /to/ /attend/ /ðə/ /morning/ /session/",
             "bn_pron": "ইয়েস আই অ্যাম going টু attend দ্য মর্নিং session।"
         },
@@ -1280,7 +1280,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "B",
             "en": "Yes, I am planning to launch an online store.",
-            "bn": "হ্যাঁ, আমি একটি অনলাইন স্টোর শুরু করার পরিকল্পনা করছি।",
+            "bn": "হ্যাঁ, আমি একটি Online স্টোর শুরু করার পরিকল্পনা করছি।",
             "ipa": "/jes/ /aɪ/ /am/ /planning/ /to/ /launch/ /an/ /online/ /store/",
             "bn_pron": "ইয়েস আই অ্যাম planning টু launch an online store।"
         }
@@ -1291,7 +1291,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
             "en": "Can you speak English fluently?",
             "bn": "তুমি কি সাবলীলভাবে ইংরেজিতে কথা বলতে পারো?",
             "ipa": "/kæn/ /juː/ /speak/ /english/ /fluently/?",
-            "bn_pron": "ক্যান ইউ স্পিক ইংলিশ fluently?"
+            "bn_pron": "ক্যান ইউ স্পিক English fluently?"
         },
         {
             "speaker": "B",
@@ -1401,7 +1401,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Can we reschedule our interview tomorrow?",
-            "bn": "আমরা কি আমাদের ইন্টারভিউটা কাল নির্ধারণ করতে পারি?",
+            "bn": "আমরা কি আমাদের Interview-টা কাল নির্ধারণ করতে পারি?",
             "ipa": "/kæn/ /we/ /reschedule/ /our/ /interview/ /tomorrow/?",
             "bn_pron": "ক্যান উই reschedule our interview tomorrow?"
         },
@@ -1459,7 +1459,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "What should I wear for the corporate interview?",
-            "bn": "করপোরেট ইন্টারভিউতে আমার কী পরা উচিত?",
+            "bn": "করপোরেট Interview-তে আমার কী পরা উচিত?",
             "ipa": "/wɒt/ /ʃʊd/ /aɪ/ /wear/ /for/ /ðə/ /corporate/ /interview/?",
             "bn_pron": "হোয়াট শুড আই wear for দ্য corporate interview?"
         },
@@ -1878,7 +1878,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "B",
             "en": "I want to score band 8 in IELTS and speak fluently.",
-            "bn": "আমি আইইএলটিএসে ব্যান্ড ৮ পেতে ও অনর্গল বলতে চাই।",
+            "bn": "আমি IELTS-এ Band ৮ পেতে ও অনর্গল বলতে চাই।",
             "ipa": "/aɪ/ /want/ /to/ /score/ /band/ /8/ /in/ /ielts/ /and/ /speak/ /fluently/",
             "bn_pron": "আই ওয়ান্ট টু score band 8 in ielts and স্পিক fluently।"
         },
@@ -1929,12 +1929,12 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
             "en": "Do you want to practice speaking English with me?",
             "bn": "তুমি কি আমার সাথে ইংরেজি কথা বলা অনুশীলন করতে চাও?",
             "ipa": "/duː/ /juː/ /want/ /to/ /practice/ /speaking/ /english/ /with/ /miː/?",
-            "bn_pron": "ডু ইউ ওয়ান্ট টু practice speaking ইংলিশ with মি?"
+            "bn_pron": "ডু ইউ ওয়ান্ট টু practice speaking English with মি?"
         },
         {
             "speaker": "B",
             "en": "Yes, I really want to practice every single day.",
-            "bn": "হ্যাঁ, আমি প্রতিদিন নিয়ম করে প্র্যাকটিস করতে চাই।",
+            "bn": "হ্যাঁ, আমি প্রতিদিন নিয়ম করে Practice করতে চাই।",
             "ipa": "/jes/ /aɪ/ /really/ /want/ /to/ /practice/ /every/ /single/ /day/",
             "bn_pron": "ইয়েস আই really ওয়ান্ট টু practice এভরি single ডে।"
         },
@@ -2027,14 +2027,14 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Does it take a lot of time to learn spoken English?",
-            "bn": "স্পোকেন ইংলিশ শিখতে কি অনেক বেশি সময় লাগে?",
+            "bn": "স্পোকেন English শিখতে কি অনেক বেশি সময় লাগে?",
             "ipa": "/does/ /it/ /take/ /a/ /lot/ /of/ /taɪm/ /to/ /learn/ /spoken/ /english/?",
-            "bn_pron": "ডাজ ইট take a lot of টাইম টু লার্ন spoken ইংলিশ?"
+            "bn_pron": "ডাজ ইট take a lot of টাইম টু লার্ন spoken English?"
         },
         {
             "speaker": "B",
             "en": "It takes two to three months of consistent daily practice.",
-            "bn": "প্রতিদিন নিয়মিত প্র্যাকটিস করলে দুই থেকে তিন মাস লাগে।",
+            "bn": "প্রতিদিন নিয়মিত Practice করলে দুই থেকে তিন মাস লাগে।",
             "ipa": "/it/ /takes/ /two/ /to/ /three/ /months/ /of/ /consistent/ /daily/ /practice/",
             "bn_pron": "ইট টেকস two টু three months of consistent daily practice।"
         },
@@ -3846,7 +3846,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Have you been practicing Passive Voice in Speaking diligently?",
-            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
+            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
             "ipa": "/hæv juː biːn ˈpræktɪsɪŋ ˈdɪlɪdʒəntli/",
             "bn_pron": "হ্যাভ ইউ বিন প্র্যাকটিসিং ডিলিজেন্টলি?"
         },
@@ -3860,7 +3860,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Have you been practicing Passive Voice in Speaking diligently?",
-            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
+            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
             "ipa": "/hæv juː biːn ˈpræktɪsɪŋ ˈdɪlɪdʒəntli/",
             "bn_pron": "হ্যাভ ইউ বিন প্র্যাকটিসিং ডিলিজেন্টলি?"
         },
@@ -3874,7 +3874,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Have you been practicing Passive Voice in Speaking diligently?",
-            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
+            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
             "ipa": "/hæv juː biːn ˈpræktɪsɪŋ ˈdɪlɪdʒəntli/",
             "bn_pron": "হ্যাভ ইউ বিন প্র্যাকটিসিং ডিলিজেন্টলি?"
         },
@@ -3888,7 +3888,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Have you been practicing Passive Voice in Speaking diligently?",
-            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
+            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
             "ipa": "/hæv juː biːn ˈpræktɪsɪŋ ˈdɪlɪdʒəntli/",
             "bn_pron": "হ্যাভ ইউ বিন প্র্যাকটিসিং ডিলিজেন্টলি?"
         },
@@ -3902,7 +3902,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Have you been practicing Passive Voice in Speaking diligently?",
-            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
+            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
             "ipa": "/hæv juː biːn ˈpræktɪsɪŋ ˈdɪlɪdʒəntli/",
             "bn_pron": "হ্যাভ ইউ বিন প্র্যাকটিসিং ডিলিজেন্টলি?"
         },
@@ -3916,7 +3916,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Have you been practicing Passive Voice in Speaking diligently?",
-            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
+            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
             "ipa": "/hæv juː biːn ˈpræktɪsɪŋ ˈdɪlɪdʒəntli/",
             "bn_pron": "হ্যাভ ইউ বিন প্র্যাকটিসিং ডিলিজেন্টলি?"
         },
@@ -3930,7 +3930,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Have you been practicing Passive Voice in Speaking diligently?",
-            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
+            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
             "ipa": "/hæv juː biːn ˈpræktɪsɪŋ ˈdɪlɪdʒəntli/",
             "bn_pron": "হ্যাভ ইউ বিন প্র্যাকটিসিং ডিলিজেন্টলি?"
         },
@@ -3944,7 +3944,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Have you been practicing Passive Voice in Speaking diligently?",
-            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
+            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
             "ipa": "/hæv juː biːn ˈpræktɪsɪŋ ˈdɪlɪdʒəntli/",
             "bn_pron": "হ্যাভ ইউ বিন প্র্যাকটিসিং ডিলিজেন্টলি?"
         },
@@ -3958,7 +3958,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Have you been practicing Passive Voice in Speaking diligently?",
-            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
+            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
             "ipa": "/hæv juː biːn ˈpræktɪsɪŋ ˈdɪlɪdʒəntli/",
             "bn_pron": "হ্যাভ ইউ বিন প্র্যাকটিসিং ডিলিজেন্টলি?"
         },
@@ -3972,7 +3972,7 @@ export const LESSON_20_DIALOGUES: Record<string, LessonDialogueTurn[]> = {
         {
             "speaker": "A",
             "en": "Have you been practicing Passive Voice in Speaking diligently?",
-            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
+            "bn": "তুমি কি নিয়মিত দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান  অনুশীলন করছো?",
             "ipa": "/hæv juː biːn ˈpræktɪsɪŋ ˈdɪlɪdʒəntli/",
             "bn_pron": "হ্যাভ ইউ বিন প্র্যাকটিসিং ডিলিজেন্টলি?"
         },

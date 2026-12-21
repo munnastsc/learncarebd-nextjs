@@ -117,7 +117,7 @@ export default function VocabFlashcardMode() {
         const w = window as any;
         const SpeechRecognition = w.SpeechRecognition || w.webkitSpeechRecognition;
         if (!SpeechRecognition) {
-            alert('আপনার browser এ speech recognition সাপোর্ট নেই। Chrome বা Edge ব্যবহার করুন।');
+            alert('আপনার browser এ speech recognition Support নেই। Chrome বা Edge ব্যবহার করুন।');
             return;
         }
         if (isListening) {
@@ -277,7 +277,7 @@ export default function VocabFlashcardMode() {
                                         }`}
                                     >
                                         {isListening ? <MicOff size={12} /> : <Mic size={12} />}
-                                        {isListening ? 'শুনছি...' : pronResult === 'correct' ? '✓ সঠিক!' : pronResult === 'wrong' ? '✗ চেষ্টা করো' : 'উচ্চারণ চেক'}
+                                        {isListening ? 'শুনছি...' : pronResult === 'correct' ? '✓ সঠিক!' : pronResult === 'wrong' ? '✗ চেষ্টা করো' : 'উচ্চারণ Check'}
                                     </button>
                                 </div>
                                 <p className="text-xs text-slate-400">card tap করো — অর্থ দেখতে</p>

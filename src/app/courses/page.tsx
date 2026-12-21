@@ -30,7 +30,7 @@ export default function CoursesPage() {
         {
             id: 'reading-pronunciation',
             title: 'English Reading & Pronunciation Full Course (Batch: 21 Jan 2027 · 50% OFF)',
-            subtitle: 'Phonics, Phonetics, Pronunciation, ৪৪টি IPA Sound ও Standard Style-এ ইংরেজি বই পড়া শেখার পূর্ণাঙ্গ লাইভ কোর্স।',
+            subtitle: 'Phonics, Phonetics, Pronunciation, ৪৪টি IPA Sound ও Standard Style-এ ইংরেজি বই পড়া শেখার পূর্ণাঙ্গ Live Course।',
             image: '/images/bootcamp.png?v=2',
             price: '1,500',
             originalPrice: '3,000',
@@ -41,7 +41,7 @@ export default function CoursesPage() {
         {
             id: 'mentorship',
             title: 'One-on-One English Mentorship',
-            subtitle: 'ব্যক্তিগত কেয়ার ও ডেডিকেটেড মেন্টরশিপের মাধ্যমে স্পিকিং, রিডিং ও রাইটিং দক্ষতা বাড়ানোর স্পেশাল প্রোগ্রাম।',
+            subtitle: 'ব্যক্তিগত কেয়ার ও ডেডিকেটেড মেন্টরশিপের মাধ্যমে Speaking, Reading ও Writing দক্ষতা বাড়ানোর স্পেশাল প্রোগ্রাম।',
             image: '/images/ielts.png?v=2',
             price: '40,000',
             originalPrice: null,
@@ -52,7 +52,7 @@ export default function CoursesPage() {
         {
             id: 'bootcamp',
             title: 'Premium Spoken English & Pronunciation Challenge (90-Day Bootcamp)',
-            subtitle: '৯০ দিনের চ্যালেঞ্জে সঠিক ব্রিটিশ উচ্চারণ এবং স্মার্ট স্পোকেন ইংলিশ মাস্টার করার স্পেশাল বুটক্যাম্প কোর্স।',
+            subtitle: '৯০ দিনের চ্যালেঞ্জে সঠিক ব্রিটিশ উচ্চারণ এবং Smart স্পোকেন English মাস্টার করার স্পেশাল বুটক্যাম্প Course।',
             image: '/images/bootcamp.png?v=2',
             price: '10,000',
             originalPrice: '12,000',
@@ -63,7 +63,7 @@ export default function CoursesPage() {
         {
             id: 'oxford3000-mastery',
             title: 'Oxford 3000™ Vocabulary Mastery: IPA & Live Strategy Sessions',
-            subtitle: 'আন্তর্জাতিক ব্রিটিশ ফনেটিক্স (IPA) ও বাস্তব ব্যবহারের মাধ্যমে বহুল ব্যবহৃত ৩০০০ শব্দ আয়ত্ত করার কোর্স।',
+            subtitle: 'আন্তর্জাতিক ব্রিটিশ ফনেটিক্স (IPA) ও বাস্তব ব্যবহারের মাধ্যমে বহুল ব্যবহৃত ৩০০০ শব্দ আয়ত্ত করার Course।',
             image: '/images/oxford-vocabulary.png?v=2',
             price: '149',
             originalPrice: '2,500',
@@ -83,8 +83,8 @@ export default function CoursesPage() {
                         <Layers size={10} />
                         ALL COURSES
                     </span>
-                    <h1 className="text-3xl sm:text-4xl font-black text-white">আমাদের সকল কোর্সসমূহ</h1>
-                    <p className="text-xs text-slate-400 mt-2">আপনার সুবিধা ও লক্ষ্য অনুযায়ী সেরা কোর্সটি বেছে নিয়ে যাত্রা শুরু করুন।</p>
+                    <h1 className="text-3xl sm:text-4xl font-black text-white">আমাদের সকল Course-সমূহ</h1>
+                    <p className="text-xs text-slate-400 mt-2">আপনার সুবিধা ও লক্ষ্য অনুযায়ী সেরা Course-টি বেছে নিয়ে যাত্রা শুরু করুন।</p>
                 </div>
 
                 <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">

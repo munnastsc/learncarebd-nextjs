@@ -82,10 +82,10 @@ export default function BandPredictorPage() {
         const writing   = readBand('writing');
 
         setModules([
-            { id: 'reading',   label: 'Reading',   bangla: 'রিডিং',     icon: <BookOpen size={18} />,    color: 'bg-emerald-100', ring: 'ring-emerald-400', ...reading,  href: '/dashboard/reading',   tip: 'Cambridge tests আরো practice করো' },
-            { id: 'listening', label: 'Listening', bangla: 'লিসেনিং',  icon: <Headphones size={18} />,  color: 'bg-blue-100',    ring: 'ring-blue-400',    ...listening, href: '/dashboard/listening', tip: 'Dictation ও shadowing practice করো' },
-            { id: 'speaking',  label: 'Speaking',  bangla: 'স্পিকিং',  icon: <Mic size={18} />,         color: 'bg-rose-100',    ring: 'ring-rose-400',    ...speaking,  href: '/dashboard/speaking',  tip: 'Part 2 cue card practice বাড়াও' },
-            { id: 'writing',   label: 'Writing',   bangla: 'রাইটিং',   icon: <PenLine size={18} />,     color: 'bg-violet-100',  ring: 'ring-violet-400',  ...writing,   href: '/dashboard/writing',   tip: 'Task 2 essay আরো লেখো' },
+            { id: 'reading',   label: 'Reading',   bangla: 'Reading',     icon: <BookOpen size={18} />,    color: 'bg-emerald-100', ring: 'ring-emerald-400', ...reading,  href: '/dashboard/reading',   tip: 'Cambridge tests আরো practice করো' },
+            { id: 'listening', label: 'Listening', bangla: 'Listening',  icon: <Headphones size={18} />,  color: 'bg-blue-100',    ring: 'ring-blue-400',    ...listening, href: '/dashboard/listening', tip: 'Dictation ও shadowing practice করো' },
+            { id: 'speaking',  label: 'Speaking',  bangla: 'Speaking',  icon: <Mic size={18} />,         color: 'bg-rose-100',    ring: 'ring-rose-400',    ...speaking,  href: '/dashboard/speaking',  tip: 'Part 2 cue card practice বাড়াও' },
+            { id: 'writing',   label: 'Writing',   bangla: 'Writing',   icon: <PenLine size={18} />,     color: 'bg-violet-100',  ring: 'ring-violet-400',  ...writing,   href: '/dashboard/writing',   tip: 'Task 2 essay আরো লেখো' },
         ]);
     }, []);
 

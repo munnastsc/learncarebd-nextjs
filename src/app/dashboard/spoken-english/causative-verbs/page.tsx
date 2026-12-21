@@ -144,14 +144,14 @@ const SPOKEN_SENTENCES: SpokenItem[] = [
     "verbName": "Make",
     "en": "She was made to wait outside.",
     "bn": "তাকে বাইরে অপেক্ষা করানো হয়েছিল।",
-    "rule": "প্যাসিভ: Be made TO + Base Verb (পরীক্ষার জন্য গুরুত্বপূর্ণ!)"
+    "rule": "Passive: Be made TO + Base Verb (পরীক্ষার জন্য গুরুত্বপূর্ণ!)"
   },
   {
     "id": 11,
     "verb": "have",
     "verbName": "Have",
     "en": "I had the mechanic check my car.",
-    "bn": "আমি মেকানিককে দিয়ে আমার গাড়ি চেক করালাম।",
+    "bn": "আমি মেকানিককে দিয়ে আমার গাড়ি Check করালাম।",
     "rule": "Have + Person + Base Verb (দায়িত্ব/টাকা দিয়ে করানো)"
   },
   {
@@ -159,8 +159,8 @@ const SPOKEN_SENTENCES: SpokenItem[] = [
     "verb": "have",
     "verbName": "Have",
     "en": "I had my car checked.",
-    "bn": "আমি আমার গাড়ি চেক করিয়ে নিলাম।",
-    "rule": "Have + Object + V3 (প্যাসিভ)"
+    "bn": "আমি আমার গাড়ি Check করিয়ে নিলাম।",
+    "rule": "Have + Object + V3 (Passive)"
   },
   {
     "id": 13,
@@ -191,7 +191,7 @@ const SPOKEN_SENTENCES: SpokenItem[] = [
     "verb": "have",
     "verbName": "Have",
     "en": "He will have the assistant print the documents.",
-    "bn": "সে সহকারীকে দিয়ে কাগজপত্র প্রিন্ট করাবে।",
+    "bn": "সে সহকারীকে দিয়ে কাগজপত্র Print করাবে।",
     "rule": "Have + Person + Base Verb"
   },
   {
@@ -248,7 +248,7 @@ const SPOKEN_SENTENCES: SpokenItem[] = [
     "verbName": "Get",
     "en": "I got my watch repaired.",
     "bn": "আমি আমার ঘড়ি মেরামত করিয়েছি।",
-    "rule": "Get + Object + V3 (প্যাসিভ)"
+    "rule": "Get + Object + V3 (Passive)"
   },
   {
     "id": 24,
@@ -407,7 +407,7 @@ const SPOKEN_SENTENCES: SpokenItem[] = [
     "verb": "help",
     "verbName": "Help",
     "en": "This app helps people learn English faster.",
-    "bn": "এই অ্যাপটি মানুষকে দ্রুত ইংরেজি শিখতে সাহায্য করে।",
+    "bn": "এই App-টি মানুষকে দ্রুত ইংরেজি শিখতে সাহায্য করে।",
     "rule": "Help + Person + Base Verb"
   },
   {
@@ -746,7 +746,7 @@ const QUICK_QUIZ: QuickQuizItem[] = [
       "clean"
     ],
     "correct": "cleaned",
-    "exp": "Get + Object (দাঁত) হলে প্যাসিভ অর্থে V3 (cleaned) বসে।"
+    "exp": "Get + Object (দাঁত) হলে Passive অর্থে V3 (cleaned) বসে।"
   }
 ];
 const CHIP_FILL_DATA: ChipFillItem[] = [
@@ -837,7 +837,7 @@ const CHIP_FILL_DATA: ChipFillItem[] = [
   {
     "id": 8,
     "sentence": "Could you please let me _____ your dictionary for a minute?",
-    "bn": "আপনি কি দয়া করে আমাকে এক মিনিটের জন্য আপনার ডিকশনারিটি ব্যবহার করতে দেবেন?",
+    "bn": "আপনি কি দয়া করে আমাকে এক মিনিটের জন্য আপনার Dictionary-টি ব্যবহার করতে দেবেন?",
     "options": [
       "use",
       "to use",
@@ -897,7 +897,7 @@ const CHIP_FILL_DATA: ChipFillItem[] = [
   {
     "id": 13,
     "sentence": "The security guard didn't let anyone _____ the building without an ID.",
-    "bn": "আইডি কার্ড ছাড়া সিকিউরিটি গার্ড কাউকে ভবনে প্রবেশ করতে দেয়নি।",
+    "bn": "আইডি Card ছাড়া সিকিউরিটি গার্ড কাউকে ভবনে প্রবেশ করতে দেয়নি।",
     "options": [
       "enter",
       "to enter",
@@ -916,7 +916,7 @@ const CHIP_FILL_DATA: ChipFillItem[] = [
       "confessed"
     ],
     "correctAns": "to confess",
-    "rule": "Be made (প্যাসিভ) এর পর 'to + Base Verb' বসে"
+    "rule": "Be made (Passive) এর পর 'to + Base Verb' বসে"
   },
   {
     "id": 15,
@@ -1032,7 +1032,7 @@ const SPOT_ERRORS: SpotErrorItem[] = [
     "wrong": "I made my laptop repaired.",
     "correct": "I had my laptop repaired. (বা got my laptop repaired)",
     "bn": "আমি আমার ল্যাপটপ মেরামত করিয়ে নিলাম।",
-    "exp": "বস্তু বা প্যাসিভ সার্ভিসের ক্ষেত্রে 'Make' বসে না, 'Have' বা 'Get' ব্যবহার করতে হয়।"
+    "exp": "বস্তু বা Passive সার্ভিসের ক্ষেত্রে 'Make' বসে না, 'Have' বা 'Get' ব্যবহার করতে হয়।"
   },
   {
     "id": 7,
@@ -1070,7 +1070,7 @@ const ACTIVE_PASSIVE_PAIRS: PairItem[] = [
     "activeBn": "আমি মেকানিককে দিয়ে আমার মোটরসাইকেল সার্ভিস করালাম।",
     "passive": "I had my motorcycle serviced.",
     "passiveBn": "আমি আমার মোটরসাইকেল সার্ভিস করিয়ে নিলাম।",
-    "note": "অ্যাক্টিভে ব্যক্তি (মেকানিক) থাকায় 'service' (V1), প্যাসিভে বস্তু (বাইক) থাকায় 'serviced' (V3)।"
+    "note": "অ্যাক্টিভে ব্যক্তি (মেকানিক) থাকায় 'service' (V1), Passive-এ বস্তু (বাইক) থাকায় 'serviced' (V3)।"
   },
   {
     "id": 2,
@@ -1153,7 +1153,7 @@ const REAL_DIALOGUES: DialogueItem[] = [
       {
         "speaker": "Customer",
         "en": "Hi, I need to have my car checked today.",
-        "bn": "হ্যালো, আজ আমার গাড়িটি একটু চেক করিয়ে নেওয়া দরকার।",
+        "bn": "হ্যালো, আজ আমার গাড়িটি একটু Check করিয়ে নেওয়া দরকার।",
         "causative": "have my car checked"
       },
       {
@@ -1189,7 +1189,7 @@ const REAL_DIALOGUES: DialogueItem[] = [
       {
         "speaker": "Rahim",
         "en": "Yes sir. Should I also get the designer to design the cover page?",
-        "bn": "হ্যাঁ স্যার। ডিজাইনারকে দিয়ে কি কভার পেজটিও ডিজাইন করিয়ে নেব?",
+        "bn": "হ্যাঁ স্যার। ডিজাইনারকে দিয়ে কি কভার Page-টিও ডিজাইন করিয়ে নেব?",
         "causative": "get the designer to design"
       },
       {
@@ -1201,7 +1201,7 @@ const REAL_DIALOGUES: DialogueItem[] = [
       {
         "speaker": "Rahim",
         "en": "Understood! I will get the printed copies delivered to your desk by 4 PM.",
-        "bn": "বুঝেছি! আমি বিকাল ৪টার মধ্যে প্রিন্ট কপি আপনার টেবিলে পৌঁছে দেওয়ার ব্যবস্থা করব।",
+        "bn": "বুঝেছি! আমি বিকাল ৪টার মধ্যে Print কপি আপনার টেবিলে পৌঁছে দেওয়ার ব্যবস্থা করব।",
         "causative": "get the printed copies delivered"
       }
     ]
@@ -1249,7 +1249,7 @@ const REAL_DIALOGUES: DialogueItem[] = [
       {
         "speaker": "Tanvir",
         "en": "Mom, please let me finish this level of the video game first!",
-        "bn": "মা, দয়া করে আমাকে আগে ভিডিও গেমের এই লেভেলটা শেষ করতে দাও!",
+        "bn": "মা, দয়া করে আমাকে আগে Video গেমের এই Level-টা শেষ করতে দাও!",
         "causative": "let me finish"
       },
       {
@@ -1331,7 +1331,7 @@ export default function CausativeVerbsPage() {
             bn = `${subBn} ${perBn} করিয়ে নিল/নেবে।`;
         } else {
             if (bVerb === 'made') bn = `${subBn} ${perBn} দিয়ে কাজটি করাল (বাধ্য বা আবেগ সৃষ্টি করল)।`;
-            else if (bVerb === 'had') bn = `${subBn} ${perBn} দিয়ে কাজটি করাল (দায়িত্ব/পেমেন্ট দিয়ে)।`;
+            else if (bVerb === 'had') bn = `${subBn} ${perBn} দিয়ে কাজটি করাল (দায়িত্ব/Payment দিয়ে)।`;
             else if (bVerb === 'got') bn = `${subBn} ${perBn} বুঝিয়ে রাজি করিয়ে কাজটি করাল।`;
             else if (bVerb === 'let') bn = `${subBn} ${perBn} কাজটি করতে দিল (অনুমতি দিল)।`;
             else bn = `${subBn} ${perBn} কাজটি করতে সাহায্য করল।`;
@@ -1385,7 +1385,7 @@ export default function CausativeVerbsPage() {
                         </Link>
                         <div>
                             <span className="text-[10px] font-black uppercase tracking-wider text-cyan-800 bg-cyan-50 px-2 py-0.5 rounded border border-cyan-200">
-                                অল-ইন-ওয়ান স্পোকেন ল্যাব
+                                অল-ইন-ওয়ান স্পোকেন Lab
                             </span>
                             <h1 className="text-sm sm:text-base font-black text-slate-900 flex items-center gap-1.5 mt-0.5">
                                 <Zap className="text-cyan-600 fill-cyan-600" size={17} /> Causative Verbs: Make, Have, Get, Let, Help
@@ -1398,7 +1398,7 @@ export default function CausativeVerbsPage() {
                         className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 text-white text-xs font-black hover:opacity-95 transition shadow-sm"
                     >
                         <Award size={15} />
-                        <span>১০০ নম্বরের মেগা টেস্ট</span>
+                        <span>১০০ নম্বরের Mega Test</span>
                     </Link>
                 </div>
             </header>
@@ -1412,7 +1412,7 @@ export default function CausativeVerbsPage() {
                     </div>
 
                     <h2 className="text-xl sm:text-3xl font-black text-white">
-                        Causative Verbs <span className="text-cyan-400">সহজে শিখুন ও আনলিমিটেড প্র্যাকটিস করুন</span>
+                        Causative Verbs <span className="text-cyan-400">সহজে শিখুন ও আনলিমিটেড Practice করুন</span>
                     </h2>
 
                     <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 pt-2">
@@ -1457,7 +1457,7 @@ export default function CausativeVerbsPage() {
                         }`}
                     >
                         <BookOpen size={14} />
-                        <span>১. বেসিক গাইড ও রুলস</span>
+                        <span>১. Basic Guide ও রুলস</span>
                     </button>
 
                     <button
@@ -1469,7 +1469,7 @@ export default function CausativeVerbsPage() {
                         }`}
                     >
                         <Zap size={14} />
-                        <span>২. ৩-ক্লিক সেন্টেন্স মেকার</span>
+                        <span>২. ৩-Click Sentence মেকার</span>
                     </button>
 
                     <button
@@ -1493,7 +1493,7 @@ export default function CausativeVerbsPage() {
                         }`}
                     >
                         <Flame size={14} />
-                        <span>৪. ১-ট্যাপ কুইজ (২০টি)</span>
+                        <span>৪. ১-ট্যাপ Quiz (২০টি)</span>
                     </button>
 
                     <button
@@ -1529,7 +1529,7 @@ export default function CausativeVerbsPage() {
                         }`}
                     >
                         <ArrowRightLeft size={14} />
-                        <span>৭. একটিভ বনাম প্যাসিভ</span>
+                        <span>৭. একটিভ বনাম Passive</span>
                     </button>
 
                     <button
@@ -1541,7 +1541,7 @@ export default function CausativeVerbsPage() {
                         }`}
                     >
                         <MessageSquare size={14} />
-                        <span>৮. স্পোকেন ডায়ালগ</span>
+                        <span>৮. স্পোকেন Dialogue</span>
                     </button>
                 </div>
             </div>
@@ -1557,7 +1557,7 @@ export default function CausativeVerbsPage() {
                             </span>
                             <h3 className="text-xl font-black text-slate-900 mt-2">Causative Verb (প্রযোজক ক্রিয়া) কী?</h3>
                             <p className="text-slate-600 text-sm mt-2 leading-relaxed">
-                                যখন কোনো ব্যক্তি নিজে কোনো কাজ না করে <strong>অন্য কাউকে দিয়ে কাজটি করায় বা ঘটায়</strong>, তখন সেই বাক্য প্রকাশের জন্য যে বিশেষ ভার্বগুলো ব্যবহার করা হয়, তাদের <strong>Causative Verbs</strong> বলা হয়।
+                                যখন কোনো ব্যক্তি নিজে কোনো কাজ না করে <strong>অন্য কাউকে দিয়ে কাজটি করায় বা ঘটায়</strong>, তখন সেই বাক্য প্রকাশের জন্য যে বিশেষ Verb-গুলো ব্যবহার করা হয়, তাদের <strong>Causative Verbs</strong> বলা হয়।
                             </p>
 
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-5">
@@ -1567,7 +1567,7 @@ export default function CausativeVerbsPage() {
                                     <p className="text-xs text-slate-500 mt-0.5">অর্থ: আমি নিজে আমার গাড়ি ধুয়েছি।</p>
                                 </div>
                                 <div className="p-4 rounded-xl bg-cyan-50 border border-cyan-200">
-                                    <span className="text-xs font-bold text-cyan-700 uppercase">কজেটিভ বাক্য (Causative)</span>
+                                    <span className="text-xs font-bold text-cyan-700 uppercase">Causative বাক্য (Causative)</span>
                                     <p className="text-base font-bold text-cyan-950 mt-1">I had the cleaner wash my car.</p>
                                     <p className="text-xs text-cyan-800 mt-0.5">অর্থ: আমি ক্লিনারকে দিয়ে আমার গাড়ি ধুইয়ে নিয়েছি।</p>
                                 </div>
@@ -1648,7 +1648,7 @@ export default function CausativeVerbsPage() {
                         <div className="bg-gradient-to-r from-slate-900 to-indigo-950 text-white rounded-2xl p-6 shadow-sm">
                             <h4 className="text-base font-black flex items-center gap-2">
                                 <Sparkles size={16} className="text-cyan-400" />
-                                অ্যাডভান্সড কজেটিভ ভার্বস (সবসময় 'to + V1' বসে)
+                                Advanced Causative Verbs (সবসময় 'to + V1' বসে)
                             </h4>
                             <p className="text-slate-300 text-xs mt-1">
                                 Force, Cause, Allow, Enable, Require, Order, Persuade — এদের পর সর্বদাই <strong>to + Base Verb</strong> বসে:
@@ -1673,16 +1673,16 @@ export default function CausativeVerbsPage() {
                     <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-6">
                         <div className="border-b border-slate-200 pb-4">
                             <span className="text-xs font-black text-cyan-600 uppercase tracking-wider bg-cyan-50 px-2.5 py-1 rounded-md">
-                                নো টাইপিং • জাস্ট ক্লিক
+                                নো Typing • জাস্ট Click
                             </span>
-                            <h3 className="text-xl font-black text-slate-900 mt-2">৩-ক্লিক সেন্টেন্স মেকার</h3>
+                            <h3 className="text-xl font-black text-slate-900 mt-2">৩-Click Sentence মেকার</h3>
                             <p className="text-slate-600 text-xs mt-1">
-                                নিচে দেওয়া চিপগুলোতে ট্যাপ করে নিজের ইচ্ছেমতো বাক্য তৈরি করুন, অর্থ দেখুন এবং অডিও শুনুন:
+                                নিচে দেওয়া চিপগুলোতে ট্যাপ করে নিজের ইচ্ছেমতো বাক্য তৈরি করুন, অর্থ দেখুন এবং Audio শুনুন:
                             </p>
                         </div>
 
                         <div className="space-y-2">
-                            <label className="text-xs font-black text-slate-500 uppercase tracking-wider">১. সাবজেক্ট (Subject)</label>
+                            <label className="text-xs font-black text-slate-500 uppercase tracking-wider">১. Subject (Subject)</label>
                             <div className="flex flex-wrap gap-2">
                                 {['I', 'We', 'You', 'He', 'She', 'Mom', 'The boss', 'They'].map(s => (
                                     <button
@@ -1701,7 +1701,7 @@ export default function CausativeVerbsPage() {
                         </div>
 
                         <div className="space-y-2">
-                            <label className="text-xs font-black text-slate-500 uppercase tracking-wider">২. কজেটিভ ভার্ব (Causative Verb)</label>
+                            <label className="text-xs font-black text-slate-500 uppercase tracking-wider">২. Causative Verb (Causative Verb)</label>
                             <div className="flex flex-wrap gap-2">
                                 {[
                                     { v: 'made', name: 'made (বাধ্য/আবেগ)' },
@@ -1789,7 +1789,7 @@ export default function CausativeVerbsPage() {
                                     {bVerb === 'got' && !builderRes.isPassive
                                         ? "রুল: Get + Person এর পর অবশ্যই 'to' যোগ করা হয়েছে!"
                                         : builderRes.isPassive
-                                        ? "রুল: অবজেক্ট (বস্তু) থাকায় V3 (প্যাসিভ ফর্ম) ব্যবহার হয়েছে!"
+                                        ? "রুল: Object (বস্তু) থাকায় V3 (Passive ফর্ম) ব্যবহার হয়েছে!"
                                         : "রুল: স্বাভাবিকভাবে Base Verb ব্যবহৃত হয়েছে।"}
                                 </span>
                             </div>
@@ -1801,7 +1801,7 @@ export default function CausativeVerbsPage() {
                 {activeTab === 'spoken' && (
                     <div className="space-y-6">
                         <div className="flex flex-wrap items-center gap-2 bg-white p-3 rounded-2xl border border-slate-200 shadow-sm">
-                            <span className="text-xs font-bold text-slate-500 mr-1">ক্যাটাগরি ফিল্টার:</span>
+                            <span className="text-xs font-bold text-slate-500 mr-1">ক্যাটাগরি Filter:</span>
                             {[
                                 { id: 'all', name: 'সবগুলো (৬০টি)' },
                                 { id: 'make', name: 'Make (১০টি)' },
@@ -1875,7 +1875,7 @@ export default function CausativeVerbsPage() {
                             <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
                                 <div className="flex items-center justify-between text-xs font-bold text-slate-500">
                                     <span>প্রশ্ন {quizIndex + 1} / {QUICK_QUIZ.length}</span>
-                                    <span>স্কোর: {quizScore}</span>
+                                    <span>Score: {quizScore}</span>
                                 </div>
 
                                 <div className="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
@@ -1943,9 +1943,9 @@ export default function CausativeVerbsPage() {
                                 <div className="inline-flex p-4 rounded-full bg-cyan-50 text-cyan-600">
                                     <Trophy size={48} />
                                 </div>
-                                <h3 className="text-2xl font-black text-slate-900">কুইজ সম্পন্ন হয়েছে!</h3>
+                                <h3 className="text-2xl font-black text-slate-900">Quiz সম্পন্ন হয়েছে!</h3>
                                 <p className="text-sm text-slate-600">
-                                    আপনার মোট স্কোর: <strong className="text-cyan-600 text-lg">{quizScore} / {QUICK_QUIZ.length}</strong>
+                                    আপনার মোট Score: <strong className="text-cyan-600 text-lg">{quizScore} / {QUICK_QUIZ.length}</strong>
                                 </p>
                                 <button
                                     onClick={resetQuiz}
@@ -1966,9 +1966,9 @@ export default function CausativeVerbsPage() {
                             <span className="text-xs font-black text-cyan-600 uppercase tracking-wider bg-cyan-50 px-2.5 py-1 rounded-md">
                                 শূন্যস্থান পূরণ
                             </span>
-                            <h3 className="text-xl font-black text-slate-900 mt-2">চিপে ক্লিক করে উত্তর পূরণ করুন</h3>
+                            <h3 className="text-xl font-black text-slate-900 mt-2">চিপে Click করে উত্তর পূরণ করুন</h3>
                             <p className="text-slate-600 text-xs mt-1">
-                                কোনো টাইপিং নেই! নিচে দেওয়া ৩টি অপশন চিপের মধ্যে সঠিকটিতে ক্লিক করলেই উত্তর ফিল হয়ে যাবে।
+                                কোনো Typing নেই! নিচে দেওয়া ৩টি অপশন চিপের মধ্যে সঠিকটিতে Click করলেই উত্তর ফিল হয়ে যাবে।
                             </p>
                         </div>
 
@@ -2079,7 +2079,7 @@ export default function CausativeVerbsPage() {
                             <span className="text-xs font-black text-indigo-600 uppercase tracking-wider bg-indigo-50 px-2.5 py-1 rounded-md">
                                 তুলনা ও পার্থক্য
                             </span>
-                            <h3 className="text-xl font-black text-slate-900 mt-2">অ্যাক্টিভ বনাম প্যাসিভ কজেটিভ পেয়ার্স</h3>
+                            <h3 className="text-xl font-black text-slate-900 mt-2">অ্যাক্টিভ বনাম Passive Causative পেয়ার্স</h3>
                             <p className="text-slate-600 text-xs mt-1">
                                 ব্যক্তি নিজে কাজ করলে Active (Base Verb), কিন্তু বস্তু কাজ করিয়ে নিলে Passive (V3):
                             </p>
@@ -2095,7 +2095,7 @@ export default function CausativeVerbsPage() {
                                     </div>
 
                                     <div className="p-3.5 rounded-xl bg-cyan-50 border border-cyan-200 space-y-1">
-                                        <span className="text-[10px] font-black uppercase text-cyan-700">প্যাসিভ (কাজ করিয়ে নেওয়া হচ্ছে)</span>
+                                        <span className="text-[10px] font-black uppercase text-cyan-700">Passive (কাজ করিয়ে নেওয়া হচ্ছে)</span>
                                         <p className="text-sm font-bold text-cyan-950">{pair.passive}</p>
                                         <p className="text-xs text-cyan-800">বাংলা: {pair.passiveBn}</p>
                                     </div>
@@ -2151,7 +2151,7 @@ export default function CausativeVerbsPage() {
                                                 <p className="text-sm font-bold text-slate-900">{l.en}</p>
                                                 <p className="text-xs text-slate-600">বাংলা: {l.bn}</p>
                                                 <span className="text-[10px] bg-cyan-100 text-cyan-800 px-2 py-0.5 rounded font-mono inline-block mt-1">
-                                                    কজেটিভ ব্যবহার: {l.causative}
+                                                    Causative ব্যবহার: {l.causative}
                                                 </span>
                                             </div>
                                         ))}

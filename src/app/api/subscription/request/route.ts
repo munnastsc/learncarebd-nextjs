@@ -3,8 +3,10 @@ import { prisma } from '../../../../lib/prisma';
 import { createLocalPaymentRequest, findLocalPaymentByTransaction } from '../../../../lib/localStore';
 import { sendWhatsApp } from '../../../../lib/whatsapp';
 import { notifyAdminNewOrder } from '../../../../lib/email';
+import { getSubscriptionDurationDays } from '../../../../lib/phonicsBooksMeta';
 
 const PLAN_LABELS: Record<string, string> = {
+    phonics: 'Phonics 4-Books Combo (৳199 One-Time | নিয়মিত ৳999)',
     spoken: 'Spoken English (৳199)',
     ielts_spoken: 'IELTS + Spoken English (৳499)',
     unlimited_chat: 'Unlimited AI Chat (৳799)',
@@ -51,6 +53,9 @@ export async function POST(request: Request) {
                         data: { email, plan }
                     });
 
+                    const days = getSubscriptionDurationDays(plan);
+                    const subEnd = new Date(Date.now() + days * 24 * 60 * 60 * 1000);
+
                     // Activate User Subscription
                     await prisma.user.upsert({
                         where: { email },
@@ -58,14 +63,14 @@ export async function POST(request: Request) {
                             password: password || undefined,
                             isSubscribed: true,
                             plan,
-                            subscriptionEnd: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000)
+                            subscriptionEnd: subEnd
                         },
                         create: {
                             email,
                             password: password || '123456',
                             isSubscribed: true,
                             plan,
-                            subscriptionEnd: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000)
+                            subscriptionEnd: subEnd
                         }
                     });
 

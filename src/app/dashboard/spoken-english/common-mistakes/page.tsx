@@ -29,7 +29,7 @@ const COMMON_MISTAKES: MistakeItem[] = [
         bengaliHabit: '"আমি একমত" বোঝাতে be verb (am) যোগ করার ভুল অভ্যাস',
         incorrect: 'I am agree with you.',
         correct: 'I agree with you.',
-        explanationBn: '"Agree" নিজেই একটি মূল Verb (ক্রিয়া)। তাই এর সাথে "am" ব্যবহার করা সম্পূর্ণ ভুল। নেগেটিভ করতে বললে বলতে হবে "I don\'t agree" (I am not agree নয়)।',
+        explanationBn: '"Agree" নিজেই একটি মূল Verb (ক্রিয়া)। তাই এর সাথে "am" ব্যবহার করা সম্পূর্ণ ভুল। Negative করতে বললে বলতে হবে "I don\'t agree" (I am not agree নয়)।',
         exampleWrong: 'I am agree with your opinion.',
         exampleRight: 'I agree with your opinion completely.',
         exampleRightBn: 'আমি আপনার মতামতের সাথে সম্পূর্ণ একমত।'
@@ -77,7 +77,7 @@ const COMMON_MISTAKES: MistakeItem[] = [
         bengaliHabit: 'Stative Verb-এ ing যোগ করার ভুল',
         incorrect: 'I am knowing him very well.',
         correct: 'I know him very well.',
-        explanationBn: 'Know, Understand, Believe, Love, Like, Want ইত্যাদি Stative Verb (অনুভূতি ও মানসিক অবস্থার ভার্ব)। এগুলো সাধারণত Continuous Tense (-ing) এ বসে না।',
+        explanationBn: 'Know, Understand, Believe, Love, Like, Want ইত্যাদি Stative Verb (অনুভূতি ও মানসিক অবস্থার Verb)। এগুলো সাধারণত Continuous Tense (-ing) এ বসে না।',
         exampleWrong: 'Are you understanding me?',
         exampleRight: 'Do you understand me?',
         exampleRightBn: 'তুমি কি আমার কথা বুঝতে পারছ?'
@@ -266,7 +266,7 @@ const COMMON_MISTAKES: MistakeItem[] = [
         explanationBn: '"Every" এবং "Each" সবসময় Singular অর্থ প্রকাশ করে। তাই এদের পর Singular Noun (student) এবং Singular Verb (is) বসে।',
         exampleWrong: 'Each members have an ID card.',
         exampleRight: 'Each member has an ID card.',
-        exampleRightBn: 'প্রত্যেক সদস্যের একটি আইডি কার্ড রয়েছে।'
+        exampleRightBn: 'প্রত্যেক সদস্যের একটি আইডি Card রয়েছে।'
     },
     {
         id: 21,
@@ -470,7 +470,7 @@ export default function CommonMistakesPage() {
                                 বাঙালিদের ২৫টি কমন ইংরেজি ভুল ও শুদ্ধ রূপ
                             </h1>
                             <p className="mt-2 text-xs lg:text-sm text-slate-300 max-w-2xl leading-relaxed">
-                                বাংলা থেকে হুবহু ইংরেজি অনুবাদ করতে গিয়ে আমরা অবচেতনভাবে যে ভুলগুলো করি, সেগুলোর সুস্পষ্ট নিয়ম ও নেটিভ উচ্চারণের সমন্বিত গাইড।
+                                বাংলা থেকে হুবহু ইংরেজি অনুবাদ করতে গিয়ে আমরা অবচেতনভাবে যে ভুলগুলো করি, সেগুলোর সুস্পষ্ট নিয়ম ও Native উচ্চারণের সমন্বিত Guide।
                             </p>
                         </div>
 
@@ -484,7 +484,7 @@ export default function CommonMistakesPage() {
                                         : 'text-slate-300 hover:text-white'
                                 }`}
                             >
-                                📚 কার্ড মোড (শিখুন)
+                                📚 Card Mode (শিখুন)
                             </button>
                             <button
                                 onClick={() => {
@@ -497,7 +497,7 @@ export default function CommonMistakesPage() {
                                         : 'text-slate-300 hover:text-white'
                                 }`}
                             >
-                                🎯 ভুল ধরার কুইজ গেম
+                                🎯 ভুল ধরার Quiz গেম
                             </button>
                         </div>
                     </div>
@@ -564,7 +564,7 @@ export default function CommonMistakesPage() {
                             <div className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-12 text-center text-slate-500 shadow-sm">
                                 <AlertCircle size={40} className="mx-auto text-slate-300 mb-3" />
                                 <p className="text-sm font-bold text-slate-700">কোনো ফলাফল পাওয়া যায়নি!</p>
-                                <p className="text-xs text-slate-400 mt-1">অন্য কোনো শব্দ দিয়ে সার্চ করে দেখুন।</p>
+                                <p className="text-xs text-slate-400 mt-1">অন্য কোনো শব্দ দিয়ে Search করে দেখুন।</p>
                             </div>
                         ) : (
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -750,9 +750,9 @@ export default function CommonMistakesPage() {
                                 </div>
 
                                 <div className="rounded-2xl bg-slate-50 border border-slate-200 p-4 text-xs text-slate-600 text-left space-y-1">
-                                    <p className="font-bold text-slate-800">💡 একা একা স্পিকিং উন্নতির পরামর্শ:</p>
+                                    <p className="font-bold text-slate-800">💡 একা একা Speaking উন্নতির পরামর্শ:</p>
                                     <p>• যে ভুলগুলো চিহ্নিত করলেন, সেগুলো আজ অন্তত ৩ বার নিজের সাথে জোরে জোরে বলুন।</p>
-                                    <p>• বাক্যগুলো প্রতিদিন আপনার ডায়েরি বা নোটবুকে লিখে রাখুন।</p>
+                                    <p>• বাক্যগুলো প্রতিদিন আপনার ডায়েরি বা Notebook-এ লিখে রাখুন।</p>
                                 </div>
 
                                 <div className="flex gap-2 justify-center">
@@ -766,7 +766,7 @@ export default function CommonMistakesPage() {
                                         onClick={() => setViewMode('cards')}
                                         className="rounded-xl bg-rose-600 px-5 py-2.5 text-xs font-bold text-white hover:bg-rose-500 transition shadow"
                                     >
-                                        সব কার্ড দেখুন
+                                        সব Card দেখুন
                                     </button>
                                 </div>
                             </div>

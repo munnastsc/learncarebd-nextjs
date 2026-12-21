@@ -8540,9 +8540,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#1).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#1)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#1)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#1)।"
             }
         },
         {
@@ -8557,9 +8557,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#2).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#2)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#2)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#2)।"
             }
         },
         {
@@ -8574,9 +8574,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#3).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#3)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#3)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#3)।"
             }
         },
         {
@@ -8591,9 +8591,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#4).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#4)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#4)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#4)।"
             }
         },
         {
@@ -8608,9 +8608,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#5).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#5)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#5)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#5)।"
             }
         },
         {
@@ -8625,9 +8625,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#6).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#6)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#6)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#6)।"
             }
         },
         {
@@ -8642,9 +8642,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#7).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#7)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#7)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#7)।"
             }
         },
         {
@@ -8659,9 +8659,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#8).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#8)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#8)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#8)।"
             }
         },
         {
@@ -8676,9 +8676,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#9).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#9)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#9)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#9)।"
             }
         },
         {
@@ -8693,9 +8693,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#10).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#10)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#10)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#10)।"
             }
         },
         {
@@ -8710,9 +8710,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#11).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#11)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#11)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#11)।"
             }
         },
         {
@@ -8727,9 +8727,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#12).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#12)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#12)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#12)।"
             }
         },
         {
@@ -8744,9 +8744,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#13).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#13)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#13)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#13)।"
             }
         },
         {
@@ -8761,9 +8761,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#14).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#14)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#14)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#14)।"
             }
         },
         {
@@ -8778,9 +8778,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#15).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#15)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#15)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#15)।"
             }
         },
         {
@@ -8795,9 +8795,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#16).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#16)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#16)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#16)।"
             }
         },
         {
@@ -8812,9 +8812,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#17).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#17)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#17)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#17)।"
             }
         },
         {
@@ -8829,9 +8829,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#18).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#18)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#18)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#18)।"
             }
         },
         {
@@ -8846,9 +8846,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#19).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#19)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#19)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#19)।"
             }
         },
         {
@@ -8863,9 +8863,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#20).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#20)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#20)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#20)।"
             }
         },
         {
@@ -8880,9 +8880,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#21).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#21)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#21)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#21)।"
             }
         },
         {
@@ -8897,9 +8897,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#22).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#22)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#22)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#22)।"
             }
         },
         {
@@ -8914,9 +8914,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#23).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#23)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#23)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#23)।"
             }
         },
         {
@@ -8931,9 +8931,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#24).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#24)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#24)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#24)।"
             }
         },
         {
@@ -8948,9 +8948,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#25).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#25)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#25)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#25)।"
             }
         },
         {
@@ -8965,9 +8965,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#26).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#26)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#26)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#26)।"
             }
         },
         {
@@ -8982,9 +8982,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#27).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#27)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#27)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#27)।"
             }
         },
         {
@@ -8999,9 +8999,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#28).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#28)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#28)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#28)।"
             }
         },
         {
@@ -9016,9 +9016,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#29).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#29)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#29)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#29)।"
             }
         },
         {
@@ -9033,9 +9033,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#30).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#30)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#30)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#30)।"
             }
         },
         {
@@ -9050,9 +9050,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#31).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#31)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#31)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#31)।"
             }
         },
         {
@@ -9067,9 +9067,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#32).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#32)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#32)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#32)।"
             }
         },
         {
@@ -9084,9 +9084,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#33).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#33)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#33)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#33)।"
             }
         },
         {
@@ -9101,9 +9101,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#34).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#34)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#34)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#34)।"
             }
         },
         {
@@ -9118,9 +9118,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#35).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#35)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#35)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#35)।"
             }
         },
         {
@@ -9135,9 +9135,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#36).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#36)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#36)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#36)।"
             }
         },
         {
@@ -9152,9 +9152,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#37).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#37)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#37)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#37)।"
             }
         },
         {
@@ -9169,9 +9169,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#38).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#38)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#38)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#38)।"
             }
         },
         {
@@ -9186,9 +9186,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#39).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#39)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#39)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#39)।"
             }
         },
         {
@@ -9203,9 +9203,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#40).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#40)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#40)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#40)।"
             }
         },
         {
@@ -9220,9 +9220,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#41).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#41)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#41)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#41)।"
             }
         },
         {
@@ -9237,9 +9237,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#42).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#42)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#42)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#42)।"
             }
         },
         {
@@ -9254,9 +9254,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#43).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#43)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#43)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#43)।"
             }
         },
         {
@@ -9271,9 +9271,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#44).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#44)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#44)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#44)।"
             }
         },
         {
@@ -9288,9 +9288,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#45).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#45)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#45)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#45)।"
             }
         },
         {
@@ -9305,9 +9305,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#46).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#46)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#46)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#46)।"
             }
         },
         {
@@ -9322,9 +9322,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#47).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#47)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#47)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#47)।"
             }
         },
         {
@@ -9339,9 +9339,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#48).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#48)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#48)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#48)।"
             }
         },
         {
@@ -9356,9 +9356,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#49).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#49)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#49)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#49)।"
             }
         },
         {
@@ -9373,9 +9373,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#50).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#50)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#50)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#50)।"
             }
         },
         {
@@ -9390,9 +9390,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#51).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#51)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#51)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#51)।"
             }
         },
         {
@@ -9407,9 +9407,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#52).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#52)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#52)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#52)।"
             }
         },
         {
@@ -9424,9 +9424,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#53).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#53)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#53)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#53)।"
             }
         },
         {
@@ -9441,9 +9441,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#54).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#54)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#54)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#54)।"
             }
         },
         {
@@ -9458,9 +9458,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#55).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#55)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#55)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#55)।"
             }
         },
         {
@@ -9475,9 +9475,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#56).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#56)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#56)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#56)।"
             }
         },
         {
@@ -9492,9 +9492,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#57).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#57)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#57)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#57)।"
             }
         },
         {
@@ -9509,9 +9509,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#58).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#58)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#58)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#58)।"
             }
         },
         {
@@ -9526,9 +9526,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#59).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#59)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#59)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#59)।"
             }
         },
         {
@@ -9543,9 +9543,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#60).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#60)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#60)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#60)।"
             }
         },
         {
@@ -9560,9 +9560,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#61).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#61)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#61)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#61)।"
             }
         },
         {
@@ -9577,9 +9577,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#62).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#62)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#62)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#62)।"
             }
         },
         {
@@ -9594,9 +9594,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#63).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#63)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#63)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#63)।"
             }
         },
         {
@@ -9611,9 +9611,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#64).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#64)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#64)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#64)।"
             }
         },
         {
@@ -9628,9 +9628,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#65).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#65)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#65)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#65)।"
             }
         },
         {
@@ -9645,9 +9645,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#66).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#66)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#66)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#66)।"
             }
         },
         {
@@ -9662,9 +9662,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#67).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#67)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#67)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#67)।"
             }
         },
         {
@@ -9679,9 +9679,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#68).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#68)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#68)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#68)।"
             }
         },
         {
@@ -9696,9 +9696,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#69).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#69)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#69)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#69)।"
             }
         },
         {
@@ -9713,9 +9713,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#70).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#70)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#70)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#70)।"
             }
         },
         {
@@ -9730,9 +9730,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#71).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#71)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#71)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#71)।"
             }
         },
         {
@@ -9747,9 +9747,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#72).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#72)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#72)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#72)।"
             }
         },
         {
@@ -9764,9 +9764,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#73).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#73)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#73)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#73)।"
             }
         },
         {
@@ -9781,9 +9781,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#74).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#74)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#74)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#74)।"
             }
         },
         {
@@ -9798,9 +9798,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#75).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#75)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#75)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#75)।"
             }
         },
         {
@@ -9815,9 +9815,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#76).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#76)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#76)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#76)।"
             }
         },
         {
@@ -9832,9 +9832,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#77).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#77)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#77)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#77)।"
             }
         },
         {
@@ -9849,9 +9849,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#78).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#78)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#78)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#78)।"
             }
         },
         {
@@ -9866,9 +9866,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#79).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#79)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#79)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#79)।"
             }
         },
         {
@@ -9883,9 +9883,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#80).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#80)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#80)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#80)।"
             }
         },
         {
@@ -9900,9 +9900,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#81).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#81)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#81)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#81)।"
             }
         },
         {
@@ -9917,9 +9917,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#82).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#82)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#82)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#82)।"
             }
         },
         {
@@ -9934,9 +9934,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#83).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#83)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#83)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#83)।"
             }
         },
         {
@@ -9951,9 +9951,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#84).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#84)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#84)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#84)।"
             }
         },
         {
@@ -9968,9 +9968,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#85).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#85)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#85)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#85)।"
             }
         },
         {
@@ -9985,9 +9985,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#86).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#86)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#86)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#86)।"
             }
         },
         {
@@ -10002,9 +10002,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#87).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#87)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#87)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#87)।"
             }
         },
         {
@@ -10019,9 +10019,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#88).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#88)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#88)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#88)।"
             }
         },
         {
@@ -10036,9 +10036,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#89).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#89)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#89)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#89)।"
             }
         },
         {
@@ -10053,9 +10053,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#90).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#90)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#90)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#90)।"
             }
         },
         {
@@ -10070,9 +10070,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#91).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#91)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#91)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#91)।"
             }
         },
         {
@@ -10087,9 +10087,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#92).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#92)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#92)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#92)।"
             }
         },
         {
@@ -10104,9 +10104,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#93).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#93)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#93)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#93)।"
             }
         },
         {
@@ -10121,9 +10121,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#94).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#94)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#94)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#94)।"
             }
         },
         {
@@ -10138,9 +10138,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#95).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#95)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#95)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#95)।"
             }
         },
         {
@@ -10155,9 +10155,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#96).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#96)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#96)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#96)।"
             }
         },
         {
@@ -10172,9 +10172,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#97).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#97)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#97)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#97)।"
             }
         },
         {
@@ -10189,9 +10189,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#98).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#98)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#98)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#98)।"
             }
         },
         {
@@ -10206,9 +10206,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#99).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#99)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#99)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#99)।"
             }
         },
         {
@@ -10223,9 +10223,9 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             },
             "a": {
                 "en": "I am practicing spoken English conversation (#100).",
-                "bn": "আমি স্পোকেন ইংলিশের ডায়ালগ প্র্যাকটিস করছি।",
+                "bn": "আমি স্পোকেন English-এর Dialogue Practice করছি।",
                 "ipa": "/aɪ/ /am/ /practicing/ /spoken/ /english/ /conversation/ /(#100)/",
-                "bn_pron": "আই অ্যাম practicing spoken ইংলিশ conversation (#100)।"
+                "bn_pron": "আই অ্যাম practicing spoken English conversation (#100)।"
             }
         }
     ],
@@ -16194,7 +16194,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#51)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#51)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#51)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#51)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#51).",
@@ -16211,7 +16211,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#52)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#52)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#52)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#52)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#52).",
@@ -16228,7 +16228,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#53)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#53)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#53)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#53)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#53).",
@@ -16245,7 +16245,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#54)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#54)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#54)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#54)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#54).",
@@ -16262,7 +16262,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#55)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#55)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#55)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#55)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#55).",
@@ -16279,7 +16279,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#56)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#56)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#56)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#56)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#56).",
@@ -16296,7 +16296,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#57)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#57)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#57)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#57)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#57).",
@@ -16313,7 +16313,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#58)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#58)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#58)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#58)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#58).",
@@ -16330,7 +16330,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#59)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#59)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#59)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#59)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#59).",
@@ -16347,7 +16347,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#60)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#60)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#60)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#60)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#60).",
@@ -16364,7 +16364,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#61)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#61)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#61)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#61)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#61).",
@@ -16381,7 +16381,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#62)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#62)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#62)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#62)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#62).",
@@ -16398,7 +16398,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#63)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#63)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#63)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#63)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#63).",
@@ -16415,7 +16415,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#64)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#64)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#64)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#64)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#64).",
@@ -16432,7 +16432,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#65)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#65)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#65)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#65)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#65).",
@@ -16449,7 +16449,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#66)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#66)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#66)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#66)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#66).",
@@ -16466,7 +16466,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#67)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#67)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#67)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#67)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#67).",
@@ -16483,7 +16483,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#68)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#68)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#68)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#68)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#68).",
@@ -16500,7 +16500,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#69)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#69)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#69)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#69)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#69).",
@@ -16517,7 +16517,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#70)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#70)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#70)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#70)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#70).",
@@ -16534,7 +16534,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#71)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#71)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#71)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#71)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#71).",
@@ -16551,7 +16551,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#72)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#72)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#72)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#72)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#72).",
@@ -16568,7 +16568,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#73)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#73)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#73)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#73)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#73).",
@@ -16585,7 +16585,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#74)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#74)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#74)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#74)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#74).",
@@ -16602,7 +16602,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#75)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#75)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#75)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#75)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#75).",
@@ -16619,7 +16619,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#76)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#76)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#76)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#76)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#76).",
@@ -16636,7 +16636,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#77)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#77)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#77)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#77)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#77).",
@@ -16653,7 +16653,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#78)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#78)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#78)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#78)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#78).",
@@ -16670,7 +16670,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#79)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#79)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#79)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#79)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#79).",
@@ -16687,7 +16687,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#80)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#80)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#80)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#80)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#80).",
@@ -16704,7 +16704,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#81)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#81)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#81)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#81)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#81).",
@@ -16721,7 +16721,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#82)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#82)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#82)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#82)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#82).",
@@ -16738,7 +16738,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#83)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#83)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#83)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#83)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#83).",
@@ -16755,7 +16755,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#84)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#84)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#84)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#84)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#84).",
@@ -16772,7 +16772,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#85)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#85)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#85)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#85)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#85).",
@@ -16789,7 +16789,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#86)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#86)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#86)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#86)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#86).",
@@ -16806,7 +16806,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#87)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#87)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#87)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#87)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#87).",
@@ -16823,7 +16823,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#88)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#88)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#88)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#88)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#88).",
@@ -16840,7 +16840,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#89)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#89)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#89)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#89)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#89).",
@@ -16857,7 +16857,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#90)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#90)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#90)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#90)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#90).",
@@ -16874,7 +16874,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#91)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#91)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#91)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#91)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#91).",
@@ -16891,7 +16891,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#92)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#92)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#92)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#92)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#92).",
@@ -16908,7 +16908,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#93)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#93)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#93)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#93)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#93).",
@@ -16925,7 +16925,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#94)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#94)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#94)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#94)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#94).",
@@ -16942,7 +16942,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#95)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#95)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#95)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#95)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#95).",
@@ -16959,7 +16959,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#96)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#96)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#96)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#96)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#96).",
@@ -16976,7 +16976,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#97)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#97)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#97)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#97)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#97).",
@@ -16993,7 +16993,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#98)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#98)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#98)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#98)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#98).",
@@ -17010,7 +17010,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#99)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#99)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#99)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#99)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#99).",
@@ -17027,7 +17027,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Could you please speak in English (#100)?",
                 "bn": "দয়া করে আপনি কি একটু সাহায্য করবেন?",
                 "ipa": "/kʊd/ /juː/ /pliːz/ /speak/ /in/ /english/ /(#100)/?",
-                "bn_pron": "কুড ইউ প্লিজ স্পিক in ইংলিশ (#100)?"
+                "bn_pron": "কুড ইউ প্লিজ স্পিক in English (#100)?"
             },
             "a": {
                 "en": "Certainly, I can help you with pleasure (#100).",
@@ -25556,7 +25556,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 1: I have been learning English for three months.",
                 "bn": "অনুশীলন 1: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25572,7 +25572,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 2: I have been learning English for three months.",
                 "bn": "অনুশীলন 2: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25588,7 +25588,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 3: I have been learning English for three months.",
                 "bn": "অনুশীলন 3: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25604,7 +25604,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 4: I have been learning English for three months.",
                 "bn": "অনুশীলন 4: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25620,7 +25620,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 5: I have been learning English for three months.",
                 "bn": "অনুশীলন 5: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25636,7 +25636,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 6: I have been learning English for three months.",
                 "bn": "অনুশীলন 6: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25652,7 +25652,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 7: I have been learning English for three months.",
                 "bn": "অনুশীলন 7: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25668,7 +25668,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 8: I have been learning English for three months.",
                 "bn": "অনুশীলন 8: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25684,7 +25684,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 9: I have been learning English for three months.",
                 "bn": "অনুশীলন 9: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25700,7 +25700,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 10: I have been learning English for three months.",
                 "bn": "অনুশীলন 10: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25716,7 +25716,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 11: I have been learning English for three months.",
                 "bn": "অনুশীলন 11: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25732,7 +25732,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 12: I have been learning English for three months.",
                 "bn": "অনুশীলন 12: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25748,7 +25748,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 13: I have been learning English for three months.",
                 "bn": "অনুশীলন 13: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25764,7 +25764,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 14: I have been learning English for three months.",
                 "bn": "অনুশীলন 14: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25780,7 +25780,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 15: I have been learning English for three months.",
                 "bn": "অনুশীলন 15: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25796,7 +25796,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 16: I have been learning English for three months.",
                 "bn": "অনুশীলন 16: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25812,7 +25812,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 17: I have been learning English for three months.",
                 "bn": "অনুশীলন 17: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25828,7 +25828,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 18: I have been learning English for three months.",
                 "bn": "অনুশীলন 18: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25844,7 +25844,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 19: I have been learning English for three months.",
                 "bn": "অনুশীলন 19: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25860,7 +25860,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 20: I have been learning English for three months.",
                 "bn": "অনুশীলন 20: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25876,7 +25876,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 21: I have been learning English for three months.",
                 "bn": "অনুশীলন 21: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25892,7 +25892,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 22: I have been learning English for three months.",
                 "bn": "অনুশীলন 22: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25908,7 +25908,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 23: I have been learning English for three months.",
                 "bn": "অনুশীলন 23: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25924,7 +25924,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 24: I have been learning English for three months.",
                 "bn": "অনুশীলন 24: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25940,7 +25940,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 25: I have been learning English for three months.",
                 "bn": "অনুশীলন 25: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25956,7 +25956,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 26: I have been learning English for three months.",
                 "bn": "অনুশীলন 26: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25972,7 +25972,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 27: I have been learning English for three months.",
                 "bn": "অনুশীলন 27: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -25988,7 +25988,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 28: I have been learning English for three months.",
                 "bn": "অনুশীলন 28: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26004,7 +26004,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 29: I have been learning English for three months.",
                 "bn": "অনুশীলন 29: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26020,7 +26020,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 30: I have been learning English for three months.",
                 "bn": "অনুশীলন 30: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26036,7 +26036,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 31: I have been learning English for three months.",
                 "bn": "অনুশীলন 31: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26052,7 +26052,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 32: I have been learning English for three months.",
                 "bn": "অনুশীলন 32: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26068,7 +26068,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 33: I have been learning English for three months.",
                 "bn": "অনুশীলন 33: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26084,7 +26084,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 34: I have been learning English for three months.",
                 "bn": "অনুশীলন 34: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26100,7 +26100,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 35: I have been learning English for three months.",
                 "bn": "অনুশীলন 35: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26116,7 +26116,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 36: I have been learning English for three months.",
                 "bn": "অনুশীলন 36: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26132,7 +26132,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 37: I have been learning English for three months.",
                 "bn": "অনুশীলন 37: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26148,7 +26148,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 38: I have been learning English for three months.",
                 "bn": "অনুশীলন 38: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26164,7 +26164,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 39: I have been learning English for three months.",
                 "bn": "অনুশীলন 39: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26180,7 +26180,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 40: I have been learning English for three months.",
                 "bn": "অনুশীলন 40: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26196,7 +26196,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 41: I have been learning English for three months.",
                 "bn": "অনুশীলন 41: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26212,7 +26212,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 42: I have been learning English for three months.",
                 "bn": "অনুশীলন 42: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26228,7 +26228,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 43: I have been learning English for three months.",
                 "bn": "অনুশীলন 43: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26244,7 +26244,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 44: I have been learning English for three months.",
                 "bn": "অনুশীলন 44: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26260,7 +26260,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 45: I have been learning English for three months.",
                 "bn": "অনুশীলন 45: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26276,7 +26276,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 46: I have been learning English for three months.",
                 "bn": "অনুশীলন 46: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26292,7 +26292,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 47: I have been learning English for three months.",
                 "bn": "অনুশীলন 47: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26308,7 +26308,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 48: I have been learning English for three months.",
                 "bn": "অনুশীলন 48: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26324,7 +26324,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 49: I have been learning English for three months.",
                 "bn": "অনুশীলন 49: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26340,7 +26340,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 50: I have been learning English for three months.",
                 "bn": "অনুশীলন 50: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26356,7 +26356,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 51: I have been learning English for three months.",
                 "bn": "অনুশীলন 51: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26372,7 +26372,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 52: I have been learning English for three months.",
                 "bn": "অনুশীলন 52: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26388,7 +26388,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 53: I have been learning English for three months.",
                 "bn": "অনুশীলন 53: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26404,7 +26404,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 54: I have been learning English for three months.",
                 "bn": "অনুশীলন 54: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26420,7 +26420,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 55: I have been learning English for three months.",
                 "bn": "অনুশীলন 55: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26436,7 +26436,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 56: I have been learning English for three months.",
                 "bn": "অনুশীলন 56: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26452,7 +26452,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 57: I have been learning English for three months.",
                 "bn": "অনুশীলন 57: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26468,7 +26468,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 58: I have been learning English for three months.",
                 "bn": "অনুশীলন 58: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26484,7 +26484,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 59: I have been learning English for three months.",
                 "bn": "অনুশীলন 59: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26500,7 +26500,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 60: I have been learning English for three months.",
                 "bn": "অনুশীলন 60: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26516,7 +26516,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 61: I have been learning English for three months.",
                 "bn": "অনুশীলন 61: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26532,7 +26532,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 62: I have been learning English for three months.",
                 "bn": "অনুশীলন 62: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26548,7 +26548,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 63: I have been learning English for three months.",
                 "bn": "অনুশীলন 63: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26564,7 +26564,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 64: I have been learning English for three months.",
                 "bn": "অনুশীলন 64: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26580,7 +26580,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 65: I have been learning English for three months.",
                 "bn": "অনুশীলন 65: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26596,7 +26596,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 66: I have been learning English for three months.",
                 "bn": "অনুশীলন 66: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26612,7 +26612,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 67: I have been learning English for three months.",
                 "bn": "অনুশীলন 67: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26628,7 +26628,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 68: I have been learning English for three months.",
                 "bn": "অনুশীলন 68: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26644,7 +26644,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 69: I have been learning English for three months.",
                 "bn": "অনুশীলন 69: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26660,7 +26660,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 70: I have been learning English for three months.",
                 "bn": "অনুশীলন 70: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26676,7 +26676,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 71: I have been learning English for three months.",
                 "bn": "অনুশীলন 71: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26692,7 +26692,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 72: I have been learning English for three months.",
                 "bn": "অনুশীলন 72: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26708,7 +26708,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 73: I have been learning English for three months.",
                 "bn": "অনুশীলন 73: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26724,7 +26724,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 74: I have been learning English for three months.",
                 "bn": "অনুশীলন 74: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26740,7 +26740,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 75: I have been learning English for three months.",
                 "bn": "অনুশীলন 75: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26756,7 +26756,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 76: I have been learning English for three months.",
                 "bn": "অনুশীলন 76: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26772,7 +26772,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 77: I have been learning English for three months.",
                 "bn": "অনুশীলন 77: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26788,7 +26788,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 78: I have been learning English for three months.",
                 "bn": "অনুশীলন 78: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26804,7 +26804,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 79: I have been learning English for three months.",
                 "bn": "অনুশীলন 79: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26820,7 +26820,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 80: I have been learning English for three months.",
                 "bn": "অনুশীলন 80: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26836,7 +26836,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 81: I have been learning English for three months.",
                 "bn": "অনুশীলন 81: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26852,7 +26852,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 82: I have been learning English for three months.",
                 "bn": "অনুশীলন 82: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26868,7 +26868,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 83: I have been learning English for three months.",
                 "bn": "অনুশীলন 83: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26884,7 +26884,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 84: I have been learning English for three months.",
                 "bn": "অনুশীলন 84: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26900,7 +26900,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 85: I have been learning English for three months.",
                 "bn": "অনুশীলন 85: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26916,7 +26916,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 86: I have been learning English for three months.",
                 "bn": "অনুশীলন 86: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26932,7 +26932,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 87: I have been learning English for three months.",
                 "bn": "অনুশীলন 87: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26948,7 +26948,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 88: I have been learning English for three months.",
                 "bn": "অনুশীলন 88: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26964,7 +26964,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 89: I have been learning English for three months.",
                 "bn": "অনুশীলন 89: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26980,7 +26980,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 90: I have been learning English for three months.",
                 "bn": "অনুশীলন 90: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -26996,7 +26996,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 91: I have been learning English for three months.",
                 "bn": "অনুশীলন 91: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -27012,7 +27012,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 92: I have been learning English for three months.",
                 "bn": "অনুশীলন 92: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -27028,7 +27028,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 93: I have been learning English for three months.",
                 "bn": "অনুশীলন 93: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -27044,7 +27044,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 94: I have been learning English for three months.",
                 "bn": "অনুশীলন 94: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -27060,7 +27060,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 95: I have been learning English for three months.",
                 "bn": "অনুশীলন 95: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -27076,7 +27076,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 96: I have been learning English for three months.",
                 "bn": "অনুশীলন 96: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -27092,7 +27092,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 97: I have been learning English for three months.",
                 "bn": "অনুশীলন 97: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -27108,7 +27108,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 98: I have been learning English for three months.",
                 "bn": "অনুশীলন 98: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -27124,7 +27124,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 99: I have been learning English for three months.",
                 "bn": "অনুশীলন 99: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -27140,7 +27140,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 100: I have been learning English for three months.",
                 "bn": "অনুশীলন 100: আমি তিন মাস ধরে ইংরেজি শিখছি।",
                 "ipa": "/aɪ hæv biːn ˈlɜːnɪŋ ˈɪŋɡlɪʃ fɔː θriː mʌnθs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I have been learning English for three months.",
@@ -27158,7 +27158,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 1: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 1: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27174,7 +27174,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 2: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 2: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27190,7 +27190,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 3: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 3: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27206,7 +27206,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 4: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 4: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27222,7 +27222,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 5: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 5: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27238,7 +27238,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 6: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 6: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27254,7 +27254,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 7: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 7: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27270,7 +27270,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 8: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 8: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27286,7 +27286,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 9: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 9: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27302,7 +27302,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 10: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 10: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27318,7 +27318,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 11: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 11: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27334,7 +27334,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 12: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 12: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27350,7 +27350,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 13: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 13: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27366,7 +27366,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 14: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 14: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27382,7 +27382,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 15: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 15: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27398,7 +27398,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 16: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 16: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27414,7 +27414,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 17: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 17: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27430,7 +27430,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 18: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 18: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27446,7 +27446,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 19: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 19: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27462,7 +27462,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 20: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 20: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27478,7 +27478,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 21: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 21: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27494,7 +27494,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 22: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 22: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27510,7 +27510,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 23: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 23: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27526,7 +27526,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 24: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 24: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27542,7 +27542,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 25: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 25: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27558,7 +27558,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 26: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 26: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27574,7 +27574,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 27: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 27: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27590,7 +27590,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 28: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 28: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27606,7 +27606,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 29: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 29: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27622,7 +27622,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 30: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 30: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27638,7 +27638,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 31: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 31: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27654,7 +27654,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 32: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 32: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27670,7 +27670,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 33: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 33: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27686,7 +27686,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 34: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 34: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27702,7 +27702,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 35: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 35: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27718,7 +27718,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 36: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 36: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27734,7 +27734,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 37: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 37: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27750,7 +27750,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 38: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 38: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27766,7 +27766,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 39: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 39: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27782,7 +27782,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 40: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 40: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27798,7 +27798,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 41: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 41: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27814,7 +27814,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 42: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 42: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27830,7 +27830,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 43: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 43: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27846,7 +27846,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 44: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 44: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27862,7 +27862,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 45: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 45: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27878,7 +27878,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 46: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 46: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27894,7 +27894,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 47: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 47: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27910,7 +27910,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 48: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 48: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27926,7 +27926,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 49: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 49: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27942,7 +27942,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 50: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 50: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27958,7 +27958,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 51: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 51: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27974,7 +27974,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 52: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 52: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -27990,7 +27990,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 53: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 53: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28006,7 +28006,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 54: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 54: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28022,7 +28022,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 55: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 55: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28038,7 +28038,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 56: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 56: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28054,7 +28054,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 57: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 57: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28070,7 +28070,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 58: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 58: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28086,7 +28086,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 59: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 59: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28102,7 +28102,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 60: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 60: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28118,7 +28118,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 61: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 61: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28134,7 +28134,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 62: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 62: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28150,7 +28150,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 63: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 63: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28166,7 +28166,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 64: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 64: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28182,7 +28182,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 65: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 65: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28198,7 +28198,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 66: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 66: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28214,7 +28214,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 67: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 67: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28230,7 +28230,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 68: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 68: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28246,7 +28246,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 69: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 69: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28262,7 +28262,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 70: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 70: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28278,7 +28278,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 71: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 71: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28294,7 +28294,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 72: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 72: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28310,7 +28310,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 73: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 73: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28326,7 +28326,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 74: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 74: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28342,7 +28342,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 75: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 75: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28358,7 +28358,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 76: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 76: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28374,7 +28374,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 77: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 77: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28390,7 +28390,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 78: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 78: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28406,7 +28406,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 79: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 79: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28422,7 +28422,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 80: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 80: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28438,7 +28438,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 81: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 81: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28454,7 +28454,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 82: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 82: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28470,7 +28470,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 83: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 83: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28486,7 +28486,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 84: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 84: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28502,7 +28502,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 85: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 85: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28518,7 +28518,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 86: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 86: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28534,7 +28534,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 87: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 87: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28550,7 +28550,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 88: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 88: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28566,7 +28566,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 89: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 89: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28582,7 +28582,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 90: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 90: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28598,7 +28598,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 91: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 91: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28614,7 +28614,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 92: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 92: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28630,7 +28630,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 93: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 93: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28646,7 +28646,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 94: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 94: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28662,7 +28662,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 95: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 95: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28678,7 +28678,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 96: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 96: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28694,7 +28694,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 97: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 97: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28710,7 +28710,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 98: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 98: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28726,7 +28726,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 99: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 99: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28742,7 +28742,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 100: I am reading now, but I have been reading this book for two days.",
                 "bn": "অনুশীলন 100: আমি এখন পড়ছি, তবে আমি এই বইটি দুই দিন ধরে পড়ছি।",
                 "ipa": "/aɪ æm ˈriːdɪŋ naʊ bʌt aɪ hæv biːn ˈriːdɪŋ ðɪs bʊk fɔː tuː deɪz/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I am reading now, but I have been reading this book for two days.",
@@ -28760,7 +28760,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 1: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 1: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28776,7 +28776,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 2: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 2: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28792,7 +28792,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 3: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 3: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28808,7 +28808,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 4: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 4: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28824,7 +28824,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 5: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 5: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28840,7 +28840,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 6: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 6: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28856,7 +28856,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 7: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 7: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28872,7 +28872,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 8: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 8: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28888,7 +28888,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 9: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 9: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28904,7 +28904,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 10: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 10: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28920,7 +28920,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 11: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 11: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28936,7 +28936,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 12: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 12: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28952,7 +28952,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 13: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 13: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28968,7 +28968,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 14: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 14: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -28984,7 +28984,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 15: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 15: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29000,7 +29000,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 16: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 16: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29016,7 +29016,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 17: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 17: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29032,7 +29032,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 18: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 18: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29048,7 +29048,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 19: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 19: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29064,7 +29064,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 20: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 20: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29080,7 +29080,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 21: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 21: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29096,7 +29096,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 22: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 22: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29112,7 +29112,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 23: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 23: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29128,7 +29128,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 24: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 24: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29144,7 +29144,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 25: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 25: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29160,7 +29160,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 26: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 26: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29176,7 +29176,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 27: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 27: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29192,7 +29192,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 28: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 28: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29208,7 +29208,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 29: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 29: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29224,7 +29224,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 30: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 30: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29240,7 +29240,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 31: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 31: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29256,7 +29256,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 32: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 32: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29272,7 +29272,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 33: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 33: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29288,7 +29288,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 34: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 34: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29304,7 +29304,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 35: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 35: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29320,7 +29320,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 36: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 36: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29336,7 +29336,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 37: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 37: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29352,7 +29352,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 38: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 38: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29368,7 +29368,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 39: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 39: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29384,7 +29384,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 40: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 40: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29400,7 +29400,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 41: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 41: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29416,7 +29416,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 42: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 42: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29432,7 +29432,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 43: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 43: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29448,7 +29448,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 44: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 44: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29464,7 +29464,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 45: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 45: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29480,7 +29480,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 46: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 46: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29496,7 +29496,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 47: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 47: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29512,7 +29512,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 48: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 48: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29528,7 +29528,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 49: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 49: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29544,7 +29544,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 50: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 50: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29560,7 +29560,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 51: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 51: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29576,7 +29576,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 52: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 52: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29592,7 +29592,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 53: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 53: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29608,7 +29608,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 54: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 54: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29624,7 +29624,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 55: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 55: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29640,7 +29640,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 56: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 56: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29656,7 +29656,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 57: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 57: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29672,7 +29672,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 58: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 58: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29688,7 +29688,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 59: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 59: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29704,7 +29704,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 60: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 60: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29720,7 +29720,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 61: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 61: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29736,7 +29736,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 62: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 62: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29752,7 +29752,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 63: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 63: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29768,7 +29768,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 64: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 64: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29784,7 +29784,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 65: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 65: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29800,7 +29800,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 66: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 66: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29816,7 +29816,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 67: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 67: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29832,7 +29832,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 68: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 68: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29848,7 +29848,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 69: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 69: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29864,7 +29864,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 70: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 70: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29880,7 +29880,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 71: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 71: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29896,7 +29896,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 72: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 72: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29912,7 +29912,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 73: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 73: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29928,7 +29928,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 74: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 74: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29944,7 +29944,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 75: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 75: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29960,7 +29960,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 76: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 76: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29976,7 +29976,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 77: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 77: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -29992,7 +29992,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 78: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 78: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30008,7 +30008,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 79: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 79: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30024,7 +30024,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 80: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 80: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30040,7 +30040,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 81: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 81: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30056,7 +30056,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 82: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 82: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30072,7 +30072,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 83: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 83: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30088,7 +30088,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 84: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 84: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30104,7 +30104,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 85: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 85: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30120,7 +30120,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 86: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 86: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30136,7 +30136,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 87: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 87: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30152,7 +30152,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 88: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 88: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30168,7 +30168,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 89: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 89: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30184,7 +30184,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 90: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 90: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30200,7 +30200,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 91: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 91: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30216,7 +30216,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 92: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 92: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30232,7 +30232,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 93: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 93: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30248,7 +30248,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 94: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 94: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30264,7 +30264,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 95: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 95: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30280,7 +30280,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 96: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 96: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30296,7 +30296,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 97: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 97: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30312,7 +30312,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 98: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 98: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30328,7 +30328,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 99: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 99: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30344,7 +30344,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 100: I visited London in 2022, but I have visited many other countries too.",
                 "bn": "অনুশীলন 100: আমি ২০২২ সালে লন্ডন গিয়েছিলাম, তবে আমি আরও অনেক দেশেও ভ্রমণ করেছি।",
                 "ipa": "/aɪ ˈvɪzɪtɪd ˈlʌndən ɪn 2022 bʌt aɪ hæv ˈvɪzɪtɪd ˈmeni ˈʌðə ˈkʌntriz tuː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I visited London in 2022, but I have visited many other countries too.",
@@ -30362,7 +30362,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 1: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 1: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30378,7 +30378,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 2: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 2: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30394,7 +30394,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 3: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 3: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30410,7 +30410,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 4: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 4: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30426,7 +30426,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 5: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 5: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30442,7 +30442,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 6: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 6: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30458,7 +30458,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 7: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 7: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30474,7 +30474,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 8: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 8: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30490,7 +30490,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 9: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 9: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30506,7 +30506,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 10: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 10: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30522,7 +30522,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 11: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 11: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30538,7 +30538,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 12: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 12: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30554,7 +30554,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 13: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 13: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30570,7 +30570,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 14: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 14: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30586,7 +30586,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 15: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 15: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30602,7 +30602,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 16: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 16: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30618,7 +30618,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 17: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 17: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30634,7 +30634,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 18: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 18: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30650,7 +30650,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 19: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 19: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30666,7 +30666,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 20: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 20: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30682,7 +30682,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 21: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 21: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30698,7 +30698,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 22: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 22: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30714,7 +30714,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 23: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 23: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30730,7 +30730,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 24: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 24: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30746,7 +30746,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 25: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 25: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30762,7 +30762,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 26: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 26: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30778,7 +30778,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 27: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 27: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30794,7 +30794,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 28: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 28: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30810,7 +30810,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 29: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 29: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30826,7 +30826,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 30: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 30: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30842,7 +30842,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 31: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 31: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30858,7 +30858,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 32: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 32: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30874,7 +30874,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 33: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 33: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30890,7 +30890,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 34: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 34: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30906,7 +30906,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 35: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 35: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30922,7 +30922,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 36: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 36: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30938,7 +30938,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 37: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 37: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30954,7 +30954,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 38: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 38: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30970,7 +30970,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 39: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 39: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -30986,7 +30986,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 40: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 40: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31002,7 +31002,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 41: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 41: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31018,7 +31018,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 42: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 42: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31034,7 +31034,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 43: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 43: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31050,7 +31050,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 44: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 44: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31066,7 +31066,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 45: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 45: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31082,7 +31082,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 46: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 46: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31098,7 +31098,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 47: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 47: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31114,7 +31114,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 48: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 48: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31130,7 +31130,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 49: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 49: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31146,7 +31146,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 50: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 50: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31162,7 +31162,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 51: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 51: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31178,7 +31178,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 52: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 52: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31194,7 +31194,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 53: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 53: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31210,7 +31210,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 54: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 54: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31226,7 +31226,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 55: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 55: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31242,7 +31242,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 56: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 56: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31258,7 +31258,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 57: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 57: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31274,7 +31274,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 58: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 58: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31290,7 +31290,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 59: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 59: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31306,7 +31306,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 60: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 60: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31322,7 +31322,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 61: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 61: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31338,7 +31338,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 62: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 62: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31354,7 +31354,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 63: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 63: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31370,7 +31370,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 64: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 64: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31386,7 +31386,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 65: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 65: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31402,7 +31402,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 66: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 66: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31418,7 +31418,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 67: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 67: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31434,7 +31434,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 68: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 68: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31450,7 +31450,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 69: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 69: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31466,7 +31466,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 70: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 70: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31482,7 +31482,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 71: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 71: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31498,7 +31498,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 72: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 72: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31514,7 +31514,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 73: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 73: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31530,7 +31530,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 74: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 74: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31546,7 +31546,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 75: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 75: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31562,7 +31562,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 76: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 76: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31578,7 +31578,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 77: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 77: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31594,7 +31594,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 78: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 78: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31610,7 +31610,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 79: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 79: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31626,7 +31626,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 80: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 80: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31642,7 +31642,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 81: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 81: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31658,7 +31658,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 82: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 82: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31674,7 +31674,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 83: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 83: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31690,7 +31690,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 84: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 84: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31706,7 +31706,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 85: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 85: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31722,7 +31722,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 86: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 86: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31738,7 +31738,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 87: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 87: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31754,7 +31754,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 88: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 88: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31770,7 +31770,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 89: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 89: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31786,7 +31786,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 90: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 90: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31802,7 +31802,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 91: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 91: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31818,7 +31818,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 92: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 92: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31834,7 +31834,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 93: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 93: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31850,7 +31850,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 94: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 94: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31866,7 +31866,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 95: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 95: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31882,7 +31882,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 96: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 96: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31898,7 +31898,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 97: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 97: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31914,7 +31914,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 98: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 98: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31930,7 +31930,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 99: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 99: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31946,7 +31946,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 100: I was cooking dinner when the doorbell rang suddenly.",
                 "bn": "অনুশীলন 100: আমি যখন রাতের খাবার রান্না করছিলাম তখন হঠাৎ দরজার বেল বেজে উঠল।",
                 "ipa": "/aɪ wəz ˈkʊkɪŋ ˈdɪnər wen ðə ˈdɔːbel ræŋ ˈsʌdənli/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. I was cooking dinner when the doorbell rang suddenly.",
@@ -31964,7 +31964,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 1: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 1: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -31980,7 +31980,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 2: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 2: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -31996,7 +31996,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 3: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 3: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32012,7 +32012,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 4: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 4: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32028,7 +32028,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 5: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 5: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32044,7 +32044,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 6: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 6: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32060,7 +32060,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 7: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 7: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32076,7 +32076,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 8: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 8: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32092,7 +32092,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 9: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 9: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32108,7 +32108,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 10: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 10: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32124,7 +32124,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 11: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 11: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32140,7 +32140,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 12: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 12: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32156,7 +32156,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 13: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 13: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32172,7 +32172,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 14: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 14: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32188,7 +32188,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 15: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 15: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32204,7 +32204,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 16: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 16: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32220,7 +32220,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 17: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 17: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32236,7 +32236,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 18: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 18: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32252,7 +32252,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 19: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 19: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32268,7 +32268,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 20: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 20: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32284,7 +32284,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 21: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 21: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32300,7 +32300,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 22: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 22: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32316,7 +32316,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 23: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 23: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32332,7 +32332,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 24: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 24: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32348,7 +32348,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 25: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 25: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32364,7 +32364,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 26: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 26: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32380,7 +32380,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 27: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 27: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32396,7 +32396,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 28: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 28: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32412,7 +32412,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 29: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 29: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32428,7 +32428,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 30: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 30: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32444,7 +32444,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 31: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 31: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32460,7 +32460,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 32: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 32: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32476,7 +32476,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 33: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 33: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32492,7 +32492,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 34: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 34: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32508,7 +32508,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 35: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 35: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32524,7 +32524,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 36: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 36: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32540,7 +32540,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 37: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 37: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32556,7 +32556,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 38: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 38: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32572,7 +32572,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 39: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 39: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32588,7 +32588,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 40: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 40: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32604,7 +32604,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 41: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 41: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32620,7 +32620,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 42: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 42: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32636,7 +32636,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 43: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 43: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32652,7 +32652,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 44: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 44: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32668,7 +32668,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 45: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 45: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32684,7 +32684,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 46: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 46: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32700,7 +32700,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 47: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 47: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32716,7 +32716,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 48: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 48: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32732,7 +32732,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 49: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 49: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32748,7 +32748,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 50: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 50: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32764,7 +32764,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 51: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 51: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32780,7 +32780,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 52: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 52: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32796,7 +32796,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 53: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 53: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32812,7 +32812,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 54: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 54: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32828,7 +32828,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 55: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 55: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32844,7 +32844,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 56: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 56: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32860,7 +32860,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 57: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 57: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32876,7 +32876,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 58: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 58: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32892,7 +32892,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 59: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 59: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32908,7 +32908,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 60: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 60: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32924,7 +32924,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 61: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 61: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32940,7 +32940,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 62: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 62: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32956,7 +32956,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 63: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 63: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32972,7 +32972,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 64: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 64: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -32988,7 +32988,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 65: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 65: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33004,7 +33004,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 66: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 66: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33020,7 +33020,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 67: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 67: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33036,7 +33036,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 68: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 68: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33052,7 +33052,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 69: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 69: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33068,7 +33068,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 70: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 70: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33084,7 +33084,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 71: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 71: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33100,7 +33100,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 72: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 72: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33116,7 +33116,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 73: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 73: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33132,7 +33132,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 74: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 74: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33148,7 +33148,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 75: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 75: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33164,7 +33164,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 76: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 76: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33180,7 +33180,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 77: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 77: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33196,7 +33196,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 78: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 78: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33212,7 +33212,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 79: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 79: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33228,7 +33228,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 80: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 80: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33244,7 +33244,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 81: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 81: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33260,7 +33260,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 82: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 82: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33276,7 +33276,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 83: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 83: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33292,7 +33292,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 84: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 84: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33308,7 +33308,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 85: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 85: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33324,7 +33324,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 86: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 86: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33340,7 +33340,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 87: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 87: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33356,7 +33356,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 88: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 88: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33372,7 +33372,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 89: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 89: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33388,7 +33388,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 90: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 90: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33404,7 +33404,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 91: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 91: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33420,7 +33420,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 92: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 92: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33436,7 +33436,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 93: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 93: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33452,7 +33452,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 94: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 94: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33468,7 +33468,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 95: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 95: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33484,7 +33484,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 96: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 96: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33500,7 +33500,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 97: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 97: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33516,7 +33516,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 98: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 98: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33532,7 +33532,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 99: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 99: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33548,7 +33548,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 100: The patient had recovered before the doctor arrived.",
                 "bn": "অনুশীলন 100: ডাক্তার আসার পূর্বেই রোগীটি সুস্থ হয়ে উঠেছিল।",
                 "ipa": "/ðə ˈpeɪʃnt hæd rɪˈkʌvəd bɪˈfɔː ðə ˈdɒktər əˈraɪvd/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The patient had recovered before the doctor arrived.",
@@ -33566,7 +33566,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 1: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 1: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33582,7 +33582,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 2: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 2: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33598,7 +33598,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 3: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 3: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33614,7 +33614,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 4: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 4: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33630,7 +33630,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 5: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 5: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33646,7 +33646,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 6: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 6: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33662,7 +33662,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 7: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 7: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33678,7 +33678,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 8: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 8: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33694,7 +33694,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 9: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 9: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33710,7 +33710,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 10: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 10: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33726,7 +33726,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 11: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 11: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33742,7 +33742,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 12: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 12: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33758,7 +33758,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 13: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 13: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33774,7 +33774,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 14: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 14: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33790,7 +33790,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 15: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 15: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33806,7 +33806,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 16: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 16: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33822,7 +33822,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 17: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 17: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33838,7 +33838,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 18: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 18: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33854,7 +33854,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 19: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 19: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33870,7 +33870,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 20: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 20: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33886,7 +33886,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 21: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 21: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33902,7 +33902,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 22: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 22: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33918,7 +33918,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 23: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 23: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33934,7 +33934,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 24: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 24: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33950,7 +33950,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 25: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 25: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33966,7 +33966,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 26: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 26: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33982,7 +33982,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 27: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 27: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -33998,7 +33998,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 28: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 28: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34014,7 +34014,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 29: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 29: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34030,7 +34030,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 30: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 30: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34046,7 +34046,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 31: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 31: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34062,7 +34062,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 32: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 32: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34078,7 +34078,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 33: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 33: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34094,7 +34094,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 34: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 34: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34110,7 +34110,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 35: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 35: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34126,7 +34126,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 36: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 36: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34142,7 +34142,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 37: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 37: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34158,7 +34158,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 38: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 38: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34174,7 +34174,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 39: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 39: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34190,7 +34190,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 40: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 40: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34206,7 +34206,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 41: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 41: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34222,7 +34222,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 42: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 42: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34238,7 +34238,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 43: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 43: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34254,7 +34254,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 44: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 44: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34270,7 +34270,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 45: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 45: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34286,7 +34286,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 46: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 46: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34302,7 +34302,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 47: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 47: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34318,7 +34318,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 48: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 48: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34334,7 +34334,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 49: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 49: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34350,7 +34350,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 50: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 50: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34366,7 +34366,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 51: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 51: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34382,7 +34382,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 52: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 52: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34398,7 +34398,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 53: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 53: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34414,7 +34414,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 54: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 54: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34430,7 +34430,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 55: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 55: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34446,7 +34446,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 56: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 56: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34462,7 +34462,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 57: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 57: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34478,7 +34478,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 58: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 58: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34494,7 +34494,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 59: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 59: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34510,7 +34510,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 60: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 60: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34526,7 +34526,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 61: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 61: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34542,7 +34542,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 62: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 62: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34558,7 +34558,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 63: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 63: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34574,7 +34574,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 64: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 64: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34590,7 +34590,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 65: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 65: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34606,7 +34606,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 66: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 66: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34622,7 +34622,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 67: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 67: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34638,7 +34638,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 68: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 68: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34654,7 +34654,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 69: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 69: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34670,7 +34670,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 70: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 70: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34686,7 +34686,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 71: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 71: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34702,7 +34702,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 72: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 72: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34718,7 +34718,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 73: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 73: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34734,7 +34734,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 74: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 74: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34750,7 +34750,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 75: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 75: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34766,7 +34766,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 76: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 76: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34782,7 +34782,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 77: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 77: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34798,7 +34798,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 78: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 78: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34814,7 +34814,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 79: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 79: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34830,7 +34830,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 80: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 80: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34846,7 +34846,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 81: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 81: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34862,7 +34862,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 82: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 82: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34878,7 +34878,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 83: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 83: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34894,7 +34894,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 84: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 84: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34910,7 +34910,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 85: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 85: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34926,7 +34926,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 86: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 86: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34942,7 +34942,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 87: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 87: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34958,7 +34958,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 88: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 88: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34974,7 +34974,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 89: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 89: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -34990,7 +34990,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 90: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 90: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -35006,7 +35006,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 91: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 91: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -35022,7 +35022,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 92: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 92: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -35038,7 +35038,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 93: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 93: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -35054,7 +35054,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 94: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 94: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -35070,7 +35070,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 95: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 95: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -35086,7 +35086,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 96: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 96: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -35102,7 +35102,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 97: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 97: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -35118,7 +35118,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 98: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 98: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -35134,7 +35134,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 99: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 99: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -35150,7 +35150,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 100: She had been working for six hours before she finally took a break.",
                 "bn": "অনুশীলন 100: অবশেষে একটি বিরতি নেওয়ার আগ পর্যন্ত সে ছয় ঘণ্টা ধরে কাজ করছিল।",
                 "ipa": "/ʃiː hæd biːn ˈwɜːkɪŋ fɔː sɪks ˈaʊəz bɪˈfɔː ʃiː ˈfaɪnəli tʊk ə breɪk/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. She had been working for six hours before she finally took a break.",
@@ -35168,7 +35168,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 1: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 1: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35184,7 +35184,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 2: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 2: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35200,7 +35200,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 3: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 3: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35216,7 +35216,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 4: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 4: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35232,7 +35232,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 5: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 5: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35248,7 +35248,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 6: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 6: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35264,7 +35264,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 7: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 7: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35280,7 +35280,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 8: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 8: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35296,7 +35296,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 9: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 9: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35312,7 +35312,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 10: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 10: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35328,7 +35328,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 11: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 11: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35344,7 +35344,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 12: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 12: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35360,7 +35360,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 13: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 13: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35376,7 +35376,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 14: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 14: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35392,7 +35392,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 15: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 15: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35408,7 +35408,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 16: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 16: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35424,7 +35424,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 17: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 17: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35440,7 +35440,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 18: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 18: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35456,7 +35456,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 19: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 19: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35472,7 +35472,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 20: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 20: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35488,7 +35488,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 21: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 21: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35504,7 +35504,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 22: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 22: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35520,7 +35520,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 23: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 23: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35536,7 +35536,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 24: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 24: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35552,7 +35552,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 25: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 25: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35568,7 +35568,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 26: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 26: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35584,7 +35584,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 27: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 27: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35600,7 +35600,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 28: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 28: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35616,7 +35616,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 29: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 29: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35632,7 +35632,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 30: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 30: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35648,7 +35648,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 31: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 31: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35664,7 +35664,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 32: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 32: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35680,7 +35680,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 33: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 33: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35696,7 +35696,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 34: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 34: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35712,7 +35712,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 35: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 35: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35728,7 +35728,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 36: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 36: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35744,7 +35744,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 37: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 37: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35760,7 +35760,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 38: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 38: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35776,7 +35776,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 39: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 39: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35792,7 +35792,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 40: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 40: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35808,7 +35808,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 41: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 41: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35824,7 +35824,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 42: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 42: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35840,7 +35840,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 43: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 43: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35856,7 +35856,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 44: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 44: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35872,7 +35872,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 45: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 45: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35888,7 +35888,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 46: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 46: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35904,7 +35904,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 47: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 47: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35920,7 +35920,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 48: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 48: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35936,7 +35936,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 49: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 49: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35952,7 +35952,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 50: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 50: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35968,7 +35968,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 51: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 51: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -35984,7 +35984,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 52: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 52: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36000,7 +36000,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 53: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 53: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36016,7 +36016,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 54: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 54: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36032,7 +36032,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 55: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 55: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36048,7 +36048,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 56: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 56: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36064,7 +36064,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 57: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 57: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36080,7 +36080,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 58: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 58: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36096,7 +36096,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 59: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 59: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36112,7 +36112,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 60: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 60: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36128,7 +36128,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 61: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 61: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36144,7 +36144,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 62: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 62: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36160,7 +36160,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 63: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 63: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36176,7 +36176,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 64: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 64: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36192,7 +36192,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 65: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 65: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36208,7 +36208,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 66: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 66: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36224,7 +36224,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 67: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 67: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36240,7 +36240,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 68: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 68: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36256,7 +36256,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 69: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 69: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36272,7 +36272,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 70: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 70: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36288,7 +36288,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 71: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 71: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36304,7 +36304,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 72: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 72: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36320,7 +36320,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 73: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 73: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36336,7 +36336,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 74: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 74: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36352,7 +36352,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 75: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 75: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36368,7 +36368,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 76: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 76: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36384,7 +36384,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 77: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 77: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36400,7 +36400,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 78: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 78: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36416,7 +36416,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 79: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 79: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36432,7 +36432,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 80: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 80: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36448,7 +36448,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 81: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 81: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36464,7 +36464,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 82: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 82: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36480,7 +36480,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 83: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 83: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36496,7 +36496,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 84: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 84: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36512,7 +36512,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 85: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 85: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36528,7 +36528,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 86: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 86: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36544,7 +36544,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 87: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 87: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36560,7 +36560,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 88: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 88: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36576,7 +36576,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 89: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 89: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36592,7 +36592,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 90: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 90: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36608,7 +36608,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 91: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 91: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36624,7 +36624,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 92: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 92: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36640,7 +36640,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 93: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 93: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36656,7 +36656,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 94: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 94: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36672,7 +36672,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 95: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 95: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36688,7 +36688,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 96: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 96: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36704,7 +36704,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 97: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 97: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36720,7 +36720,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 98: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 98: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36736,7 +36736,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 99: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 99: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36752,7 +36752,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 100: This time tomorrow, I will be flying to Singapore.",
                 "bn": "অনুশীলন 100: আগামীকাল এই সময়ে, আমি সিঙ্গাপুরের উদ্দেশ্যে বিমানে উড়তে থাকব।",
                 "ipa": "/ðɪs taɪm təˈmɒrəʊ aɪ wɪl biː ˈflaɪɪŋ tə ˈsɪŋəpɔː/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. This time tomorrow, I will be flying to Singapore.",
@@ -36768,13 +36768,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 1: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 1: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 1: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36784,13 +36784,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 2: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 2: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 2: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36800,13 +36800,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 3: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 3: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 3: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36816,13 +36816,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 4: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 4: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 4: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36832,13 +36832,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 5: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 5: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 5: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36848,13 +36848,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 6: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 6: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 6: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36864,13 +36864,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 7: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 7: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 7: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36880,13 +36880,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 8: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 8: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 8: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36896,13 +36896,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 9: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 9: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 9: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36912,13 +36912,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 10: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 10: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 10: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36928,13 +36928,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 11: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 11: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 11: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36944,13 +36944,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 12: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 12: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 12: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36960,13 +36960,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 13: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 13: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 13: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36976,13 +36976,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 14: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 14: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 14: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -36992,13 +36992,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 15: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 15: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 15: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37008,13 +37008,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 16: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 16: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 16: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37024,13 +37024,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 17: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 17: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 17: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37040,13 +37040,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 18: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 18: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 18: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37056,13 +37056,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 19: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 19: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 19: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37072,13 +37072,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 20: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 20: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 20: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37088,13 +37088,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 21: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 21: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 21: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37104,13 +37104,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 22: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 22: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 22: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37120,13 +37120,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 23: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 23: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 23: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37136,13 +37136,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 24: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 24: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 24: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37152,13 +37152,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 25: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 25: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 25: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37168,13 +37168,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 26: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 26: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 26: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37184,13 +37184,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 27: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 27: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 27: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37200,13 +37200,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 28: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 28: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 28: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37216,13 +37216,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 29: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 29: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 29: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37232,13 +37232,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 30: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 30: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 30: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37248,13 +37248,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 31: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 31: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 31: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37264,13 +37264,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 32: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 32: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 32: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37280,13 +37280,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 33: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 33: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 33: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37296,13 +37296,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 34: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 34: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 34: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37312,13 +37312,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 35: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 35: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 35: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37328,13 +37328,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 36: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 36: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 36: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37344,13 +37344,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 37: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 37: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 37: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37360,13 +37360,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 38: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 38: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 38: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37376,13 +37376,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 39: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 39: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 39: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37392,13 +37392,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 40: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 40: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 40: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37408,13 +37408,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 41: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 41: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 41: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37424,13 +37424,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 42: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 42: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 42: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37440,13 +37440,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 43: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 43: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 43: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37456,13 +37456,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 44: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 44: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 44: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37472,13 +37472,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 45: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 45: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 45: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37488,13 +37488,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 46: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 46: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 46: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37504,13 +37504,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 47: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 47: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 47: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37520,13 +37520,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 48: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 48: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 48: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37536,13 +37536,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 49: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 49: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 49: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37552,13 +37552,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 50: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 50: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 50: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37568,13 +37568,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 51: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 51: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 51: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37584,13 +37584,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 52: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 52: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 52: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37600,13 +37600,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 53: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 53: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 53: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37616,13 +37616,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 54: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 54: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 54: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37632,13 +37632,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 55: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 55: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 55: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37648,13 +37648,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 56: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 56: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 56: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37664,13 +37664,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 57: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 57: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 57: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37680,13 +37680,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 58: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 58: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 58: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37696,13 +37696,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 59: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 59: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 59: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37712,13 +37712,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 60: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 60: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 60: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37728,13 +37728,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 61: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 61: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 61: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37744,13 +37744,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 62: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 62: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 62: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37760,13 +37760,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 63: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 63: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 63: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37776,13 +37776,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 64: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 64: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 64: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37792,13 +37792,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 65: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 65: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 65: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37808,13 +37808,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 66: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 66: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 66: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37824,13 +37824,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 67: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 67: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 67: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37840,13 +37840,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 68: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 68: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 68: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37856,13 +37856,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 69: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 69: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 69: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37872,13 +37872,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 70: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 70: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 70: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37888,13 +37888,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 71: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 71: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 71: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37904,13 +37904,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 72: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 72: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 72: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37920,13 +37920,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 73: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 73: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 73: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37936,13 +37936,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 74: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 74: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 74: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37952,13 +37952,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 75: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 75: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 75: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37968,13 +37968,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 76: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 76: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 76: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -37984,13 +37984,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 77: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 77: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 77: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38000,13 +38000,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 78: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 78: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 78: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38016,13 +38016,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 79: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 79: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 79: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38032,13 +38032,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 80: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 80: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 80: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38048,13 +38048,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 81: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 81: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 81: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38064,13 +38064,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 82: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 82: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 82: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38080,13 +38080,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 83: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 83: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 83: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38096,13 +38096,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 84: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 84: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 84: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38112,13 +38112,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 85: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 85: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 85: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38128,13 +38128,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 86: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 86: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 86: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38144,13 +38144,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 87: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 87: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 87: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38160,13 +38160,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 88: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 88: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 88: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38176,13 +38176,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 89: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 89: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 89: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38192,13 +38192,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 90: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 90: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 90: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38208,13 +38208,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 91: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 91: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 91: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38224,13 +38224,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 92: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 92: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 92: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38240,13 +38240,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 93: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 93: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 93: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38256,13 +38256,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 94: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 94: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 94: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38272,13 +38272,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 95: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 95: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 95: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38288,13 +38288,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 96: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 96: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 96: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38304,13 +38304,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Daily Life",
             "q": {
                 "en": "Drill 97: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 97: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 97: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38320,13 +38320,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Work & Study",
             "q": {
                 "en": "Drill 98: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 98: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 98: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38336,13 +38336,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Feelings & Thoughts",
             "q": {
                 "en": "Drill 99: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 99: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 99: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38352,13 +38352,13 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
             "category": "Future & Experience",
             "q": {
                 "en": "Drill 100: By next year, I will have mastered fluent Spoken English.",
-                "bn": "অনুশীলন 100: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "অনুশীলন 100: আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. By next year, I will have mastered fluent Spoken English.",
-                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন ইংলিশে দক্ষতা অর্জন করে ফেলব।",
+                "bn": "হ্যাঁ, অবশ্যই। আগামী বছরের মধ্যে, আমি অনর্গল স্পোকেন English-এ দক্ষতা অর্জন করে ফেলব।",
                 "ipa": "/baɪ nekst jɪər aɪ wɪl hæv ˈmɑːstəd ˈfluːənt ˈspəʊkən ˈɪŋɡlɪʃ/",
                 "bn_pron": "ইয়েস অ্যাবসলিউটলি।"
             }
@@ -38372,7 +38372,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 1: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 1: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38388,7 +38388,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 2: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 2: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38404,7 +38404,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 3: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 3: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38420,7 +38420,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 4: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 4: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38436,7 +38436,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 5: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 5: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38452,7 +38452,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 6: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 6: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38468,7 +38468,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 7: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 7: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38484,7 +38484,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 8: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 8: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38500,7 +38500,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 9: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 9: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38516,7 +38516,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 10: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 10: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38532,7 +38532,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 11: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 11: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38548,7 +38548,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 12: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 12: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38564,7 +38564,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 13: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 13: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38580,7 +38580,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 14: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 14: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38596,7 +38596,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 15: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 15: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38612,7 +38612,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 16: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 16: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38628,7 +38628,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 17: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 17: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38644,7 +38644,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 18: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 18: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38660,7 +38660,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 19: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 19: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38676,7 +38676,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 20: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 20: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38692,7 +38692,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 21: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 21: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38708,7 +38708,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 22: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 22: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38724,7 +38724,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 23: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 23: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38740,7 +38740,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 24: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 24: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38756,7 +38756,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 25: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 25: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38772,7 +38772,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 26: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 26: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38788,7 +38788,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 27: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 27: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38804,7 +38804,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 28: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 28: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38820,7 +38820,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 29: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 29: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38836,7 +38836,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 30: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 30: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38852,7 +38852,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 31: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 31: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38868,7 +38868,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 32: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 32: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38884,7 +38884,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 33: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 33: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38900,7 +38900,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 34: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 34: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38916,7 +38916,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 35: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 35: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38932,7 +38932,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 36: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 36: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38948,7 +38948,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 37: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 37: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38964,7 +38964,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 38: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 38: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38980,7 +38980,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 39: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 39: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -38996,7 +38996,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 40: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 40: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39012,7 +39012,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 41: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 41: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39028,7 +39028,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 42: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 42: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39044,7 +39044,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 43: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 43: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39060,7 +39060,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 44: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 44: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39076,7 +39076,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 45: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 45: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39092,7 +39092,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 46: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 46: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39108,7 +39108,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 47: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 47: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39124,7 +39124,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 48: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 48: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39140,7 +39140,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 49: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 49: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39156,7 +39156,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 50: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 50: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39172,7 +39172,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 51: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 51: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39188,7 +39188,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 52: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 52: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39204,7 +39204,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 53: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 53: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39220,7 +39220,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 54: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 54: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39236,7 +39236,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 55: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 55: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39252,7 +39252,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 56: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 56: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39268,7 +39268,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 57: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 57: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39284,7 +39284,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 58: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 58: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39300,7 +39300,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 59: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 59: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39316,7 +39316,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 60: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 60: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39332,7 +39332,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 61: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 61: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39348,7 +39348,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 62: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 62: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39364,7 +39364,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 63: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 63: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39380,7 +39380,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 64: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 64: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39396,7 +39396,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 65: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 65: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39412,7 +39412,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 66: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 66: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39428,7 +39428,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 67: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 67: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39444,7 +39444,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 68: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 68: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39460,7 +39460,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 69: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 69: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39476,7 +39476,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 70: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 70: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39492,7 +39492,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 71: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 71: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39508,7 +39508,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 72: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 72: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39524,7 +39524,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 73: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 73: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39540,7 +39540,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 74: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 74: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39556,7 +39556,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 75: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 75: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39572,7 +39572,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 76: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 76: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39588,7 +39588,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 77: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 77: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39604,7 +39604,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 78: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 78: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39620,7 +39620,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 79: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 79: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39636,7 +39636,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 80: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 80: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39652,7 +39652,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 81: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 81: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39668,7 +39668,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 82: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 82: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39684,7 +39684,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 83: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 83: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39700,7 +39700,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 84: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 84: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39716,7 +39716,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 85: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 85: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39732,7 +39732,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 86: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 86: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39748,7 +39748,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 87: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 87: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39764,7 +39764,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 88: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 88: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39780,7 +39780,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 89: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 89: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39796,7 +39796,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 90: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 90: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39812,7 +39812,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 91: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 91: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39828,7 +39828,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 92: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 92: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39844,7 +39844,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 93: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 93: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39860,7 +39860,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 94: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 94: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39876,7 +39876,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 95: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 95: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39892,7 +39892,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 96: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 96: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39908,7 +39908,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 97: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 97: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39924,7 +39924,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 98: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 98: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39940,7 +39940,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 99: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 99: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39956,7 +39956,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 100: It may rain this evening, so you ought to carry an umbrella.",
                 "bn": "অনুশীলন 100: আজ সন্ধ্যায় বৃষ্টি হতে পারে, তাই তোমার একটি ছাতা সাথে নেওয়া উচিত।",
                 "ipa": "/ɪt meɪ reɪn ðɪs ˈiːvnɪŋ səʊ juː ɔːt tə ˈkæri ən ʌmˈbrelə/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. It may rain this evening, so you ought to carry an umbrella.",
@@ -39974,7 +39974,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 1: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 1: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -39990,7 +39990,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 2: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 2: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40006,7 +40006,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 3: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 3: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40022,7 +40022,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 4: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 4: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40038,7 +40038,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 5: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 5: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40054,7 +40054,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 6: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 6: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40070,7 +40070,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 7: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 7: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40086,7 +40086,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 8: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 8: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40102,7 +40102,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 9: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 9: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40118,7 +40118,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 10: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 10: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40134,7 +40134,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 11: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 11: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40150,7 +40150,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 12: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 12: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40166,7 +40166,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 13: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 13: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40182,7 +40182,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 14: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 14: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40198,7 +40198,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 15: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 15: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40214,7 +40214,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 16: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 16: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40230,7 +40230,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 17: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 17: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40246,7 +40246,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 18: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 18: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40262,7 +40262,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 19: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 19: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40278,7 +40278,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 20: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 20: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40294,7 +40294,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 21: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 21: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40310,7 +40310,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 22: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 22: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40326,7 +40326,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 23: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 23: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40342,7 +40342,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 24: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 24: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40358,7 +40358,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 25: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 25: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40374,7 +40374,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 26: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 26: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40390,7 +40390,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 27: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 27: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40406,7 +40406,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 28: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 28: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40422,7 +40422,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 29: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 29: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40438,7 +40438,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 30: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 30: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40454,7 +40454,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 31: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 31: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40470,7 +40470,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 32: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 32: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40486,7 +40486,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 33: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 33: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40502,7 +40502,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 34: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 34: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40518,7 +40518,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 35: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 35: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40534,7 +40534,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 36: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 36: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40550,7 +40550,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 37: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 37: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40566,7 +40566,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 38: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 38: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40582,7 +40582,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 39: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 39: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40598,7 +40598,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 40: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 40: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40614,7 +40614,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 41: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 41: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40630,7 +40630,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 42: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 42: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40646,7 +40646,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 43: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 43: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40662,7 +40662,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 44: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 44: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40678,7 +40678,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 45: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 45: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40694,7 +40694,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 46: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 46: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40710,7 +40710,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 47: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 47: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40726,7 +40726,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 48: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 48: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40742,7 +40742,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 49: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 49: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40758,7 +40758,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 50: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 50: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40774,7 +40774,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 51: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 51: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40790,7 +40790,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 52: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 52: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40806,7 +40806,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 53: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 53: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40822,7 +40822,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 54: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 54: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40838,7 +40838,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 55: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 55: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40854,7 +40854,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 56: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 56: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40870,7 +40870,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 57: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 57: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40886,7 +40886,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 58: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 58: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40902,7 +40902,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 59: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 59: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40918,7 +40918,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 60: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 60: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40934,7 +40934,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 61: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 61: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40950,7 +40950,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 62: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 62: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40966,7 +40966,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 63: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 63: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40982,7 +40982,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 64: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 64: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -40998,7 +40998,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 65: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 65: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41014,7 +41014,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 66: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 66: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41030,7 +41030,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 67: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 67: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41046,7 +41046,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 68: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 68: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41062,7 +41062,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 69: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 69: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41078,7 +41078,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 70: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 70: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41094,7 +41094,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 71: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 71: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41110,7 +41110,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 72: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 72: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41126,7 +41126,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 73: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 73: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41142,7 +41142,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 74: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 74: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41158,7 +41158,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 75: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 75: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41174,7 +41174,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 76: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 76: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41190,7 +41190,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 77: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 77: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41206,7 +41206,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 78: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 78: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41222,7 +41222,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 79: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 79: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41238,7 +41238,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 80: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 80: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41254,7 +41254,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 81: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 81: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41270,7 +41270,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 82: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 82: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41286,7 +41286,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 83: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 83: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41302,7 +41302,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 84: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 84: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41318,7 +41318,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 85: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 85: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41334,7 +41334,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 86: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 86: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41350,7 +41350,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 87: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 87: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41366,7 +41366,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 88: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 88: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41382,7 +41382,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 89: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 89: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41398,7 +41398,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 90: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 90: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41414,7 +41414,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 91: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 91: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41430,7 +41430,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 92: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 92: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41446,7 +41446,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 93: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 93: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41462,7 +41462,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 94: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 94: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41478,7 +41478,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 95: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 95: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41494,7 +41494,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 96: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 96: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41510,7 +41510,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 97: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 97: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41526,7 +41526,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 98: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 98: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41542,7 +41542,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 99: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 99: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41558,7 +41558,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 100: The new bridge is being constructed, and I have been there twice.",
                 "bn": "অনুশীলন 100: নতুন সেতুটি এখন নির্মাণ করা হচ্ছে, এবং আমি ইতিমধ্যে দুইবার সেখানে গিয়েছি।",
                 "ipa": "/ðə njuː brɪdʒ ɪz ˈbiːɪŋ kənˈstrʌktɪd ænd aɪ hæv biːn ðeə twaɪs/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The new bridge is being constructed, and I have been there twice.",
@@ -41576,7 +41576,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 1: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 1: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41592,7 +41592,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 2: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 2: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41608,7 +41608,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 3: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 3: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41624,7 +41624,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 4: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 4: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41640,7 +41640,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 5: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 5: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41656,7 +41656,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 6: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 6: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41672,7 +41672,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 7: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 7: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41688,7 +41688,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 8: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 8: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41704,7 +41704,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 9: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 9: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41720,7 +41720,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 10: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 10: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41736,7 +41736,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 11: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 11: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41752,7 +41752,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 12: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 12: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41768,7 +41768,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 13: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 13: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41784,7 +41784,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 14: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 14: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41800,7 +41800,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 15: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 15: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41816,7 +41816,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 16: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 16: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41832,7 +41832,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 17: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 17: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41848,7 +41848,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 18: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 18: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41864,7 +41864,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 19: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 19: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41880,7 +41880,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 20: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 20: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41896,7 +41896,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 21: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 21: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41912,7 +41912,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 22: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 22: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41928,7 +41928,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 23: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 23: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41944,7 +41944,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 24: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 24: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41960,7 +41960,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 25: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 25: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41976,7 +41976,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 26: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 26: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -41992,7 +41992,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 27: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 27: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42008,7 +42008,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 28: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 28: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42024,7 +42024,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 29: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 29: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42040,7 +42040,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 30: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 30: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42056,7 +42056,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 31: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 31: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42072,7 +42072,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 32: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 32: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42088,7 +42088,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 33: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 33: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42104,7 +42104,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 34: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 34: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42120,7 +42120,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 35: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 35: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42136,7 +42136,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 36: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 36: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42152,7 +42152,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 37: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 37: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42168,7 +42168,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 38: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 38: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42184,7 +42184,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 39: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 39: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42200,7 +42200,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 40: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 40: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42216,7 +42216,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 41: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 41: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42232,7 +42232,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 42: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 42: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42248,7 +42248,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 43: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 43: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42264,7 +42264,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 44: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 44: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42280,7 +42280,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 45: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 45: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42296,7 +42296,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 46: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 46: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42312,7 +42312,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 47: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 47: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42328,7 +42328,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 48: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 48: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42344,7 +42344,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 49: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 49: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42360,7 +42360,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 50: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 50: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42376,7 +42376,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 51: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 51: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42392,7 +42392,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 52: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 52: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42408,7 +42408,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 53: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 53: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42424,7 +42424,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 54: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 54: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42440,7 +42440,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 55: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 55: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42456,7 +42456,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 56: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 56: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42472,7 +42472,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 57: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 57: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42488,7 +42488,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 58: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 58: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42504,7 +42504,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 59: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 59: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42520,7 +42520,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 60: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 60: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42536,7 +42536,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 61: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 61: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42552,7 +42552,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 62: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 62: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42568,7 +42568,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 63: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 63: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42584,7 +42584,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 64: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 64: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42600,7 +42600,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 65: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 65: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42616,7 +42616,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 66: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 66: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42632,7 +42632,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 67: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 67: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42648,7 +42648,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 68: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 68: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42664,7 +42664,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 69: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 69: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42680,7 +42680,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 70: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 70: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42696,7 +42696,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 71: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 71: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42712,7 +42712,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 72: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 72: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42728,7 +42728,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 73: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 73: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42744,7 +42744,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 74: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 74: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42760,7 +42760,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 75: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 75: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42776,7 +42776,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 76: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 76: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42792,7 +42792,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 77: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 77: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42808,7 +42808,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 78: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 78: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42824,7 +42824,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 79: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 79: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42840,7 +42840,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 80: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 80: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42856,7 +42856,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 81: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 81: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42872,7 +42872,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 82: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 82: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42888,7 +42888,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 83: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 83: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42904,7 +42904,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 84: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 84: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42920,7 +42920,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 85: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 85: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42936,7 +42936,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 86: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 86: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42952,7 +42952,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 87: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 87: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42968,7 +42968,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 88: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 88: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -42984,7 +42984,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 89: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 89: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -43000,7 +43000,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 90: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 90: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -43016,7 +43016,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 91: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 91: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -43032,7 +43032,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 92: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 92: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -43048,7 +43048,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 93: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 93: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -43064,7 +43064,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 94: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 94: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -43080,7 +43080,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 95: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 95: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -43096,7 +43096,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 96: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 96: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -43112,7 +43112,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 97: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 97: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -43128,7 +43128,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 98: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 98: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -43144,7 +43144,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 99: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 99: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -43160,7 +43160,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 100: If you practice speaking every single day, you will become unstoppable.",
                 "bn": "অনুশীলন 100: যদি তুমি প্রতিদিন কথা বলা অনুশীলন করো, তবে তুমি অপ্রতিরোধ্য হয়ে উঠবে।",
                 "ipa": "/ɪf juː ˈpræktɪs ˈspiːkɪŋ ˈevri ˈsɪŋɡl deɪ juː wɪl bɪˈkʌm ʌnˈstɒpəbl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. If you practice speaking every single day, you will become unstoppable.",
@@ -43178,7 +43178,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 1: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 1: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43194,7 +43194,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 2: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 2: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43210,7 +43210,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 3: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 3: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43226,7 +43226,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 4: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 4: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43242,7 +43242,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 5: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 5: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43258,7 +43258,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 6: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 6: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43274,7 +43274,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 7: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 7: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43290,7 +43290,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 8: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 8: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43306,7 +43306,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 9: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 9: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43322,7 +43322,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 10: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 10: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43338,7 +43338,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 11: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 11: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43354,7 +43354,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 12: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 12: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43370,7 +43370,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 13: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 13: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43386,7 +43386,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 14: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 14: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43402,7 +43402,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 15: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 15: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43418,7 +43418,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 16: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 16: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43434,7 +43434,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 17: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 17: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43450,7 +43450,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 18: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 18: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43466,7 +43466,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 19: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 19: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43482,7 +43482,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 20: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 20: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43498,7 +43498,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 21: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 21: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43514,7 +43514,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 22: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 22: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43530,7 +43530,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 23: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 23: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43546,7 +43546,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 24: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 24: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43562,7 +43562,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 25: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 25: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43578,7 +43578,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 26: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 26: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43594,7 +43594,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 27: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 27: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43610,7 +43610,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 28: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 28: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43626,7 +43626,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 29: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 29: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43642,7 +43642,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 30: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 30: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43658,7 +43658,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 31: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 31: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43674,7 +43674,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 32: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 32: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43690,7 +43690,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 33: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 33: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43706,7 +43706,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 34: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 34: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43722,7 +43722,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 35: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 35: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43738,7 +43738,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 36: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 36: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43754,7 +43754,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 37: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 37: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43770,7 +43770,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 38: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 38: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43786,7 +43786,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 39: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 39: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43802,7 +43802,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 40: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 40: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43818,7 +43818,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 41: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 41: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43834,7 +43834,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 42: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 42: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43850,7 +43850,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 43: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 43: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43866,7 +43866,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 44: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 44: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43882,7 +43882,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 45: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 45: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43898,7 +43898,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 46: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 46: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43914,7 +43914,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 47: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 47: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43930,7 +43930,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 48: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 48: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43946,7 +43946,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 49: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 49: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43962,7 +43962,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 50: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 50: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43978,7 +43978,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 51: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 51: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -43994,7 +43994,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 52: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 52: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44010,7 +44010,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 53: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 53: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44026,7 +44026,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 54: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 54: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44042,7 +44042,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 55: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 55: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44058,7 +44058,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 56: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 56: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44074,7 +44074,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 57: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 57: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44090,7 +44090,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 58: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 58: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44106,7 +44106,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 59: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 59: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44122,7 +44122,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 60: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 60: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44138,7 +44138,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 61: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 61: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44154,7 +44154,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 62: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 62: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44170,7 +44170,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 63: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 63: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44186,7 +44186,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 64: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 64: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44202,7 +44202,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 65: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 65: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44218,7 +44218,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 66: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 66: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44234,7 +44234,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 67: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 67: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44250,7 +44250,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 68: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 68: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44266,7 +44266,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 69: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 69: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44282,7 +44282,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 70: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 70: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44298,7 +44298,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 71: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 71: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44314,7 +44314,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 72: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 72: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44330,7 +44330,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 73: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 73: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44346,7 +44346,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 74: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 74: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44362,7 +44362,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 75: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 75: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44378,7 +44378,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 76: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 76: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44394,7 +44394,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 77: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 77: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44410,7 +44410,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 78: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 78: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44426,7 +44426,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 79: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 79: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44442,7 +44442,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 80: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 80: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44458,7 +44458,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 81: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 81: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44474,7 +44474,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 82: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 82: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44490,7 +44490,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 83: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 83: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44506,7 +44506,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 84: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 84: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44522,7 +44522,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 85: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 85: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44538,7 +44538,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 86: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 86: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44554,7 +44554,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 87: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 87: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44570,7 +44570,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 88: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 88: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44586,7 +44586,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 89: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 89: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44602,7 +44602,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 90: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 90: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44618,7 +44618,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 91: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 91: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44634,7 +44634,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 92: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 92: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44650,7 +44650,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 93: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 93: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44666,7 +44666,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 94: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 94: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44682,7 +44682,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 95: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 95: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44698,7 +44698,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 96: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 96: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44714,7 +44714,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 97: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 97: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44730,7 +44730,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 98: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 98: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44746,7 +44746,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 99: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 99: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44762,7 +44762,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 100: The motivational speech made me realize my hidden potential.",
                 "bn": "অনুশীলন 100: সেই অনুপ্রেরণাদায়ক বক্তব্যটি আমাকে আমার সুপ্ত সম্ভাবনা উপলব্ধি করিয়েছিল।",
                 "ipa": "/ðə ˌməʊtɪˈveɪʃənl spiːtʃ meɪd miː ˈrɪəlaɪz maɪ ˈhɪdn pəˈtenʃl/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. The motivational speech made me realize my hidden potential.",
@@ -44780,7 +44780,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 1: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 1: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -44796,7 +44796,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 2: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 2: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -44812,7 +44812,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 3: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 3: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -44828,7 +44828,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 4: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 4: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -44844,7 +44844,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 5: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 5: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -44860,7 +44860,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 6: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 6: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -44876,7 +44876,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 7: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 7: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -44892,7 +44892,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 8: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 8: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -44908,7 +44908,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 9: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 9: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -44924,7 +44924,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 10: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 10: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -44940,7 +44940,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 11: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 11: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -44956,7 +44956,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 12: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 12: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -44972,7 +44972,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 13: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 13: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -44988,7 +44988,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 14: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 14: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45004,7 +45004,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 15: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 15: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45020,7 +45020,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 16: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 16: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45036,7 +45036,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 17: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 17: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45052,7 +45052,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 18: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 18: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45068,7 +45068,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 19: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 19: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45084,7 +45084,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 20: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 20: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45100,7 +45100,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 21: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 21: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45116,7 +45116,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 22: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 22: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45132,7 +45132,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 23: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 23: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45148,7 +45148,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 24: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 24: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45164,7 +45164,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 25: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 25: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45180,7 +45180,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 26: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 26: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45196,7 +45196,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 27: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 27: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45212,7 +45212,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 28: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 28: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45228,7 +45228,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 29: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 29: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45244,7 +45244,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 30: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 30: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45260,7 +45260,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 31: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 31: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45276,7 +45276,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 32: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 32: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45292,7 +45292,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 33: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 33: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45308,7 +45308,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 34: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 34: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45324,7 +45324,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 35: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 35: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45340,7 +45340,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 36: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 36: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45356,7 +45356,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 37: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 37: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45372,7 +45372,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 38: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 38: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45388,7 +45388,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 39: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 39: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45404,7 +45404,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 40: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 40: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45420,7 +45420,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 41: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 41: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45436,7 +45436,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 42: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 42: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45452,7 +45452,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 43: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 43: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45468,7 +45468,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 44: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 44: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45484,7 +45484,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 45: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 45: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45500,7 +45500,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 46: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 46: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45516,7 +45516,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 47: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 47: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45532,7 +45532,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 48: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 48: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45548,7 +45548,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 49: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 49: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45564,7 +45564,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 50: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 50: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45580,7 +45580,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 51: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 51: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45596,7 +45596,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 52: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 52: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45612,7 +45612,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 53: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 53: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45628,7 +45628,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 54: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 54: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45644,7 +45644,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 55: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 55: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45660,7 +45660,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 56: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 56: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45676,7 +45676,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 57: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 57: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45692,7 +45692,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 58: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 58: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45708,7 +45708,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 59: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 59: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45724,7 +45724,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 60: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 60: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45740,7 +45740,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 61: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 61: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45756,7 +45756,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 62: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 62: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45772,7 +45772,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 63: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 63: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45788,7 +45788,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 64: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 64: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45804,7 +45804,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 65: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 65: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45820,7 +45820,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 66: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 66: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45836,7 +45836,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 67: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 67: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45852,7 +45852,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 68: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 68: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45868,7 +45868,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 69: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 69: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45884,7 +45884,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 70: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 70: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45900,7 +45900,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 71: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 71: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45916,7 +45916,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 72: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 72: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45932,7 +45932,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 73: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 73: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45948,7 +45948,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 74: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 74: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45964,7 +45964,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 75: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 75: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45980,7 +45980,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 76: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 76: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -45996,7 +45996,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 77: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 77: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46012,7 +46012,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 78: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 78: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46028,7 +46028,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 79: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 79: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46044,7 +46044,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 80: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 80: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46060,7 +46060,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 81: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 81: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46076,7 +46076,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 82: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 82: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46092,7 +46092,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 83: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 83: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46108,7 +46108,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 84: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 84: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46124,7 +46124,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 85: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 85: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46140,7 +46140,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 86: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 86: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46156,7 +46156,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 87: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 87: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46172,7 +46172,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 88: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 88: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46188,7 +46188,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 89: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 89: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46204,7 +46204,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 90: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 90: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46220,7 +46220,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 91: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 91: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46236,7 +46236,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 92: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 92: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46252,7 +46252,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 93: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 93: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46268,7 +46268,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 94: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 94: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46284,7 +46284,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 95: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 95: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46300,7 +46300,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 96: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 96: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46316,7 +46316,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 97: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 97: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46332,7 +46332,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 98: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 98: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46348,7 +46348,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 99: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 99: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",
@@ -46364,7 +46364,7 @@ export const LESSON_100_QA: Record<string, LessonQAPair[]> = {
                 "en": "Drill 100: English is spoken and celebrated all around the globe.",
                 "bn": "অনুশীলন 100: সারা বিশ্ব জুড়ে ইংরেজি ভাষায় কথা বলা হয় এবং একে সমাদৃত করা হয়।",
                 "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspəʊkən ænd ˈselɪbreɪtɪd ɔːl əˈraʊnd ðə ɡləʊb/",
-                "bn_pron": "প্র্যাকটিস ড্রিল ফর স্পোকেন ইংলিশ।"
+                "bn_pron": "Practice ড্রিল ফর স্পোকেন English।"
             },
             "a": {
                 "en": "Yes, absolutely. English is spoken and celebrated all around the globe.",

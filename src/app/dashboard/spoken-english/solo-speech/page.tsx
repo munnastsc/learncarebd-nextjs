@@ -108,7 +108,7 @@ const SOLO_TOPICS: SoloTopic[] = [
         ],
         powerVocabulary: [
             { word: 'Double-edged sword', meaning: 'উভয়মুখী তলোয়ার (ভালো-মন্দ দুই প্রভাব)' },
-            { word: 'Digital footprint', meaning: 'অনলাইনে ডিজিটাল উপস্থিতি' },
+            { word: 'Digital footprint', meaning: 'Online-এ ডিজিটাল উপস্থিতি' },
             { word: 'Distraction', meaning: 'মনোযোগ বিঘ্নকারী বস্তু' },
             { word: 'Stay mindful', meaning: 'সচেতন ও সতর্ক থাকা' }
         ],
@@ -398,10 +398,10 @@ export default function SoloSpeechPage() {
                                 100% FREE SOLO PRACTICE SIMULATOR
                             </span>
                             <h1 className="text-2xl lg:text-4xl font-black tracking-tight">
-                                ১-মিনিট একক স্পিকিং সিমুলেটর (Solo Impromptu Jam)
+                                ১-মিনিট একক Speaking Simulator (Solo Impromptu Jam)
                             </h1>
                             <p className="mt-2 text-xs lg:text-sm text-slate-300 max-w-2xl leading-relaxed">
-                                কথা বলার পার্টনার নেই? সমস্যা নেই! একটি বিষয় বেছে নিন, ১৫ সেকেন্ড ভাবুন, ৬০ সেকেন্ড অনর্গল বলুন এবং নিজের রেকর্ড করা ভয়েস শুনে মূল্যায়ন করুন।
+                                কথা বলার Partner নেই? সমস্যা নেই! একটি বিষয় বেছে নিন, ১৫ সেকেন্ড ভাবুন, ৬০ সেকেন্ড অনর্গল বলুন এবং নিজের রেকর্ড করা ভয়েস শুনে মূল্যায়ন করুন।
                             </p>
                         </div>
 
@@ -409,7 +409,7 @@ export default function SoloSpeechPage() {
                             onClick={pickRandomTopic}
                             className="inline-flex items-center gap-2 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 px-4 py-2.5 text-xs font-bold text-white transition backdrop-blur-sm"
                         >
-                            <Shuffle size={14} /> র‍্যান্ডম টপিক বেছে নিন
+                            <Shuffle size={14} /> র‍্যান্ডম Topic বেছে নিন
                         </button>
                     </div>
                 </div>
@@ -420,7 +420,7 @@ export default function SoloSpeechPage() {
                 {/* Topic Selector Ribbon */}
                 <div className="rounded-3xl border border-slate-200 bg-white p-4 shadow-sm">
                     <p className="text-[11px] font-black uppercase tracking-wider text-slate-400 mb-3 px-1">
-                        প্র্যাকটিস করার টপিক নির্বাচন করুন:
+                        Practice করার Topic নির্বাচন করুন:
                     </p>
                     <div className="flex gap-2 overflow-x-auto pb-2 scrollbar-none">
                         {SOLO_TOPICS.map(topic => {
@@ -545,7 +545,7 @@ export default function SoloSpeechPage() {
                                         {/* Real-time transcript box */}
                                         <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4 min-h-[100px] text-xs leading-relaxed text-slate-700">
                                             <p className="text-[10px] font-black uppercase tracking-wider text-slate-400 mb-1">
-                                                লাইভ ট্রান্সক্রিপ্ট (আপনার কথা):
+                                                Live ট্রান্সক্রিপ্ট (আপনার কথা):
                                             </p>
                                             {transcript ? (
                                                 <p className="font-semibold">{transcript}</p>
@@ -572,7 +572,7 @@ export default function SoloSpeechPage() {
                                                 </div>
                                                 <div>
                                                     <h4 className="text-sm font-black text-emerald-900">দারুণ প্রচেষ্টা! +৫০ XP অর্জিত</h4>
-                                                    <p className="text-[11px] text-emerald-700">আপনি সফলভাবে একক স্পিকিং সেশন সম্পন্ন করেছেন।</p>
+                                                    <p className="text-[11px] text-emerald-700">আপনি সফলভাবে একক Speaking Session সম্পন্ন করেছেন।</p>
                                                 </div>
                                             </div>
 
@@ -646,13 +646,13 @@ export default function SoloSpeechPage() {
                                                 onClick={resetEverything}
                                                 className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-slate-100 px-5 py-2.5 text-xs font-bold text-slate-700 hover:bg-slate-200 transition"
                                             >
-                                                <RotateCcw size={13} /> এই টপিকটি আবার বলুন
+                                                <RotateCcw size={13} /> এই Topic-টি আবার বলুন
                                             </button>
                                             <button
                                                 onClick={pickRandomTopic}
                                                 className="rounded-xl bg-indigo-600 px-5 py-2.5 text-xs font-bold text-white hover:bg-indigo-500 transition shadow"
                                             >
-                                                নতুন টপিক প্র্যাকটিস করুন ➔
+                                                নতুন Topic Practice করুন ➔
                                             </button>
                                         </div>
                                     </div>
@@ -666,7 +666,7 @@ export default function SoloSpeechPage() {
                         {/* Power Vocab */}
                         <div className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm">
                             <span className="text-[10px] font-black uppercase tracking-wider text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded">
-                                টপিকে ব্যবহারের ভোকাবুলারি
+                                Topic-এ ব্যবহারের Vocabulary
                             </span>
                             <h3 className="text-sm font-black text-slate-900 mt-2 mb-3">
                                 Power Words
@@ -712,7 +712,7 @@ export default function SoloSpeechPage() {
                                 ২. ভুল হলেও থামবেন না, ইংরেজিতেই নিজের ভুল শুধরে কথা চালিয়ে যান।
                             </p>
                             <p>
-                                ৩. প্রতিদিন মাত্র ২টি টপিক এভাবে রেকর্ড করুন — মাত্র ২১ দিনে জিভের জড়তা ১০০% দূর হয়ে যাবে!
+                                ৩. প্রতিদিন মাত্র ২টি Topic এভাবে রেকর্ড করুন — মাত্র ২১ দিনে জিভের জড়তা ১০০% দূর হয়ে যাবে!
                             </p>
                         </div>
                     </div>

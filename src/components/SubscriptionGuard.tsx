@@ -108,8 +108,8 @@ export default function SubscriptionGuard({
         pathname.startsWith('/dashboard/band-predictor') ||
         pathname.startsWith('/dashboard/mock');
 
-    // If they have spoken plan but try to access IELTS route, block and ask to upgrade (even in trial/premium)
-    if (plan === 'spoken' && isIeltsRoute) {
+    // If they have spoken or phonics plan only and try to access IELTS route, block and ask to upgrade
+    if ((plan === 'spoken' || plan === 'phonics') && isIeltsRoute) {
         return (
             <div className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 flex items-center justify-center px-4 relative overflow-hidden">
                 <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl" />
@@ -132,11 +132,11 @@ export default function SubscriptionGuard({
                         </span>
 
                         <h2 className="text-2xl font-black text-white tracking-tight mb-3">
-                            IELTS ফিচার ব্যবহার করতে আপগ্রেড করো!
+                            IELTS Feature ব্যবহার করতে আপগ্রেড করো!
                         </h2>
 
                         <p className="text-sm text-slate-300 leading-relaxed mb-6 font-medium">
-                            তোমার অ্যাকাউন্টে বর্তমানে শুধুমাত্র **Spoken English Pro** প্ল্যানটি সক্রিয় আছে। IELTS-এর রিডিং, লিসেনিং, রাইটিং, স্পিকিং এবং মক টেস্ট ফিচারগুলো ব্যবহার করতে দয়া করে তোমার সাবস্ক্রিপশন প্ল্যানটি **IELTS + Spoken English**-এ আপগ্রেড করো।
+                            তোমার অ্যাকাউন্টে বর্তমানে শুধুমাত্র **{plan === 'phonics' ? 'Phonics 4-Books' : 'Spoken English Pro'}** Plan-টি সক্রিয় আছে। IELTS-এর Reading, Listening, Writing, Speaking এবং মক Test Feature-গুলো ব্যবহার করতে দয়া করে তোমার Subscription Plan-টি **IELTS + Spoken English**-এ আপগ্রেড করো।
                         </p>
 
                         <div className="grid gap-3 sm:grid-cols-2">
@@ -151,7 +151,7 @@ export default function SubscriptionGuard({
                                 onClick={() => router.push('/dashboard')}
                                 className="flex items-center justify-center gap-2 rounded-xl border border-slate-800 bg-slate-950/60 px-5 py-3 text-sm font-bold text-slate-400 hover:text-white hover:bg-slate-900 transition"
                             >
-                                ড্যাশবোর্ডে ফিরে যাও
+                                Dashboard-এ ফিরে যাও
                             </button>
                         </div>
                     </div>
@@ -170,8 +170,8 @@ export default function SubscriptionGuard({
                     </span>
                     <span className="text-slate-700">
                         {hasExpired 
-                          ? 'তোমার সাবস্ক্রিপশনের মেয়াদ শেষ হয়ে গেছে! ফ্রি মোডে কেমব্রিজ টেস্ট ৯-১৫ ও গ্রামার প্র্যাকটিস করতে পারবে।' 
-                          : 'তুমি বর্তমানে ফ্রি ট্রায়াল মোডে আছো। কেমব্রিজ ১৬-২০ ও আনলিমিটেড এআই ফিচার আনলক করতে সাবস্ক্রিপশন নাও।'}
+                          ? 'তোমার Subscription-এর মেয়াদ শেষ হয়ে গেছে! ফ্রি Mode-এ কেমব্রিজ Test ৯-১৫ ও Grammar Practice করতে পারবে।' 
+                          : 'তুমি বর্তমানে ফ্রি ট্রায়াল Mode-এ আছো। কেমব্রিজ ১৬-২০ ও আনলিমিটেড এআই Feature Unlock করতে Subscription নাও।'}
                     </span>
                     <button 
                         onClick={() => router.push('/dashboard/payment')}

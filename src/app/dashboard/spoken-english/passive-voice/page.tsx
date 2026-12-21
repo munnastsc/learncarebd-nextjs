@@ -83,12 +83,12 @@ export default function PassiveVoicePage() {
                         <div>
                             <div className="flex items-center gap-2">
                                 <span className="text-[10px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2 py-0.5 rounded border border-teal-200">
-                                    স্পোকেন ফ্লুয়েন্সি মেগা ল্যাব
+                                    স্পোকেন Fluency Mega Lab
                                 </span>
                                 <span className="text-xs text-slate-500 hidden sm:inline">LearnCare Academy</span>
                             </div>
                             <h1 className="text-sm sm:text-base font-black text-slate-900 flex items-center gap-2 mt-0.5">
-                                <Repeat className="text-teal-600" size={17} /> স্পোকেন প্যাসিভ ভয়েস ও ডেইলি প্যাসিভ সেন্টেন্সেস
+                                <Repeat className="text-teal-600" size={17} /> স্পোকেন Passive ভয়েস ও Daily Passive সেন্টেন্সেস
                             </h1>
                         </div>
                     </div>
@@ -104,7 +104,7 @@ export default function PassiveVoicePage() {
                                         : 'text-slate-600 hover:text-slate-900'
                                 }`}
                             >
-                                <Sparkles size={13} /> ইন্টারঅ্যাক্টিভ ল্যাব
+                                <Sparkles size={13} /> ইন্টারঅ্যাক্টিভ Lab
                             </button>
                             <button
                                 onClick={() => setActiveTab('rules')}
@@ -114,7 +114,7 @@ export default function PassiveVoicePage() {
                                         : 'text-slate-600 hover:text-slate-900'
                                 }`}
                             >
-                                <BookOpen size={13} /> ৮ টেন্স ও Get-Passive
+                                <BookOpen size={13} /> ৮ Tense ও Get-Passive
                             </button>
                         </div>
 
@@ -147,11 +147,11 @@ export default function PassiveVoicePage() {
                             </span>
                         </div>
                         <h2 className="text-2xl sm:text-3xl font-black text-white">
-                            দৈনন্দিন স্পোকেন ইংলিশে প্যাসিভ বাক্যের সাবলীল ব্যবহার
+                            দৈনন্দিন স্পোকেন English-এ Passive বাক্যের সাবলীল ব্যবহার
                         </h2>
                         <p className="text-teal-200/90 text-sm mt-2 max-w-3xl leading-relaxed">
-                            বইয়ের নিয়মে শুধু 'by him' না বলে বাস্তব জীবনে কেন ও কীভাবে প্যাসিভ ব্যবহার করবেন?
-                            ৮টি টেন্সের প্যাসিভ, মোডাল প্যাসিভ (`should be done`), নেটিভদের ইনফরমাল **Get-Passive** (`got caught`), ৩০+ স্পোকেন ড্রিল ও ৫০ নম্বরের লাইভ ওয়ার্কবুক।
+                            বইয়ের নিয়মে শুধু 'by him' না বলে বাস্তব জীবনে কেন ও কীভাবে Passive ব্যবহার করবেন?
+                            ৮টি Tense-এর Passive, Modal Passive (`should be done`), Native-দের ইনফরমাল **Get-Passive** (`got caught`), ৩০+ স্পোকেন ড্রিল ও ৫০ নম্বরের Live Workbook।
                         </p>
                     </div>
 
@@ -160,7 +160,7 @@ export default function PassiveVoicePage() {
                             href="/dashboard/spoken-english/lessons"
                             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold border border-white/20 transition"
                         >
-                            <BookOpen size={15} /> কোর্স লেসন ২৮ <ArrowUpRight size={14} />
+                            <BookOpen size={15} /> Course Lesson ২৮ <ArrowUpRight size={14} />
                         </Link>
                         <a
                             href="/academy-labs/Master_Passive_Voice_Spoken_Sentences_Mega_Lab.html"
@@ -182,7 +182,7 @@ export default function PassiveVoicePage() {
                         <div className="bg-slate-900 text-white px-4 py-2 flex items-center justify-between border-b border-slate-800 text-xs">
                             <div className="flex items-center gap-2 text-slate-300">
                                 <span className="h-2 w-2 rounded-full bg-teal-400 animate-pulse" />
-                                <span>ইন্টারঅ্যাক্টিভ স্পোকেন প্যাসিভ ল্যাব ও ৫০টি শূন্যস্থান পূরণ</span>
+                                <span>ইন্টারঅ্যাক্টিভ স্পোকেন Passive Lab ও ৫০টি শূন্যস্থান পূরণ</span>
                             </div>
                             <button
                                 onClick={toggleFullscreen}
@@ -213,10 +213,10 @@ export default function PassiveVoicePage() {
                                 <span className="text-xs text-indigo-200">100% Conversational</span>
                             </div>
                             <h3 className="text-xl sm:text-2xl font-black text-white">
-                                Get + V3 (দৈনন্দিন ইনফরমাল প্যাসিভ)
+                                Get + V3 (দৈনন্দিন ইনফরমাল Passive)
                             </h3>
                             <p className="text-xs sm:text-sm text-indigo-200 mt-1 max-w-2xl">
-                                নেটিভ স্পিকাররা কথ্য ভাষায় <code className="bg-white/10 px-1 py-0.5 rounded text-amber-300">be + V3</code>-এর বদলে প্রচুর পরিমাণে <code className="bg-white/10 px-1 py-0.5 rounded text-amber-300">get + V3</code> ব্যবহার করেন কোনো ঘটনা ঘটা বা পরিবর্তন বোঝাতে:
+                                Native স্পিকাররা কথ্য ভাষায় <code className="bg-white/10 px-1 py-0.5 rounded text-amber-300">be + V3</code>-এর বদলে প্রচুর পরিমাণে <code className="bg-white/10 px-1 py-0.5 rounded text-amber-300">get + V3</code> ব্যবহার করেন কোনো ঘটনা ঘটা বা পরিবর্তন বোঝাতে:
                             </p>
                             <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
                                 <div className="p-3 bg-white/10 rounded-xl border border-white/15">
@@ -317,22 +317,22 @@ export default function PassiveVoicePage() {
                                 </span>
                                 <h4 className="text-base font-black text-slate-900 mt-2">Modal + be + V3</h4>
                                 <p className="text-xs text-slate-600 mt-2 font-mono">It should be checked.</p>
-                                <p className="text-xs text-slate-500 mt-1 italic">এটি চেক করা উচিত।</p>
+                                <p className="text-xs text-slate-500 mt-1 italic">এটি Check করা উচিত।</p>
                             </div>
                         </div>
 
                         {/* 4 Reasons to use Passive in Spoken English */}
                         <div className="rounded-2xl border-2 border-teal-200 bg-teal-50/80 p-6">
                             <h4 className="text-base font-black text-teal-950 flex items-center gap-2">
-                                <HelpCircle size={18} className="text-teal-700" /> স্পোকেন ইংলিশে কখন প্যাসিভ বলবেন? (৪টি সোনালী নিয়ম)
+                                <HelpCircle size={18} className="text-teal-700" /> স্পোকেন English-এ কখন Passive বলবেন? (৪টি সোনালী নিয়ম)
                             </h4>
                             <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
                                 <div className="p-3 bg-white rounded-xl border border-teal-200">
                                     <p className="font-bold text-slate-800">১. যখন কর্তা অজানা বা অপ্রয়োজনীয়</p>
-                                    <p className="text-slate-600 mt-0.5">কে কাজটি করেছে তা আপনি জানেন না: <strong>"My bicycle was stolen."</strong> (চোরের নাম না জানা থাকলেও প্যাসিভ দিয়ে স্বাভাবিকভাবে বলা যায়)।</p>
+                                    <p className="text-slate-600 mt-0.5">কে কাজটি করেছে তা আপনি জানেন না: <strong>"My bicycle was stolen."</strong> (চোরের নাম না জানা থাকলেও Passive দিয়ে স্বাভাবিকভাবে বলা যায়)।</p>
                                 </div>
                                 <div className="p-3 bg-white rounded-xl border border-teal-200">
-                                    <p className="font-bold text-slate-800">২. যখন কাজের পরিণতি বা অবজেক্ট প্রধান</p>
+                                    <p className="font-bold text-slate-800">২. যখন কাজের পরিণতি বা Object প্রধান</p>
                                     <p className="text-slate-600 mt-0.5">কর্তা নয়, ঘটনাটাই আসল: <strong>"100 new hospitals will be built next year."</strong></p>
                                 </div>
                                 <div className="p-3 bg-white rounded-xl border border-teal-200">

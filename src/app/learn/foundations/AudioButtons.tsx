@@ -19,7 +19,7 @@ export default function AudioButtons({ clips }: { clips: Clip[] }) {
     setStatus(`▶ ${clip.label}`);
     audio.onended = () => { if (player.current === audio) setStatus(''); };
     audio.play().catch(() => {
-      if (player.current === audio) setStatus(`${clip.label} — অডিও চালানো গেল না; ফাইলটি অনুপস্থিতও থাকতে পারে।`);
+      if (player.current === audio) setStatus(`${clip.label} — Audio চালানো গেল না; File-টি অনুপস্থিতও থাকতে পারে।`);
     });
   }
 

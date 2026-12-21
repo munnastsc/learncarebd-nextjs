@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { prisma } from '../../../../lib/prisma';
 import { listLocalPaymentRequests, updateLocalPaymentStatus } from '../../../../lib/localStore';
 import { notifyStudentApproval } from '../../../../lib/email';
+import { getSubscriptionDurationDays } from '../../../../lib/phonicsBooksMeta';
 
 type PatchBody = {
     id?: string;
@@ -45,19 +46,21 @@ export async function PATCH(request: Request) {
             // If approved, update/create the user's subscription
             if (body.status === 'APPROVED') {
                 const plan = req.plan || 'spoken';
+                const days = getSubscriptionDurationDays(plan);
+                const subEnd = new Date(Date.now() + days * 24 * 60 * 60 * 1000);
                 await prisma.user.upsert({
                     where: { email: req.email },
                     update: {
                         isSubscribed: true,
                         plan,
-                        subscriptionEnd: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000) // 1 month
+                        subscriptionEnd: subEnd
                     },
                     create: {
                         email: req.email,
                         password: '123456',
                         isSubscribed: true,
                         plan,
-                        subscriptionEnd: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000)
+                        subscriptionEnd: subEnd
                     }
                 });
 

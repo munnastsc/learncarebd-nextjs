@@ -67,7 +67,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
         oxfordUnitRef: 'Oxford Headway Unit 1–2 · Everyday Greetings',
         title: 'First Meeting & Where Are You From?',
         titleBn: '১. প্রথম পরিচয় ও দেশ/শহরের খবর (Oxford Everyday English)',
-        situationBn: 'নতুন ক্লাস বা সেমিনারে দুজন শিক্ষার্থীর প্রথম পরিচয় ও ভদ্রভাবে কথা এগিয়ে নেওয়া',
+        situationBn: 'নতুন Class বা সেমিনারে দুজন শিক্ষার্থীর প্রথম পরিচয় ও ভদ্রভাবে কথা এগিয়ে নেওয়া',
         isFreePreview: true,
         lines: [
             {
@@ -96,13 +96,13 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 name: 'Karim',
                 en: 'I’m from Dhaka in Bangladesh. And how about you?',
                 bn: 'আমি বাংলাদেশের ঢাকা থেকে। আর আপনি?',
-                whyThisPhraseBn: 'একই প্রশ্ন “Where are you from?” বারবার না বলে সংক্ষেপে “And how about you?” বা “And you?” বলাটাই Oxford-এর স্মার্ট রীতি।',
+                whyThisPhraseBn: 'একই প্রশ্ন “Where are you from?” বারবার না বলে সংক্ষেপে “And how about you?” বা “And you?” বলাটাই Oxford-এর Smart রীতি।',
             },
             {
                 speaker: 'A',
                 name: 'Paola',
                 en: 'I’m from Rome, Italy. Welcome to our English course!',
-                bn: 'আমি ইতালির রোম থেকে। আমাদের ইংরেজি কোর্সে স্বাগতম!',
+                bn: 'আমি ইতালির রোম থেকে। আমাদের ইংরেজি Course-এ স্বাগতম!',
                 whyThisPhraseBn: 'শহরের আগে সবসময় “from [City], [Country]” এভাবে বলা হয়।',
             },
             {
@@ -126,7 +126,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 explanationBn: 'Where + are + you + from? হলো একমাত্র সঠিক ও প্রাকৃতিক প্রশ্ন।',
             },
             {
-                promptBn: 'করিম নিজের দেশ বলেছে — এখন পাওলার দেশ জানতে সবচেয়ে স্মার্ট সংক্ষিপ্ত প্রশ্ন কী?',
+                promptBn: 'করিম নিজের দেশ বলেছে — এখন পাওলার দেশ জানতে সবচেয়ে Smart সংক্ষিপ্ত প্রশ্ন কী?',
                 options: ['Tell me your country!', 'And how about you?', 'Where you born?', 'Same to you!'],
                 correctIndex: 1,
                 explanationBn: 'আগেই একই প্রশ্ন হয়ে গেলে “And how about you?” বলা সবচেয়ে স্বাভাবিক।',
@@ -358,7 +358,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
         level: 'A2',
         oxfordUnitRef: 'Oxford Headway Unit 12 · Shops & Fashion',
         title: 'Shopping for Clothes & Asking for Sizes',
-        titleBn: '৫. কাপড়ের দোকানে সাইজ, ট্রায়াল ও কার্ড পেমেন্ট নিয়ে কথা',
+        titleBn: '৫. কাপড়ের দোকানে সাইজ, ট্রায়াল ও Card Payment নিয়ে কথা',
         situationBn: 'শপিং মলে সেলস অ্যাসিস্ট্যান্টের সাথে শার্ট বা জ্যাকেট পছন্দ করা',
         isFreePreview: false,
         lines: [
@@ -367,7 +367,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 name: 'Assistant',
                 en: 'Hello there! Let me know if you need any help finding a size.',
                 bn: 'হ্যালো! কোনো সাইজ খুঁজতে সাহায্য লাগলে আমাকে জানাবেন।',
-                whyThisPhraseBn: 'Oxford দোকানে কর্মীরা প্রথমে সাহায্য অফার করেন; আপনি চাইলে বলুন “I’m just looking, thanks” যদি শুধু ঘুরে দেখতে চান!',
+                whyThisPhraseBn: 'Oxford দোকানে কর্মীরা প্রথমে সাহায্য Offer করেন; আপনি চাইলে বলুন “I’m just looking, thanks” যদি শুধু ঘুরে দেখতে চান!',
             },
             {
                 speaker: 'B',
@@ -380,7 +380,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 speaker: 'A',
                 name: 'Assistant',
                 en: 'Let me check our stock... Yes, here you go! The fitting rooms are over there.',
-                bn: 'আমি স্টক চেক করে দেখি... হ্যাঁ, এই নিন! ফিটিং রুম ওই দিকে।',
+                bn: 'আমি স্টক Check করে দেখি... হ্যাঁ, এই নিন! ফিটিং রুম ওই দিকে।',
                 whyThisPhraseBn: 'হাতে কোনো জিনিস দেওয়ার সময় “Here you go” বা “Here you are” বললে খুব ভদ্র শোনায়।',
             },
             {
@@ -388,21 +388,21 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 name: 'Nadia',
                 en: 'Thank you. It looks great, though the sleeves feel slightly tight. Could I exchange it for a large?',
                 bn: 'ধন্যবাদ। দেখতে দারুণ লাগছে, তবে হাতাটা একটু টাইট মনে হচ্ছে। লার্জ সাইজের সাথে বদলে নিতে পারি কি?',
-                whyThisPhraseBn: '“Slightly tight” (হালকা টাইট) ও “exchange it for...” (বদলে নেওয়া) স্মার্ট শপিং ভাষা।',
+                whyThisPhraseBn: '“Slightly tight” (হালকা টাইট) ও “exchange it for...” (বদলে নেওয়া) Smart শপিং ভাষা।',
             },
             {
                 speaker: 'A',
                 name: 'Assistant',
                 en: 'Of course! This large fits you much better. Ready to pay at the till?',
-                bn: 'অবশ্যই! এই লার্জ সাইজটা আপনাকে অনেক ভালো মানিয়েছে। ক্যাশ কাউন্টারে পেমেন্ট করবেন?',
-                whyThisPhraseBn: 'ব্রিটিশ ইংরেজিতে দোকানের পেমেন্ট কাউন্টারকে “the till” বা “the checkout” বলা হয়।',
+                bn: 'অবশ্যই! এই লার্জ সাইজটা আপনাকে অনেক ভালো মানিয়েছে। ক্যাশ কাউন্টারে Payment করবেন?',
+                whyThisPhraseBn: 'ব্রিটিশ ইংরেজিতে দোকানের Payment কাউন্টারকে “the till” বা “the checkout” বলা হয়।',
             },
             {
                 speaker: 'B',
                 name: 'Nadia',
                 en: 'Yes, please! Do you take contactless cards? I’ll keep the receipt just in case.',
-                bn: 'হ্যাঁ প্লিজ! আপনারা কি কন্টাক্টলেস কার্ড নেন? আর দরকার হতে পারে ভেবে রসিদটা রেখে দিচ্ছি।',
-                whyThisPhraseBn: 'পেমেন্ট অপশন জানতে “Do you take cards?”; এবং “just in case” = যদি পরে বদলানোর দরকার হয় সেজন্য।',
+                bn: 'হ্যাঁ প্লিজ! আপনারা কি কন্টাক্টলেস Card নেন? আর দরকার হতে পারে ভেবে রসিদটা রেখে দিচ্ছি।',
+                whyThisPhraseBn: 'Payment অপশন জানতে “Do you take cards?”; এবং “just in case” = যদি পরে বদলানোর দরকার হয় সেজন্য।',
             },
         ],
         keyTakeawaysBn: [
@@ -475,7 +475,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 name: 'Millie',
                 en: 'Of course! Let’s brew a pot right now — I brought a fresh packet for the office.',
                 bn: 'অবশ্যই! চলো এখনই এক কেতলি বানাই — অফিসের সবার জন্য তাজা প্যাকেট এনেছি।',
-                whyThisPhraseBn: '“Brew a pot (of tea)” অর্থ চা বানানো — খুব সুন্দর নেটিভ শব্দচয়ন।',
+                whyThisPhraseBn: '“Brew a pot (of tea)” অর্থ চা বানানো — খুব সুন্দর Native শব্দচয়ন।',
             },
         ],
         keyTakeawaysBn: [
@@ -520,7 +520,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 name: 'Patient',
                 en: 'Hello, doctor. I’ve been feeling feverish and coughing heavily since Monday night.',
                 bn: 'হ্যালো ডাক্তার। সোমবার রাত থেকে আমার জ্বর-জ্বর ভাব হচ্ছে এবং খুব কাশি হচ্ছে।',
-                whyThisPhraseBn: 'অতীত (Monday night) থেকে এখনো চলছে তাই “I’ve been feeling + since Monday night” — এটাই সঠিক টেন্স!',
+                whyThisPhraseBn: 'অতীত (Monday night) থেকে এখনো চলছে তাই “I’ve been feeling + since Monday night” — এটাই সঠিক Tense!',
             },
             {
                 speaker: 'A',
@@ -578,7 +578,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
         oxfordUnitRef: 'Oxford English File · Social Politeness',
         title: 'Handling a Mix-Up Politely at a Restaurant',
         titleBn: '৮. রেস্তোরাঁয় ভুল অর্ডার বা সমস্যা হলে ঝগড়া না করে ভদ্রভাবে সমাধান',
-        situationBn: 'খাবার ঠান্ডা এলে বা অর্ডার উল্টোপাল্টা হলে ব্রিটিশ/অক্সফোর্ড ভদ্রতায় কথা বলা',
+        situationBn: 'খাবার ঠান্ডা এলে বা অর্ডার উল্টোপাল্টা হলে ব্রিটিশ/Oxford ভদ্রতায় কথা বলা',
         isFreePreview: false,
         lines: [
             {
@@ -724,7 +724,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 speaker: 'A',
                 name: 'Guest',
                 en: 'Excuse me, I checked into Room 405 an hour ago, and I’m having trouble with the air conditioning.',
-                bn: 'মাফ করবেন, আমি এক ঘণ্টা আগে ৪০৫ নম্বর রুমে চেক-ইন করেছি, এবং এসি নিয়ে একটু সমস্যা হচ্ছে।',
+                bn: 'মাফ করবেন, আমি এক ঘণ্টা আগে ৪০৫ নম্বর রুমে Check-ইন করেছি, এবং এসি নিয়ে একটু সমস্যা হচ্ছে।',
                 whyThisPhraseBn: '“Having trouble with...” হলো কোনো যন্ত্র বা সার্ভিস কাজ না করলে তা জানানোর ভদ্রতম উপায়।',
             },
             {
@@ -746,20 +746,20 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 name: 'Receptionist',
                 en: 'Of course. Actually, since you have an early flight, would you rather I upgraded you to a quiet corner suite?',
                 bn: 'অবশ্যই। আসলে সকালে আপনার ফ্লাইট থাকায় আমি কি আপনাকে বরং একটি নিরিবিলি কর্নার স্যুইটে আপগ্রেড করে দেব?',
-                whyThisPhraseBn: '“Would you rather + Sub + Past (upgraded)” হলো B2 লেভেলের অত্যন্ত মার্জিত প্রস্তাব!',
+                whyThisPhraseBn: '“Would you rather + Sub + Past (upgraded)” হলো B2 Level-এর অত্যন্ত মার্জিত প্রস্তাব!',
             },
             {
                 speaker: 'A',
                 name: 'Guest',
                 en: 'That would be fantastic, as long as there’s no extra charge, of course!',
                 bn: 'তা তো দারুণ হবে, যদি অবশ্য কোনো বাড়তি চার্জ না লাগে!',
-                whyThisPhraseBn: '“As long as...” = এই শর্তে যে... (শর্তসাপেক্ষে রাজি হওয়ার স্মার্ট ফ্রেজ)।',
+                whyThisPhraseBn: '“As long as...” = এই শর্তে যে... (শর্তসাপেক্ষে রাজি হওয়ার Smart ফ্রেজ)।',
             },
             {
                 speaker: 'B',
                 name: 'Receptionist',
                 en: 'Complimentary, of course! Here’s your new key card. Enjoy your stay!',
-                bn: 'অবশ্যই ফ্রি/কমপ্লিমেন্টারি! এই নিন আপনার নতুন চাবি কার্ড। শুভ অবস্থান!',
+                bn: 'অবশ্যই ফ্রি/কমপ্লিমেন্টারি! এই নিন আপনার নতুন চাবি Card। শুভ অবস্থান!',
                 whyThisPhraseBn: 'হোটেল ও এয়ারলাইন্সে ফ্রি সুবিধাকে “Free” না বলে ভদ্র ভাষায় “Complimentary” বলা হয়।',
             },
         ],
@@ -798,21 +798,21 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 name: 'Farhan',
                 en: 'I’m torn between taking this local bank job and preparing for a Master’s abroad. What would you do?',
                 bn: 'স্থানীয় ব্যাংকের চাকরিটা নেব নাকি বিদেশে মাস্টার্সের প্রস্তুতি নেব — দোটানায় আছি। তুমি কী করতে?',
-                whyThisPhraseBn: 'দুটো বিকল্পের মাঝে সিদ্ধান্ত নিতে না পারা = “I’m torn between A and B” — দারুণ B2/C1 এক্সপ্রেশন!',
+                whyThisPhraseBn: 'দুটো বিকল্পের মাঝে সিদ্ধান্ত নিতে না পারা = “I’m torn between A and B” — দারুণ B2/C1 Expression!',
             },
             {
                 speaker: 'B',
                 name: 'Zara',
                 en: 'That’s a tough call! If I were in your shoes, I’d actually take the job for a year first.',
                 bn: 'কঠিন সিদ্ধান্ত বটে! আমি তোমার জায়গায় হলে আসলে আগে এক বছরের জন্য চাকরিটা নিতাম।',
-                whyThisPhraseBn: '“Tough call” = কঠিন সিদ্ধান্ত; এবং “If I were in your shoes” = “If I were you”-এর আরেকটি সুন্দর Oxford ইডিয়ম।',
+                whyThisPhraseBn: '“Tough call” = কঠিন সিদ্ধান্ত; এবং “If I were in your shoes” = “If I were you”-এর আরেকটি সুন্দর Oxford Idiom।',
             },
             {
                 speaker: 'A',
                 name: 'Farhan',
                 en: 'Really? Won’t working full-time slow down my IELTS preparation?',
-                bn: 'সত্যিই? ফুল-টাইম কাজ করলে কি আমার আইইএলটিএস প্রস্তুতি ধীর হয়ে যাবে না?',
-                whyThisPhraseBn: 'নেগেটিভ প্রশ্ন “Won’t [something] slow down...?” দিয়ে আশঙ্কা প্রকাশ করা হয়েছে।',
+                bn: 'সত্যিই? ফুল-টাইম কাজ করলে কি আমার IELTS প্রস্তুতি ধীর হয়ে যাবে না?',
+                whyThisPhraseBn: 'Negative প্রশ্ন “Won’t [something] slow down...?” দিয়ে আশঙ্কা প্রকাশ করা হয়েছে।',
             },
             {
                 speaker: 'B',
@@ -832,7 +832,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 speaker: 'B',
                 name: 'Zara',
                 en: 'Exactly! Look, you’d better reply to the HR email before five today so you don’t lose the offer.',
-                bn: 'একদম ঠিক! দেখো, আজ পাঁচটার আগেই এইচআর ইমেইলের উত্তর দেওয়া তোমার জন্য ভালো হবে, নইলে অফারটা হারাতে পারো।',
+                bn: 'একদম ঠিক! দেখো, আজ পাঁচটার আগেই এইচআর ইমেইলের উত্তর দেওয়া তোমার জন্য ভালো হবে, নইলে Offer-টা হারাতে পারো।',
                 whyThisPhraseBn: 'সময় কম থাকায় সতর্কতামূলক পরামর্শ দিতে “you’d better reply... so you don’t lose...” ব্যবহৃত হয়েছে।',
             },
         ],
@@ -843,7 +843,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
         ],
         quizzes: [
             {
-                promptBn: '“আমি দুটো ভালো সুযোগের মাঝে সিদ্ধান্ত নিতে হিমশিম খাচ্ছি” — সেরা ইডিয়ম?',
+                promptBn: '“আমি দুটো ভালো সুযোগের মাঝে সিদ্ধান্ত নিতে হিমশিম খাচ্ছি” — সেরা Idiom?',
                 options: ['I am broken between two.', 'I’m torn between the two options.', 'I am cut in two.', 'I split on options.'],
                 correctIndex: 1,
                 explanationBn: 'Be torn between A and B অর্থ দুটি বিষয়ের মাঝে দ্বিধায় থাকা।',
@@ -878,7 +878,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 name: 'Arif',
                 en: 'From a practical standpoint, eliminating a two-hour commute lets employees deliver far deeper focus.',
                 bn: 'বাস্তবসম্মত দিক থেকে দেখলে, দুই ঘণ্টার যাতায়াত বাদ দিলে কর্মীরা অনেক গভীর মনোযোগ দিয়ে কাজ করতে পারেন।',
-                whyThisPhraseBn: '“Eliminating... lets employees deliver...” — Gerund দিয়ে সাবজেক্ট তৈরি করা উচ্চস্তরের C1 বাক্য।',
+                whyThisPhraseBn: '“Eliminating... lets employees deliver...” — Gerund দিয়ে Subject তৈরি করা উচ্চস্তরের C1 বাক্য।',
             },
             {
                 speaker: 'A',
@@ -909,7 +909,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
         ],
         quizzes: [
             {
-                promptBn: 'দুটো পদ্ধতিরই সেরা সুবিধা একসাথে পাওয়া বোঝাতে কোন ইডিয়মটি ব্যবহৃত হয়েছে?',
+                promptBn: 'দুটো পদ্ধতিরই সেরা সুবিধা একসাথে পাওয়া বোঝাতে কোন Idiom-টি ব্যবহৃত হয়েছে?',
                 options: ['all or nothing', 'best of both worlds', 'double trouble', 'fair trade'],
                 correctIndex: 1,
                 explanationBn: 'The best of both worlds = একই সাথে দুটি ভিন্ন অবস্থার সেরা সুবিধা উপভোগ করা।',
@@ -918,7 +918,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 promptBn: 'দ্বিমত পোষণের আগে অপরের কথাকে একটু সম্মান দেওয়ার সেরা C1 শুরু কোনটি?',
                 options: ['You are blind!', 'I see what you mean to some extent; however...', 'Shut up, listen to me.', 'That is completely stupid.'],
                 correctIndex: 1,
-                explanationBn: 'Acknowledge → Hedge (“to some extent”) → Counter (“however”) হলো গোল্ডেন নিয়ম।',
+                explanationBn: 'Acknowledge → Hedge (“to some extent”) → Counter (“however”) হলো Golden নিয়ম।',
             },
         ],
     },
@@ -1035,7 +1035,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
         headwayBook: 4,
         oxfordUnitRef: 'Oxford Headway Intermediate · Working Life',
         title: 'Job Interview: Strengths, Experience & Motivation',
-        titleBn: '১৫. ইন্টারভিউতে অভিজ্ঞতা ও আগ্রহ প্রকাশ (Headway Intermediate Book 4)',
+        titleBn: '১৫. Interview-তে অভিজ্ঞতা ও আগ্রহ প্রকাশ (Headway Intermediate Book 4)',
         situationBn: 'টিম কো-অর্ডিনেটর পদের জন্য ম্যানেজারের সাথে সংক্ষিপ্ত সাক্ষাৎকার',
         isFreePreview: false,
         lines: [
@@ -1050,8 +1050,8 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 speaker: 'B',
                 name: 'Nadia',
                 en: 'I’ve been managing small student teams for two years, and I’d love to grow within a dynamic company like yours.',
-                bn: 'আমি দুই বছর ধরে ছোট স্টুডেন্ট টিম পরিচালনা করছি, আর আপনাদের মতো গতিশীল প্রতিষ্ঠানে এগিয়ে যেতে চাই।',
-                whyThisPhraseBn: 'অতীত থেকে চলমান অভিজ্ঞতায় “I’ve been managing... for two years” নিখুঁত টেন্স!',
+                bn: 'আমি দুই বছর ধরে ছোট Student টিম পরিচালনা করছি, আর আপনাদের মতো গতিশীল প্রতিষ্ঠানে এগিয়ে যেতে চাই।',
+                whyThisPhraseBn: 'অতীত থেকে চলমান অভিজ্ঞতায় “I’ve been managing... for two years” নিখুঁত Tense!',
             },
             {
                 speaker: 'A',
@@ -1065,7 +1065,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 name: 'Nadia',
                 en: 'I stay calm, prioritize urgent tasks first, and keep everyone updated so nobody misses a beat.',
                 bn: 'আমি শান্ত থাকি, জরুরি কাজগুলো আগে ভাগ করি এবং সবাইকে আপডেটেড রাখি যাতে কোনো ছন্দপতন না হয়।',
-                whyThisPhraseBn: '“Never miss a beat” একটি সুন্দর ইডিয়ম যার অর্থ তাল বা গতি না হারিয়ে নিখুঁতভাবে চালিয়ে যাওয়া।',
+                whyThisPhraseBn: '“Never miss a beat” একটি সুন্দর Idiom যার অর্থ তাল বা গতি না হারিয়ে নিখুঁতভাবে চালিয়ে যাওয়া।',
             },
         ],
         keyTakeawaysBn: [
@@ -1150,7 +1150,7 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 name: 'Tariq',
                 en: 'We’ve been meaning to catch up for ages! Are you tied up all week?',
                 bn: 'অনেক দিন ধরেই তোমার সাথে আড্ডা দেওয়ার কথা ভাবছি! পুরো সপ্তাহ কি খুব ব্যস্ত আছ?',
-                whyThisPhraseBn: '“Mean to do” = অনেকদিন ধরে প্ল্যান করা; “tied up” = কাজে পুরোপুরি আটকে বা ব্যস্ত থাকা।',
+                whyThisPhraseBn: '“Mean to do” = অনেকদিন ধরে Plan করা; “tied up” = কাজে পুরোপুরি আটকে বা ব্যস্ত থাকা।',
             },
             {
                 speaker: 'B',
@@ -1195,14 +1195,14 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
         oxfordUnitRef: 'Oxford Headway Advanced · Rhetorical Diplomacy',
         title: 'Diplomatic Softening, Humour & Persuasion',
         titleBn: '১৮. উচ্চপর্যায়ের কূটনীতি ও কৌশলী রাজি করানো (Headway Advanced Book 6)',
-        situationBn: 'সিনিয়র পার্টনারের অবাস্তব ডেডলাইন প্রস্তাব ভদ্র রসবোধ ও যুক্তিতে নরমভাবে বদলানো',
+        situationBn: 'সিনিয়র Partner-এর অবাস্তব ডেডলাইন প্রস্তাব ভদ্র রসবোধ ও যুক্তিতে নরমভাবে বদলানো',
         isFreePreview: false,
         lines: [
             {
                 speaker: 'A',
                 name: 'Director',
                 en: 'Ideally, we’d love all fifty video modules scripted, recorded, and live by next Monday!',
-                bn: 'সবচেয়ে ভালো হতো যদি আগামী সোমবারের মধ্যেই ৫০টি ভিডিওর স্ক্রিপ্ট, রেকর্ডিং ও লাইভ সব হয়ে যেত!',
+                bn: 'সবচেয়ে ভালো হতো যদি আগামী সোমবারের মধ্যেই ৫০টি Video-র স্ক্রিপ্ট, রেকর্ডিং ও Live সব হয়ে যেত!',
                 whyThisPhraseBn: 'সিনিয়র যখন অবাস্তব চাহিদা দেন, তখন “Ideally...” বা “We’d love...” বলে চাপ দেন।',
             },
             {
@@ -1223,17 +1223,17 @@ export const OXFORD_CONVERSATIONS: OxfordConversationItem[] = [
                 speaker: 'B',
                 name: 'Lead',
                 en: 'Were we to launch twenty polished units on Monday and release ten daily after, we’d build momentum without cutting corners.',
-                bn: 'আমরা যদি সোমবার ঝকঝকে ২০টি ইউনিট চালু করি এবং তারপর প্রতিদিন ১০টি করে রিলিজ করি, তবে মান নষ্ট না করেই দারুণ গতি পাব।',
-                whyThisPhraseBn: 'অসাধারণ C1 Inversion Conditional: “Were we to launch...” (= If we launched) + ইডিয়ম “cutting corners”!',
+                bn: 'আমরা যদি সোমবার ঝকঝকে ২০টি Unit চালু করি এবং তারপর প্রতিদিন ১০টি করে রিলিজ করি, তবে মান নষ্ট না করেই দারুণ গতি পাব।',
+                whyThisPhraseBn: 'অসাধারণ C1 Inversion Conditional: “Were we to launch...” (= If we launched) + Idiom “cutting corners”!',
             },
         ],
         keyTakeawaysBn: [
             'সিনিয়রদের “Impossible!” না বলে ব্যবহার করুন: “To be completely candid, that might be pushing our luck.”',
-            '“Were we to [V1]...” = If-এর বদলে অত্যন্ত মার্জিত C1 কন্ডিশনাল।',
+            '“Were we to [V1]...” = If-এর বদলে অত্যন্ত মার্জিত C1 Conditional।',
         ],
         quizzes: [
             {
-                promptBn: 'বাস্তবতার বাইরে গিয়ে বাড়তি ঝুঁকি নেওয়া বোঝাতে কোন ইডিয়মটি ব্যবহৃত হয়েছে?',
+                promptBn: 'বাস্তবতার বাইরে গিয়ে বাড়তি ঝুঁকি নেওয়া বোঝাতে কোন Idiom-টি ব্যবহৃত হয়েছে?',
                 options: ['pushing our luck', 'pulling our chair', 'breaking our glass', 'saving our pocket'],
                 correctIndex: 0,
                 explanationBn: 'Push one’s luck = সীমা ছাড়িয়ে বেশি ঝুঁকি নেওয়া।',

@@ -182,11 +182,11 @@ export default function ReadingPage() {
                         </span>
 
                         <h2 className="text-xl font-black text-white mb-3">
-                            এই টেস্টটি প্রিমিয়াম মেম্বারদের জন্য!
+                            এই Test-টি প্রিমিয়াম মেম্বারদের জন্য!
                         </h2>
 
                         <p className="text-xs text-slate-400 leading-relaxed mb-8">
-                            আপনি বর্তমানে ফ্রী ট্রায়াল মোডে আছেন। ট্রায়াল ইউজাররা শুধুমাত্র **Cambridge IELTS Book 9** এর টেস্টগুলো সম্পূর্ণ ফ্রিতে নিয়ে প্র্যাকটিস করতে পারবেন। সমস্ত ক্যামব্রিজ বুক (৯-২০), ফুল লেংথ মক টেস্ট এবং এআই মূল্যায়ন আনলক করতে দয়া করে সাবস্ক্রিপশন প্ল্যানটি অ্যাক্টিভেট করুন।
+                            আপনি বর্তমানে ফ্রী ট্রায়াল Mode-এ আছেন। ট্রায়াল ইউজাররা শুধুমাত্র **Cambridge IELTS Book 9** এর Test-গুলো সম্পূর্ণ ফ্রিতে নিয়ে Practice করতে পারবেন। সমস্ত ক্যামব্রিজ বুক (৯-২০), ফুল লেংথ মক Test এবং এআই মূল্যায়ন Unlock করতে দয়া করে Subscription Plan-টি অ্যাক্টিভেট করুন।
                         </p>
 
                         <div className="grid gap-3 sm:grid-cols-2">
@@ -197,7 +197,7 @@ export default function ReadingPage() {
                                 }}
                                 className="flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 px-5 py-3 text-xs font-bold text-slate-950 hover:brightness-110 transition shadow-lg shadow-amber-500/20"
                             >
-                                <CreditCard size={14} /> সাবস্ক্রিপশন নিন ↗
+                                <CreditCard size={14} /> Subscription নিন ↗
                             </button>
 
                             <button

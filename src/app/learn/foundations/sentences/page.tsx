@@ -94,7 +94,7 @@ export default function StarterSentencesPage() {
                             tab === 'quiz' ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                         }`}
                     >
-                        ৩. ছোট প্র্যাকটিস কুইজ
+                        ৩. ছোট Practice Quiz
                     </button>
                 </div>
             </header>

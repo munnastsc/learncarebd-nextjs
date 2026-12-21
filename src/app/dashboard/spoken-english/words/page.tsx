@@ -258,7 +258,7 @@ export default function SpokenVocabPage() {
 
     const startQuiz = () => {
         if (wordsList.length < 4) {
-            alert('কুইজ শুরু করার জন্য এই ক্যাটাগরিতে অন্তত ৪টি শব্দ থাকতে হবে।');
+            alert('Quiz শুরু করার জন্য এই ক্যাটাগরিতে অন্তত ৪টি শব্দ থাকতে হবে।');
             return;
         }
 
@@ -332,6 +332,27 @@ export default function SpokenVocabPage() {
 
             {/* Main Area */}
             <div className="mx-auto max-w-5xl px-4 sm:px-6 py-6 sm:py-8">
+                {/* 3D Parts of Speech Visual Guide Banner */}
+                <div className="mb-6 rounded-3xl bg-gradient-to-r from-indigo-900 via-violet-900 to-slate-900 text-white p-4 sm:p-5 shadow-md flex flex-wrap items-center justify-between gap-3">
+                    <div className="space-y-1 max-w-2xl">
+                        <span className="inline-block rounded-full bg-amber-400/20 border border-amber-300/40 px-2.5 py-0.5 text-xs font-black text-amber-200">
+                            🧊 নতুন: 3D Visual POS Academy + Word Mark Lab
+                        </span>
+                        <h2 className="text-base sm:text-lg font-black">
+                            Word ও Sentence দেখেই Parts of Speech চিনুন + হাতেকলমে Word Mark করে Practice করুন!
+                        </h2>
+                        <p className="text-xs sm:text-sm text-slate-300">
+                            Suffix X-Ray, Sentence Slot সূত্র এবং Spoken · School · IELTS-এ কীভাবে POS কাজে লাগে সব একসাথে শিখুন।
+                        </p>
+                    </div>
+                    <Link
+                        href="/dashboard/spoken-english/pos-mastery"
+                        className="inline-flex items-center gap-1.5 rounded-2xl bg-gradient-to-r from-emerald-400 to-teal-300 text-slate-950 px-5 py-3 text-xs sm:text-sm font-black shadow-lg hover:brightness-105 transition shrink-0"
+                    >
+                        🧊 3D POS Guide খুলুন →
+                    </Link>
+                </div>
+
                 {/* Category Grid */}
                 <div className="grid grid-cols-3 sm:grid-cols-5 md:grid-cols-9 gap-2 mb-8 bg-white p-3 rounded-2xl border border-slate-200/80 shadow-sm">
                     {CATEGORIES.map(cat => {
@@ -388,7 +409,7 @@ export default function SpokenVocabPage() {
                         <p className="text-slate-500 font-bold text-sm">কোনো শব্দ পাওয়া যায়নি।</p>
                         {selectedCategory === 'saved' ? (
                             <p className="text-xs text-slate-400 mt-1 max-w-xs">
-                                Learn Mode-এ পড়ার সময় কোনো শব্দের পাশে থাকা হৃদযন্ত্র (💖) চিহ্নে ক্লিক করে শব্দ সংরক্ষণ করো।
+                                Learn Mode-এ পড়ার সময় কোনো শব্দের পাশে থাকা হৃদযন্ত্র (💖) চিহ্নে Click করে শব্দ সংরক্ষণ করো।
                             </p>
                         ) : null}
                     </div>
@@ -610,11 +631,11 @@ export default function SpokenVocabPage() {
                                 <div>
                                     <h3 className="text-sm font-black text-slate-900">🔒 ফ্রী ট্রায়ালে আরও শব্দ লকড!</h3>
                                     <p className="text-xs text-slate-500 mt-1">
-                                        আপনি বর্তমানে ফ্রি ট্রায়াল মোডে আছেন। এই ক্যাটাগরির সমস্ত শব্দ ও বাক্য প্র্যাকটিস করতে সাবস্ক্রিপশন প্ল্যানটি অ্যাক্টিভেট করুন।
+                                        আপনি বর্তমানে ফ্রি ট্রায়াল Mode-এ আছেন। এই ক্যাটাগরির সমস্ত শব্দ ও বাক্য Practice করতে Subscription Plan-টি অ্যাক্টিভেট করুন।
                                     </p>
                                 </div>
                                 <Link href="/dashboard/payment?required=spoken" className="inline-flex items-center gap-1.5 rounded-xl bg-teal-600 px-5 py-2.5 text-xs font-bold text-white hover:bg-teal-500 transition shadow">
-                                    আনলক করুন ↗
+                                    Unlock করুন ↗
                                 </Link>
                             </div>
                         )}

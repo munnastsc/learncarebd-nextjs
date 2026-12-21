@@ -239,13 +239,13 @@ export default function GrammarPracticePage() {
                                 <Lock size={20} />
                             </div>
                             <div>
-                                <h3 className="text-sm font-black text-slate-900">🔒 {filtered.length - 100}টি প্র্যাকটিস কুইজ লকড!</h3>
+                                <h3 className="text-sm font-black text-slate-900">🔒 {filtered.length - 100}টি Practice Quiz লকড!</h3>
                                 <p className="text-xs text-slate-500 mt-1">
-                                    আপনি বর্তমানে ফ্রি ট্রায়াল মোডে আছেন। সমস্ত ব্যাকরণ কুইজ এবং ব্যাখ্যা আনলক করতে দয়া করে সাবস্ক্রিপশন নিন।
+                                    আপনি বর্তমানে ফ্রি ট্রায়াল Mode-এ আছেন। সমস্ত ব্যাকরণ Quiz এবং ব্যাখ্যা Unlock করতে দয়া করে Subscription নিন।
                                 </p>
                             </div>
                             <Link href="/dashboard/payment?required=spoken" className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-5 py-2.5 text-xs font-bold text-white hover:bg-indigo-500 transition shadow">
-                                আনলক করুন ↗
+                                Unlock করুন ↗
                             </Link>
                         </div>
                     )}

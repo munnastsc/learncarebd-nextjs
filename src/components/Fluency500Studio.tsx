@@ -241,7 +241,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
         setMicError('');
         const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
         if (!SR) {
-            setMicError('স্পিচ রিকগনিশনের জন্য Chrome বা Edge ব্যবহার করুন।');
+            setMicError('Speech Recognition-এর জন্য Chrome বা Edge ব্যবহার করুন।');
             return;
         }
         if (recognitionRef.current) {
@@ -292,15 +292,15 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                         ⚡ ৫০০ ছোট বাক্য + ২৫০ বাস্তব স্ক্রিপ্ট (৭৫০ বাক্য ভান্ডার)
                     </span>
                     <h2 className="text-xl sm:text-2xl font-black mt-1.5">
-                        মুখের জড়তা কাটানোর ৭৫০টি ছোট ইংরেজি বাক্য ও রোলপ্লে স্প্রিন্ট
+                        মুখের জড়তা কাটানোর ৭৫০টি ছোট ইংরেজি বাক্য ও Roleplay স্প্রিন্ট
                     </h2>
                     <p className="text-xs sm:text-sm text-slate-300 mt-1 max-w-2xl">
-                        প্রতিটি বাক্য <strong>ধীরে ভেঙে উচ্চারণ (🐢)</strong> এবং <strong>স্বাভাবিক গতি (🐇)</strong> দুইভাবেই শুনে সাথে সাথে মুখে বলে প্র্যাকটিস করুন।
+                        প্রতিটি বাক্য <strong>ধীরে ভেঙে উচ্চারণ (🐢)</strong> এবং <strong>স্বাভাবিক গতি (🐇)</strong> দুইভাবেই শুনে সাথে সাথে মুখে বলে Practice করুন।
                     </p>
                 </div>
                 <div className="rounded-2xl bg-white/10 border border-white/15 px-4 py-2.5 text-center shrink-0">
                     <p className="text-xl font-black text-emerald-300">{practicedIds.length} / 750</p>
-                    <p className="text-[10px] font-bold text-slate-300">বাক্য প্র্যাকটিস সম্পন্ন</p>
+                    <p className="text-[10px] font-bold text-slate-300">বাক্য Practice সম্পন্ন</p>
                 </div>
             </div>
 
@@ -317,7 +317,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                 >
                     <p className="text-sm sm:text-base font-black">⚡ ৫০০টি ২–৪ শব্দের অতি-সহজ বাক্য</p>
                     <p className={`text-xs mt-0.5 ${packKind === 'short500' ? 'text-slate-300' : 'text-slate-500'}`}>
-                        রিয়েল স্টুডিও অডিও · ধীরে ভেঙে বলা (“I... agree.”) + স্বাভাবিক (“I agree.”) · ১–১০০ ফ্রি!
+                        রিয়েল Studio Audio · ধীরে ভেঙে বলা (“I... agree.”) + স্বাভাবিক (“I agree.”) · ১–১০০ ফ্রি!
                     </p>
                 </button>
                 <button
@@ -363,9 +363,9 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
             <div className="flex flex-wrap items-center justify-between gap-2.5">
                 <div className="inline-flex bg-white border border-slate-200 rounded-xl p-1 gap-1">
                     {([
-                        { id: 'list', label: '📋 সব বাক্য ও অডিও' },
-                        { id: 'sprint', label: '🎤 শ্যাডোয়িং স্প্রিন্ট' },
-                        { id: 'quiz', label: '⚡ র‍্যাপিড কুইজ' },
+                        { id: 'list', label: '📋 সব বাক্য ও Audio' },
+                        { id: 'sprint', label: '🎤 Shadowing স্প্রিন্ট' },
+                        { id: 'quiz', label: '⚡ র‍্যাপিড Quiz' },
                     ] as const).map(v => (
                         <button
                             key={v.id}
@@ -413,16 +413,16 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                 <div className="bg-white rounded-3xl border border-amber-200 p-8 text-center space-y-4">
                     <Lock size={34} className="text-amber-600 mx-auto" />
                     <h3 className="text-lg font-black text-slate-900">
-                        বাকি ৬৫০টি বাক্য (১০১–৫০০ এবং ২৫০টি বাস্তব পরিস্থিতি) Pro সাবস্ক্রিপশনে!
+                        বাকি ৬৫০টি বাক্য (১০১–৫০০ এবং ২৫০টি বাস্তব পরিস্থিতি) Pro Subscription-এ!
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto">
-                        ফ্রি প্রিভিউতে Part 1-এর প্রথম ১০০টি বাক্য সম্পূর্ণ আনলিমিটেড প্র্যাকটিস করতে পারবেন। Spoken Pro নিয়ে পুরো ৭৫০টি বাক্য আনলক করুন।
+                        ফ্রি Preview-তে Part 1-এর প্রথম ১০০টি বাক্য সম্পূর্ণ আনলিমিটেড Practice করতে পারবেন। Spoken Pro নিয়ে পুরো ৭৫০টি বাক্য Unlock করুন।
                     </p>
                     <Link
                         href="/dashboard/payment?plan=spoken"
                         className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs sm:text-sm font-black"
                     >
-                        🔓 সম্পূর্ণ Spoken Academy আনলক করুন (৳১৯৯)
+                        🔓 সম্পূর্ণ Spoken Academy Unlock করুন (৳১৯৯)
                     </Link>
                 </div>
             ) : viewMode === 'list' ? (
@@ -448,7 +448,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                                     <button
                                         type="button"
                                         onClick={() => markPracticed(s.id)}
-                                        title="প্র্যাকটিস সম্পন্ন চিহ্নিত করুন"
+                                        title="Practice সম্পন্ন চিহ্নিত করুন"
                                         className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 cursor-pointer transition ${
                                             isDone ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-400 hover:bg-emerald-100 hover:text-emerald-700'
                                         }`}
@@ -476,7 +476,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                                             playingId === `${s.id}-fast` ? 'bg-indigo-700' : 'bg-indigo-600 hover:bg-indigo-700'
                                         }`}
                                     >
-                                        <Volume2 size={13} /> স্বাভাবিক অডিও
+                                        <Volume2 size={13} /> স্বাভাবিক Audio
                                     </button>
                                 </div>
                             </div>
@@ -523,7 +523,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                                 onClick={() => playVoice(currentSprintItem.en, 'sp-fast', false, currentSprintItem)}
                                 className="px-5 py-2 rounded-full bg-indigo-600 text-white text-xs font-black cursor-pointer inline-flex items-center gap-1.5"
                             >
-                                <Volume2 size={14} /> স্বাভাবিক অডিও
+                                <Volume2 size={14} /> স্বাভাবিক Audio
                             </button>
                         </div>
                     </div>
@@ -538,7 +538,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                             }`}
                         >
                             <Mic size={18} />
-                            {isListening ? 'শুনছি... এখনই বলুন' : '🎤 মাইকে বলে টেস্ট করুন'}
+                            {isListening ? 'শুনছি... এখনই বলুন' : '🎤 Mic-এ বলে Test করুন'}
                         </button>
                         {micError && <p className="text-xs font-bold text-rose-700">{micError}</p>}
                     </div>
@@ -546,7 +546,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                     {speakResult && (
                         <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 space-y-2">
                             <div className="flex items-center justify-between">
-                                <span className="text-xs font-black text-slate-700">উচ্চারণ স্কোর</span>
+                                <span className="text-xs font-black text-slate-700">উচ্চারণ Score</span>
                                 <span className="px-3 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-black">{speakResult.score}%</span>
                             </div>
                             <div className="flex flex-wrap gap-1.5">
@@ -581,7 +581,7 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
             ) : currentQuizItem ? (
                 <div className="bg-white rounded-3xl border border-slate-200 p-5 sm:p-7 shadow-sm space-y-4">
                     <span className="px-3 py-0.5 rounded-full bg-violet-50 border border-violet-200 text-violet-800 text-[10px] font-black">
-                        ⚡ কুইজ {(quizIdx % visibleSentences.length) + 1}/{visibleSentences.length} · দ্রুত বাংলা → ইংরেজি
+                        ⚡ Quiz {(quizIdx % visibleSentences.length) + 1}/{visibleSentences.length} · দ্রুত বাংলা → ইংরেজি
                     </span>
                     <h3 className="text-xl sm:text-2xl font-black text-slate-900">“{currentQuizItem.bn}”</h3>
 

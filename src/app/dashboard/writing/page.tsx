@@ -112,7 +112,7 @@ export default function WritingAIEvaluatorPage() {
 
     const evaluate = async () => {
         if (isTrial) {
-            setError('ফ্রী ট্রায়াল মোডে AI মূল্যায়ন বন্ধ রয়েছে। এই ফিচারটি ব্যবহার করতে দয়া করে সাবস্ক্রিপশন নিন।');
+            setError('ফ্রী ট্রায়াল Mode-এ AI মূল্যায়ন বন্ধ রয়েছে। এই Feature-টি ব্যবহার করতে দয়া করে Subscription নিন।');
             return;
         }
         setLoading(true);

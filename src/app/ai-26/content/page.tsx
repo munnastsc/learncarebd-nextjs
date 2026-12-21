@@ -340,7 +340,7 @@ export default function ContentAdminPage() {
 
                         {menuLinks.length === 0 ? (
                             <div className="text-center py-12 border border-dashed border-slate-850 rounded-2xl bg-slate-900/10">
-                                <p className="text-sm text-slate-500">কোনো মেনু লিংক পাওয়া যায়নি।</p>
+                                <p className="text-sm text-slate-500">কোনো Menu Link পাওয়া যায়নি।</p>
                             </div>
                         ) : (
                             <div className="bg-slate-900/40 border border-slate-850 rounded-2xl overflow-x-auto">
@@ -403,9 +403,9 @@ export default function ContentAdminPage() {
                                         onChange={(e) => setPostForm({ ...postForm, type: e.target.value })}
                                         className="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-xs text-white focus:border-teal-500 focus:outline-none"
                                     >
-                                        <option value="COURSE">COURSE (কোর্স সমূহ)</option>
+                                        <option value="COURSE">COURSE (Course সমূহ)</option>
                                         <option value="SERVICE">SERVICE (সেবাসমূহ)</option>
-                                        <option value="BOOK">BOOK (বই/লেকচার শিট)</option>
+                                        <option value="BOOK">BOOK (বই/Lecture Sheet)</option>
                                         <option value="POST">POST (জেনারেল পোস্ট)</option>
                                         <option value="BLOG">BLOG (ব্লগ পোস্ট)</option>
                                         <option value="NOTICE">NOTICE (চলমান নোটিশ / হেডলাইন)</option>
@@ -447,7 +447,7 @@ export default function ContentAdminPage() {
                                     </div>
                                 </div>
                                 <div>
-                                    <label className="block text-xs font-bold text-slate-400 mb-1.5">Image File / URL (ছবি আপলোড বা লিংক)</label>
+                                    <label className="block text-xs font-bold text-slate-400 mb-1.5">Image File / URL (ছবি Upload বা Link)</label>
                                     <div className="flex gap-2 items-center">
                                         <input
                                             type="text"
@@ -510,7 +510,7 @@ export default function ContentAdminPage() {
                                         />
                                     </div>
                                     <div>
-                                        <label className="block text-xs font-bold text-slate-400 mb-1.5">External Link (লিংক)</label>
+                                        <label className="block text-xs font-bold text-slate-400 mb-1.5">External Link (Link)</label>
                                         <input
                                             type="text"
                                             value={postForm.link}
@@ -566,7 +566,7 @@ export default function ContentAdminPage() {
                                     />
                                 </div>
                                 <div>
-                                    <label className="block text-xs font-bold text-slate-400 mb-1.5">Target URL/Anchor (লিংক)</label>
+                                    <label className="block text-xs font-bold text-slate-400 mb-1.5">Target URL/Anchor (Link)</label>
                                     <input
                                         type="text"
                                         required

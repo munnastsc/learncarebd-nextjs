@@ -12,14 +12,14 @@ export default function SpokenBookLanding() {
                         {/* Text Content */}
                         <div className="max-w-2xl">
                             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-100 text-amber-800 font-bold text-sm mb-6 border border-amber-200">
-                                <Star size={16} className="fill-amber-500" /> ১০০% কার্যকরী স্পোকেন ইংলিশ বুক
+                                <Star size={16} className="fill-amber-500" /> ১০০% কার্যকরী স্পোকেন English বুক
                             </div>
                             <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-slate-900 leading-[1.1] mb-4 sm:mb-6">
                                 ইংরেজিতে সাবলীল <br/> হতে চান? <br/>
                                 <span className="text-indigo-600">শিখতেই হবে ৩০০০ শব্দ!</span>
                             </h1>
                             <p className="text-lg md:text-xl text-slate-600 mb-8 leading-relaxed">
-                                ভোকাবুলারি মুখস্থ করে ভুলে যান? এই বইটি এবং আমাদের <span className="font-bold text-indigo-600">অক্সফোর্ড সাউন্ড সাপোর্টেড ফ্রি অ্যাপ</span> দিয়ে শিখুন আজীবন মনে রাখার মতো করে!
+                                Vocabulary মুখস্থ করে ভুলে যান? এই বইটি এবং আমাদের <span className="font-bold text-indigo-600">Oxford সাউন্ড সাপোর্টেড ফ্রি App</span> দিয়ে শিখুন আজীবন মনে রাখার মতো করে!
                             </p>
                             
                             <div className="flex flex-col sm:flex-row gap-4">
@@ -27,7 +27,7 @@ export default function SpokenBookLanding() {
                                     অর্ডার করুন ৳ ৪০০
                                 </a>
                                 <Link href="/3000-words" className="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-indigo-700 border-2 border-indigo-100 px-8 py-4 rounded-xl font-bold text-lg transition-all hover:border-indigo-300">
-                                    <PlayCircle size={24} /> অডিও অ্যাপ
+                                    <PlayCircle size={24} /> Audio App
                                 </Link>
                             </div>
                         </div>
@@ -50,12 +50,12 @@ export default function SpokenBookLanding() {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6">
                     <div className="text-center mb-10 sm:mb-16">
                         <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-slate-900 mb-3 sm:mb-4">বইটির বিশেষত্ব</h2>
-                        <p className="text-sm sm:text-lg text-slate-600">কেন এই বইটি আপনার স্পোকেন ইংলিশের জন্য সেরা?</p>
+                        <p className="text-sm sm:text-lg text-slate-600">কেন এই বইটি আপনার স্পোকেন English-এর জন্য সেরা?</p>
                     </div>
                     <div className="grid md:grid-cols-3 gap-5 sm:gap-8">
                         {[
                             { title: 'দৈনন্দিন ৩০০০ শব্দ', desc: 'যে ৩০০০ শব্দ জানলে আপনি প্রতিদিনের ৯৩% কথা ইংরেজিতে বলতে পারবেন।' },
-                            { title: 'অডিও সাপোর্ট অ্যাপ', desc: 'প্রতিটি শব্দের সঠিক উচ্চারণ শুনতে পাবেন আমাদের নিজস্ব ওয়েব অ্যাপে।' },
+                            { title: 'Audio Support App', desc: 'প্রতিটি শব্দের সঠিক উচ্চারণ শুনতে পাবেন আমাদের নিজস্ব ওয়েব App-এ।' },
                             { title: 'সহজ বাংলা অর্থ', desc: 'প্রতিটি শব্দের সহজ বাংলা অর্থ এবং উদাহরণ দেওয়া আছে।' }
                         ].map((feature, i) => (
                             <div key={i} className="bg-slate-50 p-5 sm:p-8 rounded-2xl border border-slate-100 hover:shadow-xl transition-all">

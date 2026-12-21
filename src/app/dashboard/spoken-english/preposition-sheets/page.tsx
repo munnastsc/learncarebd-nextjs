@@ -26,14 +26,14 @@ interface PrepositionChapter {
 }
 
 const PREPOSITION_CHAPTERS: PrepositionChapter[] = [
-    { id: 1, titleBn: 'অধ্যায় ১: প্রিপোজিশন সার্কেল ও বাংলা বিভক্তি', subtitle: '01–10 (ফ্রি প্রিভিউ)', start: 1, end: 10 },
+    { id: 1, titleBn: 'অধ্যায় ১: Preposition সার্কেল ও বাংলা বিভক্তি', subtitle: '01–10 (ফ্রি Preview)', start: 1, end: 10 },
     { id: 2, titleBn: 'অধ্যায় ২: স্থান ও অবস্থান (In, On, At, Over...)', subtitle: '11–28', start: 11, end: 28 },
     { id: 3, titleBn: 'অধ্যায় ৩: গতি ও দিক (Into, Through, Across...)', subtitle: '29–42', start: 29, end: 42 },
     { id: 4, titleBn: 'অধ্যায় ৪: সময়ের সব নিয়ম ও ব্যতিক্রম', subtitle: '43–54', start: 43, end: 54 },
     { id: 5, titleBn: 'অধ্যায় ৫: বাংলা বিভক্তি, মাধ্যম ও কারণ', subtitle: '55–68', start: 55, end: 68 },
     { id: 6, titleBn: 'অধ্যায় ৬: দৈনন্দিন পরিস্থিতি (যানবাহন, প্রযুক্তি, রোগ)', subtitle: '69–80', start: 69, end: 80 },
     { id: 7, titleBn: 'অধ্যায় ৭: Appropriate Preposition ও জাদু নিয়ম', subtitle: '81–92', start: 81, end: 92 },
-    { id: 8, titleBn: 'অধ্যায় ৮: কুইজ, সাধারণ ভুল ও মেগা চিটশিট', subtitle: '93–100', start: 93, end: 100 },
+    { id: 8, titleBn: 'অধ্যায় ৮: Quiz, সাধারণ ভুল ও Mega চিটশিট', subtitle: '93–100', start: 93, end: 100 },
 ];
 
 const STORAGE_KEY = 'preposition_100_done_v1';
@@ -144,7 +144,7 @@ export default function PrepositionSheetsPage() {
                                 <Sparkles size={10} /> Visual A4 Series · 100 Sheets
                             </span>
                             <h1 className="text-sm sm:text-lg font-black text-slate-900 truncate">
-                                Preposition ১০০-শীট ভিজ্যুয়াল মাস্টারবুক
+                                Preposition ১০০-Sheet Visual Masterbook
                             </h1>
                         </div>
                     </div>
@@ -159,7 +159,7 @@ export default function PrepositionSheetsPage() {
                             className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 text-white px-3 py-2 text-xs font-black cursor-pointer hover:bg-slate-800"
                         >
                             {viewMode === 'reader' ? <Grid size={14} /> : <BookOpen size={14} />}
-                            {viewMode === 'reader' ? 'সব ১০০ পাতা দেখুন' : 'রিডার মোড'}
+                            {viewMode === 'reader' ? 'সব ১০০ পাতা দেখুন' : 'Reader Mode'}
                         </button>
                     </div>
                 </div>
@@ -247,7 +247,7 @@ export default function PrepositionSheetsPage() {
                                 <div className="min-w-0">
                                     <p className="text-[11px] font-extrabold text-indigo-700">{currentChapter.titleBn}</p>
                                     <h2 className="text-sm sm:text-base font-black text-slate-900">
-                                        ভিজ্যুয়াল শীট #{padSheetNum(activeSheet)} / 100
+                                        Visual Sheet #{padSheetNum(activeSheet)} / 100
                                     </h2>
                                 </div>
 
@@ -274,10 +274,10 @@ export default function PrepositionSheetsPage() {
                                                 type="button"
                                                 onClick={() => setZoomed(z => !z)}
                                                 className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-xs font-bold text-slate-700 cursor-pointer"
-                                                title="জুম পরিবর্তন"
+                                                title="Zoom পরিবর্তন"
                                             >
                                                 {zoomed ? <Minimize2 size={14} /> : <Maximize2 size={14} />}
-                                                <span className="hidden sm:inline">{zoomed ? 'স্বাভাবিক' : 'জুম'}</span>
+                                                <span className="hidden sm:inline">{zoomed ? 'স্বাভাবিক' : 'Zoom'}</span>
                                             </button>
                                             <button
                                                 type="button"
@@ -285,7 +285,7 @@ export default function PrepositionSheetsPage() {
                                                 className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-xs font-bold text-slate-700 cursor-pointer"
                                             >
                                                 <Printer size={14} />
-                                                <span className="hidden sm:inline">প্রিন্ট / PDF</span>
+                                                <span className="hidden sm:inline">Print / PDF</span>
                                             </button>
                                             <button
                                                 type="button"
@@ -312,13 +312,13 @@ export default function PrepositionSheetsPage() {
                                     </div>
                                     <div className="max-w-md mx-auto space-y-2">
                                         <span className="inline-block rounded-full bg-amber-50 border border-amber-200 px-3 py-0.5 text-[11px] font-black text-amber-800">
-                                            Pro প্যাক · পাতা ১১–১০০ আনলক করুন
+                                            Pro প্যাক · পাতা ১১–১০০ Unlock করুন
                                         </span>
                                         <h3 className="text-xl font-black text-slate-900">
-                                            ভিজ্যুয়াল শীট #{padSheetNum(activeSheet)} Pro সদস্যদের জন্য
+                                            Visual Sheet #{padSheetNum(activeSheet)} Pro সদস্যদের জন্য
                                         </h3>
                                         <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                                            অধ্যায় ১ (পাতা ০১–১০) সবার জন্য ফ্রি প্রিভিউ! বাকি ৯০টি A4 ভিজ্যুয়াল শীট, ১০০ নেটিভ এক্সপ্রেশন ও ১০,০০০+ স্পোকেন প্র্যাকটিস পেতে Pro অ্যাক্সেস নিন।
+                                            অধ্যায় ১ (পাতা ০১–১০) সবার জন্য ফ্রি Preview! বাকি ৯০টি A4 Visual Sheet, ১০০ Native Expression ও ১০,০০০+ স্পোকেন Practice পেতে Pro অ্যাক্সেস নিন।
                                         </p>
                                     </div>
                                     <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
@@ -326,7 +326,7 @@ export default function PrepositionSheetsPage() {
                                             href="/dashboard/payment"
                                             className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 text-xs sm:text-sm font-black shadow-md"
                                         >
-                                            <Sparkles size={15} /> সম্পূর্ণ অ্যাক্সেস আনলক করুন
+                                            <Sparkles size={15} /> সম্পূর্ণ অ্যাক্সেস Unlock করুন
                                         </Link>
                                         <button
                                             type="button"

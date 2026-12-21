@@ -39,7 +39,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-3",
@@ -114,7 +114,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-8",
@@ -189,7 +189,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-13",
@@ -264,7 +264,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-18",
@@ -339,7 +339,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-23",
@@ -414,7 +414,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-28",
@@ -489,7 +489,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-33",
@@ -564,7 +564,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-38",
@@ -639,7 +639,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-43",
@@ -714,7 +714,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-48",
@@ -789,7 +789,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-53",
@@ -864,7 +864,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-58",
@@ -939,7 +939,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-63",
@@ -1014,7 +1014,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-68",
@@ -1089,7 +1089,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-73",
@@ -1164,7 +1164,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-78",
@@ -1239,7 +1239,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-83",
@@ -1314,7 +1314,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-88",
@@ -1389,7 +1389,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-93",
@@ -1464,7 +1464,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "am",
             "explanationBn": "I এর সাথে বর্তমান কালে সর্বদাই 'am' বসে।",
             "completedSentence": "I am ready to deliver the presentation.",
-            "bn": "আমি প্রেজেন্টেশন দিতে প্রস্তুত।"
+            "bn": "আমি Presentation দিতে প্রস্তুত।"
         },
         {
             "id": "lesson-01-present-to-be-fg-98",
@@ -3041,7 +3041,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3086,7 +3086,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3131,7 +3131,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3176,7 +3176,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3221,7 +3221,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3266,7 +3266,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3311,7 +3311,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3356,7 +3356,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3401,7 +3401,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3446,7 +3446,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3491,7 +3491,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3536,7 +3536,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3581,7 +3581,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3626,7 +3626,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3671,7 +3671,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3716,7 +3716,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3761,7 +3761,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3806,7 +3806,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3851,7 +3851,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3896,7 +3896,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3941,7 +3941,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -3986,7 +3986,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -4031,7 +4031,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -4076,7 +4076,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -4121,7 +4121,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -4166,7 +4166,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -4211,7 +4211,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -4256,7 +4256,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -4301,7 +4301,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -4346,7 +4346,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -4391,7 +4391,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -4436,7 +4436,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -4481,7 +4481,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "having"
             ],
             "answer": "have",
-            "explanationBn": "Do/Does এর পরে মূল ভার্বটির Base Form 'have' বসে।",
+            "explanationBn": "Do/Does এর পরে মূল Verb-টির Base Form 'have' বসে।",
             "completedSentence": "Do you have enough time to review this?",
             "bn": "এটা দেখার মতো তোমার কি যথেষ্ট সময় আছে?"
         },
@@ -6030,9 +6030,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-2",
@@ -6045,7 +6045,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6060,9 +6060,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-4",
@@ -6075,7 +6075,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6090,9 +6090,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-6",
@@ -6105,7 +6105,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6120,9 +6120,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-8",
@@ -6135,7 +6135,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6150,9 +6150,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-10",
@@ -6165,7 +6165,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6180,9 +6180,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-12",
@@ -6195,7 +6195,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6210,9 +6210,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-14",
@@ -6225,7 +6225,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6240,9 +6240,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-16",
@@ -6255,7 +6255,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6270,9 +6270,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-18",
@@ -6285,7 +6285,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6300,9 +6300,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-20",
@@ -6315,7 +6315,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6330,9 +6330,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-22",
@@ -6345,7 +6345,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6360,9 +6360,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-24",
@@ -6375,7 +6375,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6390,9 +6390,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-26",
@@ -6405,7 +6405,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6420,9 +6420,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-28",
@@ -6435,7 +6435,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6450,9 +6450,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-30",
@@ -6465,7 +6465,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6480,9 +6480,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-32",
@@ -6495,7 +6495,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6510,9 +6510,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-34",
@@ -6525,7 +6525,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6540,9 +6540,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-36",
@@ -6555,7 +6555,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6570,9 +6570,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-38",
@@ -6585,7 +6585,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6600,9 +6600,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-40",
@@ -6615,7 +6615,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6630,9 +6630,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-42",
@@ -6645,7 +6645,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6660,9 +6660,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-44",
@@ -6675,7 +6675,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6690,9 +6690,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-46",
@@ -6705,7 +6705,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6720,9 +6720,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-48",
@@ -6735,7 +6735,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6750,9 +6750,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-50",
@@ -6765,7 +6765,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6780,9 +6780,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-52",
@@ -6795,7 +6795,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6810,9 +6810,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-54",
@@ -6825,7 +6825,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6840,9 +6840,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-56",
@@ -6855,7 +6855,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6870,9 +6870,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-58",
@@ -6885,7 +6885,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6900,9 +6900,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-60",
@@ -6915,7 +6915,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6930,9 +6930,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-62",
@@ -6945,7 +6945,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6960,9 +6960,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-64",
@@ -6975,7 +6975,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -6990,9 +6990,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-66",
@@ -7005,7 +7005,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7020,9 +7020,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-68",
@@ -7035,7 +7035,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7050,9 +7050,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-70",
@@ -7065,7 +7065,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7080,9 +7080,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-72",
@@ -7095,7 +7095,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7110,9 +7110,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-74",
@@ -7125,7 +7125,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7140,9 +7140,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-76",
@@ -7155,7 +7155,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7170,9 +7170,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-78",
@@ -7185,7 +7185,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7200,9 +7200,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-80",
@@ -7215,7 +7215,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7230,9 +7230,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-82",
@@ -7245,7 +7245,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7260,9 +7260,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-84",
@@ -7275,7 +7275,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7290,9 +7290,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-86",
@@ -7305,7 +7305,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7320,9 +7320,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-88",
@@ -7335,7 +7335,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7350,9 +7350,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-90",
@@ -7365,7 +7365,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7380,9 +7380,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-92",
@@ -7395,7 +7395,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7410,9 +7410,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-94",
@@ -7425,7 +7425,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7440,9 +7440,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-96",
@@ -7455,7 +7455,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7470,9 +7470,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-98",
@@ -7485,7 +7485,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         },
@@ -7500,9 +7500,9 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "checked"
             ],
             "answer": "checks",
-            "explanationBn": "Third Person Singular Subject (He) এর পরে ভার্বের সাথে s/es যুক্ত হয়।",
+            "explanationBn": "Third Person Singular Subject (He) এর পরে Verb-এর সাথে s/es যুক্ত হয়।",
             "completedSentence": "He checks his emails every morning at eight.",
-            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল চেক করে।"
+            "bn": "সে প্রতিদিন সকাল আটটায় তার ইমেইল Check করে।"
         },
         {
             "id": "lesson-05-present-simple-fg-100",
@@ -7515,7 +7515,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "playing"
             ],
             "answer": "play",
-            "explanationBn": "Do দিয়ে প্রশ্নে ভার্বের মূল Base Form 'play' বসে।",
+            "explanationBn": "Do দিয়ে প্রশ্নে Verb-এর মূল Base Form 'play' বসে।",
             "completedSentence": "Do they play cricket on weekends?",
             "bn": "তারা কি ছুটির দিনে ক্রিকেট খেলে?"
         }
@@ -16544,7 +16544,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16559,7 +16559,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16574,7 +16574,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16589,7 +16589,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16604,7 +16604,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16619,7 +16619,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16634,7 +16634,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16649,7 +16649,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16664,7 +16664,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16679,7 +16679,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16694,7 +16694,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16709,7 +16709,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16724,7 +16724,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16739,7 +16739,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16754,7 +16754,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16769,7 +16769,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16784,7 +16784,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16799,7 +16799,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16814,7 +16814,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16829,7 +16829,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16844,7 +16844,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16859,7 +16859,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16874,7 +16874,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16889,7 +16889,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16904,7 +16904,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16919,7 +16919,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16934,7 +16934,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16949,7 +16949,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16964,7 +16964,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16979,7 +16979,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -16994,7 +16994,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17009,7 +17009,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17024,7 +17024,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17039,7 +17039,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17054,7 +17054,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17069,7 +17069,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17084,7 +17084,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17099,7 +17099,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17114,7 +17114,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17129,7 +17129,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17144,7 +17144,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17159,7 +17159,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17174,7 +17174,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17189,7 +17189,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17204,7 +17204,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17219,7 +17219,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17234,7 +17234,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17249,7 +17249,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17264,7 +17264,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17279,7 +17279,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17294,7 +17294,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17309,7 +17309,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17324,7 +17324,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17339,7 +17339,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17354,7 +17354,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17369,7 +17369,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17384,7 +17384,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17399,7 +17399,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17414,7 +17414,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17429,7 +17429,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17444,7 +17444,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17459,7 +17459,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17474,7 +17474,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17489,7 +17489,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17504,7 +17504,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17519,7 +17519,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17534,7 +17534,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17549,7 +17549,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17564,7 +17564,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17579,7 +17579,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17594,7 +17594,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17609,7 +17609,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17624,7 +17624,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17639,7 +17639,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17654,7 +17654,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17669,7 +17669,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17684,7 +17684,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17699,7 +17699,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17714,7 +17714,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17729,7 +17729,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17744,7 +17744,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17759,7 +17759,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17774,7 +17774,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17789,7 +17789,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17804,7 +17804,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17819,7 +17819,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17834,7 +17834,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17849,7 +17849,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17864,7 +17864,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17879,7 +17879,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17894,7 +17894,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17909,7 +17909,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17924,7 +17924,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17939,7 +17939,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17954,7 +17954,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17969,7 +17969,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17984,7 +17984,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -17999,7 +17999,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -18014,7 +18014,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         },
@@ -18029,7 +18029,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "are"
             ],
             "answer": "would",
-            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র অফার করতে 'would like' বসে।",
+            "explanationBn": "রেস্তোরাঁ ও মেহমানদারিতে ভদ্র Offer করতে 'would like' বসে।",
             "completedSentence": "What would you like to drink with your meal?",
             "bn": "খাবারের সাথে আপনি কী পান করতে পছন্দ করবেন?"
         }
@@ -19548,7 +19548,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19563,7 +19563,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19578,7 +19578,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19593,7 +19593,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19608,7 +19608,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19623,7 +19623,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19638,7 +19638,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19653,7 +19653,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19668,7 +19668,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19683,7 +19683,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19698,7 +19698,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19713,7 +19713,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19728,7 +19728,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19743,7 +19743,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19758,7 +19758,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19773,7 +19773,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19788,7 +19788,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19803,7 +19803,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19818,7 +19818,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19833,7 +19833,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19848,7 +19848,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19863,7 +19863,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19878,7 +19878,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19893,7 +19893,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19908,7 +19908,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19923,7 +19923,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19938,7 +19938,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19953,7 +19953,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19968,7 +19968,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19983,7 +19983,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -19998,7 +19998,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20013,7 +20013,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20028,7 +20028,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20043,7 +20043,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20058,7 +20058,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20073,7 +20073,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20088,7 +20088,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20103,7 +20103,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20118,7 +20118,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20133,7 +20133,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20148,7 +20148,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20163,7 +20163,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20178,7 +20178,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20193,7 +20193,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20208,7 +20208,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20223,7 +20223,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20238,7 +20238,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20253,7 +20253,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20268,7 +20268,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20283,7 +20283,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20298,7 +20298,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20313,7 +20313,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20328,7 +20328,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20343,7 +20343,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20358,7 +20358,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20373,7 +20373,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20388,7 +20388,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20403,7 +20403,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20418,7 +20418,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20433,7 +20433,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20448,7 +20448,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20463,7 +20463,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20478,7 +20478,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20493,7 +20493,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20508,7 +20508,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20523,7 +20523,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20538,7 +20538,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20553,7 +20553,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20568,7 +20568,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20583,7 +20583,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20598,7 +20598,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20613,7 +20613,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20628,7 +20628,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20643,7 +20643,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20658,7 +20658,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20673,7 +20673,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20688,7 +20688,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20703,7 +20703,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20718,7 +20718,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20733,7 +20733,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20748,7 +20748,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20763,7 +20763,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20778,7 +20778,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20793,7 +20793,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20808,7 +20808,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20823,7 +20823,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20838,7 +20838,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20853,7 +20853,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20868,7 +20868,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20883,7 +20883,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20898,7 +20898,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20913,7 +20913,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20928,7 +20928,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20943,7 +20943,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20958,7 +20958,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20973,7 +20973,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -20988,7 +20988,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -21003,7 +21003,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -21018,7 +21018,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         },
@@ -21033,7 +21033,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
                 "to eat"
             ],
             "answer": "eating",
-            "explanationBn": "Feel like এর পরে ভার্বের সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
+            "explanationBn": "Feel like এর পরে Verb-এর সাথে 'ing' যুক্ত হয় (feel like + V-ing)।",
             "completedSentence": "I feel like eating ice cream right now.",
             "bn": "এখন আমার আইসক্রিম খেতে ইচ্ছে করছে।"
         }
@@ -35172,7 +35172,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-2",
@@ -35186,7 +35186,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-3",
@@ -35200,7 +35200,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-4",
@@ -35214,7 +35214,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-5",
@@ -35228,7 +35228,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-6",
@@ -35242,7 +35242,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-7",
@@ -35256,7 +35256,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-8",
@@ -35270,7 +35270,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-9",
@@ -35284,7 +35284,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-10",
@@ -35298,7 +35298,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-11",
@@ -35312,7 +35312,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-12",
@@ -35326,7 +35326,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-13",
@@ -35340,7 +35340,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-14",
@@ -35354,7 +35354,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-15",
@@ -35368,7 +35368,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-16",
@@ -35382,7 +35382,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-17",
@@ -35396,7 +35396,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-18",
@@ -35410,7 +35410,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-19",
@@ -35424,7 +35424,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-20",
@@ -35438,7 +35438,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-21",
@@ -35452,7 +35452,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-22",
@@ -35466,7 +35466,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-23",
@@ -35480,7 +35480,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-24",
@@ -35494,7 +35494,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-25",
@@ -35508,7 +35508,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-26",
@@ -35522,7 +35522,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-27",
@@ -35536,7 +35536,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-28",
@@ -35550,7 +35550,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-29",
@@ -35564,7 +35564,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-30",
@@ -35578,7 +35578,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-31",
@@ -35592,7 +35592,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-32",
@@ -35606,7 +35606,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-33",
@@ -35620,7 +35620,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-34",
@@ -35634,7 +35634,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-35",
@@ -35648,7 +35648,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-36",
@@ -35662,7 +35662,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-37",
@@ -35676,7 +35676,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-38",
@@ -35690,7 +35690,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-39",
@@ -35704,7 +35704,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-40",
@@ -35718,7 +35718,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-41",
@@ -35732,7 +35732,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-42",
@@ -35746,7 +35746,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-43",
@@ -35760,7 +35760,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-44",
@@ -35774,7 +35774,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-45",
@@ -35788,7 +35788,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-46",
@@ -35802,7 +35802,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-47",
@@ -35816,7 +35816,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-48",
@@ -35830,7 +35830,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-49",
@@ -35844,7 +35844,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-50",
@@ -35858,7 +35858,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-51",
@@ -35872,7 +35872,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-52",
@@ -35886,7 +35886,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-53",
@@ -35900,7 +35900,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-54",
@@ -35914,7 +35914,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-55",
@@ -35928,7 +35928,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-56",
@@ -35942,7 +35942,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-57",
@@ -35956,7 +35956,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-58",
@@ -35970,7 +35970,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-59",
@@ -35984,7 +35984,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-60",
@@ -35998,7 +35998,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-61",
@@ -36012,7 +36012,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-62",
@@ -36026,7 +36026,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-63",
@@ -36040,7 +36040,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-64",
@@ -36054,7 +36054,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-65",
@@ -36068,7 +36068,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-66",
@@ -36082,7 +36082,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-67",
@@ -36096,7 +36096,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-68",
@@ -36110,7 +36110,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-69",
@@ -36124,7 +36124,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-70",
@@ -36138,7 +36138,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-71",
@@ -36152,7 +36152,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-72",
@@ -36166,7 +36166,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-73",
@@ -36180,7 +36180,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-74",
@@ -36194,7 +36194,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-75",
@@ -36208,7 +36208,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-76",
@@ -36222,7 +36222,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-77",
@@ -36236,7 +36236,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-78",
@@ -36250,7 +36250,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-79",
@@ -36264,7 +36264,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-80",
@@ -36278,7 +36278,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-81",
@@ -36292,7 +36292,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-82",
@@ -36306,7 +36306,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-83",
@@ -36320,7 +36320,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-84",
@@ -36334,7 +36334,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-85",
@@ -36348,7 +36348,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-86",
@@ -36362,7 +36362,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-87",
@@ -36376,7 +36376,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-88",
@@ -36390,7 +36390,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-89",
@@ -36404,7 +36404,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-90",
@@ -36418,7 +36418,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-91",
@@ -36432,7 +36432,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-92",
@@ -36446,7 +36446,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-93",
@@ -36460,7 +36460,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-94",
@@ -36474,7 +36474,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-95",
@@ -36488,7 +36488,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-96",
@@ -36502,7 +36502,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been London and Paris multiple times in my life.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-97",
@@ -36516,7 +36516,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been prepared by the team with utmost professional care.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-98",
@@ -36530,7 +36530,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been punctual and honest in all your communications.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-99",
@@ -36544,7 +36544,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been he earned everyone's trust without demanding any praise.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-25-be-being-been-fg-100",
@@ -36558,7 +36558,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে The Master Guide: Be, Being, Been এর ব্যবহার এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been approved by management before the final deadline.",
-            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/প্যাসিভ), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে Be (হওয়া/হও), Being (হওয়া অবস্থায়/Passive), Been (হয়েছে/ঘুরে আসা) অনুযায়ী কাজটি সম্পন্ন করেছে।"
         }
     ],
     "lesson-26-conditionals": [
@@ -39378,7 +39378,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-2",
@@ -39392,7 +39392,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-3",
@@ -39406,7 +39406,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-4",
@@ -39420,7 +39420,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-5",
@@ -39434,7 +39434,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-6",
@@ -39448,7 +39448,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-7",
@@ -39462,7 +39462,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-8",
@@ -39476,7 +39476,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-9",
@@ -39490,7 +39490,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-10",
@@ -39504,7 +39504,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-11",
@@ -39518,7 +39518,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-12",
@@ -39532,7 +39532,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-13",
@@ -39546,7 +39546,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-14",
@@ -39560,7 +39560,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-15",
@@ -39574,7 +39574,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-16",
@@ -39588,7 +39588,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-17",
@@ -39602,7 +39602,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-18",
@@ -39616,7 +39616,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-19",
@@ -39630,7 +39630,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-20",
@@ -39644,7 +39644,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-21",
@@ -39658,7 +39658,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-22",
@@ -39672,7 +39672,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-23",
@@ -39686,7 +39686,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-24",
@@ -39700,7 +39700,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-25",
@@ -39714,7 +39714,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-26",
@@ -39728,7 +39728,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-27",
@@ -39742,7 +39742,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-28",
@@ -39756,7 +39756,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-29",
@@ -39770,7 +39770,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-30",
@@ -39784,7 +39784,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-31",
@@ -39798,7 +39798,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-32",
@@ -39812,7 +39812,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-33",
@@ -39826,7 +39826,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-34",
@@ -39840,7 +39840,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-35",
@@ -39854,7 +39854,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-36",
@@ -39868,7 +39868,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-37",
@@ -39882,7 +39882,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-38",
@@ -39896,7 +39896,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-39",
@@ -39910,7 +39910,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-40",
@@ -39924,7 +39924,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-41",
@@ -39938,7 +39938,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-42",
@@ -39952,7 +39952,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-43",
@@ -39966,7 +39966,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-44",
@@ -39980,7 +39980,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-45",
@@ -39994,7 +39994,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-46",
@@ -40008,7 +40008,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-47",
@@ -40022,7 +40022,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-48",
@@ -40036,7 +40036,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-49",
@@ -40050,7 +40050,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-50",
@@ -40064,7 +40064,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-51",
@@ -40078,7 +40078,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-52",
@@ -40092,7 +40092,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-53",
@@ -40106,7 +40106,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-54",
@@ -40120,7 +40120,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-55",
@@ -40134,7 +40134,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-56",
@@ -40148,7 +40148,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-57",
@@ -40162,7 +40162,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-58",
@@ -40176,7 +40176,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-59",
@@ -40190,7 +40190,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-60",
@@ -40204,7 +40204,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-61",
@@ -40218,7 +40218,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-62",
@@ -40232,7 +40232,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-63",
@@ -40246,7 +40246,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-64",
@@ -40260,7 +40260,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-65",
@@ -40274,7 +40274,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-66",
@@ -40288,7 +40288,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-67",
@@ -40302,7 +40302,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-68",
@@ -40316,7 +40316,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-69",
@@ -40330,7 +40330,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-70",
@@ -40344,7 +40344,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-71",
@@ -40358,7 +40358,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-72",
@@ -40372,7 +40372,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-73",
@@ -40386,7 +40386,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-74",
@@ -40400,7 +40400,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-75",
@@ -40414,7 +40414,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-76",
@@ -40428,7 +40428,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-77",
@@ -40442,7 +40442,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-78",
@@ -40456,7 +40456,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-79",
@@ -40470,7 +40470,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-80",
@@ -40484,7 +40484,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-81",
@@ -40498,7 +40498,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-82",
@@ -40512,7 +40512,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-83",
@@ -40526,7 +40526,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-84",
@@ -40540,7 +40540,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-85",
@@ -40554,7 +40554,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-86",
@@ -40568,7 +40568,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-87",
@@ -40582,7 +40582,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-88",
@@ -40596,7 +40596,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-89",
@@ -40610,7 +40610,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-90",
@@ -40624,7 +40624,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-91",
@@ -40638,7 +40638,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-92",
@@ -40652,7 +40652,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-93",
@@ -40666,7 +40666,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-94",
@@ -40680,7 +40680,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-95",
@@ -40694,7 +40694,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-96",
@@ -40708,7 +40708,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been well ahead of schedule by our hardworking engineers.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-97",
@@ -40722,7 +40722,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been with delicious biscuits at every meeting session.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-98",
@@ -40736,7 +40736,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been for the overseas fellowship out of thousands of applicants.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-99",
@@ -40750,7 +40750,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been among all participants with huge round of applause.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         },
         {
             "id": "lesson-28-passive-speaking-fg-100",
@@ -40764,7 +40764,7 @@ export const LESSON_100_FILL_GAPS: Record<string, LessonFillGapItem[]> = {
             "answer": "is",
             "explanationBn": "এই বাক্যে সঠিক উত্তর নির্ধারণে Passive Voice in Speaking: am/is/are + V3 & was/were + V3 এর মূল নিয়ম প্রযোজ্য হয়েছে।",
             "completedSentence": "She has been in international conferences to bridge cultural gaps.",
-            "bn": "সে দৈনন্দিন স্পোকেন ইংলিশে যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
+            "bn": "সে দৈনন্দিন স্পোকেন English-এ যখন কাজের চেয়ে ফলাফল প্রধান (\"কাউকে জানানো হয়েছে\") অনুযায়ী কাজটি সম্পন্ন করেছে।"
         }
     ]
 };

@@ -155,7 +155,7 @@ export default function DashboardPage() {
                             🧭 ৩০-দিনের Study Roadmap
                         </Link>
                         <Link href="/dashboard/spoken-english/online-test" className="text-xs font-black text-purple-700 bg-purple-50 border border-purple-200 px-3 py-1.5 rounded-xl hover:bg-purple-100 transition">
-                            🎯 ১০০ নম্বরের লাইভ এক্সাম
+                            🎯 ১০০ নম্বরের Live Exam
                         </Link>
                     </div>
                 </div>
@@ -329,7 +329,7 @@ export default function DashboardPage() {
                                         <p className="font-black text-slate-900">Spoken Passive Lab</p>
                                         <span className="rounded-full bg-teal-100 px-2 py-0.5 text-[10px] font-black text-teal-700">NEW</span>
                                     </div>
-                                    <p className="text-xs text-slate-500 mt-0.5">৮ টেন্সের প্যাসিভ ও Get-Passive</p>
+                                    <p className="text-xs text-slate-500 mt-0.5">৮ Tense-এর Passive ও Get-Passive</p>
                                 </div>
                                 <ChevronRight size={16} className="text-slate-300 group-hover:text-teal-500 transition" />
                             </Link>
@@ -359,7 +359,7 @@ export default function DashboardPage() {
                         <p className="text-xs text-green-600 mt-0.5">WhatsApp-এ share করো — বন্ধু join করলে তুমিও benefit পাবে।</p>
                     </div>
                     <a
-                        href={`https://wa.me/?text=${encodeURIComponent('🎓 LearnCareBD AI — বাংলায় IELTS ও Spoken English প্র্যাকটিস! Cambridge Books 9-20, AI Tutor, Speaking, Writing Checker সব একসাথে। এখনই try করো: https://learncarebd.com')}`}
+                        href={`https://wa.me/?text=${encodeURIComponent('🎓 LearnCareBD AI — বাংলায় IELTS ও Spoken English Practice! Cambridge Books 9-20, AI Tutor, Speaking, Writing Checker সব একসাথে। এখনই try করো: https://learncarebd.com')}`}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex-shrink-0 flex items-center gap-2 rounded-xl bg-green-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-green-500 transition shadow-md shadow-green-200"
@@ -509,9 +509,9 @@ export default function DashboardPage() {
                         <div className="border-t border-slate-100 p-4">
                             {isTrial ? (
                                 <div className="rounded-xl border border-amber-200 bg-amber-50/80 p-3 text-center">
-                                    <p className="text-xs font-bold text-slate-800">🔒 AI Coach Chat শুধুমাত্র পেইড সাবস্ক্রিপশনে সক্রিয়</p>
+                                    <p className="text-xs font-bold text-slate-800">🔒 AI Coach Chat শুধুমাত্র পেইড Subscription-এ সক্রিয়</p>
                                     <Link href="/dashboard/payment?required=ielts_spoken" className="mt-1.5 inline-block text-[11px] font-black text-indigo-600 hover:underline">
-                                        প্ল্যান আপগ্রেড করুন ↗
+                                        Plan আপগ্রেড করুন ↗
                                     </Link>
                                 </div>
                             ) : (

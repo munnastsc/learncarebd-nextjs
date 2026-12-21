@@ -18,8 +18,8 @@ const NAV_LINKS = [
     { href: '/dashboard/spoken-english', label: 'Spoken Hub', match: '/dashboard/spoken-english', icon: Mic },
     { href: '/dashboard', label: 'IELTS Hub', exact: true, icon: GraduationCap },
     { href: '/study-plan', label: 'Study Roadmap', match: '/study-plan', icon: Compass },
-    { href: '/level-test', label: 'লেভেল টেস্ট', match: '/level-test', icon: FileCheck2 },
-    { href: '/courses', label: 'কোর্স ও বই', match: '/courses', icon: Layers },
+    { href: '/level-test', label: 'Level Test', match: '/level-test', icon: FileCheck2 },
+    { href: '/courses', label: 'Course ও বই', match: '/courses', icon: Layers },
     { href: '/books', label: 'বই সম্ভার', match: '/books', icon: Library },
 ];
 
@@ -89,7 +89,7 @@ export default function Navbar({ dark = false }: NavbarProps) {
                         className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-rose-500 to-indigo-600 px-3.5 py-2 text-xs font-black text-white shadow-md shadow-indigo-500/20 hover:opacity-95 transition"
                     >
                         <Sparkles size={13} />
-                        <span>ফ্রি লেভেল টেস্ট</span>
+                        <span>ফ্রি Level Test</span>
                     </Link>
 
                     <Link

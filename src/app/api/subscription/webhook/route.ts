@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { prisma } from '../../../../lib/prisma';
+import { getSubscriptionDurationDays } from '../../../../lib/phonicsBooksMeta';
 
 // Regex to parse bKash Merchant Payment SMS
 // Example: "You have received payment Tk 499.00 from 01711223344. Ref: sathi. Fee Tk 0.00. Balance Tk 10500.00. TrxID 9K23J8L4M9 at 24/07/2026 17:35"
@@ -55,12 +56,13 @@ export async function POST(request: Request) {
             });
 
             // Activate User
+            const subDays = getSubscriptionDurationDays(existing.plan);
             await prisma.user.update({
                 where: { email: existing.email },
                 data: {
                     isSubscribed: true,
                     plan: existing.plan || 'spoken',
-                    subscriptionEnd: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000) // 30 days
+                    subscriptionEnd: new Date(Date.now() + subDays * 24 * 60 * 60 * 1000)
                 }
             });
 

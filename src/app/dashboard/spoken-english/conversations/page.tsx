@@ -150,7 +150,7 @@ export default function SituationalConversationsPage() {
     const startMic = (turnId: string, targetText: string) => {
         const SpeechRec = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
         if (!SpeechRec) {
-            alert('আপনার ব্রাউজারে ভয়েস রিকগনিশন সাপোর্ট নেই। Chrome বা Edge ব্যবহার করুন।');
+            alert('আপনার Browser-এ ভয়েস Recognition Support নেই। Chrome বা Edge ব্যবহার করুন।');
             return;
         }
 
@@ -225,7 +225,7 @@ export default function SituationalConversationsPage() {
                         className="inline-flex items-center gap-2 text-xs font-bold text-slate-600 hover:text-teal-600 transition"
                     >
                         <ArrowLeft size={16} />
-                        <span>স্পোকেন ইংলিশ ড্যাশবোর্ডে ফিরুন</span>
+                        <span>স্পোকেন English Dashboard-এ ফিরুন</span>
                     </Link>
 
                     <div className="flex items-center gap-3">
@@ -235,7 +235,7 @@ export default function SituationalConversationsPage() {
                         </div>
                         <div className="flex items-center gap-1.5 bg-teal-50 border border-teal-200 px-3 py-1 rounded-full text-xs font-black text-teal-700 shadow-xs">
                             <Trophy size={14} className="text-teal-600" />
-                            <span>{completedConvIds.length} / {SITUATIONAL_CONVERSATIONS.length} কমপ্লিট</span>
+                            <span>{completedConvIds.length} / {SITUATIONAL_CONVERSATIONS.length} Complete</span>
                         </div>
                     </div>
                 </div>
@@ -248,10 +248,10 @@ export default function SituationalConversationsPage() {
                             <Sparkles size={12} /> 100% FREE · {SITUATIONAL_CONVERSATIONS.length} REAL-LIFE SITUATIONAL CONVERSATIONS
                         </span>
                         <h1 className="text-2xl sm:text-4xl font-black tracking-tight leading-tight">
-                            Real-Life Conversation Lab: <span className="text-teal-400">{SITUATIONAL_CONVERSATIONS.length}টি বাস্তব পরিস্থিতি ও লাইভ ডায়ালগ</span>
+                            Real-Life Conversation Lab: <span className="text-teal-400">{SITUATIONAL_CONVERSATIONS.length}টি বাস্তব পরিস্থিতি ও Live Dialogue</span>
                         </h1>
                         <p className="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
-                            কফি শপ, হোটেল, রেস্তোরাঁ, ডাক্তারখানা, এয়ারপোর্ট, জব ইন্টারভিউ, ব্যাংক, কেনাকাটা ও বন্ধুত্ব—প্রতিটি পরিস্থিতির দৃশ্যপট ব্যাখ্যা, চরিত্র ভূমিকা, চ্যাট বাবল ডায়ালগ, উচ্চারণ ও নেটিভ ফ্রেজ।
+                            কফি শপ, হোটেল, রেস্তোরাঁ, ডাক্তারখানা, এয়ারপোর্ট, জব Interview, ব্যাংক, কেনাকাটা ও বন্ধুত্ব—প্রতিটি পরিস্থিতির দৃশ্যপট ব্যাখ্যা, চরিত্র ভূমিকা, চ্যাট বাবল Dialogue, উচ্চারণ ও Native ফ্রেজ।
                         </p>
                     </div>
 
@@ -259,22 +259,22 @@ export default function SituationalConversationsPage() {
                     <div className="mt-5 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3 text-xs">
                         <div className="flex items-center gap-2 text-teal-200">
                             <span className="bg-amber-400/20 text-amber-300 border border-amber-400/30 px-2 py-0.5 rounded-full text-[10px] font-black uppercase">
-                                নতুন একাডেমি ল্যাব
+                                নতুন Academy Lab
                             </span>
-                            <span>আরও গভীর প্র্যাকটিসের জন্য ১০০ ও ২০০ কনভারসেশন মাস্টার শিট দেখতে চান?</span>
+                            <span>আরও গভীর Practice-এর জন্য ১০০ ও ২০০ Conversation Master Sheet দেখতে চান?</span>
                         </div>
                         <div className="flex items-center gap-2">
                             <Link
                                 href="/dashboard/spoken-english/academy-labs/view?file=Real_Life_Everyday_Conversations_100_Master.html"
                                 className="inline-flex items-center gap-1 bg-teal-500/20 hover:bg-teal-500/40 text-teal-200 border border-teal-400/40 px-3 py-1.5 rounded-xl font-bold transition"
                             >
-                                🗣️ ১০০ কনভারসেশন ল্যাব →
+                                🗣️ ১০০ Conversation Lab →
                             </Link>
                             <Link
                                 href="/dashboard/spoken-english/academy-labs"
                                 className="inline-flex items-center gap-1 bg-amber-500 hover:bg-amber-400 text-slate-950 px-3.5 py-1.5 rounded-xl font-black transition shadow-sm"
                             >
-                                ⚡ ৪৫টি একাডেমি ল্যাব দেখুন →
+                                ⚡ ৪৫টি Academy Lab দেখুন →
                             </Link>
                         </div>
                     </div>
@@ -284,7 +284,7 @@ export default function SituationalConversationsPage() {
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white p-3 rounded-2xl border border-slate-200 shadow-xs">
                     {/* Level Pills */}
                     <div className="flex flex-wrap items-center gap-1.5">
-                        <span className="text-xs font-black text-slate-400 px-2 uppercase">লেভেল:</span>
+                        <span className="text-xs font-black text-slate-400 px-2 uppercase">Level:</span>
                         {[
                             { id: 'all', label: `সব পরিস্থিতি (${SITUATIONAL_CONVERSATIONS.length}টি)` },
                             { id: 'Easy', label: `সহজ / Beginner (${SITUATIONAL_CONVERSATIONS.filter(c => c.level === 'Easy').length}টি)` },
@@ -317,7 +317,7 @@ export default function SituationalConversationsPage() {
                             <option value="Social">সামাজিক আড্ডা (Social)</option>
                             <option value="Services">সার্ভিস ও সেবা (Services)</option>
                             <option value="Travel">ভ্রমণ ও এয়ারপোর্ট (Travel)</option>
-                            <option value="Professional">অফিস ও ইন্টারভিউ (Professional)</option>
+                            <option value="Professional">অফিস ও Interview (Professional)</option>
                             <option value="Shopping">কেনাকাটা (Shopping)</option>
                         </select>
                     </div>
@@ -438,7 +438,7 @@ export default function SituationalConversationsPage() {
                                             পরিস্থিতি #{currentConv.number} · {currentConv.category}
                                         </span>
                                         <span className="text-[11px] font-bold text-white bg-black/40 border border-white/20 backdrop-blur-md px-3 py-1 rounded-full">
-                                            লেভেল: {currentConv.level}
+                                            Level: {currentConv.level}
                                         </span>
                                     </div>
 
@@ -451,7 +451,7 @@ export default function SituationalConversationsPage() {
                                         }`}
                                     >
                                         <CheckCircle2 size={14} />
-                                        <span>{completedConvIds.includes(currentConv.id) ? 'কমপ্লিট ✓' : 'সম্পন্ন মার্ক করুন (+৫০ XP)'}</span>
+                                        <span>{completedConvIds.includes(currentConv.id) ? 'Complete ✓' : 'সম্পন্ন মার্ক করুন (+৫০ XP)'}</span>
                                     </button>
                                 </div>
 
@@ -483,7 +483,7 @@ export default function SituationalConversationsPage() {
                                             </div>
                                             <div>
                                                 <h3 className="text-sm sm:text-base font-black text-slate-900">
-                                                    পরিস্থিতি ব্রিফিং ও কালচারাল গাইড (Situation Briefing)
+                                                    পরিস্থিতি ব্রিফিং ও কালচারাল Guide (Situation Briefing)
                                                 </h3>
                                                 <p className="text-[11px] text-slate-500">
                                                     কথা শুরু করার আগে এই দৃশ্যপটের নিয়ম, চরিত্র ও উদ্দেশ্য জেনে নিন
@@ -585,7 +585,7 @@ export default function SituationalConversationsPage() {
                                                 <div>
                                                     <h4 className="text-xs font-black text-slate-800 uppercase tracking-wider flex items-center gap-1.5 mb-2">
                                                         <BookmarkCheck size={14} className="text-indigo-600" />
-                                                        প্রয়োজনীয় ভোকাবুলারি ও উচ্চারণ (Key Vocabulary):
+                                                        প্রয়োজনীয় Vocabulary ও উচ্চারণ (Key Vocabulary):
                                                     </h4>
                                                     <div className="flex flex-wrap gap-2">
                                                         {briefing.keyVocabulary.map((kv, idx) => (
@@ -617,11 +617,11 @@ export default function SituationalConversationsPage() {
                             <div className="p-4 sm:p-5 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 bg-white">
                                 <div className="flex flex-wrap gap-1.5">
                                     {[
-                                        { id: 'dialogue', label: '💬 চ্যাট ডায়ালগ (Chat)', icon: MessageSquare },
+                                        { id: 'dialogue', label: '💬 চ্যাট Dialogue (Chat)', icon: MessageSquare },
                                         { id: 'chaining', label: '🔗 কথা এগিয়ে নেওয়ার সিক্রেট (Chaining)', icon: Compass },
-                                        { id: 'roleplay', label: '🎙️ রোল-প্লে স্পিকিং', icon: UserCheck },
+                                        { id: 'roleplay', label: '🎙️ রোল-প্লে Speaking', icon: UserCheck },
                                         { id: 'starters', label: '🚀 কথা শুরু ও সমাপ্তি', icon: Sparkles },
-                                        { id: 'vocabulary', label: '💡 নেটিভ ফ্রেজ ও ইডিয়ম', icon: Lightbulb }
+                                        { id: 'vocabulary', label: '💡 Native ফ্রেজ ও Idiom', icon: Lightbulb }
                                     ].map(tab => {
                                         const Icon = tab.icon;
                                         const isActive = activeTab === tab.id;
@@ -671,7 +671,7 @@ export default function SituationalConversationsPage() {
                                 {/* Centered Subtitle */}
                                 <div className="text-center pb-3 border-b border-slate-100">
                                     <h3 className="text-base sm:text-lg font-black text-slate-800 tracking-tight">
-                                        Situation Dialogue Practice ({currentConv.dialogue.length}টি বাস্তবসম্মত ডায়ালগ)
+                                        Situation Dialogue Practice ({currentConv.dialogue.length}টি বাস্তবসম্মত Dialogue)
                                     </h3>
                                     <p className="text-xs text-slate-500 mt-0.5">
                                         স্পিকার A ({briefing?.roleA.name || 'Speaker A'}) ও স্পিকার B ({briefing?.roleB.name || 'Speaker B'}) এর ধারাবাহিক কথোপকথন
@@ -815,14 +815,14 @@ export default function SituationalConversationsPage() {
                                                             }`}
                                                         >
                                                             <Mic size={13} />
-                                                            <span>{isMicActive ? 'শুনছি... বলুন' : 'মাইক টেস্ট'}</span>
+                                                            <span>{isMicActive ? 'শুনছি... বলুন' : 'Mic Test'}</span>
                                                         </button>
 
                                                         {activeTurnMicId === turn.id && turnAccuracy !== null && (
                                                             <span className={`text-xs font-black px-2.5 py-0.5 rounded-full ${
                                                                 turnAccuracy >= 70 ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'
                                                             }`}>
-                                                                স্কোর: {turnAccuracy}%
+                                                                Score: {turnAccuracy}%
                                                             </span>
                                                         )}
                                                     </div>
@@ -862,7 +862,7 @@ export default function SituationalConversationsPage() {
                                         কথার পিঠে কথা বাড়ানোর ৪টি সোনালী নিয়ম (The Chaining Secrets)
                                     </h3>
                                     <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-medium">
-                                        অনেক শিক্ষার্থী ১-২ লাইন বলেই আটকে যান এবং নীরবতা চলে আসে। নেটিভ স্পিকাররা যেভাবে একটি সাধারণ কথা দিয়েও ৩০ মিনিট পর্যন্ত আড্ডা এগিয়ে নেন, তার গোপন ৪টি ফর্মুলা নিচে দেওয়া হলো:
+                                        অনেক শিক্ষার্থী ১-২ লাইন বলেই আটকে যান এবং নীরবতা চলে আসে। Native স্পিকাররা যেভাবে একটি সাধারণ কথা দিয়েও ৩০ মিনিট পর্যন্ত আড্ডা এগিয়ে নেন, তার গোপন ৪টি Formula নিচে দেওয়া হলো:
                                     </p>
                                 </div>
 
@@ -882,7 +882,7 @@ export default function SituationalConversationsPage() {
                                         </p>
                                         <div className="p-3 rounded-xl bg-white border border-amber-200 text-xs space-y-1">
                                             <p className="text-rose-600 font-bold">❌ ভুল পদ্ধতি (Dead End): "Do you like tea?" ➔ "Yes, I do." (কথা শেষ!)</p>
-                                            <p className="text-emerald-700 font-bold">✅ নেটিভ পদ্ধতি: "Yes, absolutely! I drink Earl Grey every morning. How do you usually take yours?"</p>
+                                            <p className="text-emerald-700 font-bold">✅ Native পদ্ধতি: "Yes, absolutely! I drink Earl Grey every morning. How do you usually take yours?"</p>
                                         </div>
                                     </div>
 
@@ -901,7 +901,7 @@ export default function SituationalConversationsPage() {
                                         </p>
                                         <div className="p-3 rounded-xl bg-white border border-indigo-200 text-xs space-y-1">
                                             <p className="text-rose-600 font-bold">❌ ভুল পদ্ধতি: "My flight got canceled." ➔ "Oh, okay."</p>
-                                            <p className="text-emerald-700 font-bold">✅ নেটিভ পদ্ধতি: "Canceled? Oh no, that's such a nightmare! Were you able to rebook with customer service?"</p>
+                                            <p className="text-emerald-700 font-bold">✅ Native পদ্ধতি: "Canceled? Oh no, that's such a nightmare! Were you able to rebook with customer service?"</p>
                                         </div>
                                     </div>
 
@@ -978,7 +978,7 @@ export default function SituationalConversationsPage() {
                             <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xs space-y-6">
                                 <div className="p-5 rounded-2xl bg-gradient-to-r from-teal-900 to-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                                     <div>
-                                        <span className="text-xs font-black uppercase text-teal-300 tracking-wider">রোল-প্লে সিমুলেটর</span>
+                                        <span className="text-xs font-black uppercase text-teal-300 tracking-wider">রোল-প্লে Simulator</span>
                                         <h3 className="text-base sm:text-lg font-black mt-0.5">
                                             আপনি কোন চরিত্রে কথা বলতে চান বেছে নিন:
                                         </h3>
@@ -1082,7 +1082,7 @@ export default function SituationalConversationsPage() {
                                                         }`}
                                                     >
                                                         <Mic size={17} />
-                                                        <span>{isRecording ? 'শুনছি... কথা বলুন' : 'মাইক অন করে বাক্যটি বলুন'}</span>
+                                                        <span>{isRecording ? 'শুনছি... কথা বলুন' : 'Mic অন করে বাক্যটি বলুন'}</span>
                                                     </button>
 
                                                     <button
@@ -1246,10 +1246,10 @@ export default function SituationalConversationsPage() {
                             <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xs space-y-5">
                                 <div>
                                     <h3 className="text-base sm:text-lg font-black text-slate-900 flex items-center gap-2">
-                                        <Lightbulb size={18} className="text-amber-500" /> এই পরিস্থিতিতে ব্যবহৃত নেটিভ ফ্রেজ ও ইডিয়মসমূহ:
+                                        <Lightbulb size={18} className="text-amber-500" /> এই পরিস্থিতিতে ব্যবহৃত Native ফ্রেজ ও Idiom-সমূহ:
                                     </h3>
                                     <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                                        এই বাক্যগুলো আয়ত্ত করলে আপনার ইংরেজি বইয়ের মতো নয়, একদম নেটিভ স্পিকারের মতো স্বাভাবিক শোনাবে:
+                                        এই বাক্যগুলো আয়ত্ত করলে আপনার ইংরেজি বইয়ের মতো নয়, একদম Native স্পিকারের মতো স্বাভাবিক শোনাবে:
                                     </p>
                                 </div>
 

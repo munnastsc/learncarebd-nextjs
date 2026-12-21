@@ -15,9 +15,9 @@ export default function NotFound() {
                 <span className="text-6xl sm:text-8xl md:text-9xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-indigo-400 block mb-2 select-none">
                     404
                 </span>
-                <h1 className="text-2xl sm:text-3xl font-black mb-3">পেজটি খুঁজে পাওয়া যায়নি!</h1>
+                <h1 className="text-2xl sm:text-3xl font-black mb-3">Page-টি খুঁজে পাওয়া যায়নি!</h1>
                 <p className="text-sm text-slate-400 mb-8 leading-relaxed">
-                    দুঃখিত, আপনি যে লিংকটিতে প্রবেশ করতে চেয়েছেন তা পরিবর্তিত হয়েছে বা সরানো হয়েছে। অনুগ্রহ করে নিচের বাটনগুলো ব্যবহার করে মূল পেজে ফিরে যান।
+                    দুঃখিত, আপনি যে Link-টিতে প্রবেশ করতে চেয়েছেন তা পরিবর্তিত হয়েছে বা সরানো হয়েছে। অনুগ্রহ করে নিচের Button-গুলো ব্যবহার করে মূল Page-এ ফিরে যান।
                 </p>
 
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
@@ -25,13 +25,13 @@ export default function NotFound() {
                         href="/"
                         className="inline-flex items-center justify-center gap-2 bg-teal-500 hover:bg-teal-400 text-slate-950 font-black px-6 py-3.5 rounded-2xl text-xs transition shadow-lg shadow-teal-500/20"
                     >
-                        <Home size={15} /> হোম পেজে ফিরুন
+                        <Home size={15} /> হোম Page-এ ফিরুন
                     </Link>
                     <Link
                         href="/courses"
                         className="inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-white font-bold px-6 py-3.5 rounded-2xl text-xs transition border border-slate-700"
                     >
-                        <BookOpen size={15} /> সকল কোর্স
+                        <BookOpen size={15} /> সকল Course
                     </Link>
                     <a
                         href="https://wa.me/8801714740430"

@@ -30,6 +30,46 @@ export interface UnitMistakeItem {
     whyBn: string;
 }
 
+export interface UnitWordXRayToken {
+    word: string;
+    pos: 'noun' | 'pronoun' | 'verb' | 'adjective' | 'adverb' | 'preposition' | 'conjunction' | 'interjection' | 'article';
+    roleBn: string;
+}
+
+export interface UnitWordXRaySentence {
+    en: string;
+    bn: string;
+    tokens: UnitWordXRayToken[];
+}
+
+export interface UnitWordMarkDrill {
+    promptBn: string;
+    targetPos: string;
+    words: string[];
+    correctIndices: number[];
+    explanationBn: string;
+}
+
+export interface UnitRealWorldUse {
+    spokenBn: string;
+    schoolExamBn: string;
+    ieltsBn: string;
+}
+
+export interface UnitSubRuleCard {
+    title: string;
+    badge: string;
+    ruleBn: string;
+    exampleEn: string;
+    exampleBn: string;
+}
+
+export interface UnitContrastRow {
+    thinkBn: string;
+    naturalEn: string;
+    whyBn: string;
+}
+
 export interface UnitLectureSheet {
     overviewBn: string;
     whenToUseBn: string;
@@ -37,6 +77,12 @@ export interface UnitLectureSheet {
     examples: UnitLectureExample[];
     mistakes: UnitMistakeItem[];
     relatedLabs: Array<{ label: string; href: string }>;
+    realWorldUse?: UnitRealWorldUse;
+    wordXRay?: UnitWordXRaySentence[];
+    wordMarkDrills?: UnitWordMarkDrill[];
+    tipsAndTricks?: string[];
+    subRules?: UnitSubRuleCard[];
+    bnVsEnContrast?: UnitContrastRow[];
 }
 
 export interface ExpandedUnitPayload {
@@ -167,7 +213,7 @@ export function scoreSpokenMatch(spokenTranscript: string, targetEn: string): Sp
     );
 
     if (cleanTargetWords.length === 0) {
-        return { score: 0, wordResults: [], feedbackBn: 'টার্গেট বাক্য পাওয়া যায়নি।' };
+        return { score: 0, wordResults: [], feedbackBn: 'Target বাক্য পাওয়া যায়নি।' };
     }
 
     const wordResults: SpokenWordMatch[] = cleanTargetWords.map((rawWord) => {
@@ -183,11 +229,11 @@ export function scoreSpokenMatch(spokenTranscript: string, targetEn: string): Sp
 
     let feedbackBn = 'আরেকবার স্পষ্টভাবে বলার চেষ্টা করুন।';
     if (score >= 90) {
-        feedbackBn = 'অসাধারণ! প্রায় নেটিভদের মতোই স্পষ্ট উচ্চারণ হয়েছে!';
+        feedbackBn = 'অসাধারণ! প্রায় Native-দের মতোই স্পষ্ট উচ্চারণ হয়েছে!';
     } else if (score >= 70) {
         feedbackBn = 'খুব ভালো হয়েছে! লাল রঙের শব্দগুলো আরেকটু পরিষ্কার বলুন।';
     } else if (score >= 45) {
-        feedbackBn = 'ভালো চেষ্টা! আগে ব্রিটিশ অডিও শুনে আবার মুখে বলুন।';
+        feedbackBn = 'ভালো চেষ্টা! আগে ব্রিটিশ Audio শুনে আবার মুখে বলুন।';
     }
 
     return { score, wordResults, feedbackBn };

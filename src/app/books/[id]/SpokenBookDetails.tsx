@@ -271,7 +271,7 @@ export default function ThreeThousandWordsApp() {
 
     const startMic = (sno: string, word: string) => {
         const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
-        if (!SR) { alert('Chrome বা Edge ব্রাউজার ব্যবহার করুন'); return; }
+        if (!SR) { alert('Chrome বা Edge Browser ব্যবহার করুন'); return; }
         
         if (recognitionRef.current) {
             recognitionRef.current.stop();

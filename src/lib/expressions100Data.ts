@@ -22,7 +22,7 @@ export interface ExpressionChapter {
 }
 
 export const EXPRESSION_CHAPTERS: ExpressionChapter[] = [
-    { id: 1, range: '01–10', titleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও স্মার্ট উত্তর', subtitleEn: 'Everyday Icebreakers' },
+    { id: 1, range: '01–10', titleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও Smart উত্তর', subtitleEn: 'Everyday Icebreakers' },
     { id: 2, range: '11–20', titleBn: 'অধ্যায় ২: অফিস, পড়াশোনা ও দলগত কাজ', subtitleEn: 'Work, Study & Smart Habits' },
     { id: 3, range: '21–30', titleBn: 'অধ্যায় ৩: আবেগ, আনন্দ ও মন-মেজাজ', subtitleEn: 'Emotions & Feelings' },
     { id: 4, range: '31–40', titleBn: 'অধ্যায় ৪: কথার মারপ্যাঁচ, রহস্য ও বুদ্ধি', subtitleEn: 'Clarity, Secrets & Thinking' },
@@ -31,21 +31,21 @@ export const EXPRESSION_CHAPTERS: ExpressionChapter[] = [
     { id: 7, range: '61–70', titleBn: 'অধ্যায় ৭: সাহস, ঝুঁকি ও বড় সিদ্ধান্ত', subtitleEn: 'Action, Risk & Courage' },
     { id: 8, range: '71–80', titleBn: 'অধ্যায় ৮: মানুষ, বন্ধুত্ব ও সামাজিক সম্পর্ক', subtitleEn: 'People & Relationships' },
     { id: 9, range: '81–90', titleBn: 'অধ্যায় ৯: ভুল, শিক্ষা ও জীবনের মোড় ঘোরানো', subtitleEn: 'Turning Points & Growth' },
-    { id: 10, range: '91–100', titleBn: 'অধ্যায় ১০: নেটিভ প্রশংসা, রসবোধ ও সমাপ্তি', subtitleEn: 'Native Praise & Finale' },
+    { id: 10, range: '91–100', titleBn: 'অধ্যায় ১০: Native প্রশংসা, রসবোধ ও সমাপ্তি', subtitleEn: 'Native Praise & Finale' },
 ];
 
 export const EXPRESSIONS_100: Expression100Item[] = [
     {
-        num: 1, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও স্মার্ট উত্তর',
+        num: 1, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও Smart উত্তর',
         expression: 'Break a leg!', tag: 'INFORMAL • ENCOURAGING',
         meaningBn: 'শুভকামনা! দারুণ করে দেখাও!', literalBn: 'পা ভাঙো (থিয়েটারের কুসংস্কার থেকে আসা)',
-        explanationBn: 'কাউকে পরীক্ষা, স্পিচ বা ইন্টারভিউয়ের আগে "Good luck" না বলে আরও স্মার্টভাবে উৎসাহ দিতে এটি ব্যবহৃত হয়।',
+        explanationBn: 'কাউকে পরীক্ষা, Speech বা ইন্টারভিউয়ের আগে "Good luck" না বলে আরও স্মার্টভাবে উৎসাহ দিতে এটি ব্যবহৃত হয়।',
         dialogueAEn: 'I am so nervous about my speech!', dialogueABn: 'আমি আমার বক্তৃতা নিয়ে খুব নার্ভাস!',
         dialogueBEn: "You'll be amazing. Break a leg!", dialogueBBn: 'তুমি দারুণ করবে। শুভকামনা!',
         alternatives: ['Good luck!', 'Best of luck!', "Knock 'em dead!"]
     },
     {
-        num: 2, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও স্মার্ট উত্তর',
+        num: 2, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও Smart উত্তর',
         expression: 'A piece of cake', tag: 'INFORMAL • EVERYDAY',
         meaningBn: 'পানির মতো সহজ / একদম সহজ কাজ', literalBn: 'এক টুকরো কেক',
         explanationBn: 'কোনো পরীক্ষা বা কাজ যখন একদম সহজ মনে হয়, তখন Very easy না বলে A piece of cake বলা হয়।',
@@ -54,7 +54,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         alternatives: ['Easy as pie', 'A breeze', "Child's play", 'Walk in the park']
     },
     {
-        num: 3, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও স্মার্ট উত্তর',
+        num: 3, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও Smart উত্তর',
         expression: 'Fingers crossed!', tag: 'INFORMAL • HOPEFUL',
         meaningBn: 'আশা করছি ভালো কিছুই হবে!', literalBn: 'আঙুল আড়াআড়ি রাখা',
         explanationBn: 'রেজাল্ট, ভিসা বা কোনো ভালো খবরের অপেক্ষায় থাকলে শুভ প্রত্যাশা বোঝাতে ব্যবহৃত হয়।',
@@ -63,7 +63,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         alternatives: ['Keep your fingers crossed', 'Hopefully', 'Wishing for the best']
     },
     {
-        num: 4, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও স্মার্ট উত্তর',
+        num: 4, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও Smart উত্তর',
         expression: 'Long story short', tag: 'CONVERSATIONAL • SMART',
         meaningBn: 'সংক্ষেপে বলতে গেলে / আসল কথা হলো', literalBn: 'লম্বা গল্প ছোট করে',
         explanationBn: 'দীর্ঘ কাহিনী না বলে মূল কথাটি দ্রুত বুঝিয়ে দিতে কথার শুরুতে এটি ব্যবহার করা হয়।',
@@ -72,16 +72,16 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         alternatives: ['In short', 'Basically', 'To cut a long story short']
     },
     {
-        num: 5, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও স্মার্ট উত্তর',
+        num: 5, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও Smart উত্তর',
         expression: 'Works for me!', tag: 'CASUAL • POLITE',
         meaningBn: 'আমার কোনো আপত্তি নেই / চলবে!', literalBn: 'আমার জন্য কাজ করে',
-        explanationBn: 'সময়, জায়গা বা প্ল্যান নিয়ে সম্মতি জানাতে Yes, I agree-এর বদলে এটি দারুণ প্রাকৃতিক শোনায়।',
+        explanationBn: 'সময়, জায়গা বা Plan নিয়ে সম্মতি জানাতে Yes, I agree-এর বদলে এটি দারুণ প্রাকৃতিক শোনায়।',
         dialogueAEn: 'Shall we meet at 6 PM near Dhanmondi?', dialogueABn: 'আমরা কি সন্ধ্যা ৬টায় ধানমন্ডির কাছে দেখা করব?',
         dialogueBEn: 'Sure, 6 PM works for me.', dialogueBBn: 'অবশ্যই, সন্ধ্যা ৬টা আমার জন্য একদম ঠিক আছে।',
         alternatives: ['Sounds good!', "I'm fine with that", 'Count me in!']
     },
     {
-        num: 6, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও স্মার্ট উত্তর',
+        num: 6, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও Smart উত্তর',
         expression: 'Better late than never', tag: 'PROVERB • WARM',
         meaningBn: 'একেবারে না হওয়ার চেয়ে দেরিতে হওয়া ভালো', literalBn: 'না হওয়ার চেয়ে দেরি ভালো',
         explanationBn: 'কেউ দেরি করে এলে বা কোনো কাজ দেরিতে শুরু করলে তাকে স্বস্তি দিতে এটি বলা হয়।',
@@ -90,7 +90,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         alternatives: ['Never too late', 'Good thing you made it']
     },
     {
-        num: 7, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও স্মার্ট উত্তর',
+        num: 7, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও Smart উত্তর',
         expression: 'No big deal', tag: 'CASUAL • REASSURING',
         meaningBn: 'এমন কিছু বড় ব্যাপার না / ঠিক আছে', literalBn: 'বড় কোনো ব্যাপার নয়',
         explanationBn: 'কেউ দুঃখ প্রকাশ করলে বা ধন্যবাদ দিলে ভদ্রভাবে "সমস্যা নেই" বোঝাতে ব্যবহৃত হয়।',
@@ -99,16 +99,16 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         alternatives: ['No worries', "Don't mention it", 'Never mind']
     },
     {
-        num: 8, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও স্মার্ট উত্তর',
+        num: 8, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও Smart উত্তর',
         expression: 'So far, so good', tag: 'CONVERSATIONAL • POSITIVE',
         meaningBn: 'এখন পর্যন্ত সব ঠিকঠাক চলছে', literalBn: 'এতদূর পর্যন্ত বেশ ভালো',
-        explanationBn: 'নতুন চাকরি, কোর্স বা প্রজেক্টের অগ্রগতি কেমন চলছে জিজ্ঞেস করলে এটি বলা হয়।',
+        explanationBn: 'নতুন চাকরি, Course বা প্রজেক্টের অগ্রগতি কেমন চলছে জিজ্ঞেস করলে এটি বলা হয়।',
         dialogueAEn: 'How is your new job going?', dialogueABn: 'তোমার নতুন চাকরি কেমন চলছে?',
         dialogueBEn: 'So far, so good! Everyone is friendly.', dialogueBBn: 'এখন পর্যন্ত দারুণ! সবাই বেশ মিশুক।',
         alternatives: ['Everything is going smoothly', 'All good up to now']
     },
     {
-        num: 9, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও স্মার্ট উত্তর',
+        num: 9, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও Smart উত্তর',
         expression: 'By the way', tag: 'EVERYDAY • ESSENTIAL',
         meaningBn: 'ওহ ভালো কথা / প্রসঙ্গক্রমে', literalBn: 'পথের ধারে / কথা প্রসঙ্গে',
         explanationBn: 'কথোপকথনের মাঝখানে হঠাৎ নতুন কোনো বিষয় যোগ করতে এটি ব্যবহার করা হয়।',
@@ -117,7 +117,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         alternatives: ['Incidentally', 'Speaking of which', 'Oh, before I forget']
     },
     {
-        num: 10, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও স্মার্ট উত্তর',
+        num: 10, chapter: 1, chapterTitleBn: 'অধ্যায় ১: দৈনন্দিন শুভেচ্ছা ও Smart উত্তর',
         expression: 'Make up your mind!', tag: 'DIRECT • EVERYDAY',
         meaningBn: 'সিদ্ধান্ত নাও! / এক মত হও!', literalBn: 'মন স্থির করো',
         explanationBn: 'কেউ বারবার সিদ্ধান্ত বদলালে বা দোটানায় ভুগলে দ্রুত স্থির হতে বলতে এটি ব্যবহৃত হয়।',
@@ -131,7 +131,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         meaningBn: 'আজকের মতো কাজ শেষ করা', literalBn: 'এটাকে একটা দিন বলা',
         explanationBn: 'অফিস বা পড়াশোনা যথেষ্ট হয়েছে, এখন থামব—এমন অর্থে নেটিভরা এটি নিয়মিত বলেন।',
         dialogueAEn: "We've been coding for ten hours.", dialogueABn: 'আমরা দশ ঘণ্টা ধরে কোডিং করছি।',
-        dialogueBEn: "Let's save the files and call it a day.", dialogueBBn: 'চলো ফাইল সেভ করে আজকের মতো শেষ করি।',
+        dialogueBEn: "Let's save the files and call it a day.", dialogueBBn: 'চলো File সেভ করে আজকের মতো শেষ করি।',
         alternatives: ['Wrap up for today', 'Stop working', 'Call it a night']
     },
     {
@@ -193,7 +193,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         expression: 'Pull your weight', tag: 'TEAMWORK • DIRECT',
         meaningBn: 'নিজের ভাগের দায়িত্ব ঠিকমতো পালন করা', literalBn: 'নিজের ওজন টানা',
         explanationBn: 'দলগত কাজে সবাই সমান পরিশ্রম করবে—কাউকে নিজের দায়িত্ব নিতে বলার সময় এটি ব্যবহার হয়।',
-        dialogueAEn: 'Rafi never joins our group prep.', dialogueABn: 'রাফি কখনো আমাদের গ্রুপ কাজে আসে না।',
+        dialogueAEn: 'Rafi never joins our group prep.', dialogueABn: 'রাফি কখনো আমাদের Group কাজে আসে না।',
         dialogueBEn: 'Everyone has to pull their weight here.', dialogueBBn: 'এখানে সবাইকে নিজের অংশের কাজ করতে হবে।',
         alternatives: ['Do your fair share', 'Contribute equally']
     },
@@ -237,7 +237,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         num: 23, chapter: 3, chapterTitleBn: 'অধ্যায় ৩: আবেগ, আনন্দ ও মন-মেজাজ',
         expression: 'Down in the dumps', tag: 'INFORMAL • EMOTIONAL',
         meaningBn: 'মন মরা হয়ে থাকা / ভীষণ মন খারাপ', literalBn: 'ময়লার স্তূপে পড়ে থাকা',
-        explanationBn: 'কারও মন ভীষণ খারাপ থাকলে বা বিষণ্ণ দেখলে এই ইডিয়মটি ব্যবহৃত হয়।',
+        explanationBn: 'কারও মন ভীষণ খারাপ থাকলে বা বিষণ্ণ দেখলে এই Idiom-টি ব্যবহৃত হয়।',
         dialogueAEn: "Why hasn't Tariq spoken all morning?", dialogueABn: 'তারিক সকাল থেকে কথা বলছে না কেন?',
         dialogueBEn: "He's down in the dumps after the match.", dialogueBBn: 'ম্যাচ হারার পর ওর মন ভীষণ খারাপ।',
         alternatives: ['Feeling blue', 'Low-spirited', 'Heartbroken']
@@ -255,8 +255,8 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         num: 25, chapter: 3, chapterTitleBn: 'অধ্যায় ৩: আবেগ, আনন্দ ও মন-মেজাজ',
         expression: 'Butterflies in my stomach', tag: 'VIVID • EVERYDAY',
         meaningBn: 'উত্তেজনা বা ভয়ে পেটের ভেতর গুড়গুড় করা', literalBn: 'পেটে প্রজাপতি ওড়া',
-        explanationBn: 'মঞ্চে ওঠা, ইন্টারভিউ বা প্রথম ডেটের আগে মিষ্টি নার্ভাসনেস বোঝাতে ব্যবহৃত হয়।',
-        dialogueAEn: 'Ready for your first live class?', dialogueABn: 'প্রথম লাইভ ক্লাসের জন্য প্রস্তুত?',
+        explanationBn: 'মঞ্চে ওঠা, Interview বা প্রথম ডেটের আগে মিষ্টি নার্ভাসনেস বোঝাতে ব্যবহৃত হয়।',
+        dialogueAEn: 'Ready for your first live class?', dialogueABn: 'প্রথম Live Class-এর জন্য প্রস্তুত?',
         dialogueBEn: 'I have butterflies in my stomach!', dialogueBBn: 'ভয় আর উত্তেজনায় আমার বুক ধড়ফড় করছে!',
         alternatives: ['Nervous', 'Jittery', 'On edge']
     },
@@ -282,7 +282,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         num: 28, chapter: 3, chapterTitleBn: 'অধ্যায় ৩: আবেগ, আনন্দ ও মন-মেজাজ',
         expression: 'Drive someone crazy', tag: 'INFORMAL • EXPRESSIVE',
         meaningBn: 'কাউকে বিরক্ত করে পাগলপ্রায় করে তোলা', literalBn: 'কাউকে পাগল বানিয়ে চালানো',
-        explanationBn: 'বারবার একই শব্দ বা আচরণে ভীষণ বিরক্ত হলে এই এক্সপ্রেশন ব্যবহার করা হয়।',
+        explanationBn: 'বারবার একই শব্দ বা আচরণে ভীষণ বিরক্ত হলে এই Expression ব্যবহার করা হয়।',
         dialogueAEn: 'Why did you close the window?', dialogueABn: 'জানালাটা বন্ধ করলে কেন?',
         dialogueBEn: 'The street noise was driving me crazy!', dialogueBBn: 'রাস্তার শব্দে আমার মাথা খারাপ হয়ে যাচ্ছিল!',
         alternatives: ['Drive me nuts', 'Get on my nerves', 'Irritate me']
@@ -310,7 +310,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         expression: 'Spill the beans', tag: 'PLAYFUL • COMMON',
         meaningBn: 'গোপন কথা ফাঁস করে দেওয়া', literalBn: 'শিমের বীজ ছড়িয়ে ফেলা',
         explanationBn: 'মজা করে কোনো সারপ্রাইজ বা গোপন তথ্য বলে দিতে বললে এটি ব্যবহার করা হয়।',
-        dialogueAEn: 'We planned a gift for Mom.', dialogueABn: 'আমরা আম্মুর জন্য একটা সারপ্রাইজ প্ল্যান করেছি।',
+        dialogueAEn: 'We planned a gift for Mom.', dialogueABn: 'আমরা আম্মুর জন্য একটা সারপ্রাইজ Plan করেছি।',
         dialogueBEn: "Shh! Don't spill the beans!", dialogueBBn: 'চুপ! আগেভাগে ফাঁস করে দিও না যেন!',
         alternatives: ['Let the cat out of the bag', 'Give the secret away']
     },
@@ -345,7 +345,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         num: 35, chapter: 4, chapterTitleBn: 'অধ্যায় ৪: কথার মারপ্যাঁচ, রহস্য ও বুদ্ধি',
         expression: 'Beat around the bush', tag: 'DIRECT • CONVERSATIONAL',
         meaningBn: 'আসল কথা বাদ দিয়ে ঘুরিয়ে পেঁচিয়ে কথা বলা', literalBn: 'ঝোপের চারপাশে পেটানো',
-        explanationBn: 'সরাসরি মূল পয়েন্টে না এসে অযথা সময় নষ্ট করলে এটি বলা হয়।',
+        explanationBn: 'সরাসরি মূল Point-এ না এসে অযথা সময় নষ্ট করলে এটি বলা হয়।',
         dialogueAEn: 'Just tell me the final cost.', dialogueABn: 'আমাকে সরাসরি চূড়ান্ত খরচটা বলো।',
         dialogueBEn: "Stop beating around the bush and say it!", dialogueBBn: 'কথা না ঘুরিয়ে সরাসরি বলে ফেলো!',
         alternatives: ['Talk in circles', 'Avoid the main point']
@@ -371,7 +371,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
     {
         num: 38, chapter: 4, chapterTitleBn: 'অধ্যায় ৪: কথার মারপ্যাঁচ, রহস্য ও বুদ্ধি',
         expression: 'Miss the point', tag: 'DISCUSSION • CLEAR',
-        meaningBn: 'মূল কথা বা আসল উদ্দেশ্য বুঝতে না পারা', literalBn: 'পয়েন্টটি মিস করা',
+        meaningBn: 'মূল কথা বা আসল উদ্দেশ্য বুঝতে না পারা', literalBn: 'Point-টি মিস করা',
         explanationBn: 'আলোচনার আসল বিষয় ছেড়ে অন্য দিকে চলে গেলে এটি ব্যবহার করা হয়।',
         dialogueAEn: 'So English is just about memorizing rules?', dialogueABn: 'তাহলে ইংরেজি মানেই কি শুধু নিয়ম মুখস্থ করা?',
         dialogueBEn: 'You completely missed the point—practice matters!', dialogueBBn: 'তুমি আসল কথাই বোঝোনি—অনুশীলনই আসল!',
@@ -409,7 +409,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         expression: 'Break the bank', tag: 'MONEY • IDIOMATIC',
         meaningBn: 'সব জমানো টাকা ফুরিয়ে ফেলা / সামর্থ্যের বাইরে খরচ', literalBn: 'ব্যাংক ভেঙে দেওয়া',
         explanationBn: 'বাজেটের ভেতর ভালো কিছু খুঁজতে গিয়ে "এত খরচ না করেও হবে" বোঝাতে ব্যবহৃত হয়।',
-        dialogueAEn: 'Can we upgrade our English skills online?', dialogueABn: 'আমরা কি অনলাইনে ইংরেজি দক্ষতা বাড়াতে পারি?',
+        dialogueAEn: 'Can we upgrade our English skills online?', dialogueABn: 'আমরা কি Online-এ ইংরেজি দক্ষতা বাড়াতে পারি?',
         dialogueBEn: "Yes, quality learning shouldn't break the bank.", dialogueBBn: 'হ্যাঁ, ভালো শিক্ষায় সব টাকা উড়িয়ে দেওয়ার দরকার নেই।',
         alternatives: ['Spend a fortune', 'Empty your wallet', 'Cost too much']
     },
@@ -482,7 +482,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         meaningBn: 'পানির দামে / একদম সস্তায়', literalBn: 'ধুলোবালির মতো সস্তা',
         explanationBn: 'কোনো জিনিস অবিশ্বাস্য রকম কম দামে পাওয়া গেলে ব্যবহৃত হয়।',
         dialogueAEn: 'Where did you get those winter jackets?', dialogueABn: 'ওই শীতের জ্যাকেটগুলো কোথা থেকে পেলে?',
-        dialogueBEn: 'At the clearance sale—they were dirt cheap!', dialogueBBn: 'ডিসকাউন্ট সেল থেকে—একদম পানির দামে পেয়েছি!',
+        dialogueBEn: 'At the clearance sale—they were dirt cheap!', dialogueBBn: 'Discount সেল থেকে—একদম পানির দামে পেয়েছি!',
         alternatives: ['Super cheap', 'Next to nothing', 'A steal']
     },
     {
@@ -587,7 +587,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
     {
         num: 62, chapter: 7, chapterTitleBn: 'অধ্যায় ৭: সাহস, ঝুঁকি ও বড় সিদ্ধান্ত',
         expression: 'Jump on the bandwagon', tag: 'SOCIAL • TREND',
-        meaningBn: 'হুজুগে গা ভাসানো / সবাই যা করছে তাতে যোগ দেওয়া', literalBn: 'ব্যান্ডের গাড়িতে লাফিয়ে ওঠা',
+        meaningBn: 'হুজুগে গা ভাসানো / সবাই যা করছে তাতে যোগ দেওয়া', literalBn: 'Band-এর গাড়িতে লাফিয়ে ওঠা',
         explanationBn: 'নিজের বিচার ছাড়া জনপ্রিয় ট্রেন্ড দেখেই দল বেঁধে অংশ নেওয়া বোঝাতে ব্যবহৃত হয়।',
         dialogueAEn: 'Why is everyone buying that gadget?', dialogueABn: 'সবাই ওই গ্যাজেটটা কিনছে কেন?',
         dialogueBEn: 'People love jumping on the bandwagon.', dialogueBBn: 'মানুষ হুজুগে গা ভাসাতে পছন্দ করে।',
@@ -596,9 +596,9 @@ export const EXPRESSIONS_100: Expression100Item[] = [
     {
         num: 63, chapter: 7, chapterTitleBn: 'অধ্যায় ৭: সাহস, ঝুঁকি ও বড় সিদ্ধান্ত',
         expression: 'Play it by ear', tag: 'FLEXIBLE • SUPER COMMON',
-        meaningBn: 'আগে থেকে প্ল্যান না করে পরিস্থিতি বুঝে সিদ্ধান্ত নেওয়া', literalBn: 'কান দিয়ে শুনে বাজানো (স্বরলিপি ছাড়া)',
+        meaningBn: 'আগে থেকে Plan না করে পরিস্থিতি বুঝে সিদ্ধান্ত নেওয়া', literalBn: 'কান দিয়ে শুনে বাজানো (স্বরলিপি ছাড়া)',
         explanationBn: 'ভ্রমণ বা প্রোগ্রামে নির্দিষ্ট ছকে না বেঁধে সময়মতো অবস্থা দেখে ঠিক করা।',
-        dialogueAEn: "What's the plan for Friday?", dialogueABn: 'শুক্রবারের প্ল্যান কী?',
+        dialogueAEn: "What's the plan for Friday?", dialogueABn: 'শুক্রবারের Plan কী?',
         dialogueBEn: "Not sure yet, let's play it by ear.", dialogueBBn: 'এখনো ঠিক নেই, পরিস্থিতি বুঝে ঠিক করব।',
         alternatives: ['Improvise', 'Go with the flow', 'Decide as we go']
     },
@@ -616,7 +616,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         expression: 'Go the extra mile', tag: 'PRAISE • PROFESSIONAL',
         meaningBn: 'প্রত্যাশার চেয়েও বাড়তি পরিশ্রম ও আন্তরিকতা দেখানো', literalBn: 'বাড়তি এক মাইল হাঁটা',
         explanationBn: 'চাকরি, সেবা বা বন্ধুত্বে দায়িত্বের বাইরে গিয়েও সাহায্য করাকে প্রশংসা করতে বলা হয়।',
-        dialogueAEn: 'Why do students love this academy?', dialogueABn: 'ছাত্ররা এই একাডেমি এত পছন্দ করে কেন?',
+        dialogueAEn: 'Why do students love this academy?', dialogueABn: 'ছাত্ররা এই Academy এত পছন্দ করে কেন?',
         dialogueBEn: 'Teachers here always go the extra mile.', dialogueBBn: 'এখানের শিক্ষকেরা সবসময় সাধ্যের বাইরেও যত্ন নেন।',
         alternatives: ['Go above and beyond', 'Put in extra effort']
     },
@@ -625,7 +625,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         expression: 'Take it with a grain of salt', tag: 'SMART • CRITICAL',
         meaningBn: 'পুরোপুরি বিশ্বাস না করে যাচাই করে নেওয়া', literalBn: 'এক চিমটি লবণ দিয়ে গ্রহণ করা',
         explanationBn: 'গুজব বা বাড়িয়ে বলা কোনো কথা পুরো সত্য না ভেবে সতর্কতার সাথে শোনা।',
-        dialogueAEn: 'Hasan claimed he learned fluency in 3 days!', dialogueABn: 'হাসান দাবি করল সে নাকি ৩ দিনেই ফ্লুয়েন্সি শিখেছে!',
+        dialogueAEn: 'Hasan claimed he learned fluency in 3 days!', dialogueABn: 'হাসান দাবি করল সে নাকি ৩ দিনেই Fluency শিখেছে!',
         dialogueBEn: 'Take his story with a grain of salt.', dialogueBBn: 'ওর কথা একটু সন্দেহের চোখেই নিও।',
         alternatives: ['Be skeptical', "Don't take it literally"]
     },
@@ -651,7 +651,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         num: 69, chapter: 7, chapterTitleBn: 'অধ্যায় ৭: সাহস, ঝুঁকি ও বড় সিদ্ধান্ত',
         expression: 'Bite off more than you can chew', tag: 'WARNING • REALISTIC',
         meaningBn: 'নিজের সামর্থ্যের চেয়ে বেশি দায়িত্ব ঘাড়ে নেওয়া', literalBn: 'চিবানোর ক্ষমতার চেয়ে বড় কামড় দেওয়া',
-        explanationBn: 'একসাথে অনেক বেশি প্রজেক্ট বা কোর্স নিয়ে হিমশিম খাওয়া বোঝাতে ব্যবহৃত হয়।',
+        explanationBn: 'একসাথে অনেক বেশি প্রজেক্ট বা Course নিয়ে হিমশিম খাওয়া বোঝাতে ব্যবহৃত হয়।',
         dialogueAEn: 'You took four part-time jobs this semester!', dialogueABn: 'তুমি এই সেমিস্টারে চারটা পার্ট-টাইম কাজ নিয়েছ!',
         dialogueBEn: 'I know, I bit off more than I could chew.', dialogueBBn: 'হ্যাঁ, আমি নিজের সামর্থ্যের চেয়ে বেশি বোঝা নিয়ে ফেলেছি।',
         alternatives: ['Overcommit', 'Take on too much', 'Stretch yourself too thin']
@@ -688,7 +688,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         expression: 'See eye to eye', tag: 'AGREEMENT • COMMON',
         meaningBn: 'পুরোপুরি একমত হওয়া / একই দৃষ্টিভঙ্গি থাকা', literalBn: 'চোখে চোখ মেলা',
         explanationBn: 'কোনো বিষয়ে দুই ব্যক্তি একইভাবে চিন্তা করেন কি না বোঝাতে ব্যবহৃত হয় (বিশেষত নেতিবাচক বাক্যে: don’t see eye to eye)।',
-        dialogueAEn: 'Do you and your partner share the same goal?', dialogueABn: 'তুমি ও তোমার পার্টনার কি একই লক্ষ্য রাখো?',
+        dialogueAEn: 'Do you and your partner share the same goal?', dialogueABn: 'তুমি ও তোমার Partner কি একই লক্ষ্য রাখো?',
         dialogueBEn: 'Mostly yes, we see eye to eye on quality.', dialogueBBn: 'বেশিরভাগ ক্ষেত্রেই হ্যাঁ, মানের বিষয়ে আমরা একমত।',
         alternatives: ['Agree completely', 'Be on the same page']
     },
@@ -846,7 +846,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         alternatives: ['Start fresh', 'Change for the better', 'Make a fresh start']
     },
     {
-        num: 91, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: নেটিভ প্রশংসা, রসবোধ ও সমাপ্তি',
+        num: 91, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: Native প্রশংসা, রসবোধ ও সমাপ্তি',
         expression: "That's the spirit!", tag: 'MOTIVATIONAL • NATIVE',
         meaningBn: 'একদম ঠিক মানসিকতা! / সাবাশ!', literalBn: 'এটাই আসল উদ্দীপনা',
         explanationBn: 'কেউ হার না মেনে উদ্যম দেখালে তাকে প্রাণখুলে উৎসাহ দিতে এটি বলা হয়।',
@@ -855,7 +855,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         alternatives: ['Way to go!', 'Good attitude!', 'Keep it up!']
     },
     {
-        num: 92, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: নেটিভ প্রশংসা, রসবোধ ও সমাপ্তি',
+        num: 92, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: Native প্রশংসা, রসবোধ ও সমাপ্তি',
         expression: 'Easier said than done', tag: 'REALISTIC • SUPER COMMON',
         meaningBn: 'বলা যত সহজ, করা তত কঠিন', literalBn: 'করার চেয়ে বলা সহজ',
         explanationBn: 'কেউ খুব সহজ উপদেশ দিলে বাস্তবে কাজটা যে কঠিন, তা বিনয়ের সাথে বোঝাতে বলা হয়।',
@@ -864,7 +864,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         alternatives: ['Harder than it looks', 'Not as easy as it sounds']
     },
     {
-        num: 93, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: নেটিভ প্রশংসা, রসবোধ ও সমাপ্তি',
+        num: 93, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: Native প্রশংসা, রসবোধ ও সমাপ্তি',
         expression: 'Speak of the devil!', tag: 'PLAYFUL • SURPRISE',
         meaningBn: 'নাম নিতে নিতেই হাজির! / শয়তানের নাম না নিতেই হাজির (মজা করে)', literalBn: 'শয়তানের কথা বলো',
         explanationBn: 'যাঁর কথা হচ্ছিল, ঠিক তখনই তিনি এসে হাজির হলে হাসিমুখে মজা করে বলা হয়।',
@@ -873,16 +873,16 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         alternatives: ["Look who's here!", 'Talk of the devil']
     },
     {
-        num: 94, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: নেটিভ প্রশংসা, রসবোধ ও সমাপ্তি',
+        num: 94, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: Native প্রশংসা, রসবোধ ও সমাপ্তি',
         expression: 'You nailed it!', tag: 'MODERN PRAISE • SUPER POPULAR',
         meaningBn: 'তুমি ফাটিয়ে দিয়েছ! / একদম নিখুঁত হয়েছে!', literalBn: 'তুমি পেরেকটা নিখুঁত গেঁথেছ',
-        explanationBn: 'অসাধারণ প্রেজেন্টেশন, উচ্চারণ বা পারফরম্যান্সের পর আধুনিক নেটিভ প্রশংসা।',
+        explanationBn: 'অসাধারণ Presentation, উচ্চারণ বা পারফরম্যান্সের পর আধুনিক Native প্রশংসা।',
         dialogueAEn: 'Did I pronounce "comfortable" right?', dialogueABn: 'আমি কি "comfortable" ঠিকমতো উচ্চারণ করেছি?',
         dialogueBEn: 'One hundred percent—you nailed it!', dialogueBBn: 'শতভাগ ঠিক—তুমি একদম ফাটিয়ে দিয়েছ!',
         alternatives: ['Crushed it!', 'Killed it!', 'Spot on!']
     },
     {
-        num: 95, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: নেটিভ প্রশংসা, রসবোধ ও সমাপ্তি',
+        num: 95, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: Native প্রশংসা, রসবোধ ও সমাপ্তি',
         expression: 'Fair enough', tag: 'POLITE • CONVERSATIONAL',
         meaningBn: 'যৌক্তিক কথা / ঠিক আছে, মেনে নিলাম', literalBn: 'যথেষ্ট ন্যায্য',
         explanationBn: 'কারও যুক্তি শুনে শান্তভাবে ও ভদ্রভাবে মেনে নিতে খুব চমৎকার একটি উত্তর।',
@@ -891,7 +891,7 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         alternatives: ['Makes sense', "That's reasonable", 'I get it']
     },
     {
-        num: 96, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: নেটিভ প্রশংসা, রসবোধ ও সমাপ্তি',
+        num: 96, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: Native প্রশংসা, রসবোধ ও সমাপ্তি',
         expression: 'Not my cup of tea', tag: 'POLITE • BRITISH CLASSIC',
         meaningBn: 'এটা আমার পছন্দের জিনিস নয় / আমার ধরনে খাপ খায় না', literalBn: 'আমার চায়ের কাপ নয়',
         explanationBn: 'কোনো খাবার, সিনেমা বা শখ অপছন্দ হলে "I hate it" না বলে ভদ্র ব্রিটিশ ঢঙে না বলা।',
@@ -900,25 +900,25 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         alternatives: ['Not my thing', "Doesn't appeal to me", 'Not a fan of']
     },
     {
-        num: 97, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: নেটিভ প্রশংসা, রসবোধ ও সমাপ্তি',
+        num: 97, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: Native প্রশংসা, রসবোধ ও সমাপ্তি',
         expression: 'Up in the air', tag: 'UNCERTAIN • COMMON',
         meaningBn: 'এখনো ঝুলে থাকা / চূড়ান্ত সিদ্ধান্ত না হওয়া', literalBn: 'বাতাসে ভেসে থাকা',
-        explanationBn: 'কোনো ট্যুর, পরীক্ষার তারিখ বা চাকরির অফার এখনো অনিশ্চিত অবস্থায় থাকলে ব্যবহৃত হয়।',
+        explanationBn: 'কোনো ট্যুর, পরীক্ষার তারিখ বা চাকরির Offer এখনো অনিশ্চিত অবস্থায় থাকলে ব্যবহৃত হয়।',
         dialogueAEn: 'Have you booked the Cox’s Bazar trip?', dialogueABn: 'কক্সবাজার ট্যুরের বুকিং দিয়েছ?',
         dialogueBEn: 'Not yet, our leave dates are still up in the air.', dialogueBBn: 'এখনো না, আমাদের ছুটির তারিখ এখনো ঝুলে আছে।',
         alternatives: ['Uncertain', 'Undecided', 'Still open']
     },
     {
-        num: 98, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: নেটিভ প্রশংসা, রসবোধ ও সমাপ্তি',
+        num: 98, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: Native প্রশংসা, রসবোধ ও সমাপ্তি',
         expression: 'Take it easy', tag: 'FRIENDLY • EVERYDAY',
         meaningBn: 'চাপ নিও না / শান্ত হও / ভালো থেকো', literalBn: 'সহজভাবে নাও',
         explanationBn: 'দুশ্চিন্তাগ্রস্ত কাউকে শান্ত করতে অথবা বন্ধুকে বিদায় দেওয়ার সময় আন্তরিকভাবে বলা হয়।',
-        dialogueAEn: 'I am stressed about tomorrow’s presentation!', dialogueABn: 'আগামীকালের প্রেজেন্টেশন নিয়ে খুব চাপে আছি!',
+        dialogueAEn: 'I am stressed about tomorrow’s presentation!', dialogueABn: 'আগামীকালের Presentation নিয়ে খুব চাপে আছি!',
         dialogueBEn: 'Take it easy—you already prepared well.', dialogueBBn: 'চাপ নিও না—তুমি তো আগেই দারুণ প্রস্তুতি নিয়েছ।',
         alternatives: ['Relax!', 'Calm down', 'Take care!']
     },
     {
-        num: 99, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: নেটিভ প্রশংসা, রসবোধ ও সমাপ্তি',
+        num: 99, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: Native প্রশংসা, রসবোধ ও সমাপ্তি',
         expression: 'At the end of the day', tag: 'SMART • REFLECTIVE',
         meaningBn: 'সবশেষে / দিনশেষে আসল সত্যি হলো', literalBn: 'দিনের শেষে',
         explanationBn: 'অনেক আলোচনার পর চূড়ান্ত ও সবচেয়ে গুরুত্বপূর্ণ সত্যিটি তুলে ধরতে ব্যবহৃত হয়।',
@@ -927,11 +927,11 @@ export const EXPRESSIONS_100: Expression100Item[] = [
         alternatives: ['Ultimately', 'All things considered', 'When all is said and done']
     },
     {
-        num: 100, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: নেটিভ প্রশংসা, রসবোধ ও সমাপ্তি',
+        num: 100, chapter: 10, chapterTitleBn: 'অধ্যায় ১০: Native প্রশংসা, রসবোধ ও সমাপ্তি',
         expression: 'The sky is the limit!', tag: 'INSPIRING • GRAND FINALE',
         meaningBn: 'চেষ্টা করলে সফলতার কোনো সীমা নেই!', literalBn: 'আকাশই একমাত্র সীমা',
         explanationBn: 'কারও সম্ভাবনাকে অসীম হিসেবে উৎসাহ দিতে ও অনুপ্রেরণামূলক সমাপ্তিতে ব্যবহৃত হয়।',
-        dialogueAEn: 'If I master all 100 modules, what next?', dialogueABn: 'সব ১০০টি মডিউল শিখে ফেললে এরপর কী হবে?',
+        dialogueAEn: 'If I master all 100 modules, what next?', dialogueABn: 'সব ১০০টি Module শিখে ফেললে এরপর কী হবে?',
         dialogueBEn: 'With fluent English, the sky is the limit!', dialogueBBn: 'সাবলীল ইংরেজি জানলে তোমার সফলতার কোনো সীমা থাকবে না!',
         alternatives: ['No limits!', 'Anything is possible!', 'Endless possibilities']
     }

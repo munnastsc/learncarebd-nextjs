@@ -22,17 +22,17 @@ interface LabExercise {
 
 // Defined translation challenges for all 12 chapters (Duolingo Stage)
 const TRANSLATION_CHALLENGES: Record<number, { bengali: string; english: string }> = {
-    1: { bengali: "সাঁথি আইইএলটিএস মক টেস্ট সফলভাবে শেষ করেছে।", english: "Sathi completed the IELTS mock test successfully" },
-    2: { bengali: "একটি উচ্চ ব্যান্ড স্কোর অর্জন করতে নিয়মিত অনুশীলন প্রয়োজন।", english: "Attaining a high band score requires consistent practice" },
-    3: { bengali: "আমি গত জানুয়ারি থেকে আইইএলটিএস পরীক্ষার জন্য প্রস্তুতি নিচ্ছি।", english: "I have been preparing for the IELTS exam since last January" },
+    1: { bengali: "সাঁথি IELTS মক Test সফলভাবে শেষ করেছে।", english: "Sathi completed the IELTS mock test successfully" },
+    2: { bengali: "একটি উচ্চ Band Score অর্জন করতে নিয়মিত অনুশীলন প্রয়োজন।", english: "Attaining a high band score requires consistent practice" },
+    3: { bengali: "আমি গত জানুয়ারি থেকে IELTS পরীক্ষার জন্য প্রস্তুতি নিচ্ছি।", english: "I have been preparing for the IELTS exam since last January" },
     4: { bengali: "পরীক্ষা শেষ হওয়ার আগেই সাঁথি সব প্রশ্নের উত্তর দিয়েছিল।", english: "Sathi had answered all questions before the exam finished" },
     5: { bengali: "যদিও পরীক্ষাটি কঠিন ছিল সাঁথি আত্মবিশ্বাসী ছিল।", english: "Although the exam was difficult Sathi remained confident" },
     6: { bengali: "সরকার কর্তৃক কঠোর নিয়ম বাস্তবায়ন করা উচিত।", english: "Strict rules should be implemented by the government" },
-    7: { bengali: "যদি সাঁথি প্রতিদিন অনুশীলন করে সে ব্যান্ড ৮ পাবে।", english: "If Sathi practices daily she will score band 8" },
-    8: { bengali: "এই নতুন স্পিকিং ছাত্রদের পারফরম্যান্স অসামান্য।", english: "The performance of these new speaking students is outstanding" },
+    7: { bengali: "যদি সাঁথি প্রতিদিন অনুশীলন করে সে Band ৮ পাবে।", english: "If Sathi practices daily she will score band 8" },
+    8: { bengali: "এই নতুন Speaking ছাত্রদের পারফরম্যান্স অসামান্য।", english: "The performance of these new speaking students is outstanding" },
     9: { bengali: "যে বইটি সাঁথি সুপারিশ করেছিল তা চমৎকার ছিল।", english: "The book which Sathi recommended was wonderful" },
     10: { bengali: "গণপরিবহন ব্যবহার করা শহরের যানজট কমাতে পারে।", english: "Using public transport could reduce traffic congestion" },
-    11: { bengali: "অনলাইন ক্লাস সুবিধাজনক তবে তারা আলোচনার অভাব করতে পারে।", english: "Online classes are convenient however they can lack interaction" },
+    11: { bengali: "Online Class সুবিধাজনক তবে তারা আলোচনার অভাব করতে পারে।", english: "Online classes are convenient however they can lack interaction" },
     12: { bengali: "প্রযুক্তি আমাদের জীবনে একটি গুরুত্বপূর্ণ ভূমিকা পালন করে।", english: "Technology plays an important role in our lives" }
 };
 
@@ -397,7 +397,7 @@ export default function GrammarAcademyPage() {
     const startRecording = () => {
         const SpeechRecognition = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
         if (!SpeechRecognition) {
-            alert('আপনার ব্রাউজারটি Speech Recognition সমর্থন করে না। অনুগ্রহ করে Chrome ব্যবহার করুন।');
+            alert('আপনার Browser-টি Speech Recognition সমর্থন করে না। অনুগ্রহ করে Chrome ব্যবহার করুন।');
             return;
         }
 
@@ -772,7 +772,7 @@ export default function GrammarAcademyPage() {
 
                             {activeSentenceRules.length === 0 ? (
                                 <div className="text-center py-10 text-slate-400 text-xs font-semibold">
-                                    এই চ্যাপ্টারের জন্য বাক্য তৈরির বিশেষ নিয়ম শীঘ্রই যুক্ত হচ্ছে!
+                                    এই Chapter-এর জন্য বাক্য তৈরির বিশেষ নিয়ম শীঘ্রই যুক্ত হচ্ছে!
                                 </div>
                             ) : (
                                 <div className="space-y-8">
@@ -792,7 +792,7 @@ export default function GrammarAcademyPage() {
 
                                                 {/* Formula Card */}
                                                 <div className="mt-4 bg-indigo-900 text-indigo-100 font-mono text-xs lg:text-sm p-4 rounded-2xl shadow">
-                                                    <span className="text-[10px] font-black text-indigo-400 uppercase tracking-widest block mb-1">FORMULA / স্ট্রাকচার:</span>
+                                                    <span className="text-[10px] font-black text-indigo-400 uppercase tracking-widest block mb-1">FORMULA / Structure:</span>
                                                     {rule.formula}
                                                 </div>
 

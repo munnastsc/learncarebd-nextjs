@@ -73,7 +73,7 @@ const createExamples = (ruleId: number): { bengali: string; english: string }[] 
             { bengali: 'আমি এখন রাতের খাবার খাচ্ছি।', english: 'I am eating dinner now.' },
             { bengali: 'সে একটি গান শুনছে।', english: 'He is listening to a song.' },
             { bengali: 'আমরা পরীক্ষার জন্য প্রস্তুতি নিচ্ছি।', english: 'We are preparing for the exam.' },
-            { bengali: 'শিক্ষক ক্লাস নিচ্ছেন।', english: 'The teacher is taking a class.' },
+            { bengali: 'শিক্ষক Class নিচ্ছেন।', english: 'The teacher is taking a class.' },
             { bengali: 'পাখিটি আকাশে উড়ছে।', english: 'The bird is flying in the sky.' },
             { bengali: 'তারা একটি নতুন প্রজেক্ট নিয়ে কাজ করছে।', english: 'They are working on a new project.' },
             { bengali: 'সে গাড়ি চালাচ্ছে।', english: 'He is driving a car.' }
@@ -136,7 +136,7 @@ const createExamples = (ruleId: number): { bengali: string; english: string }[] 
             { bengali: 'বৃষ্টি শুরু হওয়ার পূর্বেই আমরা বাড়ি পৌঁছেছিলাম।', english: 'We had reached home before it started to rain.' },
             { bengali: 'সূর্য ওঠার পূর্বে সে ঘুম থেকে উঠেছিল।', english: 'He had risen from bed before the sun rose.' },
             { bengali: 'তারা সিদ্ধান্ত নেওয়ার পূর্বে আমি তাদের বলেছিলাম।', english: 'I had told them before they made the decision.' },
-            { bengali: 'শিক্ষক আসার পূর্বে ছাত্ররা ক্লাসে এসেছিল।', english: 'The students had come into class before the teacher came.' }
+            { bengali: 'শিক্ষক আসার পূর্বে ছাত্ররা Class-এ এসেছিল।', english: 'The students had come into class before the teacher came.' }
         ],
         10: [
             { bengali: 'সে আসার পূর্বে আমি দুই ঘণ্টা ধরে পড়ছিলাম।', english: 'I had been reading for two hours before he came.' },
@@ -169,7 +169,7 @@ const createExamples = (ruleId: number): { bengali: string; english: string }[] 
             { bengali: 'সে আমাদের জন্য অপেক্ষা করতে থাকবে।', english: 'She will be waiting for us.' },
             { bengali: 'আমরা আগামীকাল যাত্রা করতে থাকব।', english: 'We will be traveling tomorrow.' },
             { bengali: 'মা তখন রান্না করতে থাকবেন।', english: 'Mother will be cooking then.' },
-            { bengali: 'শিক্ষক তখন ক্লাস নিতে থাকবেন।', english: 'The teacher will be taking class then.' },
+            { bengali: 'শিক্ষক তখন Class নিতে থাকবেন।', english: 'The teacher will be taking class then.' },
             { bengali: 'তারা বিতর্ক করতে থাকবে।', english: 'They will be debating.' },
             { bengali: 'সে গান গাইতে থাকবে।', english: 'He will be singing a song.' },
             { bengali: 'আমরা ইংরেজি শিখতে থাকব।', english: 'We will be learning English.' }
@@ -181,7 +181,7 @@ const createExamples = (ruleId: number): { bengali: string; english: string }[] 
             { bengali: 'সে আসার আগে আমি ঘুমিয়ে থাকব।', english: 'I will have slept before he arrives.' },
             { bengali: 'তারা আসার পূর্বেই মা রান্না শেষ করে থাকবেন।', english: 'Mother will have cooked before they come.' },
             { bengali: 'বিকেলের মধ্যে সে এসে থাকবে।', english: 'He will have arrived by afternoon.' },
-            { bengali: 'আমরা পরীক্ষার পূর্বে সিলেবাস শেষ করে থাকব।', english: 'We will have finished the syllabus before the exam.' },
+            { bengali: 'আমরা পরীক্ষার পূর্বে Syllabus শেষ করে থাকব।', english: 'We will have finished the syllabus before the exam.' },
             { bengali: 'সূর্য ওঠার পূর্বে সে ঘুম থেকে উঠে থাকবে।', english: 'He will have risen before the sun rises.' },
             { bengali: 'আগামী বছরের মধ্যে তারা বাড়িটি তৈরি করে থাকবে।', english: 'They will have built the house by next year.' },
             { bengali: 'শিক্ষক আসার পূর্বে ছাত্ররা শান্ত হয়ে থাকবে।', english: 'The students will have become quiet before the teacher comes.' }
@@ -285,7 +285,7 @@ const createExamples = (ruleId: number): { bengali: string; english: string }[] 
         22: [
             { bengali: 'শহরটি সুন্দর। তবে এটি বেশ ব্যয়বহুল।', english: 'The city is beautiful. However, it is quite expensive.' },
             { bengali: 'সাঁথি চেষ্টা করেছিল। তবুও, সে ব্যর্থ হয়েছিল।', english: 'Sathi tried. However, she failed.' },
-            { bengali: 'কোর্সটি কঠিন ছিল। তবুও, তারা এটি উপভোগ করেছিল।', english: 'The course was difficult. However, they enjoyed it.' },
+            { bengali: 'Course-টি কঠিন ছিল। তবুও, তারা এটি উপভোগ করেছিল।', english: 'The course was difficult. However, they enjoyed it.' },
             { bengali: 'সে অসুস্থ ছিল। তবুও, সে পরীক্ষা দিয়েছিল।', english: 'He was ill. However, he took the exam.' },
             { bengali: 'আমি উপন্যাস পড়তে পছন্দ করি। তবে আমার বোন সিনেমা দেখতে পছন্দ করে।', english: 'I like reading novels. However, my sister prefers watching movies.' },
             { bengali: 'সে ধনী। তবুও, সে খুব সৎ।', english: 'He is rich. However, he is very honest.' },
@@ -489,7 +489,7 @@ export const SENTENCE_MAKING_RULES: Record<number, SentenceRule[]> = {
             title: 'Base Sentence Building (S + V + O)',
             titleBn: 'মৌলিক বাক্য গঠন (কর্তা + ক্রিয়া + কর্ম)',
             formula: 'Subject + Verb + Object',
-            conceptBn: 'বাংলা বাক্যের শেষে সাধারণত ক্রিয়া (Verb) থাকে, কিন্তু ইংরেজিতে সাবজেক্টের (Subject) পরেই ভার্ব বসাতে হয়। এটিই ইংরেজি বাক্য গঠনের মূল ভিত্তি।',
+            conceptBn: 'বাংলা বাক্যের শেষে সাধারণত ক্রিয়া (Verb) থাকে, কিন্তু ইংরেজিতে Subject-এর (Subject) পরেই Verb বসাতে হয়। এটিই ইংরেজি বাক্য গঠনের মূল ভিত্তি।',
             steps: [
                 { bengali: 'সাঁথি পড়ে।', english: 'Sathi studies.', explanation: 'এখানে Sathi (Subject) এবং studies (Verb)।' },
                 { bengali: 'সাঁথি ইংরেজি পড়ে।', english: 'Sathi studies English.', explanation: 'এখানে English (Object) যুক্ত হয়েছে যা Verb-এর পরে বসেছে।' }
@@ -500,9 +500,9 @@ export const SENTENCE_MAKING_RULES: Record<number, SentenceRule[]> = {
         {
             id: 2,
             title: 'Noun Modifiers in Sentences',
-            titleBn: 'নাউনের পূর্বে এডজেক্টিভ বসানো',
+            titleBn: 'Noun-এর পূর্বে এডজেক্টিভ বসানো',
             formula: 'Subject + Verb + [Adjective + Noun]',
-            conceptBn: 'নাউন বা কর্তার অতিরিক্ত গুণ প্রকাশ করতে তার ঠিক পূর্বে এডজেক্টিভ বসাতে হয়।',
+            conceptBn: 'Noun বা কর্তার অতিরিক্ত গুণ প্রকাশ করতে তার ঠিক পূর্বে এডজেক্টিভ বসাতে হয়।',
             steps: [
                 { bengali: 'সাঁথি একটি বই পড়ে।', english: 'Sathi reads a book.', explanation: 'এখানে book হলো Noun।' },
                 { bengali: 'সাঁথি একটি চমৎকার বই পড়ে।', english: 'Sathi reads a wonderful book.', explanation: 'বইটির গুণ প্রকাশ করতে book এর পূর্বে "wonderful" (Adjective) যোগ করা হয়েছে।' }
@@ -523,7 +523,7 @@ export const SENTENCE_MAKING_RULES: Record<number, SentenceRule[]> = {
                 { bengali: 'সাঁথি মনোযোগ দিয়ে ইংরেজি অনুশীলন করে।', english: 'Sathi practices English attentively.', explanation: 'ধাপ ২: Manner (কিভাবে?) -> attentively' },
                 { bengali: 'সাঁথি মনোযোগ দিয়ে তার রুমে ইংরেজি অনুশীলন করে।', english: 'Sathi practices English attentively in her room.', explanation: 'ধাপ ৩: Place (কোথায়?) -> in her room' },
                 { bengali: 'সাঁথি প্রতিদিন সকালে মনোযোগ দিয়ে তার রুমে ইংরেজি অনুশীলন করে।', english: 'Sathi practices English attentively in her room every morning.', explanation: 'ধাপ ৪: Time (কখন?) -> every morning' },
-                { bengali: 'আইইএলটিএস-এ ভালো করতে সাঁথি প্রতিদিন সকালে মনোযোগ দিয়ে তার রুমে ইংরেজি অনুশীলন করে।', english: 'Sathi practices English attentively in her room every morning to do well in IELTS.', explanation: 'ধাপ ৫: Why (কেন?) -> to do well in IELTS (উদ্দেশ্য)' }
+                { bengali: 'IELTS-এ ভালো করতে সাঁথি প্রতিদিন সকালে মনোযোগ দিয়ে তার রুমে ইংরেজি অনুশীলন করে।', english: 'Sathi practices English attentively in her room every morning to do well in IELTS.', explanation: 'ধাপ ৫: Why (কেন?) -> to do well in IELTS (উদ্দেশ্য)' }
             ],
             examples: [
                 { bengali: 'তারা বিকেলে মাঠে আনন্দের সাথে ফুটবল খেলে শরীর সুস্থ রাখতে।', english: 'They play football joyfully in the field in the afternoon to keep their bodies fit.' }
@@ -537,7 +537,7 @@ export const SENTENCE_MAKING_RULES: Record<number, SentenceRule[]> = {
             title: 'Habitual Present (Present Simple)',
             titleBn: 'অভ্যাসগত বাক্য গঠন (Present Simple)',
             formula: 'Subject + Verb (s/es for 3rd person singular) + Object',
-            conceptBn: 'প্রতিদিনের অভ্যাস বা চিরন্তন সত্য প্রকাশে এই স্ট্রাকচার ব্যবহৃত হয়। সাবজেক্ট ৩য় ব্যক্তি একবচন (He, She, It, Sathi) হলে Verb এর সাথে s বা es যোগ করতে ভুলবেন না।',
+            conceptBn: 'প্রতিদিনের অভ্যাস বা চিরন্তন সত্য প্রকাশে এই Structure ব্যবহৃত হয়। Subject ৩য় ব্যক্তি একবচন (He, She, It, Sathi) হলে Verb এর সাথে s বা es যোগ করতে ভুলবেন না।',
             steps: [
                 { bengali: 'সে চা পান করে।', english: 'He drinks tea.', explanation: 'He ৩য় পুরুষ একবচন হওয়ায় drink এর সাথে s যোগ হয়ে drinks হয়েছে।' },
                 { bengali: 'সে প্রতিদিন সকালে চা পান করে।', english: 'He drinks tea every morning.', explanation: 'সময় নির্দেশ করতে every morning শেষে যুক্ত হয়েছে।' }
@@ -550,7 +550,7 @@ export const SENTENCE_MAKING_RULES: Record<number, SentenceRule[]> = {
             title: 'Ongoing Action (Present Continuous)',
             titleBn: 'বর্তমানে চলমান কাজ (Present Continuous)',
             formula: 'Subject + am/is/are + Verb+ing + Object',
-            conceptBn: 'বর্তমানে কোনো কাজ চলছে বা ঘটছে বোঝাতে এই স্ট্রাকচার বসে।',
+            conceptBn: 'বর্তমানে কোনো কাজ চলছে বা ঘটছে বোঝাতে এই Structure বসে।',
             steps: [
                 { bengali: 'সাঁথি পড়ছে।', english: 'Sathi is reading.', explanation: 'Sathi (Subject) + is (helper) + reading (verb+ing)।' },
                 { bengali: 'সাঁথি এখন ইংরেজি পড়ছে।', english: 'Sathi is reading English now.', explanation: 'চলমান কাজের সাথে অতিরিক্ত তথ্য যুক্ত করা হয়েছে।' }
@@ -591,7 +591,7 @@ export const SENTENCE_MAKING_RULES: Record<number, SentenceRule[]> = {
             title: 'Past Action Builder (Past Simple)',
             titleBn: 'অতীতের নির্দিষ্ট কাজ প্রকাশ (Past Simple)',
             formula: 'Subject + Verb (V2) + Object + Past Time Indicator',
-            conceptBn: 'অতীতে নির্দিষ্ট সময়ে কোনো কাজ ঘটেছিল তা বোঝাতে এই স্ট্রাকচার বসে।',
+            conceptBn: 'অতীতে নির্দিষ্ট সময়ে কোনো কাজ ঘটেছিল তা বোঝাতে এই Structure বসে।',
             steps: [
                 { bengali: 'আমি সাঁথিকে দেখেছিলাম।', english: 'I saw Sathi.', explanation: 'saw হলো see এর V2 রূপ।' },
                 { bengali: 'আমি গতকাল সাঁথিকে দেখেছিলাম।', english: 'I saw Sathi yesterday.', explanation: 'yesterday অতীত সময় নির্দেশ করে।' }
@@ -721,7 +721,7 @@ export const SENTENCE_MAKING_RULES: Record<number, SentenceRule[]> = {
             conceptBn: 'উপদেশের জন্য should, তীব্র বাধ্যবাধকতার জন্য must এবং বাহ্যিক নিয়মের জন্য have to বসে।',
             steps: [
                 { bengali: 'তোমার পড়াশোনা করা উচিত।', english: 'You should study.', explanation: 'সাধারণ উপদেশ।' },
-                { bengali: 'তোমাকে অবশ্যই আইইএলটিএস পাস করতে হবে।', english: 'You must pass IELTS.', explanation: 'বাধ্যবাধকতা।' }
+                { bengali: 'তোমাকে অবশ্যই IELTS পাস করতে হবে।', english: 'You must pass IELTS.', explanation: 'বাধ্যবাধকতা।' }
             ],
             examples: createExamples(17),
             fallbackExercises: generate50Exercises(17, 'Advice & Obligation (Should / Must / Have to)')
@@ -731,12 +731,12 @@ export const SENTENCE_MAKING_RULES: Record<number, SentenceRule[]> = {
         {
             id: 18,
             title: 'Active to Passive Voice Transformation',
-            titleBn: 'প্যাসিভ ভয়েস গঠন প্রণালী',
+            titleBn: 'Passive ভয়েস গঠন প্রণালী',
             formula: 'Object (Subjective form) + Auxiliary Verb + Verb (V3) + [by + Subject]',
-            conceptBn: 'যখন বাক্যের কাজটির কর্তার চেয়ে কাজটি বেশি গুরুত্বপূর্ণ হয়, তখন প্যাসিভ ভয়েস বসে।',
+            conceptBn: 'যখন বাক্যের কাজটির কর্তার চেয়ে কাজটি বেশি গুরুত্বপূর্ণ হয়, তখন Passive ভয়েস বসে।',
             steps: [
                 { bengali: 'সাঁথি একটি চিঠি লেখে।', english: 'Sathi writes a letter.', explanation: 'Active sentence।' },
-                { bengali: 'সাঁথি দ্বারা একটি চিঠি লিখিত হয়।', english: 'A letter is written by Sathi.', explanation: 'Passive: Object "letter" সাবজেক্ট হয়েছে এবং is+V3 বসেছে।' }
+                { bengali: 'সাঁথি দ্বারা একটি চিঠি লিখিত হয়।', english: 'A letter is written by Sathi.', explanation: 'Passive: Object "letter" Subject হয়েছে এবং is+V3 বসেছে।' }
             ],
             examples: createExamples(18),
             fallbackExercises: generate50Exercises(18, 'Active to Passive Voice')
@@ -748,10 +748,10 @@ export const SENTENCE_MAKING_RULES: Record<number, SentenceRule[]> = {
             title: 'Relative Clause Sentence Expansion',
             titleBn: 'রিলেটিভ ক্লজ দিয়ে বাক্য বড় করার কৌশল',
             formula: 'Subject + [who/which + extra info] + Verb + Object',
-            conceptBn: 'সাবজেক্টের ঠিক পাশেই who/which দিয়ে অতিরিক্ত তথ্য বসিয়ে বাক্যকে অনেক বড় ও আকর্ষণীয় করে তোলা যায়।',
+            conceptBn: 'Subject-এর ঠিক পাশেই who/which দিয়ে অতিরিক্ত তথ্য বসিয়ে বাক্যকে অনেক বড় ও আকর্ষণীয় করে তোলা যায়।',
             steps: [
-                { bengali: 'সাঁথি আইইএলটিএস দিচ্ছে।', english: 'Sathi is taking IELTS.', explanation: 'ধাপ ১: সরল বাক্য।' },
-                { bengali: 'সাঁথি, যে নিয়মিত পড়ে, সে আইইএলটিএস দিচ্ছে।', english: 'Sathi, who studies regularly, is taking IELTS.', explanation: 'ধাপ ২: সাবজেক্ট Sathi এর পর কমা দিয়ে "who studies regularly" রিলেティブ ক্লজ ঢুকিয়ে বাক্য বড় করা হয়েছে।' }
+                { bengali: 'সাঁথি IELTS দিচ্ছে।', english: 'Sathi is taking IELTS.', explanation: 'ধাপ ১: সরল বাক্য।' },
+                { bengali: 'সাঁথি, যে নিয়মিত পড়ে, সে IELTS দিচ্ছে।', english: 'Sathi, who studies regularly, is taking IELTS.', explanation: 'ধাপ ২: Subject Sathi এর পর কমা দিয়ে "who studies regularly" রিলেティブ ক্লজ ঢুকিয়ে বাক্য বড় করা হয়েছে।' }
             ],
             examples: createExamples(19),
             fallbackExercises: generate50Exercises(19, 'Relative Clauses')
@@ -805,7 +805,7 @@ export const SENTENCE_MAKING_RULES: Record<number, SentenceRule[]> = {
             title: 'Dangling Modifier Correction',
             titleBn: 'ভুল মডিফায়ার সংশোধন করা',
             formula: 'While + Subject + was + Ving, Main Clause',
-            conceptBn: 'বাক্যের শুরুতে "While + verb+ing" থাকলে মূল ক্লজের সাবজেক্টকেই সেই কাজটির কর্তা হতে হবে। তা না হলে বাক্য ভুল (Dangling Modifier) হয়ে যায়।',
+            conceptBn: 'বাক্যের শুরুতে "While + verb+ing" থাকলে মূল ক্লজের Subject-কেই সেই কাজটির কর্তা হতে হবে। তা না হলে বাক্য ভুল (Dangling Modifier) হয়ে যায়।',
             steps: [
                 { bengali: 'সাঁথি যখন পরীক্ষা দিচ্ছিল তখন তার কলমটি ভেঙে গেল।', english: 'While Sathi was taking the exam, her pen broke.', explanation: 'Subject "Sathi" কে স্পষ্টভাবে বসিয়ে বাক্যটির অর্থ পরিষ্কার করা হয়েছে।' }
             ],

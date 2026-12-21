@@ -47,7 +47,7 @@ const EXTRA_DRILLS: PracticeSentence[] = [
         text: 'She sells seashells by the seashore.',
         ipa: '/ʃiː selz ˈsiːʃelz baɪ ðə ˈsiːʃɔː/',
         bangla: 'সে সমুদ্র সৈকতে ঝিনুক বিক্রি করে।',
-        tip: '🎯 S এবং SH সাউন্ডের পার্থক্য প্র্যাকটিস করুন। "She" এবং "seashells" বলার সময় ঠোঁট একটু গোল করুন।',
+        tip: '🎯 S এবং SH সাউন্ডের পার্থক্য Practice করুন। "She" এবং "seashells" বলার সময় ঠোঁট একটু Goal করুন।',
     },
     {
         id: 'tt2',
@@ -121,7 +121,7 @@ const EXTRA_DRILLS: PracticeSentence[] = [
         text: 'Water flows wherever the wild wind blows.',
         ipa: '/ˈwɔːtə fləʊz weərˈevə ðə waɪld wɪnd bləʊz/',
         bangla: 'উত্তাল বাতাস যেদিকে বয় পানি সেদিকেই প্রবাহিত হয়।',
-        tip: '🎯 W সাউন্ড: ঠোঁট গোল করে শিস দেওয়ার মতো শেপ দিয়ে বলুন, বাংলা ‘ওয়’ এর মতো নয়।',
+        tip: '🎯 W সাউন্ড: ঠোঁট Goal করে শিস দেওয়ার মতো শেপ দিয়ে বলুন, বাংলা ‘ওয়’ এর মতো নয়।',
     }
 ];
 
@@ -505,7 +505,7 @@ export default function PronunciationPage() {
                         Pronunciation Lab: <span className="text-teal-600">Word to Sentence Mastery</span>
                     </h1>
                     <p className="text-xs sm:text-sm text-slate-600 mt-1 max-w-3xl leading-relaxed">
-                        বেসিক থেকে শুরু করে অ্যাডভান্সড পর্যন্ত শব্দ ও বাক্যের নেটিভ ব্রিটিশ উচ্চারণ শিখুন, টাং টুইস্টার দিয়ে জিভের জড়তা কাটান এবং মাইক্রোফোনে বলে তাৎক্ষণিক অ্যাকুরেসি স্কোর দেখুন।
+                        Basic থেকে শুরু করে Advanced পর্যন্ত শব্দ ও বাক্যের Native ব্রিটিশ উচ্চারণ শিখুন, টাং টুইস্টার দিয়ে জিভের জড়তা কাটান এবং মাইক্রোফোনে বলে তাৎক্ষণিক অ্যাকুরেসি Score দেখুন।
                     </p>
                 </div>
 
@@ -550,7 +550,7 @@ export default function PronunciationPage() {
                         <div>
                             <p className="text-xs font-black text-amber-800">Browser Compatibility Notice</p>
                             <p className="text-[11px] text-amber-700 mt-0.5 leading-relaxed">
-                                ভয়েস রিকগনিশন সব ডিভাইসে সক্রিয় রাখতে <b>Google Chrome</b> অথবা <b>Microsoft Edge</b> ব্রাউজার ব্যবহার করুন।
+                                ভয়েস Recognition সব ডিভাইসে সক্রিয় রাখতে <b>Google Chrome</b> অথবা <b>Microsoft Edge</b> Browser ব্যবহার করুন।
                             </p>
                         </div>
                     </div>
@@ -567,7 +567,7 @@ export default function PronunciationPage() {
                             {/* Level Filter Pills */}
                             <div className="flex flex-wrap gap-1.5 w-full md:w-auto">
                                 {[
-                                    { id: 'all', label: `সব লেভেল (${levelCounts.all})` },
+                                    { id: 'all', label: `সব Level (${levelCounts.all})` },
                                     { id: 'A1', label: `A1 Basic (${levelCounts.A1})` },
                                     { id: 'A2', label: `A2 Elementary (${levelCounts.A2})` },
                                     { id: 'B', label: `B1-B2 Intermediate (${levelCounts.B})` },
@@ -613,7 +613,7 @@ export default function PronunciationPage() {
                             <div className="flex items-center gap-2">
                                 <span className="font-extrabold text-slate-700 flex items-center gap-1.5">
                                     <BookOpen size={14} className="text-teal-600" />
-                                    ব্যাচ নির্বাচন:
+                                    Batch নির্বাচন:
                                 </span>
                                 <div className="inline-flex rounded-xl bg-slate-100 p-0.5 border border-slate-200">
                                     <button
@@ -634,7 +634,7 @@ export default function PronunciationPage() {
                                                 : 'text-slate-600 hover:text-slate-900'
                                         }`}
                                     >
-                                        ব্যাচ ১ (১–১০০)
+                                        Batch ১ (১–১০০)
                                     </button>
                                     <button
                                         onClick={() => setBatchFilter('b2')}
@@ -644,7 +644,7 @@ export default function PronunciationPage() {
                                                 : 'text-slate-600 hover:text-slate-900'
                                         }`}
                                     >
-                                        ব্যাচ ২ (১০১–২০০)
+                                        Batch ২ (১০১–২০০)
                                     </button>
                                 </div>
                             </div>
@@ -660,7 +660,7 @@ export default function PronunciationPage() {
                             <div className="lg:col-span-4 space-y-2">
                                 <div className="flex items-center justify-between text-[11px] font-black uppercase text-slate-400 px-1 mb-1">
                                     <span>শব্দ তালিকা ({filteredWords.length})</span>
-                                    <span>ক্লিক করে শিখুন</span>
+                                    <span>Click করে শিখুন</span>
                                 </div>
 
                                 <div className="space-y-1.5 max-h-[640px] overflow-y-auto pr-1">
@@ -830,7 +830,7 @@ export default function PronunciationPage() {
                                                 )}
                                                 {wordScore !== null && wordScore < 100 && (
                                                     <p className="text-xs text-amber-700 font-semibold">
-                                                        💡 অডিওটি আবার স্লোতে শুনুন এবং ঠোঁটের ভঙ্গি ঠিক রেখে পুনরায় বলুন।
+                                                        💡 Audio-টি আবার স্লোতে শুনুন এবং ঠোঁটের ভঙ্গি ঠিক রেখে পুনরায় বলুন।
                                                     </p>
                                                 )}
                                             </div>
@@ -1088,7 +1088,7 @@ export default function PronunciationPage() {
                                             <span className={`text-xs font-black px-3 py-1 rounded-full ${
                                                 drillScore && drillScore >= 80 ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'
                                             }`}>
-                                                {drillScore}% স্কোর
+                                                {drillScore}% Score
                                             </span>
                                         </div>
                                         <p className="text-xs text-slate-600">আপনি বলেছেন: <b>"{drillTranscript}"</b></p>

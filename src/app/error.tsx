@@ -23,7 +23,7 @@ export default function GlobalError({
                 </div>
                 <h2 className="text-2xl font-black mb-2">কিছু একটা সমস্যা হয়েছে!</h2>
                 <p className="text-sm text-slate-400 mb-6 leading-relaxed">
-                    পৃষ্ঠাটি লোড করার সময় একটি প্রযুক্তিগত ত্রুটি ঘটেছে। দয়া করে পেজটি আবার রিলোড করুন।
+                    পৃষ্ঠাটি লোড করার সময় একটি প্রযুক্তিগত ত্রুটি ঘটেছে। দয়া করে Page-টি আবার রিলোড করুন।
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                     <button
@@ -36,7 +36,7 @@ export default function GlobalError({
                         href="/"
                         className="inline-flex items-center justify-center gap-2 bg-slate-700 hover:bg-slate-600 text-white font-bold px-6 py-3 rounded-xl text-xs transition"
                     >
-                        <Home size={14} /> হোম পেজ
+                        <Home size={14} /> হোম Page
                     </Link>
                 </div>
             </div>

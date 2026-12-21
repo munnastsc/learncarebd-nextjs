@@ -28,7 +28,7 @@ export const CEFR_LEVELS: CefrLevelMeta[] = [
     {
         id: 'A2',
         badge: '🔵 A2 · Elementary (21–40)',
-        titleBn: 'মূল টেন্স, ⭐ ১ Verb-এ ৯ Tense, ও বাস্তব পরিস্থিতি',
+        titleBn: 'মূল Tense, ⭐ ১ Verb-এ ৯ Tense, ও বাস্তব পরিস্থিতি',
         subtitleBn: 'Present Simple/Continuous, Past Simple (V2/Did), Will/Going to, ⭐ ১-শব্দে ৯ Tense SVO, Quantifiers, Degrees, শপিং-হোটেল-ডাক্তার-শখ',
         accentBg: 'from-sky-600 to-blue-600',
         accentText: 'text-sky-700',
@@ -37,7 +37,7 @@ export const CEFR_LEVELS: CefrLevelMeta[] = [
     {
         id: 'B1',
         badge: '🟣 B1 · Intermediate (41–60)',
-        titleBn: '১২ টেন্স পূর্ণতা, MPTW, কমন ভুল শোধন ও অফিস/গল্প',
+        titleBn: '১২ Tense পূর্ণতা, MPTW, কমন ভুল শোধন ও অফিস/গল্প',
         subtitleBn: 'Past Continuous, Present/Past/Future Perfect, ⭐ ১-শব্দে ১২ Tense, Modals of Certainty, Fixed Prepositions, Connectors, Detox ও অফিস কল',
         accentBg: 'from-indigo-600 to-violet-600',
         accentText: 'text-indigo-700',
@@ -46,7 +46,7 @@ export const CEFR_LEVELS: CefrLevelMeta[] = [
     {
         id: 'B2',
         badge: '🟠 B2 · Upper-Intermediate (61–80)',
-        titleBn: 'কজেটিভ, প্যাসিভ, কন্ডিশনাল, Phrasal Verbs ও নেটিভ গতি',
+        titleBn: 'Causative, Passive, Conditional, Phrasal Verbs ও Native গতি',
         subtitleBn: 'Used to, Modal Perfects, Make/Get/Let, Get-Passive, All/Mixed Conditionals, Wishes, Indirect Questions, Subjunctive, Ellipsis ও Phrasal Verbs',
         accentBg: 'from-amber-500 to-orange-600',
         accentText: 'text-amber-700',
@@ -55,7 +55,7 @@ export const CEFR_LEVELS: CefrLevelMeta[] = [
     {
         id: 'C1',
         badge: '🔴 C1 · Advanced Mastery (81–100)',
-        titleBn: 'ইডিয়মস, ডিপ্লোম্যাসি, ডেটা, ইন্টারভিউ, ডিবেট ও ১০০-ইউনিট সমাপনী',
+        titleBn: 'Idioms, ডিপ্লোম্যাসি, ডেটা, Interview, ডিবেট ও ১০০-Unit সমাপনী',
         subtitleBn: 'Idioms 1–2, Collocations, Conflict Resolution, Executive Data, Critical Thinking, Inversion, Cleft, STAR Interviews, Immigration & IELTS Band 8+',
         accentBg: 'from-rose-600 to-pink-600',
         accentText: 'text-rose-700',

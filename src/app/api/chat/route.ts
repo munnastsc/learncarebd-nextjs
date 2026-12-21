@@ -192,7 +192,7 @@ function parseCambridgeRef(message: string): { book: number; test: number; quest
         lower.match(/(\d+)[.\s-]*(?:নম্বর|no\.?)[.\s-]*test/);
 
     // Module
-    const moduleMatch = lower.match(/\b(listening|reading|লিসেনিং|রিডিং|লিস্টেনিং|listeing|lisening|readng|readin)\b/);
+    const moduleMatch = lower.match(/\b(listening|reading|Listening|Reading|লিস্টেনিং|listeing|lisening|readng|readin)\b/);
 
     if (!bookMatch || !testMatch) return null;
     const book = parseInt(bookMatch[1]);
@@ -220,7 +220,7 @@ function parseCambridgeRef(message: string): { book: number; test: number; quest
     let mod: string | undefined;
     if (moduleMatch) {
         const m = moduleMatch[1];
-        mod = (m.startsWith('list') || m === 'লিসেনিং' || m === 'লিস্টেনিং') ? 'listening' : 'reading';
+        mod = (m.startsWith('list') || m === 'Listening' || m === 'লিস্টেনিং') ? 'listening' : 'reading';
     }
 
     return { book, test, question, module: mod };
@@ -413,25 +413,25 @@ function buildGenericFallback(message: string): string {
     if (lower.includes('fill') || lower.includes('blank') || lower.includes('ফিল')) {
         return '🎯 **Fill in the Blank strategy:**\n📌 Blank এর আগের word = grammar clue (a/an → singular noun)\n📌 Passage এর exact word ব্যবহার করো — paraphrase নয়\n📌 Word limit মানো (NO MORE THAN TWO WORDS)\n💡 Trick: blank এর context পড়ো → passage এ keyword খোঁজো → surrounding words দেখো\n🔥 Spelling carefully লেখো!';
     }
-    if (lower.includes('reading') || lower.includes('রিডিং')) {
+    if (lower.includes('reading') || lower.includes('Reading')) {
         return '🎯 **Reading Master Strategy:**\n📌 Skimming → সব question পড়ো → locate করো → verify করো\n📌 Answer গুলো passage এর order এ থাকে (fill blank/sentence completion)\n📌 "Absolute" words (always/never/all/only) সন্দেহ করো\n💡 Trick: keyword এর synonym passage এ থাকে — direct word নয়\n🔥 Daily 1 passage practice করো!';
     }
-    if (lower.includes('listening') || lower.includes('লিসেনিং') || lower.includes('listen')) {
+    if (lower.includes('listening') || lower.includes('Listening') || lower.includes('listen')) {
         return '🎯 **Listening Master Strategy:**\n📌 Audio শুরুর আগে question পড়ো, keyword underline করো\n📌 Distractor: প্রথমে যা বলে সেটা change হয় → শেষ answer সঠিক\n📌 Fill blank: exact word লেখো, spelling সঠিক করো\n💡 Trick: question এর keyword এর SYNONYM audio তে শোনা যাবে\n🔥 Section 1 সবচেয়ে easy — এখানে full marks নাও!';
     }
-    if (lower.includes('writing') || lower.includes('রাইটিং') || lower.includes('task 2') || lower.includes('task 1')) {
+    if (lower.includes('writing') || lower.includes('Writing') || lower.includes('task 2') || lower.includes('task 1')) {
         return '🎯 **Writing Band 7+ Formula:**\n**Task 2:** Intro (paraphrase + thesis) → Body 1 (point+example) → Body 2 (point+example) → Conclusion\n**Task 1:** Overview paragraph বাধ্যতামূলক + specific data cite করো\n📌 Varied sentence structure + topic-specific vocabulary\n💡 Trick: 1 complex sentence + 1 simple sentence + 1 compound sentence — vary করো\n🔥 Daily 1 essay draft করো, word limit মানো!';
     }
-    if (lower.includes('speaking') || lower.includes('স্পিকিং')) {
+    if (lower.includes('speaking') || lower.includes('Speaking')) {
         return '🎯 **Speaking Fluency Strategy:**\n📌 Part 1: 2-3 sentence, extra detail add করো (reason/example)\n📌 Part 2: PEEL method → Point, Example, Explain, Link — 2 min\n📌 Part 3: Opinion + reason + real example দাও\n💡 Trick: pause করো, তারপর বলো — "um/uh" বলার চেয়ে pause ভালো\n🔥 Daily 2 min mirror এর সামনে practice করো!';
     }
-    if (lower.includes('grammar') || lower.includes('গ্রামার') || lower.includes('article') || lower.includes('tense') || lower.includes('passive')) {
+    if (lower.includes('grammar') || lower.includes('Grammar') || lower.includes('article') || lower.includes('tense') || lower.includes('passive')) {
         return '🎯 **IELTS Grammar shortcuts:**\n📌 Article: a (first mention) / the (known/specific) / no article (plural general)\n📌 Passive: is/was + past participle — when agent unknown/unimportant\n📌 Conditionals: Type 2 = If + past simple, would + infinitive (hypothetical)\n💡 Trick: IELTS Writing এ variety দেখাও — same structure repeat করো না\n🔥 Grammar mistakes Band score কমায় — daily 5 sentence practice করো!';
     }
-    if (lower.includes('vocab') || lower.includes('word') || lower.includes('vocabulary') || lower.includes('ভোকাব')) {
+    if (lower.includes('vocab') || lower.includes('word') || lower.includes('vocabulary') || lower.includes('Vocab')) {
         return '🎯 **IELTS Vocabulary shortcuts:**\n📌 Word families শেখো: economy/economic/economically/economist\n📌 Collocations: make a decision, take responsibility, do research\n📌 Paraphrase: important→crucial/vital/significant, show→demonstrate/illustrate\n💡 Trick: প্রতিদিন 5 টা word → 3 forms শেখো → example sentence লেখো\n🔥 Vocabulary Band score সরাসরি বাড়ায়!';
     }
-    if (lower.includes('band') || lower.includes('score') || lower.includes('ব্যান্ড')) {
+    if (lower.includes('band') || lower.includes('score') || lower.includes('Band')) {
         return '🎯 **Band Score বাড়ানোর roadmap:**\n📌 Band 6→7: Reading accuracy + Listening note-taking\n📌 Band 7→8: Writing coherence + Speaking fluency\n📌 সব section এ balanced practice করো\n💡 Trick: weakness identify করো → সেটাতে double time দাও\n🔥 Daily 2 hours focused practice > 6 hours random study!';
     }
     return '🎯 **IELTS এ দরকার strategy + practice!**\n📌 Daily: 1 Listening + 1 Reading + 15 min Writing + 5 min Speaking\n📌 Cambridge Books 9-20 থেকে practice করো\n📌 আমাকে specific question করো — Cambridge book এর question ও explain করতে পারি!\n💡 Band 7+ এর জন্য accuracy > speed\n🔥 তুমি পারবে — শুধু consistent থাকো!';

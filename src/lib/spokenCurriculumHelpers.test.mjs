@@ -14,6 +14,20 @@ import {
 } from './spokenCurriculumHelpers.ts';
 import { EXPRESSIONS_100 } from './expressions100Data.ts';
 import {
+    POS_8_PILLARS,
+    WORD_MARK_DRILLS,
+    POS_MASTERY_QUIZZES,
+    CHAMELEON_WORDS,
+} from './posMasteryData.ts';
+import {
+    PHONICS_BOOKS,
+    PHONICS_FREE_PAGES_LIMIT,
+    PHONICS_OFFER_PRICE,
+    PHONICS_REGULAR_PRICE,
+    isPhonicsPageAccessible,
+    getSubscriptionDurationDays,
+} from './phonicsBooksMeta.ts';
+import {
     MATRIX_VERBS,
     TENSE_META_LIST,
     buildSvoTenseSentence,
@@ -161,4 +175,38 @@ test('mergeExpandedUnit merges lecture sheet and 100-practice payload cleanly, a
     assert.equal(getSetCount(40, 10), 4);
     assert.equal(getSetCount(15, 8), 2);
     assert.equal(EXPRESSIONS_100.length, 100);
+});
+
+test('POS Mastery dataset covers all 8 pillars, chameleon words, and word-marking drills with valid indices', () => {
+    assert.equal(POS_8_PILLARS.length, 8);
+    assert.ok(CHAMELEON_WORDS.length >= 5);
+    assert.ok(WORD_MARK_DRILLS.length >= 16);
+    assert.ok(POS_MASTERY_QUIZZES.length >= 12);
+    for (const d of WORD_MARK_DRILLS) {
+        assert.ok(d.words.length >= 4);
+        assert.ok(d.correctIndices.length >= 1);
+        for (const ci of d.correctIndices) {
+            assert.ok(ci >= 0 && ci < d.words.length);
+        }
+    }
+    for (const q of POS_MASTERY_QUIZZES) {
+        assert.ok(q.correctIndex >= 0 && q.correctIndex < q.options.length);
+    }
+});
+
+test('Phonics 4-Book series allows 10 free pages per book and sets 199 taka One-Time lifetime duration', () => {
+    assert.equal(PHONICS_BOOKS.length, 4);
+    assert.equal(PHONICS_FREE_PAGES_LIMIT, 10);
+    assert.equal(PHONICS_REGULAR_PRICE, 999);
+    assert.equal(PHONICS_OFFER_PRICE, 199);
+    for (const b of PHONICS_BOOKS) {
+        assert.equal(b.freePages, 10);
+        assert.ok(b.totalPages >= 50);
+    }
+    assert.equal(isPhonicsPageAccessible(1, false), true);
+    assert.equal(isPhonicsPageAccessible(10, false), true);
+    assert.equal(isPhonicsPageAccessible(11, false), false);
+    assert.equal(isPhonicsPageAccessible(53, true), true);
+    assert.equal(getSubscriptionDurationDays('phonics'), 3650);
+    assert.equal(getSubscriptionDurationDays('spoken'), 30);
 });

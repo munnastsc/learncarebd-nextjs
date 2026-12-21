@@ -123,15 +123,15 @@ export default function LevelTestForm() {
         const recommendation =
             pct >= 75
                 ? {
-                    title: 'IELTS Band 7.5+ ও অ্যাডভান্সড ট্র্যাক',
-                    desc: 'আপনার ইংরেজির ভিত্তি বেশ মজবুত! সরাসরি Cambridge IELTS প্র্যাকটিস ও AI Writing/Speaking শুরু করুন।',
+                    title: 'IELTS Band 7.5+ ও Advanced ট্র্যাক',
+                    desc: 'আপনার ইংরেজির ভিত্তি বেশ মজবুত! সরাসরি Cambridge IELTS Practice ও AI Writing/Speaking শুরু করুন।',
                     href: '/dashboard',
                     cta: 'IELTS Workspace খুলুন'
                 }
                 : pct >= 45
                 ? {
                     title: 'Spoken English & Grammar Mastery ট্র্যাক',
-                    desc: 'আপনার বেসিক ধারণা আছে—এখন ৪৮টি ইন্টারেক্টিভ ল্যাব ও ডেইলি স্পোকেন ড্রিল দিয়ে ফ্লুয়েন্সি বাড়ান।',
+                    desc: 'আপনার Basic ধারণা আছে—এখন ৪৮টি Interactive Lab ও Daily স্পোকেন ড্রিল দিয়ে Fluency বাড়ান।',
                     href: '/dashboard/spoken-english',
                     cta: 'Spoken Hub শুরু করুন'
                 }
@@ -148,9 +148,9 @@ export default function LevelTestForm() {
                     <CheckCircle2 size={36} />
                 </div>
                 <div>
-                    <h2 className="text-2xl sm:text-3xl font-black text-slate-900">লেভেল টেস্ট সম্পন্ন হয়েছে!</h2>
+                    <h2 className="text-2xl sm:text-3xl font-black text-slate-900">Level Test সম্পন্ন হয়েছে!</h2>
                     <p className="text-slate-600 mt-2 text-sm sm:text-base">
-                        ধন্যবাদ, <strong>{details.name || 'শিক্ষার্থী'}</strong>। আপনার প্রাপ্ত স্কোর: <strong className="text-indigo-700">{total} / {max} ({pct}%)</strong>
+                        ধন্যবাদ, <strong>{details.name || 'শিক্ষার্থী'}</strong>। আপনার প্রাপ্ত Score: <strong className="text-indigo-700">{total} / {max} ({pct}%)</strong>
                     </p>
                     {submitError && <p className="text-xs text-amber-700 mt-2">{submitError}</p>}
                 </div>
@@ -242,7 +242,7 @@ export default function LevelTestForm() {
                 {step === 0 && (
                     <div>
                         <h2 className="text-2xl sm:text-3xl font-black text-slate-800 mb-2">শিক্ষার্থীর তথ্য (Student Info)</h2>
-                        <p className="text-slate-500 text-sm mb-6">আপনার নাম ও যোগাযোগের তথ্য দিয়ে ফ্রি লেভেল টেস্ট শুরু করুন।</p>
+                        <p className="text-slate-500 text-sm mb-6">আপনার নাম ও যোগাযোগের তথ্য দিয়ে ফ্রি Level Test শুরু করুন।</p>
                         <div className="space-y-4">
                             <div>
                                 <label className="block text-xs font-bold text-slate-700 mb-1.5">পূর্ণ নাম (Full Name)</label>
@@ -257,7 +257,7 @@ export default function LevelTestForm() {
                                 <input type="email" value={details.email} onChange={e => setDetails({ ...details, email: e.target.value })} className="w-full p-3.5 rounded-xl border border-slate-200 focus:border-indigo-500 outline-none" placeholder="student@example.com" />
                             </div>
                             <div>
-                                <label className="block text-xs font-bold text-slate-700 mb-1.5">বর্তমান পড়াশোনা / ইংরেজি লেভেল</label>
+                                <label className="block text-xs font-bold text-slate-700 mb-1.5">বর্তমান পড়াশোনা / ইংরেজি Level</label>
                                 <input type="text" value={details.level} onChange={e => setDetails({ ...details, level: e.target.value })} className="w-full p-3.5 rounded-xl border border-slate-200 focus:border-indigo-500 outline-none" placeholder="যেমন: HSC, Honours, Beginner" />
                             </div>
                         </div>
@@ -294,7 +294,7 @@ export default function LevelTestForm() {
                 {step === 4 && (
                     <div>
                         <h2 className="text-2xl font-black text-slate-800 mb-2">Part 4: Listening</h2>
-                        <p className="text-slate-500 text-sm mb-6">অডিও বাটনে ক্লিক করে শুনুন এবং সঠিক উত্তর বাছাই করুন।</p>
+                        <p className="text-slate-500 text-sm mb-6">Audio Button-এ Click করে শুনুন এবং সঠিক উত্তর বাছাই করুন।</p>
                         <div className="space-y-6">
                             {listeningQuestions.map((q, idx) => (
                                 <div key={q.id} className="bg-slate-50 p-5 rounded-2xl border border-slate-200">
@@ -309,7 +309,7 @@ export default function LevelTestForm() {
                                             className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-2 text-xs font-black transition"
                                         >
                                             <Volume2 size={16} />
-                                            <span>অডিও শুনুন (Play Prompt)</span>
+                                            <span>Audio শুনুন (Play Prompt)</span>
                                         </button>
                                         <span className="text-xs text-slate-500 italic">{q.textPrompt}</span>
                                     </div>
@@ -366,7 +366,7 @@ export default function LevelTestForm() {
                 {step === 6 && (
                     <div>
                         <h2 className="text-2xl font-black text-slate-800 mb-2">Part 6: Live Reading Passages</h2>
-                        <p className="text-slate-500 text-sm mb-6">এই প্যাসেজগুলো জোরে পড়ে অনুশীলন করুন এবং টেস্ট সাবমিট করুন।</p>
+                        <p className="text-slate-500 text-sm mb-6">এই প্যাসেজগুলো জোরে পড়ে অনুশীলন করুন এবং Test Submit করুন।</p>
                         <div className="space-y-4 mb-8">
                             {liveReadingPassages.map((p) => (
                                 <div key={p.id} className="bg-amber-50 border-l-4 border-amber-500 p-5 rounded-r-xl">
@@ -387,7 +387,7 @@ export default function LevelTestForm() {
 
                         <div className="bg-slate-900 text-white p-6 sm:p-8 rounded-2xl text-center">
                             <h3 className="text-xl font-black mb-2">পরীক্ষা শেষ!</h3>
-                            <p className="text-slate-400 text-sm mb-6">ফলাফল ও সঠিক কোর্স পরামর্শ দেখতে নিচের বাটনে ক্লিক করুন।</p>
+                            <p className="text-slate-400 text-sm mb-6">ফলাফল ও সঠিক Course পরামর্শ দেখতে নিচের Button-এ Click করুন।</p>
                             <button
                                 onClick={handleSubmit}
                                 disabled={isSubmitting}

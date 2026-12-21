@@ -18,6 +18,7 @@ import {
     mergeExpandedUnit,
     getSetCount,
 } from '../lib/spokenCurriculumHelpers';
+import { POS_STYLES, type PosTagKey } from '../lib/posMasteryData';
 
 interface SpokenUnitPlayerProps {
     unit: SpokenCurriculumUnit;
@@ -32,11 +33,11 @@ const STEP_ORDER: LessonStep[] = ['vocab', 'concept', 'tiles', 'typing', 'quiz',
 
 const STEP_LABELS: Record<Exclude<LessonStep, 'done'>, string> = {
     vocab: '১. শব্দ',
-    concept: '২. লেকচার শিট',
+    concept: '২. Lecture Sheet',
     tiles: '৩. বাক্য সাজানো',
-    typing: '৪. টাইপিং',
-    quiz: '৫. কুইজ ও ভুল-ধরা',
-    speaking: '৬. স্পিকিং',
+    typing: '৪. Typing',
+    quiz: '৫. Quiz ও ভুল-ধরা',
+    speaking: '৬. Speaking',
 };
 
 const POS_BADGE_COLORS: Record<string, string> = {
@@ -93,6 +94,12 @@ export default function SpokenUnitPlayer({
     // ELSA speaking check state
     const [speakIdx, setSpeakIdx] = useState(0);
     const [isListening, setIsListening] = useState(false);
+
+    // Interactive POS X-Ray & Word-Marking inside Lecture Sheet
+    const [xrayPicked, setXrayPicked] = useState<{ sentIdx: number; word: string; pos: string; roleBn: string } | null>(null);
+    const [unitMarkIdx, setUnitMarkIdx] = useState(0);
+    const [unitMarkPicked, setUnitMarkPicked] = useState<number[]>([]);
+    const [unitMarkChecked, setUnitMarkChecked] = useState(false);
     const [heardText, setHeardText] = useState('');
     const [speakResult, setSpeakResult] = useState<SpokenScoreResult | null>(null);
     const [micError, setMicError] = useState('');
@@ -279,7 +286,7 @@ export default function SpokenUnitPlayer({
         setMicError('');
         const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
         if (!SR) {
-            setMicError('স্পিচ রিকগনিশনের জন্য Chrome বা Edge ব্রাউজার ব্যবহার করুন। চাইলে “সম্পন্ন করুন” দিয়ে এগোতে পারেন।');
+            setMicError('Speech Recognition-এর জন্য Chrome বা Edge Browser ব্যবহার করুন। চাইলে “সম্পন্ন করুন” দিয়ে এগোতে পারেন।');
             return;
         }
         if (recognitionRef.current) {
@@ -309,8 +316,8 @@ export default function SpokenUnitPlayer({
                 rec.onerror = (e: any) => {
                     setMicError(
                         e.error === 'not-allowed'
-                            ? 'মাইক্রোফোনের অনুমতি দিন, অথবা নিচের বাটন দিয়ে এগিয়ে যান।'
-                            : 'স্পষ্টভাবে কথা শোনা যায়নি — আবার মাইক চেপে বলুন।'
+                            ? 'মাইক্রোফোনের অনুমতি দিন, অথবা নিচের Button দিয়ে এগিয়ে যান।'
+                            : 'স্পষ্টভাবে কথা শোনা যায়নি — আবার Mic চেপে বলুন।'
                     );
                     setIsListening(false);
                 };
@@ -320,7 +327,7 @@ export default function SpokenUnitPlayer({
             })
             .catch(() => {
                 setIsListening(false);
-                setMicError('মাইক্রোফোন চালু করা যায়নি। চাইলে নিচের বাটনে ক্লিক করে লেসন সম্পন্ন করতে পারেন।');
+                setMicError('মাইক্রোফোন চালু করা যায়নি। চাইলে নিচের Button-এ Click করে Lesson সম্পন্ন করতে পারেন।');
             });
     };
 
@@ -377,7 +384,7 @@ export default function SpokenUnitPlayer({
   <div style="font-size:11px;font-weight:700;color:#4f46e5">LearnCare Academy · ${unit.level} Module ${unit.unitNumber} (${unit.trackBadge})</div>
   <h1>${unit.titleBn}</h1>
   <p style="margin:0 0 12px;color:#475569;font-size:13px">${unit.subtitleBn}</p>
-  <div class="box"><b>গোল্ডেন ফর্মুলা:</b> ${unit.grammarGuide.formula}<br/>${ls ? ls.overviewBn : unit.grammarGuide.bnExplanation}</div>
+  <div class="box"><b>Golden Formula:</b> ${unit.grammarGuide.formula}<br/>${ls ? ls.overviewBn : unit.grammarGuide.bnExplanation}</div>
   <h3>৪-ধরনের রূপান্তর (4-Way Pattern Matrix)</h3>
   <table><thead><tr><th>ধরন</th><th>সূত্র</th><th>বাক্য ও অর্থ</th></tr></thead><tbody>${rowsHtml}</tbody></table>
   <h3>১২টি বাস্তব উদাহরণ</h3>
@@ -419,10 +426,10 @@ export default function SpokenUnitPlayer({
 
                         <div className="text-center min-w-0">
                             <span className="text-[10px] font-black uppercase tracking-wider text-indigo-600 block truncate">
-                                {unit.level} · Unit {unit.unitNumber} · {totalPracticesCount}টি প্র্যাকটিস {isLoadingExpanded ? '⏳' : '✨'}
+                                {unit.level} · Unit {unit.unitNumber} · {totalPracticesCount}টি Practice {isLoadingExpanded ? '⏳' : '✨'}
                             </span>
                             <p className="text-xs sm:text-sm font-extrabold text-slate-900 truncate">
-                                {step === 'done' ? '🎉 ইউনিট সম্পন্ন!' : unit.titleBn}
+                                {step === 'done' ? '🎉 Unit সম্পন্ন!' : unit.titleBn}
                             </p>
                         </div>
 
@@ -435,7 +442,7 @@ export default function SpokenUnitPlayer({
                                         ? 'bg-amber-50 border-amber-300 text-amber-800'
                                         : 'bg-[#FAF9F6] border-slate-200 text-slate-700'
                                 }`}
-                                title="অডিওর গতি পরিবর্তন করুন"
+                                title="Audio-র গতি পরিবর্তন করুন"
                             >
                                 {slowMode ? '🐢 ধীরে' : '🐇 স্বাভাবিক'}
                             </button>
@@ -519,7 +526,7 @@ export default function SpokenUnitPlayer({
                             {vocabSetCount > 1 && (
                                 <div className="flex flex-wrap items-center gap-2 pt-1 border-t border-slate-100">
                                     <span className="text-[11px] font-black text-slate-500 inline-flex items-center gap-1">
-                                        <Layers size={12} /> সেট নির্বাচন:
+                                        <Layers size={12} /> Set নির্বাচন:
                                     </span>
                                     {Array.from({ length: vocabSetCount }, (_, si) => (
                                         <button
@@ -532,7 +539,7 @@ export default function SpokenUnitPlayer({
                                                     : 'bg-[#FAF9F6] border-slate-200 text-slate-700'
                                             }`}
                                         >
-                                            সেট {si + 1} ({si * 10 + 1}–{Math.min((si + 1) * 10, unit.vocab.length)})
+                                            Set {si + 1} ({si * 10 + 1}–{Math.min((si + 1) * 10, unit.vocab.length)})
                                         </button>
                                     ))}
                                 </div>
@@ -628,7 +635,7 @@ export default function SpokenUnitPlayer({
                                     onClick={() => setVocabSetIdx(s => s + 1)}
                                     className="px-4 py-3 rounded-xl border border-indigo-200 bg-indigo-50 text-indigo-800 text-xs font-black cursor-pointer"
                                 >
-                                    পরের ১০টি শব্দ দেখুন (সেট {vocabSetIdx + 2}) →
+                                    পরের ১০টি শব্দ দেখুন (Set {vocabSetIdx + 2}) →
                                 </button>
                             ) : <span />}
                             <button
@@ -636,7 +643,7 @@ export default function SpokenUnitPlayer({
                                 onClick={() => setStep('concept')}
                                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-black text-sm shadow-md hover:from-indigo-700 hover:to-violet-700 active:scale-95 transition cursor-pointer"
                             >
-                                পরবর্তী ধাপ: পূর্ণাঙ্গ লেকচার শিট <ArrowRight size={16} />
+                                পরবর্তী ধাপ: পূর্ণাঙ্গ Lecture Sheet <ArrowRight size={16} />
                             </button>
                         </div>
                     </div>
@@ -648,21 +655,21 @@ export default function SpokenUnitPlayer({
                         <div className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-2xs space-y-4">
                             <div className="flex flex-wrap items-center justify-between gap-2">
                                 <span className="inline-flex items-center gap-1 rounded-full bg-teal-50 border border-teal-200 px-2.5 py-0.5 text-[10px] font-black text-teal-800">
-                                    <BookOpen size={11} /> ধাপ ২ / ৬ · পূর্ণাঙ্গ ইন্টারেক্টিভ লেকচার শিট
+                                    <BookOpen size={11} /> ধাপ ২ / ৬ · পূর্ণাঙ্গ Interactive Lecture Sheet
                                 </span>
                                 <button
                                     type="button"
                                     onClick={handlePrintLectureSheet}
                                     className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 bg-[#FAF9F6] hover:bg-slate-100 text-xs font-black text-slate-700 cursor-pointer"
                                 >
-                                    <Printer size={13} /> শিট প্রিন্ট / PDF
+                                    <Printer size={13} /> Sheet Print / PDF
                                 </button>
                             </div>
 
                             <h2 className="text-xl font-black text-slate-900">{unit.grammarGuide.titleBn}</h2>
 
                             <div className="rounded-2xl bg-slate-900 text-white p-4 font-bold text-xs sm:text-sm tracking-wide leading-relaxed">
-                                <span className="text-[10px] uppercase tracking-widest text-teal-300 block mb-1">গোল্ডেন ফর্মুলা</span>
+                                <span className="text-[10px] uppercase tracking-widest text-teal-300 block mb-1">Golden Formula</span>
                                 {unit.grammarGuide.formula}
                             </div>
 
@@ -674,6 +681,84 @@ export default function SpokenUnitPlayer({
                                 <div className="rounded-2xl bg-indigo-50/70 border border-indigo-200 p-4">
                                     <span className="text-[11px] font-black text-indigo-800 block mb-1">🎯 কখন ও কোথায় ব্যবহার করবেন</span>
                                     <p className="text-xs sm:text-sm font-semibold text-slate-800">{ls.whenToUseBn}</p>
+                                </div>
+                            )}
+
+                            {/* Sub-Rules 3D Visual Cards */}
+                            {ls?.subRules && ls.subRules.length > 0 && (
+                                <div className="space-y-2.5 pt-1">
+                                    <h3 className="text-sm sm:text-base font-black text-slate-900">
+                                        🧊 এই Module-এর ৪টি মূল নিয়ম (চোখে আঙুল দিয়ে বিশ্লেষণ)
+                                    </h3>
+                                    <div className="grid sm:grid-cols-2 gap-3">
+                                        {ls.subRules.map((sr, sIdx) => (
+                                            <div
+                                                key={sIdx}
+                                                className="rounded-2xl border-2 border-slate-200 bg-white p-4 space-y-2"
+                                                style={{ boxShadow: '0 6px 0 -2px rgba(79,70,229,0.08)' }}
+                                            >
+                                                <div className="flex items-center justify-between gap-2">
+                                                    <h4 className="text-xs sm:text-sm font-black text-slate-900">{sr.title}</h4>
+                                                    <span className="px-2.5 py-0.5 rounded-full bg-indigo-600 text-white text-[10px] font-black shrink-0">
+                                                        {sr.badge}
+                                                    </span>
+                                                </div>
+                                                <p className="text-xs sm:text-sm font-semibold text-slate-700 leading-relaxed">{sr.ruleBn}</p>
+                                                <div className="rounded-xl bg-[#FAF9F6] border border-slate-200 p-2.5 flex items-center justify-between gap-2">
+                                                    <div className="min-w-0">
+                                                        <p className="text-xs sm:text-sm font-black text-slate-900">{sr.exampleEn}</p>
+                                                        <p className="text-xs font-semibold text-emerald-800">{sr.exampleBn}</p>
+                                                    </div>
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => playAudio(sr.exampleEn)}
+                                                        className="w-8 h-8 rounded-full bg-indigo-50 text-indigo-700 flex items-center justify-center shrink-0 cursor-pointer"
+                                                    >
+                                                        <Volume2 size={14} />
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+                            )}
+
+                            {/* Tips, Suffix/Slot Clues & Exceptions */}
+                            {ls?.tipsAndTricks && ls.tipsAndTricks.length > 0 && (
+                                <div className="rounded-2xl bg-amber-50/70 border border-amber-200 p-4 space-y-2">
+                                    <h3 className="text-sm font-black text-amber-950">💡 চেনার Tips, Formula Trick ও ব্যতিক্রম সতর্কতা</h3>
+                                    <ul className="space-y-1.5">
+                                        {ls.tipsAndTricks.map((tip, tIdx) => (
+                                            <li key={tIdx} className="text-xs sm:text-sm font-bold text-slate-800 leading-relaxed">
+                                                {tip}
+                                            </li>
+                                        ))}
+                                    </ul>
+                                </div>
+                            )}
+
+                            {/* Bangla Thinking vs Natural English Contrast */}
+                            {ls?.bnVsEnContrast && ls.bnVsEnContrast.length > 0 && (
+                                <div className="space-y-2 pt-1">
+                                    <h3 className="text-sm font-black text-slate-900">🇧🇩 বাংলা ভাবনা ↔ 🌍 স্মার্ট Native ইংরেজি</h3>
+                                    <div className="grid sm:grid-cols-2 gap-2.5">
+                                        {ls.bnVsEnContrast.map((c, cIdx) => (
+                                            <div key={cIdx} className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-3.5 space-y-1.5">
+                                                <p className="text-xs font-bold text-slate-600">{c.thinkBn}</p>
+                                                <div className="flex items-center justify-between gap-2">
+                                                    <p className="text-sm font-black text-emerald-800">✅ {c.naturalEn}</p>
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => playAudio(c.naturalEn)}
+                                                        className="w-7 h-7 rounded-full bg-white border border-slate-200 text-indigo-700 flex items-center justify-center shrink-0 cursor-pointer"
+                                                    >
+                                                        <Volume2 size={13} />
+                                                    </button>
+                                                </div>
+                                                <p className="text-xs font-semibold text-slate-700">{c.whyBn}</p>
+                                            </div>
+                                        ))}
+                                    </div>
                                 </div>
                             )}
 
@@ -706,7 +791,7 @@ export default function SpokenUnitPlayer({
                             {/* 12 Real Situational Examples */}
                             {ls?.examples && ls.examples.length > 0 && (
                                 <div className="space-y-2.5 pt-1">
-                                    <h3 className="text-sm font-black text-slate-900">💬 বাস্তব জীবনের ১২টি উদাহরণ (অডিও সহ)</h3>
+                                    <h3 className="text-sm font-black text-slate-900">💬 বাস্তব জীবনের ১২টি উদাহরণ (Audio সহ)</h3>
                                     <div className="grid sm:grid-cols-2 gap-2">
                                         {ls.examples.map((ex, eIdx) => (
                                             <div key={eIdx} className="rounded-xl border border-slate-200 bg-white p-3 flex items-start justify-between gap-2">
@@ -748,9 +833,168 @@ export default function SpokenUnitPlayer({
                             </div>
 
                             {/* Related Academy Labs & Visual Books */}
+                            {ls?.realWorldUse && (
+                                <div className="space-y-2.5 pt-2 border-t border-slate-100">
+                                    <h3 className="text-sm sm:text-base font-black text-slate-900">
+                                        🎯 Spoken English, School/Exam ও IELTS-এ কীভাবে কাজে লাগে
+                                    </h3>
+                                    <div className="grid md:grid-cols-3 gap-2.5">
+                                        <div className="rounded-2xl bg-emerald-50/80 border border-emerald-200 p-3.5 space-y-1">
+                                            <span className="text-xs font-black text-emerald-800 block">🗣️ Spoken English</span>
+                                            <p className="text-xs sm:text-sm font-semibold text-slate-800 leading-relaxed">{ls.realWorldUse.spokenBn}</p>
+                                        </div>
+                                        <div className="rounded-2xl bg-blue-50/80 border border-blue-200 p-3.5 space-y-1">
+                                            <span className="text-xs font-black text-blue-800 block">🏫 School / SSC / HSC / Job</span>
+                                            <p className="text-xs sm:text-sm font-semibold text-slate-800 leading-relaxed">{ls.realWorldUse.schoolExamBn}</p>
+                                        </div>
+                                        <div className="rounded-2xl bg-purple-50/80 border border-purple-200 p-3.5 space-y-1">
+                                            <span className="text-xs font-black text-purple-800 block">🎓 IELTS Band 7.5+</span>
+                                            <p className="text-xs sm:text-sm font-semibold text-slate-800 leading-relaxed">{ls.realWorldUse.ieltsBn}</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            )}
+
+                            {/* Color-Coded Sentence Word X-Ray Dissection */}
+                            {ls?.wordXRay && ls.wordXRay.length > 0 && (
+                                <div className="space-y-3 pt-2 border-t border-slate-100">
+                                    <div className="flex flex-wrap items-center justify-between gap-2">
+                                        <h3 className="text-sm sm:text-base font-black text-slate-900">
+                                            👆 চোখে আঙুল দিয়ে Word ও Sentence X-Ray (যেকোনো Word-এ ক্লিক করুন)
+                                        </h3>
+                                        <Link
+                                            href="/dashboard/spoken-english/pos-mastery"
+                                            className="text-xs font-black text-indigo-700 hover:underline"
+                                        >
+                                            🧊 3D POS Full Guide →
+                                        </Link>
+                                    </div>
+                                    <div className="space-y-3">
+                                        {ls.wordXRay.map((xray, xi) => (
+                                            <div key={xi} className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-3.5 space-y-2.5">
+                                                <div className="flex flex-wrap gap-1.5">
+                                                    {xray.tokens.map((tok, ti) => {
+                                                        const st = POS_STYLES[(tok.pos as PosTagKey)] || POS_STYLES.noun;
+                                                        return (
+                                                            <button
+                                                                key={ti}
+                                                                type="button"
+                                                                onClick={() => {
+                                                                    setXrayPicked({ sentIdx: xi, word: tok.word, pos: st.label, roleBn: tok.roleBn });
+                                                                    playAudio(tok.word);
+                                                                }}
+                                                                className={`rounded-xl border-2 px-2.5 py-1.5 text-left transition cursor-pointer active:scale-95 ${st.bg} ${st.border}`}
+                                                            >
+                                                                <span className={`block text-[10px] font-black uppercase ${st.text}`}>{st.label}</span>
+                                                                <span className="block text-sm font-black text-slate-900">{tok.word}</span>
+                                                            </button>
+                                                        );
+                                                    })}
+                                                </div>
+                                                <div className="flex items-center justify-between gap-2 text-xs font-bold text-slate-600">
+                                                    <span>বাংলা: {xray.bn}</span>
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => playAudio(xray.en)}
+                                                        className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-indigo-700 font-black cursor-pointer shrink-0"
+                                                    >
+                                                        🔊 শুনুন
+                                                    </button>
+                                                </div>
+                                                {xrayPicked?.sentIdx === xi && (
+                                                    <p className="rounded-xl bg-white border border-indigo-200 px-3 py-2 text-xs sm:text-sm font-bold text-indigo-950">
+                                                        🔍 “{xrayPicked.word}” → <span className="text-indigo-700 font-black">{xrayPicked.pos}</span> ({xrayPicked.roleBn})
+                                                    </p>
+                                                )}
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+                            )}
+
+                            {/* Interactive Word-Marking Mini Exercise inside Lecture Sheet */}
+                            {ls?.wordMarkDrills && ls.wordMarkDrills.length > 0 && (() => {
+                                const wm = ls.wordMarkDrills[unitMarkIdx % ls.wordMarkDrills.length];
+                                const targetSet = new Set(wm.correctIndices);
+                                const isExact = unitMarkChecked && unitMarkPicked.length === targetSet.size && unitMarkPicked.every(i => targetSet.has(i));
+                                return (
+                                    <div className="space-y-3 pt-2 border-t border-slate-100">
+                                        <div className="flex flex-wrap items-center justify-between gap-2">
+                                            <h3 className="text-sm sm:text-base font-black text-slate-900">
+                                                🖱️ হাতেকলমে Word-Mark Exercise ({(unitMarkIdx % ls.wordMarkDrills.length) + 1}/{ls.wordMarkDrills.length})
+                                            </h3>
+                                            <span className="rounded-full bg-amber-50 border border-amber-200 px-2.5 py-0.5 text-xs font-black text-amber-800">
+                                                সঠিক Word-টি Click করুন
+                                            </span>
+                                        </div>
+                                        <div className="rounded-2xl border-2 border-indigo-200 bg-indigo-50/40 p-4 space-y-3">
+                                            <p className="text-xs sm:text-sm font-black text-slate-900">{wm.promptBn}</p>
+                                            <div className="flex flex-wrap gap-2">
+                                                {wm.words.map((w, wi) => {
+                                                    const picked = unitMarkPicked.includes(wi);
+                                                    const isRight = targetSet.has(wi);
+                                                    let cls = 'bg-white border-slate-300 text-slate-900 hover:border-indigo-500';
+                                                    if (!unitMarkChecked && picked) cls = 'bg-indigo-600 border-indigo-700 text-white';
+                                                    else if (unitMarkChecked && isRight) cls = 'bg-emerald-600 border-emerald-700 text-white ring-2 ring-emerald-200';
+                                                    else if (unitMarkChecked && picked && !isRight) cls = 'bg-rose-600 border-rose-700 text-white';
+                                                    return (
+                                                        <button
+                                                            key={wi}
+                                                            type="button"
+                                                            disabled={unitMarkChecked}
+                                                            onClick={() => {
+                                                                if (wm.correctIndices.length === 1) {
+                                                                    setUnitMarkPicked([wi]);
+                                                                    setUnitMarkChecked(true);
+                                                                    if (wm.correctIndices.includes(wi)) playAudio(wm.words.join(' '));
+                                                                } else {
+                                                                    setUnitMarkPicked(p => p.includes(wi) ? p.filter(x => x !== wi) : [...p, wi]);
+                                                                }
+                                                            }}
+                                                            className={`px-3.5 py-2 rounded-xl border-2 text-sm font-black cursor-pointer transition ${cls}`}
+                                                        >
+                                                            {w}
+                                                        </button>
+                                                    );
+                                                })}
+                                            </div>
+                                            {wm.correctIndices.length > 1 && !unitMarkChecked && (
+                                                <button
+                                                    type="button"
+                                                    disabled={unitMarkPicked.length === 0}
+                                                    onClick={() => { setUnitMarkChecked(true); playAudio(wm.words.join(' ')); }}
+                                                    className="px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-black disabled:opacity-40 cursor-pointer"
+                                                >
+                                                    ✓ Mark যাচাই করুন
+                                                </button>
+                                            )}
+                                            {unitMarkChecked && (
+                                                <div className={`rounded-xl p-3 text-xs sm:text-sm font-bold border flex flex-wrap items-center justify-between gap-2 ${
+                                                    isExact ? 'bg-emerald-50 border-emerald-300 text-emerald-950' : 'bg-amber-50 border-amber-300 text-amber-950'
+                                                }`}>
+                                                    <span>{isExact ? '✅ একদম সঠিক!' : '💡 সবুজ Word-টি আসল উত্তর:'} {wm.explanationBn}</span>
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => {
+                                                            setUnitMarkPicked([]);
+                                                            setUnitMarkChecked(false);
+                                                            setUnitMarkIdx(i => (i + 1) % (ls.wordMarkDrills?.length || 1));
+                                                        }}
+                                                        className="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-black cursor-pointer shrink-0"
+                                                    >
+                                                        পরের Sentence →
+                                                    </button>
+                                                </div>
+                                            )}
+                                        </div>
+                                    </div>
+                                );
+                            })()}
+
+                            {/* Related Academy Labs & Visual Books */}
                             {ls?.relatedLabs && ls.relatedLabs.length > 0 && (
                                 <div className="pt-2 border-t border-slate-100 space-y-2">
-                                    <span className="text-xs font-black text-slate-700 block">🔗 সম্পর্কিত ভিজ্যুয়াল শিট ও প্র্যাকটিস ল্যাবস:</span>
+                                    <span className="text-xs font-black text-slate-700 block">🔗 সম্পর্কিত Visual Sheet ও Practice Labs:</span>
                                     <div className="flex flex-wrap gap-2">
                                         {ls.relatedLabs.map((rl, ri) => (
                                             <Link
@@ -809,7 +1053,7 @@ export default function SpokenUnitPlayer({
                                                     : 'bg-[#FAF9F6] border-slate-200 text-slate-600'
                                             }`}
                                         >
-                                            সেট {si + 1}
+                                            Set {si + 1}
                                         </button>
                                     ))}
                                     <button
@@ -817,7 +1061,7 @@ export default function SpokenUnitPlayer({
                                         onClick={() => setShowTileHint(h => !h)}
                                         className="inline-flex items-center gap-1 text-xs font-bold text-indigo-700 hover:underline cursor-pointer ml-1"
                                     >
-                                        <Lightbulb size={13} /> {showTileHint ? 'হিন্ট লুকান' : 'হিন্ট দেখুন'}
+                                        <Lightbulb size={13} /> {showTileHint ? 'Hint লুকান' : 'Hint দেখুন'}
                                     </button>
                                 </div>
                             </div>
@@ -895,14 +1139,14 @@ export default function SpokenUnitPlayer({
                             {tileStatus === 'wrong' && (
                                 <div className="rounded-xl bg-rose-50 border border-rose-200 p-3 flex items-center justify-between gap-2">
                                     <span className="text-xs font-extrabold text-rose-800">
-                                        ❌ শব্দক্রম বা বাড়তি শব্দ চেক করুন! আবার সাজিয়ে দেখুন।
+                                        ❌ শব্দক্রম বা বাড়তি শব্দ Check করুন! আবার সাজিয়ে দেখুন।
                                     </span>
                                     <button
                                         type="button"
                                         onClick={() => { setSelectedTokenIndices([]); setTileStatus('idle'); }}
                                         className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white border border-rose-200 text-rose-700 text-xs font-bold cursor-pointer"
                                     >
-                                        <RotateCcw size={12} /> রিসেট
+                                        <RotateCcw size={12} /> Reset
                                     </button>
                                 </div>
                             )}
@@ -921,7 +1165,7 @@ export default function SpokenUnitPlayer({
                                         onClick={handleNextTile}
                                         className="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-black shadow-sm cursor-pointer active:scale-95"
                                     >
-                                        {tileIdx + 1 < unit.tileBuilders.length ? 'পরের বাক্য →' : 'পরবর্তী ধাপ: টাইপিং →'}
+                                        {tileIdx + 1 < unit.tileBuilders.length ? 'পরের বাক্য →' : 'পরবর্তী ধাপ: Typing →'}
                                     </button>
                                 ) : (
                                     <button
@@ -962,7 +1206,7 @@ export default function SpokenUnitPlayer({
                                                     : 'bg-[#FAF9F6] border-slate-200 text-slate-600'
                                             }`}
                                         >
-                                            সেট {si + 1}
+                                            Set {si + 1}
                                         </button>
                                     ))}
                                     <button
@@ -978,7 +1222,7 @@ export default function SpokenUnitPlayer({
                             <div>
                                 <p className="text-xs font-bold text-slate-500 mb-1">বাংলা দেখে নিজে ইংরেজি বাক্যটি টাইপ করুন:</p>
                                 <h2 className="text-lg sm:text-xl font-black text-slate-900">“{currentTypeDrill.promptBn}”</h2>
-                                <p className="text-[11px] font-semibold text-slate-500 mt-1">টিপস: {currentTypeDrill.hintBn}</p>
+                                <p className="text-[11px] font-semibold text-slate-500 mt-1">Tips: {currentTypeDrill.hintBn}</p>
                             </div>
 
                             {showTypedAnswer && (
@@ -1051,7 +1295,7 @@ export default function SpokenUnitPlayer({
                                         onClick={handleNextTyped}
                                         className="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-black shadow-sm cursor-pointer active:scale-95"
                                     >
-                                        {typeIdx + 1 < typingDrills.length ? 'পরের টাইপিং →' : 'পরবর্তী ধাপ: কুইজ →'}
+                                        {typeIdx + 1 < typingDrills.length ? 'পরের Typing →' : 'পরবর্তী ধাপ: Quiz →'}
                                     </button>
                                 ) : (
                                     <button
@@ -1074,7 +1318,7 @@ export default function SpokenUnitPlayer({
                         <div className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-2xs space-y-4">
                             <div className="flex flex-wrap items-center justify-between gap-2">
                                 <span className="inline-flex items-center gap-1 rounded-full bg-violet-50 border border-violet-200 px-2.5 py-0.5 text-[10px] font-black text-violet-800">
-                                    ধাপ ৫ / ৬ · কুইজ ({quizIdx + 1}/{unit.translations.length})
+                                    ধাপ ৫ / ৬ · Quiz ({quizIdx + 1}/{unit.translations.length})
                                 </span>
                                 <div className="flex flex-wrap items-center gap-1.5">
                                     {Array.from({ length: quizSetCount }, (_, si) => (
@@ -1091,7 +1335,7 @@ export default function SpokenUnitPlayer({
                                                     : 'bg-[#FAF9F6] border-slate-200 text-slate-600'
                                             }`}
                                         >
-                                            সেট {si + 1} ({si * 10 + 1}–{Math.min((si + 1) * 10, unit.translations.length)})
+                                            Set {si + 1} ({si * 10 + 1}–{Math.min((si + 1) * 10, unit.translations.length)})
                                         </button>
                                     ))}
                                 </div>
@@ -1105,7 +1349,7 @@ export default function SpokenUnitPlayer({
                                             ? '🇬🇧 ইংরেজি → বাংলা অর্থ'
                                             : currentQuiz.direction === 'fix-mistake'
                                                 ? '🛠️ ভুল সংশোধন (Error Detox)'
-                                                : '✍️ সঠিক গ্রামার/শব্দ নির্বাচন'}
+                                                : '✍️ সঠিক Grammar/শব্দ নির্বাচন'}
                                 </span>
                                 <span className="text-xs font-black text-emerald-700">সঠিক: {quizCorrectCount}</span>
                             </div>
@@ -1160,7 +1404,7 @@ export default function SpokenUnitPlayer({
                                             onClick={handleNextQuiz}
                                             className="px-6 py-3 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-black cursor-pointer active:scale-95"
                                         >
-                                            {quizIdx + 1 < unit.translations.length ? 'পরবর্তী প্রশ্ন →' : 'শেষ ধাপ: স্পিকিং চেক →'}
+                                            {quizIdx + 1 < unit.translations.length ? 'পরবর্তী প্রশ্ন →' : 'শেষ ধাপ: Speaking Check →'}
                                         </button>
                                     </div>
                                 </div>
@@ -1175,7 +1419,7 @@ export default function SpokenUnitPlayer({
                         <div className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-2xs space-y-4">
                             <div className="flex flex-wrap items-center justify-between gap-2">
                                 <span className="inline-flex items-center gap-1 rounded-full bg-rose-50 border border-rose-200 px-2.5 py-0.5 text-[10px] font-black text-rose-700">
-                                    ধাপ ৬ / ৬ · ELSA স্পিকিং টেস্ট ({speakIdx + 1}/{unit.speakingDrills.length})
+                                    ধাপ ৬ / ৬ · ELSA Speaking Test ({speakIdx + 1}/{unit.speakingDrills.length})
                                 </span>
                                 <div className="flex flex-wrap items-center gap-1.5">
                                     {Array.from({ length: speakSetCount }, (_, si) => (
@@ -1192,7 +1436,7 @@ export default function SpokenUnitPlayer({
                                                     : 'bg-[#FAF9F6] border-slate-200 text-slate-600'
                                             }`}
                                         >
-                                            সেট {si + 1}
+                                            Set {si + 1}
                                         </button>
                                     ))}
                                 </div>
@@ -1203,7 +1447,7 @@ export default function SpokenUnitPlayer({
                             {currentSpeak.partnerLineEn && (
                                 <div className="rounded-2xl bg-[#FAF9F6] border border-slate-200 p-3.5 flex items-start justify-between gap-2">
                                     <div>
-                                        <span className="text-[10px] font-black uppercase text-slate-400 block mb-0.5">পার্টনার বলছে:</span>
+                                        <span className="text-[10px] font-black uppercase text-slate-400 block mb-0.5">Partner বলছে:</span>
                                         <p className="text-sm font-bold text-slate-900">{currentSpeak.partnerLineEn}</p>
                                         <p className="text-xs font-medium text-slate-600 mt-0.5">{currentSpeak.partnerLineBn}</p>
                                     </div>
@@ -1231,7 +1475,7 @@ export default function SpokenUnitPlayer({
                                 <h3 className="text-lg sm:text-xl font-black text-slate-900 leading-snug">{currentSpeak.targetEn}</h3>
                                 <p className="text-xs font-semibold text-slate-600">{currentSpeak.targetBn}</p>
                                 <p className="text-[11px] font-bold text-teal-800 bg-teal-50 border border-teal-200 rounded-xl px-3 py-1.5">
-                                    🎯 টিপস: {currentSpeak.tipBn}
+                                    🎯 Tips: {currentSpeak.tipBn}
                                 </p>
                             </div>
 
@@ -1247,7 +1491,7 @@ export default function SpokenUnitPlayer({
                                     }`}
                                 >
                                     <Mic size={18} />
-                                    {isListening ? 'শুনছি... এখনই বলুন' : '🎤 মাইক চেপে বলুন'}
+                                    {isListening ? 'শুনছি... এখনই বলুন' : '🎤 Mic চেপে বলুন'}
                                 </button>
                             </div>
 
@@ -1260,7 +1504,7 @@ export default function SpokenUnitPlayer({
                             {speakResult && (
                                 <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 space-y-2.5">
                                     <div className="flex items-center justify-between">
-                                        <span className="text-xs font-black text-slate-700">উচ্চারণ স্কোর</span>
+                                        <span className="text-xs font-black text-slate-700">উচ্চারণ Score</span>
                                         <span className={`px-3 py-1 rounded-full text-xs font-black ${
                                             speakResult.score >= 80
                                                 ? 'bg-emerald-100 text-emerald-800'
@@ -1300,7 +1544,7 @@ export default function SpokenUnitPlayer({
                                 >
                                     {speakIdx + 1 < unit.speakingDrills.length
                                         ? 'পরের সংলাপ →'
-                                        : speakResult ? '🎉 ইউনিট সম্পন্ন করুন' : 'সম্পন্ন করুন →'}
+                                        : speakResult ? '🎉 Unit সম্পন্ন করুন' : 'সম্পন্ন করুন →'}
                                 </button>
                             </div>
                         </div>
@@ -1319,7 +1563,7 @@ export default function SpokenUnitPlayer({
                             </span>
                             <h2 className="text-2xl font-black text-slate-900">চমৎকার! {unit.titleBn} সম্পন্ন হয়েছে</h2>
                             <p className="text-xs sm:text-sm text-slate-600 mt-1">
-                                কুইজ স্কোর: {quizCorrectCount}/{unit.translations.length} · মোট মাস্টারি: {masteredKeys.length}/{totalPracticesCount}
+                                Quiz Score: {quizCorrectCount}/{unit.translations.length} · মোট Mastery: {masteredKeys.length}/{totalPracticesCount}
                             </p>
                         </div>
 
@@ -1335,7 +1579,7 @@ export default function SpokenUnitPlayer({
                                 onClick={onClose}
                                 className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl border border-slate-200 bg-[#FAF9F6] hover:bg-slate-100 text-slate-900 font-black text-xs sm:text-sm cursor-pointer transition"
                             >
-                                <CheckCircle2 size={16} className="text-emerald-600" /> A1–C1 কোর্স পাথে ফিরুন
+                                <CheckCircle2 size={16} className="text-emerald-600" /> A1–C1 Course পাথে ফিরুন
                             </button>
                         </div>
                     </div>

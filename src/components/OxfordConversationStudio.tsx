@@ -173,7 +173,7 @@ export default function OxfordConversationStudio({
         setMicError('');
         const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
         if (!SR) {
-            setMicError('ভয়েস চেকের জন্য Chrome বা Edge ব্রাউজার ব্যবহার করুন।');
+            setMicError('ভয়েস Check-এর জন্য Chrome বা Edge Browser ব্যবহার করুন।');
             return;
         }
         if (recognitionRef.current) {
@@ -203,7 +203,7 @@ export default function OxfordConversationStudio({
                     }
                 };
                 rec.onerror = () => {
-                    setMicError('কথা স্পষ্ট শোনা যায়নি — আবার মাইক চেপে বলুন।');
+                    setMicError('কথা স্পষ্ট শোনা যায়নি — আবার Mic চেপে বলুন।');
                     setIsListening(false);
                 };
                 rec.onend = () => setIsListening(false);
@@ -230,7 +230,7 @@ export default function OxfordConversationStudio({
                             }}
                             className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-black cursor-pointer"
                         >
-                            <ArrowLeft size={14} /> সব Oxford ডায়ালগ
+                            <ArrowLeft size={14} /> সব Oxford Dialogue
                         </button>
                         <span className="px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-800 text-[11px] font-black">
                             {activeConv.level} · {activeConv.oxfordUnitRef}
@@ -251,7 +251,7 @@ export default function OxfordConversationStudio({
                             }`}
                         >
                             {isPlayingFull ? <Square size={14} fill="currentColor" /> : <Play size={14} fill="currentColor" />}
-                            {isPlayingFull ? 'থামান' : 'পুরো ডায়ালগ অডিও শুনুন'}
+                            {isPlayingFull ? 'থামান' : 'পুরো Dialogue Audio শুনুন'}
                         </button>
 
                         <button
@@ -263,7 +263,7 @@ export default function OxfordConversationStudio({
                                     : 'bg-[#FAF9F6] border-slate-200 text-slate-700'
                             }`}
                         >
-                            <Lightbulb size={14} /> {showAllExplanations ? 'সব বাংলা ব্যাখ্যা খোলা' : 'ব্যাখ্যা টগল মোড'}
+                            <Lightbulb size={14} /> {showAllExplanations ? 'সব বাংলা ব্যাখ্যা খোলা' : 'ব্যাখ্যা টগল Mode'}
                         </button>
 
                         <button
@@ -275,7 +275,7 @@ export default function OxfordConversationStudio({
                                     : 'bg-[#FAF9F6] border-slate-200 text-slate-700'
                             }`}
                         >
-                            👂 {blindListenMode ? 'টেক্সট লুকানো (শোনার পরীক্ষা)' : 'ব্লাইন্ড লিসেনিং মোড'}
+                            👂 {blindListenMode ? 'টেক্সট লুকানো (শোনার পরীক্ষা)' : 'ব্লাইন্ড Listening Mode'}
                         </button>
                     </div>
                 </div>
@@ -306,7 +306,7 @@ export default function OxfordConversationStudio({
                                         </span>
                                         {blindListenMode ? (
                                             <p className="text-sm font-bold text-indigo-700 italic py-1">
-                                                🔊 আগে অডিও শুনুন ও বোঝার চেষ্টা করুন — তারপর উপরের বাটন চেপে টেক্সট মেলান!
+                                                🔊 আগে Audio শুনুন ও বোঝার চেষ্টা করুন — তারপর উপরের Button চেপে টেক্সট মেলান!
                                             </p>
                                         ) : (
                                             <>
@@ -355,7 +355,7 @@ export default function OxfordConversationStudio({
                 {/* Key Takeaways Summary Box */}
                 <div className="bg-slate-900 text-white rounded-3xl p-5 sm:p-6 space-y-3">
                     <h3 className="text-base font-black text-amber-300 flex items-center gap-2">
-                        <BookOpen size={17} /> এই Oxford ডায়ালগ থেকে ৩টি মূল শিক্ষা
+                        <BookOpen size={17} /> এই Oxford Dialogue থেকে ৩টি মূল শিক্ষা
                     </h3>
                     <ul className="space-y-2 text-xs sm:text-sm text-slate-200 font-medium">
                         {activeConv.keyTakeawaysBn.map((tk, ti) => (
@@ -372,7 +372,7 @@ export default function OxfordConversationStudio({
                     <div className="bg-white rounded-3xl border border-indigo-200 p-5 sm:p-6 shadow-sm space-y-4">
                         <div className="flex flex-wrap items-center justify-between gap-2">
                             <span className="px-3 py-0.5 rounded-full bg-rose-50 border border-rose-200 text-rose-700 text-[10px] font-black">
-                                🎤 পার্টনার {activeRoleLine.name} হয়ে মুখে বলুন ({roleplayIdx + 1}/{partnerBLines.length})
+                                🎤 Partner {activeRoleLine.name} হয়ে মুখে বলুন ({roleplayIdx + 1}/{partnerBLines.length})
                             </span>
                             <div className="flex gap-1.5">
                                 {partnerBLines.map((_, bi) => (
@@ -418,7 +418,7 @@ export default function OxfordConversationStudio({
                                 }`}
                             >
                                 <Mic size={16} />
-                                {isListening ? 'শুনছি... এখনই বলুন' : '🎤 রোলপ্লে মাইক টেস্ট করুন'}
+                                {isListening ? 'শুনছি... এখনই বলুন' : '🎤 Roleplay Mic Test করুন'}
                             </button>
                             {micError && <p className="text-xs font-bold text-rose-700">{micError}</p>}
                         </div>
@@ -426,7 +426,7 @@ export default function OxfordConversationStudio({
                         {speakResult && (
                             <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 space-y-2">
                                 <div className="flex items-center justify-between">
-                                    <span className="text-xs font-black text-slate-700">রোলপ্লে ম্যাচ স্কোর</span>
+                                    <span className="text-xs font-black text-slate-700">Roleplay ম্যাচ Score</span>
                                     <span className="px-3 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-black">
                                         {speakResult.score}%
                                     </span>
@@ -452,7 +452,7 @@ export default function OxfordConversationStudio({
 
                 {/* Comprehension & Usage Check */}
                 <div className="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-4">
-                    <h3 className="text-base font-black text-slate-900">📝 বোঝা যাচাই কুইজ (Oxford Usage Check)</h3>
+                    <h3 className="text-base font-black text-slate-900">📝 বোঝা যাচাই Quiz (Oxford Usage Check)</h3>
                     {activeConv.quizzes.map((q, qi) => {
                         const picked = quizAnswers[qi];
                         const answered = picked !== undefined;
@@ -512,7 +512,7 @@ export default function OxfordConversationStudio({
                         Oxford বাস্তব সংলাপ ও লাইন-বাই-লাইন বাংলা বিশ্লেষণ
                     </h2>
                     <p className="text-xs sm:text-sm text-slate-300 mt-1 max-w-2xl">
-                        প্রতিটি সংলাপের সাথে ব্রিটিশ অডিও, বাংলা অর্থ, <strong>“কেন এভাবে বলল?”</strong> নোট, রোলপ্লে মাইক প্র্যাকটিস এবং ব্যবহার কুইজ রয়েছে।
+                        প্রতিটি সংলাপের সাথে ব্রিটিশ Audio, বাংলা অর্থ, <strong>“কেন এভাবে বলল?”</strong> নোট, Roleplay Mic Practice এবং ব্যবহার Quiz রয়েছে।
                     </p>
                 </div>
                 <Link
@@ -536,7 +536,7 @@ export default function OxfordConversationStudio({
                 >
                     <p className="text-xs font-black">📚 সব ৬টি বই</p>
                     <p className={`text-[10px] mt-0.5 ${bookFilter === 'ALL' ? 'text-slate-300' : 'text-slate-500'}`}>
-                        {OXFORD_CONVERSATIONS.length} ডায়ালগ
+                        {OXFORD_CONVERSATIONS.length} Dialogue
                     </p>
                 </button>
                 {HEADWAY_BOOKS.map((bk) => {
@@ -599,7 +599,7 @@ export default function OxfordConversationStudio({
                                     </span>
                                     {unlocked ? (
                                         <span className="text-[10px] font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">
-                                            {conv.isFreePreview ? 'ফ্রি প্রিভিউ' : 'আনলকড'}
+                                            {conv.isFreePreview ? 'ফ্রি Preview' : 'Unlocked'}
                                         </span>
                                     ) : (
                                         <span className="inline-flex items-center gap-1 text-[10px] font-black text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full">
@@ -627,7 +627,7 @@ export default function OxfordConversationStudio({
                                     href="/dashboard/payment?plan=spoken"
                                     className="w-full py-2.5 px-3.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-950 text-xs font-black inline-flex items-center justify-center gap-1.5 transition"
                                 >
-                                    <Lock size={13} /> সাবস্ক্রিপশনে সব আনলক করুন
+                                    <Lock size={13} /> Subscription-এ সব Unlock করুন
                                 </Link>
                             )}
                         </div>

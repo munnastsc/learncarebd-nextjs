@@ -27,82 +27,82 @@ const MODULES: CertModule[] = [
     {
         id: 'spoken_master_100',
         label: 'Complete Spoken Specialization (A1–C1 · 100 Units)',
-        bangla: '১০০-ইউনিট সম্পূর্ণ স্পোকেন ইংলিশ গ্র্যাজুয়েশন',
+        bangla: '১০০-Unit সম্পূর্ণ স্পোকেন English গ্র্যাজুয়েশন',
         color: 'from-indigo-600 via-blue-700 to-emerald-600',
         badge: 'bg-indigo-100 text-indigo-800',
         trackKind: 'spoken',
         requiredUnits: 80,
-        description: 'A1 থেকে C1 পর্যন্ত ৮০+ ইউনিট ও স্পিকিং অ্যাসেসমেন্ট সম্পন্ন',
+        description: 'A1 থেকে C1 পর্যন্ত ৮০+ Unit ও Speaking অ্যাসেসমেন্ট সম্পন্ন',
     },
     {
         id: 'spoken_a1',
         label: 'Course 1 Certificate · A1 Beginner Foundation',
-        bangla: 'কোর্স ১ (A1 বেসিক): শব্দ, POS ও ছোট বাক্য গঠন',
+        bangla: 'Course ১ (A1 Basic): শব্দ, POS ও ছোট বাক্য গঠন',
         color: 'from-emerald-500 to-teal-600',
         badge: 'bg-emerald-100 text-emerald-700',
         trackKind: 'spoken',
         cefrLevel: 'A1',
         requiredUnits: 15,
-        description: 'A1-এর ১৫+ ইউনিট (শব্দ, POS, SVO ও পরিচয়) সম্পন্ন',
+        description: 'A1-এর ১৫+ Unit (শব্দ, POS, SVO ও পরিচয়) সম্পন্ন',
     },
     {
         id: 'spoken_a2',
         label: 'Course 2 Certificate · A2 Elementary Communicator',
-        bangla: 'কোর্স ২ (A2): ৯-টেন্স SVO ও বাস্তব জীবন',
+        bangla: 'Course ২ (A2): ৯-Tense SVO ও বাস্তব জীবন',
         color: 'from-sky-500 to-blue-600',
         badge: 'bg-sky-100 text-sky-700',
         trackKind: 'spoken',
         cefrLevel: 'A2',
         requiredUnits: 15,
-        description: 'A2-এর ১৫+ ইউনিট সম্পন্ন',
+        description: 'A2-এর ১৫+ Unit সম্পন্ন',
     },
     {
         id: 'spoken_b1',
         label: 'Course 3 Certificate · B1 Intermediate Speaker',
-        bangla: 'কোর্স ৩ (B1): ১২ টেন্স, MPTW ও অফিস ফ্লুয়েন্সি',
+        bangla: 'Course ৩ (B1): ১২ Tense, MPTW ও অফিস Fluency',
         color: 'from-indigo-500 to-violet-600',
         badge: 'bg-indigo-100 text-indigo-700',
         trackKind: 'spoken',
         cefrLevel: 'B1',
         requiredUnits: 15,
-        description: 'B1-এর ১৫+ ইউনিট সম্পন্ন',
+        description: 'B1-এর ১৫+ Unit সম্পন্ন',
     },
     {
         id: 'spoken_b2',
         label: 'Course 4 Certificate · B2 Upper-Intermediate Fluency',
-        bangla: 'কোর্স ৪ (B2): কজেটিভ, প্যাসিভ, কন্ডিশনাল ও Phrasal',
+        bangla: 'Course ৪ (B2): Causative, Passive, Conditional ও Phrasal',
         color: 'from-amber-500 to-orange-600',
         badge: 'bg-amber-100 text-amber-800',
         trackKind: 'spoken',
         cefrLevel: 'B2',
         requiredUnits: 15,
-        description: 'B2-এর ১৫+ ইউনিট সম্পন্ন',
+        description: 'B2-এর ১৫+ Unit সম্পন্ন',
     },
     {
         id: 'spoken_c1',
         label: 'Course 5 Certificate · C1 Executive & Debate Mastery',
-        bangla: 'কোর্স ৫ (C1): ইডিয়ম, ডিপ্লোম্যাসি ও ইন্টারভিউ মাস্টারি',
+        bangla: 'Course ৫ (C1): Idiom, ডিপ্লোম্যাসি ও Interview Mastery',
         color: 'from-rose-500 to-pink-600',
         badge: 'bg-rose-100 text-rose-700',
         trackKind: 'spoken',
         cefrLevel: 'C1',
         requiredUnits: 15,
-        description: 'C1-এর ১৫+ ইউনিট সম্পন্ন',
+        description: 'C1-এর ১৫+ Unit সম্পন্ন',
     },
     {
         id: 'spoken',
         label: '7-Day Spoken Streak Badge',
-        bangla: '৭ দিন টানা স্পোকেন প্র্যাকটিস সার্টিফিকেট',
+        bangla: '৭ দিন টানা স্পোকেন Practice Certificate',
         color: 'from-teal-500 to-cyan-600',
         badge: 'bg-teal-100 text-teal-700',
         trackKind: 'ielts',
         requiredStreak: 7,
-        description: '৭ দিন ধারাবাহিকভাবে Spoken English প্র্যাকটিস সম্পন্ন',
+        description: '৭ দিন ধারাবাহিকভাবে Spoken English Practice সম্পন্ন',
     },
     {
         id: 'reading',
         label: 'IELTS Reading Practice',
-        bangla: 'আইইএলটিএস রিডিং প্র্যাকটিস',
+        bangla: 'IELTS Reading Practice',
         color: 'from-emerald-500 to-teal-600',
         badge: 'bg-emerald-100 text-emerald-700',
         trackKind: 'ielts',
@@ -112,7 +112,7 @@ const MODULES: CertModule[] = [
     {
         id: 'listening',
         label: 'IELTS Listening Practice',
-        bangla: 'আইইএলটিএস লিসেনিং প্র্যাকটিস',
+        bangla: 'IELTS Listening Practice',
         color: 'from-blue-500 to-indigo-600',
         badge: 'bg-blue-100 text-blue-700',
         trackKind: 'ielts',
@@ -122,7 +122,7 @@ const MODULES: CertModule[] = [
     {
         id: 'speaking',
         label: 'IELTS Speaking',
-        bangla: 'আইইএলটিএস স্পিকিং',
+        bangla: 'IELTS Speaking',
         color: 'from-rose-500 to-pink-600',
         badge: 'bg-rose-100 text-rose-700',
         trackKind: 'ielts',
@@ -132,7 +132,7 @@ const MODULES: CertModule[] = [
     {
         id: 'writing',
         label: 'IELTS Writing',
-        bangla: 'আইইএলটিএস রাইটিং',
+        bangla: 'IELTS Writing',
         color: 'from-violet-500 to-purple-600',
         badge: 'bg-violet-100 text-violet-700',
         trackKind: 'ielts',
@@ -142,7 +142,7 @@ const MODULES: CertModule[] = [
     {
         id: 'vocabulary',
         label: 'Vocabulary Builder',
-        bangla: 'ভোকাবুলারি বিল্ডার',
+        bangla: 'Vocabulary বিল্ডার',
         color: 'from-amber-500 to-orange-600',
         badge: 'bg-amber-100 text-amber-700',
         trackKind: 'ielts',
@@ -164,14 +164,14 @@ function getModuleProgress(
                 const req = mod.requiredUnits || 15;
                 return {
                     unlocked: count >= req,
-                    progressText: `${count}/${req} ইউনিট সম্পন্ন`,
+                    progressText: `${count}/${req} Unit সম্পন্ন`,
                 };
             }
             const totalDone = completedUnitIds.length;
             const req = mod.requiredUnits || 80;
             return {
                 unlocked: totalDone >= req,
-                progressText: `${totalDone}/${req} ইউনিট সম্পন্ন`,
+                progressText: `${totalDone}/${req} Unit সম্পন্ন`,
             };
         }
 
@@ -191,7 +191,7 @@ function getModuleProgress(
             const relevant = items.filter((a: { module: string; percentage: number }) =>
                 a.module?.toLowerCase().includes(mod.id) && a.percentage >= (mod.requiredScore || 70),
             );
-            return { unlocked: relevant.length >= 3, progressText: `${relevant.length}/3 টেস্ট` };
+            return { unlocked: relevant.length >= 3, progressText: `${relevant.length}/3 Test` };
         }
         if (mod.id === 'speaking') {
             const raw = localStorage.getItem('speaking_attempts');
@@ -240,7 +240,7 @@ function CertificateCard({
                     Certificate of Completion
                 </h1>
                 <p className="text-xs sm:text-sm font-sans font-semibold text-slate-500 mb-5">
-                    সফলভাবে কোর্স সম্পন্ন করার আনুষ্ঠানিক স্বীকৃতিপত্র
+                    সফলভাবে Course সম্পন্ন করার আনুষ্ঠানিক স্বীকৃতিপত্র
                 </p>
 
                 <div className="border-t border-b border-slate-200 py-4 sm:py-5 mb-5">
@@ -337,7 +337,7 @@ export default function CertificatePage() {
         setOrderError('');
         setOrderSuccess(null);
         if (!name.trim() || !phone.trim() || !address.trim()) {
-            setOrderError('সার্টিফিকেটের নাম, ফোন নম্বর এবং কুরিয়ারের পূর্ণ ঠিকানা লিখুন।');
+            setOrderError('Certificate-এর নাম, ফোন নম্বর এবং কুরিয়ারের পূর্ণ ঠিকানা লিখুন।');
             return;
         }
         setSubmittingOrder(true);
@@ -357,9 +357,9 @@ export default function CertificatePage() {
             });
             const data = await res.json();
             if (!res.ok) {
-                setOrderError(data.error || 'অর্ডার সাবমিট করা যায়নি।');
+                setOrderError(data.error || 'অর্ডার Submit করা যায়নি।');
             } else {
-                setOrderSuccess(`অভিনন্দন! আপনার হার্ডকপি সার্টিফিকেট অর্ডার গৃহীত হয়েছে (ID: ${certCode})। আমরা কুরিয়ারে পাঠিয়ে কল দিয়ে জানাব।`);
+                setOrderSuccess(`অভিনন্দন! আপনার Hardcopy Certificate অর্ডার গৃহীত হয়েছে (ID: ${certCode})। আমরা কুরিয়ারে পাঠিয়ে কল দিয়ে জানাব।`);
                 setTxId('');
             }
         } catch {
@@ -381,7 +381,7 @@ export default function CertificatePage() {
                         </Link>
                         <div>
                             <h1 className="text-base sm:text-lg font-black text-slate-900">Verified Certificates & Hardcopy Courier</h1>
-                            <p className="text-[11px] text-slate-500">কোর্স শেষ করে ডিজিটাল PDF ডাউনলোড বা প্রিন্টেড হার্ডকপি বাসায় নিন</p>
+                            <p className="text-[11px] text-slate-500">Course শেষ করে ডিজিটাল PDF Download বা প্রিন্টেড Hardcopy বাসায় নিন</p>
                         </div>
                     </div>
                     <span className="px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-black">
@@ -393,7 +393,7 @@ export default function CertificatePage() {
             <div className="mx-auto max-w-5xl px-4 sm:px-6 py-7 space-y-8">
                 {/* Modules grid */}
                 <div>
-                    <h2 className="mb-3 text-sm sm:text-base font-black text-slate-900">১. আপনার সার্টিফিকেট ট্র্যাক ও অগ্রগতি:</h2>
+                    <h2 className="mb-3 text-sm sm:text-base font-black text-slate-900">১. আপনার Certificate ট্র্যাক ও অগ্রগতি:</h2>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
                         {MODULES.map(mod => {
                             const prog = progressMap[mod.id] || { unlocked: false, progressText: '0%' };
@@ -438,7 +438,7 @@ export default function CertificatePage() {
                     <div className="flex flex-wrap items-end justify-between gap-4">
                         <div className="flex-1 min-w-[230px]">
                             <label className="block text-xs font-black text-slate-700 mb-1.5">
-                                ২. সার্টিফিকেটে আপনার যে নাম প্রিন্ট/ডাউনলোড হবে:
+                                ২. Certificate-এ আপনার যে নাম Print/Download হবে:
                             </label>
                             <input
                                 value={name}
@@ -455,14 +455,14 @@ export default function CertificatePage() {
                                 disabled={!name.trim()}
                                 className="inline-flex items-center gap-2 rounded-xl bg-slate-900 hover:bg-indigo-600 px-5 py-3 text-xs sm:text-sm font-black text-white disabled:opacity-40 cursor-pointer transition shadow-md"
                             >
-                                <Download size={16} /> ডিজিটাল PDF ডাউনলোড / প্রিন্ট
+                                <Download size={16} /> ডিজিটাল PDF Download / Print
                             </button>
                         ) : (
                             <Link
                                 href="/dashboard/spoken-english"
                                 className="inline-flex items-center gap-2 rounded-xl bg-amber-100 hover:bg-amber-200 px-5 py-3 text-xs sm:text-sm font-black text-amber-950 transition"
                             >
-                                <Lock size={15} /> আনলক করতে কোর্স সম্পন্ন করুন ({progressMap[activeMod.id]?.progressText})
+                                <Lock size={15} /> Unlock করতে Course সম্পন্ন করুন ({progressMap[activeMod.id]?.progressText})
                             </Link>
                         )}
                     </div>
@@ -471,7 +471,7 @@ export default function CertificatePage() {
                     <div className="relative">
                         {!isActiveUnlocked && (
                             <div className="mb-3 rounded-xl bg-amber-50 border border-amber-200 px-4 py-2.5 text-xs font-bold text-amber-900 flex items-center gap-2">
-                                <Sparkles size={14} /> প্রিভিউ মোড: নির্ধারিত ইউনিট বা টেস্ট সম্পন্ন করলেই অফিশিয়াল ডাউনলোড ও হার্ডকপি আনলক হয়ে যাবে!
+                                <Sparkles size={14} /> Preview Mode: নির্ধারিত Unit বা Test সম্পন্ন করলেই অফিশিয়াল Download ও Hardcopy Unlock হয়ে যাবে!
                             </div>
                         )}
                         <div ref={printRef} className={!isActiveUnlocked ? 'opacity-80' : ''}>
@@ -488,21 +488,21 @@ export default function CertificatePage() {
                                         <Truck size={12} /> HARDCOPY COURIER DELIVERY
                                     </span>
                                     <h3 className="text-lg sm:text-xl font-black mt-1.5">
-                                        প্রিন্টেড গোল্ড-সিল হার্ডকপি সার্টিফিকেট অর্ডার করুন
+                                        প্রিন্টেড গোল্ড-সিল Hardcopy Certificate অর্ডার করুন
                                     </h3>
                                     <p className="text-xs text-slate-300 mt-1">
                                         প্রিমিয়াম ৩০০ জিএসএম আর্ট পেপার + গোল্ড ফয়েল সিল + অফিশিয়াল স্বাক্ষরসহ আপনার বাসার ঠিকানায় কুরিয়ার।
                                     </p>
                                 </div>
                                 <div className="rounded-2xl bg-white/10 border border-white/15 px-4 py-2.5 text-right">
-                                    <p className="text-[10px] font-bold text-slate-300">সার্টিফিকেট প্রিন্ট + কুরিয়ার ফি</p>
+                                    <p className="text-[10px] font-bold text-slate-300">Certificate Print + কুরিয়ার ফি</p>
                                     <p className="text-2xl font-black text-amber-300">৳{courierFee}</p>
                                 </div>
                             </div>
 
                             {!isActiveUnlocked ? (
                                 <p className="rounded-2xl bg-white/10 border border-white/15 p-4 text-xs sm:text-sm font-bold text-amber-200">
-                                    🔒 হার্ডকপি অর্ডার করার জন্য নির্বাচিত সার্টিফিকেট ট্র্যাকটি প্রথমে আনলক করুন ({progressMap[activeMod.id]?.progressText})।
+                                    🔒 Hardcopy অর্ডার করার জন্য নির্বাচিত Certificate ট্র্যাকটি প্রথমে Unlock করুন ({progressMap[activeMod.id]?.progressText})।
                                 </p>
                             ) : (
                                 <form onSubmit={handleCourierOrder} className="grid sm:grid-cols-2 gap-3.5 text-slate-900">
@@ -554,7 +554,7 @@ export default function CertificatePage() {
                                             className="w-full py-3 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 font-black text-xs sm:text-sm shadow-md hover:brightness-105 cursor-pointer disabled:opacity-50 inline-flex items-center justify-center gap-2"
                                         >
                                             <Package size={16} />
-                                            {submittingOrder ? 'অর্ডার পাঠানো হচ্ছে...' : `হার্ডকপি অর্ডার কনফার্ম করুন (৳${courierFee})`}
+                                            {submittingOrder ? 'অর্ডার পাঠানো হচ্ছে...' : `Hardcopy অর্ডার কনফার্ম করুন (৳${courierFee})`}
                                         </button>
                                     </div>
                                     {orderError && (

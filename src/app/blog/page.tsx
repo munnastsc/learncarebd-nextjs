@@ -58,7 +58,7 @@ export default function BlogPage() {
                         Official Blog
                     </h2>
                     <p className="mt-4 text-xs text-slate-400 leading-relaxed">
-                        ইংরেজি শেখা, আইইএলটিএস প্রস্তুতি এবং গ্রামার সম্পর্কিত আমাদের সর্বশেষ টিপস, ট্রিকস এবং রিসোর্স পড়ুন।
+                        ইংরেজি শেখা, IELTS প্রস্তুতি এবং Grammar সম্পর্কিত আমাদের সর্বশেষ Tips, ট্রিকস এবং রিসোর্স পড়ুন।
                     </p>
                 </div>
 

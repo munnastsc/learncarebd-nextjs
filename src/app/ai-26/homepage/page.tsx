@@ -130,7 +130,7 @@ export default function AdminHomepageEditor() {
                                     Live Customizer
                                 </span>
                             </h1>
-                            <p className="text-xs text-slate-400">কোর্স কার্ড, হিরো ব্যানার, নোটিশ এবং কাস্টম HTML ল্যান্ডিং পেজ এখান থেকেই কন্ট্রোল করুন।</p>
+                            <p className="text-xs text-slate-400">Course Card, হিরো ব্যানার, নোটিশ এবং কাস্টম HTML ল্যান্ডিং Page এখান থেকেই কন্ট্রোল করুন।</p>
                         </div>
                     </div>
 
@@ -140,7 +140,7 @@ export default function AdminHomepageEditor() {
                             target="_blank"
                             className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-800 px-4 py-2 text-xs font-bold text-slate-300 hover:bg-slate-700 transition"
                         >
-                            <Eye size={14} /> লাইভ সাইট দেখুন
+                            <Eye size={14} /> Live Site দেখুন
                         </Link>
                         <button
                             onClick={handleSave}
@@ -179,7 +179,7 @@ export default function AdminHomepageEditor() {
                                 : 'bg-slate-900/80 text-slate-400 hover:bg-slate-800 hover:text-white'
                         }`}
                     >
-                        <Layers size={14} /> 🎓 কোর্স কার্ড ও HTML পেজ ({settings.coursesSection?.items?.length || 0})
+                        <Layers size={14} /> 🎓 Course Card ও HTML Page ({settings.coursesSection?.items?.length || 0})
                     </button>
 
                     <button
@@ -257,10 +257,10 @@ export default function AdminHomepageEditor() {
                                 <div>
                                     <h2 className="text-base font-bold text-white flex items-center gap-2">
                                         <Layers className="text-teal-400" size={18} />
-                                        আমাদের জনপ্রিয় কোর্সসমূহ (Homepage Course Cards)
+                                        আমাদের জনপ্রিয় Course-সমূহ (Homepage Course Cards)
                                     </h2>
                                     <p className="text-xs text-slate-400 mt-1">
-                                        হোমপেজের কোর্স কার্ডগুলোর ছবি, নাম, মূল্য এবং বিস্তারিত ল্যান্ডিং পেজের HTML কোড এখান থেকেই এডিট করুন।
+                                        হোমপেজের Course Card-গুলোর ছবি, নাম, মূল্য এবং বিস্তারিত ল্যান্ডিং Page-এর HTML কোড এখান থেকেই এডিট করুন।
                                     </p>
                                 </div>
                                 <button
@@ -268,7 +268,7 @@ export default function AdminHomepageEditor() {
                                     onClick={handleAddCourse}
                                     className="inline-flex items-center gap-2 rounded-2xl bg-teal-500 hover:bg-teal-400 px-4 py-2.5 text-xs font-black text-slate-950 transition shadow-md shadow-teal-500/20"
                                 >
-                                    <Plus size={14} /> নতুন কোর্স যুক্ত করুন (Add Course)
+                                    <Plus size={14} /> নতুন Course যুক্ত করুন (Add Course)
                                 </button>
                             </div>
 
@@ -284,7 +284,7 @@ export default function AdminHomepageEditor() {
                                             coursesSection: { ...settings.coursesSection, title: e.target.value }
                                         })}
                                         className="w-full rounded-xl border border-slate-700 bg-slate-900 px-4 py-2.5 text-xs text-white focus:border-teal-500 focus:outline-none"
-                                        placeholder="আমাদের জনপ্রিয় কোর্সসমূহ"
+                                        placeholder="আমাদের জনপ্রিয় Course-সমূহ"
                                     />
                                 </div>
                                 <div>
@@ -297,7 +297,7 @@ export default function AdminHomepageEditor() {
                                             coursesSection: { ...settings.coursesSection, subtitle: e.target.value }
                                         })}
                                         className="w-full rounded-xl border border-slate-700 bg-slate-900 px-4 py-2.5 text-xs text-white focus:border-teal-500 focus:outline-none"
-                                        placeholder="আপনার লক্ষ্য অনুযায়ী সঠিক কোর্সটি নির্বাচন করুন"
+                                        placeholder="আপনার লক্ষ্য অনুযায়ী সঠিক Course-টি নির্বাচন করুন"
                                     />
                                 </div>
                             </div>
@@ -319,7 +319,7 @@ export default function AdminHomepageEditor() {
                                                     target="_blank"
                                                     className="p-1.5 rounded-lg bg-slate-800 text-slate-400 hover:text-white text-xs inline-flex items-center gap-1"
                                                 >
-                                                    <Eye size={12} /> প্রিভিউ
+                                                    <Eye size={12} /> Preview
                                                 </Link>
                                                 <button
                                                     type="button"
@@ -352,7 +352,7 @@ export default function AdminHomepageEditor() {
                                             {/* Title & Description */}
                                             <div className="sm:col-span-2 space-y-3">
                                                 <div>
-                                                    <label className="block text-[11px] font-bold text-slate-400 mb-1">কোর্সের নাম (Course Title)</label>
+                                                    <label className="block text-[11px] font-bold text-slate-400 mb-1">Course-এর নাম (Course Title)</label>
                                                     <input
                                                         type="text"
                                                         value={course.title || ''}
@@ -410,7 +410,7 @@ export default function AdminHomepageEditor() {
                                         <div className="pt-3 border-t border-slate-800/80 space-y-3">
                                             <div>
                                                 <label className="block text-[11px] font-bold text-slate-400 mb-1">
-                                                    ক্লিক করলে যে পেজ আসবে (Details URL / Page Slug)
+                                                    Click করলে যে Page আসবে (Details URL / Page Slug)
                                                 </label>
                                                 <input
                                                     type="text"
@@ -428,7 +428,7 @@ export default function AdminHomepageEditor() {
                                                         কাস্টম HTML কোড পেস্ট করার অপশন (Custom Landing Page HTML)
                                                     </label>
                                                     <span className="text-[10px] text-slate-500">
-                                                        এখানে আপনি যেকোনো HTML, ইউটিউব ভিডিও, ফর্ম বা ডিজাইন কোড পেস্ট করতে পারেন
+                                                        এখানে আপনি যেকোনো HTML, ইউটিউব Video, ফর্ম বা ডিজাইন কোড পেস্ট করতে পারেন
                                                     </span>
                                                 </div>
                                                 <textarea
@@ -436,7 +436,7 @@ export default function AdminHomepageEditor() {
                                                     value={course.htmlContent || ''}
                                                     onChange={(e) => handleCourseChange(idx, 'htmlContent', e.target.value)}
                                                     className="w-full rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-xs text-emerald-300 font-mono focus:border-teal-500 focus:outline-none"
-                                                    placeholder="<div><h3>কোর্সটির বিশেষ সুবিধা...</h3><p>এখানে যেকোনো HTML কোড পেস্ট করতে পারেন।</p></div>"
+                                                    placeholder="<div><h3>Course-টির বিশেষ সুবিধা...</h3><p>এখানে যেকোনো HTML কোড পেস্ট করতে পারেন।</p></div>"
                                                 />
                                             </div>
                                         </div>
@@ -455,7 +455,7 @@ export default function AdminHomepageEditor() {
                                 <Sparkles className="text-teal-400" size={18} />
                                 হিরো ব্যানার ও হেডলাইন (Hero Section)
                             </h2>
-                            <p className="text-xs text-slate-400 mt-1">হোমপেজের প্রধান হেডলাইন, ব্যাজ এবং অ্যাকশন বাটন টেক্সট পরিবর্তন করুন।</p>
+                            <p className="text-xs text-slate-400 mt-1">হোমপেজের প্রধান হেডলাইন, ব্যাজ এবং অ্যাকশন Button টেক্সট পরিবর্তন করুন।</p>
                         </div>
 
                         <div className="grid gap-5 sm:grid-cols-2">
@@ -512,7 +512,7 @@ export default function AdminHomepageEditor() {
                             </div>
 
                             <div>
-                                <label className="block text-xs font-bold text-slate-300 mb-1.5">বাটন ১ টেক্সট (CTA 1 Text)</label>
+                                <label className="block text-xs font-bold text-slate-300 mb-1.5">Button ১ টেক্সট (CTA 1 Text)</label>
                                 <input
                                     type="text"
                                     value={settings.hero?.cta1Text || ''}
@@ -525,7 +525,7 @@ export default function AdminHomepageEditor() {
                             </div>
 
                             <div>
-                                <label className="block text-xs font-bold text-slate-300 mb-1.5">বাটন ১ লিংক (CTA 1 Link)</label>
+                                <label className="block text-xs font-bold text-slate-300 mb-1.5">Button ১ Link (CTA 1 Link)</label>
                                 <input
                                     type="text"
                                     value={settings.hero?.cta1Link || ''}
@@ -548,7 +548,7 @@ export default function AdminHomepageEditor() {
                                 <Megaphone className="text-rose-400" size={18} />
                                 টপ চলমান নোটিশ ব্যানার (Running Notice Ticker)
                             </h2>
-                            <p className="text-xs text-slate-400 mt-1">ওয়েবসাইটের সবচেয়ে ওপরে লাল ব্যানারে চলমান নোটিশ টেক্সট এডিট করুন।</p>
+                            <p className="text-xs text-slate-400 mt-1">Website-এর সবচেয়ে ওপরে লাল ব্যানারে চলমান নোটিশ টেক্সট এডিট করুন।</p>
                         </div>
 
                         <div>
@@ -573,7 +573,7 @@ export default function AdminHomepageEditor() {
                                 <Radio size={16} /> Spoken English Hub Card
                             </h3>
                             <div>
-                                <label className="block text-xs font-bold text-slate-300 mb-1">কার্ড টাইটেল</label>
+                                <label className="block text-xs font-bold text-slate-300 mb-1">Card টাইটেল</label>
                                 <input
                                     type="text"
                                     value={settings.spokenHub?.title || ''}
@@ -597,7 +597,7 @@ export default function AdminHomepageEditor() {
                                 />
                             </div>
                             <div>
-                                <label className="block text-xs font-bold text-slate-300 mb-1">বাটন টেক্সট</label>
+                                <label className="block text-xs font-bold text-slate-300 mb-1">Button টেক্সট</label>
                                 <input
                                     type="text"
                                     value={settings.spokenHub?.buttonText || ''}
@@ -616,7 +616,7 @@ export default function AdminHomepageEditor() {
                                 <GraduationCap size={16} /> Cambridge IELTS Hub Card
                             </h3>
                             <div>
-                                <label className="block text-xs font-bold text-slate-300 mb-1">কার্ড টাইটেল</label>
+                                <label className="block text-xs font-bold text-slate-300 mb-1">Card টাইটেল</label>
                                 <input
                                     type="text"
                                     value={settings.ieltsHub?.title || ''}
@@ -640,7 +640,7 @@ export default function AdminHomepageEditor() {
                                 />
                             </div>
                             <div>
-                                <label className="block text-xs font-bold text-slate-300 mb-1">বাটন টেক্সট</label>
+                                <label className="block text-xs font-bold text-slate-300 mb-1">Button টেক্সট</label>
                                 <input
                                     type="text"
                                     value={settings.ieltsHub?.buttonText || ''}
@@ -661,7 +661,7 @@ export default function AdminHomepageEditor() {
                         <div>
                             <h2 className="text-base font-bold text-white flex items-center gap-2">
                                 <HelpCircle className="text-amber-400" size={18} />
-                                Why Choose Us (৪টি সুবিধা কার্ড)
+                                Why Choose Us (৪টি সুবিধা Card)
                             </h2>
                         </div>
 
@@ -820,7 +820,7 @@ export default function AdminHomepageEditor() {
                     <div className="bg-slate-900/60 border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-6">
                         <h2 className="text-base font-bold text-white flex items-center gap-2">
                             <Phone className="text-teal-400" size={18} />
-                            যোগাযোগ ও সোশ্যাল মিডিয়া লিংক (Contact & Social Links)
+                            যোগাযোগ ও সোশ্যাল মিডিয়া Link (Contact & Social Links)
                         </h2>
 
                         <div className="grid gap-4 sm:grid-cols-2">

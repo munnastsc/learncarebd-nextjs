@@ -31,7 +31,7 @@ const PATTERNS: Pattern[] = [
         title: 'I feel like...',
         formula: 'Subject + feel/feels like + Verb(ing) + Extension',
         banglaMeaning: 'আমার ... করতে ইচ্ছে করছে / মন চাইছে',
-        description: 'কোনো কিছু করার তাৎক্ষণিক ইচ্ছা বা মুড প্রকাশ করতে এই ফর্মুলাটি সবচেয়ে জনপ্রিয়।',
+        description: 'কোনো কিছু করার তাৎক্ষণিক ইচ্ছা বা মুড প্রকাশ করতে এই Formula-টি সবচেয়ে জনপ্রিয়।',
         tag: 'Desire',
         examples: [
             { en: 'I feel like having a hot cup of tea.', bn: 'আমার এক কাপ গরম চা খেতে ইচ্ছে করছে।' },
@@ -61,7 +61,7 @@ const PATTERNS: Pattern[] = [
         tag: 'Desire',
         examples: [
             { en: 'I am looking forward to meeting you soon.', bn: 'আমি শীঘ্রই আপনার সাথে দেখা করার জন্য আগ্রহ নিয়ে অপেক্ষা করছি।' },
-            { en: 'We are looking forward to joining the English club.', bn: 'আমরা ইংলিশ ক্লাবে যুক্ত হওয়ার জন্য উন্মুখ হয়ে আছি।' },
+            { en: 'We are looking forward to joining the English club.', bn: 'আমরা English ক্লাবে যুক্ত হওয়ার জন্য উন্মুখ হয়ে আছি।' },
             { en: 'She is looking forward to starting her new job.', bn: 'সে তার নতুন চাকরি শুরু করার জন্য অধীর আগ্রহে আছে।' },
             { en: 'I am looking forward to receiving your reply.', bn: 'আমি আপনার উত্তরের অপেক্ষায় রইলাম।' },
         ],
@@ -81,12 +81,12 @@ const PATTERNS: Pattern[] = [
         title: 'Have trouble...',
         formula: 'Subject + have/has trouble + Verb(ing)',
         banglaMeaning: 'আমার ... করতে সমস্যা / অসুবিধা হচ্ছে',
-        description: 'কোনো কাজ করতে বেগ পেতে হলে বা অসুবিধা হলে এই প্যাটার্নটি ব্যবহার করুন।',
+        description: 'কোনো কাজ করতে বেগ পেতে হলে বা অসুবিধা হলে এই Pattern-টি ব্যবহার করুন।',
         tag: 'Problem',
         examples: [
             { en: 'I have trouble speaking English fluently.', bn: 'আমার সাবলীলভাবে ইংরেজিতে কথা বলতে সমস্যা হচ্ছে।' },
-            { en: 'She has trouble understanding native British accent.', bn: 'তার ব্রিটিশ অ্যাকসেন্ট বুঝতে সমস্যা হয়।' },
-            { en: 'Do you have trouble memorizing new vocabulary?', bn: 'আপনার কি নতুন ভোকাবুলারি মনে রাখতে কষ্ট হয়?' },
+            { en: 'She has trouble understanding native British accent.', bn: 'তার ব্রিটিশ Accent বুঝতে সমস্যা হয়।' },
+            { en: 'Do you have trouble memorizing new vocabulary?', bn: 'আপনার কি নতুন Vocabulary মনে রাখতে কষ্ট হয়?' },
             { en: 'I have trouble waking up early in the morning.', bn: 'সকালে তাড়াতাড়ি উঠতে আমার সমস্যা হয়।' },
         ],
         builder: {
@@ -177,10 +177,10 @@ const PATTERNS: Pattern[] = [
         title: 'How about...?',
         formula: 'How about + Verb(ing) / Noun + ?',
         banglaMeaning: 'কেমন হয় যদি ... করি? / কী বলো ... করলে?',
-        description: 'কোনো আইডিয়া বা পরামর্শ প্রস্তাব করতে এই ফ্রেন্ডলি এক্সপ্রেশনটি ব্যবহার করুন।',
+        description: 'কোনো আইডিয়া বা পরামর্শ প্রস্তাব করতে এই ফ্রেন্ডলি Expression-টি ব্যবহার করুন।',
         tag: 'Polite',
         examples: [
-            { en: 'How about practicing English for thirty minutes right now?', bn: 'এখনই ৩০ মিনিট ইংরেজি প্র্যাকটিস করলে কেমন হয়?' },
+            { en: 'How about practicing English for thirty minutes right now?', bn: 'এখনই ৩০ মিনিট ইংরেজি Practice করলে কেমন হয়?' },
             { en: 'How about having dinner together tonight?', bn: 'আজ রাতে একসাথে রাতের খাবার খেলে কেমন হয়?' },
             { en: 'How about trying a different approach?', bn: 'ভিন্ন কোনো পদ্ধতি চেষ্টা করে দেখলে কেমন হয়?' },
             { en: 'How about visiting the book fair this Friday?', bn: 'এই শুক্রবারে বইমেলায় ঘুরতে গেলে কেমন হয়?' },
@@ -205,7 +205,7 @@ const PATTERNS: Pattern[] = [
         tag: 'Opinion',
         examples: [
             { en: 'It is likely to rain in the evening.', bn: 'সন্ধ্যায় বৃষ্টি হওয়ার সম্ভাবনা আছে।' },
-            { en: 'He is likely to pass the IELTS test with Band 8.', bn: 'তার আইইএলটিএস পরীক্ষায় ব্যান্ড ৮ পাওয়ার জোরালো সম্ভাবনা রয়েছে।' },
+            { en: 'He is likely to pass the IELTS test with Band 8.', bn: 'তার IELTS পরীক্ষায় Band ৮ পাওয়ার জোরালো সম্ভাবনা রয়েছে।' },
             { en: 'Prices are likely to increase next month.', bn: 'আগামী মাসে দাম বাড়ার সম্ভাবনা রয়েছে।' },
             { en: 'I am likely to get a promotion this year.', bn: 'এই বছর আমার পদোন্নতি পাওয়ার সম্ভাবনা আছে।' },
         ],
@@ -213,7 +213,7 @@ const PATTERNS: Pattern[] = [
             subjects: ['I am likely to', 'He is likely to', 'It is likely to', 'They are likely to'],
             verbs: [
                 { en: 'achieve', bn: 'অর্জন করা' },
-                { en: 'score', bn: 'স্কোর করা' },
+                { en: 'score', bn: 'Score করা' },
                 { en: 'travel to', bn: 'ভ্রমণ করা' },
                 { en: 'improve', bn: 'উন্নত করা' },
             ],
@@ -228,7 +228,7 @@ const PATTERNS: Pattern[] = [
         description: 'কোনো কাজ সম্পন্ন করতে কতটুকু সময় প্রয়োজন তা প্রকাশের স্বাভাবিক ইংরেজি গঠন।',
         tag: 'Time',
         examples: [
-            { en: 'It takes time to build genuine speaking fluency.', bn: 'সত্যিকারের স্পিকিং ফ্লুয়েন্সি গড়ে তুলতে সময় লাগে।' },
+            { en: 'It takes time to build genuine speaking fluency.', bn: 'সত্যিকারের Speaking Fluency গড়ে তুলতে সময় লাগে।' },
             { en: 'It takes only twenty minutes to reach the station.', bn: 'স্টেশনে পৌঁছাতে মাত্র ২০ মিনিট সময় লাগে।' },
             { en: 'How long does it take to learn British pronunciation?', bn: 'ব্রিটিশ উচ্চারণ শিখতে কতদিন সময় লাগে?' },
             { en: 'It takes hard work and patience to succeed.', bn: 'সফল হতে কঠোর পরিশ্রম ও ধৈর্যের প্রয়োজন হয়।' },
@@ -252,7 +252,7 @@ const PATTERNS: Pattern[] = [
         description: 'কোনো কারণ জানার পর "এতে অবাক হওয়ার কিছু নেই" বা "স্বাভাবিক ব্যাপার" বোঝাতে নো ওয়ান্ডার বলা হয়।',
         tag: 'Opinion',
         examples: [
-            { en: 'No wonder your English is so fluent; you practice every day!', bn: 'তোমার ইংরেজি এত ভালো এতে অবাক হওয়ার কিছু নেই, তুমি তো প্রতিদিন প্র্যাকটিস করো!' },
+            { en: 'No wonder your English is so fluent; you practice every day!', bn: 'তোমার ইংরেজি এত ভালো এতে অবাক হওয়ার কিছু নেই, তুমি তো প্রতিদিন Practice করো!' },
             { en: 'No wonder you feel exhausted; you worked all night.', bn: 'তুমি ক্লান্তিবোধ করছ এতে আশ্চর্য হওয়ার কিছু নেই, তুমি সারা রাত কাজ করেছো।' },
             { en: 'No wonder he passed with flying colors.', bn: 'সে দুর্দান্ত ফলাফল করেছে এতে অবাক হওয়ার কিছু নেই।' },
         ],
@@ -389,7 +389,7 @@ export default function SpokenPatternsPage() {
                                 Spoken Sentence <span className="text-teal-400">Formulas & Patterns</span>
                             </h1>
                             <p className="mt-2 text-xs sm:text-sm text-slate-300 max-w-xl leading-relaxed">
-                                মুখস্থ নয়, মাত্র একটি ফর্মুলা দিয়ে শত শত বাক্য নিজে নিজে বানিয়ে মুখে বলার ম্যাজিক মেথড!
+                                মুখস্থ নয়, মাত্র একটি Formula দিয়ে শত শত বাক্য নিজে নিজে বানিয়ে মুখে বলার ম্যাজিক মেথড!
                             </p>
                         </div>
 
@@ -487,7 +487,7 @@ export default function SpokenPatternsPage() {
                                 <Layers size={16} /> Interactive Sentence Builder
                             </div>
                             <h3 className="text-xl font-black text-slate-950 mb-1">নিজে বাক্য তৈরি করুন ও বলুন</h3>
-                            <p className="text-xs text-slate-500 mb-6">নিচের অপশনগুলো সিলেক্ট করে বাক্য তৈরি করুন এবং মাইক্রোফোন দিয়ে বলে প্র্যাকটিস করুন।</p>
+                            <p className="text-xs text-slate-500 mb-6">নিচের অপশনগুলো সিলেক্ট করে বাক্য তৈরি করুন এবং মাইক্রোফোন দিয়ে বলে Practice করুন।</p>
 
                             {/* Options Selector Grid */}
                             <div className="grid sm:grid-cols-3 gap-4 mb-6">

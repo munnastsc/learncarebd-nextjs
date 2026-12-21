@@ -19,7 +19,7 @@ export default async function TermsPage() {
 
             <div class="bg-indigo-50/60 border border-indigo-150 p-6 rounded-2xl text-sm leading-relaxed">
                 <p class="font-bold text-indigo-950 mb-1">স্বাগতম LearnCare Academy-তে!</p>
-                LearnCare Academy (learncarebd.com) বাংলাদেশের শিক্ষার্থীদের স্পোকেন ইংলিশ, ব্রিটিশ ফনেটিক্স (IPA) এবং Cambridge IELTS প্রস্তুতির জন্য একটি স্বয়ংক্রিয় এআই-চালিত ডিজিটাল শিক্ষা প্ল্যাটফর্ম। এই প্ল্যাটফর্ম ব্যবহার করে আপনি নিচের শর্তাবলী মেনে নিতে সম্মত হচ্ছেন।
+                LearnCare Academy (learncarebd.com) বাংলাদেশের শিক্ষার্থীদের স্পোকেন English, ব্রিটিশ ফনেটিক্স (IPA) এবং Cambridge IELTS প্রস্তুতির জন্য একটি স্বয়ংক্রিয় এআই-চালিত ডিজিটাল শিক্ষা প্ল্যাটফর্ম। এই প্ল্যাটফর্ম ব্যবহার করে আপনি নিচের শর্তাবলী মেনে নিতে সম্মত হচ্ছেন।
             </div>
 
             <section class="space-y-4">
@@ -32,10 +32,10 @@ export default async function TermsPage() {
             </section>
 
             <section class="space-y-4">
-                <h2 class="text-xl font-bold text-slate-900 border-b border-slate-200 pb-2">২. কোর্স ও সাবস্ক্রিপশন ফি (Payments)</h2>
+                <h2 class="text-xl font-bold text-slate-900 border-b border-slate-200 pb-2">২. Course ও Subscription ফি (Payments)</h2>
                 <ul class="list-disc pl-5 space-y-2 text-sm text-slate-700 leading-relaxed">
-                    <li>প্ল্যাটফর্মের প্রিমিয়াম ফিচার (Headway ডিকটেশন, AI Speaking, Writing ব্যান্ড স্কোরিং, Cambridge টেস্ট ইত্যাদি) অ্যাক্সেস পেতে নির্ধারিত মাসিক সাবস্ক্রিপশন বা কোর্স ফি বিকাশ/নগদে পরিশোধ করতে হবে।</li>
-                    <li>পেমেন্ট সম্পন্ন করার পর প্রাপ্ত ট্রানজেকশন আইডি (TrxID) দিয়ে সাবমিট করার পর আমাদের অটোমেটেড সিস্টেম বা অ্যাডমিন ভেরিফিকেশনের মাধ্যমে অ্যাক্সেস উন্মুক্ত করা হয়।</li>
+                    <li>প্ল্যাটফর্মের প্রিমিয়াম Feature (Headway Dictation, AI Speaking, Writing Band স্কোরিং, Cambridge Test ইত্যাদি) অ্যাক্সেস পেতে নির্ধারিত মাসিক Subscription বা Course Fee বিকাশ/নগদে পরিশোধ করতে হবে।</li>
+                    <li>Payment সম্পন্ন করার পর প্রাপ্ত ট্রানজেকশন আইডি (TrxID) দিয়ে Submit করার পর আমাদের অটোমেটেড সিস্টেম বা অ্যাডমিন ভেরিফিকেশনের মাধ্যমে অ্যাক্সেস উন্মুক্ত করা হয়।</li>
                 </ul>
             </section>
 
@@ -43,16 +43,16 @@ export default async function TermsPage() {
                 <h2 class="text-xl font-bold text-slate-900 border-b border-slate-200 pb-2">৩. রিফান্ড ও বাতিলকরণ পলিসি (Refund Policy)</h2>
                 <div class="bg-emerald-50/70 border border-emerald-200 p-5 rounded-2xl space-y-2 text-sm text-slate-800 leading-relaxed">
                     <p class="font-bold text-emerald-950">আমাদের রিফান্ড অঙ্গীকার:</p>
-                    <p>LearnCare Academy শিক্ষার্থীদের সর্বোচ্চ সন্তুষ্টি নিশ্চিত করতে প্রতিশ্রুতিবদ্ধ। সাবস্ক্রিপশন ফি বা কোর্স ফি প্রদানের পর যদি কারিগরি কোনো সমস্যার কারণে সার্ভিস অ্যাক্সেস করতে না পারেন এবং আমাদের টেকনিক্যাল টিম ২৪ ঘণ্টার মধ্যে তা সমাধান করতে ব্যর্থ হয়, তবে আপনি রিফান্ডের আবেদন করতে পারবেন।</p>
+                    <p>LearnCare Academy শিক্ষার্থীদের সর্বোচ্চ সন্তুষ্টি নিশ্চিত করতে প্রতিশ্রুতিবদ্ধ। Subscription ফি বা Course Fee প্রদানের পর যদি কারিগরি কোনো সমস্যার কারণে সার্ভিস অ্যাক্সেস করতে না পারেন এবং আমাদের টেকনিক্যাল টিম ২৪ ঘণ্টার মধ্যে তা সমাধান করতে ব্যর্থ হয়, তবে আপনি রিফান্ডের আবেদন করতে পারবেন।</p>
                     <p>বই অর্ডারের ক্ষেত্রে যদি ক্ষতিগ্রস্ত বা ভুল বই পৌঁছায়, তবে কোনো অতিরিক্ত ডেলিভারি চার্জ ছাড়াই ৩ দিনের মধ্যে বই পরিবর্তন অথবা সম্পূর্ণ অর্থ ফেরত দেওয়া হবে।</p>
-                    <p>রিফান্ডের আবেদনের জন্য ট্রানজেকশন বিবরণসহ ইমেইল করুন: <a href="mailto:learncareofficial@gmail.com" class="text-emerald-700 font-bold underline">learncareofficial@gmail.com</a> অথবা হোয়াটসঅ্যাপে যোগাযোগ করুন: <b>01714740430</b>।</p>
+                    <p>রিফান্ডের আবেদনের জন্য ট্রানজেকশন বিবরণসহ ইমেইল করুন: <a href="mailto:learncareofficial@gmail.com" class="text-emerald-700 font-bold underline">learncareofficial@gmail.com</a> অথবা WhatsApp-এ যোগাযোগ করুন: <b>01714740430</b>।</p>
                 </div>
             </section>
 
             <section class="space-y-4">
                 <h2 class="text-xl font-bold text-slate-900 border-b border-slate-200 pb-2">৪. মেধা ও কপিরাইট স্বত্ব (Intellectual Property)</h2>
                 <p class="text-sm text-slate-700 leading-relaxed">
-                    LearnCare Academy-র সকল স্টাডি ম্যাটেরিয়ালস, সফটওয়্যার কোড, ডিজাইন, অডিও ডিকটেশন ও এআই মডেলের আউটপুট কপিরাইট আইনের আওতায় সংরক্ষিত। কোনো কনটেন্ট বাণিজ্যিক উদ্দেশ্যে পুনঃউৎপাদন, পাইরেসি বা বিনা অনুমতিতে বিতরণ আইনত দণ্ডনীয়।
+                    LearnCare Academy-র সকল স্টাডি ম্যাটেরিয়ালস, সফটওয়্যার কোড, ডিজাইন, Audio Dictation ও এআই মডেলের আউটপুট কপিরাইট আইনের আওতায় সংরক্ষিত। কোনো কনটেন্ট বাণিজ্যিক উদ্দেশ্যে পুনঃউৎপাদন, পাইরেসি বা বিনা অনুমতিতে বিতরণ আইনত দণ্ডনীয়।
                 </p>
             </section>
 
@@ -62,7 +62,7 @@ export default async function TermsPage() {
                 <div class="text-sm text-slate-700 bg-slate-50 p-4 rounded-xl space-y-1">
                     <p>📧 <b>ইমেইল:</b> learncareofficial@gmail.com</p>
                     <p>📞 <b>হটলাইন / WhatsApp:</b> +8801714740430</p>
-                    <p>🌐 <b>ওয়েবসাইট:</b> learncarebd.com</p>
+                    <p>🌐 <b>Website:</b> learncarebd.com</p>
                 </div>
             </section>
         </div>

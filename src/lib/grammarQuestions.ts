@@ -10149,7 +10149,7 @@ export const QUESTIONS: Question[] = [
             "to have been"
         ],
         "answer": "to be",
-        "explanation": "সেয়ানা প্যাসিভ: subject + is said + to + V1।",
+        "explanation": "সেয়ানা Passive: subject + is said + to + V1।",
         "banglaRule": "It is said that... বা Subject + is said + to + V1।"
     },
     {
@@ -10194,7 +10194,7 @@ export const QUESTIONS: Question[] = [
             "had"
         ],
         "answer": "was",
-        "explanation": "\"Who\" এর প্যাসিভ \"By whom\" দিয়ে শুরু হয়। বাক্যটি past, তাই \"was\" বসবে।",
+        "explanation": "\"Who\" এর Passive \"By whom\" দিয়ে শুরু হয়। বাক্যটি past, তাই \"was\" বসবে।",
         "banglaRule": "Who -> By whom + Auxiliary + Subject + V3?"
     },
     {
@@ -10209,7 +10209,7 @@ export const QUESTIONS: Question[] = [
             "To whom"
         ],
         "answer": "Who",
-        "explanation": "\"Whom\" এর প্যাসিভ \"Who\" দিয়ে শুরু হয়।",
+        "explanation": "\"Whom\" এর Passive \"Who\" দিয়ে শুরু হয়।",
         "banglaRule": "Whom -> Who + Auxiliary + V3 + by + Object?"
     },
     {
@@ -10299,7 +10299,7 @@ export const QUESTIONS: Question[] = [
             "to have been"
         ],
         "answer": "to be",
-        "explanation": "সেয়ানা প্যাসিভ: subject + is said + to + V1।",
+        "explanation": "সেয়ানা Passive: subject + is said + to + V1।",
         "banglaRule": "It is said that... বা Subject + is said + to + V1।"
     },
     {
@@ -10344,7 +10344,7 @@ export const QUESTIONS: Question[] = [
             "had"
         ],
         "answer": "was",
-        "explanation": "\"Who\" এর প্যাসিভ \"By whom\" দিয়ে শুরু হয়। বাক্যটি past, তাই \"was\" বসবে।",
+        "explanation": "\"Who\" এর Passive \"By whom\" দিয়ে শুরু হয়। বাক্যটি past, তাই \"was\" বসবে।",
         "banglaRule": "Who -> By whom + Auxiliary + Subject + V3?"
     },
     {
@@ -10359,7 +10359,7 @@ export const QUESTIONS: Question[] = [
             "To whom"
         ],
         "answer": "Who",
-        "explanation": "\"Whom\" এর প্যাসিভ \"Who\" দিয়ে শুরু হয়।",
+        "explanation": "\"Whom\" এর Passive \"Who\" দিয়ে শুরু হয়।",
         "banglaRule": "Whom -> Who + Auxiliary + V3 + by + Object?"
     },
     {
@@ -10449,7 +10449,7 @@ export const QUESTIONS: Question[] = [
             "to have been"
         ],
         "answer": "to be",
-        "explanation": "সেয়ানা প্যাসিভ: subject + is said + to + V1।",
+        "explanation": "সেয়ানা Passive: subject + is said + to + V1।",
         "banglaRule": "It is said that... বা Subject + is said + to + V1।"
     },
     {
@@ -10494,7 +10494,7 @@ export const QUESTIONS: Question[] = [
             "had"
         ],
         "answer": "was",
-        "explanation": "\"Who\" এর প্যাসিভ \"By whom\" দিয়ে শুরু হয়। বাক্যটি past, তাই \"was\" বসবে।",
+        "explanation": "\"Who\" এর Passive \"By whom\" দিয়ে শুরু হয়। বাক্যটি past, তাই \"was\" বসবে।",
         "banglaRule": "Who -> By whom + Auxiliary + Subject + V3?"
     },
     {
@@ -10509,7 +10509,7 @@ export const QUESTIONS: Question[] = [
             "To whom"
         ],
         "answer": "Who",
-        "explanation": "\"Whom\" এর প্যাসিভ \"Who\" দিয়ে শুরু হয়।",
+        "explanation": "\"Whom\" এর Passive \"Who\" দিয়ে শুরু হয়।",
         "banglaRule": "Whom -> Who + Auxiliary + V3 + by + Object?"
     },
     {
@@ -12309,7 +12309,7 @@ export const QUESTIONS: Question[] = [
             "which"
         ],
         "answer": "whom",
-        "explanation": "ব্যক্তির অবজেক্ট হিসেবে \"whom\" বসে।",
+        "explanation": "ব্যক্তির Object হিসেবে \"whom\" বসে।",
         "banglaRule": "Object pronoun for person = whom।"
     },
     {
@@ -12534,7 +12534,7 @@ export const QUESTIONS: Question[] = [
             "which"
         ],
         "answer": "whom",
-        "explanation": "ব্যক্তির অবজেক্ট হিসেবে \"whom\" বসে।",
+        "explanation": "ব্যক্তির Object হিসেবে \"whom\" বসে।",
         "banglaRule": "Object pronoun for person = whom।"
     },
     {
@@ -13794,7 +13794,7 @@ export const QUESTIONS: Question[] = [
             "to wash"
         ],
         "answer": "washed",
-        "explanation": "Causative \"have + object + V3\" (প্যাসিভ অর্থে) বসে।",
+        "explanation": "Causative \"have + object + V3\" (Passive অর্থে) বসে।",
         "banglaRule": "Causative Passive: Have + Object + V3 (Past Participle)।"
     },
     {
@@ -13809,7 +13809,7 @@ export const QUESTIONS: Question[] = [
             "to wash"
         ],
         "answer": "washed",
-        "explanation": "Causative \"have + object + V3\" (প্যাসিভ অর্থে) বসে।",
+        "explanation": "Causative \"have + object + V3\" (Passive অর্থে) বসে।",
         "banglaRule": "Causative Passive: Have + Object + V3 (Past Participle)।"
     },
     {

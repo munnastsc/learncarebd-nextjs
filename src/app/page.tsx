@@ -25,14 +25,14 @@ export default async function HomePage() {
 
   const noticeText =
     settings.noticeText ||
-    "📢 নোটিশ: LearnCare Academy-র ফ্রি লেভেল টেস্ট দিন, ৪৮টি ইন্টারেক্টিভ ল্যাব ব্যবহার করুন এবং ৩০-দিনের স্টাডি রোডম্যাপ দেখে শেখা শুরু করুন!";
+    "📢 নোটিশ: LearnCare Academy-র ফ্রি Level Test দিন, ৪৮টি Interactive Lab ব্যবহার করুন এবং ৩০-দিনের স্টাডি রোডম্যাপ দেখে শেখা শুরু করুন!";
 
   const spokenTools = [
     {
       title: "Step-by-Step Spoken Lessons",
       badge: "Flagship",
       badgeColor: "bg-indigo-100 text-indigo-800",
-      desc: "am/is/are থেকে শুরু করে Tense, Modals ও ৬-ধাপের বাক্য রূপান্তর প্র্যাকটিস।",
+      desc: "am/is/are থেকে শুরু করে Tense, Modals ও ৬-ধাপের বাক্য রূপান্তর Practice।",
       href: "/dashboard/spoken-english/lessons",
       icon: "📘",
     },
@@ -40,7 +40,7 @@ export default async function HomePage() {
       title: "Causative Verbs Master Lab",
       badge: "8 Sessions",
       badgeColor: "bg-cyan-100 text-cyan-800",
-      desc: "Make, Have, Get, Let, Help দিয়ে নিজে না করে অন্যকে দিয়ে কাজ করানোর সম্পূর্ণ প্র্যাকটিস।",
+      desc: "Make, Have, Get, Let, Help দিয়ে নিজে না করে অন্যকে দিয়ে কাজ করানোর সম্পূর্ণ Practice।",
       href: "/dashboard/spoken-english/causative-verbs",
       icon: "⚡",
     },
@@ -48,7 +48,7 @@ export default async function HomePage() {
       title: "Spoken Passive Sentences",
       badge: "New Lab",
       badgeColor: "bg-teal-100 text-teal-800",
-      desc: "দৈনন্দিন কথায় ৮টি টেন্সের প্যাসিভ ও নেটিভ Get-Passive শেখার প্র্যাকটিক্যাল ওয়ার্কবুক।",
+      desc: "দৈনন্দিন কথায় ৮টি Tense-এর Passive ও Native Get-Passive শেখার প্র্যাকটিক্যাল Workbook।",
       href: "/dashboard/spoken-english/passive-voice",
       icon: "🔄",
     },
@@ -56,7 +56,7 @@ export default async function HomePage() {
       title: "Sentence Formulas & Patterns",
       badge: "Patterns",
       badgeColor: "bg-amber-100 text-amber-800",
-      desc: "মুখস্থ ছাড়াই সহজ ফর্মুলা ব্যবহার করে দ্রুত শত শত ইংরেজি বাক্য তৈরি করুন।",
+      desc: "মুখস্থ ছাড়াই সহজ Formula ব্যবহার করে দ্রুত শত শত ইংরেজি বাক্য তৈরি করুন।",
       href: "/dashboard/spoken-english/patterns",
       icon: "💡",
     },
@@ -64,7 +64,7 @@ export default async function HomePage() {
       title: "50 Real-Life Situations",
       badge: "Roleplay",
       badgeColor: "bg-emerald-100 text-emerald-800",
-      desc: "অফিস, এয়ারপোর্ট, ডাক্তার, হোটেল ও ইন্টারভিউয়ের রোলপ্লে ডায়ালগ ও অডিও।",
+      desc: "অফিস, এয়ারপোর্ট, ডাক্তার, হোটেল ও ইন্টারভিউয়ের Roleplay Dialogue ও Audio।",
       href: "/dashboard/spoken-english/conversations",
       icon: "💬",
     },
@@ -80,7 +80,7 @@ export default async function HomePage() {
       title: "1-Minute Solo Speech Jam",
       badge: "Speaking",
       badgeColor: "bg-teal-100 text-teal-800",
-      desc: "পার্টনার ছাড়াই ১৫ সেকেন্ড ভেবে ৬০ সেকেন্ড অনর্গল বলার প্র্যাকটিস সিমুলেটর।",
+      desc: "Partner ছাড়াই ১৫ সেকেন্ড ভেবে ৬০ সেকেন্ড অনর্গল বলার Practice Simulator।",
       href: "/dashboard/spoken-english/solo-speech",
       icon: "🎙️",
     },
@@ -88,7 +88,7 @@ export default async function HomePage() {
       title: "Headway Dictation & Phonetics",
       badge: "Audio",
       badgeColor: "bg-sky-100 text-sky-800",
-      desc: "New Headway ব্রিটিশ অডিও ডিকটেশন, শ্যাডোয়িং ও Tongue Twister উচ্চারণ চর্চা।",
+      desc: "New Headway ব্রিটিশ Audio Dictation, Shadowing ও Tongue Twister উচ্চারণ চর্চা।",
       href: "/dashboard/spoken-english/headway",
       icon: "🎧",
     },
@@ -96,7 +96,7 @@ export default async function HomePage() {
       title: "Oxford 3000™ Audio App",
       badge: "3000 Words",
       badgeColor: "bg-purple-100 text-purple-800",
-      desc: "ব্রিটিশ IPA উচ্চারণ, বাংলা অর্থ এবং মাইক্রোফোন স্পিচ-চেকার সহ ৩০০০ শব্দ।",
+      desc: "ব্রিটিশ IPA উচ্চারণ, বাংলা অর্থ এবং মাইক্রোফোন Speech-Checker সহ ৩০০০ শব্দ।",
       href: "/3000-words",
       icon: "📖",
     },
@@ -107,7 +107,7 @@ export default async function HomePage() {
       title: "Cambridge Books 9–20",
       badge: "12 Books",
       badgeColor: "bg-blue-100 text-blue-800",
-      desc: "অফিশিয়াল Listening অডিও ও Reading প্যাসেজসহ ৪৮টি সেট প্র্যাকটিস।",
+      desc: "অফিশিয়াল Listening Audio ও Reading প্যাসেজসহ ৪৮টি Set Practice।",
       href: "/dashboard",
       icon: "📚",
     },
@@ -115,7 +115,7 @@ export default async function HomePage() {
       title: "Full Mock Tests 1–10",
       badge: "Exam Mode",
       badgeColor: "bg-amber-100 text-amber-800",
-      desc: "রিয়েল পরীক্ষার টাইমার ও এনভায়রনমেন্টে পূর্ণাঙ্গ আইইএলটিএস মক টেস্ট।",
+      desc: "রিয়েল পরীক্ষার টাইমার ও এনভায়রনমেন্টে পূর্ণাঙ্গ IELTS মক Test।",
       href: "/dashboard/mock",
       icon: "🧪",
     },
@@ -131,7 +131,7 @@ export default async function HomePage() {
       title: "AI Speaking Simulator",
       badge: "Part 1–3",
       badgeColor: "bg-rose-100 text-rose-800",
-      desc: "ভয়েস রেকর্ড করে এআই পরীক্ষকের কাছ থেকে ব্যান্ড স্কোর ও ফিডব্যাক নিন।",
+      desc: "ভয়েস রেকর্ড করে এআই পরীক্ষকের কাছ থেকে Band Score ও ফিডব্যাক নিন।",
       href: "/dashboard/speaking",
       icon: "🎤",
     },
@@ -139,7 +139,7 @@ export default async function HomePage() {
       title: "Paraphrase & Synonyms Master",
       badge: "Band 7–9",
       badgeColor: "bg-indigo-100 text-indigo-800",
-      desc: "IELTS Writing ও Reading-এর জন্য স্মার্ট প্যারাফ্রেজিং ও উন্নত ভোকাবুলারি।",
+      desc: "IELTS Writing ও Reading-এর জন্য Smart প্যারাফ্রেজিং ও উন্নত Vocabulary।",
       href: "/dashboard/paraphrase",
       icon: "🔁",
     },
@@ -221,7 +221,7 @@ export default async function HomePage() {
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-[52px] font-black tracking-tight text-slate-900 leading-[1.22]">
-              {settings.hero?.title || "সহজ পদ্ধতিতে স্পোকেন ইংলিশ ও"}{" "}
+              {settings.hero?.title || "সহজ পদ্ধতিতে স্পোকেন English ও"}{" "}
               <br className="hidden md:block" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-500">
                 {settings.hero?.highlightText || "IELTS Band 7.5+ প্রস্তুতি"}
@@ -230,7 +230,7 @@ export default async function HomePage() {
 
             <p className="mt-5 text-sm sm:text-base text-slate-600 font-medium leading-relaxed max-w-2xl mx-auto">
               {settings.hero?.subtitle ||
-                "একেবারে শূন্য (A–Z ধ্বনি ও রিডিং) থেকে শুরু করে ব্রিটিশ উচ্চারণ (IPA), স্পোকেন ইংলিশের ৪৮টি ইন্টারেক্টিভ ল্যাব এবং Cambridge 9–20 AI মূল্যায়নে নিজেকে প্রস্তুত করুন।"}
+                "একেবারে শূন্য (A–Z ধ্বনি ও Reading) থেকে শুরু করে ব্রিটিশ উচ্চারণ (IPA), স্পোকেন English-এর ৪৮টি Interactive Lab এবং Cambridge 9–20 AI মূল্যায়নে নিজেকে প্রস্তুত করুন।"}
             </p>
 
             {/* Primary Student Quick CTAs */}
@@ -247,7 +247,7 @@ export default async function HomePage() {
                 className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-rose-500 to-orange-500 hover:opacity-95 text-white px-5 py-3 text-xs sm:text-sm font-black shadow-lg shadow-rose-500/20 transition hover:scale-[1.02]"
               >
                 <Sparkles size={16} />
-                <span>ফ্রি লেভেল টেস্ট দিন</span>
+                <span>ফ্রি Level Test দিন</span>
               </Link>
               <Link
                 href="/study-plan"
@@ -261,7 +261,7 @@ export default async function HomePage() {
                 className="inline-flex items-center gap-2 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white px-5 py-3 text-xs sm:text-sm font-black shadow-xs transition"
               >
                 <Award size={16} className="text-amber-400" />
-                <span>১০০ নম্বরের লাইভ টেস্ট</span>
+                <span>১০০ নম্বরের Live Test</span>
               </Link>
             </div>
           </div>
@@ -323,20 +323,20 @@ export default async function HomePage() {
                 Spoken English Hub
               </h2>
               <p className="text-xs sm:text-sm text-slate-500 mb-5 leading-relaxed">
-                দৈনন্দিন কথা বলার ফর্মুলা, ৪৮টি প্র্যাকটিস ল্যাব এবং AI ভয়েস পার্টনার।
+                দৈনন্দিন কথা বলার Formula, ৪৮টি Practice Lab এবং AI ভয়েস Partner।
               </p>
               <ul className="space-y-2 mb-6 flex-1 text-xs sm:text-sm text-slate-600 font-medium">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-emerald-500 shrink-0" /> ৪৮টি ইন্টারঅ্যাক্টিভ মাস্টার ল্যাব
+                  <CheckCircle2 size={14} className="text-emerald-500 shrink-0" /> ৪৮টি ইন্টারঅ্যাক্টিভ Master Lab
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-emerald-500 shrink-0" /> Causative ও Spoken Passive ল্যাব
+                  <CheckCircle2 size={14} className="text-emerald-500 shrink-0" /> Causative ও Spoken Passive Lab
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-emerald-500 shrink-0" /> ৫০টি রোলপ্লে ও Headway অডিও
+                  <CheckCircle2 size={14} className="text-emerald-500 shrink-0" /> ৫০টি Roleplay ও Headway Audio
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-emerald-500 shrink-0" /> ১০০ নম্বরের লাইভ গ্রামার এক্সাম
+                  <CheckCircle2 size={14} className="text-emerald-500 shrink-0" /> ১০০ নম্বরের Live Grammar Exam
                 </li>
               </ul>
               <span className="inline-flex items-center justify-center gap-2 w-full rounded-xl bg-emerald-600 group-hover:bg-emerald-500 text-white py-3 text-xs font-black transition">
@@ -361,7 +361,7 @@ export default async function HomePage() {
                 IELTS Band 7.5+ Hub
               </h2>
               <p className="text-xs sm:text-sm text-slate-500 mb-5 leading-relaxed">
-                Cambridge Books 9–20, ১০টি ফুল মক টেস্ট এবং AI Writing & Speaking স্কোরিং।
+                Cambridge Books 9–20, ১০টি ফুল মক Test এবং AI Writing & Speaking স্কোরিং।
               </p>
               <ul className="space-y-2 mb-6 flex-1 text-xs sm:text-sm text-slate-600 font-medium">
                 <li className="flex items-center gap-2">
@@ -371,7 +371,7 @@ export default async function HomePage() {
                   <CheckCircle2 size={14} className="text-violet-500 shrink-0" /> AI Writing Task 1 & 2 মূল্যায়ন
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-violet-500 shrink-0" /> AI Speaking Part 1–3 সিমুলেটর
+                  <CheckCircle2 size={14} className="text-violet-500 shrink-0" /> AI Speaking Part 1–3 Simulator
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle2 size={14} className="text-violet-500 shrink-0" /> Band Predictor ও Analytics
@@ -393,24 +393,24 @@ export default async function HomePage() {
               🏛️ LearnCare Academy Interactive Portal
             </span>
             <h2 className="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight">
-              ৪৮টি ফুল ইন্টারঅ্যাক্টিভ স্পোকেন মাস্টার ল্যাব
+              ৪৮টি ফুল ইন্টারঅ্যাক্টিভ স্পোকেন Master Lab
             </h2>
             <p className="mt-3 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
-              কোনো কঠিন নিয়ম ছাড়াই — ১-ক্লিক বাক্য মেকার, অডিও ড্রিল ও তাৎক্ষণিক পরীক্ষার মাধ্যমে স্পোকেন ও গ্রামার আয়ত্ত করুন।
+              কোনো কঠিন নিয়ম ছাড়াই — ১-Click বাক্য মেকার, Audio ড্রিল ও তাৎক্ষণিক পরীক্ষার মাধ্যমে স্পোকেন ও Grammar আয়ত্ত করুন।
             </p>
 
             <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl w-full">
               <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
                 <p className="text-2xl font-black text-emerald-600">৪৮টি</p>
-                <p className="text-xs text-slate-500 font-bold mt-0.5">মাস্টার প্র্যাকটিস শিট</p>
+                <p className="text-xs text-slate-500 font-bold mt-0.5">মাস্টার Practice Sheet</p>
               </div>
               <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
                 <p className="text-2xl font-black text-indigo-600">৯০০+</p>
-                <p className="text-xs text-slate-500 font-bold mt-0.5">বিকল্প সেন্টেন্স রূপ</p>
+                <p className="text-xs text-slate-500 font-bold mt-0.5">বিকল্প Sentence রূপ</p>
               </div>
               <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
                 <p className="text-2xl font-black text-cyan-600">৫০০</p>
-                <p className="text-xs text-slate-500 font-bold mt-0.5">ভার্বস কনজুগেশন ইঞ্জিন</p>
+                <p className="text-xs text-slate-500 font-bold mt-0.5">Verbs কনজুগেশন ইঞ্জিন</p>
               </div>
               <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
                 <p className="text-2xl font-black text-amber-600">১০০%</p>
@@ -425,11 +425,11 @@ export default async function HomePage() {
                 <span className="bg-cyan-100 text-cyan-800 text-[10px] font-black px-2.5 py-1 rounded-lg uppercase">⚡ 8 Practice Modes</span>
                 <h3 className="text-lg font-black text-slate-900 mt-3">Causative Verbs Master Lab</h3>
                 <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                  Make, Have, Get, Let, Help এর ৬০টি সহজ স্পোকেন বাক্য, ৩-ক্লিক মেকার, ২০টি কুইজ, ফিল-ইন-চিপস ও ডায়ালগ।
+                  Make, Have, Get, Let, Help এর ৬০টি সহজ স্পোকেন বাক্য, ৩-Click মেকার, ২০টি Quiz, ফিল-ইন-চিপস ও Dialogue।
                 </p>
               </div>
               <Link href="/dashboard/spoken-english/causative-verbs" className="mt-5 inline-flex items-center justify-between text-xs font-black text-cyan-700 hover:underline">
-                <span>ল্যাব শুরু করুন</span> <ArrowRight size={14} />
+                <span>Lab শুরু করুন</span> <ArrowRight size={14} />
               </Link>
             </div>
 
@@ -438,11 +438,11 @@ export default async function HomePage() {
                 <span className="bg-teal-100 text-teal-800 text-[10px] font-black px-2.5 py-1 rounded-lg uppercase">🔄 8 Tenses Passive</span>
                 <h3 className="text-lg font-black text-slate-900 mt-3">Master Spoken Passive Sentences</h3>
                 <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                  কথ্য ভাষায় ৮টি টেন্সের প্যাসিভ, মোডাল প্যাসিভ এবং নেটিভদের Get-Passive শেখার প্র্যাকটিস ওয়ার্কবুক।
+                  কথ্য ভাষায় ৮টি Tense-এর Passive, Modal Passive এবং Native-দের Get-Passive শেখার Practice Workbook।
                 </p>
               </div>
               <Link href="/dashboard/spoken-english/passive-voice" className="mt-5 inline-flex items-center justify-between text-xs font-black text-teal-700 hover:underline">
-                <span>ল্যাব শুরু করুন</span> <ArrowRight size={14} />
+                <span>Lab শুরু করুন</span> <ArrowRight size={14} />
               </Link>
             </div>
 
@@ -451,50 +451,50 @@ export default async function HomePage() {
                 <span className="bg-purple-100 text-purple-800 text-[10px] font-black px-2.5 py-1 rounded-lg uppercase">💎 900 Variations</span>
                 <h3 className="text-lg font-black text-slate-900 mt-3">300 Daily Sentences & 3 Variations</h3>
                 <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                  ৩০০টি নিত্যদিনের বাক্যের Smart, Casual ও Formal রূপ, অডিও লিসেনিং এবং ১০০ নম্বরের মেগা টেস্ট।
+                  ৩০০টি নিত্যদিনের বাক্যের Smart, Casual ও Formal রূপ, Audio Listening এবং ১০০ নম্বরের Mega Test।
                 </p>
               </div>
               <Link href="/dashboard/spoken-english/academy-labs/view?file=Master_300_Daily_Spoken_Sentences_Mega_Lab.html" className="mt-5 inline-flex items-center justify-between text-xs font-black text-purple-700 hover:underline">
-                <span>মেগা ল্যাব খুলুন</span> <ArrowRight size={14} />
+                <span>Mega Lab খুলুন</span> <ArrowRight size={14} />
               </Link>
             </div>
 
             <div className="rounded-3xl bg-[#f8fafc] border border-slate-200 hover:border-emerald-400 p-6 transition flex flex-col justify-between">
               <div>
                 <span className="bg-emerald-100 text-emerald-800 text-[10px] font-black px-2.5 py-1 rounded-lg uppercase">💬 300+ Dialogues</span>
-                <h3 className="text-lg font-black text-slate-900 mt-3">১০০ ও ২০০ রিয়েল-লাইফ কনভারসেশন</h3>
+                <h3 className="text-lg font-black text-slate-900 mt-3">১০০ ও ২০০ রিয়েল-লাইফ Conversation</h3>
                 <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                  অফিস, বিমানবন্দর, হোটেল, ডাক্তার ও দৈনন্দিন জীবনের পূর্ণাঙ্গ অডিও ডায়ালগ ও প্র্যাকটিস শিট।
+                  অফিস, বিমানবন্দর, হোটেল, ডাক্তার ও দৈনন্দিন জীবনের পূর্ণাঙ্গ Audio Dialogue ও Practice Sheet।
                 </p>
               </div>
               <Link href="/dashboard/spoken-english/academy-labs?category=conversations" className="mt-5 inline-flex items-center justify-between text-xs font-black text-emerald-700 hover:underline">
-                <span>কনভারসেশন ল্যাব দেখুন</span> <ArrowRight size={14} />
+                <span>Conversation Lab দেখুন</span> <ArrowRight size={14} />
               </Link>
             </div>
 
             <div className="rounded-3xl bg-[#f8fafc] border border-slate-200 hover:border-indigo-400 p-6 transition flex flex-col justify-between">
               <div>
                 <span className="bg-indigo-100 text-indigo-800 text-[10px] font-black px-2.5 py-1 rounded-lg uppercase">⏳ 13 Tense Sheets</span>
-                <h3 className="text-lg font-black text-slate-900 mt-3">১২টি টেন্স ও ৫০০ ভার্বস বিল্ডার</h3>
+                <h3 className="text-lg font-black text-slate-900 mt-3">১২টি Tense ও ৫০০ Verbs বিল্ডার</h3>
                 <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                  প্রতিটি টেন্সের পৃথক মাস্টার শিট এবং ৫০০টি ইংরেজি ভার্ব দিয়ে নিজে বাক্য তৈরির ইন্টারেক্টিভ ইঞ্জিন।
+                  প্রতিটি Tense-এর পৃথক Master Sheet এবং ৫০০টি ইংরেজি Verb দিয়ে নিজে বাক্য তৈরির Interactive ইঞ্জিন।
                 </p>
               </div>
               <Link href="/dashboard/spoken-english/academy-labs?category=tenses" className="mt-5 inline-flex items-center justify-between text-xs font-black text-indigo-700 hover:underline">
-                <span>টেন্স শিটসমূহ দেখুন</span> <ArrowRight size={14} />
+                <span>Tense Sheet-সমূহ দেখুন</span> <ArrowRight size={14} />
               </Link>
             </div>
 
             <div className="rounded-3xl bg-[#f8fafc] border border-slate-200 hover:border-rose-400 p-6 transition flex flex-col justify-between">
               <div>
                 <span className="bg-rose-100 text-rose-800 text-[10px] font-black px-2.5 py-1 rounded-lg uppercase">🛡️ 23 Modal Sheets</span>
-                <h3 className="text-lg font-black text-slate-900 mt-3">২২টি মোডাল ভার্বস এনসাইক্লোপিডিয়া</h3>
+                <h3 className="text-lg font-black text-slate-900 mt-3">২২টি Modal Verbs Encyclopedia</h3>
                 <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                  Should have, Would rather, Had better, Be supposed to সহ সকল মোডালের সহজ বাংলা অনুশীলন।
+                  Should have, Would rather, Had better, Be supposed to সহ সকল Modal-এর সহজ বাংলা অনুশীলন।
                 </p>
               </div>
               <Link href="/dashboard/spoken-english/academy-labs?category=modals" className="mt-5 inline-flex items-center justify-between text-xs font-black text-rose-700 hover:underline">
-                <span>মোডাল ল্যাবসমূহ দেখুন</span> <ArrowRight size={14} />
+                <span>Modal Lab-সমূহ দেখুন</span> <ArrowRight size={14} />
               </Link>
             </div>
           </div>
@@ -504,7 +504,7 @@ export default async function HomePage() {
               href="/dashboard/spoken-english/academy-labs"
               className="inline-flex items-center gap-2 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-black text-sm px-8 py-4 transition shadow-lg"
             >
-              <span>সকল ৪৮টি একাডেমি ল্যাব ও পিডিএফ শিট দেখুন</span>
+              <span>সকল ৪৮টি Academy Lab ও PDF Sheet দেখুন</span>
               <span className="bg-emerald-500 text-white text-[11px] font-bold px-2 py-0.5 rounded-full">All 48</span>
               <ArrowRight size={16} />
             </Link>
@@ -523,7 +523,7 @@ export default async function HomePage() {
                   Spoken Ecosystem
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mt-2">
-                  স্পোকেন ইংলিশ ও ফ্লুয়েন্সি টুলস
+                  স্পোকেন English ও Fluency টুলস
                 </h2>
               </div>
               <Link href="/dashboard/spoken-english" className="text-xs font-black text-emerald-700 hover:underline flex items-center gap-1">
@@ -551,7 +551,7 @@ export default async function HomePage() {
                     <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">{tool.desc}</p>
                   </div>
                   <div className="mt-4 text-xs font-bold text-emerald-700 flex items-center gap-1">
-                    প্র্যাকটিস করুন <ArrowRight size={13} />
+                    Practice করুন <ArrowRight size={13} />
                   </div>
                 </Link>
               ))}
@@ -612,24 +612,24 @@ export default async function HomePage() {
               {settings.coursesSection?.badge || "PREMIUM COURSES"}
             </span>
             <h2 className="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight">
-              {settings.coursesSection?.title || "আমাদের জনপ্রিয় কোর্সসমূহ"}
+              {settings.coursesSection?.title || "আমাদের জনপ্রিয় Course-সমূহ"}
             </h2>
             <p className="mt-3 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
-              {settings.coursesSection?.subtitle || "আপনার লক্ষ্য অনুযায়ী সঠিক মেন্টরশিপ বা বুটক্যাম্প কোর্স নির্বাচন করুন"}
+              {settings.coursesSection?.subtitle || "আপনার লক্ষ্য অনুযায়ী সঠিক মেন্টরশিপ বা বুটক্যাম্প Course নির্বাচন করুন"}
             </p>
           </div>
 
           <div className="mb-8 rounded-3xl bg-gradient-to-r from-slate-950 via-indigo-950 to-emerald-950 text-white p-5 sm:p-7 shadow-lg border border-indigo-900/40 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
             <div>
               <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-500 px-3 py-1 text-[10px] sm:text-xs font-black text-white uppercase tracking-wider mb-2">
-                🔥 নতুন ব্যাচ: ২১ জানুয়ারি ২০২৭ · ৫০% ছাড়
+                🔥 নতুন Batch: ২১ জানুয়ারি ২০২৭ · ৫০% ছাড়
               </span>
               <h3 className="text-lg sm:text-2xl font-black leading-snug">
                 English Reading &amp; Pronunciation Full Course (Phonics · Phonetics · 44 IPA · Book Reading)
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 mt-1">
                 নিয়মিত ফি <span className="line-through text-slate-400">৳৩,০০০</span> · ৫০% ছাড়ে মাত্র{' '}
-                <strong className="text-emerald-300 text-base">৳১,৫০০ টাকা</strong> — সরাসরি অনলাইন পেমেন্ট ও অ্যাডমিশন ফর্ম চালু হয়েছে।
+                <strong className="text-emerald-300 text-base">৳১,৫০০ টাকা</strong> — সরাসরি Online Payment ও Admission ফর্ম চালু হয়েছে।
               </p>
             </div>
             <Link
@@ -700,7 +700,7 @@ export default async function HomePage() {
               href="/courses"
               className="inline-flex items-center gap-2 rounded-2xl border border-slate-300 bg-white hover:bg-slate-50 px-6 py-3 text-sm font-bold text-slate-800 transition"
             >
-              সকল কোর্স দেখুন <ArrowRight size={15} />
+              সকল Course দেখুন <ArrowRight size={15} />
             </Link>
             <Link
               href="/books"
@@ -718,7 +718,7 @@ export default async function HomePage() {
           <div className="max-w-4xl mx-auto px-4 sm:px-6">
             <div className="text-center mb-8 sm:mb-12">
               <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mb-3 tracking-tight">Frequently Asked Questions</h2>
-              <p className="text-slate-500 text-sm">আমাদের প্ল্যাটফর্ম ও কোর্স সম্পর্কে সাধারণ কিছু প্রশ্নের উত্তর।</p>
+              <p className="text-slate-500 text-sm">আমাদের প্ল্যাটফর্ম ও Course সম্পর্কে সাধারণ কিছু প্রশ্নের উত্তর।</p>
             </div>
             <div className="space-y-4">
               {faqs.map((faq: any, i: number) => (

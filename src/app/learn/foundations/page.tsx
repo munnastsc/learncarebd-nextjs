@@ -21,7 +21,7 @@ export default function FoundationPage() {
     try {
       setCompleted(window.localStorage.getItem(storageKey) === 'passed');
     } catch {
-      setNotice('এই ব্রাউজারে অগ্রগতি সংরক্ষণ করা যাচ্ছে না।');
+      setNotice('এই Browser-এ অগ্রগতি সংরক্ষণ করা যাচ্ছে না।');
     }
     return () => window.speechSynthesis?.cancel();
   }, []);
@@ -37,7 +37,7 @@ export default function FoundationPage() {
     utterance.voice = voice;
     utterance.lang = accent;
     utterance.rate = 0.85;
-    utterance.onerror = () => setNotice('অডিও চালানো যায়নি। আবার চেষ্টা করুন।');
+    utterance.onerror = () => setNotice('Audio চালানো যায়নি। আবার চেষ্টা করুন।');
     speech.cancel();
     setNotice('');
     speech.speak(utterance);
@@ -60,7 +60,7 @@ export default function FoundationPage() {
       try {
         window.localStorage.setItem(storageKey, 'passed');
       } catch {
-        setNotice('চেকপয়েন্ট শেষ হয়েছে, তবে এই ব্রাউজারে ফল সংরক্ষণ করা যায়নি।');
+        setNotice('চেকপয়েন্ট শেষ হয়েছে, তবে এই Browser-এ ফল সংরক্ষণ করা যায়নি।');
       }
     }
   }
@@ -72,6 +72,15 @@ export default function FoundationPage() {
         <h1 className="text-3xl font-bold">ধ্বনি জুড়ে প্রথম শব্দ পড়ুন</h1>
         <p className="mt-2">এই পাঠের লক্ষ্য: তিনটি ধ্বনি জুড়ে নতুন ছোট শব্দ পড়তে পারা।</p>
         <Link className="mt-2 inline-block font-semibold text-indigo-800 underline" href="/learn/foundations/sounds">আগে A–Z ধ্বনি ও বানানের ধরন অনুশীলন করুন →</Link>
+        <div className="mt-3 rounded-2xl border border-rose-200 bg-rose-50/70 p-4 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <p className="text-sm font-black text-rose-900">📚 LearnCare ৪-বই Interactive Phonics Series</p>
+            <p className="text-xs font-semibold text-slate-700">প্রতিটি বইয়ের প্রথম ১০ পাতা ফ্রি! সম্পূর্ণ ৪টি বই (২৭০ পাতা + ১,৩৫০+ Audio) মাত্র ৳১৯৯ One-Time (নিয়মিত ৳৯৯৯)।</p>
+          </div>
+          <Link href="/dashboard/spoken-english/phonics-books" className="rounded-xl bg-rose-600 hover:bg-rose-700 text-white px-4 py-2 text-xs font-black transition shrink-0">
+            ফ্রি ১০ পাতা পড়ুন →
+          </Link>
+        </div>
 
         {completed && <p className="mt-2 font-semibold text-emerald-800">এই পাঠের চেকপয়েন্ট সম্পন্ন হয়েছে।</p>}
       </header>

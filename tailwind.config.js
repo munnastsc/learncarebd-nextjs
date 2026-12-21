@@ -4,7 +4,7 @@ module.exports = {
     theme: {
         extend: {
             fontFamily: {
-                sans: ['Hind Siliguri', 'sans-serif'],
+                sans: ['Plus Jakarta Sans', 'Hind Siliguri', 'Noto Sans Bengali', 'sans-serif'],
             },
             colors: {
                 brand: {

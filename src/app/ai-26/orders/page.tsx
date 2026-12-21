@@ -178,7 +178,7 @@ export default function AdminDashboardPage() {
             });
             if (res.ok) {
                 setUsers(prev => prev.map(u => u.id === userId ? { ...u, password: newPass } : u));
-                setMessage('✅ পাসওয়ার্ড রিসেট সফল হয়েছে!');
+                setMessage('✅ পাসওয়ার্ড Reset সফল হয়েছে!');
                 setTimeout(() => setMessage(''), 3000);
             }
         } catch {
@@ -247,7 +247,7 @@ export default function AdminDashboardPage() {
                 <div className="mx-auto max-w-6xl flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
                     <div>
                         <h1 className="text-3xl font-black tracking-tight">LearnCareBD AI Admin</h1>
-                        <p className="text-indigo-200 text-sm mt-1">কোর্স ম্যানেজমেন্ট, পেমেন্ট অনুমোদন এবং শিক্ষার্থীদের ডেটাবেজ</p>
+                        <p className="text-indigo-200 text-sm mt-1">Course ম্যানেজমেন্ট, Payment অনুমোদন এবং শিক্ষার্থীদের ডেটাবেজ</p>
                     </div>
                     <button
                         onClick={fetchData}
@@ -266,7 +266,7 @@ export default function AdminDashboardPage() {
                         <p className="text-3xl font-black text-amber-600 mt-2">{pendingOrders.length}</p>
                     </div>
                     <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
-                        <p className="text-xs font-bold text-slate-400 uppercase tracking-wider">মোট পেমেন্ট (Orders)</p>
+                        <p className="text-xs font-bold text-slate-400 uppercase tracking-wider">মোট Payment (Orders)</p>
                         <p className="text-3xl font-black text-slate-900 mt-2">{orders.length}</p>
                     </div>
                     <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
@@ -291,7 +291,7 @@ export default function AdminDashboardPage() {
                             }`}
                     >
                         <CreditCard size={16} />
-                        পেমেন্ট অর্ডার ({orders.length})
+                        Payment অর্ডার ({orders.length})
                     </button>
                     <button
                         onClick={() => setActiveTab('admissions')}
@@ -301,7 +301,7 @@ export default function AdminDashboardPage() {
                             }`}
                     >
                         <UserPlus size={16} />
-                        কোর্স ভর্তি আবেদন ({admissions.length})
+                        Course ভর্তি আবেদন ({admissions.length})
                     </button>
                     <button
                         onClick={() => setActiveTab('students')}
@@ -321,7 +321,7 @@ export default function AdminDashboardPage() {
                             }`}
                     >
                         <Award size={16} />
-                        সার্টিফিকেট হার্ডকপি ({certOrders.length})
+                        Certificate Hardcopy ({certOrders.length})
                     </button>
                     <button
                         onClick={() => setActiveTab('add_student')}
@@ -352,7 +352,7 @@ export default function AdminDashboardPage() {
                                 {pendingOrders.length > 0 && (
                                     <div>
                                         <h3 className="text-xs font-black uppercase tracking-widest text-amber-600 mb-3">
-                                            🔔 পেন্ডিং পেমেন্ট ({pendingOrders.length})
+                                            🔔 পেন্ডিং Payment ({pendingOrders.length})
                                         </h3>
                                         <div className="grid gap-3">
                                             {pendingOrders.map(order => (
@@ -424,7 +424,7 @@ export default function AdminDashboardPage() {
                                                                                 ? 'border-red-200 bg-red-50 text-red-600 hover:bg-red-100'
                                                                                 : 'border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100'
                                                                             }`}
-                                                                        title="সাবস্ক্রিপশন টগল করুন"
+                                                                        title="Subscription টগল করুন"
                                                                     >
                                                                         {user.isSubscribed ? 'Disable' : 'Enable'}
                                                                     </button>
@@ -506,7 +506,7 @@ export default function AdminDashboardPage() {
                                             onChange={e => setNewSubscribed(e.target.checked)}
                                             className="h-4.5 w-4.5 text-indigo-600 border-slate-200 rounded focus:ring-indigo-500"
                                         />
-                                        <label htmlFor="newSubscribed" className="text-sm font-semibold text-slate-700">অ্যাকাউন্টে ইনস্ট্যান্ট প্রিমিয়াম সাবস্ক্রিপশন চালু করুন</label>
+                                        <label htmlFor="newSubscribed" className="text-sm font-semibold text-slate-700">অ্যাকাউন্টে ইনস্ট্যান্ট প্রিমিয়াম Subscription চালু করুন</label>
                                     </div>
 
                                     <button
@@ -523,7 +523,7 @@ export default function AdminDashboardPage() {
                             <div className="space-y-3">
                                 {admissions.length === 0 ? (
                                     <div className="bg-white border border-slate-200 rounded-2xl p-10 text-center text-slate-500 font-bold">
-                                        এখনো কোনো কোর্স ভর্তি আবেদন জমা হয়নি।
+                                        এখনো কোনো Course ভর্তি আবেদন জমা হয়নি।
                                     </div>
                                 ) : (
                                     admissions.map((adm) => (
@@ -595,7 +595,7 @@ export default function AdminDashboardPage() {
                             <div className="space-y-4">
                                 {certOrders.length === 0 ? (
                                     <div className="bg-white border border-slate-200 rounded-2xl p-10 text-center text-slate-500 font-bold">
-                                        এখনো কোনো হার্ডকপি সার্টিফিকেট কুরিয়ার অর্ডার আসেনি।
+                                        এখনো কোনো Hardcopy Certificate কুরিয়ার অর্ডার আসেনি।
                                     </div>
                                 ) : (
                                     certOrders.map((co) => (

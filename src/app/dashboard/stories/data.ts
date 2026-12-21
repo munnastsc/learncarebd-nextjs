@@ -198,7 +198,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "She searched for books on English grammar.",
-                "bng": "সে ইংরেজি গ্রামারের ওপর বই খুঁজছিল।"
+                "bng": "সে ইংরেজি Grammar-এর ওপর বই খুঁজছিল।"
             },
             {
                 "eng": "She sat at a quiet table near the window.",
@@ -340,7 +340,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -419,7 +419,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -474,7 +474,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -553,7 +553,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -608,7 +608,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -687,7 +687,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -700,7 +700,7 @@ export const STORIES: Story[] = [
     {
         "id": "s6",
         "title": "The Computer Class",
-        "subtitle": "কম্পিউটার ক্লাস",
+        "subtitle": "কম্পিউটার Class",
         "level": "Beginner",
         "levelColor": "emerald",
         "topic": "Education",
@@ -730,7 +730,7 @@ export const STORIES: Story[] = [
         "sentences": [
             {
                 "eng": "Today, Rahim wants to read about the computer class.",
-                "bng": "আজ রহিম কম্পিউটার ক্লাস সম্পর্কে পড়তে চায়।"
+                "bng": "আজ রহিম কম্পিউটার Class সম্পর্কে পড়তে চায়।"
             },
             {
                 "eng": "He sits down with a clean mind.",
@@ -742,7 +742,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -821,7 +821,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -876,7 +876,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -955,7 +955,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -1010,7 +1010,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -1089,7 +1089,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -1144,7 +1144,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -1223,7 +1223,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -1278,7 +1278,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -1357,7 +1357,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -1412,7 +1412,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -1491,7 +1491,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -1546,7 +1546,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -1625,7 +1625,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -1680,7 +1680,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -1759,7 +1759,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -1814,7 +1814,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -1893,7 +1893,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -1948,7 +1948,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -2027,7 +2027,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -2082,7 +2082,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -2161,7 +2161,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -2216,7 +2216,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -2295,7 +2295,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -2350,7 +2350,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -2429,7 +2429,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -2442,7 +2442,7 @@ export const STORIES: Story[] = [
     {
         "id": "s19",
         "title": "The Drawing Lesson",
-        "subtitle": "অঙ্কন ক্লাস",
+        "subtitle": "অঙ্কন Class",
         "level": "Beginner",
         "levelColor": "emerald",
         "topic": "Education",
@@ -2472,7 +2472,7 @@ export const STORIES: Story[] = [
         "sentences": [
             {
                 "eng": "Today, Rahim wants to read about the drawing lesson.",
-                "bng": "আজ রহিম অঙ্কন ক্লাস সম্পর্কে পড়তে চায়।"
+                "bng": "আজ রহিম অঙ্কন Class সম্পর্কে পড়তে চায়।"
             },
             {
                 "eng": "He sits down with a clean mind.",
@@ -2484,7 +2484,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -2563,7 +2563,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -2618,7 +2618,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -2697,7 +2697,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -2752,7 +2752,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -2831,7 +2831,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -2886,7 +2886,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -2965,7 +2965,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -3020,7 +3020,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -3099,7 +3099,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -3154,7 +3154,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -3233,7 +3233,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -3288,7 +3288,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -3367,7 +3367,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -3422,7 +3422,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -3501,7 +3501,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -3556,7 +3556,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -3635,7 +3635,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -3690,7 +3690,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -3769,7 +3769,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -3824,7 +3824,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -3903,7 +3903,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -3958,7 +3958,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -4037,7 +4037,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -4092,7 +4092,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -4171,7 +4171,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -4226,7 +4226,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -4305,7 +4305,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -4360,7 +4360,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -4439,7 +4439,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -4494,7 +4494,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -4573,7 +4573,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -4628,7 +4628,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -4707,7 +4707,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -4762,7 +4762,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -4841,7 +4841,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -4854,7 +4854,7 @@ export const STORIES: Story[] = [
     {
         "id": "s37",
         "title": "Learning Computer Typing",
-        "subtitle": "টাইপিং শেখা",
+        "subtitle": "Typing শেখা",
         "level": "Beginner",
         "levelColor": "emerald",
         "topic": "Education",
@@ -4884,7 +4884,7 @@ export const STORIES: Story[] = [
         "sentences": [
             {
                 "eng": "Today, Rahim wants to read about learning computer typing.",
-                "bng": "আজ রহিম টাইপিং শেখা সম্পর্কে পড়তে চায়।"
+                "bng": "আজ রহিম Typing শেখা সম্পর্কে পড়তে চায়।"
             },
             {
                 "eng": "He sits down with a clean mind.",
@@ -4896,7 +4896,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -4975,7 +4975,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -5030,7 +5030,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -5109,7 +5109,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -5164,7 +5164,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -5243,7 +5243,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -5298,7 +5298,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "English stories help him learn grammar rules easily.",
-                "bng": "ইংরেজি গল্প তাকে সহজেই গ্রামার নিয়ম শিখতে সাহায্য করে।"
+                "bng": "ইংরেজি গল্প তাকে সহজেই Grammar নিয়ম শিখতে সাহায্য করে।"
             },
             {
                 "eng": "He plans to practice speaking every day.",
@@ -5377,7 +5377,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "সহজ ইংরেজি বাক্য গঠন করার দক্ষতা অর্জন।",
-                "নতুন শব্দ ও প্রোনাউন্সিয়েশন প্র্যাকটিস করার সুবিধা।"
+                "নতুন শব্দ ও প্রোনাউন্সিয়েশন Practice করার সুবিধা।"
             ],
             "realLifeUsage": [
                 {
@@ -5405,7 +5405,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -5432,7 +5432,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -5511,7 +5511,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -5539,7 +5539,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -5566,7 +5566,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -5645,7 +5645,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -5673,7 +5673,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -5700,7 +5700,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -5779,7 +5779,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -5807,7 +5807,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -5834,7 +5834,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -5913,7 +5913,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -5941,7 +5941,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -5968,7 +5968,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -6047,7 +6047,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -6075,7 +6075,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -6102,7 +6102,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -6181,7 +6181,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -6194,7 +6194,7 @@ export const STORIES: Story[] = [
     {
         "id": "s47",
         "title": "Learning English Online",
-        "subtitle": "অনলাইনে ইংরেজি শেখা",
+        "subtitle": "Online-এ ইংরেজি শেখা",
         "level": "Intermediate",
         "levelColor": "amber",
         "topic": "Education",
@@ -6209,7 +6209,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -6224,7 +6224,7 @@ export const STORIES: Story[] = [
         "sentences": [
             {
                 "eng": "Recently, Nadia has written a paragraph on learning english online.",
-                "bng": "সম্প্রতি নাদিয়া অনলাইনে ইংরেজি শেখা এর ওপর একটি অনুচ্ছেদ লিখেছে।"
+                "bng": "সম্প্রতি নাদিয়া Online-এ ইংরেজি শেখা এর ওপর একটি অনুচ্ছেদ লিখেছে।"
             },
             {
                 "eng": "She wants to highlight the key issues which affect us.",
@@ -6236,7 +6236,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -6315,7 +6315,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -6343,7 +6343,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -6370,7 +6370,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -6449,7 +6449,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -6477,7 +6477,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -6504,7 +6504,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -6583,7 +6583,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -6611,7 +6611,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -6638,7 +6638,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -6717,7 +6717,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -6745,7 +6745,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -6772,7 +6772,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -6851,7 +6851,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -6879,7 +6879,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -6906,7 +6906,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -6985,7 +6985,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -7013,7 +7013,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -7040,7 +7040,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -7119,7 +7119,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -7147,7 +7147,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -7174,7 +7174,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -7253,7 +7253,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -7281,7 +7281,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -7308,7 +7308,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -7387,7 +7387,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -7415,7 +7415,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -7442,7 +7442,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -7521,7 +7521,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -7549,7 +7549,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -7576,7 +7576,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -7655,7 +7655,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -7683,7 +7683,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -7710,7 +7710,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -7789,7 +7789,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -7817,7 +7817,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -7844,7 +7844,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -7923,7 +7923,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -7951,7 +7951,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -7978,7 +7978,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -8057,7 +8057,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -8085,7 +8085,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -8112,7 +8112,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -8191,7 +8191,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -8219,7 +8219,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -8246,7 +8246,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -8325,7 +8325,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -8338,7 +8338,7 @@ export const STORIES: Story[] = [
     {
         "id": "s63",
         "title": "Online Shopping Trend",
-        "subtitle": "অনলাইন শপিংয়ের প্রবণতা",
+        "subtitle": "Online শপিংয়ের প্রবণতা",
         "level": "Intermediate",
         "levelColor": "amber",
         "topic": "Daily Life",
@@ -8353,7 +8353,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -8368,7 +8368,7 @@ export const STORIES: Story[] = [
         "sentences": [
             {
                 "eng": "Recently, Nadia has written a paragraph on online shopping trend.",
-                "bng": "সম্প্রতি নাদিয়া অনলাইন শপিংয়ের প্রবণতা এর ওপর একটি অনুচ্ছেদ লিখেছে।"
+                "bng": "সম্প্রতি নাদিয়া Online শপিংয়ের প্রবণতা এর ওপর একটি অনুচ্ছেদ লিখেছে।"
             },
             {
                 "eng": "She wants to highlight the key issues which affect us.",
@@ -8380,7 +8380,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -8459,7 +8459,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -8487,7 +8487,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -8514,7 +8514,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -8593,7 +8593,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -8606,7 +8606,7 @@ export const STORIES: Story[] = [
     {
         "id": "s65",
         "title": "Time Management Tips",
-        "subtitle": "সময় ব্যবস্থাপনা টিপস",
+        "subtitle": "সময় ব্যবস্থাপনা Tips",
         "level": "Intermediate",
         "levelColor": "amber",
         "topic": "Daily Life",
@@ -8621,7 +8621,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -8636,7 +8636,7 @@ export const STORIES: Story[] = [
         "sentences": [
             {
                 "eng": "Recently, Nadia has written a paragraph on time management tips.",
-                "bng": "সম্প্রতি নাদিয়া সময় ব্যবস্থাপনা টিপস এর ওপর একটি অনুচ্ছেদ লিখেছে।"
+                "bng": "সম্প্রতি নাদিয়া সময় ব্যবস্থাপনা Tips এর ওপর একটি অনুচ্ছেদ লিখেছে।"
             },
             {
                 "eng": "She wants to highlight the key issues which affect us.",
@@ -8648,7 +8648,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -8727,7 +8727,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -8755,7 +8755,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -8782,7 +8782,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -8861,7 +8861,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -8889,7 +8889,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -8916,7 +8916,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -8995,7 +8995,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -9023,7 +9023,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -9050,7 +9050,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -9129,7 +9129,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -9157,7 +9157,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -9184,7 +9184,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -9263,7 +9263,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -9291,7 +9291,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -9318,7 +9318,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -9397,7 +9397,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -9425,7 +9425,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -9452,7 +9452,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -9531,7 +9531,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -9559,7 +9559,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -9586,7 +9586,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -9665,7 +9665,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -9693,7 +9693,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -9720,7 +9720,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -9799,7 +9799,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -9827,7 +9827,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -9854,7 +9854,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -9933,7 +9933,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -9961,7 +9961,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Present Perfect or Relative Clauses",
             "formula": "Subject + has/have + V3 + Object",
-            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট টেন্সের ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
+            "explanation": "এই গল্পে সংযোগকারী রিলেটিভ ক্লজ (who, which) এবং প্রেজেন্ট পারফেক্ট Tense-এর ব্যবহার নিয়ে বিষদ আলোচনা করা হয়েছে।",
             "examples": [
                 {
                     "eng": "He has lived here since 2018.",
@@ -9988,7 +9988,7 @@ export const STORIES: Story[] = [
             },
             {
                 "eng": "Many students have joined the online study group to discuss it.",
-                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য অনলাইন স্টাডি গ্রুপে যোগ দিয়েছে।"
+                "bng": "অনেক ছাত্র এতে আলোচনা করার জন্য Online স্টাডি Group-এ যোগ দিয়েছে।"
             },
             {
                 "eng": "This discussion will surely generate positive ideas.",
@@ -10067,7 +10067,7 @@ export const STORIES: Story[] = [
         "summary": {
             "takeaways": [
                 "জটীল বাক্য গঠনে রিলেটিভ ক্লজ (which, who) এর সঠিক প্রয়োগ।",
-                "প্রেজেন্ট পারফেক্ট টেন্সের সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
+                "প্রেজেন্ট পারফেক্ট Tense-এর সাহায্যে সাম্প্রতিক ঘটনা প্রকাশের নিয়ম।"
             ],
             "realLifeUsage": [
                 {
@@ -10096,7 +10096,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -10201,7 +10201,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -10231,7 +10231,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -10336,7 +10336,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -10366,7 +10366,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -10471,7 +10471,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -10501,7 +10501,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -10606,7 +10606,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -10636,7 +10636,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -10741,7 +10741,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -10771,7 +10771,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -10876,7 +10876,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -10906,7 +10906,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -11011,7 +11011,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -11041,7 +11041,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -11146,7 +11146,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -11176,7 +11176,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -11281,7 +11281,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -11295,7 +11295,7 @@ export const STORIES: Story[] = [
     {
         "id": "s85",
         "title": "Smart Urban Planning",
-        "subtitle": "স্মার্ট নগর পরিকল্পনা",
+        "subtitle": "Smart নগর পরিকল্পনা",
         "level": "Advanced",
         "levelColor": "rose",
         "topic": "Society",
@@ -11310,7 +11310,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -11325,7 +11325,7 @@ export const STORIES: Story[] = [
         "sentences": [
             {
                 "eng": "If the researchers had not analyzed the data, they would not have understood smart urban planning.",
-                "bng": "গবেষকরা যদি ডাটা বিশ্লেষণ না করতেন, তবে তারা স্মার্ট নগর পরিকল্পনা বুঝতে পারতেন না।"
+                "bng": "গবেষকরা যদি ডাটা বিশ্লেষণ না করতেন, তবে তারা Smart নগর পরিকল্পনা বুঝতে পারতেন না।"
             },
             {
                 "eng": "It is imperative that we implement sustainable strategies immediately.",
@@ -11415,7 +11415,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -11444,7 +11444,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -11549,7 +11549,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -11578,7 +11578,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -11683,7 +11683,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -11712,7 +11712,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -11817,7 +11817,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -11846,7 +11846,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -11951,7 +11951,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -11980,7 +11980,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -12085,7 +12085,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -12114,7 +12114,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -12219,7 +12219,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -12248,7 +12248,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -12353,7 +12353,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -12382,7 +12382,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -12487,7 +12487,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -12516,7 +12516,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -12621,7 +12621,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -12650,7 +12650,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -12755,7 +12755,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -12784,7 +12784,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -12889,7 +12889,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -12918,7 +12918,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -13023,7 +13023,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -13052,7 +13052,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -13157,7 +13157,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -13186,7 +13186,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -13291,7 +13291,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [
@@ -13320,7 +13320,7 @@ export const STORIES: Story[] = [
         "grammarTeach": {
             "structure": "Third Conditional & Complex Clauses",
             "formula": "If + Subject + had + V3, Subject + would have + V3",
-            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড কন্ডিশনাল এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং আইইএলটিএস রাইটিং-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
+            "explanation": "এই উন্নত গল্পটিতে জটিল থার্ড Conditional এবং সাবজাঙ্কটিভ মুড (subjunctive mood)-এর গঠন নিয়ে বিষদ আলোচনা করা হয়েছে যা একাডেমিক এবং IELTS Writing-এর জন্য অত্যন্ত গুরুত্বপূর্ণ।",
             "examples": [
                 {
                     "eng": "If they had invested in technology, they would have succeeded.",
@@ -13425,7 +13425,7 @@ export const STORIES: Story[] = [
         ],
         "summary": {
             "takeaways": [
-                "উন্নত বাক্য বিন্যাসে থার্ড কন্ডিশনাল (would have + V3) এর নিখুঁত প্রয়োগ।",
+                "উন্নত বাক্য বিন্যাসে থার্ড Conditional (would have + V3) এর নিখুঁত প্রয়োগ।",
                 "একাডেমিক লিখনশৈলীতে জোর দেওয়ার জন্য inversion (only through... will we) এর ব্যবহার।"
             ],
             "realLifeUsage": [

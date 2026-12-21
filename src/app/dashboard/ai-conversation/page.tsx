@@ -293,7 +293,7 @@ export default function AIConversationPage() {
                             ))}
                         </div>
                         <p className="mt-3 text-[11px] text-slate-500 border-t border-rose-200 pt-3">
-                            💡 AI ভুল correct করবে + Tips দেবে। ১০টা turn পর Feedback বাটন দিয়ে পুরো session-এর বাংলা feedback নাও।
+                            💡 AI ভুল correct করবে + Tips দেবে। ১০টা turn পর Feedback Button দিয়ে পুরো session-এর বাংলা feedback নাও।
                         </p>
                     </div>
 
@@ -302,15 +302,15 @@ export default function AIConversationPage() {
                             <div className="mx-auto mb-2 flex h-10 w-10 items-center justify-center rounded-xl bg-amber-100 text-amber-600">
                                 <Lock size={20} />
                             </div>
-                            <h3 className="text-sm font-black text-slate-900">🔒 AI Speaking Conversation শুধুমাত্র পেইড সাবস্ক্রিপশনে উন্মুক্ত!</h3>
+                            <h3 className="text-sm font-black text-slate-900">🔒 AI Speaking Conversation শুধুমাত্র পেইড Subscription-এ উন্মুক্ত!</h3>
                             <p className="text-xs text-slate-500 mt-1 max-w-md mx-auto">
-                                ফ্রি ট্রায়ালে কেমব্রিজ টেস্ট ৯ থেকে ১৫ এর প্রশ্ন ও প্র্যাকটিস সম্পূর্ণ উন্মুক্ত। লাইভ এআই স্পিকিং কনভারসেশন ও ফিডব্যাক ব্যবহারের জন্য দয়া করে সাবস্ক্রিপশন নিন।
+                                ফ্রি ট্রায়ালে কেমব্রিজ Test ৯ থেকে ১৫ এর প্রশ্ন ও Practice সম্পূর্ণ উন্মুক্ত। Live এআই Speaking Conversation ও ফিডব্যাক ব্যবহারের জন্য দয়া করে Subscription নিন।
                             </p>
                             <Link
                                 href="/dashboard/payment?required=ielts_spoken"
                                 className="mt-3 inline-flex items-center gap-2 rounded-xl bg-rose-600 px-5 py-2.5 text-xs font-bold text-white hover:bg-rose-500 transition shadow-md"
                             >
-                                <CreditCard size={14} /> সাবস্ক্রিপশন নিন ↗
+                                <CreditCard size={14} /> Subscription নিন ↗
                             </Link>
                         </div>
                     )}

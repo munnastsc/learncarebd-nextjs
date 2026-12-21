@@ -84,7 +84,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 2,
@@ -92,7 +92,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 3,
@@ -100,7 +100,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 4,
@@ -108,31 +108,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: am, is, are]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: am, is, are]"
       },
       "vocabulary": [
         {
@@ -185,7 +185,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 2,
@@ -193,7 +193,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 3,
@@ -201,7 +201,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 4,
@@ -209,31 +209,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: am, is, are)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: am, is, are]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: am, is, are]"
       },
       "vocabulary": [
         {
@@ -286,7 +286,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 2,
@@ -294,7 +294,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 3,
@@ -302,7 +302,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 4,
@@ -310,31 +310,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: am, is, are]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: am, is, are]"
       },
       "vocabulary": [
         {
@@ -386,8 +386,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 2,
@@ -395,7 +395,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 3,
@@ -403,7 +403,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 4,
@@ -411,31 +411,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: am, is, are)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: am, is, are]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: am, is, are]"
       },
       "vocabulary": [
         {
@@ -452,7 +452,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -478,33 +478,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Present To-Be (am/is/are))",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [পরিচয়, বর্তমান অবস্থা ও অনুভূতি]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [পরিচয়, বর্তমান অবস্থা ও অনুভূতি]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: am, is, are)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         },
         {
           "step": 4,
@@ -512,31 +512,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: am, is, are)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: am, is, are)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: am, is, are]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: am, is, are]"
       },
       "vocabulary": [
         {
@@ -616,7 +616,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: am, is, are]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: am, is, are]"
     },
     {
       "id": "lesson-01-present-to-be-challenge-7",
@@ -624,7 +624,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Present To-Be (am/is/are))",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [পরিচয়, বর্তমান অবস্থা ও অনুভূতি]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [পরিচয়, বর্তমান অবস্থা ও অনুভূতি]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -660,8 +660,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: am, is, are]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: am, is, are]"
     },
     {
       "id": "lesson-01-present-to-be-challenge-8",
@@ -706,7 +706,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: am, is, are]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: am, is, are]"
     },
     {
       "id": "lesson-01-present-to-be-challenge-9",
@@ -750,7 +750,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: am, is, are]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: am, is, are]"
     },
     {
       "id": "lesson-01-present-to-be-challenge-10",
@@ -795,7 +795,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: am, is, are]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: am, is, are]"
     }
   ],
   "lesson-02-past-to-be": [
@@ -815,7 +815,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 2,
@@ -823,7 +823,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 3,
@@ -831,7 +831,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 4,
@@ -839,31 +839,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: was, were)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: was, were]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: was, were]"
       },
       "vocabulary": [
         {
@@ -916,7 +916,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 2,
@@ -924,7 +924,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 3,
@@ -932,7 +932,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 4,
@@ -940,31 +940,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: was, were)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: was, were]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: was, were]"
       },
       "vocabulary": [
         {
@@ -1017,7 +1017,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 2,
@@ -1025,7 +1025,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 3,
@@ -1033,7 +1033,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 4,
@@ -1041,31 +1041,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: was, were)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: was, were]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: was, were]"
       },
       "vocabulary": [
         {
@@ -1117,8 +1117,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: was, were)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 2,
@@ -1126,7 +1126,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 3,
@@ -1134,7 +1134,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 4,
@@ -1142,31 +1142,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: was, were)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: was, were]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: was, were]"
       },
       "vocabulary": [
         {
@@ -1183,7 +1183,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -1209,33 +1209,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Past To-Be (was/were))",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতের অবস্থা, স্মৃতি ও অতীত পরিচয়]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতের অবস্থা, স্মৃতি ও অতীত পরিচয়]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: was, were)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: was, were)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: was, were)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: was, were)"
         },
         {
           "step": 4,
@@ -1243,31 +1243,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: was, were)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: was, were)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: was, were]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: was, were]"
       },
       "vocabulary": [
         {
@@ -1347,7 +1347,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: was, were]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: was, were]"
     },
     {
       "id": "lesson-02-past-to-be-challenge-7",
@@ -1355,7 +1355,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Past To-Be (was/were))",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [অতীতের অবস্থা, স্মৃতি ও অতীত পরিচয়]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [অতীতের অবস্থা, স্মৃতি ও অতীত পরিচয়]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -1391,8 +1391,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: was, were]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: was, were]"
     },
     {
       "id": "lesson-02-past-to-be-challenge-8",
@@ -1437,7 +1437,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: was, were]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: was, were]"
     },
     {
       "id": "lesson-02-past-to-be-challenge-9",
@@ -1481,7 +1481,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: was, were]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: was, were]"
     },
     {
       "id": "lesson-02-past-to-be-challenge-10",
@@ -1526,7 +1526,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: was, were]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: was, were]"
     }
   ],
   "lesson-03-have-has": [
@@ -1546,7 +1546,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 2,
@@ -1554,7 +1554,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 3,
@@ -1562,7 +1562,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 4,
@@ -1570,31 +1570,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: have, has)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: have, has]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: have, has]"
       },
       "vocabulary": [
         {
@@ -1647,7 +1647,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 2,
@@ -1655,7 +1655,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 3,
@@ -1663,7 +1663,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 4,
@@ -1671,31 +1671,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: have, has)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: have, has]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: have, has]"
       },
       "vocabulary": [
         {
@@ -1748,7 +1748,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 2,
@@ -1756,7 +1756,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 3,
@@ -1764,7 +1764,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 4,
@@ -1772,31 +1772,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: have, has)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: have, has]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: have, has]"
       },
       "vocabulary": [
         {
@@ -1848,8 +1848,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: have, has)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 2,
@@ -1857,7 +1857,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 3,
@@ -1865,7 +1865,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 4,
@@ -1873,31 +1873,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: have, has)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: have, has]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: have, has]"
       },
       "vocabulary": [
         {
@@ -1914,7 +1914,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -1940,33 +1940,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Possession: have / has (Have got))",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [মালিকানা, অধিকার, অসুস্থতা ও সম্পর্ক]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [মালিকানা, অধিকার, অসুস্থতা ও সম্পর্ক]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: have, has)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: have, has)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: have, has)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: have, has)"
         },
         {
           "step": 4,
@@ -1974,31 +1974,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: have, has)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: have, has)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: have, has]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: have, has]"
       },
       "vocabulary": [
         {
@@ -2078,7 +2078,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: have, has]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: have, has]"
     },
     {
       "id": "lesson-03-have-has-challenge-7",
@@ -2086,7 +2086,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Possession: have / has (Have got))",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [মালিকানা, অধিকার, অসুস্থতা ও সম্পর্ক]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [মালিকানা, অধিকার, অসুস্থতা ও সম্পর্ক]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -2122,8 +2122,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: have, has]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: have, has]"
     },
     {
       "id": "lesson-03-have-has-challenge-8",
@@ -2168,7 +2168,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: have, has]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: have, has]"
     },
     {
       "id": "lesson-03-have-has-challenge-9",
@@ -2212,7 +2212,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: have, has]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: have, has]"
     },
     {
       "id": "lesson-03-have-has-challenge-10",
@@ -2257,7 +2257,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: have, has]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: have, has]"
     }
   ],
   "lesson-04-there-is-are": [
@@ -2277,7 +2277,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 2,
@@ -2285,7 +2285,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 3,
@@ -2293,7 +2293,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 4,
@@ -2301,31 +2301,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: there is, there are]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: there is, there are]"
       },
       "vocabulary": [
         {
@@ -2378,7 +2378,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 2,
@@ -2386,7 +2386,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 3,
@@ -2394,7 +2394,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 4,
@@ -2402,31 +2402,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: there is, there are)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: there is, there are]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: there is, there are]"
       },
       "vocabulary": [
         {
@@ -2479,7 +2479,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 2,
@@ -2487,7 +2487,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 3,
@@ -2495,7 +2495,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 4,
@@ -2503,31 +2503,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: there is, there are]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: there is, there are]"
       },
       "vocabulary": [
         {
@@ -2579,8 +2579,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 2,
@@ -2588,7 +2588,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 3,
@@ -2596,7 +2596,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 4,
@@ -2604,31 +2604,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: there is, there are)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: there is, there are]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: there is, there are]"
       },
       "vocabulary": [
         {
@@ -2645,7 +2645,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -2671,33 +2671,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Existence: There is / There are)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [কোনো স্থানে কিছু থাকা বা থাকা না থাকা]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [কোনো স্থানে কিছু থাকা বা থাকা না থাকা]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: there is, there are)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         },
         {
           "step": 4,
@@ -2705,31 +2705,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: there is, there are)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: there is, there are)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: there is, there are]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: there is, there are]"
       },
       "vocabulary": [
         {
@@ -2809,7 +2809,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: there is, there are]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: there is, there are]"
     },
     {
       "id": "lesson-04-there-is-are-challenge-7",
@@ -2817,7 +2817,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Existence: There is / There are)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [কোনো স্থানে কিছু থাকা বা থাকা না থাকা]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [কোনো স্থানে কিছু থাকা বা থাকা না থাকা]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -2853,8 +2853,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: there is, there are]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: there is, there are]"
     },
     {
       "id": "lesson-04-there-is-are-challenge-8",
@@ -2899,7 +2899,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: there is, there are]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: there is, there are]"
     },
     {
       "id": "lesson-04-there-is-are-challenge-9",
@@ -2943,7 +2943,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: there is, there are]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: there is, there are]"
     },
     {
       "id": "lesson-04-there-is-are-challenge-10",
@@ -2988,7 +2988,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: there is, there are]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: there is, there are]"
     }
   ],
   "lesson-05-present-simple": [
@@ -3008,7 +3008,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 2,
@@ -3016,7 +3016,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 3,
@@ -3024,7 +3024,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 4,
@@ -3032,31 +3032,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: do, does)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: do, does]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: do, does]"
       },
       "vocabulary": [
         {
@@ -3109,7 +3109,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 2,
@@ -3117,7 +3117,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 3,
@@ -3125,7 +3125,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 4,
@@ -3133,31 +3133,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: do, does)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: do, does]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: do, does]"
       },
       "vocabulary": [
         {
@@ -3210,7 +3210,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 2,
@@ -3218,7 +3218,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 3,
@@ -3226,7 +3226,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 4,
@@ -3234,31 +3234,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: do, does)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: do, does]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: do, does]"
       },
       "vocabulary": [
         {
@@ -3310,8 +3310,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: do, does)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 2,
@@ -3319,7 +3319,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 3,
@@ -3327,7 +3327,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 4,
@@ -3335,31 +3335,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: do, does)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: do, does]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: do, does]"
       },
       "vocabulary": [
         {
@@ -3376,7 +3376,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -3402,33 +3402,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Present Simple: Routine & Habits)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [দৈনন্দিন অভ্যাস, রুটিন ও চিরন্তন সত্য]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [দৈনন্দিন অভ্যাস, রুটিন ও চিরন্তন সত্য]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: do, does)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: do, does)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: do, does)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: do, does)"
         },
         {
           "step": 4,
@@ -3436,31 +3436,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: do, does)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: do, does)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: do, does]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: do, does]"
       },
       "vocabulary": [
         {
@@ -3540,7 +3540,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: do, does]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: do, does]"
     },
     {
       "id": "lesson-05-present-simple-challenge-7",
@@ -3548,7 +3548,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Present Simple: Routine & Habits)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [দৈনন্দিন অভ্যাস, রুটিন ও চিরন্তন সত্য]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [দৈনন্দিন অভ্যাস, রুটিন ও চিরন্তন সত্য]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -3584,8 +3584,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: do, does]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: do, does]"
     },
     {
       "id": "lesson-05-present-simple-challenge-8",
@@ -3630,7 +3630,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: do, does]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: do, does]"
     },
     {
       "id": "lesson-05-present-simple-challenge-9",
@@ -3674,7 +3674,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: do, does]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: do, does]"
     },
     {
       "id": "lesson-05-present-simple-challenge-10",
@@ -3719,7 +3719,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: do, does]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: do, does]"
     }
   ],
   "lesson-06-present-continuous": [
@@ -3739,7 +3739,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 2,
@@ -3747,7 +3747,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 3,
@@ -3755,7 +3755,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 4,
@@ -3763,31 +3763,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: am/is/are + V-ing]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: am/is/are + V-ing]"
       },
       "vocabulary": [
         {
@@ -3840,7 +3840,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 2,
@@ -3848,7 +3848,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 3,
@@ -3856,7 +3856,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 4,
@@ -3864,31 +3864,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: am/is/are + V-ing]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: am/is/are + V-ing]"
       },
       "vocabulary": [
         {
@@ -3941,7 +3941,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 2,
@@ -3949,7 +3949,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 3,
@@ -3957,7 +3957,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 4,
@@ -3965,31 +3965,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: am/is/are + V-ing]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: am/is/are + V-ing]"
       },
       "vocabulary": [
         {
@@ -4041,8 +4041,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 2,
@@ -4050,7 +4050,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 3,
@@ -4058,7 +4058,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 4,
@@ -4066,31 +4066,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: am/is/are + V-ing]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: am/is/are + V-ing]"
       },
       "vocabulary": [
         {
@@ -4107,7 +4107,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -4133,33 +4133,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Present Continuous: Right Now)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [এই মুহূর্তে চোখের সামনে চলমান কাজ]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [এই মুহূর্তে চোখের সামনে চলমান কাজ]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         },
         {
           "step": 4,
@@ -4167,31 +4167,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: am/is/are + V-ing)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: am/is/are + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: am/is/are + V-ing]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: am/is/are + V-ing]"
       },
       "vocabulary": [
         {
@@ -4271,7 +4271,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: am/is/are + V-ing]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: am/is/are + V-ing]"
     },
     {
       "id": "lesson-06-present-continuous-challenge-7",
@@ -4279,7 +4279,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Present Continuous: Right Now)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [এই মুহূর্তে চোখের সামনে চলমান কাজ]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [এই মুহূর্তে চোখের সামনে চলমান কাজ]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -4315,8 +4315,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: am/is/are + V-ing]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: am/is/are + V-ing]"
     },
     {
       "id": "lesson-06-present-continuous-challenge-8",
@@ -4361,7 +4361,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: am/is/are + V-ing]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: am/is/are + V-ing]"
     },
     {
       "id": "lesson-06-present-continuous-challenge-9",
@@ -4405,7 +4405,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: am/is/are + V-ing]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: am/is/are + V-ing]"
     },
     {
       "id": "lesson-06-present-continuous-challenge-10",
@@ -4450,7 +4450,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: am/is/are + V-ing]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: am/is/are + V-ing]"
     }
   ],
   "lesson-07-past-simple": [
@@ -4470,7 +4470,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 2,
@@ -4478,7 +4478,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 3,
@@ -4486,7 +4486,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 4,
@@ -4494,31 +4494,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: did, V2)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: did, V2]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: did, V2]"
       },
       "vocabulary": [
         {
@@ -4571,7 +4571,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 2,
@@ -4579,7 +4579,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 3,
@@ -4587,7 +4587,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 4,
@@ -4595,31 +4595,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: did, V2)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: did, V2]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: did, V2]"
       },
       "vocabulary": [
         {
@@ -4672,7 +4672,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 2,
@@ -4680,7 +4680,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 3,
@@ -4688,7 +4688,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 4,
@@ -4696,31 +4696,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: did, V2)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: did, V2]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: did, V2]"
       },
       "vocabulary": [
         {
@@ -4772,8 +4772,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: did, V2)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 2,
@@ -4781,7 +4781,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 3,
@@ -4789,7 +4789,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 4,
@@ -4797,31 +4797,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: did, V2)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: did, V2]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: did, V2]"
       },
       "vocabulary": [
         {
@@ -4838,7 +4838,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -4864,33 +4864,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Past Simple: Finished Events)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতের সমাপ্ত ঘটনা ও গতকালের গল্প]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতের সমাপ্ত ঘটনা ও গতকালের গল্প]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: did, V2)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: did, V2)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: did, V2)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: did, V2)"
         },
         {
           "step": 4,
@@ -4898,31 +4898,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: did, V2)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: did, V2)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: did, V2]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: did, V2]"
       },
       "vocabulary": [
         {
@@ -5002,7 +5002,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: did, V2]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: did, V2]"
     },
     {
       "id": "lesson-07-past-simple-challenge-7",
@@ -5010,7 +5010,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Past Simple: Finished Events)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [অতীতের সমাপ্ত ঘটনা ও গতকালের গল্প]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [অতীতের সমাপ্ত ঘটনা ও গতকালের গল্প]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -5046,8 +5046,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: did, V2]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: did, V2]"
     },
     {
       "id": "lesson-07-past-simple-challenge-8",
@@ -5092,7 +5092,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: did, V2]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: did, V2]"
     },
     {
       "id": "lesson-07-past-simple-challenge-9",
@@ -5136,7 +5136,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: did, V2]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: did, V2]"
     },
     {
       "id": "lesson-07-past-simple-challenge-10",
@@ -5181,7 +5181,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: did, V2]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: did, V2]"
     }
   ],
   "lesson-08-present-perfect": [
@@ -5201,7 +5201,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 2,
@@ -5209,7 +5209,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 3,
@@ -5217,7 +5217,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 4,
@@ -5225,31 +5225,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: have/has + V3]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: have/has + V3]"
       },
       "vocabulary": [
         {
@@ -5302,7 +5302,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 2,
@@ -5310,7 +5310,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 3,
@@ -5318,7 +5318,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 4,
@@ -5326,31 +5326,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: have/has + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: have/has + V3]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: have/has + V3]"
       },
       "vocabulary": [
         {
@@ -5403,7 +5403,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 2,
@@ -5411,7 +5411,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 3,
@@ -5419,7 +5419,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 4,
@@ -5427,31 +5427,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: have/has + V3]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: have/has + V3]"
       },
       "vocabulary": [
         {
@@ -5503,8 +5503,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 2,
@@ -5512,7 +5512,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 3,
@@ -5520,7 +5520,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 4,
@@ -5528,31 +5528,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: have/has + V3]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: have/has + V3]"
       },
       "vocabulary": [
         {
@@ -5569,7 +5569,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -5595,33 +5595,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Present Perfect: have / has + V3)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [কাজ শেষ কিন্তু তার প্রভাব বা অভিজ্ঞতা বর্তমান]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [কাজ শেষ কিন্তু তার প্রভাব বা অভিজ্ঞতা বর্তমান]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         },
         {
           "step": 4,
@@ -5629,31 +5629,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: have/has + V3)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: have/has + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: have/has + V3]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: have/has + V3]"
       },
       "vocabulary": [
         {
@@ -5733,7 +5733,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: have/has + V3]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: have/has + V3]"
     },
     {
       "id": "lesson-08-present-perfect-challenge-7",
@@ -5741,7 +5741,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Present Perfect: have / has + V3)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [কাজ শেষ কিন্তু তার প্রভাব বা অভিজ্ঞতা বর্তমান]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [কাজ শেষ কিন্তু তার প্রভাব বা অভিজ্ঞতা বর্তমান]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -5777,8 +5777,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: have/has + V3]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: have/has + V3]"
     },
     {
       "id": "lesson-08-present-perfect-challenge-8",
@@ -5823,7 +5823,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: have/has + V3]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: have/has + V3]"
     },
     {
       "id": "lesson-08-present-perfect-challenge-9",
@@ -5867,7 +5867,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: have/has + V3]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: have/has + V3]"
     },
     {
       "id": "lesson-08-present-perfect-challenge-10",
@@ -5912,7 +5912,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: have/has + V3]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: have/has + V3]"
     }
   ],
   "lesson-09-future-simple": [
@@ -5932,7 +5932,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 2,
@@ -5940,7 +5940,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 3,
@@ -5948,7 +5948,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 4,
@@ -5956,31 +5956,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: will, be going to]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: will, be going to]"
       },
       "vocabulary": [
         {
@@ -6033,7 +6033,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 2,
@@ -6041,7 +6041,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 3,
@@ -6049,7 +6049,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 4,
@@ -6057,31 +6057,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: will, be going to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: will, be going to]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: will, be going to]"
       },
       "vocabulary": [
         {
@@ -6134,7 +6134,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 2,
@@ -6142,7 +6142,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 3,
@@ -6150,7 +6150,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 4,
@@ -6158,31 +6158,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: will, be going to]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: will, be going to]"
       },
       "vocabulary": [
         {
@@ -6234,8 +6234,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 2,
@@ -6243,7 +6243,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 3,
@@ -6251,7 +6251,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 4,
@@ -6259,31 +6259,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: will, be going to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: will, be going to]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: will, be going to]"
       },
       "vocabulary": [
         {
@@ -6300,7 +6300,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -6326,33 +6326,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Future: will vs be going to)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [ভবিষ্যত পরিকল্পনা ও তাৎক্ষণিক সিদ্ধান্ত]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [ভবিষ্যত পরিকল্পনা ও তাৎক্ষণিক সিদ্ধান্ত]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: will, be going to)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         },
         {
           "step": 4,
@@ -6360,31 +6360,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: will, be going to)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: will, be going to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: will, be going to]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: will, be going to]"
       },
       "vocabulary": [
         {
@@ -6464,7 +6464,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: will, be going to]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: will, be going to]"
     },
     {
       "id": "lesson-09-future-simple-challenge-7",
@@ -6472,7 +6472,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Future: will vs be going to)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [ভবিষ্যত পরিকল্পনা ও তাৎক্ষণিক সিদ্ধান্ত]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [ভবিষ্যত পরিকল্পনা ও তাৎক্ষণিক সিদ্ধান্ত]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -6508,8 +6508,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: will, be going to]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: will, be going to]"
     },
     {
       "id": "lesson-09-future-simple-challenge-8",
@@ -6554,7 +6554,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: will, be going to]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: will, be going to]"
     },
     {
       "id": "lesson-09-future-simple-challenge-9",
@@ -6598,7 +6598,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: will, be going to]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: will, be going to]"
     },
     {
       "id": "lesson-09-future-simple-challenge-10",
@@ -6643,7 +6643,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: will, be going to]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: will, be going to]"
     }
   ],
   "lesson-10-can-could": [
@@ -6663,7 +6663,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 2,
@@ -6671,7 +6671,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 3,
@@ -6679,7 +6679,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 4,
@@ -6687,31 +6687,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: can, could)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: can, could]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: can, could]"
       },
       "vocabulary": [
         {
@@ -6764,7 +6764,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 2,
@@ -6772,7 +6772,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 3,
@@ -6780,7 +6780,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 4,
@@ -6788,31 +6788,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: can, could)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: can, could]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: can, could]"
       },
       "vocabulary": [
         {
@@ -6865,7 +6865,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 2,
@@ -6873,7 +6873,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 3,
@@ -6881,7 +6881,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 4,
@@ -6889,31 +6889,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: can, could)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: can, could]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: can, could]"
       },
       "vocabulary": [
         {
@@ -6965,8 +6965,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: can, could)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 2,
@@ -6974,7 +6974,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 3,
@@ -6982,7 +6982,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 4,
@@ -6990,31 +6990,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: can, could)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: can, could]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: can, could]"
       },
       "vocabulary": [
         {
@@ -7031,7 +7031,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -7057,33 +7057,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Ability & Politeness: can vs could)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [সক্ষমতা, সম্ভাবনা ও মার্জিত অনুরোধ]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [সক্ষমতা, সম্ভাবনা ও মার্জিত অনুরোধ]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: can, could)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: can, could)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: can, could)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: can, could)"
         },
         {
           "step": 4,
@@ -7091,31 +7091,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: can, could)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: can, could)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: can, could]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: can, could]"
       },
       "vocabulary": [
         {
@@ -7195,7 +7195,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: can, could]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: can, could]"
     },
     {
       "id": "lesson-10-can-could-challenge-7",
@@ -7203,7 +7203,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Ability & Politeness: can vs could)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [সক্ষমতা, সম্ভাবনা ও মার্জিত অনুরোধ]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [সক্ষমতা, সম্ভাবনা ও মার্জিত অনুরোধ]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -7239,8 +7239,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: can, could]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: can, could]"
     },
     {
       "id": "lesson-10-can-could-challenge-8",
@@ -7285,7 +7285,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: can, could]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: can, could]"
     },
     {
       "id": "lesson-10-can-could-challenge-9",
@@ -7329,7 +7329,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: can, could]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: can, could]"
     },
     {
       "id": "lesson-10-can-could-challenge-10",
@@ -7374,7 +7374,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: can, could]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: can, could]"
     }
   ],
   "lesson-11-should-must": [
@@ -7394,7 +7394,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 2,
@@ -7402,7 +7402,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 3,
@@ -7410,7 +7410,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 4,
@@ -7418,31 +7418,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: should, must, have to]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: should, must, have to]"
       },
       "vocabulary": [
         {
@@ -7495,7 +7495,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 2,
@@ -7503,7 +7503,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 3,
@@ -7511,7 +7511,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 4,
@@ -7519,31 +7519,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: should, must, have to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: should, must, have to]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: should, must, have to]"
       },
       "vocabulary": [
         {
@@ -7596,7 +7596,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 2,
@@ -7604,7 +7604,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 3,
@@ -7612,7 +7612,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 4,
@@ -7620,31 +7620,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: should, must, have to]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: should, must, have to]"
       },
       "vocabulary": [
         {
@@ -7696,8 +7696,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 2,
@@ -7705,7 +7705,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 3,
@@ -7713,7 +7713,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 4,
@@ -7721,31 +7721,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: should, must, have to]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: should, must, have to]"
       },
       "vocabulary": [
         {
@@ -7762,7 +7762,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -7788,33 +7788,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Advice & Obligation: should vs must)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [উপদেশ, করণীয় ও অবশ্য কর্তব্য]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [উপদেশ, করণীয় ও অবশ্য কর্তব্য]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         },
         {
           "step": 4,
@@ -7822,31 +7822,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: should, must, have to)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: should, must, have to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: should, must, have to]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: should, must, have to]"
       },
       "vocabulary": [
         {
@@ -7926,7 +7926,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: should, must, have to]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: should, must, have to]"
     },
     {
       "id": "lesson-11-should-must-challenge-7",
@@ -7934,7 +7934,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Advice & Obligation: should vs must)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [উপদেশ, করণীয় ও অবশ্য কর্তব্য]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [উপদেশ, করণীয় ও অবশ্য কর্তব্য]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -7970,8 +7970,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: should, must, have to]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: should, must, have to]"
     },
     {
       "id": "lesson-11-should-must-challenge-8",
@@ -8016,7 +8016,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: should, must, have to]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: should, must, have to]"
     },
     {
       "id": "lesson-11-should-must-challenge-9",
@@ -8060,7 +8060,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: should, must, have to]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: should, must, have to]"
     },
     {
       "id": "lesson-11-should-must-challenge-10",
@@ -8105,7 +8105,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: should, must, have to]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: should, must, have to]"
     }
   ],
   "lesson-12-would-like": [
@@ -8115,7 +8115,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 1: Morning Routine and A Cup of Tea",
       "titleBn": "গল্প 1: সকালের রুটিন ও এক কাপ চা (Polite Offers & Desires: would like / mind)",
-      "situation": "সকালে ঘুম থেকে ওঠা এবং পরিবারের সাথে চা খাওয়ার অনুভূতি — [ভদ্র প্রস্তাব, চা-কফি অফার ও বিনম্র চাওয়া]",
+      "situation": "সকালে ঘুম থেকে ওঠা এবং পরিবারের সাথে চা খাওয়ার অনুভূতি — [ভদ্র প্রস্তাব, চা-কফি Offer ও বিনম্র চাওয়া]",
       "fullStoryEn": "Every morning brings a fresh start. I enjoy drinking hot milk tea on our balcony. The cool morning breeze is very refreshing. It gives me endless energy for the entire day.",
       "fullStoryBn": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা। আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে দারুণ পছন্দ করি। সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক। এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
       "breakdown": [
@@ -8125,7 +8125,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 2,
@@ -8133,7 +8133,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 3,
@@ -8141,7 +8141,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 4,
@@ -8149,31 +8149,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: would like, would you mind]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: would like, would you mind]"
       },
       "vocabulary": [
         {
@@ -8216,7 +8216,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 2: A Friendly Chat with an Old Colleague",
       "titleBn": "গল্প 2: পুরোনো সহকর্মীর সাথে একটি অমায়িক আড্ডা (Polite Offers & Desires: would like / mind)",
-      "situation": "অনেকদিন পর কফি শপে পুরোনো সহকর্মীর সাথে দেখা হওয়া — [ভদ্র প্রস্তাব, চা-কফি অফার ও বিনম্র চাওয়া]",
+      "situation": "অনেকদিন পর কফি শপে পুরোনো সহকর্মীর সাথে দেখা হওয়া — [ভদ্র প্রস্তাব, চা-কফি Offer ও বিনম্র চাওয়া]",
       "fullStoryEn": "Yesterday I met my old colleague at a quiet café. We talked about our college memories and new career goals. His advice was deeply encouraging for me. It is truly wonderful to stay connected with true friends.",
       "fullStoryBn": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল। আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম। তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল। প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
       "breakdown": [
@@ -8226,7 +8226,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 2,
@@ -8234,7 +8234,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 3,
@@ -8242,7 +8242,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 4,
@@ -8250,31 +8250,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: would like, would you mind)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: would like, would you mind]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: would like, would you mind]"
       },
       "vocabulary": [
         {
@@ -8317,7 +8317,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 3: Shopping at the Local Supermarket",
       "titleBn": "গল্প 3: স্থানীয় সুপারমার্কেটে কেনাকাটা (Polite Offers & Desires: would like / mind)",
-      "situation": "সাপ্তাহিক বাজার ও পরিবারের জন্য তাজা ফলমূল কেনা — [ভদ্র প্রস্তাব, চা-কফি অফার ও বিনম্র চাওয়া]",
+      "situation": "সাপ্তাহিক বাজার ও পরিবারের জন্য তাজা ফলমূল কেনা — [ভদ্র প্রস্তাব, চা-কফি Offer ও বিনম্র চাওয়া]",
       "fullStoryEn": "On Friday evenings, I go to the local supermarket. The vegetable section has fresh green spinach and red tomatoes. The prices are quite reasonable this week. Preparing a home-cooked meal brings immense joy to my family.",
       "fullStoryBn": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই। সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে। এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত। ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
       "breakdown": [
@@ -8327,7 +8327,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 2,
@@ -8335,7 +8335,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 3,
@@ -8343,7 +8343,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 4,
@@ -8351,31 +8351,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: would like, would you mind]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: would like, would you mind]"
       },
       "vocabulary": [
         {
@@ -8418,7 +8418,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 4: Traveling on the Modern Metro Rail",
       "titleBn": "গল্প 4: আধুনিক মেট্রোরেলে ভ্রমণ (Polite Offers & Desires: would like / mind)",
-      "situation": "শহরের জ্যাম এড়িয়ে মেট্রোরেলে দ্রুত গন্তব্যে পৌঁছানো — [ভদ্র প্রস্তাব, চা-কফি অফার ও বিনম্র চাওয়া]",
+      "situation": "শহরের জ্যাম এড়িয়ে মেট্রোরেলে দ্রুত গন্তব্যে পৌঁছানো — [ভদ্র প্রস্তাব, চা-কফি Offer ও বিনম্র চাওয়া]",
       "fullStoryEn": "The new metro rail has made our daily commute effortless. The air-conditioned train is clean, fast, and punctual. Commuters can read books or relax comfortably. It saves valuable working hours every single day.",
       "fullStoryBn": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে। শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ। যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন। এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
       "breakdown": [
@@ -8427,8 +8427,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 2,
@@ -8436,7 +8436,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 3,
@@ -8444,7 +8444,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 4,
@@ -8452,31 +8452,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: would like, would you mind]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: would like, would you mind]"
       },
       "vocabulary": [
         {
@@ -8493,7 +8493,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -8519,33 +8519,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Polite Offers & Desires: would like / mind)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [ভদ্র প্রস্তাব, চা-কফি অফার ও বিনম্র চাওয়া]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [ভদ্র প্রস্তাব, চা-কফি Offer ও বিনম্র চাওয়া]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         },
         {
           "step": 4,
@@ -8553,31 +8553,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: would like, would you mind)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: would like, would you mind)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: would like, would you mind]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: would like, would you mind]"
       },
       "vocabulary": [
         {
@@ -8620,7 +8620,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 6: Practice 6: Rain in Dhaka City",
       "titleBn": "গল্প 6: অনুশীলন ৬: ঢাকা শহরে এক পশলা বৃষ্টি (Polite Offers & Desires: would like / mind)",
-      "situation": "হঠাৎ বৃষ্টিতে শহরের শীতল পরিবেশ ও এক কাপ গরম চায়ের অভিজ্ঞতা — [ভদ্র প্রস্তাব, চা-কফি অফার ও বিনম্র চাওয়া]",
+      "situation": "হঠাৎ বৃষ্টিতে শহরের শীতল পরিবেশ ও এক কাপ গরম চায়ের অভিজ্ঞতা — [ভদ্র প্রস্তাব, চা-কফি Offer ও বিনম্র চাওয়া]",
       "starterEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon...",
       "starterBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল...",
       "challengePlotBn": "ঠান্ডা বাতাস বইতে শুরু করল এবং ভারী বৃষ্টি নামল। গরমের পর মানুষ স্বস্তি পেল। আমি জানালার পাশে বসে গরম খিচুড়ি ও চায়ের কথা ভাবছিলাম। শহরের ধুলোবালি ধুয়ে সবকিছু সতেজ হয়ে উঠল।",
@@ -8657,7 +8657,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: would like, would you mind]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: would like, would you mind]"
     },
     {
       "id": "lesson-12-would-like-challenge-7",
@@ -8665,7 +8665,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Polite Offers & Desires: would like / mind)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [ভদ্র প্রস্তাব, চা-কফি অফার ও বিনম্র চাওয়া]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [ভদ্র প্রস্তাব, চা-কফি Offer ও বিনম্র চাওয়া]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -8701,8 +8701,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: would like, would you mind]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: would like, would you mind]"
     },
     {
       "id": "lesson-12-would-like-challenge-8",
@@ -8710,7 +8710,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 8: Practice 8: Preparing for an International Flight",
       "titleBn": "গল্প 8: অনুশীলন ৮: আন্তর্জাতিক ফ্লাইটের প্রস্তুতি (Polite Offers & Desires: would like / mind)",
-      "situation": "উচ্চশিক্ষার জন্য বিদেশে যাওয়ার আগের রাতের প্রস্তুতি ও পরিবারের অনুভূতি — [ভদ্র প্রস্তাব, চা-কফি অফার ও বিনম্র চাওয়া]",
+      "situation": "উচ্চশিক্ষার জন্য বিদেশে যাওয়ার আগের রাতের প্রস্তুতি ও পরিবারের অনুভূতি — [ভদ্র প্রস্তাব, চা-কফি Offer ও বিনম্র চাওয়া]",
       "starterEn": "With my passport and visa in hand, I checked my luggage one last time...",
       "starterBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম...",
       "challengePlotBn": "সব প্রয়োজনীয় কাগজপত্র ব্যাগে ছিল। আমার মা আমার জন্য বিশেষ খাবার প্যাক করে দিয়েছিলেন। আত্মীয়রা শুভকামনা জানাতে এসেছিল। একটি নতুন দেশের স্বপ্ন দেখার সাথে সাথে দেশকে ছেড়ে যাওয়ার আবেগও কাজ করছিল।",
@@ -8747,7 +8747,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: would like, would you mind]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: would like, would you mind]"
     },
     {
       "id": "lesson-12-would-like-challenge-9",
@@ -8755,7 +8755,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 9: Practice 9: A Weekend Trip to Cox's Bazar",
       "titleBn": "গল্প 9: অনুশীলন ৯: কক্সবাজারে একটি ছুটির ভ্রমণ (Polite Offers & Desires: would like / mind)",
-      "situation": "বিশ্বের দীর্ঘতম সমুদ্র সৈকতে সূর্যাস্ত দেখা ও বন্ধুদের সাথে আনন্দ — [ভদ্র প্রস্তাব, চা-কফি অফার ও বিনম্র চাওয়া]",
+      "situation": "বিশ্বের দীর্ঘতম সমুদ্র সৈকতে সূর্যাস্ত দেখা ও বন্ধুদের সাথে আনন্দ — [ভদ্র প্রস্তাব, চা-কফি Offer ও বিনম্র চাওয়া]",
       "starterEn": "The roar of the ocean waves greeted us the moment we reached the beach...",
       "starterBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল...",
       "challengePlotBn": "বালুকাময় সৈকত জুড়ে সূর্যাস্তের লাল আভা ছড়িয়ে পড়েছিল। আমরা খালি পায়ে হাঁটছিলাম এবং ছবি তুলছিলাম। স্থানীয় সামুদ্রিক মাছের ফ্রাই ছিল অত্যন্ত সুস্বাদু। এই ভ্রমণ আমাদের মানসিক ক্লান্তি পুরোপুরি দূর করে দিয়েছিল।",
@@ -8791,7 +8791,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: would like, would you mind]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: would like, would you mind]"
     },
     {
       "id": "lesson-12-would-like-challenge-10",
@@ -8799,7 +8799,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 10: Practice 10: Building an Early Morning Habit",
       "titleBn": "গল্প 10: অনুশীলন ১০: ভোরে ওঠার অভ্যাস গড়ে তোলা (Polite Offers & Desires: would like / mind)",
-      "situation": "সকালে তাড়াতাড়ি ঘুম থেকে উঠে কীভাবে জীবন সুন্দর ও সুশৃঙ্খল করা যায় — [ভদ্র প্রস্তাব, চা-কফি অফার ও বিনম্র চাওয়া]",
+      "situation": "সকালে তাড়াতাড়ি ঘুম থেকে উঠে কীভাবে জীবন সুন্দর ও সুশৃঙ্খল করা যায় — [ভদ্র প্রস্তাব, চা-কফি Offer ও বিনম্র চাওয়া]",
       "starterEn": "Waking up at 5:30 AM was nearly impossible for me a month ago...",
       "starterBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল...",
       "challengePlotBn": "কিন্তু আমি প্রতিদিন একটু একটু করে সময় এগিয়ে নিয়েছিলাম। ভোরে হালকা ব্যায়াম ও পড়াশোনা আমার মনোযোগ দ্বিগুণ করে দিয়েছে। এখন পুরো দিনটি অনেক বড় মনে হয়। একটি ভালো অভ্যাস মানুষের পুরো জীবনযাত্রাকে বদলে দিতে পারে।",
@@ -8836,7 +8836,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: would like, would you mind]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: would like, would you mind]"
     }
   ],
   "lesson-13-used-to": [
@@ -8856,7 +8856,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 2,
@@ -8864,7 +8864,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 3,
@@ -8872,7 +8872,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 4,
@@ -8880,31 +8880,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: used to, be used to]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: used to, be used to]"
       },
       "vocabulary": [
         {
@@ -8957,7 +8957,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 2,
@@ -8965,7 +8965,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 3,
@@ -8973,7 +8973,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 4,
@@ -8981,31 +8981,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: used to, be used to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: used to, be used to]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: used to, be used to]"
       },
       "vocabulary": [
         {
@@ -9058,7 +9058,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 2,
@@ -9066,7 +9066,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 3,
@@ -9074,7 +9074,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 4,
@@ -9082,31 +9082,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: used to, be used to]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: used to, be used to]"
       },
       "vocabulary": [
         {
@@ -9158,8 +9158,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 2,
@@ -9167,7 +9167,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 3,
@@ -9175,7 +9175,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 4,
@@ -9183,31 +9183,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: used to, be used to]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: used to, be used to]"
       },
       "vocabulary": [
         {
@@ -9224,7 +9224,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -9250,33 +9250,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Habits: used to vs be used to)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতের নিয়মিত অভ্যাস ও নতুন পরিস্থিতিতে অভ্যস্ততা]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতের নিয়মিত অভ্যাস ও নতুন পরিস্থিতিতে অভ্যস্ততা]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         },
         {
           "step": 4,
@@ -9284,31 +9284,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: used to, be used to)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: used to, be used to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: used to, be used to]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: used to, be used to]"
       },
       "vocabulary": [
         {
@@ -9388,7 +9388,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: used to, be used to]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: used to, be used to]"
     },
     {
       "id": "lesson-13-used-to-challenge-7",
@@ -9396,7 +9396,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Habits: used to vs be used to)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [অতীতের নিয়মিত অভ্যাস ও নতুন পরিস্থিতিতে অভ্যস্ততা]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [অতীতের নিয়মিত অভ্যাস ও নতুন পরিস্থিতিতে অভ্যস্ততা]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -9432,8 +9432,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: used to, be used to]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: used to, be used to]"
     },
     {
       "id": "lesson-13-used-to-challenge-8",
@@ -9478,7 +9478,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: used to, be used to]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: used to, be used to]"
     },
     {
       "id": "lesson-13-used-to-challenge-9",
@@ -9522,7 +9522,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: used to, be used to]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: used to, be used to]"
     },
     {
       "id": "lesson-13-used-to-challenge-10",
@@ -9567,7 +9567,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: used to, be used to]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: used to, be used to]"
     }
   ],
   "lesson-14-want-to": [
@@ -9587,7 +9587,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 2,
@@ -9595,7 +9595,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 3,
@@ -9603,7 +9603,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 4,
@@ -9611,31 +9611,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: want to, feel like]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: want to, feel like]"
       },
       "vocabulary": [
         {
@@ -9688,7 +9688,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 2,
@@ -9696,7 +9696,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 3,
@@ -9704,7 +9704,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 4,
@@ -9712,31 +9712,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: want to, feel like)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: want to, feel like]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: want to, feel like]"
       },
       "vocabulary": [
         {
@@ -9789,7 +9789,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 2,
@@ -9797,7 +9797,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 3,
@@ -9805,7 +9805,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 4,
@@ -9813,31 +9813,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: want to, feel like]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: want to, feel like]"
       },
       "vocabulary": [
         {
@@ -9889,8 +9889,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 2,
@@ -9898,7 +9898,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 3,
@@ -9906,7 +9906,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 4,
@@ -9914,31 +9914,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: want to, feel like]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: want to, feel like]"
       },
       "vocabulary": [
         {
@@ -9955,7 +9955,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -9981,33 +9981,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Desires: want to (wanna) vs feel like)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [ইচ্ছা, আকাঙ্ক্ষা ও তাৎক্ষণিক মন চাওয়া]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [ইচ্ছা, আকাঙ্ক্ষা ও তাৎক্ষণিক মন চাওয়া]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         },
         {
           "step": 4,
@@ -10015,31 +10015,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: want to, feel like)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: want to, feel like)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: want to, feel like]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: want to, feel like]"
       },
       "vocabulary": [
         {
@@ -10119,7 +10119,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: want to, feel like]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: want to, feel like]"
     },
     {
       "id": "lesson-14-want-to-challenge-7",
@@ -10127,7 +10127,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Desires: want to (wanna) vs feel like)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [ইচ্ছা, আকাঙ্ক্ষা ও তাৎক্ষণিক মন চাওয়া]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [ইচ্ছা, আকাঙ্ক্ষা ও তাৎক্ষণিক মন চাওয়া]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -10163,8 +10163,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: want to, feel like]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: want to, feel like]"
     },
     {
       "id": "lesson-14-want-to-challenge-8",
@@ -10209,7 +10209,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: want to, feel like]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: want to, feel like]"
     },
     {
       "id": "lesson-14-want-to-challenge-9",
@@ -10253,7 +10253,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: want to, feel like]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: want to, feel like]"
     },
     {
       "id": "lesson-14-want-to-challenge-10",
@@ -10298,7 +10298,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: want to, feel like]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: want to, feel like]"
     }
   ],
   "lesson-15-it-takes": [
@@ -10318,7 +10318,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 2,
@@ -10326,7 +10326,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 3,
@@ -10334,7 +10334,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 4,
@@ -10342,31 +10342,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: it takes, it took]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: it takes, it took]"
       },
       "vocabulary": [
         {
@@ -10419,7 +10419,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 2,
@@ -10427,7 +10427,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 3,
@@ -10435,7 +10435,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 4,
@@ -10443,31 +10443,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: it takes, it took)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: it takes, it took]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: it takes, it took]"
       },
       "vocabulary": [
         {
@@ -10520,7 +10520,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 2,
@@ -10528,7 +10528,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 3,
@@ -10536,7 +10536,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 4,
@@ -10544,31 +10544,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: it takes, it took]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: it takes, it took]"
       },
       "vocabulary": [
         {
@@ -10620,8 +10620,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 2,
@@ -10629,7 +10629,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 3,
@@ -10637,7 +10637,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 4,
@@ -10645,31 +10645,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: it takes, it took]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: it takes, it took]"
       },
       "vocabulary": [
         {
@@ -10686,7 +10686,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -10712,33 +10712,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Time & Duration: It takes to do)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [কোনো কাজ করতে সময় ও শ্রম পরিমাপ]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [কোনো কাজ করতে সময় ও শ্রম পরিমাপ]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         },
         {
           "step": 4,
@@ -10746,31 +10746,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: it takes, it took)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: it takes, it took)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: it takes, it took]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: it takes, it took]"
       },
       "vocabulary": [
         {
@@ -10850,7 +10850,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: it takes, it took]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: it takes, it took]"
     },
     {
       "id": "lesson-15-it-takes-challenge-7",
@@ -10858,7 +10858,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Time & Duration: It takes to do)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [কোনো কাজ করতে সময় ও শ্রম পরিমাপ]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [কোনো কাজ করতে সময় ও শ্রম পরিমাপ]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -10894,8 +10894,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: it takes, it took]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: it takes, it took]"
     },
     {
       "id": "lesson-15-it-takes-challenge-8",
@@ -10940,7 +10940,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: it takes, it took]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: it takes, it took]"
     },
     {
       "id": "lesson-15-it-takes-challenge-9",
@@ -10984,7 +10984,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: it takes, it took]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: it takes, it took]"
     },
     {
       "id": "lesson-15-it-takes-challenge-10",
@@ -11029,7 +11029,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: it takes, it took]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: it takes, it took]"
     }
   ],
   "lesson-16-present-perfect-continuous": [
@@ -11049,7 +11049,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 2,
@@ -11057,7 +11057,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 3,
@@ -11065,7 +11065,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 4,
@@ -11073,31 +11073,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: have/has been + V-ing]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: have/has been + V-ing]"
       },
       "vocabulary": [
         {
@@ -11150,7 +11150,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 2,
@@ -11158,7 +11158,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 3,
@@ -11166,7 +11166,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 4,
@@ -11174,31 +11174,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: have/has been + V-ing]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: have/has been + V-ing]"
       },
       "vocabulary": [
         {
@@ -11251,7 +11251,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 2,
@@ -11259,7 +11259,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 3,
@@ -11267,7 +11267,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 4,
@@ -11275,31 +11275,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: have/has been + V-ing]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: have/has been + V-ing]"
       },
       "vocabulary": [
         {
@@ -11351,8 +11351,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 2,
@@ -11360,7 +11360,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 3,
@@ -11368,7 +11368,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 4,
@@ -11376,31 +11376,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: have/has been + V-ing]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: have/has been + V-ing]"
       },
       "vocabulary": [
         {
@@ -11417,7 +11417,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -11443,33 +11443,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Present Perfect Continuous: have/has been + V-ing)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতে শুরু হয়ে এখনো চলা কাজ (Since & For)]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতে শুরু হয়ে এখনো চলা কাজ (Since & For)]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         },
         {
           "step": 4,
@@ -11477,31 +11477,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: have/has been + V-ing)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: have/has been + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: have/has been + V-ing]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: have/has been + V-ing]"
       },
       "vocabulary": [
         {
@@ -11581,7 +11581,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: have/has been + V-ing]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: have/has been + V-ing]"
     },
     {
       "id": "lesson-16-present-perfect-continuous-challenge-7",
@@ -11589,7 +11589,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Present Perfect Continuous: have/has been + V-ing)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [অতীতে শুরু হয়ে এখনো চলা কাজ (Since & For)]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [অতীতে শুরু হয়ে এখনো চলা কাজ (Since & For)]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -11625,8 +11625,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: have/has been + V-ing]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: have/has been + V-ing]"
     },
     {
       "id": "lesson-16-present-perfect-continuous-challenge-8",
@@ -11671,7 +11671,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: have/has been + V-ing]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: have/has been + V-ing]"
     },
     {
       "id": "lesson-16-present-perfect-continuous-challenge-9",
@@ -11715,7 +11715,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: have/has been + V-ing]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: have/has been + V-ing]"
     },
     {
       "id": "lesson-16-present-perfect-continuous-challenge-10",
@@ -11760,7 +11760,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: have/has been + V-ing]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: have/has been + V-ing]"
     }
   ],
   "lesson-17-tense-compare-continuous-perfect": [
@@ -11780,7 +11780,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 2,
@@ -11788,7 +11788,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 3,
@@ -11796,7 +11796,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 4,
@@ -11804,31 +11804,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: am doing vs have been doing]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: am doing vs have been doing]"
       },
       "vocabulary": [
         {
@@ -11881,7 +11881,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 2,
@@ -11889,7 +11889,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 3,
@@ -11897,7 +11897,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 4,
@@ -11905,31 +11905,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: am doing vs have been doing]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: am doing vs have been doing]"
       },
       "vocabulary": [
         {
@@ -11982,7 +11982,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 2,
@@ -11990,7 +11990,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 3,
@@ -11998,7 +11998,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 4,
@@ -12006,31 +12006,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: am doing vs have been doing]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: am doing vs have been doing]"
       },
       "vocabulary": [
         {
@@ -12082,8 +12082,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 2,
@@ -12091,7 +12091,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 3,
@@ -12099,7 +12099,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 4,
@@ -12107,31 +12107,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: am doing vs have been doing]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: am doing vs have been doing]"
       },
       "vocabulary": [
         {
@@ -12148,7 +12148,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -12174,33 +12174,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Continuous vs Perfect Continuous)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [মুহূর্তের কাজ বনাম ২ ঘণ্টা ধরে চলা কাজের পার্থক্য]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [মুহূর্তের কাজ বনাম ২ ঘণ্টা ধরে চলা কাজের পার্থক্য]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         },
         {
           "step": 4,
@@ -12208,31 +12208,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: am doing vs have been doing)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: am doing vs have been doing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: am doing vs have been doing]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: am doing vs have been doing]"
       },
       "vocabulary": [
         {
@@ -12312,7 +12312,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: am doing vs have been doing]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: am doing vs have been doing]"
     },
     {
       "id": "lesson-17-tense-compare-continuous-perfect-challenge-7",
@@ -12320,7 +12320,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Continuous vs Perfect Continuous)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [মুহূর্তের কাজ বনাম ২ ঘণ্টা ধরে চলা কাজের পার্থক্য]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [মুহূর্তের কাজ বনাম ২ ঘণ্টা ধরে চলা কাজের পার্থক্য]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -12356,8 +12356,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: am doing vs have been doing]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: am doing vs have been doing]"
     },
     {
       "id": "lesson-17-tense-compare-continuous-perfect-challenge-8",
@@ -12402,7 +12402,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: am doing vs have been doing]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: am doing vs have been doing]"
     },
     {
       "id": "lesson-17-tense-compare-continuous-perfect-challenge-9",
@@ -12446,7 +12446,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: am doing vs have been doing]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: am doing vs have been doing]"
     },
     {
       "id": "lesson-17-tense-compare-continuous-perfect-challenge-10",
@@ -12491,7 +12491,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: am doing vs have been doing]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: am doing vs have been doing]"
     }
   ],
   "lesson-18-tense-compare-present-perfect-past-simple": [
@@ -12511,7 +12511,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 2,
@@ -12519,7 +12519,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 3,
@@ -12527,7 +12527,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 4,
@@ -12535,31 +12535,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: have done vs did]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: have done vs did]"
       },
       "vocabulary": [
         {
@@ -12612,7 +12612,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 2,
@@ -12620,7 +12620,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 3,
@@ -12628,7 +12628,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 4,
@@ -12636,31 +12636,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: have done vs did)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: have done vs did]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: have done vs did]"
       },
       "vocabulary": [
         {
@@ -12713,7 +12713,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 2,
@@ -12721,7 +12721,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 3,
@@ -12729,7 +12729,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 4,
@@ -12737,31 +12737,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: have done vs did]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: have done vs did]"
       },
       "vocabulary": [
         {
@@ -12813,8 +12813,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 2,
@@ -12822,7 +12822,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 3,
@@ -12830,7 +12830,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 4,
@@ -12838,31 +12838,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: have done vs did)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: have done vs did]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: have done vs did]"
       },
       "vocabulary": [
         {
@@ -12879,7 +12879,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -12905,33 +12905,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Present Perfect vs Past Simple)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [নির্দিষ্ট অতীত (yesterday) বনাম বর্তমান প্রভাব (I have seen)]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [নির্দিষ্ট অতীত (yesterday) বনাম বর্তমান প্রভাব (I have seen)]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: have done vs did)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         },
         {
           "step": 4,
@@ -12939,31 +12939,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: have done vs did)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: have done vs did)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: have done vs did]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: have done vs did]"
       },
       "vocabulary": [
         {
@@ -13043,7 +13043,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: have done vs did]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: have done vs did]"
     },
     {
       "id": "lesson-18-tense-compare-present-perfect-past-simple-challenge-7",
@@ -13051,7 +13051,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Present Perfect vs Past Simple)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [নির্দিষ্ট অতীত (yesterday) বনাম বর্তমান প্রভাব (I have seen)]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [নির্দিষ্ট অতীত (yesterday) বনাম বর্তমান প্রভাব (I have seen)]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -13087,8 +13087,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: have done vs did]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: have done vs did]"
     },
     {
       "id": "lesson-18-tense-compare-present-perfect-past-simple-challenge-8",
@@ -13133,7 +13133,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: have done vs did]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: have done vs did]"
     },
     {
       "id": "lesson-18-tense-compare-present-perfect-past-simple-challenge-9",
@@ -13177,7 +13177,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: have done vs did]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: have done vs did]"
     },
     {
       "id": "lesson-18-tense-compare-present-perfect-past-simple-challenge-10",
@@ -13222,7 +13222,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: have done vs did]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: have done vs did]"
     }
   ],
   "lesson-19-past-continuous": [
@@ -13242,7 +13242,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 2,
@@ -13250,7 +13250,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 3,
@@ -13258,7 +13258,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 4,
@@ -13266,31 +13266,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: was/were + V-ing]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: was/were + V-ing]"
       },
       "vocabulary": [
         {
@@ -13343,7 +13343,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 2,
@@ -13351,7 +13351,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 3,
@@ -13359,7 +13359,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 4,
@@ -13367,31 +13367,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: was/were + V-ing]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: was/were + V-ing]"
       },
       "vocabulary": [
         {
@@ -13444,7 +13444,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 2,
@@ -13452,7 +13452,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 3,
@@ -13460,7 +13460,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 4,
@@ -13468,31 +13468,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: was/were + V-ing]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: was/were + V-ing]"
       },
       "vocabulary": [
         {
@@ -13544,8 +13544,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 2,
@@ -13553,7 +13553,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 3,
@@ -13561,7 +13561,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 4,
@@ -13569,31 +13569,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: was/were + V-ing]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: was/were + V-ing]"
       },
       "vocabulary": [
         {
@@ -13610,7 +13610,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -13636,33 +13636,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Past Continuous: was / were + V-ing)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতে কোনো কাজ চলার সময়ে অন্য কিছু ঘটা (When / While)]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতে কোনো কাজ চলার সময়ে অন্য কিছু ঘটা (When / While)]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         },
         {
           "step": 4,
@@ -13670,31 +13670,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: was/were + V-ing)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: was/were + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: was/were + V-ing]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: was/were + V-ing]"
       },
       "vocabulary": [
         {
@@ -13774,7 +13774,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: was/were + V-ing]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: was/were + V-ing]"
     },
     {
       "id": "lesson-19-past-continuous-challenge-7",
@@ -13782,7 +13782,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Past Continuous: was / were + V-ing)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [অতীতে কোনো কাজ চলার সময়ে অন্য কিছু ঘটা (When / While)]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [অতীতে কোনো কাজ চলার সময়ে অন্য কিছু ঘটা (When / While)]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -13818,8 +13818,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: was/were + V-ing]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: was/were + V-ing]"
     },
     {
       "id": "lesson-19-past-continuous-challenge-8",
@@ -13864,7 +13864,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: was/were + V-ing]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: was/were + V-ing]"
     },
     {
       "id": "lesson-19-past-continuous-challenge-9",
@@ -13908,7 +13908,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: was/were + V-ing]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: was/were + V-ing]"
     },
     {
       "id": "lesson-19-past-continuous-challenge-10",
@@ -13953,7 +13953,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: was/were + V-ing]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: was/were + V-ing]"
     }
   ],
   "lesson-20-past-perfect-and-comparison": [
@@ -13973,7 +13973,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 2,
@@ -13981,7 +13981,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 3,
@@ -13989,7 +13989,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 4,
@@ -13997,31 +13997,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: had + V3 vs did]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: had + V3 vs did]"
       },
       "vocabulary": [
         {
@@ -14074,7 +14074,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 2,
@@ -14082,7 +14082,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 3,
@@ -14090,7 +14090,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 4,
@@ -14098,31 +14098,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: had + V3 vs did]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: had + V3 vs did]"
       },
       "vocabulary": [
         {
@@ -14175,7 +14175,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 2,
@@ -14183,7 +14183,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 3,
@@ -14191,7 +14191,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 4,
@@ -14199,31 +14199,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: had + V3 vs did]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: had + V3 vs did]"
       },
       "vocabulary": [
         {
@@ -14275,8 +14275,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 2,
@@ -14284,7 +14284,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 3,
@@ -14292,7 +14292,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 4,
@@ -14300,31 +14300,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: had + V3 vs did]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: had + V3 vs did]"
       },
       "vocabulary": [
         {
@@ -14341,7 +14341,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -14367,33 +14367,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Past Perfect & Comparison (had + V3))",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতের দুটি কাজের মধ্যে আগের কাজ (Before / After)]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতের দুটি কাজের মধ্যে আগের কাজ (Before / After)]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         },
         {
           "step": 4,
@@ -14401,31 +14401,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: had + V3 vs did)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: had + V3 vs did)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: had + V3 vs did]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: had + V3 vs did]"
       },
       "vocabulary": [
         {
@@ -14505,7 +14505,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: had + V3 vs did]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: had + V3 vs did]"
     },
     {
       "id": "lesson-20-past-perfect-and-comparison-challenge-7",
@@ -14513,7 +14513,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Past Perfect & Comparison (had + V3))",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [অতীতের দুটি কাজের মধ্যে আগের কাজ (Before / After)]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [অতীতের দুটি কাজের মধ্যে আগের কাজ (Before / After)]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -14549,8 +14549,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: had + V3 vs did]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: had + V3 vs did]"
     },
     {
       "id": "lesson-20-past-perfect-and-comparison-challenge-8",
@@ -14595,7 +14595,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: had + V3 vs did]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: had + V3 vs did]"
     },
     {
       "id": "lesson-20-past-perfect-and-comparison-challenge-9",
@@ -14639,7 +14639,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: had + V3 vs did]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: had + V3 vs did]"
     },
     {
       "id": "lesson-20-past-perfect-and-comparison-challenge-10",
@@ -14684,7 +14684,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: had + V3 vs did]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: had + V3 vs did]"
     }
   ],
   "lesson-21-past-perfect-continuous": [
@@ -14704,7 +14704,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 2,
@@ -14712,7 +14712,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 3,
@@ -14720,7 +14720,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 4,
@@ -14728,31 +14728,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: had been + V-ing]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: had been + V-ing]"
       },
       "vocabulary": [
         {
@@ -14805,7 +14805,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 2,
@@ -14813,7 +14813,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 3,
@@ -14821,7 +14821,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 4,
@@ -14829,31 +14829,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: had been + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: had been + V-ing]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: had been + V-ing]"
       },
       "vocabulary": [
         {
@@ -14906,7 +14906,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 2,
@@ -14914,7 +14914,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 3,
@@ -14922,7 +14922,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 4,
@@ -14930,31 +14930,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: had been + V-ing]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: had been + V-ing]"
       },
       "vocabulary": [
         {
@@ -15006,8 +15006,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 2,
@@ -15015,7 +15015,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 3,
@@ -15023,7 +15023,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 4,
@@ -15031,31 +15031,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: had been + V-ing]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: had been + V-ing]"
       },
       "vocabulary": [
         {
@@ -15072,7 +15072,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -15098,33 +15098,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Past Perfect Continuous: had been + V-ing)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতের নির্দিষ্ট সময়ের আগ পর্যন্ত কোনো কাজ কতক্ষণ চলছিল]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [অতীতের নির্দিষ্ট সময়ের আগ পর্যন্ত কোনো কাজ কতক্ষণ চলছিল]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         },
         {
           "step": 4,
@@ -15132,31 +15132,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: had been + V-ing)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: had been + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: had been + V-ing]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: had been + V-ing]"
       },
       "vocabulary": [
         {
@@ -15236,7 +15236,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: had been + V-ing]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: had been + V-ing]"
     },
     {
       "id": "lesson-21-past-perfect-continuous-challenge-7",
@@ -15244,7 +15244,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Past Perfect Continuous: had been + V-ing)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [অতীতের নির্দিষ্ট সময়ের আগ পর্যন্ত কোনো কাজ কতক্ষণ চলছিল]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [অতীতের নির্দিষ্ট সময়ের আগ পর্যন্ত কোনো কাজ কতক্ষণ চলছিল]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -15280,8 +15280,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: had been + V-ing]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: had been + V-ing]"
     },
     {
       "id": "lesson-21-past-perfect-continuous-challenge-8",
@@ -15326,7 +15326,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: had been + V-ing]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: had been + V-ing]"
     },
     {
       "id": "lesson-21-past-perfect-continuous-challenge-9",
@@ -15370,7 +15370,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: had been + V-ing]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: had been + V-ing]"
     },
     {
       "id": "lesson-21-past-perfect-continuous-challenge-10",
@@ -15415,7 +15415,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: had been + V-ing]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: had been + V-ing]"
     }
   ],
   "lesson-22-future-continuous": [
@@ -15435,7 +15435,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 2,
@@ -15443,7 +15443,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 3,
@@ -15451,7 +15451,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 4,
@@ -15459,31 +15459,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: will be + V-ing]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: will be + V-ing]"
       },
       "vocabulary": [
         {
@@ -15536,7 +15536,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 2,
@@ -15544,7 +15544,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 3,
@@ -15552,7 +15552,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 4,
@@ -15560,31 +15560,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: will be + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: will be + V-ing]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: will be + V-ing]"
       },
       "vocabulary": [
         {
@@ -15637,7 +15637,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 2,
@@ -15645,7 +15645,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 3,
@@ -15653,7 +15653,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 4,
@@ -15661,31 +15661,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: will be + V-ing]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: will be + V-ing]"
       },
       "vocabulary": [
         {
@@ -15737,8 +15737,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 2,
@@ -15746,7 +15746,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 3,
@@ -15754,7 +15754,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 4,
@@ -15762,31 +15762,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: will be + V-ing]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: will be + V-ing]"
       },
       "vocabulary": [
         {
@@ -15803,7 +15803,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -15829,33 +15829,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Future Continuous: will be + V-ing)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [ভবিষ্যতে কোনো নির্দিষ্ট সময়ে কিছু চলতে থাকবে]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [ভবিষ্যতে কোনো নির্দিষ্ট সময়ে কিছু চলতে থাকবে]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         },
         {
           "step": 4,
@@ -15863,31 +15863,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: will be + V-ing)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: will be + V-ing)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: will be + V-ing]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: will be + V-ing]"
       },
       "vocabulary": [
         {
@@ -15967,7 +15967,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: will be + V-ing]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: will be + V-ing]"
     },
     {
       "id": "lesson-22-future-continuous-challenge-7",
@@ -15975,7 +15975,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Future Continuous: will be + V-ing)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [ভবিষ্যতে কোনো নির্দিষ্ট সময়ে কিছু চলতে থাকবে]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [ভবিষ্যতে কোনো নির্দিষ্ট সময়ে কিছু চলতে থাকবে]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -16011,8 +16011,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: will be + V-ing]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: will be + V-ing]"
     },
     {
       "id": "lesson-22-future-continuous-challenge-8",
@@ -16057,7 +16057,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: will be + V-ing]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: will be + V-ing]"
     },
     {
       "id": "lesson-22-future-continuous-challenge-9",
@@ -16101,7 +16101,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: will be + V-ing]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: will be + V-ing]"
     },
     {
       "id": "lesson-22-future-continuous-challenge-10",
@@ -16146,7 +16146,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: will be + V-ing]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: will be + V-ing]"
     }
   ],
   "lesson-23-future-perfect-and-continuous": [
@@ -16166,7 +16166,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 2,
@@ -16174,7 +16174,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 3,
@@ -16182,7 +16182,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 4,
@@ -16190,31 +16190,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: will have + V3]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: will have + V3]"
       },
       "vocabulary": [
         {
@@ -16267,7 +16267,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 2,
@@ -16275,7 +16275,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 3,
@@ -16283,7 +16283,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 4,
@@ -16291,31 +16291,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: will have + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: will have + V3]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: will have + V3]"
       },
       "vocabulary": [
         {
@@ -16368,7 +16368,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 2,
@@ -16376,7 +16376,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 3,
@@ -16384,7 +16384,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 4,
@@ -16392,31 +16392,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: will have + V3]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: will have + V3]"
       },
       "vocabulary": [
         {
@@ -16468,8 +16468,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 2,
@@ -16477,7 +16477,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 3,
@@ -16485,7 +16485,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 4,
@@ -16493,31 +16493,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: will have + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: will have + V3]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: will have + V3]"
       },
       "vocabulary": [
         {
@@ -16534,7 +16534,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -16560,33 +16560,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Future Perfect: will have + V3)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [ভবিষ্যতের নির্দিষ্ট সময়ের মধ্যে কোনো কাজ সম্পন্ন হয়ে থাকা]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [ভবিষ্যতের নির্দিষ্ট সময়ের মধ্যে কোনো কাজ সম্পন্ন হয়ে থাকা]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: will have + V3)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         },
         {
           "step": 4,
@@ -16594,31 +16594,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: will have + V3)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: will have + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: will have + V3]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: will have + V3]"
       },
       "vocabulary": [
         {
@@ -16698,7 +16698,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: will have + V3]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: will have + V3]"
     },
     {
       "id": "lesson-23-future-perfect-and-continuous-challenge-7",
@@ -16706,7 +16706,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Future Perfect: will have + V3)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [ভবিষ্যতের নির্দিষ্ট সময়ের মধ্যে কোনো কাজ সম্পন্ন হয়ে থাকা]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [ভবিষ্যতের নির্দিষ্ট সময়ের মধ্যে কোনো কাজ সম্পন্ন হয়ে থাকা]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -16742,8 +16742,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: will have + V3]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: will have + V3]"
     },
     {
       "id": "lesson-23-future-perfect-and-continuous-challenge-8",
@@ -16788,7 +16788,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: will have + V3]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: will have + V3]"
     },
     {
       "id": "lesson-23-future-perfect-and-continuous-challenge-9",
@@ -16832,7 +16832,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: will have + V3]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: will have + V3]"
     },
     {
       "id": "lesson-23-future-perfect-and-continuous-challenge-10",
@@ -16877,7 +16877,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: will have + V3]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: will have + V3]"
     }
   ],
   "lesson-24-complete-modals": [
@@ -16897,7 +16897,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 2,
@@ -16905,7 +16905,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 3,
@@ -16913,7 +16913,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 4,
@@ -16921,31 +16921,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: may, might, must, ought to]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: may, might, must, ought to]"
       },
       "vocabulary": [
         {
@@ -16998,7 +16998,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 2,
@@ -17006,7 +17006,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 3,
@@ -17014,7 +17014,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 4,
@@ -17022,31 +17022,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: may, might, must, ought to]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: may, might, must, ought to]"
       },
       "vocabulary": [
         {
@@ -17099,7 +17099,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 2,
@@ -17107,7 +17107,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 3,
@@ -17115,7 +17115,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 4,
@@ -17123,31 +17123,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: may, might, must, ought to]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: may, might, must, ought to]"
       },
       "vocabulary": [
         {
@@ -17199,8 +17199,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 2,
@@ -17208,7 +17208,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 3,
@@ -17216,7 +17216,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 4,
@@ -17224,31 +17224,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: may, might, must, ought to]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: may, might, must, ought to]"
       },
       "vocabulary": [
         {
@@ -17265,7 +17265,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -17291,33 +17291,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (All Modals Mastery (May, Might, Must, Ought to))",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [সম্ভাবনা, নিশ্চয়তা, অনুমতি ও নৈতিক দায়িত্ব]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [সম্ভাবনা, নিশ্চয়তা, অনুমতি ও নৈতিক দায়িত্ব]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         },
         {
           "step": 4,
@@ -17325,31 +17325,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: may, might, must, ought to)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: may, might, must, ought to)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: may, might, must, ought to]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: may, might, must, ought to]"
       },
       "vocabulary": [
         {
@@ -17429,7 +17429,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: may, might, must, ought to]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: may, might, must, ought to]"
     },
     {
       "id": "lesson-24-complete-modals-challenge-7",
@@ -17437,7 +17437,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (All Modals Mastery (May, Might, Must, Ought to))",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [সম্ভাবনা, নিশ্চয়তা, অনুমতি ও নৈতিক দায়িত্ব]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [সম্ভাবনা, নিশ্চয়তা, অনুমতি ও নৈতিক দায়িত্ব]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -17473,8 +17473,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: may, might, must, ought to]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: may, might, must, ought to]"
     },
     {
       "id": "lesson-24-complete-modals-challenge-8",
@@ -17519,7 +17519,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: may, might, must, ought to]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: may, might, must, ought to]"
     },
     {
       "id": "lesson-24-complete-modals-challenge-9",
@@ -17563,7 +17563,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: may, might, must, ought to]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: may, might, must, ought to]"
     },
     {
       "id": "lesson-24-complete-modals-challenge-10",
@@ -17608,7 +17608,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: may, might, must, ought to]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: may, might, must, ought to]"
     }
   ],
   "lesson-25-be-being-been": [
@@ -17628,7 +17628,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 2,
@@ -17636,7 +17636,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 3,
@@ -17644,7 +17644,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 4,
@@ -17652,31 +17652,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: be, being, been]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: be, being, been]"
       },
       "vocabulary": [
         {
@@ -17729,7 +17729,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 2,
@@ -17737,7 +17737,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 3,
@@ -17745,7 +17745,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 4,
@@ -17753,31 +17753,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: be, being, been)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: be, being, been]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: be, being, been]"
       },
       "vocabulary": [
         {
@@ -17830,7 +17830,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 2,
@@ -17838,7 +17838,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 3,
@@ -17846,7 +17846,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 4,
@@ -17854,31 +17854,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: be, being, been]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: be, being, been]"
       },
       "vocabulary": [
         {
@@ -17930,8 +17930,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 2,
@@ -17939,7 +17939,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 3,
@@ -17947,7 +17947,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 4,
@@ -17955,31 +17955,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: be, being, been)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: be, being, been]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: be, being, been]"
       },
       "vocabulary": [
         {
@@ -17996,7 +17996,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -18022,33 +18022,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (The Master Guide: Be, Being, Been)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [হওয়া (Be), হওয়া অবস্থায় (Being), হয়েছে/ঘুরে আসা (Been)]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [হওয়া (Be), হওয়া অবস্থায় (Being), হয়েছে/ঘুরে আসা (Been)]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: be, being, been)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         },
         {
           "step": 4,
@@ -18056,31 +18056,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: be, being, been)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: be, being, been)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: be, being, been]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: be, being, been]"
       },
       "vocabulary": [
         {
@@ -18160,7 +18160,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: be, being, been]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: be, being, been]"
     },
     {
       "id": "lesson-25-be-being-been-challenge-7",
@@ -18168,7 +18168,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (The Master Guide: Be, Being, Been)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [হওয়া (Be), হওয়া অবস্থায় (Being), হয়েছে/ঘুরে আসা (Been)]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [হওয়া (Be), হওয়া অবস্থায় (Being), হয়েছে/ঘুরে আসা (Been)]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -18204,8 +18204,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: be, being, been]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: be, being, been]"
     },
     {
       "id": "lesson-25-be-being-been-challenge-8",
@@ -18250,7 +18250,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: be, being, been]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: be, being, been]"
     },
     {
       "id": "lesson-25-be-being-been-challenge-9",
@@ -18294,7 +18294,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: be, being, been]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: be, being, been]"
     },
     {
       "id": "lesson-25-be-being-been-challenge-10",
@@ -18339,7 +18339,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: be, being, been]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: be, being, been]"
     }
   ],
   "lesson-26-conditionals": [
@@ -18359,7 +18359,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 2,
@@ -18367,7 +18367,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 3,
@@ -18375,7 +18375,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 4,
@@ -18383,31 +18383,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: If + condition)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: If + condition]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: If + condition]"
       },
       "vocabulary": [
         {
@@ -18460,7 +18460,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 2,
@@ -18468,7 +18468,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 3,
@@ -18476,7 +18476,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 4,
@@ -18484,31 +18484,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: If + condition)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: If + condition]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: If + condition]"
       },
       "vocabulary": [
         {
@@ -18561,7 +18561,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 2,
@@ -18569,7 +18569,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 3,
@@ -18577,7 +18577,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 4,
@@ -18585,31 +18585,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: If + condition)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: If + condition]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: If + condition]"
       },
       "vocabulary": [
         {
@@ -18661,8 +18661,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: If + condition)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 2,
@@ -18670,7 +18670,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 3,
@@ -18678,7 +18678,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 4,
@@ -18686,31 +18686,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: If + condition)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: If + condition]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: If + condition]"
       },
       "vocabulary": [
         {
@@ -18727,7 +18727,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -18753,33 +18753,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Real-Life Conditionals (0, 1st, 2nd & 3rd))",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [শর্তমূলক বাস্তব ও কাল্পনিক বাক্যসমূহ]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [শর্তমূলক বাস্তব ও কাল্পনিক বাক্যসমূহ]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: If + condition)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: If + condition)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: If + condition)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: If + condition)"
         },
         {
           "step": 4,
@@ -18787,31 +18787,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: If + condition)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: If + condition)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: If + condition]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: If + condition]"
       },
       "vocabulary": [
         {
@@ -18891,7 +18891,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: If + condition]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: If + condition]"
     },
     {
       "id": "lesson-26-conditionals-challenge-7",
@@ -18899,7 +18899,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Real-Life Conditionals (0, 1st, 2nd & 3rd))",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [শর্তমূলক বাস্তব ও কাল্পনিক বাক্যসমূহ]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [শর্তমূলক বাস্তব ও কাল্পনিক বাক্যসমূহ]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -18935,8 +18935,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: If + condition]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: If + condition]"
     },
     {
       "id": "lesson-26-conditionals-challenge-8",
@@ -18981,7 +18981,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: If + condition]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: If + condition]"
     },
     {
       "id": "lesson-26-conditionals-challenge-9",
@@ -19025,7 +19025,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: If + condition]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: If + condition]"
     },
     {
       "id": "lesson-26-conditionals-challenge-10",
@@ -19070,7 +19070,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: If + condition]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: If + condition]"
     }
   ],
   "lesson-27-causative-verbs": [
@@ -19090,7 +19090,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 2,
@@ -19098,7 +19098,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 3,
@@ -19106,7 +19106,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 4,
@@ -19114,31 +19114,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: make, let, have, get, help]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: make, let, have, get, help]"
       },
       "vocabulary": [
         {
@@ -19191,7 +19191,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 2,
@@ -19199,7 +19199,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 3,
@@ -19207,7 +19207,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 4,
@@ -19215,31 +19215,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: make, let, have, get, help]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: make, let, have, get, help]"
       },
       "vocabulary": [
         {
@@ -19292,7 +19292,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 2,
@@ -19300,7 +19300,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 3,
@@ -19308,7 +19308,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 4,
@@ -19316,31 +19316,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: make, let, have, get, help]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: make, let, have, get, help]"
       },
       "vocabulary": [
         {
@@ -19392,8 +19392,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 2,
@@ -19401,7 +19401,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 3,
@@ -19409,7 +19409,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 4,
@@ -19417,31 +19417,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: make, let, have, get, help]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: make, let, have, get, help]"
       },
       "vocabulary": [
         {
@@ -19458,7 +19458,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -19484,33 +19484,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Causative Verbs: Make, Let, Have, Get & Help)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [কাউকে দিয়ে কোনো কাজ করানো বা করার সুযোগ দেওয়া]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [কাউকে দিয়ে কোনো কাজ করানো বা করার সুযোগ দেওয়া]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         },
         {
           "step": 4,
@@ -19518,31 +19518,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: make, let, have, get, help)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: make, let, have, get, help)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: make, let, have, get, help]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: make, let, have, get, help]"
       },
       "vocabulary": [
         {
@@ -19622,7 +19622,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: make, let, have, get, help]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: make, let, have, get, help]"
     },
     {
       "id": "lesson-27-causative-verbs-challenge-7",
@@ -19630,7 +19630,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Causative Verbs: Make, Let, Have, Get & Help)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [কাউকে দিয়ে কোনো কাজ করানো বা করার সুযোগ দেওয়া]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [কাউকে দিয়ে কোনো কাজ করানো বা করার সুযোগ দেওয়া]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -19666,8 +19666,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: make, let, have, get, help]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: make, let, have, get, help]"
     },
     {
       "id": "lesson-27-causative-verbs-challenge-8",
@@ -19712,7 +19712,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: make, let, have, get, help]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: make, let, have, get, help]"
     },
     {
       "id": "lesson-27-causative-verbs-challenge-9",
@@ -19756,7 +19756,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: make, let, have, get, help]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: make, let, have, get, help]"
     },
     {
       "id": "lesson-27-causative-verbs-challenge-10",
@@ -19801,7 +19801,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: make, let, have, get, help]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: make, let, have, get, help]"
     }
   ],
   "lesson-28-passive-speaking": [
@@ -19811,7 +19811,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 1: Morning Routine and A Cup of Tea",
       "titleBn": "গল্প 1: সকালের রুটিন ও এক কাপ চা (Passive Voice in Speaking: am/is/are + V3)",
-      "situation": "সকালে ঘুম থেকে ওঠা এবং পরিবারের সাথে চা খাওয়ার অনুভূতি — [স্পোকেন ইংলিশে যখন কাজের শিকার বা ফলাফল প্রধান]",
+      "situation": "সকালে ঘুম থেকে ওঠা এবং পরিবারের সাথে চা খাওয়ার অনুভূতি — [স্পোকেন English-এ যখন কাজের শিকার বা ফলাফল প্রধান]",
       "fullStoryEn": "Every morning brings a fresh start. I enjoy drinking hot milk tea on our balcony. The cool morning breeze is very refreshing. It gives me endless energy for the entire day.",
       "fullStoryBn": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা। আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে দারুণ পছন্দ করি। সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক। এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
       "breakdown": [
@@ -19821,7 +19821,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রতিটি সকাল নিয়ে আসে এক নতুন সূচনা।",
           "ipa": "/ˈevri ˈmɔːnɪŋ brɪŋz ə freʃ stɑːt/",
           "bn_pron": "এভরি মর্নিং ব্রিংস আ ফ্রেশ স্টার্ট।",
-          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "সাধারণ সত্য বোঝাতে Present Simple এ 'brings' বসেছে। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 2,
@@ -19829,7 +19829,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমি আমাদের বারান্দায় বসে গরম দুধ চা খেতে পছন্দ করি।",
           "ipa": "/aɪ ɪnˈdʒɔɪ ˈdrɪŋkɪŋ hɒt mɪlk tiː ɒn ˈaʊə ˈbælkəni/",
           "bn_pron": "আই এনজয় ড্রিংকিং হট মিল্ক টি অন আওয়ার ব্যালকনি।",
-          "grammarNote": "'enjoy' এর পর পরবর্তী ভার্বের সাথে -ing যুক্ত হয় (drinking)। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "'enjoy' এর পর পরবর্তী Verb-এর সাথে -ing যুক্ত হয় (drinking)। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 3,
@@ -19837,7 +19837,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সকালের স্নিগ্ধ বাতাস ভীষণ সতেজতাদায়ক।",
           "ipa": "/ðə kuːl ˈmɔːnɪŋ briːz ɪz ˈveri rɪˈfreʃɪŋ/",
           "bn_pron": "দ্য কুল মর্নিং ব্রিজ ইজ ভেরি রিফ্রেশিং।",
-          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "বাতাসের গুণ বর্ণনা করতে 'is refreshing' বসেছে। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 4,
@@ -19845,31 +19845,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি আমাকে পুরো দিনের জন্য অফুরন্ত শক্তি জোগায়।",
           "ipa": "/ɪt ɡɪvz miː ˈendləs ˈenədʒi fɔːr ði ɪnˈtaɪə deɪ/",
           "bn_pron": "ইট গিভস মি এন্ডলেস এনার্জি ফর দি এনটায়ার ডে।",
-          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "'It' এর সাথে Verb এ 'gives' এবং পরিমাপ হিসেবে 'endless energy' বসেছে। (এই Lesson-এর ফোকাস: be + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I drink tea.",
           "bn": "আমি চা খাই।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I drink hot milk tea on the balcony.",
           "bn": "আমি বারান্দায় বসে গরম দুধ চা খাই।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I drink hot milk tea on the balcony with my family every morning.",
           "bn": "আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To welcome a productive new day, I drink hot milk tea on the balcony with my family every morning.",
           "bn": "একটি ফলপ্রসূ নতুন দিনকে স্বাগত জানাতে, আমি প্রতিদিন সকালে আমার পরিবারের সাথে বারান্দায় গরম দুধ চা খাই।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [লেসনের বিশেষ প্রয়োগ: be + V3]"
+        "techniqueExplanation": "ধাপ ১: মূল বেস বাক্য (Subject + Verb)। ধাপ ২: স্থান যোগ (on the balcony)। ধাপ ৩: কার সাথে ও কখন যোগ (with family, every morning)। ধাপ ৪: চমৎকার উদ্দেশ্য যোগ (To welcome a productive new day...)। এভাবেই সাধারণ ৩ শব্দের বাক্যকে আকর্ষণীয় বড় বাক্যে রূপান্তর করা যায়। [Lesson-এর বিশেষ প্রয়োগ: be + V3]"
       },
       "vocabulary": [
         {
@@ -19912,7 +19912,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 2: A Friendly Chat with an Old Colleague",
       "titleBn": "গল্প 2: পুরোনো সহকর্মীর সাথে একটি অমায়িক আড্ডা (Passive Voice in Speaking: am/is/are + V3)",
-      "situation": "অনেকদিন পর কফি শপে পুরোনো সহকর্মীর সাথে দেখা হওয়া — [স্পোকেন ইংলিশে যখন কাজের শিকার বা ফলাফল প্রধান]",
+      "situation": "অনেকদিন পর কফি শপে পুরোনো সহকর্মীর সাথে দেখা হওয়া — [স্পোকেন English-এ যখন কাজের শিকার বা ফলাফল প্রধান]",
       "fullStoryEn": "Yesterday I met my old colleague at a quiet café. We talked about our college memories and new career goals. His advice was deeply encouraging for me. It is truly wonderful to stay connected with true friends.",
       "fullStoryBn": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল। আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম। তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল। প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
       "breakdown": [
@@ -19922,7 +19922,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "গতকাল একটি নিরিবিলি ক্যাফেতে আমার পুরোনো সহকর্মীর সাথে দেখা হয়েছিল।",
           "ipa": "/ˈjestədeɪ aɪ met maɪ əʊld ˈkɒliːɡ æt ə ˈkwaɪət kæfeɪ/",
           "bn_pron": "ইয়েস্টারডে আই মেট মাই ওল্ড কলিগ অ্যাট আ কোয়ায়েট ক্যাফে।",
-          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "অতীত ঘটনা হওয়ায় meet এর V2 'met' এবং সময় 'Yesterday' বসেছে। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 2,
@@ -19930,7 +19930,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "আমরা আমাদের কলেজের স্মৃতি ও নতুন ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
           "ipa": "/wiː tɔːkt əˈbaʊt ˈaʊə ˈkɒlɪdʒ ˈmeməriz ænd njuː kəˈrɪə ɡəʊlz/",
           "bn_pron": "উই টকড অ্যাবাউট আওয়ার কলেজ মেমোরিজ অ্যান্ড নিউ ক্যারিয়ার গোলস।",
-          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "কোনো বিষয়ে কথা বলা বোঝাতে 'talked about' ব্যবহার করা হয়। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 3,
@@ -19938,7 +19938,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "তার পরামর্শ আমার জন্য ভীষণ অনুপ্রেরণাদায়ক ছিল।",
           "ipa": "/hɪz ədˈvaɪs wəz ˈdiːpli ɪnˈkʌrɪdʒɪŋ fɔː miː/",
           "bn_pron": "হিজ অ্যাডভাইস ওয়াজ ডিপলি এনকারেজিং ফর মি।",
-          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "Advice হলো Uncountable Noun, তাই এর সাথে 'was' বসেছে। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 4,
@@ -19946,31 +19946,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "প্রকৃত বন্ধুদের সাথে যোগাযোগ রাখা সত্যিই চমৎকার।",
           "ipa": "/ɪt ɪz ˈtruːli ˈwʌndəfl tə steɪ kəˈnektɪd wɪð truː frendz/",
           "bn_pron": "ইট ইজ ট্রুলি ওয়ান্ডারফুল টু স্টে কানেক্টেড উইথ ট্রু ফ্রেন্ডস।",
-          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "'It is wonderful to + Verb' একটি চমৎকার স্পোকেন কাঠামো। (এই Lesson-এর ফোকাস: be + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "We talked.",
           "bn": "আমরা কথা বলেছিলাম।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "We talked about our career goals.",
           "bn": "আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "We talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ারের লক্ষ্য নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Over a warm cup of cappuccino, we talked about our career goals at a quiet coffee shop yesterday.",
           "bn": "এক কাপ গরম ক্যাপুচিনো উপভোগ করতে করতে, গতকাল একটি নিরিবিলি কফি শপে আমরা আমাদের ক্যারিয়ার নিয়ে কথা বলেছিলাম।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে নেটিভ স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [লেসনের বিশেষ প্রয়োগ: be + V3]"
+        "techniqueExplanation": "'Over a cup of coffee' ফ্রেজটি দিয়ে Native স্পিকারদের মতো বাক্য শুরু করে বড় ও প্রাণবন্ত করে তোলা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: be + V3]"
       },
       "vocabulary": [
         {
@@ -20013,7 +20013,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 3: Shopping at the Local Supermarket",
       "titleBn": "গল্প 3: স্থানীয় সুপারমার্কেটে কেনাকাটা (Passive Voice in Speaking: am/is/are + V3)",
-      "situation": "সাপ্তাহিক বাজার ও পরিবারের জন্য তাজা ফলমূল কেনা — [স্পোকেন ইংলিশে যখন কাজের শিকার বা ফলাফল প্রধান]",
+      "situation": "সাপ্তাহিক বাজার ও পরিবারের জন্য তাজা ফলমূল কেনা — [স্পোকেন English-এ যখন কাজের শিকার বা ফলাফল প্রধান]",
       "fullStoryEn": "On Friday evenings, I go to the local supermarket. The vegetable section has fresh green spinach and red tomatoes. The prices are quite reasonable this week. Preparing a home-cooked meal brings immense joy to my family.",
       "fullStoryBn": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই। সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে। এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত। ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
       "breakdown": [
@@ -20023,7 +20023,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শুক্রবার সন্ধ্যায় আমি স্থানীয় সুপারমার্কেটে যাই।",
           "ipa": "/ɒn ˈfraɪdeɪ ˈiːvnɪŋz aɪ ɡəʊ tə ðə ˈləʊkl ˈsuːpəmɑːkɪt/",
           "bn_pron": "অন ফ্রাইডে ইভনিংস আই গো টু দ্য লোকাল সুপারমার্কেট।",
-          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "বার ও সময়ের পূর্বে 'On Friday evenings' বসেছে। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 2,
@@ -20031,7 +20031,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "সবজি বিভাগে তাজা সবুজ পালংশাক ও লাল টমেটো রয়েছে।",
           "ipa": "/ðə ˈvedʒtəbl ˈsekʃn hæz freʃ ɡriːn ˈspɪnɪdʒ ænd red təˈmɑːtəʊz/",
           "bn_pron": "দ্য ভেজিটেবল সেকশন হ্যাজ ফ্রেশ গ্রিন স্পিনাচ অ্যান্ড রেড টমেটোজ।",
-          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "বিভাগে কোনো কিছু থাকা প্রকাশে 'has' বসেছে। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 3,
@@ -20039,7 +20039,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এই সপ্তাহে দামগুলো বেশ যুক্তিসঙ্গত।",
           "ipa": "/ðə ˈpraɪsɪz ɑːr kwaɪt ˈriːznəbl ðɪs wiːk/",
           "bn_pron": "দ্য প্রাইসেস আর কোয়াইট রিজনেবল দিস উইক।",
-          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "Prices বহুবচন হওয়ায় 'are reasonable' বসেছে। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 4,
@@ -20047,31 +20047,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "ঘরে রান্না করা খাবার আমার পরিবারের জন্য অপরিসীম আনন্দ বয়ে আনে।",
           "ipa": "/prɪˈpeərɪŋ ə həʊm kʊkt miːl brɪŋz ɪˈmens dʒɔɪ tə maɪ ˈfæməli/",
           "bn_pron": "প্রিপিয়ারিং আ হোম কুকড মিল ব্রিংস ইমেন্স জয় টু মাই ফ্যামিলি।",
-          "grammarNote": "Gerund (Preparing) সাবজেক্ট হিসেবে একবচন ভার্ব 'brings' গ্রহণ করেছে। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "Gerund (Preparing) Subject হিসেবে একবচন Verb 'brings' গ্রহণ করেছে। (এই Lesson-এর ফোকাস: be + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I buy vegetables.",
           "bn": "আমি শাকসবজি কিনি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I buy fresh organic vegetables.",
           "bn": "আমি তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To ensure a healthy lifestyle for my family, I buy fresh organic vegetables from the local supermarket every Friday.",
           "bn": "আমার পরিবারের জন্য একটি সুস্থ জীবনধারা নিশ্চিত করতে, আমি প্রতি শুক্রবার স্থানীয় সুপারমার্কেট থেকে তাজা অর্গানিক শাকসবজি কিনি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: be + V3]"
+        "techniqueExplanation": "To ensure + Purpose দিয়ে শুরু করে বাক্যটিকে প্রফেশনাল ও বড় করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: be + V3]"
       },
       "vocabulary": [
         {
@@ -20114,7 +20114,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 4: Traveling on the Modern Metro Rail",
       "titleBn": "গল্প 4: আধুনিক মেট্রোরেলে ভ্রমণ (Passive Voice in Speaking: am/is/are + V3)",
-      "situation": "শহরের জ্যাম এড়িয়ে মেট্রোরেলে দ্রুত গন্তব্যে পৌঁছানো — [স্পোকেন ইংলিশে যখন কাজের শিকার বা ফলাফল প্রধান]",
+      "situation": "শহরের জ্যাম এড়িয়ে মেট্রোরেলে দ্রুত গন্তব্যে পৌঁছানো — [স্পোকেন English-এ যখন কাজের শিকার বা ফলাফল প্রধান]",
       "fullStoryEn": "The new metro rail has made our daily commute effortless. The air-conditioned train is clean, fast, and punctual. Commuters can read books or relax comfortably. It saves valuable working hours every single day.",
       "fullStoryBn": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে। শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ। যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন। এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
       "breakdown": [
@@ -20123,8 +20123,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "enSentence": "The new metro rail has made our daily commute effortless.",
           "bnSentence": "নতুন মেট্রোরেল আমাদের দৈনন্দিন যাতায়াতকে ঝামেলাহীন করেছে।",
           "ipa": "/ðə njuː ˈmetrəʊ reɪl hæz meɪd ˈaʊə ˈdeɪli kəˈmjuːt ˈefətləs/",
-          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার ডেইলি কমিউট এফোর্টলেস।",
-          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই লেসনের ফোকাস: be + V3)"
+          "bn_pron": "দ্য নিউ মেট্রো রেল হ্যাজ মেড আওয়ার Daily কমিউট এফোর্টলেস।",
+          "grammarNote": "বর্তমান প্রভাব বোঝাতে Present Perfect (has made) বসেছে। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 2,
@@ -20132,7 +20132,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "শীতাতপ নিয়ন্ত্রিত ট্রেনটি পরিচ্ছন্ন, দ্রুতগামী ও সময়নিষ্ঠ।",
           "ipa": "/ðiː ˈeə kənˈdɪʃnd treɪn ɪz kliːn fɑːst ænd ˈpʌŋktʃuəl/",
           "bn_pron": "দি এয়ার কন্ডিশনড ট্রেন ইজ ক্লিন, ফাস্ট অ্যান্ড পাঙ্কচুয়াল।",
-          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "গুণ প্রকাশে তিনটি শক্তিশালী Adjective ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 3,
@@ -20140,7 +20140,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "যাত্রীরা স্বাচ্ছন্দ্যে বই পড়তে বা বিশ্রাম নিতে পারেন।",
           "ipa": "/kəˈmjuːtəz kæn riːd bʊks ɔː rɪˈlæks ˈkʌmftəbli/",
           "bn_pron": "কমিউটার্স ক্যান রিড বুকস অর রিল্যাক্স কমফোর্টেবলি।",
-          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "সক্ষমতা প্রকাশে 'can + V1' বসেছে। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 4,
@@ -20148,31 +20148,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "এটি প্রতিদিন মূল্যবান কাজের সময় বাঁচায়।",
           "ipa": "/ɪt seɪvz ˈvæljuəbl ˈwɜːkɪŋ ˈaʊəz ˈevri ˈsɪŋɡl deɪ/",
           "bn_pron": "ইট সেভস ভ্যালুয়েবল ওয়ার্কিং আওয়ার্স এভরি সিঙ্গেল ডে।",
-          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "'It saves' এর সাথে 'every single day' জোর দেওয়ার জন্য ব্যবহৃত হয়েছে। (এই Lesson-এর ফোকাস: be + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I travel by metro.",
           "bn": "আমি মেট্রোতে ভ্রমণ করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I travel to my office by metro rail.",
           "bn": "আমি মেট্রোরেলে করে আমার অফিসে যাতায়াত করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I travel to my office by metro rail within twenty minutes.",
           "bn": "আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "Instead of getting stuck in traffic jams, I travel to my office by metro rail within twenty minutes.",
           "bn": "ট্রাফিক জ্যামে আটকে থাকার পরিবর্তে, আমি মাত্র বিশ মিনিটের মধ্যে মেট্রোরেলে করে অফিসে যাতায়াত করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [লেসনের বিশেষ প্রয়োগ: be + V3]"
+        "techniqueExplanation": "'Instead of getting stuck in traffic...' ফ্রেজ যুক্ত করে অসাধারণ একটি জটিল ও চমৎকার স্পোকেন বাক্য গঠিত হলো। [Lesson-এর বিশেষ প্রয়োগ: be + V3]"
       },
       "vocabulary": [
         {
@@ -20189,7 +20189,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "pos": "Adjective",
           "meaningBn": "সহজ / অনায়াসসাধ্য",
           "exampleEn": "She makes public speaking look effortless.",
-          "exampleBn": "সে পাবলিক স্পিকিংকে অত্যন্ত সহজবোধ্য করে তোলে।"
+          "exampleBn": "সে পাবলিক Speaking-কে অত্যন্ত সহজবোধ্য করে তোলে।"
         },
         {
           "word": "punctual",
@@ -20215,33 +20215,33 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "guided",
       "title": "Story 5: Learning a New Skill with Determination",
       "titleBn": "গল্প 5: দৃঢ় সংকল্পের সাথে নতুন দক্ষতা অর্জন (Passive Voice in Speaking: am/is/are + V3)",
-      "situation": "প্রতিদিন নিয়ম করে স্পোকেন ইংলিশ অনুশীলন করে আত্মবিশ্বাস অর্জন — [স্পোকেন ইংলিশে যখন কাজের শিকার বা ফলাফল প্রধান]",
+      "situation": "প্রতিদিন নিয়ম করে স্পোকেন English অনুশীলন করে আত্মবিশ্বাস অর্জন — [স্পোকেন English-এ যখন কাজের শিকার বা ফলাফল প্রধান]",
       "fullStoryEn": "Learning Spoken English requires patience and continuous practice. I practice speaking out loud for thirty minutes every night. Little by little, my fear of speaking is fading away. Dedication always opens new doors of international opportunities.",
-      "fullStoryBn": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
+      "fullStoryBn": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন। আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি। একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে। নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
       "breakdown": [
         {
           "step": 1,
           "enSentence": "Learning Spoken English requires patience and continuous practice.",
-          "bnSentence": "স্পোকেন ইংলিশ শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
+          "bnSentence": "স্পোকেন English শেখার জন্য প্রয়োজন ধৈর্য ও অবিরাম অনুশীলন।",
           "ipa": "/ˈlɜːnɪŋ ˈspəʊkən ˈɪŋɡlɪʃ rɪˈkwaɪəz ˈpeɪʃns ænd kənˈtɪnjuəs ˈpræktɪs/",
-          "bn_pron": "লার্নিং স্পোকেন ইংলিশ রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস প্র্যাকটিস।",
-          "grammarNote": "Gerund সাবজেক্ট হিসেবে 'requires' একবচন ভার্ব নিয়েছে। (এই লেসনের ফোকাস: be + V3)"
+          "bn_pron": "লার্নিং স্পোকেন English রিকুয়ার্স পেশেন্স অ্যান্ড কন্টিনিউয়াস Practice।",
+          "grammarNote": "Gerund Subject হিসেবে 'requires' একবচন Verb নিয়েছে। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 2,
           "enSentence": "I practice speaking out loud for thirty minutes every night.",
           "bnSentence": "আমি প্রতিদিন রাতে ত্রিশ মিনিট জোরে জোরে কথা বলার অনুশীলন করি।",
           "ipa": "/aɪ ˈpræktɪs ˈspiːkɪŋ aʊt laʊd fɔː ˈθɜːti ˈmɪnɪts ˈevri naɪt/",
-          "bn_pron": "আই প্র্যাকটিস স্পিকিং আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
-          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই লেসনের ফোকাস: be + V3)"
+          "bn_pron": "আই Practice Speaking আউট লাউড ফর থার্টি মিনিটস এভরি নাইট।",
+          "grammarNote": "সময়ের ব্যাপ্তি প্রকাশে 'for thirty minutes' বসেছে। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 3,
           "enSentence": "Little by little, my fear of speaking is fading away.",
           "bnSentence": "একটু একটু করে, আমার বলার ভয় কেটে যাচ্ছে।",
           "ipa": "/ˈlɪtl baɪ ˈlɪtl maɪ fɪər ɒv ˈspiːkɪŋ ɪz ˈfeɪdɪŋ əˈweɪ/",
-          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ স্পিকিং ইজ ফেডিং অ্যাওয়ে।",
-          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই লেসনের ফোকাস: be + V3)"
+          "bn_pron": "লিটল বাই লিটল মাই ফিয়ার অফ Speaking ইজ ফেডিং অ্যাওয়ে।",
+          "grammarNote": "চলমান অবস্থা প্রকাশে 'is fading away' বসেছে। (এই Lesson-এর ফোকাস: be + V3)"
         },
         {
           "step": 4,
@@ -20249,31 +20249,31 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
           "bnSentence": "নিষ্ঠা সবসময় আন্তর্জাতিক সুযোগের নতুন দরজা খুলে দেয়।",
           "ipa": "/ˌdedɪˈkeɪʃn ˈɔːlweɪz ˈəʊpənz njuː dɔːz ɒv ˌɪntəˈnæʃnəl ˌɒpəˈtjuːnətiz/",
           "bn_pron": "ডেডিকেশন অলওয়েজ ওপেনস নিউ ডোরস অফ ইন্টারন্যাশনাল অপারচুনিটিজ।",
-          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই লেসনের ফোকাস: be + V3)"
+          "grammarNote": "চিরন্তন সত্য হিসেবে Present Simple এ 'opens' বসেছে। (এই Lesson-এর ফোকাস: be + V3)"
         }
       ],
       "expansion": {
         "level1": {
           "en": "I practice English.",
-          "bn": "আমি ইংরেজি প্র্যাকটিস করি।",
-          "label": "লেভেল ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
+          "bn": "আমি ইংরেজি Practice করি।",
+          "label": "Level ১: প্রাথমিক ছোট কথা (Base Subject + Verb)"
         },
         "level2": {
           "en": "I practice speaking English out loud.",
           "bn": "আমি জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
+          "label": "Level ২: স্থান বা মাধ্যম যোগ (+ Place / Means)"
         },
         "level3": {
           "en": "I practice speaking English out loud in my room every evening.",
           "bn": "আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
+          "label": "Level ৩: সময় ও সঙ্গী যোগ (+ Time / Companion)"
         },
         "level4": {
           "en": "To build unstoppable confidence for IELTS, I practice speaking English out loud in my room every evening.",
-          "bn": "আইইএলটিএস-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
-          "label": "লেভেল ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
+          "bn": "IELTS-এর জন্য অদম্য আত্মবিশ্বাস অর্জন করতে, আমি প্রতিদিন সন্ধ্যায় আমার ঘরে বসে জোরে জোরে ইংরেজি বলার অনুশীলন করি।",
+          "label": "Level ৪: উদ্দেশ্য ও নিখুঁত সমাপ্তি (+ Purpose / Smart Linker)"
         },
-        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [লেসনের বিশেষ প্রয়োগ: be + V3]"
+        "techniqueExplanation": "To build unstoppable confidence + for IELTS যোগ করে বড় আন্তর্জাতিক মানের বাক্য গঠন করা হয়েছে। [Lesson-এর বিশেষ প্রয়োগ: be + V3]"
       },
       "vocabulary": [
         {
@@ -20316,7 +20316,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 6: Practice 6: Rain in Dhaka City",
       "titleBn": "গল্প 6: অনুশীলন ৬: ঢাকা শহরে এক পশলা বৃষ্টি (Passive Voice in Speaking: am/is/are + V3)",
-      "situation": "হঠাৎ বৃষ্টিতে শহরের শীতল পরিবেশ ও এক কাপ গরম চায়ের অভিজ্ঞতা — [স্পোকেন ইংলিশে যখন কাজের শিকার বা ফলাফল প্রধান]",
+      "situation": "হঠাৎ বৃষ্টিতে শহরের শীতল পরিবেশ ও এক কাপ গরম চায়ের অভিজ্ঞতা — [স্পোকেন English-এ যখন কাজের শিকার বা ফলাফল প্রধান]",
       "starterEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon...",
       "starterBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল...",
       "challengePlotBn": "ঠান্ডা বাতাস বইতে শুরু করল এবং ভারী বৃষ্টি নামল। গরমের পর মানুষ স্বস্তি পেল। আমি জানালার পাশে বসে গরম খিচুড়ি ও চায়ের কথা ভাবছিলাম। শহরের ধুলোবালি ধুয়ে সবকিছু সতেজ হয়ে উঠল।",
@@ -20353,7 +20353,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Suddenly, dark clouds covered the Dhaka sky this afternoon. Within a few minutes, a refreshing downpour cooled down the entire city. People felt tremendous relief from the scorching heat. Sitting by the window with a cup of tea, I enjoyed the fresh petrichor and peaceful atmosphere.",
       "modelSolutionBn": "আজ বিকেলে হঠাৎ কালো মেঘ ঢাকা শহরের আকাশ ঢেকে ফেলল। কয়েক মিনিটের মধ্যেই এক পশলা সতেজ বৃষ্টি পুরো শহরকে শীতল করে দিল। তীব্র গরম থেকে মানুষ দারুণ স্বস্তি পেল। জানালার পাশে এক কাপ চা নিয়ে বসে আমি বৃষ্টির ভেজা মাটির সুবাস ও শান্ত পরিবেশ উপভোগ করলাম।",
-      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে স্পিকিং অনেক অ্যাডভান্সড শোনায়। [লেসনের মূল সূত্র: be + V3]"
+      "practiceExpansionTip": "'It rained' না বলে 'a refreshing downpour cooled down the city' বললে Speaking অনেক Advanced শোনায়। [Lesson-এর মূল সূত্র: be + V3]"
     },
     {
       "id": "lesson-28-passive-speaking-challenge-7",
@@ -20361,7 +20361,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 7: Practice 7: Overcoming Hesitation on Stage",
       "titleBn": "গল্প 7: অনুশীলন ৭: স্টেজের জড়তা কাটিয়ে চমৎকার বক্তব্য (Passive Voice in Speaking: am/is/are + V3)",
-      "situation": "অফিস বা ক্লাসের সামনে প্রথম প্রেজেন্টেশন দেওয়ার অভিজ্ঞতা — [স্পোকেন ইংলিশে যখন কাজের শিকার বা ফলাফল প্রধান]",
+      "situation": "অফিস বা Class-এর সামনে প্রথম Presentation দেওয়ার অভিজ্ঞতা — [স্পোকেন English-এ যখন কাজের শিকার বা ফলাফল প্রধান]",
       "starterEn": "My hands were trembling as I walked toward the microphone...",
       "starterBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল...",
       "challengePlotBn": "শুরুতে আমার বুক ধড়ফড় করছিল। কিন্তু গভীর শ্বাস নিয়ে আমি প্রথম বাক্যটি আত্মবিশ্বাসের সাথে বললাম। দর্শকরা মনোযোগ দিয়ে শুনছিল। শেষে সবাই হাততালি দিল এবং আমার ভয় চিরতরে কেটে গেল।",
@@ -20397,8 +20397,8 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
         ]
       },
       "modelSolutionEn": "My hands were trembling as I walked toward the microphone. However, I paused, took a deep breath, and greeted the audience with a warm smile. Gradually, my nervousness transformed into energy. When the presentation ended, the hearty applause of the audience made me feel proud.",
-      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। প্রেজেন্টেশন শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
-      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [লেসনের মূল সূত্র: be + V3]"
+      "modelSolutionBn": "মাইক্রোফোনের দিকে এগিয়ে যাওয়ার সময় আমার হাত কাঁপছিল। তবে আমি এক মুহূর্ত থামলাম, গভীর শ্বাস নিলাম এবং মুখে মিষ্টি হাসি নিয়ে শ্রোতাদের শুভেচ্ছা জানালাম। আস্তে আস্তে আমার নার্ভাসনেস শক্তিতে রূপান্তরিত হলো। Presentation শেষ হলে দর্শকদের আন্তরিক করতালি আমাকে গর্বিত করল।",
+      "practiceExpansionTip": "নিজের অনুভূতি বর্ণনায় 'nervousness transformed into energy' এর মতো শক্তিশালী অভিব্যক্তি ব্যবহার করুন। [Lesson-এর মূল সূত্র: be + V3]"
     },
     {
       "id": "lesson-28-passive-speaking-challenge-8",
@@ -20406,7 +20406,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 8: Practice 8: Preparing for an International Flight",
       "titleBn": "গল্প 8: অনুশীলন ৮: আন্তর্জাতিক ফ্লাইটের প্রস্তুতি (Passive Voice in Speaking: am/is/are + V3)",
-      "situation": "উচ্চশিক্ষার জন্য বিদেশে যাওয়ার আগের রাতের প্রস্তুতি ও পরিবারের অনুভূতি — [স্পোকেন ইংলিশে যখন কাজের শিকার বা ফলাফল প্রধান]",
+      "situation": "উচ্চশিক্ষার জন্য বিদেশে যাওয়ার আগের রাতের প্রস্তুতি ও পরিবারের অনুভূতি — [স্পোকেন English-এ যখন কাজের শিকার বা ফলাফল প্রধান]",
       "starterEn": "With my passport and visa in hand, I checked my luggage one last time...",
       "starterBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম...",
       "challengePlotBn": "সব প্রয়োজনীয় কাগজপত্র ব্যাগে ছিল। আমার মা আমার জন্য বিশেষ খাবার প্যাক করে দিয়েছিলেন। আত্মীয়রা শুভকামনা জানাতে এসেছিল। একটি নতুন দেশের স্বপ্ন দেখার সাথে সাথে দেশকে ছেড়ে যাওয়ার আবেগও কাজ করছিল।",
@@ -20443,7 +20443,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "With my passport and visa in hand, I checked my luggage one last time. My mother packed homemade snacks, and close relatives gathered to wish me luck. Naturally, I felt mixed emotions—sadness to leave home, yet tremendous excitement for my overseas academic journey.",
       "modelSolutionBn": "হাতে পাসপোর্ট ও ভিসা নিয়ে আমি শেষবারের মতো আমার লাগেজ পরীক্ষা করলাম। আমার মা বাড়ির তৈরি নাস্তা প্যাক করে দিয়েছিলেন, এবং কাছের আত্মীয়রা শুভকামনা জানাতে জড়ো হয়েছিলেন। স্বভাবতই আমার মনে মিশ্র অনুভূতি কাজ করছিল—দেশ ছাড়ার বিষাদ, আবার বিদেশের পড়াশোনার যাত্রার দারুণ রোমাঞ্চ।",
-      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [লেসনের মূল সূত্র: be + V3]"
+      "practiceExpansionTip": "'On one hand... on the other hand' ব্যবহার করে বড় এবং ভারসাম্যপূর্ণ বাক্য গঠন করা যায়। [Lesson-এর মূল সূত্র: be + V3]"
     },
     {
       "id": "lesson-28-passive-speaking-challenge-9",
@@ -20451,7 +20451,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 9: Practice 9: A Weekend Trip to Cox's Bazar",
       "titleBn": "গল্প 9: অনুশীলন ৯: কক্সবাজারে একটি ছুটির ভ্রমণ (Passive Voice in Speaking: am/is/are + V3)",
-      "situation": "বিশ্বের দীর্ঘতম সমুদ্র সৈকতে সূর্যাস্ত দেখা ও বন্ধুদের সাথে আনন্দ — [স্পোকেন ইংলিশে যখন কাজের শিকার বা ফলাফল প্রধান]",
+      "situation": "বিশ্বের দীর্ঘতম সমুদ্র সৈকতে সূর্যাস্ত দেখা ও বন্ধুদের সাথে আনন্দ — [স্পোকেন English-এ যখন কাজের শিকার বা ফলাফল প্রধান]",
       "starterEn": "The roar of the ocean waves greeted us the moment we reached the beach...",
       "starterBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল...",
       "challengePlotBn": "বালুকাময় সৈকত জুড়ে সূর্যাস্তের লাল আভা ছড়িয়ে পড়েছিল। আমরা খালি পায়ে হাঁটছিলাম এবং ছবি তুলছিলাম। স্থানীয় সামুদ্রিক মাছের ফ্রাই ছিল অত্যন্ত সুস্বাদু। এই ভ্রমণ আমাদের মানসিক ক্লান্তি পুরোপুরি দূর করে দিয়েছিল।",
@@ -20487,7 +20487,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "The roar of the ocean waves greeted us the moment we reached the beach. As the crimson sun slowly sank below the horizon, we walked barefoot on the soft golden sand. The grilled seafood for dinner was mouth-watering. It was truly an unforgettable weekend getaway.",
       "modelSolutionBn": "সৈকতে পৌঁছানোর সাথে সাথেই সমুদ্রের ঢেউয়ের গর্জন আমাদের স্বাগত জানাল। রক্তিম সূর্য যখন ধীরে ধীরে দিগন্তে ডুবে যাচ্ছিল, আমরা নরম সোনালী বালির উপর খালি পায়ে হাঁটলাম। রাতের খাবারের গ্রিল করা সামুদ্রিক মাছ ছিল মুখে জল আনার মতো সুস্বাদু। এটি সত্যিই এক অবিস্মরণীয় ছুটির ভ্রমণ ছিল।",
-      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [লেসনের মূল সূত্র: be + V3]"
+      "practiceExpansionTip": "'The food was good' না বলে 'The seafood was mouth-watering' বললে ইংরেজি অনেক বেশি আকর্ষক হয়। [Lesson-এর মূল সূত্র: be + V3]"
     },
     {
       "id": "lesson-28-passive-speaking-challenge-10",
@@ -20495,7 +20495,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       "type": "practice",
       "title": "Story 10: Practice 10: Building an Early Morning Habit",
       "titleBn": "গল্প 10: অনুশীলন ১০: ভোরে ওঠার অভ্যাস গড়ে তোলা (Passive Voice in Speaking: am/is/are + V3)",
-      "situation": "সকালে তাড়াতাড়ি ঘুম থেকে উঠে কীভাবে জীবন সুন্দর ও সুশৃঙ্খল করা যায় — [স্পোকেন ইংলিশে যখন কাজের শিকার বা ফলাফল প্রধান]",
+      "situation": "সকালে তাড়াতাড়ি ঘুম থেকে উঠে কীভাবে জীবন সুন্দর ও সুশৃঙ্খল করা যায় — [স্পোকেন English-এ যখন কাজের শিকার বা ফলাফল প্রধান]",
       "starterEn": "Waking up at 5:30 AM was nearly impossible for me a month ago...",
       "starterBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল...",
       "challengePlotBn": "কিন্তু আমি প্রতিদিন একটু একটু করে সময় এগিয়ে নিয়েছিলাম। ভোরে হালকা ব্যায়াম ও পড়াশোনা আমার মনোযোগ দ্বিগুণ করে দিয়েছে। এখন পুরো দিনটি অনেক বড় মনে হয়। একটি ভালো অভ্যাস মানুষের পুরো জীবনযাত্রাকে বদলে দিতে পারে।",
@@ -20532,7 +20532,7 @@ export const LESSON_10_STORIES: Record<string, LessonStory[]> = {
       },
       "modelSolutionEn": "Waking up at 5:30 AM was nearly impossible for me a month ago. However, through gradual discipline, I made it my natural routine. The quiet morning hours give me unmatched mental clarity and energy. This single small habit has brought a complete positive transformation to my life.",
       "modelSolutionBn": "এক মাস আগেও সকাল ৫:৩০ এ ঘুম থেকে ওঠা আমার কাছে প্রায় অসম্ভব ছিল। কিন্তু ধীরে ধীরে শৃঙ্খলার মাধ্যমে আমি এটিকে আমার স্বাভাবিক রুটিন বানিয়ে ফেলেছি। সকালের শান্ত প্রহর আমাকে অতুলনীয় মানসিক স্বচ্ছতা ও শক্তি দেয়। এই একটি ছোট অভ্যাস আমার জীবনে এক সম্পূর্ণ ইতিবাচক পরিবর্তন এনে দিয়েছে।",
-      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [লেসনের মূল সূত্র: be + V3]"
+      "practiceExpansionTip": "'unmatched mental clarity and energy' ফ্রেজটি স্পোকেনে দারুণ আভিজাত্য এনে দেয়। [Lesson-এর মূল সূত্র: be + V3]"
     }
   ]
 };

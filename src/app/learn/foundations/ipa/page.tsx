@@ -72,10 +72,10 @@ export default function IpaPracticePage() {
     <header className="space-y-2">
       <p className="font-semibold text-indigo-700">LearnCare · Starter Pronunciation</p>
       <h1 className="text-3xl font-bold">ইংরেজির ৪৪টি IPA sound</h1>
-      <p>UK-oriented teaching model: ২৪ consonants, ১২ vowels, ৮ diphthongs। প্রতিটি কার্ডে আলাদা <strong>ধ্বনি</strong> ও <strong>পুরো শব্দ</strong>-এর অডিও। কৃত্রিম ভয়েস ব্যবহার করা হয় না—রেকর্ডিং না থাকলে স্পষ্ট জানানো হবে।</p>
+      <p>UK-oriented teaching model: ২৪ consonants, ১২ vowels, ৮ diphthongs। প্রতিটি Card-এ আলাদা <strong>ধ্বনি</strong> ও <strong>পুরো শব্দ</strong>-এর Audio। কৃত্রিম ভয়েস ব্যবহার করা হয় না—রেকর্ডিং না থাকলে স্পষ্ট জানানো হবে।</p>
       <Link className="font-semibold text-indigo-800 underline" href="/learn/foundations/sounds">A–Z ধ্বনি →</Link> · <Link className="font-semibold text-indigo-800 underline" href="/learn/foundations/reading">Reading lessons →</Link> · <Link className="font-semibold text-indigo-800 underline" href="/learn/foundations">CVC পাঠ →</Link>
     </header>
-    <p className="text-sm">অডিও: কোনো বাটন কাজ না করলে বোঝবেন সেই ফাইল এখনো যোগ হয়নি। ব্যবহার করা রেকর্ডিংয়ের সূত্র: {recordingCredits.join(' ')}</p>
+    <p className="text-sm">Audio: কোনো Button কাজ না করলে বোঝবেন সেই File এখনো যোগ হয়নি। ব্যবহার করা রেকর্ডিংয়ের সূত্র: {recordingCredits.join(' ')}</p>
     <section className="space-y-4 rounded-xl border border-indigo-200 bg-white p-5">
       <p>Sound {index + 1}/{ipaSounds.length} · অনুশীলন {done.length}/{ipaSounds.length}</p>
       <label className="block">Sound বেছে নিন <select className="mt-1 sm:mt-0 sm:ml-2 w-full sm:w-auto max-w-full rounded border p-2" value={index} onChange={event => go(Number(event.currentTarget.value))}>{ipaSounds.map((item, i) => <option key={item.ipa} value={i}>/{item.ipa}/ — {item.example}</option>)}</select></label>
@@ -87,8 +87,8 @@ export default function IpaPracticePage() {
       {sound.caveat && <p className="rounded bg-amber-50 p-3">Accent note: {sound.caveat}</p>}
       <AudioButtons key={sound.ipa} clips={[phonemeClip(sound.ipa), wordClip(sound.example)].filter((clip): clip is Clip => Boolean(clip))} />
       <p className="text-sm">{phonemeClip(sound.ipa)
-        ? 'উপরের প্রথম বাটন শুধু ধ্বনির রেকর্ডিং, দ্বিতীয়টি পুরো শব্দের—দুটো আলাদা।'
-        : 'এই ধ্বনির আলাদা রেকর্ডিং এখনো যোগ করা হয়নি; শুধু শব্দের অডিও আছে। কৃত্রিম ভয়েস দিয়ে ভরাট করা হচ্ছে না।'}</p>
+        ? 'উপরের প্রথম Button শুধু ধ্বনির রেকর্ডিং, দ্বিতীয়টি পুরো শব্দের—দুটো আলাদা।'
+        : 'এই ধ্বনির আলাদা রেকর্ডিং এখনো যোগ করা হয়নি; শুধু শব্দের Audio আছে। কৃত্রিম ভয়েস দিয়ে ভরাট করা হচ্ছে না।'}</p>
       <fieldset className="space-y-2"><legend className="font-semibold">এটি consonant, না vowel/diphthong?</legend><button className={button} onClick={() => answer(0)}>Consonant</button><button className={button} onClick={() => answer(1)}>Vowel / diphthong</button></fieldset>
       <p role="status">{feedback}</p>
       <div className="flex gap-2"><button className={button} disabled={index === 0} onClick={() => go(index - 1)}>আগের sound</button><button className={button} disabled={index === ipaSounds.length - 1} onClick={() => go(index + 1)}>পরের sound</button></div>

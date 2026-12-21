@@ -47,14 +47,14 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
             "aren't"
         ],
         "correctAnswer": 1,
-        "explanationBn": "Subject 'They' প্লুরাল হওয়ায় নেগেটিভ করতে 'don't' বসে।"
+        "explanationBn": "Subject 'They' প্লুরাল হওয়ায় Negative করতে 'don't' বসে।"
     },
     {
         "id": 3,
         "category": "tenses",
         "subCategory": "Present Simple",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "তুমি কি ঢাকায় থাকো?",
         "sentence": "Select the correct English translation:",
         "options": [
@@ -156,7 +156,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "tenses",
         "subCategory": "Present Simple",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "আমি কফি পছন্দ করি না।",
         "sentence": "Select the natural spoken translation:",
         "options": [
@@ -166,7 +166,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
             "I didn't like coffee."
         ],
         "correctAnswer": 1,
-        "explanationBn": "'Like' একটি action verb, তাই নেগেটিভ হবে 'I don't like' (am not like নয়)।"
+        "explanationBn": "'Like' একটি action verb, তাই Negative হবে 'I don't like' (am not like নয়)।"
     },
     {
         "id": 10,
@@ -224,7 +224,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "tenses",
         "subCategory": "Present Continuous",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "তুমি কি এখন বাজারে যাচ্ছ?",
         "sentence": "Select the correct spoken English:",
         "options": [
@@ -319,7 +319,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
             "Why is you crying?"
         ],
         "correctAnswer": 0,
-        "explanationBn": "WH-প্রশ্নে auxiliary verb সাবজেক্টের আগে আসে: 'Why are you crying?'।"
+        "explanationBn": "WH-প্রশ্নে auxiliary verb Subject-এর আগে আসে: 'Why are you crying?'।"
     },
     {
         "id": 19,
@@ -360,7 +360,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "tenses",
         "subCategory": "Present Perfect",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "তুমি কি কখনো কক্সবাজার গিয়েছ?",
         "sentence": "Select the correct spoken English question:",
         "options": [
@@ -404,7 +404,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
             "since"
         ],
         "correctAnswer": 1,
-        "explanationBn": "Present Perfect-এর নেগেটিভ বাক্যের শেষে 'yet' ব্যবহৃত হয়।"
+        "explanationBn": "Present Perfect-এর Negative বাক্যের শেষে 'yet' ব্যবহৃত হয়।"
     },
     {
         "id": 24,
@@ -472,15 +472,15 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
             "hasn't"
         ],
         "correctAnswer": 0,
-        "explanationBn": "অতীতের সাধারণ নেগেটিভ বাক্যে 'didn't + V1' বসে।"
+        "explanationBn": "অতীতের সাধারণ Negative বাক্যে 'didn't + V1' বসে।"
     },
     {
         "id": 28,
         "category": "tenses",
         "subCategory": "Past Simple",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
-        "promptBn": "তুমি কি গতকাল ক্লাসে গিয়েছিলে?",
+        "patternBn": "বাংলা টু English",
+        "promptBn": "তুমি কি গতকাল Class-এ গিয়েছিলে?",
         "sentence": "Select the correct spoken English:",
         "options": [
             "Did you go to class yesterday?",
@@ -564,7 +564,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "tenses",
         "subCategory": "Past Simple",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "আমি গত রাতে খুব ক্লান্ত ছিলাম।",
         "sentence": "Select the correct English translation:",
         "options": [
@@ -615,7 +615,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "tenses",
         "subCategory": "Past Continuous",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "বৃষ্টি হওয়ার সময় তুমি কী করছিলে?",
         "sentence": "Select the correct spoken English:",
         "options": [
@@ -700,7 +700,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "tenses",
         "subCategory": "Past Perfect",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "সে আসার আগেই আমি হোমওয়ার্ক শেষ করেছিলাম।",
         "sentence": "Select the correct sentence:",
         "options": [
@@ -718,7 +718,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "subCategory": "Past Perfect",
         "pattern": "error_detection",
         "patternBn": "ভুল সংশোধন",
-        "promptBn": "টেন্সের ভুল সংশোধন করুন:",
+        "promptBn": "Tense-এর ভুল সংশোধন করুন:",
         "sentence": "Incorrect: \"She had never saw snow before she visited Nepal.\"",
         "options": [
             "She had never seen snow before she visited Nepal.",
@@ -752,7 +752,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "subCategory": "Future Simple",
         "pattern": "fill_blank",
         "patternBn": "শূন্যস্থান পূরণ",
-        "promptBn": "সে আগামীকাল ক্লাসে আসবে না।",
+        "promptBn": "সে আগামীকাল Class-এ আসবে না।",
         "sentence": "He ______ come to class tomorrow.",
         "options": [
             "won't",
@@ -761,14 +761,14 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
             "wasn't"
         ],
         "correctAnswer": 0,
-        "explanationBn": "Future-এ নেগেটিভ করতে will not-এর সংক্ষেপ 'won't' বসে।"
+        "explanationBn": "Future-এ Negative করতে will not-এর সংক্ষেপ 'won't' বসে।"
     },
     {
         "id": 45,
         "category": "tenses",
         "subCategory": "Future Simple",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "তুমি কি আগামীকাল অনুষ্ঠানে যাবে?",
         "sentence": "Select the correct spoken English:",
         "options": [
@@ -819,7 +819,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "tenses",
         "subCategory": "Future Continuous",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "কাল বিকেলে আমরা তোমার জন্য অপেক্ষা করতে থাকব।",
         "sentence": "Select the correct sentence:",
         "options": [
@@ -853,7 +853,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "tenses",
         "subCategory": "Future Perfect",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "তুমি পৌঁছানোর আগেই সে চলে গিয়ে থাকবে।",
         "sentence": "Select the correct English translation:",
         "options": [
@@ -887,7 +887,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "modals",
         "subCategory": "Can",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "তুমি কি আমাকে একটু সাহায্য করতে পারবে?",
         "sentence": "Select the natural spoken question:",
         "options": [
@@ -955,7 +955,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "modals",
         "subCategory": "Could have",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "সে পরীক্ষায় প্রথম হতে পারত। (কিন্তু হয়নি)",
         "sentence": "Select the correct spoken English:",
         "options": [
@@ -1074,7 +1074,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "modals",
         "subCategory": "Might",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "আমি হয়তো আগামীকাল মিটিংয়ে নাও যেতে পারি।",
         "sentence": "Select the correct spoken English:",
         "options": [
@@ -1084,7 +1084,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
             "I am might not go to the meeting tomorrow."
         ],
         "correctAnswer": 0,
-        "explanationBn": "ভবিষ্যতে অনিচ্ছাকৃত কম সম্ভাবনায় নেগেটিভ: 'might not + V1'।"
+        "explanationBn": "ভবিষ্যতে অনিচ্ছাকৃত কম সম্ভাবনায় Negative: 'might not + V1'।"
     },
     {
         "id": 64,
@@ -1159,7 +1159,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "modals",
         "subCategory": "Should",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "আমাদের কারও সাথে খারাপ ব্যবহার করা উচিত নয়।",
         "sentence": "Select the correct spoken English:",
         "options": [
@@ -1169,7 +1169,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
             "We are not should misbehave with anyone."
         ],
         "correctAnswer": 0,
-        "explanationBn": "Should-এর নেগেটিভ রূপ 'shouldn't + V1'।"
+        "explanationBn": "Should-এর Negative রূপ 'shouldn't + V1'।"
     },
     {
         "id": 69,
@@ -1210,7 +1210,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "modals",
         "subCategory": "Should have",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "আমার এটি তাকে বলা উচিত হয়নি।",
         "sentence": "Select the correct translation:",
         "options": [
@@ -1245,7 +1245,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "subCategory": "Would",
         "pattern": "situational",
         "patternBn": "পরিস্থিতি ভিত্তিক",
-        "promptBn": "কাউকে কোনো খাবার বা পানীয় অফার করতে:",
+        "promptBn": "কাউকে কোনো খাবার বা পানীয় Offer করতে:",
         "sentence": "\"______ you like a cup of hot coffee?\"",
         "options": [
             "Would",
@@ -1295,7 +1295,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "modals",
         "subCategory": "Would",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "আপনি কি দয়া করে দরজাটি বন্ধ করবেন?",
         "sentence": "Select the polite spoken English:",
         "options": [
@@ -1380,7 +1380,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "modals",
         "subCategory": "Must",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "তোমার এখানে ধূমপান করা একদমই নিষেধ।",
         "sentence": "Select the correct spoken English:",
         "options": [
@@ -1448,7 +1448,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "modals",
         "subCategory": "Be supposed to",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "আমাদের এখন কাজ শুরু করার কথা।",
         "sentence": "Select the correct spoken English:",
         "options": [
@@ -1466,7 +1466,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "subCategory": "Be supposed to",
         "pattern": "error_detection",
         "patternBn": "ভুল সংশোধন",
-        "promptBn": "স্পেলিং ও গ্রামার ভুল ঠিক করুন:",
+        "promptBn": "স্পেলিং ও Grammar ভুল ঠিক করুন:",
         "sentence": "Incorrect: \"You are suppose to submit the report today.\"",
         "options": [
             "You are supposed to submit the report today.",
@@ -1492,7 +1492,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
             "not supposed to"
         ],
         "correctAnswer": 0,
-        "explanationBn": "নেগেটিভে নিয়ম বা প্রত্যাশা না থাকা বোঝাতে 'aren't supposed to' বসে।"
+        "explanationBn": "Negative-এ নিয়ম বা প্রত্যাশা না থাকা বোঝাতে 'aren't supposed to' বসে।"
     },
     {
         "id": 88,
@@ -1533,7 +1533,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "modals",
         "subCategory": "Be able to",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "তুমি কি আমাকে সাহায্য করতে পারবে?",
         "sentence": "Select the formal expression:",
         "options": [
@@ -1601,7 +1601,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "modals",
         "subCategory": "Used to",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "তিনি কি ধূমপান করতেন?",
         "sentence": "Select the correct spoken English question:",
         "options": [
@@ -1652,7 +1652,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
         "category": "modals",
         "subCategory": "Ought to",
         "pattern": "translation",
-        "patternBn": "বাংলা টু ইংলিশ",
+        "patternBn": "বাংলা টু English",
         "promptBn": "তোমার সত্য কথা বলা উচিত।",
         "sentence": "Select the correct formal expression:",
         "options": [
@@ -1696,7 +1696,7 @@ export const EXAM_100_QUESTIONS: ExamQuestion[] = [
             "can to"
         ],
         "correctAnswer": 0,
-        "explanationBn": "স্পোকেন এক্সপ্রেশনে তীব্র প্রতিবাদ বা বিস্ময় প্রকাশে 'How dare you...?' বসে।"
+        "explanationBn": "স্পোকেন Expression-এ তীব্র প্রতিবাদ বা বিস্ময় প্রকাশে 'How dare you...?' বসে।"
     },
     {
         "id": 100,

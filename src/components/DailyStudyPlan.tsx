@@ -15,11 +15,11 @@ type Task = {
 };
 
 const DAILY_TASKS: Task[] = [
-    { id: 'reading',   label: 'Reading Practice',    bangla: 'রিডিং',      duration: '15 min', href: '/dashboard/reading',        color: 'text-emerald-600', check: 'plan_reading' },
-    { id: 'listening', label: 'Listening Practice',  bangla: 'লিসেনিং',   duration: '15 min', href: '/dashboard/listening',      color: 'text-blue-600',    check: 'plan_listening' },
-    { id: 'speaking',  label: 'Speaking Practice',   bangla: 'স্পিকিং',   duration: '10 min', href: '/dashboard/ai-conversation',color: 'text-rose-600',    check: 'plan_speaking' },
-    { id: 'vocab',     label: 'Vocabulary',          bangla: 'ভোকাবুলারি', duration: '10 min', href: '/dashboard/vocabulary',     color: 'text-violet-600',  check: 'plan_vocab' },
-    { id: 'writing',   label: 'Writing',             bangla: 'রাইটিং',     duration: '10 min', href: '/dashboard/writing',        color: 'text-amber-600',   check: 'plan_writing' },
+    { id: 'reading',   label: 'Reading Practice',    bangla: 'Reading',      duration: '15 min', href: '/dashboard/reading',        color: 'text-emerald-600', check: 'plan_reading' },
+    { id: 'listening', label: 'Listening Practice',  bangla: 'Listening',   duration: '15 min', href: '/dashboard/listening',      color: 'text-blue-600',    check: 'plan_listening' },
+    { id: 'speaking',  label: 'Speaking Practice',   bangla: 'Speaking',   duration: '10 min', href: '/dashboard/ai-conversation',color: 'text-rose-600',    check: 'plan_speaking' },
+    { id: 'vocab',     label: 'Vocabulary',          bangla: 'Vocabulary', duration: '10 min', href: '/dashboard/vocabulary',     color: 'text-violet-600',  check: 'plan_vocab' },
+    { id: 'writing',   label: 'Writing',             bangla: 'Writing',     duration: '10 min', href: '/dashboard/writing',        color: 'text-amber-600',   check: 'plan_writing' },
 ];
 
 const TODAY = new Date().toISOString().slice(0, 10);

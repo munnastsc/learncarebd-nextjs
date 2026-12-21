@@ -3,25 +3,45 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
-import { CheckCircle2, Lock, Mic, BookOpen, Bot, Radio, MessageSquare, ChevronLeft, Infinity } from 'lucide-react';
+import { CheckCircle2, Lock, Mic, BookOpen, Bot, Radio, MessageSquare, ChevronLeft, Infinity, Layers, Sparkles } from 'lucide-react';
 import { Suspense } from 'react';
 
 const PLANS = {
+    phonics: {
+        id: 'phonics',
+        name: 'Phonics 4-Books Combo',
+        price: 199,
+        original: 999,
+        periodLabel: '/একবার (Lifetime)',
+        color: 'from-rose-600 to-amber-600',
+        borderColor: 'border-rose-300',
+        bgColor: 'bg-rose-50',
+        badgeColor: 'bg-rose-100 text-rose-800',
+        badge: '🔥 ৮০% ছাড় · One-Time',
+        features: [
+            { icon: BookOpen, text: 'সব ৪টি Phonics বই (২৭০ পৃষ্ঠা · Level 1–4 সম্পূর্ণ Unlock)' },
+            { icon: Mic, text: '১,৩৫০+ আসল ব্রিটিশ MP3 Audio + Live /b/-/i/-/t/ Blending' },
+            { icon: Layers, text: 'Elkonin Spelling Boxes, Tracing, Stories ও Interactive Quiz' },
+            { icon: Sparkles, text: 'One-Time Payment (৳৯৯৯ → ৳১৯৯ Offer) — আজীবন Access!' },
+        ],
+        notIncluded: ['Spoken Pro ১০০ Modules', 'IELTS AI Tutor'],
+    },
     spoken: {
         id: 'spoken',
         name: 'Spoken English',
         price: 199,
         original: 399,
+        periodLabel: '/মাস',
         color: 'from-emerald-600 to-teal-600',
         borderColor: 'border-emerald-200',
         bgColor: 'bg-emerald-50',
         badgeColor: 'bg-emerald-100 text-emerald-700',
         badge: null,
         features: [
-            { icon: BookOpen, text: 'A1 → C1 স্পোকেন একাডেমি (১০০টি সম্পূর্ণ ইউনিট ও ১,৮০০+ ড্রিল)' },
-            { icon: Mic, text: '১ Verb-এ ৯/১২ Tense SVO স্টুডিও + ৭-মোড মেগা প্র্যাকটিস এরিনা' },
-            { icon: Radio, text: '১২+ Oxford সংলাপ (বাংলা বিশ্লেষণ) + Headway 4B + ৪৮টি ল্যাব' },
-            { icon: MessageSquare, text: '৩৬০০+ POS শব্দ অডিও + ৫০ রিয়েল রোলপ্লে + ২৮ ডিপ লেসন' },
+            { icon: BookOpen, text: 'A1 → C1 স্পোকেন Academy (১০০টি সম্পূর্ণ Unit ও ১০,০০০+ ড্রিল)' },
+            { icon: Mic, text: '১ Verb-এ ৯/১২ Tense SVO Studio + Lecture Sheets + Word-Mark Lab' },
+            { icon: Radio, text: 'Oxford ৬-বই সংলাপ + Preposition ১০০ Sheet + ১০০ Expressions' },
+            { icon: MessageSquare, text: '৩৬০০+ POS শব্দ Audio + ৫০ রিয়েল Roleplay + ২৮ ডিপ Lesson' },
         ],
         notIncluded: ['AI Tutor (IELTS)', 'Unlimited AI Chat'],
     },
@@ -30,6 +50,7 @@ const PLANS = {
         name: 'IELTS + Spoken English',
         price: 499,
         original: 999,
+        periodLabel: '/মাস',
         color: 'from-blue-600 to-indigo-600',
         borderColor: 'border-blue-200',
         bgColor: 'bg-blue-50',
@@ -39,7 +60,7 @@ const PLANS = {
             { icon: Bot, text: 'AI Tutor — image upload, voice in/out' },
             { icon: MessageSquare, text: 'AI Conversation Practice (১৫ IELTS topic)' },
             { icon: Radio, text: 'Headway 4B — সব ১৪ Unit unlock' },
-            { icon: BookOpen, text: 'Cambridge Reading/Listening — সব Books' },
+            { icon: BookOpen, text: 'Cambridge Reading/Listening — সব Books + Phonics Books' },
         ],
         notIncluded: ['Unlimited AI Chat (দিনে ২০টি limit)'],
     },
@@ -48,6 +69,7 @@ const PLANS = {
         name: 'Unlimited AI Chat',
         price: 799,
         original: 1499,
+        periodLabel: '/মাস',
         color: 'from-violet-600 to-purple-600',
         borderColor: 'border-violet-300',
         bgColor: 'bg-violet-50',
@@ -57,7 +79,7 @@ const PLANS = {
             { icon: Infinity, text: 'AI Tutor — Unlimited দৈনিক প্রশ্ন (কোনো limit নেই)' },
             { icon: Bot, text: 'Image upload, voice in/out সহ সব AI feature' },
             { icon: MessageSquare, text: 'AI Conversation Practice (১৫ IELTS topic)' },
-            { icon: Radio, text: 'Headway 4B — সব ১৪ Unit unlock' },
+            { icon: Radio, text: 'সব Books (IELTS + Spoken + Phonics 4 Books) Unlock' },
         ],
         notIncluded: [],
     },
@@ -68,10 +90,13 @@ type PlanId = keyof typeof PLANS;
 function PaymentContent() {
     const searchParams = useSearchParams();
     const required = searchParams.get('required');
+    const planParam = searchParams.get('plan');
 
     const getInitialPlan = (): PlanId => {
-        if (required === 'unlimited_chat') return 'unlimited_chat';
-        if (required === 'ielts_spoken') return 'ielts_spoken';
+        const key = planParam || required;
+        if (key === 'phonics') return 'phonics';
+        if (key === 'unlimited_chat') return 'unlimited_chat';
+        if (key === 'ielts_spoken') return 'ielts_spoken';
         return 'spoken';
     };
 
@@ -107,9 +132,9 @@ function PaymentContent() {
             }
             setMessageType('success');
             if (data.instantActivation) {
-                setMessage('⚡ পেমেন্ট ভেরিফাই হয়েছে! আপনার প্রিমিয়াম অ্যাকাউন্ট ইনস্ট্যান্ট অ্যাক্টিভেট হয়েছে। লগইন করে প্রিপারেশন শুরু করুন!');
+                setMessage('⚡ Payment ভেরিফাই হয়েছে! আপনার প্রিমিয়াম অ্যাকাউন্ট ইনস্ট্যান্ট অ্যাক্টিভেট হয়েছে। Login করে প্রিপারেশন শুরু করুন!');
             } else {
-                setMessage('Payment request সাবমিট হয়েছে। এডমিন ভেরিফাই করে ১-২ ঘণ্টার মধ্যে অ্যাক্টিভেট করে দেবে।');
+                setMessage('Payment request Submit হয়েছে। এডমিন ভেরিফাই করে ১-২ ঘণ্টার মধ্যে অ্যাক্টিভেট করে দেবে।');
             }
         } catch {
             setMessageType('error');
@@ -140,7 +165,7 @@ function PaymentContent() {
                 )}
 
                 {/* Plan cards */}
-                <div className="grid gap-4 md:grid-cols-3">
+                <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
                     {(Object.values(PLANS) as typeof PLANS[PlanId][]).map((p) => (
                         <button
                             key={p.id}
@@ -160,7 +185,7 @@ function PaymentContent() {
                                     <p className="font-bold text-slate-900 text-lg">{p.name}</p>
                                     <div className="mt-1 flex items-baseline gap-2">
                                         <span className="text-3xl font-black text-slate-900">৳{p.price}</span>
-                                        <span className="text-slate-400 text-sm">/মাস</span>
+                                        <span className="text-slate-600 text-xs font-bold">{p.periodLabel}</span>
                                         <span className="text-slate-400 text-xs line-through">৳{p.original}</span>
                                     </div>
                                 </div>
@@ -203,11 +228,11 @@ function PaymentContent() {
                         </div>
                         
                         <div className="mt-4 space-y-2 text-xs text-slate-600 bg-slate-50 p-4 rounded-xl border border-slate-100">
-                            <p className="font-bold text-slate-800 uppercase tracking-wide text-[9px] mb-1">পেমেন্ট করার নিয়মাবলী (Payment Rules):</p>
-                            <p>১. বিকাশ অ্যাপের <b>"Payment" (পেমেন্ট)</b> অপশনে যান অথবা <b>*247#</b> ডায়াল করে <b>Make Payment</b> সিলেক্ট করুন।</p>
+                            <p className="font-bold text-slate-800 uppercase tracking-wide text-[9px] mb-1">Payment করার নিয়মাবলী (Payment Rules):</p>
+                            <p>১. বিকাশ App-এর <b>"Payment" (Payment)</b> অপশনে যান অথবা <b>*247#</b> ডায়াল করে <b>Make Payment</b> সিলেক্ট করুন।</p>
                             <p>২. মার্চেন্ট নম্বর দিন: <b>01965056156</b></p>
                             <p>৩. টাকার পরিমাণ দিন: <b>৳{plan.price}</b></p>
-                            <p>৪. পেমেন্ট সম্পন্ন হলে বিকাশ থেকে প্রাপ্ত <b>Transaction ID</b> সংগ্রহ করুন।</p>
+                            <p>৪. Payment সম্পন্ন হলে বিকাশ থেকে প্রাপ্ত <b>Transaction ID</b> সংগ্রহ করুন।</p>
                             <div className="pt-2 border-t border-slate-200 flex items-center justify-between text-[11px]">
                                 <span className="text-slate-500">নগদ / রকেট বা সহায়তার জন্য:</span>
                                 <a href="https://wa.me/8801714740430?text=I%20need%20help%20with%20payment" target="_blank" rel="noopener noreferrer" className="font-bold text-emerald-600 hover:underline flex items-center gap-1">
@@ -230,7 +255,7 @@ function PaymentContent() {
                         <div className="mt-3 bg-emerald-50 text-emerald-800 border border-emerald-250 p-3.5 rounded-xl text-xs flex gap-2">
                             <span className="text-base leading-none">⚡</span>
                             <p className="font-semibold">
-                                <b>Instant Activation</b>: SMS-ভিত্তিক অটো পেমেন্ট ভেরিফিকেশন সিস্টেম চালু আছে। Transaction ID সাবমিট করার সাথে সাথে আপনার অ্যাকাউন্ট অ্যাক্টিভেট হয়ে যাবে!
+                                <b>Instant Activation</b>: SMS-ভিত্তিক অটো Payment ভেরিফিকেশন সিস্টেম চালু আছে। Transaction ID Submit করার সাথে সাথে আপনার অ্যাকাউন্ট অ্যাক্টিভেট হয়ে যাবে!
                             </p>
                         </div>
                     </div>

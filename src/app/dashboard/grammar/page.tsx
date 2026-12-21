@@ -48,7 +48,7 @@ export default function GrammarCheckerPage() {
         if (isTrial) {
             const count = parseInt(localStorage.getItem('iltes_grammar_check_count') || '0', 10);
             if (count >= 3) {
-                setError('ফ্রী ট্রায়াল মোডে ৩ বারের বেশি Grammar Check করা যাবে না। এই ফিচারটি আনলক করতে দয়া করে সাবস্ক্রিপশন নিন।');
+                setError('ফ্রী ট্রায়াল Mode-এ ৩ বারের বেশি Grammar Check করা যাবে না। এই Feature-টি Unlock করতে দয়া করে Subscription নিন।');
                 return;
             }
             localStorage.setItem('iltes_grammar_check_count', String(count + 1));

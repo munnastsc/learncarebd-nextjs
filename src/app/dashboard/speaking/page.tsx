@@ -223,7 +223,7 @@ export default function SpeakingPracticePage() {
 
     const submitForScoring = async () => {
         if (isTrial) {
-            setError('ফ্রী ট্রায়াল মোডে AI মূল্যায়ন বন্ধ রয়েছে। এই ফিচারটি ব্যবহার করতে দয়া করে সাবস্ক্রিপশন নিন।');
+            setError('ফ্রী ট্রায়াল Mode-এ AI মূল্যায়ন বন্ধ রয়েছে। এই Feature-টি ব্যবহার করতে দয়া করে Subscription নিন।');
             return;
         }
         if (!topic) return;
@@ -497,7 +497,7 @@ export default function SpeakingPracticePage() {
                                         onChange={(e) => setAutoTranscribe(e.target.checked)}
                                         className="rounded border-slate-300 text-rose-600 focus:ring-rose-500 h-4 w-4"
                                     />
-                                    Auto Transcribe (অডিও রেকর্ড শেষ হলে এআই স্বয়ংক্রিয়ভাবে টেক্সট লিখে দেবে)
+                                    Auto Transcribe (Audio রেকর্ড শেষ হলে এআই স্বয়ংক্রিয়ভাবে টেক্সট লিখে দেবে)
                                 </label>
                             </div>
 
@@ -511,7 +511,7 @@ export default function SpeakingPracticePage() {
                                     value={manualTranscript}
                                     onChange={(e) => setManualTranscript(e.target.value)}
                                     rows={5}
-                                    placeholder={transcribing ? "এআই আপনার অডিও থেকে লেখা অনুবাদ করছে, অনুগ্রহ করে অপেক্ষা করুন..." : "অথবা এখানে আপনার উত্তর type করুন..."}
+                                    placeholder={transcribing ? "এআই আপনার Audio থেকে লেখা অনুবাদ করছে, অনুগ্রহ করে অপেক্ষা করুন..." : "অথবা এখানে আপনার উত্তর type করুন..."}
                                     disabled={transcribing}
                                     className="mt-2 w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm outline-none focus:border-rose-400 focus:bg-white resize-none disabled:opacity-75"
                                 />

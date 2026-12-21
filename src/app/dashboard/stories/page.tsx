@@ -155,7 +155,7 @@ function StoryReader({ story, onBack }: { story: Story; onBack: () => void }) {
                 <div>
                     <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4 mb-5 shadow-sm relative" onClick={e => e.stopPropagation()}>
                         <p className="text-xs font-black text-slate-500 uppercase tracking-wide mb-3 px-1">
-                            💡 যেকোনো সেন্টেন্সে ক্লিক করুন বাংলা অনুবাদের জন্য। গুরুত্বপূর্ণ শব্দসমূহ গাঢ় নীল কালারে হাইলাইট করা আছে, ক্লিক করলে বাংলা অর্থ দেখাবে।
+                            💡 যেকোনো Sentence-এ Click করুন বাংলা অনুবাদের জন্য। গুরুত্বপূর্ণ শব্দসমূহ গাঢ় নীল কালারে হাইলাইট করা আছে, Click করলে বাংলা অর্থ দেখাবে।
                         </p>
                         {story.sentences.map((s, idx) => renderSentence(s.eng, idx))}
 
@@ -191,7 +191,7 @@ function StoryReader({ story, onBack }: { story: Story; onBack: () => void }) {
                         )}
                     </div>
                     <button onClick={() => setActiveTab('quiz')} className="w-full rounded-xl bg-indigo-600 py-3 text-sm font-bold text-white shadow-md shadow-indigo-100 mb-5">
-                        কুইজ টেস্ট দাও →
+                        Quiz Test দাও →
                     </button>
                 </div>
             )}
@@ -317,7 +317,7 @@ export default function StoriesPage() {
                     <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-violet-700">English Stories</p>
                     <h1 className="mt-1 text-3xl font-black text-slate-900">গল্পের মাধ্যমে ইংরেজি শিক্ষা</h1>
                     <p className="mt-1 text-sm text-slate-500">
-                        গল্পের মূল গ্রামার স্ট্রাকচার শিখুন, প্রতিটি লাইনে ক্লিক করে বাংলা অনুবাদ দেখুন এবং প্র্যাকটিস কুইজ টেস্ট দিন।
+                        গল্পের মূল Grammar Structure শিখুন, প্রতিটি লাইনে Click করে বাংলা অনুবাদ দেখুন এবং Practice Quiz Test দিন।
                     </p>
                 </div>
 
