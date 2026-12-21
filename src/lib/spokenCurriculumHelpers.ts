@@ -3,10 +3,49 @@ export type CefrLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
 export interface UnitWordItem {
     word: string;
     ipa: string;
-    pos: 'noun' | 'pronoun' | 'verb' | 'adjective' | 'adverb' | 'preposition' | 'conjunction' | 'phrase';
-    bn: string;
+    pos: 'noun' | 'pronoun' | 'verb' | 'adjective' | 'adverb' | 'preposition' | 'conjunction' | 'phrase' | string;
+    bn?: string;
+    bnMeaning?: string;
+    bnPron?: string;
     exampleEn: string;
     exampleBn: string;
+}
+
+export interface UnitLecturePatternRow {
+    form: string;
+    formula: string;
+    en: string;
+    bn: string;
+}
+
+export interface UnitLectureExample {
+    en: string;
+    bn: string;
+    situationBn: string;
+}
+
+export interface UnitMistakeItem {
+    wrongEn: string;
+    correctEn: string;
+    whyBn: string;
+}
+
+export interface UnitLectureSheet {
+    overviewBn: string;
+    whenToUseBn: string;
+    patterns4Way: UnitLecturePatternRow[];
+    examples: UnitLectureExample[];
+    mistakes: UnitMistakeItem[];
+    relatedLabs: Array<{ label: string; href: string }>;
+}
+
+export interface ExpandedUnitPayload {
+    unitNumber: number;
+    lectureSheet: UnitLectureSheet;
+    vocab: UnitWordItem[];
+    tileBuilders: TileBuilderItem[];
+    translations: TranslationChallenge[];
+    speakingDrills: SpeakingDrillItem[];
 }
 
 export interface TileBuilderItem {
@@ -335,4 +374,32 @@ export function getCurriculumTotals(units: SpokenCurriculumUnit[]): CurriculumTo
         speakingCount,
         totalExercises: vocabCount + tileCount + quizCount + speakingCount,
     };
+}
+
+/**
+ * Merges an on-demand ExpandedUnitPayload (/spoken-units/uN.json) into a base SpokenCurriculumUnit
+ * without mutating the base array.
+ */
+export function mergeExpandedUnit(
+    unit: SpokenCurriculumUnit,
+    expanded: ExpandedUnitPayload | null
+): SpokenCurriculumUnit & { lectureSheet?: UnitLectureSheet } {
+    if (!expanded || expanded.unitNumber !== unit.unitNumber) {
+        return unit;
+    }
+    return {
+        ...unit,
+        vocab: expanded.vocab?.length ? expanded.vocab : unit.vocab,
+        tileBuilders: expanded.tileBuilders?.length ? expanded.tileBuilders : unit.tileBuilders,
+        translations: expanded.translations?.length ? expanded.translations : unit.translations,
+        speakingDrills: expanded.speakingDrills?.length ? expanded.speakingDrills : unit.speakingDrills,
+        lectureSheet: expanded.lectureSheet,
+    };
+}
+
+/**
+ * Computes how many Set chunks exist for a given practice list size (default 10 per set).
+ */
+export function getSetCount(totalItems: number, setSize = 10): number {
+    return Math.max(1, Math.ceil(totalItems / setSize));
 }

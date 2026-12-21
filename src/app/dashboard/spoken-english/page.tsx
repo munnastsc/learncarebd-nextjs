@@ -36,8 +36,19 @@ export default function SpokenEnglishDashboard() {
     const [streak, setStreak] = useState(1);
     const [xp, setXp] = useState(0);
     const [completedUnits, setCompletedUnits] = useState<string[]>([]);
+    const [unitMasteryMap, setUnitMasteryMap] = useState<Record<string, string[]>>({});
     const [completedMissions, setCompletedMissions] = useState<Record<string, boolean>>({});
     const [toolSearch, setToolSearch] = useState('');
+
+    const refreshMasteryMap = () => {
+        try {
+            const raw = localStorage.getItem('spoken_unit_mastery_v1');
+            if (raw) {
+                const parsed = JSON.parse(raw);
+                if (parsed && typeof parsed === 'object') setUnitMasteryMap(parsed);
+            }
+        } catch { /* ignore */ }
+    };
 
     useEffect(() => {
         try {
@@ -63,6 +74,8 @@ export default function SpokenEnglishDashboard() {
             const done = JSON.parse(localStorage.getItem('spoken_completed_units_v1') || '[]');
             if (Array.isArray(done)) setCompletedUnits(done);
         } catch { /* ignore */ }
+
+        refreshMasteryMap();
 
         try {
             const todayStr = new Date().toISOString().slice(0, 10);
@@ -181,6 +194,20 @@ export default function SpokenEnglishDashboard() {
                     href: '/dashboard/spoken-english/words',
                     icon: <BookOpen className="text-indigo-600" size={22} />,
                     badge: 'POS + AUDIO',
+                },
+                {
+                    title: 'Preposition ১০০-শীট ভিজ্যুয়াল মাস্টারবুক',
+                    desc: 'চিত্র, ডায়াগ্রাম ও বাংলা বিভক্তিসহ ১০০টি সম্পূর্ণ A4 ভিজ্যুয়াল প্রিপোজিশন শিট।',
+                    href: '/dashboard/spoken-english/preposition-sheets',
+                    icon: <Layers className="text-violet-600" size={22} />,
+                    badge: '100 A4 SHEETS',
+                },
+                {
+                    title: '১০০টি বাস্তব নেটিভ এক্সপ্রেশন ও সংলাপ শীট',
+                    desc: 'দৈনন্দিন কথা, অফিস, আবেগ, টাকা ও সময়ের সেরা ১০০ ইডিয়ম + ফ্ল্যাশকার্ড + মাইক।',
+                    href: '/dashboard/spoken-english/expressions-100',
+                    icon: <Sparkles className="text-rose-600" size={22} />,
+                    badge: '100 IDIOMS',
                 },
                 {
                     title: 'Oxford 3000+ Smart Studio',
@@ -310,7 +337,10 @@ export default function SpokenEnglishDashboard() {
                 unit={activeUnit}
                 alreadyCompleted={completedUnits.includes(activeUnit.id)}
                 onComplete={handleUnitComplete}
-                onClose={() => setActiveUnit(null)}
+                onClose={() => {
+                    setActiveUnit(null);
+                    refreshMasteryMap();
+                }}
             />
         );
     }
@@ -364,7 +394,7 @@ export default function SpokenEnglishDashboard() {
                                 </span>
                             </h1>
                             <p className="mt-2 text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed">
-                                {curriculumTotals.units}টি সম্পূর্ণ ইউনিট ({curriculumTotals.totalExercises.toLocaleString()}+ ইন্টারেক্টিভ ড্রিল: {curriculumTotals.vocabCount} শব্দ + {curriculumTotals.tileCount} বাক্য সাজানো + {curriculumTotals.quizCount} অনুবাদ/ভুল-সংশোধন + {curriculumTotals.speakingCount} স্পিকিং টেস্ট) — প্রতিদিন ১টি করে ধাপ শেষ করুন।
+                                {curriculumTotals.units}টি সম্পূর্ণ মডিউল · ১০০টি পূর্ণাঙ্গ লেকচার শিট · ১০,০০০+ ইন্টারেক্টিভ প্র্যাকটিস (প্রতি মডিউলে ২০ শব্দ + ১ লেকচার শিট + ২৫ বাক্য/টাইপিং + ৪০ কুইজ + ১৫ স্পিকিং), সাথে Preposition ১০০ ভিজ্যুয়াল শিট ও ১০০ নেটিভ এক্সপ্রেশন।
                             </p>
                         </div>
 
@@ -505,18 +535,30 @@ export default function SpokenEnglishDashboard() {
                         </div>
 
                         <div className="flex flex-wrap items-center gap-2">
+                            <Link
+                                href="/dashboard/spoken-english/preposition-sheets"
+                                className="px-3.5 py-2.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-900 text-xs font-black inline-flex items-center gap-1.5 transition"
+                            >
+                                🖼️ Preposition ১০০ শিট ↗
+                            </Link>
+                            <Link
+                                href="/dashboard/spoken-english/expressions-100"
+                                className="px-3.5 py-2.5 rounded-xl bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-900 text-xs font-black inline-flex items-center gap-1.5 transition"
+                            >
+                                🔥 ১০০ নেটিভ এক্সপ্রেশন ↗
+                            </Link>
                             <button
                                 type="button"
                                 onClick={() => setActiveView('fluency')}
                                 className="px-3.5 py-2.5 rounded-xl bg-teal-50 hover:bg-teal-100 border border-teal-200 text-teal-900 text-xs font-black cursor-pointer transition"
                             >
-                                ⚡ ৫০০ সহজ বাক্য প্র্যাকটিস
+                                ⚡ ৫০০ সহজ বাক্য
                             </button>
                             <Link
                                 href="/dashboard/certificate"
                                 className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:brightness-105 text-slate-950 text-xs font-black shadow-xs inline-flex items-center gap-1.5 transition"
                             >
-                                🏆 সার্টিফিকেট ও হার্ডকপি ↗
+                                🏆 সার্টিফিকেট ↗
                             </Link>
                         </div>
                     </div>
@@ -647,6 +689,7 @@ export default function SpokenEnglishDashboard() {
                                             {unitsInLevel.map((unit) => {
                                                 const isDone = completedUnits.includes(unit.id);
                                                 const unlocked = isUnitAccessible(unit, isTrial);
+                                                const masteryCount = Math.min(100, (unitMasteryMap[unit.id] || []).length);
                                                 return (
                                                     <div
                                                         key={unit.id}
@@ -690,10 +733,14 @@ export default function SpokenEnglishDashboard() {
                                                                     {unit.subtitleBn}
                                                                 </p>
                                                                 <div className="flex flex-wrap gap-1.5 mt-2 text-[10px] font-bold text-slate-500">
-                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">📖 {unit.vocab.length} শব্দ + POS</span>
-                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">🧩 {unit.tileBuilders.length} বাক্য + টাইপিং</span>
-                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">📝 {unit.translations.length} কুইজ</span>
-                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">🎤 {unit.speakingDrills.length} স্পিকিং</span>
+                                                                    <span className="px-2 py-0.5 rounded-md bg-indigo-50 border border-indigo-200 text-indigo-800">📘 লেকচার শিট</span>
+                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">📖 ২০ শব্দ</span>
+                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">🧩 ২৫ বাক্য+টাইপিং</span>
+                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">📝 ৪০ কুইজ</span>
+                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">🎤 ১৫ স্পিকিং</span>
+                                                                    <span className={`px-2 py-0.5 rounded-md border ${masteryCount > 0 ? 'bg-emerald-50 border-emerald-200 text-emerald-800' : 'bg-white border-slate-200 text-slate-500'}`}>
+                                                                        ✓ মাস্টারি {masteryCount}/100
+                                                                    </span>
                                                                 </div>
                                                             </div>
                                                         </div>
@@ -906,7 +953,7 @@ export default function SpokenEnglishDashboard() {
                                 {upgradePromptUnit.titleBn}
                             </h3>
                             <p className="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
-                                ফ্রি ট্রায়ালে আপনি A1 ইউনিট ১ ও ২ আনলিমিটেড প্র্যাকটিস করতে পারবেন। A1 থেকে C1 পর্যন্ত সম্পূর্ণ {curriculumTotals.units}টি গাইডেড ইউনিট ({curriculumTotals.totalExercises.toLocaleString()}+ প্র্যাকটিস ড্রিল), টাইপিং স্টুডিও, স্পিকিং চেক ও ৪৮টি ল্যাব আনলক করতে **Spoken English Pro** সাবস্ক্রিপশন নিন।
+                                ফ্রি ট্রায়ালে আপনি A1 ইউনিট ১ ও ২ আনলিমিটেড প্র্যাকটিস করতে পারবেন। A1 থেকে C1 পর্যন্ত সম্পূর্ণ {curriculumTotals.units}টি গাইডেড মডিউল, ১০০টি পূর্ণাঙ্গ লেকচার শিট, ১০,০০০+ ইন্টারেক্টিভ ড্রিল, Preposition ১০০ ভিজ্যুয়াল শিট, ১০০ নেটিভ এক্সপ্রেশন ও ৪৮টি ল্যাব আনলক করতে **Spoken English Pro** সাবস্ক্রিপশন নিন।
                             </p>
                         </div>
                         <div className="grid gap-2.5 pt-1">

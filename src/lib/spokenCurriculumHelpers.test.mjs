@@ -9,7 +9,10 @@ import {
     getCefrStats,
     buildPracticePool,
     getCurriculumTotals,
+    mergeExpandedUnit,
+    getSetCount,
 } from './spokenCurriculumHelpers.ts';
+import { EXPRESSIONS_100 } from './expressions100Data.ts';
 import {
     MATRIX_VERBS,
     TENSE_META_LIST,
@@ -116,4 +119,46 @@ test('buildSvoTenseSentence transforms only the verb slot accurately across 9/12
     assert.equal(buildSvoTenseSentence('He', doVerb, 'present_simple').fullEn, 'He does my work.');
     assert.equal(buildSvoTenseSentence('He', doVerb, 'present_simple', 'negative').fullEn, "He doesn't do my work.");
     assert.equal(buildSvoTenseSentence('He', doVerb, 'past_simple', 'question').fullEn, 'Did he do my work?');
+});
+
+test('mergeExpandedUnit merges lecture sheet and 100-practice payload cleanly, and getSetCount chunks sets', () => {
+    const base = {
+        id: 'u1', unitNumber: 1, level: 'A1', trackBadge: 'T', title: 'U1', titleBn: 'U1', subtitleBn: '',
+        isFreePreview: true, deepLabHref: '/', deepLabLabel: 'L',
+        vocab: [{ word: 'Go', ipa: '/gəʊ/', pos: 'verb', bn: 'যাওয়া', exampleEn: 'I go.', exampleBn: 'আমি যাই।' }],
+        grammarGuide: { titleBn: '', formula: '', bnExplanation: '', bnVsEnOrder: '', commonMistakeBn: '' },
+        tileBuilders: [{ promptBn: 'আমি যাই', targetEn: 'I go', hintBn: '' }],
+        translations: [{ direction: 'bn-to-en', prompt: 'Q', options: ['A', 'B'], correctIndex: 0, explanationBn: '' }],
+        speakingDrills: [{ contextBn: 'C', targetEn: 'I go.', targetBn: 'আমি যাই।', tipBn: '' }],
+    };
+
+    const expanded = {
+        unitNumber: 1,
+        lectureSheet: {
+            overviewBn: 'Overview',
+            whenToUseBn: 'Daily',
+            patterns4Way: [{ form: 'Affirmative', formula: 'S+V', en: 'I go.', bn: 'আমি যাই।' }],
+            examples: [{ en: 'I go home.', bn: 'আমি বাড়ি যাই।', situationBn: 'Home' }],
+            mistakes: [{ wrongEn: 'I going.', correctEn: 'I go.', whyBn: 'Rule' }],
+            relatedLabs: [{ label: 'Lab', href: '/dashboard/spoken-english' }],
+        },
+        vocab: Array.from({ length: 20 }, (_, i) => ({ word: `W${i}`, ipa: '/-/', pos: 'noun', bnMeaning: 'অর্থ', exampleEn: 'Ex.', exampleBn: 'উদাহরণ।' })),
+        tileBuilders: Array.from({ length: 25 }, (_, i) => ({ promptBn: `P${i}`, targetEn: `Target ${i}.`, hintBn: 'H' })),
+        translations: Array.from({ length: 40 }, (_, i) => ({ direction: 'bn-to-en', prompt: `Q${i}`, options: ['A', 'B'], correctIndex: 0, explanationBn: 'E' })),
+        speakingDrills: Array.from({ length: 15 }, (_, i) => ({ contextBn: 'C', targetEn: `Say ${i}.`, targetBn: 'বলো।', tipBn: 'T' })),
+    };
+
+    const merged = mergeExpandedUnit(base, expanded);
+    assert.equal(merged.vocab.length, 20);
+    assert.equal(merged.tileBuilders.length, 25);
+    assert.equal(merged.translations.length, 40);
+    assert.equal(merged.speakingDrills.length, 15);
+    assert.ok(merged.lectureSheet);
+    assert.equal(base.vocab.length, 1);
+
+    assert.equal(getSetCount(20, 10), 2);
+    assert.equal(getSetCount(25, 10), 3);
+    assert.equal(getSetCount(40, 10), 4);
+    assert.equal(getSetCount(15, 8), 2);
+    assert.equal(EXPRESSIONS_100.length, 100);
 });
