@@ -111,75 +111,18 @@ function buildPageSrcDoc(page: LoadedPage, bookId: PhonicsBookId, fitFullPage: b
       var pageNum = ${page.pageNumber};
       var fitFullPage = ${fitFullPage ? 'true' : 'false'};
 
-      function adaptMobileInlineStyles() {
+      function reportHeight() {
         var root = document.getElementById('scaleRoot');
         var pageEl = document.querySelector('.page');
+        var scale = 1;
         if (fitFullPage && root && pageEl && window.innerWidth < 800) {
-          var s = Math.max(0.32, (window.innerWidth - 6) / 800);
-          root.style.transform = 'scale(' + s + ')';
-          return s;
+          scale = Math.max(0.32, (window.innerWidth - 6) / 800);
+          root.style.transform = 'scale(' + scale + ')';
         }
-        if (root) root.style.transform = '';
-
-        var isPhone = !fitFullPage && window.innerWidth <= 720;
-        var nodes = document.querySelectorAll('.page [style]');
-        for (var i = 0; i < nodes.length; i++) {
-          var el = nodes[i];
-          if (!el.dataset.origGrid && el.style.gridTemplateColumns) {
-            el.dataset.origGrid = el.style.gridTemplateColumns;
-          }
-          if (el.dataset.origGrid) {
-            if (isPhone) {
-              var g = el.dataset.origGrid;
-              var isCompactVocabGrid = /repeat\(\s*3/.test(g) && el.querySelector('.panel-card[data-speak]');
-              if (/repeat\(\s*[456]/.test(g) || /\b1fr\s+1fr\s+1fr\s+1fr/.test(g) || isCompactVocabGrid) {
-                el.style.gridTemplateColumns = 'repeat(2, minmax(0, 1fr))';
-              } else {
-                el.style.gridTemplateColumns = 'minmax(0, 1fr)';
-              }
-            } else {
-              el.style.gridTemplateColumns = el.dataset.origGrid;
-            }
-          }
-          if (isPhone) {
-            if (el.style.whiteSpace === 'nowrap') el.style.whiteSpace = 'normal';
-            if (el.style.display === 'flex') {
-              if (el.style.width === '26mm') {
-                el.style.width = '100%';
-                el.style.flexDirection = 'row';
-                el.style.flexWrap = 'wrap';
-                el.style.gap = '8px';
-              } else if (el.style.flexDirection !== 'column') {
-                el.style.flexWrap = 'wrap';
-              }
-            }
-            if (el.style.padding && /\d+mm/.test(el.style.padding)) {
-              el.style.padding = '8px 10px';
-            }
-            if (el.style.margin && /\d+mm/.test(el.style.margin)) {
-              el.style.margin = '0 6px 8px';
-            }
-            if (el.style.width && /\d+mm/.test(el.style.width) && parseFloat(el.style.width) > 48) {
-              el.style.maxWidth = '100%';
-              el.style.width = '100%';
-            }
-            if (el.style.fontSize && /pt/.test(el.style.fontSize)) {
-              var ptVal = parseFloat(el.style.fontSize);
-              if (ptVal > 22) el.style.fontSize = '18pt';
-              else if (ptVal > 16) el.style.fontSize = '14pt';
-            }
-          }
-        }
-        return 1;
-      }
-
-      function reportHeight() {
-        var scale = adaptMobileInlineStyles();
-        var pageEl = document.querySelector('.page');
-        var rawH = pageEl ? pageEl.getBoundingClientRect().height : 0;
+        var rawH = pageEl ? Math.max(pageEl.getBoundingClientRect().height, pageEl.scrollHeight) : 0;
         var h = fitFullPage && scale < 1
-          ? (pageEl ? (pageEl.scrollHeight * scale + 18) : 520)
-          : (rawH > 120 ? rawH + 22 : (document.body ? document.body.scrollHeight : 760));
+          ? (pageEl ? (pageEl.scrollHeight * scale + 24) : 520)
+          : Math.max(rawH, document.body ? document.body.scrollHeight : 760) + 28;
         if (h > 100 && window.parent) {
           window.parent.postMessage({ type: 'phonics-frame-height', bookId: bookId, page: pageNum, height: Math.ceil(h) }, '*');
         }
@@ -192,6 +135,8 @@ function buildPageSrcDoc(page: LoadedPage, bookId: PhonicsBookId, fitFullPage: b
       window.addEventListener('resize', reportHeight);
       if (typeof ResizeObserver !== 'undefined') {
         var ro = new ResizeObserver(reportHeight);
+        var pEl = document.querySelector('.page');
+        if (pEl) ro.observe(pEl);
         ro.observe(document.body);
       }
       if (document.readyState !== 'loading') reportHeight();
@@ -199,6 +144,120 @@ function buildPageSrcDoc(page: LoadedPage, bookId: PhonicsBookId, fitFullPage: b
   </script>
 </body>
 </html>`;
+}
+
+function adaptIframeDocumentLayout(
+    doc: Document,
+    win: Window,
+    fitFullPage: boolean
+): number {
+    const root = doc.getElementById('scaleRoot') as HTMLElement | null;
+    const pageEl = doc.querySelector('.page') as HTMLElement | null;
+    const viewportW = win.innerWidth || doc.documentElement.clientWidth || 800;
+
+    if (fitFullPage && root && pageEl && viewportW < 800) {
+        const s = Math.max(0.32, (viewportW - 6) / 800);
+        root.style.transform = `scale(${s})`;
+        const scaledH = pageEl.scrollHeight * s + 24;
+        return Math.max(420, Math.ceil(scaledH));
+    }
+    if (root) root.style.transform = '';
+
+    const isPhone = !fitFullPage && viewportW <= 720;
+    const nodes = doc.querySelectorAll<HTMLElement>('.page [style]');
+
+    for (let i = 0; i < nodes.length; i++) {
+        const el = nodes[i];
+
+        if (!el.dataset.origGrid && el.style.gridTemplateColumns) {
+            el.dataset.origGrid = el.style.gridTemplateColumns;
+        }
+        if (!el.dataset.origGridCol && el.style.gridColumn) {
+            el.dataset.origGridCol = el.style.gridColumn;
+        }
+        if (!el.dataset.origFlexDir && el.style.flexDirection) {
+            el.dataset.origFlexDir = el.style.flexDirection;
+        }
+        if (!el.dataset.origAlign && el.style.alignItems) {
+            el.dataset.origAlign = el.style.alignItems;
+        }
+        if (!el.dataset.origWidth && el.style.width) {
+            el.dataset.origWidth = el.style.width;
+        }
+        if (!el.dataset.origFontSize && el.style.fontSize) {
+            el.dataset.origFontSize = el.style.fontSize;
+        }
+
+        if (el.dataset.origGrid) {
+            if (isPhone) {
+                const g = el.dataset.origGrid;
+                const isCompactVocabGrid =
+                    /repeat\(\s*3/.test(g) && Boolean(el.querySelector('.panel-card[data-speak]'));
+                if (/repeat\(\s*6/.test(g) && !/\b\d+mm\b/.test(g)) {
+                    // Clean 3-column grid for dense A-Z alphabet tiles on phone
+                    el.style.gridTemplateColumns = 'repeat(3, minmax(0, 1fr))';
+                } else if (
+                    /repeat\(\s*[456]/.test(g) ||
+                    /\b1fr\s+1fr\s+1fr\s+1fr/.test(g) ||
+                    isCompactVocabGrid
+                ) {
+                    el.style.gridTemplateColumns = 'repeat(2, minmax(0, 1fr))';
+                } else {
+                    el.style.gridTemplateColumns = 'minmax(0, 1fr)';
+                }
+            } else {
+                el.style.gridTemplateColumns = el.dataset.origGrid;
+            }
+        }
+
+        if (el.dataset.origGridCol) {
+            el.style.gridColumn = isPhone ? '1 / -1' : el.dataset.origGridCol;
+        }
+
+        if (isPhone) {
+            if (el.style.whiteSpace === 'nowrap') el.style.whiteSpace = 'normal';
+            if (el.style.display === 'flex') {
+                if (el.style.width === '26mm') {
+                    el.style.width = '100%';
+                    el.style.flexDirection = 'row';
+                    el.style.flexWrap = 'wrap';
+                    el.style.gap = '8px';
+                } else if (el.dataset.origGridCol) {
+                    el.style.flexDirection = 'column';
+                    el.style.alignItems = 'flex-start';
+                    el.style.flexWrap = 'wrap';
+                } else if (el.style.flexDirection !== 'column') {
+                    el.style.flexWrap = 'wrap';
+                }
+            }
+            if (el.style.padding && /\d+mm/.test(el.style.padding)) {
+                el.style.padding = '8px 10px';
+            }
+            if (el.style.margin && /\d+mm/.test(el.style.margin)) {
+                el.style.margin = '0 4px 8px';
+            }
+            if (el.style.width && /\d+mm/.test(el.style.width) && parseFloat(el.style.width) > 48) {
+                el.style.maxWidth = '100%';
+                el.style.width = '100%';
+            }
+            if (el.style.fontSize && /pt/.test(el.style.fontSize)) {
+                const ptVal = parseFloat(el.style.fontSize);
+                if (ptVal > 22) el.style.fontSize = '18pt';
+                else if (ptVal > 16) el.style.fontSize = '13.5pt';
+            }
+        } else {
+            if (el.dataset.origFlexDir) el.style.flexDirection = el.dataset.origFlexDir;
+            if (el.dataset.origAlign) el.style.alignItems = el.dataset.origAlign;
+            if (el.dataset.origWidth) el.style.width = el.dataset.origWidth;
+            if (el.dataset.origFontSize) el.style.fontSize = el.dataset.origFontSize;
+        }
+    }
+
+    const pageRectH = pageEl ? pageEl.getBoundingClientRect().height : 0;
+    const pageScrollH = pageEl ? pageEl.scrollHeight : 0;
+    const bodyScrollH = doc.body ? doc.body.scrollHeight : 0;
+    const measured = Math.max(pageRectH, pageScrollH, bodyScrollH);
+    return Math.max(480, Math.min(6000, Math.ceil(measured + 28)));
 }
 
 export default function PhonicsBooksPage() {
@@ -211,11 +270,12 @@ export default function PhonicsBooksPage() {
     const [loading, setLoading] = useState(true);
     const [indexModalOpen, setIndexModalOpen] = useState(false);
     const [fitFullPage, setFitFullPage] = useState(false);
-    const [frameHeight, setFrameHeight] = useState<number>(760);
+    const [frameHeight, setFrameHeight] = useState<number>(1120);
 
     const cacheRef = useRef<Map<PhonicsBookId, BookClientCache>>(new Map());
     const inFlightRef = useRef<Set<string>>(new Set());
     const iframeRef = useRef<HTMLIFrameElement | null>(null);
+    const observerRef = useRef<ResizeObserver | null>(null);
 
     const selectedMeta = useMemo(
         () => PHONICS_BOOKS.find((b) => b.id === selectedBookId) || PHONICS_BOOKS[0],
@@ -339,7 +399,52 @@ export default function PhonicsBooksPage() {
         };
     }, [selectedBookId, activePageNum, selectedMeta.totalPages, fetchSinglePage]);
 
-    // Auto-fit iframe height dynamically to rendered page content
+    const syncFrameLayout = useCallback(() => {
+        const ifr = iframeRef.current;
+        if (!ifr) return;
+        const doc = ifr.contentDocument;
+        const win = ifr.contentWindow;
+        if (!doc || !win || !doc.body) return;
+        const nextH = adaptIframeDocumentLayout(doc, win, fitFullPage);
+        setFrameHeight((prev) => (Math.abs(prev - nextH) >= 2 ? nextH : prev));
+    }, [fitFullPage]);
+
+    const handleIframeLoad = useCallback(() => {
+        if (observerRef.current) {
+            observerRef.current.disconnect();
+            observerRef.current = null;
+        }
+        syncFrameLayout();
+
+        const ifr = iframeRef.current;
+        const doc = ifr?.contentDocument;
+        if (!doc) return;
+
+        if (typeof ResizeObserver !== 'undefined') {
+            const ro = new ResizeObserver(() => syncFrameLayout());
+            const pageEl = doc.querySelector('.page');
+            if (pageEl) ro.observe(pageEl);
+            if (doc.body) ro.observe(doc.body);
+            observerRef.current = ro;
+        }
+
+        const imgs = doc.querySelectorAll('img');
+        imgs.forEach((img) => {
+            if (!img.complete) {
+                img.addEventListener('load', syncFrameLayout, { once: true });
+                img.addEventListener('error', syncFrameLayout, { once: true });
+            }
+        });
+
+        if (doc.fonts && doc.fonts.ready) {
+            doc.fonts.ready.then(() => syncFrameLayout()).catch(() => {});
+        }
+        window.setTimeout(syncFrameLayout, 80);
+        window.setTimeout(syncFrameLayout, 280);
+        window.setTimeout(syncFrameLayout, 700);
+    }, [syncFrameLayout]);
+
+    // Auto-fit iframe height dynamically on resize, mode switch, and postMessage fallback
     useEffect(() => {
         const handleMessage = (ev: MessageEvent) => {
             const d = ev.data;
@@ -351,19 +456,30 @@ export default function PhonicsBooksPage() {
                 d.page === activePageNum &&
                 typeof d.height === 'number'
             ) {
-                setFrameHeight(Math.max(420, Math.min(5000, d.height)));
+                const nextH = Math.max(480, Math.min(6000, d.height));
+                setFrameHeight((prev) => (Math.abs(prev - nextH) >= 2 ? nextH : prev));
             }
         };
+        const handleResize = () => syncFrameLayout();
         window.addEventListener('message', handleMessage);
-        return () => window.removeEventListener('message', handleMessage);
-    }, [selectedBookId, activePageNum]);
+        window.addEventListener('resize', handleResize);
+        syncFrameLayout();
+        return () => {
+            window.removeEventListener('message', handleMessage);
+            window.removeEventListener('resize', handleResize);
+            if (observerRef.current) {
+                observerRef.current.disconnect();
+                observerRef.current = null;
+            }
+        };
+    }, [selectedBookId, activePageNum, fitFullPage, syncFrameLayout]);
 
     const handleSelectBook = (bookId: PhonicsBookId) => {
         if (bookId === selectedBookId) return;
         setSelectedBookId(bookId);
         setActivePageNum(1);
         setIndexModalOpen(false);
-        setFrameHeight(760);
+        setFrameHeight(typeof window !== 'undefined' && window.innerWidth >= 768 ? 1120 : 920);
     };
 
     const handleSelectPage = (pageNum: number) => {
@@ -628,15 +744,16 @@ export default function PhonicsBooksPage() {
                         </div>
                     </div>
                 ) : activeLoadedPage ? (
-                    <div className="rounded-2xl bg-white border border-slate-200 p-1 sm:p-2 shadow-xs overflow-hidden">
+                    <div className="rounded-2xl bg-white border border-slate-200 p-1 sm:p-2 shadow-xs overflow-x-hidden">
                         <iframe
                             ref={iframeRef}
                             key={`${selectedBookId}-${activePageNum}`}
                             title={`${selectedMeta.title} Page ${activePageNum}`}
                             srcDoc={srcDocHtml}
+                            onLoad={handleIframeLoad}
                             scrolling="no"
                             style={{ height: `${frameHeight}px` }}
-                            className="w-full min-h-[380px] rounded-xl border-0 bg-[#FAF9F6] transition-[height] duration-200 overflow-hidden"
+                            className="w-full min-h-[480px] rounded-xl border-0 bg-[#FAF9F6] transition-[height] duration-150 overflow-hidden"
                         />
                     </div>
                 ) : null}

@@ -660,6 +660,15 @@ html, body {
   .story-line .sl-bn, .sent-bn { max-width: 100% !important; text-align: left !important; }
   .alt-band-hdr { flex-wrap: wrap; }
   .cert-frame { padding: 14px 10px !important; }
+  .page [style*="grid-column"] { grid-column: 1 / -1 !important; }
+  .page [data-phoneme] span[style*="border-radius:50%"],
+  .page span[data-phoneme][style*="border-radius:50%"] {
+    width: 34px !important;
+    height: 34px !important;
+    line-height: 34px !important;
+    font-size: 13pt !important;
+    flex-shrink: 0;
+  }
 }
 @media print {
   html, body { background: #FFFFFF !important; margin: 0 !important; padding: 0 !important; }
