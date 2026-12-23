@@ -53,11 +53,11 @@ interface BookClientCache {
     pagesByNum: Map<number, LoadedPage>;
 }
 
-function buildPageSrcDoc(page: LoadedPage, bookId: PhonicsBookId): string {
+function buildPageSrcDoc(page: LoadedPage, bookId: PhonicsBookId, fitFullPage: boolean): string {
     return `<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="utf-8" />
+  <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="stylesheet" href="/phonics-assets/phonics-book.css" />
   <style>
@@ -74,22 +74,54 @@ function buildPageSrcDoc(page: LoadedPage, bookId: PhonicsBookId): string {
       margin: 0 auto !important;
       box-shadow: 0 8px 26px rgba(15, 23, 42, 0.08) !important;
     }
+    body.fit-scale-mode {
+      padding: 4px 0 8px !important;
+    }
+    body.fit-scale-mode #scaleRoot {
+      width: 800px !important;
+      transform-origin: top left;
+    }
+    body.fit-scale-mode .page {
+      width: 800px !important;
+      max-width: 800px !important;
+      min-width: 800px !important;
+      height: auto !important;
+      padding: 9mm 11.5mm 8.5mm !important;
+    }
+    body.fit-scale-mode .page img[alt="LearnCare Academy"] {
+      height: 15mm !important;
+      width: auto !important;
+    }
     @media print {
       body { padding: 0 !important; background: #fff !important; }
-      .page { box-shadow: none !important; margin: 0 !important; }
+      #scaleRoot { width: auto !important; transform: none !important; }
+      .page { box-shadow: none !important; margin: 0 !important; width: 210mm !important; min-width: 0 !important; }
     }
   </style>
 </head>
-<body>
-  <section class="${page.className}">${page.html}</section>
+<body class="${fitFullPage ? 'fit-scale-mode' : ''}">
+  <div id="scaleRoot">
+    <section class="${page.className}">${page.html}</section>
+  </div>
   <script src="/phonics-assets/phonics-audio.js"></script>
   <script src="/phonics-assets/phonics-quiz.js"></script>
   <script>
     (function () {
       var bookId = ${JSON.stringify(bookId)};
       var pageNum = ${page.pageNumber};
+      var fitFullPage = ${fitFullPage ? 'true' : 'false'};
+
       function adaptMobileInlineStyles() {
-        var isPhone = window.innerWidth <= 680;
+        var root = document.getElementById('scaleRoot');
+        var pageEl = document.querySelector('.page');
+        if (fitFullPage && root && pageEl && window.innerWidth < 800) {
+          var s = Math.max(0.32, (window.innerWidth - 6) / 800);
+          root.style.transform = 'scale(' + s + ')';
+          return s;
+        }
+        if (root) root.style.transform = '';
+
+        var isPhone = !fitFullPage && window.innerWidth <= 720;
         var nodes = document.querySelectorAll('.page [style]');
         for (var i = 0; i < nodes.length; i++) {
           var el = nodes[i];
@@ -99,7 +131,8 @@ function buildPageSrcDoc(page: LoadedPage, bookId: PhonicsBookId): string {
           if (el.dataset.origGrid) {
             if (isPhone) {
               var g = el.dataset.origGrid;
-              if (/repeat\(\s*[456]/.test(g) || /\b1fr\s+1fr\s+1fr\s+1fr/.test(g)) {
+              var isCompactVocabGrid = /repeat\(\s*3/.test(g) && el.querySelector('.panel-card[data-speak]');
+              if (/repeat\(\s*[456]/.test(g) || /\b1fr\s+1fr\s+1fr\s+1fr/.test(g) || isCompactVocabGrid) {
                 el.style.gridTemplateColumns = 'repeat(2, minmax(0, 1fr))';
               } else {
                 el.style.gridTemplateColumns = 'minmax(0, 1fr)';
@@ -108,27 +141,45 @@ function buildPageSrcDoc(page: LoadedPage, bookId: PhonicsBookId): string {
               el.style.gridTemplateColumns = el.dataset.origGrid;
             }
           }
-          if (isPhone && el.style.whiteSpace === 'nowrap') {
-            el.style.whiteSpace = 'normal';
-          }
-          if (isPhone && el.style.display === 'flex' && !el.style.flexWrap) {
-            el.style.flexWrap = 'wrap';
-          }
-          if (isPhone && el.style.width && /\d+mm/.test(el.style.width)) {
-            el.style.maxWidth = '100%';
-            if (parseFloat(el.style.width) > 55) el.style.width = '100%';
-          }
-          if (isPhone && el.style.fontSize && /pt/.test(el.style.fontSize)) {
-            var ptVal = parseFloat(el.style.fontSize);
-            if (ptVal > 20) el.style.fontSize = '15.5pt';
+          if (isPhone) {
+            if (el.style.whiteSpace === 'nowrap') el.style.whiteSpace = 'normal';
+            if (el.style.display === 'flex') {
+              if (el.style.width === '26mm') {
+                el.style.width = '100%';
+                el.style.flexDirection = 'row';
+                el.style.flexWrap = 'wrap';
+                el.style.gap = '8px';
+              } else if (el.style.flexDirection !== 'column') {
+                el.style.flexWrap = 'wrap';
+              }
+            }
+            if (el.style.padding && /\d+mm/.test(el.style.padding)) {
+              el.style.padding = '8px 10px';
+            }
+            if (el.style.margin && /\d+mm/.test(el.style.margin)) {
+              el.style.margin = '0 6px 8px';
+            }
+            if (el.style.width && /\d+mm/.test(el.style.width) && parseFloat(el.style.width) > 48) {
+              el.style.maxWidth = '100%';
+              el.style.width = '100%';
+            }
+            if (el.style.fontSize && /pt/.test(el.style.fontSize)) {
+              var ptVal = parseFloat(el.style.fontSize);
+              if (ptVal > 22) el.style.fontSize = '18pt';
+              else if (ptVal > 16) el.style.fontSize = '14pt';
+            }
           }
         }
+        return 1;
       }
+
       function reportHeight() {
-        adaptMobileInlineStyles();
+        var scale = adaptMobileInlineStyles();
         var pageEl = document.querySelector('.page');
-        var pageH = pageEl ? pageEl.getBoundingClientRect().height + 22 : 0;
-        var h = pageH > 120 ? pageH : (document.body ? document.body.scrollHeight : 760);
+        var rawH = pageEl ? pageEl.getBoundingClientRect().height : 0;
+        var h = fitFullPage && scale < 1
+          ? (pageEl ? (pageEl.scrollHeight * scale + 18) : 520)
+          : (rawH > 120 ? rawH + 22 : (document.body ? document.body.scrollHeight : 760));
         if (h > 100 && window.parent) {
           window.parent.postMessage({ type: 'phonics-frame-height', bookId: bookId, page: pageNum, height: Math.ceil(h) }, '*');
         }
@@ -159,6 +210,7 @@ export default function PhonicsBooksPage() {
     const [activeLoadedPage, setActiveLoadedPage] = useState<LoadedPage | null>(null);
     const [loading, setLoading] = useState(true);
     const [indexModalOpen, setIndexModalOpen] = useState(false);
+    const [fitFullPage, setFitFullPage] = useState(false);
     const [frameHeight, setFrameHeight] = useState<number>(760);
 
     const cacheRef = useRef<Map<PhonicsBookId, BookClientCache>>(new Map());
@@ -299,7 +351,7 @@ export default function PhonicsBooksPage() {
                 d.page === activePageNum &&
                 typeof d.height === 'number'
             ) {
-                setFrameHeight(Math.max(420, Math.min(2600, d.height)));
+                setFrameHeight(Math.max(420, Math.min(5000, d.height)));
             }
         };
         window.addEventListener('message', handleMessage);
@@ -338,8 +390,8 @@ export default function PhonicsBooksPage() {
 
     const srcDocHtml = useMemo(() => {
         if (!activeLoadedPage) return '';
-        return buildPageSrcDoc(activeLoadedPage, selectedBookId);
-    }, [activeLoadedPage, selectedBookId]);
+        return buildPageSrcDoc(activeLoadedPage, selectedBookId, fitFullPage);
+    }, [activeLoadedPage, selectedBookId, fitFullPage]);
 
     const handlePrintCurrent = () => {
         if (isCurrentLocked || !iframeRef.current?.contentWindow) return;
@@ -379,6 +431,18 @@ export default function PhonicsBooksPage() {
                         </div>
 
                         <div className="flex items-center gap-1.5 shrink-0">
+                            <button
+                                type="button"
+                                onClick={() => setFitFullPage((v) => !v)}
+                                className={`md:hidden inline-flex items-center gap-1 rounded-xl border px-2.5 py-1.5 text-[11px] font-black cursor-pointer transition ${
+                                    fitFullPage
+                                        ? 'bg-indigo-600 border-indigo-600 text-white'
+                                        : 'bg-[#FAF9F6] border-slate-200 text-slate-800'
+                                }`}
+                                title="মোবাইল ভিউ ও আসল পাতা ভিউ পরিবর্তন করুন"
+                            >
+                                {fitFullPage ? '📱 টেক্সট ভিউ' : '📄 আসল পাতা'}
+                            </button>
                             {isUnlocked ? (
                                 <span className="inline-flex items-center gap-1 rounded-xl bg-emerald-50 border border-emerald-200 px-2.5 py-1.5 text-[11px] sm:text-xs font-black text-emerald-800">
                                     <CheckCircle2 size={13} /> Unlocked
