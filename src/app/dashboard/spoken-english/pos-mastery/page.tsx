@@ -170,7 +170,7 @@ export default function PosMasteryPage() {
                 </div>
             </header>
 
-            <main className="mx-auto max-w-6xl px-4 sm:px-6 pt-6 space-y-6">
+            <main className="mx-auto max-w-6xl px-3 sm:px-6 pt-5 space-y-5 overflow-x-hidden">
                 {/* 3D Isometric Hero Showcase */}
                 <section className="rounded-3xl bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 text-white p-5 sm:p-7 shadow-xl grid lg:grid-cols-[1.1fr_0.9fr] gap-6 items-center">
                     <div className="space-y-4">
@@ -223,7 +223,7 @@ export default function PosMasteryPage() {
                 </section>
 
                 {/* Navigation Tabs */}
-                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-sm grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-1.5">
+                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-sm flex overflow-x-auto no-scrollbar lg:grid lg:grid-cols-6 gap-1.5">
                     {[
                         { id: 'visual-8', label: '🧊 ৩ডি ৮টি POS ব্লুপ্রিন্ট' },
                         { id: 'word-method', label: '🔍 ১. Word দেখে চেনার কৌশল' },
@@ -236,7 +236,7 @@ export default function PosMasteryPage() {
                             key={item.id}
                             type="button"
                             onClick={() => setTab(item.id as MainTab)}
-                            className={`px-3 py-2.5 rounded-xl text-xs sm:text-sm font-black transition cursor-pointer ${
+                            className={`shrink-0 lg:shrink px-3 py-2 sm:py-2.5 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                                 tab === item.id
                                     ? 'bg-slate-900 text-white shadow-xs'
                                     : 'text-slate-700 hover:bg-indigo-50'

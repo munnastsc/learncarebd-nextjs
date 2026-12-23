@@ -23,6 +23,7 @@ import {
     computeNextSrsState,
     getDueSrsSnos,
 } from '../../lib/oxford3000Helpers';
+import { playFastAudio, prefetchAudio, stopFastAudio } from '../../lib/fastAudioPlayer';
 
 const LCBD_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzHMI1Ix_DpDj90ZxnTXlsYlzTq7H2-b9CX4a6fDa1s7ZxAjiG_pVvHcDIjvmaCd_qr/exec';
 const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSV6cs8uPi3qHVNcOVWMK8VtFB6DkWMD8vduvrXzv9MndBTw60ekitqFn_yvBE9VRnnWyLihUWOKxG9/pub?output=csv';
@@ -411,6 +412,18 @@ export default function ThreeThousandWordsApp() {
         return filteredWords.slice(0, visibleLimit);
     }, [filteredWords, visibleLimit]);
 
+    // Pre-warm audio cache for first visible words so pronunciation plays instantly on tap
+    useEffect(() => {
+        if (!displayedWords.length) return;
+        const timer = window.setTimeout(() => {
+            displayedWords.slice(0, 6).forEach((w) => {
+                const clean = w.word.replace(/[0-9]+$/g, '').trim();
+                if (clean || w.audioFile) void prefetchAudio(clean, w.audioFile);
+            });
+        }, 120);
+        return () => window.clearTimeout(timer);
+    }, [displayedWords]);
+
     const poolMasteredCount = useMemo(() => {
         if (masteredSnos.length === 0) return 0;
         const mSet = new Set(masteredSnos);
@@ -420,15 +433,7 @@ export default function ThreeThousandWordsApp() {
     const stopPlaylistPlayback = () => {
         playlistTokenRef.current++;
         setIsPlaylistPlaying(false);
-        if (activeAudioRef.current) {
-            activeAudioRef.current.onended = null;
-            activeAudioRef.current.onerror = null;
-            activeAudioRef.current.pause();
-            activeAudioRef.current = null;
-        }
-        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-            window.speechSynthesis.cancel();
-        }
+        stopFastAudio();
     };
 
     const handleSelectTab = (tab: ActiveFilterTab) => {
@@ -559,37 +564,25 @@ export default function ThreeThousandWordsApp() {
         const clean = text.split('/')[0].replace(/[0-9]+$/g, '').trim();
         if (!clean || clean === '—') return;
         const token = ++playTokenRef.current;
-        if (activeAudioRef.current) {
-            activeAudioRef.current.onended = null;
-            activeAudioRef.current.onerror = null;
-            activeAudioRef.current.pause();
-            activeAudioRef.current = null;
-        }
         if (sno) setPlayingSno(sno);
-        const url = `/api/audio/oxford?word=${encodeURIComponent(clean)}`;
-        const player = new Audio(url);
-        activeAudioRef.current = player;
-        player.onended = () => {
-            if (playTokenRef.current === token && sno) setPlayingSno(prev => (prev === sno ? null : prev));
-        };
-        player.onerror = () => speakWordFallback(clean, sno);
-        player.play().catch(() => speakWordFallback(clean, sno));
+        playFastAudio({
+            text: clean,
+            onEnd: () => {
+                if (playTokenRef.current === token && sno) {
+                    setPlayingSno(prev => (prev === sno ? null : prev));
+                }
+            },
+        });
     };
 
     const playConversation = (lines: string[], sno?: string) => {
         const cleanLines = lines.map(l => l.trim()).filter(Boolean);
         if (cleanLines.length === 0) return;
         const token = ++playTokenRef.current;
-        if (activeAudioRef.current) {
-            activeAudioRef.current.onended = null;
-            activeAudioRef.current.onerror = null;
-            activeAudioRef.current.pause();
-            activeAudioRef.current = null;
-        }
-        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-            window.speechSynthesis.cancel();
-        }
         if (sno) setPlayingSno(sno);
+
+        // Prefetch second line while first line plays
+        if (cleanLines[1]) void prefetchAudio(cleanLines[1]);
 
         const playAt = (idx: number) => {
             if (playTokenRef.current !== token || idx >= cleanLines.length) {
@@ -598,31 +591,19 @@ export default function ThreeThousandWordsApp() {
                 }
                 return;
             }
-            const url = `/api/audio/oxford?word=${encodeURIComponent(cleanLines[idx])}`;
-            const player = new Audio(url);
-            activeAudioRef.current = player;
-            const goNext = () => {
-                if (playTokenRef.current !== token) return;
-                if (idx + 1 < cleanLines.length) {
-                    setTimeout(() => playAt(idx + 1), 220);
-                } else if (sno) {
-                    setPlayingSno(prev => (prev === sno ? null : prev));
-                }
-            };
-            player.onended = goNext;
-            player.onerror = () => {
-                if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-                    const u = new SpeechSynthesisUtterance(cleanLines[idx]);
-                    u.lang = 'en-GB';
-                    u.rate = 0.92;
-                    u.onend = goNext;
-                    u.onerror = goNext;
-                    window.speechSynthesis.speak(u);
-                } else {
-                    goNext();
-                }
-            };
-            player.play().catch(player.onerror as () => void);
+            if (cleanLines[idx + 1]) void prefetchAudio(cleanLines[idx + 1]);
+            playFastAudio({
+                text: cleanLines[idx],
+                rate: 0.94,
+                onEnd: () => {
+                    if (playTokenRef.current !== token) return;
+                    if (idx + 1 < cleanLines.length) {
+                        window.setTimeout(() => playAt(idx + 1), 180);
+                    } else if (sno) {
+                        setPlayingSno(prev => (prev === sno ? null : prev));
+                    }
+                },
+            });
         };
 
         playAt(0);
@@ -636,65 +617,54 @@ export default function ThreeThousandWordsApp() {
         setPlaylistIndex(safeIdx);
         setIsPlaylistPlaying(true);
 
-        if (activeAudioRef.current) {
-            activeAudioRef.current.onended = null;
-            activeAudioRef.current.onerror = null;
-            activeAudioRef.current.pause();
-            activeAudioRef.current = null;
-        }
-        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-            window.speechSynthesis.cancel();
-        }
-
         const conv = buildWordConversation(w.word, w.mean, w.exen, w.exbn, w.primaryPos, w.topics);
         const queue: string[] = [
             w.word.replace(/[0-9]+$/g, '').trim(),
             ...(includeConv ? [conv.lines[0].en, conv.lines[1].en] : []),
         ].filter(Boolean);
 
+        // Prefetch next playlist word
+        const nextWord = deck[(safeIdx + 1) % deck.length];
+        if (nextWord) void prefetchAudio(nextWord.word, nextWord.audioFile);
+
         const playStep = (step: number) => {
             if (playlistTokenRef.current !== token) return;
             if (step >= queue.length) {
-                setTimeout(() => {
+                window.setTimeout(() => {
                     if (playlistTokenRef.current === token) {
                         startPlaylistAt(safeIdx + 1, deck, includeConv);
                     }
-                }, 850);
+                }, 750);
                 return;
             }
 
-            const text = queue[step];
-            const candidate = step === 0 && w.audio ? w.audio : `/api/audio/oxford?word=${encodeURIComponent(text)}`;
-            const player = new Audio(candidate);
-            activeAudioRef.current = player;
-
-            const advanceStep = () => {
-                if (playlistTokenRef.current !== token) return;
-                setTimeout(() => playStep(step + 1), step === 0 ? 320 : 240);
-            };
-
-            player.onended = advanceStep;
-            player.onerror = () => {
-                if (playlistTokenRef.current !== token) return;
-                if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-                    const u = new SpeechSynthesisUtterance(text);
-                    u.lang = 'en-GB';
-                    u.rate = 0.9;
-                    u.onend = advanceStep;
-                    u.onerror = advanceStep;
-                    window.speechSynthesis.speak(u);
-                } else {
-                    advanceStep();
-                }
-            };
-            player.play().catch(player.onerror as () => void);
+            playFastAudio({
+                text: queue[step],
+                audioFile: step === 0 ? w.audioFile : undefined,
+                rate: 0.94,
+                onEnd: () => {
+                    if (playlistTokenRef.current !== token) return;
+                    window.setTimeout(() => playStep(step + 1), step === 0 ? 280 : 200);
+                },
+            });
         };
 
         playStep(0);
     };
 
     const toggleDetails = (sno: string) => {
-        setOpenWordSno(prev => prev === sno ? null : sno);
+        setOpenWordSno(prev => {
+            const next = prev === sno ? null : sno;
+            if (next) {
+                const target = activeDataset.find(item => item.sno === sno);
+                if (target) {
+                    const conv = buildWordConversation(target.word, target.mean, target.exen, target.exbn, target.primaryPos, target.topics);
+                    if (target.exen) void prefetchAudio(target.exen);
+                    if (conv.lines[0]?.en) void prefetchAudio(conv.lines[0].en);
+                }
+            }
+            return next;
+        });
     };
 
     const playTokenRef = useRef(0);
@@ -716,68 +686,19 @@ export default function ThreeThousandWordsApp() {
 
     const playAudio = (w: WordData) => {
         const cleanWord = w.word.replace(/[0-9]+$/g, '').trim();
+        if (!cleanWord && !w.audioFile) return;
         const token = ++playTokenRef.current;
-
-        if (activeAudioRef.current) {
-            activeAudioRef.current.onended = null;
-            activeAudioRef.current.onerror = null;
-            activeAudioRef.current.pause();
-            activeAudioRef.current = null;
-        }
-        if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-            window.speechSynthesis.cancel();
-        }
-
-        const candidates: string[] = [];
-        if (w.audioFile || cleanWord) {
-            candidates.push(
-                `/api/audio/oxford?${w.audioFile ? `file=${encodeURIComponent(w.audioFile)}&` : ''}word=${encodeURIComponent(cleanWord || w.audioFile)}`
-            );
-        }
-        if (w.audioFile) {
-            const enc = encodeURIComponent(w.audioFile);
-            candidates.push(`${GITHUB_OXFORD_AUDIO_BASE}${enc}`, `${GITHUB_PAGES_OXFORD_BASE}${enc}`);
-        }
-
-        if (candidates.length === 0) {
-            if (cleanWord) {
-                setPlayingSno(w.sno);
-                speakWordFallback(cleanWord, w.sno);
-            }
-            return;
-        }
-
         setPlayingSno(w.sno);
 
-        const tryPlay = (idx: number) => {
-            if (playTokenRef.current !== token) return;
-            if (idx >= candidates.length) {
-                if (cleanWord) speakWordFallback(cleanWord, w.sno);
-                else setPlayingSno(null);
-                return;
-            }
-
-            const player = new Audio(candidates[idx]);
-            player.preload = 'auto';
-            activeAudioRef.current = player;
-
-            let advanced = false;
-            const advance = () => {
-                if (advanced || playTokenRef.current !== token) return;
-                advanced = true;
-                tryPlay(idx + 1);
-            };
-
-            player.onended = () => {
+        playFastAudio({
+            text: cleanWord || w.audioFile,
+            audioFile: w.audioFile,
+            onEnd: () => {
                 if (playTokenRef.current === token) {
                     setPlayingSno((prev) => (prev === w.sno ? null : prev));
                 }
-            };
-            player.onerror = advance;
-            player.play().catch(advance);
-        };
-
-        tryPlay(0);
+            },
+        });
     };
 
     // Speech Recognition Logic

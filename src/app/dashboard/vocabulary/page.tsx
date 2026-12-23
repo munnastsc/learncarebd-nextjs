@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { ChevronLeft, BookOpen, Search, ChevronDown, ChevronUp, Volume2 } from 'lucide-react';
 import VocabFlashcardMode from '../../../components/VocabFlashcardMode';
 import VocabQuizMode from '../../../components/VocabQuizMode';
+import { playFastAudio } from '../../../lib/fastAudioPlayer';
 import { VOCABULARY, TOPICS, POS_LABELS, POS_SHORT, CONNECTOR_TYPE_LABELS, type Topic, type PartOfSpeech, type BandLevel } from '../../../lib/vocabularyData';
 
 type Tab = 'flashcard' | 'quiz' | 'list';
@@ -31,15 +32,7 @@ function WordCard({ word }: { word: typeof VOCABULARY[0] }) {
     const [open, setOpen] = useState(false);
 
     function speak() {
-        const audio = new Audio(`/api/audio/oxford?word=${encodeURIComponent(word.word)}`);
-        audio.play().catch(() => {
-            // Fallback to Web Speech Synthesis if backend proxy fails
-            if (typeof window !== 'undefined' && window.speechSynthesis) {
-                const utter = new SpeechSynthesisUtterance(word.word);
-                utter.lang = 'en-GB';
-                window.speechSynthesis.speak(utter);
-            }
-        });
+        playFastAudio({ text: word.word });
     }
 
     return (

@@ -362,11 +362,11 @@ export default function SpokenEnglishDashboard() {
     }
 
     return (
-        <div className="min-h-screen bg-[#FAF9F6] font-sans pb-24 md:pb-12">
+        <div className="min-h-screen bg-[#FAF9F6] font-sans pb-24 md:pb-12 overflow-x-hidden">
             <Navbar dark />
 
             {/* Hero Academy Header */}
-            <div className="bg-gradient-to-br from-slate-950 via-indigo-950 to-teal-950 px-4 sm:px-8 py-8 sm:py-10 text-white relative overflow-hidden">
+            <div className="bg-gradient-to-br from-slate-950 via-indigo-950 to-teal-950 px-3 sm:px-8 py-6 sm:py-10 text-white relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-80 h-80 bg-teal-500/10 rounded-full blur-3xl pointer-events-none" />
                 <div className="mx-auto max-w-5xl relative z-10 space-y-5">
                     <div className="flex flex-wrap items-center justify-between gap-3">
@@ -425,26 +425,26 @@ export default function SpokenEnglishDashboard() {
                     </div>
 
                     {/* Compact Streak / XP / CEFR Mastery Strip */}
-                    <div className="grid grid-cols-3 gap-2.5 pt-1">
-                        <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm px-3.5 py-2.5 flex items-center gap-2.5">
-                            <Flame size={20} className="text-orange-400 shrink-0" />
-                            <div>
-                                <p className="text-base sm:text-xl font-black leading-none">{streak} দিন</p>
-                                <p className="text-[10px] text-slate-400 font-bold mt-0.5">Daily Streak</p>
+                    <div className="grid grid-cols-3 gap-1.5 sm:gap-2.5 pt-1">
+                        <div className="rounded-xl sm:rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm px-2.5 py-2 sm:px-3.5 sm:py-2.5 flex flex-col sm:flex-row items-start sm:items-center gap-1 sm:gap-2.5 min-w-0">
+                            <Flame size={18} className="text-orange-400 shrink-0" />
+                            <div className="min-w-0">
+                                <p className="text-sm sm:text-xl font-black leading-none truncate">{streak} দিন</p>
+                                <p className="text-[10px] text-slate-400 font-bold mt-0.5 truncate">Daily Streak</p>
                             </div>
                         </div>
-                        <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm px-3.5 py-2.5 flex items-center gap-2.5">
-                            <Trophy size={20} className="text-amber-400 shrink-0" />
-                            <div>
-                                <p className="text-base sm:text-xl font-black leading-none">{xp} XP</p>
-                                <p className="text-[10px] text-slate-400 font-bold mt-0.5">অর্জিত Point</p>
+                        <div className="rounded-xl sm:rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm px-2.5 py-2 sm:px-3.5 sm:py-2.5 flex flex-col sm:flex-row items-start sm:items-center gap-1 sm:gap-2.5 min-w-0">
+                            <Trophy size={18} className="text-amber-400 shrink-0" />
+                            <div className="min-w-0">
+                                <p className="text-sm sm:text-xl font-black leading-none truncate">{xp} XP</p>
+                                <p className="text-[10px] text-slate-400 font-bold mt-0.5 truncate">অর্জিত Point</p>
                             </div>
                         </div>
-                        <div className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm px-3.5 py-2.5 flex items-center gap-2.5">
-                            <Target size={20} className="text-emerald-400 shrink-0" />
-                            <div>
-                                <p className="text-base sm:text-xl font-black leading-none">{cefrStats.ALL.completed}/{cefrStats.ALL.total}</p>
-                                <p className="text-[10px] text-slate-400 font-bold mt-0.5">Unit সম্পন্ন ({cefrStats.ALL.pct}%)</p>
+                        <div className="rounded-xl sm:rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm px-2.5 py-2 sm:px-3.5 sm:py-2.5 flex flex-col sm:flex-row items-start sm:items-center gap-1 sm:gap-2.5 min-w-0">
+                            <Target size={18} className="text-emerald-400 shrink-0" />
+                            <div className="min-w-0">
+                                <p className="text-sm sm:text-xl font-black leading-none truncate">{cefrStats.ALL.completed}/{cefrStats.ALL.total}</p>
+                                <p className="text-[10px] text-slate-400 font-bold mt-0.5 truncate">Unit ({cefrStats.ALL.pct}%)</p>
                             </div>
                         </div>
                     </div>
@@ -452,12 +452,12 @@ export default function SpokenEnglishDashboard() {
             </div>
 
             {/* Unified Navigation Switcher Bar */}
-            <div className="mx-auto max-w-6xl px-4 -mt-4 relative z-20">
-                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-md flex flex-wrap lg:grid lg:grid-cols-7 gap-1.5">
+            <div className="mx-auto max-w-6xl px-3 sm:px-4 -mt-4 relative z-20">
+                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-md flex overflow-x-auto no-scrollbar lg:grid lg:grid-cols-7 gap-1.5">
                     <button
                         type="button"
                         onClick={() => setActiveView('path')}
-                        className={`flex-1 min-w-[130px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'path' ? 'bg-slate-900 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
@@ -466,7 +466,7 @@ export default function SpokenEnglishDashboard() {
                     <button
                         type="button"
                         onClick={() => setActiveView('fluency')}
-                        className={`flex-1 min-w-[130px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'fluency' ? 'bg-teal-700 text-white shadow-xs' : 'text-slate-700 hover:bg-teal-50'
                         }`}
                     >
@@ -475,7 +475,7 @@ export default function SpokenEnglishDashboard() {
                     <button
                         type="button"
                         onClick={() => setActiveView('tense')}
-                        className={`flex-1 min-w-[130px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'tense' ? 'bg-amber-500 text-slate-950 shadow-xs' : 'text-slate-700 hover:bg-amber-50'
                         }`}
                     >
@@ -484,7 +484,7 @@ export default function SpokenEnglishDashboard() {
                     <button
                         type="button"
                         onClick={() => setActiveView('oxford')}
-                        className={`flex-1 min-w-[130px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'oxford' ? 'bg-blue-600 text-white shadow-xs' : 'text-slate-600 hover:bg-blue-50'
                         }`}
                     >
@@ -493,7 +493,7 @@ export default function SpokenEnglishDashboard() {
                     <button
                         type="button"
                         onClick={() => setActiveView('practice')}
-                        className={`flex-1 min-w-[130px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'practice' ? 'bg-emerald-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
@@ -502,7 +502,7 @@ export default function SpokenEnglishDashboard() {
                     <button
                         type="button"
                         onClick={() => setActiveView('missions')}
-                        className={`flex-1 min-w-[130px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'missions' ? 'bg-cyan-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
@@ -511,7 +511,7 @@ export default function SpokenEnglishDashboard() {
                     <button
                         type="button"
                         onClick={() => setActiveView('labs')}
-                        className={`flex-1 min-w-[120px] lg:min-w-0 py-2.5 px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
                             activeView === 'labs' ? 'bg-indigo-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
                         }`}
                     >
@@ -778,7 +778,7 @@ export default function SpokenEnglishDashboard() {
                                                             </div>
                                                         </div>
 
-                                                        <div className="flex sm:flex-col items-center sm:items-end gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100">
+                                                        <div className="flex flex-wrap sm:flex-col items-stretch sm:items-end gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100 w-full sm:w-auto">
                                                             <button
                                                                 type="button"
                                                                 onClick={() => openUnit(unit)}
@@ -804,7 +804,7 @@ export default function SpokenEnglishDashboard() {
                                                             <Link
                                                                 href={unit.deepLabHref}
                                                                 title={unit.deepLabLabel}
-                                                                className="px-3 py-2 rounded-xl border border-slate-200 bg-[#FAF9F6] hover:bg-indigo-50 text-indigo-700 text-[11px] font-black shrink-0"
+                                                                className="px-3 py-2 rounded-xl border border-slate-200 bg-[#FAF9F6] hover:bg-indigo-50 text-indigo-700 text-[11px] font-black text-center shrink-0"
                                                             >
                                                                 সম্পূরক Lab ↗
                                                             </Link>

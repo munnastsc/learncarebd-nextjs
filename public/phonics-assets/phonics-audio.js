@@ -8,9 +8,28 @@
   let sequenceId = 0;
   let voices = [];
 
-  // Single persistent Audio element unlocked on first user click (never blocked by Chrome/Edge autoplay policy!)
+  // Single persistent Audio element + client Blob cache for instant playback
   const sharedPlayer = new Audio();
   sharedPlayer.preload = 'auto';
+  const blobUrlCache = new Map();
+  const inflightFetches = new Map();
+
+  function cacheFetch(url) {
+    if (blobUrlCache.has(url)) return Promise.resolve(blobUrlCache.get(url));
+    if (inflightFetches.has(url)) return inflightFetches.get(url);
+    const p = fetch(url)
+      .then(res => (res.ok ? res.blob() : null))
+      .then(blob => {
+        if (!blob || blob.size < 100) return null;
+        const obj = URL.createObjectURL(blob);
+        blobUrlCache.set(url, obj);
+        return obj;
+      })
+      .catch(() => null)
+      .finally(() => inflightFetches.delete(url));
+    inflightFetches.set(url, p);
+    return p;
+  }
 
   function loadVoices() {
     if (!('speechSynthesis' in window)) return;
@@ -61,7 +80,9 @@
       };
       sharedPlayer.onended = () => done(true);
       sharedPlayer.onerror = () => done(false);
-      sharedPlayer.src = url;
+      const cached = blobUrlCache.get(url);
+      if (!cached) cacheFetch(url);
+      sharedPlayer.src = cached || url;
       sharedPlayer.playbackRate = 1.0;
       const p = sharedPlayer.play();
       if (p && typeof p.catch === 'function') {
@@ -368,5 +389,31 @@
     }
   }
 
-  document.addEventListener('DOMContentLoaded', initToolbar);
+  function warmVisibleSounds() {
+    const urls = new Set();
+    document.querySelectorAll('[data-phoneme]').forEach(el => {
+      const k = (el.getAttribute('data-phoneme') || '').trim();
+      if (k) urls.add(`/phonics-assets/sounds/${encodeURIComponent(k)}.mp3?v=4`);
+    });
+    document.querySelectorAll('[data-blend-unit]').forEach(el => {
+      const b = (el.getAttribute('data-blend-unit') || '').trim();
+      if (b) urls.add(`/phonics-assets/blends/${encodeURIComponent(b)}.mp3?v=1`);
+    });
+    let count = 0;
+    urls.forEach(u => {
+      if (count < 18) {
+        count++;
+        cacheFetch(u);
+      }
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    initToolbar();
+    setTimeout(warmVisibleSounds, 180);
+  });
+  if (document.readyState !== 'loading') {
+    initToolbar();
+    setTimeout(warmVisibleSounds, 120);
+  }
 })();

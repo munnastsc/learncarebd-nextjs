@@ -1,6 +1,7 @@
 'use client';
 import { useState, useMemo, useRef } from 'react';
 import { ChevronLeft, ChevronRight, Check, X, RotateCcw, Volume2, Mic, MicOff } from 'lucide-react';
+import { playFastAudio } from '../lib/fastAudioPlayer';
 import { VOCABULARY, TOPICS, POS_LABELS, POS_SHORT, CONNECTOR_TYPE_LABELS, type Topic, type PartOfSpeech, type BandLevel } from '../lib/vocabularyData';
 
 const POS_COLORS: Record<PartOfSpeech, string> = {
@@ -104,11 +105,7 @@ export default function VocabFlashcardMode() {
     }
 
     function speak(text: string) {
-        if (typeof window !== 'undefined' && window.speechSynthesis) {
-            const utter = new SpeechSynthesisUtterance(text);
-            utter.lang = 'en-GB';
-            window.speechSynthesis.speak(utter);
-        }
+        playFastAudio({ text });
     }
 
     function checkPronunciation(targetWord: string) {

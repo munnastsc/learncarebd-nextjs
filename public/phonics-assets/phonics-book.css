@@ -600,44 +600,59 @@ html, body {
   }
 }
 @media screen and (max-width: 720px) {
-  .book-pages { padding: 2px 0 10px; }
+  html, body { padding: 0 !important; width: 100% !important; overflow-x: hidden !important; }
+  .book-pages { padding: 2px 0 10px !important; width: 100% !important; }
   .page {
-    padding: 13px 10px 12px;
-    border-radius: 10px;
-    min-height: 360px;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 13px 10px 12px !important;
+    border-radius: 10px !important;
+    min-height: 320px !important;
+    overflow-x: hidden !important;
     box-shadow: 0 6px 20px rgba(15, 43, 70, 0.12);
   }
-  .page.cover-page { padding: 8px; }
-  .cover-frame { padding: 0 10px 12px; border-width: 3px; }
+  .page * { max-width: 100%; box-sizing: border-box; }
+  .page img { height: auto !important; }
+  .page.cover-page { padding: 8px !important; }
+  .cover-frame { padding: 0 10px 12px !important; border-width: 3px; }
   .cover-frame::after { height: 52px; }
   .cover-badge-logo { padding: 4px 14px; }
   .cover-badge-logo span.academy-name { font-size: 13.5pt; }
-  .cover-main-title h1 { font-size: 30pt; letter-spacing: 1px; }
-  .cover-level-pill { font-size: 13.5pt; padding: 5px 18px; }
-  .cover-bn-title { font-size: 12pt; }
+  .cover-main-title h1 { font-size: 28pt !important; letter-spacing: 1px; }
+  .cover-level-pill { font-size: 13pt !important; padding: 5px 18px !important; }
+  .cover-bn-title { font-size: 11.5pt !important; }
+  .cover-art-wrap { max-height: 190px; }
+  .cover-art-img { max-height: 185px; }
+  .cover-subtitle-box { width: 100%; padding: 8px 10px; }
   .p-head, .p-foot { flex-wrap: wrap; gap: 5px; font-size: 8.2pt; }
-  .sec-title-block { padding: 8px 10px; }
-  .sec-title { font-size: 18pt; }
-  .sec-title.compact { font-size: 15.5pt; }
-  .sec-sub-en, .sec-sub-bn { font-size: 9.8pt; }
+  .sec-title-block { padding: 8px 10px !important; }
+  .sec-title { font-size: 17pt !important; line-height: 1.15; }
+  .sec-title.compact { font-size: 15pt !important; line-height: 1.18; }
+  .sec-sub-en, .sec-sub-bn { font-size: 9.6pt !important; }
   .group-sounds-strip { flex-wrap: wrap; font-size: 15pt; gap: 6px; }
   .teach-steps-bar { flex-wrap: wrap; gap: 5px; }
-  .sound-card-grid { grid-template-columns: repeat(2, 1fr); grid-template-rows: auto; gap: 8px; }
-  .sc-letter { font-size: 22pt; }
-  .sc-art-wrap { height: 78px; }
-  .sc-art-img { max-height: 76px; }
-  .blend-grid-4, .blend-grid-5 { grid-template-columns: repeat(2, 1fr); gap: 8px; }
-  .blend-word { font-size: 15.5pt; }
+  .sound-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; grid-template-rows: auto !important; gap: 8px !important; }
+  .sc-letter { font-size: 21pt !important; }
+  .sc-art-wrap { height: 74px; }
+  .sc-art-img { max-height: 72px; }
+  .blend-grid-4, .blend-grid-5 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; }
+  .blend-word { font-size: 15pt !important; }
   .svl-pairs-grid, .mini-phrase-strip, .try-it-grid, .two-col, .three-col, .activity-grid, .sent-grid-2 {
-    grid-template-columns: 1fr;
-    gap: 8px;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 8px !important;
   }
-  .blend-table .word-chip-row { grid-template-columns: repeat(2, 1fr); gap: 6px; }
+  .blend-table .word-chip-row { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 6px !important; }
+  .w-item .w-en { font-size: 13.5pt !important; white-space: normal !important; word-break: break-word; }
+  .w-item .w-bn { font-size: 9pt !important; }
+  .ov-tile { min-width: 0 !important; flex: 1 1 70px; font-size: 14pt !important; }
+  .tricky-tile { min-width: 0 !important; flex: 1 1 92px; }
+  .act-blank { min-width: 56px !important; }
   .svl-table, .blend-table, .index-table { display: block; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
-  .trace-row { grid-template-columns: 1fr; gap: 8px; }
-  .story-line, .sent-content { flex-direction: column; align-items: flex-start; gap: 3px; }
-  .story-line .sl-bn, .sent-bn { max-width: 100%; text-align: left; }
-  .cert-frame { padding: 16px 12px; }
+  .trace-row { grid-template-columns: minmax(0, 1fr) !important; gap: 8px !important; }
+  .story-line, .sent-content { flex-direction: column !important; align-items: flex-start !important; gap: 3px !important; }
+  .story-line .sl-bn, .sent-bn { max-width: 100% !important; text-align: left !important; }
+  .alt-band-hdr { flex-wrap: wrap; }
+  .cert-frame { padding: 14px 10px !important; }
 }
 @media print {
   html, body { background: #FFFFFF !important; margin: 0 !important; padding: 0 !important; }

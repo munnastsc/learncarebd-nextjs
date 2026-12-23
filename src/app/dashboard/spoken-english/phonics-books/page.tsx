@@ -57,7 +57,7 @@ function buildPageSrcDoc(page: LoadedPage, bookId: PhonicsBookId): string {
     return `<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
+    <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="stylesheet" href="/phonics-assets/phonics-book.css" />
   <style>
@@ -66,6 +66,8 @@ function buildPageSrcDoc(page: LoadedPage, bookId: PhonicsBookId): string {
       padding: 4px 2px 12px !important;
       margin: 0 !important;
       min-height: auto !important;
+      width: 100% !important;
+      max-width: 100% !important;
       overflow-x: hidden !important;
     }
     .page {
@@ -86,7 +88,33 @@ function buildPageSrcDoc(page: LoadedPage, bookId: PhonicsBookId): string {
     (function () {
       var bookId = ${JSON.stringify(bookId)};
       var pageNum = ${page.pageNumber};
+      function adaptMobileInlineStyles() {
+        var isPhone = window.innerWidth <= 680;
+        var nodes = document.querySelectorAll('.page [style]');
+        for (var i = 0; i < nodes.length; i++) {
+          var el = nodes[i];
+          if (!el.dataset.origGrid && el.style.gridTemplateColumns) {
+            el.dataset.origGrid = el.style.gridTemplateColumns;
+          }
+          if (el.dataset.origGrid) {
+            if (isPhone) {
+              var g = el.dataset.origGrid;
+              if (/repeat\(\s*[456]/.test(g) || /\b1fr\s+1fr\s+1fr\s+1fr/.test(g)) {
+                el.style.gridTemplateColumns = 'repeat(2, minmax(0, 1fr))';
+              } else {
+                el.style.gridTemplateColumns = 'minmax(0, 1fr)';
+              }
+            } else {
+              el.style.gridTemplateColumns = el.dataset.origGrid;
+            }
+          }
+          if (isPhone && el.style.whiteSpace === 'nowrap') {
+            el.style.whiteSpace = 'normal';
+          }
+        }
+      }
       function reportHeight() {
+        adaptMobileInlineStyles();
         var pageEl = document.querySelector('.page');
         var pageH = pageEl ? pageEl.getBoundingClientRect().height + 22 : 0;
         var h = pageH > 120 ? pageH : (document.body ? document.body.scrollHeight : 760);
@@ -309,7 +337,7 @@ export default function PhonicsBooksPage() {
     };
 
     return (
-        <div className="min-h-screen bg-[#FAF9F6] text-slate-900 pb-16">
+        <div className="min-h-screen bg-[#FAF9F6] text-slate-900 pb-16 overflow-x-hidden">
             {/* Compact Sticky Reader Chrome (Single Unified Bar for Phone + Desktop) */}
             <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-2xs">
                 <div className="mx-auto max-w-5xl px-3 sm:px-5 py-2 space-y-2">
@@ -382,21 +410,21 @@ export default function PhonicsBooksPage() {
                         </div>
 
                         {/* Page Controls */}
-                        <div className="flex items-center gap-1.5 w-full sm:w-auto justify-between sm:justify-end">
+                        <div className="flex items-center gap-1.5 w-full min-w-0 sm:w-auto justify-between sm:justify-end">
                             <button
                                 type="button"
                                 onClick={() => setIndexModalOpen(true)}
                                 className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-[#FAF9F6] px-2.5 py-1.5 text-xs font-black text-slate-800 hover:bg-slate-100 cursor-pointer shrink-0"
                                 title="সব পাতার সূচিপত্র দেখুন"
                             >
-                                <List size={14} /> সূচিপত্র
+                                <List size={14} /> <span className="hidden xs:inline sm:inline">সূচিপত্র</span>
                             </button>
 
                             <select
                                 aria-label="Select page"
                                 value={activePageNum}
                                 onChange={(e) => handleSelectPage(Number(e.target.value))}
-                                className="flex-1 sm:flex-initial sm:max-w-[200px] rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-extrabold text-slate-800 cursor-pointer truncate"
+                                className="flex-1 min-w-0 w-0 sm:w-52 sm:flex-initial rounded-xl border border-slate-200 bg-white px-2 py-1.5 text-xs font-extrabold text-slate-800 cursor-pointer truncate"
                             >
                                 {resolvedTitles.map((pt) => {
                                     const locked = !isUnlocked && pt.pageNumber > PHONICS_FREE_PAGES_LIMIT;

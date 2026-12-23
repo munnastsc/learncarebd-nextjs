@@ -189,7 +189,7 @@ export default function TenseMatrixStudio({ onEarnXp }: TenseMatrixStudioProps) 
     };
 
     return (
-        <div className="mx-auto max-w-5xl px-4 pt-6 space-y-5">
+        <div className="mx-auto max-w-5xl px-3 sm:px-4 pt-5 space-y-5 overflow-x-hidden">
             {/* Hero Concept Banner */}
             <div className="bg-gradient-to-br from-slate-950 via-indigo-950 to-emerald-950 rounded-3xl p-5 sm:p-6 text-white shadow-lg space-y-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -212,7 +212,7 @@ export default function TenseMatrixStudio({ onEarnXp }: TenseMatrixStudioProps) 
                 </p>
 
                 {/* Studio Mode Switcher */}
-                <div className="grid grid-cols-3 gap-2 pt-1">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-1">
                     <button
                         type="button"
                         onClick={() => setStudioMode('matrix')}

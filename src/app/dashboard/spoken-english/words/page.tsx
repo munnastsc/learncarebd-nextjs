@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import spokenVocabRaw from '../../../../../data/spoken-vocab.json';
 import { useSubscription } from '../../../../components/SubscriptionGuard';
+import { playFastAudio, prefetchAudio } from '../../../../lib/fastAudioPlayer';
 
 interface WordItem {
     word: string;
@@ -188,30 +189,19 @@ export default function SpokenVocabPage() {
 
     // --- Audio Playing ---
     const [isPlayingAudio, setIsPlayingAudio] = useState(false);
-    const audioRef = useRef<HTMLAudioElement | null>(null);
+
+    useEffect(() => {
+        if (currentWord?.word) {
+            void prefetchAudio(currentWord.word);
+        }
+    }, [currentWord?.word]);
 
     const playPronunciation = (word: string) => {
-        if (!audioRef.current) {
-            audioRef.current = new Audio();
-        }
-        const speakFallback = () => {
-            if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-                window.speechSynthesis.cancel();
-                const u = new SpeechSynthesisUtterance(word);
-                u.lang = 'en-GB';
-                u.rate = 0.9;
-                u.onend = () => setIsPlayingAudio(false);
-                u.onerror = () => setIsPlayingAudio(false);
-                window.speechSynthesis.speak(u);
-            } else {
-                setIsPlayingAudio(false);
-            }
-        };
-        audioRef.current.onended = () => setIsPlayingAudio(false);
-        audioRef.current.onerror = speakFallback;
         setIsPlayingAudio(true);
-        audioRef.current.src = `/api/audio/oxford?word=${encodeURIComponent(word)}`;
-        audioRef.current.play().catch(speakFallback);
+        playFastAudio({
+            text: word,
+            onEnd: () => setIsPlayingAudio(false),
+        });
     };
 
     // --- Save / Bookmark Word ---
