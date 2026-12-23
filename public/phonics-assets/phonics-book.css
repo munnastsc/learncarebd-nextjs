@@ -533,7 +533,7 @@ html, body {
 .story-line .sl-bn { font-size: 10.4pt; color: #1E5D55; font-weight: 700; text-align: right; flex-shrink: 0; max-width: 44%; line-height: 1.28; }
 
 .writing-lines { display: flex; flex-direction: column; gap: 6.5mm; margin-top: 3mm; }
-.w-line { border-bottom: 1.6px solid #64748B; height: 8.5mm; position: relative; }
+.w-line { border-bottom: 1.8px solid #475569; height: 10mm; position: relative; }
 .w-line::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-bottom: 1px dashed #CBD5E1; }
 
 .overview-tile-row { display: flex; justify-content: center; gap: 9px; flex-wrap: wrap; margin: 5px 0 8px; }
@@ -542,15 +542,15 @@ html, body {
   background: #fff; text-align: center; font-family: 'Fredoka', sans-serif; font-size: 18pt; font-weight: 700; color: var(--ink);
   box-shadow: 0 3px 8px rgba(0,0,0,0.06);
 }
-.ov-tile small { display: block; font-family: 'Noto Sans Bengali', sans-serif; font-size: 9.2pt; color: var(--ink-soft); font-weight: 700; }
+.ov-tile small { display: block; font-family: 'Noto Sans Bengali', sans-serif; font-size: 9.8pt; color: var(--ink-soft); font-weight: 700; }
 
 .activity-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3.5mm; flex: 1; }
-.act-blank { display: inline-block; min-width: 28mm; border-bottom: 1.8px solid var(--ink); margin: 0 3px; }
+.act-blank { display: inline-block; min-width: 30mm; border-bottom: 1.8px solid var(--ink); margin: 0 3px; }
 
 /* Interactive Picture-Circle & Elkonin Sound-Box Styles (Print-Ready + Clickable Online!) */
 .q-circle {
-  width: 13.5mm; height: 13.5mm; border-radius: 50%; border: 2.3px solid var(--teal);
-  background: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 16pt; font-weight: 700;
+  width: 14.5mm; height: 14.5mm; border-radius: 50%; border: 2.3px solid var(--teal);
+  background: #FFFFFF; font-family: 'Fredoka', sans-serif; font-size: 17pt; font-weight: 700;
   display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
   transition: transform 0.14s ease, background 0.14s ease, box-shadow 0.14s ease;
 }
@@ -560,19 +560,19 @@ html, body {
 .q-circle.q-wrong, .q-pill.q-wrong { background: #FEE2E2 !important; border-color: #DC2626 !important; color: #991B1B !important; }
 .q-pill {
   border-radius: 10px; border: 2px solid var(--teal); background: #FFFFFF; padding: 5px 4px;
-  font-family: 'Nunito', sans-serif; font-size: 12.5pt; font-weight: 900; cursor: pointer;
+  font-family: 'Nunito', sans-serif; font-size: 13.5pt; font-weight: 900; cursor: pointer;
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   transition: transform 0.14s ease, background 0.14s ease;
 }
-.q-pill small { font-size: 8pt; font-weight: 700; color: var(--ink-muted); }
-.elkonin-row { display: inline-flex; align-items: center; gap: 4.5px; }
+.q-pill small { font-size: 9pt; font-weight: 700; color: var(--ink-muted); }
+.elkonin-row { display: inline-flex; align-items: center; gap: 5px; }
 .elk-box {
-  width: 11.5mm; height: 11.5mm; border: 2px solid #475569; border-radius: 8px;
+  width: 12.8mm; height: 12.8mm; border: 2px solid #475569; border-radius: 8px;
   background: #FFFFFF; display: inline-flex; align-items: center; justify-content: center;
-  font-family: 'Fredoka', sans-serif; font-size: 15pt; font-weight: 700; color: var(--ink);
+  font-family: 'Fredoka', sans-serif; font-size: 16.5pt; font-weight: 700; color: var(--ink);
   box-shadow: inset 0 2px 4px rgba(15, 43, 70, 0.06);
 }
-.elk-box.wide { width: 15.5mm; border-color: var(--coral); background: #FFF8F8; }
+.elk-box.wide { width: 17mm; border-color: var(--coral); background: #FFF8F8; }
 .elk-box.filled { background: #E1F7EB; border-color: #16A34A; color: #166534; }
 
 .cert-frame {
