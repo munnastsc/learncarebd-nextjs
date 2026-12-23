@@ -86,14 +86,22 @@ export default function GrammarCheckerPage() {
     return (
         <div className="min-h-screen bg-gradient-to-br from-slate-50 to-emerald-50/20">
             <div className="border-b border-slate-200 bg-white px-5 py-4 shadow-sm">
-                <div className="mx-auto flex max-w-4xl items-center gap-3">
-                    <Link href="/dashboard" className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 transition">
-                        <ArrowLeft size={18} />
-                    </Link>
-                    <div>
-                        <h1 className="text-lg font-black text-slate-900">Grammar Checker</h1>
-                        <p className="text-[11px] text-slate-500">English text paste করো — AI বাংলায় ভুল explain করবে</p>
+                <div className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-3">
+                    <div className="flex items-center gap-3">
+                        <Link href="/dashboard" className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 transition">
+                            <ArrowLeft size={18} />
+                        </Link>
+                        <div>
+                            <h1 className="text-lg font-black text-slate-900">Grammar Checker</h1>
+                            <p className="text-[11px] text-slate-500">English text paste করো — AI বাংলায় ভুল explain করবে</p>
+                        </div>
                     </div>
+                    <Link
+                        href="/dashboard/grammar-practice"
+                        className="rounded-xl bg-indigo-600 hover:bg-indigo-500 px-3.5 py-2 text-xs font-black text-white shadow-sm transition"
+                    >
+                        🎯 ১,০০০ Grammar Test (Quiz) →
+                    </Link>
                 </div>
             </div>
 

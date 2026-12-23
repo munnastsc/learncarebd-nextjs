@@ -27,6 +27,7 @@ export default function GrammarPracticePage() {
     const [quizScore, setQuizScore] = useState(0);
     const [quizPicked, setQuizPicked] = useState<string | null>(null);
     const [quizDone, setQuizDone] = useState(false);
+    const [visibleCount, setVisibleCount] = useState(40);
 
     const filtered = useMemo(() => {
         let q = QUESTIONS;
@@ -134,18 +135,18 @@ export default function GrammarPracticePage() {
     }
 
     return (
-        <div className="min-h-screen bg-slate-50 px-5 py-8">
+        <div className="min-h-screen bg-slate-50 px-4 sm:px-5 py-6 sm:py-8 overflow-x-hidden">
             <div className="mx-auto max-w-3xl">
                 <Link href="/dashboard" className="inline-flex items-center gap-1 text-sm text-slate-500 hover:text-slate-700 mb-5">
                     <ArrowLeft size={16} /> Back
                 </Link>
                 <div className="flex flex-wrap items-end justify-between gap-3 mb-6">
                     <div>
-                        <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-violet-700">Grammar Practice</p>
-                        <h1 className="mt-1 text-3xl font-black text-slate-900">ব্যাকরণ অনুশীলন</h1>
+                        <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-violet-700">Grammar Practice · {QUESTIONS.length} Questions</p>
+                        <h1 className="mt-1 text-2xl sm:text-3xl font-black text-slate-900">ব্যাকরণ অনুশীলন (১,০০০ প্রশ্ন)</h1>
                         <p className="mt-1 text-sm text-slate-500">Easy → Hard। প্রতিটি উত্তরে বাংলায় rule।</p>
                     </div>
-                    <button onClick={startQuiz} className="rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-indigo-200">
+                    <button onClick={startQuiz} className="rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-indigo-200 cursor-pointer">
                         🎯 Quiz Mode (1000Q)
                     </button>
                 </div>
@@ -154,7 +155,7 @@ export default function GrammarPracticePage() {
                 <div className="mb-5 space-y-2">
                     <div className="flex flex-wrap gap-2">
                         {(['all', 'easy', 'medium', 'hard'] as const).map(d => (
-                            <button key={d} onClick={() => setDifficulty(d)}
+                            <button key={d} onClick={() => { setDifficulty(d); setVisibleCount(40); }}
                                 className={`rounded-full px-3 py-1 text-sm font-bold transition ${difficulty === d ? 'bg-indigo-600 text-white' : 'bg-white border border-slate-200 text-slate-600 hover:border-indigo-300'}`}>
                                 {d === 'all' ? 'All Levels' : DIFFICULTY_META[d].label}
                             </button>
@@ -162,7 +163,7 @@ export default function GrammarPracticePage() {
                     </div>
                     <div className="flex flex-wrap gap-1.5">
                         {ALL_TOPICS.map(t => (
-                            <button key={t} onClick={() => setTopic(t)}
+                            <button key={t} onClick={() => { setTopic(t); setVisibleCount(40); }}
                                 className={`rounded-full px-2.5 py-0.5 text-xs font-bold transition ${topic === t ? 'bg-violet-600 text-white' : 'bg-white border border-slate-200 text-slate-600 hover:border-violet-300'}`}>
                                 {t}
                             </button>
@@ -180,7 +181,7 @@ export default function GrammarPracticePage() {
                 )}
 
                 <div className="space-y-4">
-                    {(isTrial ? filtered.slice(0, 100) : filtered).map((q, idx) => {
+                    {(isTrial ? filtered.slice(0, 100) : filtered).slice(0, visibleCount).map((q, idx) => {
                         const picked = answers[q.id];
                         const isRevealed = revealed[q.id];
                         const isCorrect = picked === q.answer;
@@ -196,7 +197,7 @@ export default function GrammarPracticePage() {
                                     {isRevealed && (isCorrect ? <CheckCircle2 size={18} className="text-emerald-500" /> : <XCircle size={18} className="text-rose-500" />)}
                                 </div>
                                 <p className="text-base font-semibold text-slate-900 mb-4 leading-relaxed">{q.sentence}</p>
-                                <div className="grid grid-cols-2 gap-2">
+                                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                                     {q.options.map(opt => {
                                         let cls = 'rounded-xl border-2 px-3 py-2 text-sm font-semibold text-left transition-all ';
                                         if (!isRevealed) {
@@ -232,6 +233,18 @@ export default function GrammarPracticePage() {
                             </div>
                         );
                     })}
+
+                    {!isTrial && visibleCount < filtered.length && (
+                        <div className="text-center pt-2">
+                            <button
+                                type="button"
+                                onClick={() => setVisibleCount(c => c + 50)}
+                                className="rounded-xl border border-indigo-200 bg-white hover:bg-indigo-50 px-5 py-2.5 text-xs sm:text-sm font-black text-indigo-700 cursor-pointer shadow-xs"
+                            >
+                                আরও ৫০টি প্রশ্ন দেখুন ({visibleCount}/{filtered.length}) ↓
+                            </button>
+                        </div>
+                    )}
 
                     {isTrial && filtered.length > 100 && (
                         <div className="rounded-2xl border border-slate-200 bg-white p-6 text-center space-y-4 shadow-sm">
