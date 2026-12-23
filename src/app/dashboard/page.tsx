@@ -294,6 +294,34 @@ export default function DashboardPage() {
                     )}
                     {(toolFilter === 'all' || toolFilter === 'grammar') && (
                         <>
+                            <Link href="/dashboard/grammar/editions?edition=portal"
+                                className="group flex items-center gap-4 rounded-2xl border border-blue-200 bg-gradient-to-br from-blue-50 to-indigo-50 p-5 shadow-sm hover:shadow-md hover:border-blue-400 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-blue-700 group-hover:bg-blue-600 transition shadow-md shadow-blue-200">
+                                    <BookOpen size={22} className="text-white" />
+                                </div>
+                                <div className="flex-1">
+                                    <div className="flex items-center gap-2">
+                                        <p className="font-black text-slate-900">Grammar Interactive Portal</p>
+                                        <span className="rounded-full bg-blue-100 px-2 py-0.5 text-[10px] font-black text-blue-700">NEW • 85</span>
+                                    </div>
+                                    <p className="text-xs text-slate-500 mt-0.5">৮৫ লেকচার · ২০০ টেস্ট · বাংলা আড়াল ও লাইভ মোড</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-blue-500 transition" />
+                            </Link>
+                            <Link href="/dashboard/grammar/editions?edition=giu"
+                                className="group flex items-center gap-4 rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 to-teal-50 p-5 shadow-sm hover:shadow-md hover:border-emerald-400 transition-all">
+                                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-emerald-700 group-hover:bg-emerald-600 transition shadow-md shadow-emerald-200">
+                                    <BookMarked size={22} className="text-white" />
+                                </div>
+                                <div className="flex-1">
+                                    <div className="flex items-center gap-2">
+                                        <p className="font-black text-slate-900">Grammar in Use (145 Units)</p>
+                                        <span className="rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-black text-emerald-700">NEW • 145</span>
+                                    </div>
+                                    <p className="text-xs text-slate-500 mt-0.5">সম্পূর্ণ বই · Eye-Comfort থিম ও বাংলা ব্যাখ্যা</p>
+                                </div>
+                                <ChevronRight size={16} className="text-slate-300 group-hover:text-emerald-500 transition" />
+                            </Link>
                             <Link href="/dashboard/grammar-practice"
                                 className="group flex items-center gap-4 rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 to-violet-50 p-5 shadow-sm hover:shadow-md hover:border-indigo-400 transition-all">
                                 <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl bg-indigo-600 group-hover:bg-indigo-500 transition shadow-md shadow-indigo-200">

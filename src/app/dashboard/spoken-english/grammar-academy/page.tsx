@@ -517,14 +517,28 @@ export default function GrammarAcademyPage() {
                         </h1>
                     </div>
 
-                    {/* Progress & 1000-Test Link */}
+                    {/* Progress & Interactive Grammar Editions + 1000-Test Links */}
                     <div className="flex flex-col sm:items-end gap-2 w-full md:w-auto">
-                        <Link
-                            href="/dashboard/grammar-practice"
-                            className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 px-3.5 py-1.5 text-xs font-black shadow-xs transition"
-                        >
-                            🎯 ১,০০০টি Grammar Test (Quiz Mode) →
-                        </Link>
+                        <div className="flex flex-wrap items-center gap-2">
+                            <Link
+                                href="/dashboard/grammar/editions?edition=portal"
+                                className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-indigo-500 hover:bg-indigo-400 text-white px-3 py-1.5 text-xs font-black shadow-xs transition"
+                            >
+                                📚 ৮৫ লেকচার + ২০০ টেস্ট
+                            </Link>
+                            <Link
+                                href="/dashboard/grammar/editions?edition=giu"
+                                className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 px-3 py-1.5 text-xs font-black shadow-xs transition"
+                            >
+                                📘 Grammar in Use (145)
+                            </Link>
+                            <Link
+                                href="/dashboard/grammar-practice"
+                                className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 px-3.5 py-1.5 text-xs font-black shadow-xs transition"
+                            >
+                                🎯 ১,০০০টি Grammar Test →
+                            </Link>
+                        </div>
                         <div className="w-full md:w-64 bg-slate-800/80 rounded-full h-3.5 border border-slate-700 p-0.5 overflow-hidden">
                             <div
                                 className="bg-gradient-to-r from-indigo-400 to-teal-400 h-full rounded-full transition-all duration-500"

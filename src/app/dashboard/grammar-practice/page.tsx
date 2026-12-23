@@ -146,9 +146,23 @@ export default function GrammarPracticePage() {
                         <h1 className="mt-1 text-2xl sm:text-3xl font-black text-slate-900">ব্যাকরণ অনুশীলন (১,০০০ প্রশ্ন)</h1>
                         <p className="mt-1 text-sm text-slate-500">Easy → Hard। প্রতিটি উত্তরে বাংলায় rule।</p>
                     </div>
-                    <button onClick={startQuiz} className="rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-indigo-200 cursor-pointer">
-                        🎯 Quiz Mode (1000Q)
-                    </button>
+                    <div className="flex flex-wrap items-center gap-2">
+                        <Link
+                            href="/dashboard/grammar/editions?edition=portal"
+                            className="rounded-xl border border-indigo-200 bg-white px-3.5 py-2.5 text-xs font-black text-indigo-700 hover:bg-indigo-50 transition"
+                        >
+                            📚 ৮৫ লেকচার Portal
+                        </Link>
+                        <Link
+                            href="/dashboard/grammar/editions?edition=giu"
+                            className="rounded-xl border border-emerald-200 bg-white px-3.5 py-2.5 text-xs font-black text-emerald-700 hover:bg-emerald-50 transition"
+                        >
+                            📘 Grammar in Use (145)
+                        </Link>
+                        <button onClick={startQuiz} className="rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-indigo-200 cursor-pointer">
+                            🎯 Quiz Mode (1000Q)
+                        </button>
+                    </div>
                 </div>
 
                 {/* Filters */}

@@ -99,7 +99,7 @@ function AcademyLabsPortalContent() {
                         <div>
                             <p className="text-xs font-black uppercase tracking-wider text-teal-700">LearnCare Academy</p>
                             <h1 className="text-sm sm:text-base font-black text-slate-900">
-                                Interactive Master Labs & Lecture Sheets (৪৮টি স্পেশাল Module)
+                                Interactive Master Labs & Lecture Sheets (৫০টি স্পেশাল Module)
                             </h1>
                         </div>
                     </div>

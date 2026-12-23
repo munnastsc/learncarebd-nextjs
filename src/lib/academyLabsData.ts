@@ -17,14 +17,46 @@ export interface AcademyLabItem {
 }
 
 export const ACADEMY_LAB_CATEGORIES = [
-    { id: 'all', label: 'সকল Lab (All 48)', icon: 'Layers' },
-    { id: 'mega-labs', label: '🔥 Mega Labs ও Masterclass (10)', icon: 'Zap' },
+    { id: 'all', label: 'সকল Lab (All 50)', icon: 'Layers' },
+    { id: 'mega-labs', label: '🔥 Mega Labs ও Masterclass (12)', icon: 'Zap' },
     { id: 'conversations', label: '💬 ১০০ & ২০০ রিয়েল Dialogue (2)', icon: 'MessageSquare' },
     { id: 'tenses', label: '⏳ ১২টি Tense Practice Sheet (13)', icon: 'Clock' },
     { id: 'modals', label: '🛡️ ২২টি Modal Verbs Sheet (23)', icon: 'ShieldCheck' }
 ] as const;
 
 export const ACADEMY_LABS_DATA: AcademyLabItem[] = [
+    {
+        "id": "learncare-grammar-interactive-portal",
+        "filename": "LearnCare_Grammar_Interactive_Portal.html",
+        "title": "LearnCare Grammar Interactive Portal (85 Lectures + 200 Tests)",
+        "titleBn": "LearnCare সম্পূর্ণ Grammar Portal (৮৫ লেকচার + ১৬০ MCQ + ৪০ লিখে প্র্যাকটিস)",
+        "category": "mega-labs",
+        "categoryBn": "Mega Labs",
+        "badge": "📚 ৮৫ লেকচার • ১০ কোর্স",
+        "icon": "BookOpen",
+        "level": "All Levels",
+        "description": "85 visual interactive grammar lectures across 10 complete courses (Preposition, Article, Tense, Right Form of Verbs, Voice, Narration, Transformation, Prefix/Suffix, Model Exams) with 200 interactive tests, Hide Bangla & Live Class mode.",
+        "descriptionBn": "Preposition, Article, Tense, Right Form of Verbs, Parts of Speech, Modals/Tags, Voice/Narration, Transformation ও Model Exam সহ ৮৫টি লেকচার, ২০০টি Interactive টেস্ট, বাংলা আড়াল ও লাইভ ক্লাস মোড।",
+        "totalItems": "৮৫ লেকচার + ২০০ টেস্ট",
+        "estimatedTime": "সম্পূর্ণ কোর্স",
+        "featured": true
+    },
+    {
+        "id": "grammar-in-use-145-units",
+        "filename": "Grammar_in_Use_145_Units_Interactive.html",
+        "title": "English Grammar in Use (145 Units) — Complete Interactive Edition",
+        "titleBn": "English Grammar in Use (১৪৫ ইউনিট সম্পূর্ণ বই + Eye-Comfort Edition)",
+        "category": "mega-labs",
+        "categoryBn": "Mega Labs",
+        "badge": "📘 ১৪৫ ইউনিট সম্পূর্ণ বই",
+        "icon": "BookCheck",
+        "level": "All Levels",
+        "description": "Complete 145-unit English Grammar in Use interactive digital book with Bengali explanations, instant unit search, progress tracking, and Eye-Comfort Light/White/Night themes.",
+        "descriptionBn": "১৪৫টি ইউনিটের সম্পূর্ণ English Grammar in Use বই, বাংলা ব্যাখ্যা, সার্চ ও Eye-Comfort (Off-White / Night) থিমসহ।",
+        "totalItems": "১৪৫টি পূর্ণাঙ্গ ইউনিট",
+        "estimatedTime": "Self-Paced",
+        "featured": true
+    },
     {
         "id": "tenses-modals-100-exam",
         "filename": "Tenses_and_Modals_100_Master_Exam_Lab.html",

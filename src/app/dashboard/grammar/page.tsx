@@ -106,6 +106,40 @@ export default function GrammarCheckerPage() {
             </div>
 
             <div className="mx-auto max-w-4xl px-5 py-6 space-y-5">
+                {/* Interactive Grammar Editions Showcase */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <Link
+                        href="/dashboard/grammar/editions?edition=portal"
+                        className="group rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 via-white to-violet-50 p-4 shadow-xs hover:border-indigo-400 hover:shadow-md transition"
+                    >
+                        <div className="flex items-center justify-between gap-2 mb-1">
+                            <span className="rounded-full bg-indigo-600 text-white px-2.5 py-0.5 text-[10px] font-black uppercase">
+                                NEW • ৮৫ লেকচার + ২০০ টেস্ট
+                            </span>
+                            <span className="text-xs font-black text-indigo-700 group-hover:translate-x-0.5 transition">খুলুন →</span>
+                        </div>
+                        <p className="text-sm font-black text-slate-900">📚 LearnCare Grammar Interactive Portal</p>
+                        <p className="text-xs text-slate-600 mt-1">
+                            Preposition, Article, Tense, Voice, Narration সহ ১০ কোর্সের ৮৫টি স্লাইড, ১৬০ MCQ + ৪০ লিখে প্র্যাকটিস ও লাইভ ক্লাস মোড।
+                        </p>
+                    </Link>
+                    <Link
+                        href="/dashboard/grammar/editions?edition=giu"
+                        className="group rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 via-white to-teal-50 p-4 shadow-xs hover:border-emerald-400 hover:shadow-md transition"
+                    >
+                        <div className="flex items-center justify-between gap-2 mb-1">
+                            <span className="rounded-full bg-emerald-600 text-white px-2.5 py-0.5 text-[10px] font-black uppercase">
+                                NEW • ১৪৫ ইউনিট বই
+                            </span>
+                            <span className="text-xs font-black text-emerald-700 group-hover:translate-x-0.5 transition">পড়ুন →</span>
+                        </div>
+                        <p className="text-sm font-black text-slate-900">📘 English Grammar in Use (145 Units)</p>
+                        <p className="text-xs text-slate-600 mt-1">
+                            ১৪৫টি ইউনিটের সম্পূর্ণ Interactive ও Eye-Comfort এডিশন — বাংলা ব্যাখ্যা, ইনস্ট্যান্ট সার্চ ও প্র্যাকটিস।
+                        </p>
+                    </Link>
+                </div>
+
                 {/* Input */}
                 <div className="rounded-2xl border border-slate-200 bg-white shadow-sm overflow-hidden">
                     <div className="px-4 pt-4 pb-2">

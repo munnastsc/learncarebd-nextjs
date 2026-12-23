@@ -278,6 +278,20 @@ export default function SpokenEnglishDashboard() {
                     badge: '1000 TESTS',
                 },
                 {
+                    title: 'LearnCare Grammar Portal (৮৫ লেকচার + ২০০ টেস্ট)',
+                    desc: 'Preposition, Article, Tense, Voice, Narration সহ ১০ কোর্সের স্লাইড, ১৬০ MCQ, ৪০ লিখে টেস্ট ও লাইভ মোড।',
+                    href: '/dashboard/grammar/editions?edition=portal',
+                    icon: <Sparkles className="text-blue-600" size={22} />,
+                    badge: 'NEW • 85 SLIDES',
+                },
+                {
+                    title: 'English Grammar in Use (১৪৫ ইউনিট বই)',
+                    desc: '১৪৫টি ইউনিটের সম্পূর্ণ Interactive ও Eye-Comfort এডিশন — বাংলা ব্যাখ্যা ও সার্চসহ।',
+                    href: '/dashboard/grammar/editions?edition=giu',
+                    icon: <BookOpen className="text-emerald-600" size={22} />,
+                    badge: 'NEW • 145 UNITS',
+                },
+                {
                     title: '১০০ নম্বরের Mega Online Test (৩০ মিনিট)',
                     desc: 'সকল Tense ও Modal Verb-এর Live পরীক্ষা, অটো-মার্কিং ও দুর্বলতা বিশ্লেষণ।',
                     href: '/dashboard/spoken-english/online-test',
