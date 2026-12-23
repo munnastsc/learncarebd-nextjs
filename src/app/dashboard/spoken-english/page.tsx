@@ -625,9 +625,9 @@ export default function SpokenEnglishDashboard() {
                     </div>
 
                     {/* Coursera Two-Pane Layout: Left Sticky Course Track Outline + Right Active Course Modules */}
-                    <div className="grid lg:grid-cols-[290px_1fr] gap-5 items-start">
+                    <div className="grid grid-cols-1 lg:grid-cols-[290px_minmax(0,1fr)] gap-5 items-start">
                         {/* Left Course Navigation Rail */}
-                        <aside className="bg-white rounded-3xl border border-slate-200 p-3.5 shadow-2xs lg:sticky lg:top-20 space-y-2">
+                        <aside className="w-full min-w-0 bg-white rounded-3xl border border-slate-200 p-3.5 shadow-2xs lg:sticky lg:top-20 space-y-2">
                             <div className="flex items-center justify-between px-1 pb-1 border-b border-slate-100">
                                 <span className="text-[11px] font-black uppercase tracking-wider text-slate-500">
                                     Course Outline (A1–C1)
@@ -691,7 +691,7 @@ export default function SpokenEnglishDashboard() {
                         </aside>
 
                         {/* Right Module Content Stream */}
-                        <div className="space-y-5">
+                        <div className="w-full min-w-0 space-y-5">
                             {CEFR_LEVELS.filter(lvl => selectedCefr === 'ALL' || selectedCefr === lvl.id).map((lvlMeta) => {
                                 const unitsInLevel = filteredUnits.filter(u => u.level === lvlMeta.id);
                                 const stat = cefrStats[lvlMeta.id];

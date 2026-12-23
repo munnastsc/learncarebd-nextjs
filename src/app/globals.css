@@ -21,6 +21,12 @@
   font-family: var(--font-app);
 }
 
+@layer base {
+  .grid > * {
+    min-width: 0;
+  }
+}
+
 html {
   font-size: 16px;
   font-family: var(--font-app);

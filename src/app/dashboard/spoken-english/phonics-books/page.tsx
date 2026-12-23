@@ -111,6 +111,17 @@ function buildPageSrcDoc(page: LoadedPage, bookId: PhonicsBookId): string {
           if (isPhone && el.style.whiteSpace === 'nowrap') {
             el.style.whiteSpace = 'normal';
           }
+          if (isPhone && el.style.display === 'flex' && !el.style.flexWrap) {
+            el.style.flexWrap = 'wrap';
+          }
+          if (isPhone && el.style.width && /\d+mm/.test(el.style.width)) {
+            el.style.maxWidth = '100%';
+            if (parseFloat(el.style.width) > 55) el.style.width = '100%';
+          }
+          if (isPhone && el.style.fontSize && /pt/.test(el.style.fontSize)) {
+            var ptVal = parseFloat(el.style.fontSize);
+            if (ptVal > 20) el.style.fontSize = '15.5pt';
+          }
         }
       }
       function reportHeight() {
@@ -386,7 +397,7 @@ export default function PhonicsBooksPage() {
                     {/* Row 2: Book Switcher + Page Jump + Prev/Next */}
                     <div className="flex flex-wrap items-center justify-between gap-2">
                         {/* 4 Book Switcher Pills */}
-                        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5 max-w-full">
+                        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5 w-full sm:w-auto min-w-0 max-w-full">
                             {PHONICS_BOOKS.map((book, idx) => {
                                 const active = book.id === selectedBookId;
                                 return (
@@ -559,8 +570,9 @@ export default function PhonicsBooksPage() {
                             key={`${selectedBookId}-${activePageNum}`}
                             title={`${selectedMeta.title} Page ${activePageNum}`}
                             srcDoc={srcDocHtml}
+                            scrolling="no"
                             style={{ height: `${frameHeight}px` }}
-                            className="w-full min-h-[420px] rounded-xl border-0 bg-[#FAF9F6] transition-[height] duration-200"
+                            className="w-full min-h-[380px] rounded-xl border-0 bg-[#FAF9F6] transition-[height] duration-200 overflow-hidden"
                         />
                     </div>
                 ) : null}

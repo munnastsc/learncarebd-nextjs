@@ -236,56 +236,96 @@ export default function ThreeThousandWordsApp() {
         document.head.appendChild(s);
     };
 
-    const loadData = () => {
-        Papa.parse(CSV_URL, {
-            download: true,
-            header: false,
-            skipEmptyLines: true,
-            complete: (r) => {
-                const parsedWords: WordData[] = r.data.slice(1).map((v: any) => {
-                    let word = (v[1] || '').toString().trim();
-                    let extra = '';
-                    if (word.includes('(')) {
-                        const p = word.split('(');
-                        word = p[0].trim();
-                        extra = '(' + p[1];
-                    }
-                    const rawFile = (v[7] || '').toString().trim();
-                    const rawUrl = (v[8] || '').toString().trim();
-                    const fallbackName = rawUrl ? rawUrl.split('/').pop()?.split('?')[0] || '' : '';
-                    const audioFile = rawFile || fallbackName;
-                    const resolvedAudio = audioFile
-                        ? `${GITHUB_OXFORD_AUDIO_BASE}${encodeURIComponent(audioFile)}`
-                        : '';
-                    const { posList, primaryPos } = parsePosTags(extra);
-                    const mean = (v[4] || '').toString();
-                    const exen = (v[5] || '').toString();
-                    const topics = classifyWordTopics(word, mean, exen);
-                    const verbRank = getVerbImportanceRank(word, primaryPos, posList);
-                    return {
-                        sno: (v[0] || '').toString().trim(),
-                        word,
-                        extra,
-                        ipa: v[2] || '',
-                        pron: v[3] || '',
-                        mean,
-                        exen,
-                        exbn: v[6] || '',
-                        audioFile,
-                        audio: resolvedAudio,
-                        posList,
-                        primaryPos,
-                        topics,
-                        verbRank,
-                    };
-                }).filter(w => Boolean(w.word));
-                setWords(parsedWords);
-                setLoading(false);
-            },
-            error: () => {
-                setLoading(false);
+    const parseCsvRows = (rows: any[][]) => {
+        return rows.slice(1).map((v: any) => {
+            let word = (v[1] || '').toString().trim();
+            let extra = '';
+            if (word.includes('(')) {
+                const p = word.split('(');
+                word = p[0].trim();
+                extra = '(' + p[1];
             }
-        });
+            const rawFile = (v[7] || '').toString().trim();
+            const rawUrl = (v[8] || '').toString().trim();
+            const fallbackName = rawUrl ? rawUrl.split('/').pop()?.split('?')[0] || '' : '';
+            const audioFile = rawFile || fallbackName;
+            const resolvedAudio = audioFile
+                ? `${GITHUB_OXFORD_AUDIO_BASE}${encodeURIComponent(audioFile)}`
+                : '';
+            const { posList, primaryPos } = parsePosTags(extra);
+            const mean = (v[4] || '').toString();
+            const exen = (v[5] || '').toString();
+            const topics = classifyWordTopics(word, mean, exen);
+            const verbRank = getVerbImportanceRank(word, primaryPos, posList);
+            return {
+                sno: (v[0] || '').toString().trim(),
+                word,
+                extra,
+                ipa: v[2] || '',
+                pron: v[3] || '',
+                mean,
+                exen,
+                exbn: v[6] || '',
+                audioFile,
+                audio: resolvedAudio,
+                posList,
+                primaryPos,
+                topics,
+                verbRank,
+            };
+        }).filter(w => Boolean(w.word));
+    };
+
+    const loadData = () => {
+        // 1. Instant localStorage cache hit (0ms boot instead of 11s CSV wait)
+        let hadCache = false;
+        try {
+            const rawCached = localStorage.getItem('lcbd_csv_raw_v1');
+            const cachedAt = Number(localStorage.getItem('lcbd_csv_ts_v1') || '0');
+            if (rawCached && Date.now() - cachedAt < 1000 * 60 * 60 * 24) {
+                const parsed = Papa.parse(rawCached, { header: false, skipEmptyLines: true });
+                const list = parseCsvRows(parsed.data as any[][]);
+                if (list.length > 0) {
+                    setWords(list);
+                    setLoading(false);
+                    hadCache = true;
+                }
+            }
+        } catch {
+            /* ignore localStorage quota errors */
+        }
+
+        // 2. Fetch fast server/CDN cached CSV (/api/dictionary-3000) with fallback to direct CSV_URL
+        fetch('/api/dictionary-3000')
+            .then(r => (r.ok ? r.text() : Promise.reject(new Error('edge miss'))))
+            .then(csvText => {
+                const parsed = Papa.parse(csvText, { header: false, skipEmptyLines: true });
+                const list = parseCsvRows(parsed.data as any[][]);
+                if (list.length > 0) {
+                    setWords(list);
+                    setLoading(false);
+                    try {
+                        localStorage.setItem('lcbd_csv_raw_v1', csvText);
+                        localStorage.setItem('lcbd_csv_ts_v1', String(Date.now()));
+                    } catch { /* ignore quota */ }
+                }
+            })
+            .catch(() => {
+                if (hadCache) return;
+                Papa.parse(CSV_URL, {
+                    download: true,
+                    header: false,
+                    skipEmptyLines: true,
+                    complete: (r) => {
+                        const parsedWords = parseCsvRows(r.data as any[][]);
+                        setWords(parsedWords);
+                        setLoading(false);
+                    },
+                    error: () => {
+                        setLoading(false);
+                    },
+                });
+            });
     };
 
     const demoWords = useMemo(() => selectDemoWords(words, 20), [words]);

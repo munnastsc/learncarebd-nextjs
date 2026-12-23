@@ -2,8 +2,9 @@
 
 export const OXFORD_CDN_BASE = 'https://cdn.jsdelivr.net/gh/munnastsc/oxford-3000-dictionary@main/audio/';
 export const OXFORD_PAGES_BASE = 'https://munnastsc.github.io/oxford-3000-dictionary/audio/';
+export const GSTATIC_OXFORD_BASE = 'https://ssl.gstatic.com/dictionary/static/sounds/oxford/';
 
-const MAX_BLOB_CACHE = 120;
+const MAX_BLOB_CACHE = 150;
 const blobCache = new Map<string, string>();
 const inFlightPrefetch = new Map<string, Promise<string | null>>();
 
@@ -26,22 +27,28 @@ export function cleanSpokenText(raw: string): string {
 export function buildAudioCandidates(wordOrText: string, audioFile?: string): string[] {
     const clean = cleanSpokenText(wordOrText);
     const candidates: string[] = [];
+    const singleAlpha = clean.toLowerCase().replace(/[^a-z]/g, '');
+    const isSingleWord = Boolean(clean) && !/\s/.test(clean) && singleAlpha.length >= 2 && singleAlpha.length === clean.replace(/[^a-zA-Z]/g, '').length;
 
+    // 1. Google Oxford Edge CDN responds in ~120-200ms directly in browser for single words
+    if (isSingleWord) {
+        candidates.push(`${GSTATIC_OXFORD_BASE}${singleAlpha}--_gb_1.mp3`);
+        candidates.push(`${GSTATIC_OXFORD_BASE}${singleAlpha}--_us_1.mp3`);
+    }
+
+    // 2. Fast Vercel-cached Oxford proxy (works for both words & full sentences)
+    if (clean || audioFile) {
+        candidates.push(
+            `/api/audio/oxford?${audioFile ? `file=${encodeURIComponent(audioFile)}&` : ''}word=${encodeURIComponent(clean || audioFile || '')}`
+        );
+    }
+
+    // 3. GitHub jsDelivr direct mirror fallback if explicit audioFile exists
     if (audioFile) {
         const enc = encodeURIComponent(audioFile);
-        // Direct edge CDN first (fastest globally & zero serverless proxy hop)
         candidates.push(`${OXFORD_CDN_BASE}${enc}`);
-        candidates.push(
-            `/api/audio/oxford?file=${enc}&word=${encodeURIComponent(clean || audioFile)}`
-        );
-        candidates.push(`${OXFORD_PAGES_BASE}${enc}`);
-        return candidates;
     }
 
-    if (clean) {
-        // For single lowercase alphabetic word, race local phonics or Oxford fast proxy
-        candidates.push(`/api/audio/oxford?word=${encodeURIComponent(clean)}`);
-    }
     return candidates;
 }
 
@@ -65,9 +72,12 @@ export async function prefetchAudio(wordOrText: string, audioFile?: string): Pro
     if (candidates.length === 0) return null;
 
     const promise = (async () => {
-        for (const url of candidates.slice(0, 2)) {
+        for (const url of candidates.slice(0, 3)) {
             try {
-                const res = await fetch(url, { mode: 'cors' });
+                const controller = new AbortController();
+                const timer = window.setTimeout(() => controller.abort(), 1800);
+                const res = await fetch(url, { mode: 'cors', signal: controller.signal });
+                window.clearTimeout(timer);
                 if (!res.ok) continue;
                 const ct = res.headers.get('content-type') || '';
                 if (!ct.includes('audio') && !ct.includes('mpeg') && !ct.includes('octet-stream')) continue;
@@ -103,6 +113,7 @@ export function stopFastAudio(): void {
         try {
             sharedPlayer.onended = null;
             sharedPlayer.onerror = null;
+            sharedPlayer.oncanplaythrough = null;
             sharedPlayer.pause();
             sharedPlayer.currentTime = 0;
         } catch {
@@ -145,7 +156,7 @@ export function speakTts(
     u.onerror = fin;
     try {
         window.speechSynthesis.speak(u);
-        window.setTimeout(fin, Math.max(2500, clean.length * 100));
+        window.setTimeout(fin, Math.max(2200, clean.length * 95));
     } catch {
         fin();
     }
@@ -192,16 +203,28 @@ export function playFastAudio(options: {
 
         const src = queue[idx];
         let moved = false;
+        let stallTimer = 0;
+
+        const clearTimers = () => {
+            if (stallTimer) window.clearTimeout(stallTimer);
+        };
+
         const advance = () => {
             if (moved || activeToken !== token) return;
             moved = true;
+            clearTimers();
             tryIdx(idx + 1);
         };
 
+        player.oncanplaythrough = () => {
+            clearTimers();
+        };
         player.onended = () => {
+            clearTimers();
             if (activeToken === token) {
                 player.onended = null;
                 player.onerror = null;
+                player.oncanplaythrough = null;
                 options.onEnd?.();
             }
         };
@@ -209,9 +232,13 @@ export function playFastAudio(options: {
         player.src = src;
         player.playbackRate = options.rate && options.rate > 0 ? Math.min(1.5, Math.max(0.6, options.rate)) : 1.0;
 
-        // Warm blob cache if playing from network URL so next tap is 0ms
+        // Guard against slow CDN stall: skip quickly to next fast source or instant Web Speech TTS
         if (!src.startsWith('blob:')) {
-            void prefetchAudio(clean, options.audioFile);
+            stallTimer = window.setTimeout(() => {
+                if (activeToken === token && player.readyState < 2 && player.currentTime === 0) {
+                    advance();
+                }
+            }, 1500);
         }
 
         const p = player.play();

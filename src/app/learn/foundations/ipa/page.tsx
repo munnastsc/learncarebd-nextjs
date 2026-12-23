@@ -89,7 +89,7 @@ export default function IpaPracticePage() {
       <p className="text-sm">{phonemeClip(sound.ipa)
         ? 'উপরের প্রথম Button শুধু ধ্বনির রেকর্ডিং, দ্বিতীয়টি পুরো শব্দের—দুটো আলাদা।'
         : 'এই ধ্বনির আলাদা রেকর্ডিং এখনো যোগ করা হয়নি; শুধু শব্দের Audio আছে। কৃত্রিম ভয়েস দিয়ে ভরাট করা হচ্ছে না।'}</p>
-      <fieldset className="space-y-2"><legend className="font-semibold">এটি consonant, না vowel/diphthong?</legend><button className={button} onClick={() => answer(0)}>Consonant</button><button className={button} onClick={() => answer(1)}>Vowel / diphthong</button></fieldset>
+      <fieldset className="space-y-2"><legend className="font-semibold">এটি consonant, না vowel/diphthong?</legend><div className="flex flex-wrap gap-2"><button className={button} onClick={() => answer(0)}>Consonant</button><button className={button} onClick={() => answer(1)}>Vowel / diphthong</button></div></fieldset>
       <p role="status">{feedback}</p>
       <div className="flex gap-2"><button className={button} disabled={index === 0} onClick={() => go(index - 1)}>আগের sound</button><button className={button} disabled={index === ipaSounds.length - 1} onClick={() => go(index + 1)}>পরের sound</button></div>
     </section>

@@ -52,11 +52,14 @@ function pathSafeFilename(name: string): string {
 }
 
 async function fetchValidAudio(url: string, timeoutMs: number): Promise<CachedAudio> {
+    const headers: Record<string, string> = {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+    };
+    if (url.includes('oxfordlearnersdictionaries.com')) {
+        headers.Referer = 'https://www.oxfordlearnersdictionaries.com/';
+    }
     const res = await fetch(url, {
-        headers: {
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
-            Referer: 'https://www.oxfordlearnersdictionaries.com/',
-        },
+        headers,
         signal: AbortSignal.timeout(timeoutMs),
     });
 
@@ -123,25 +126,26 @@ export async function GET(request: NextRequest) {
         }
         if (sanitized && sanitized.length >= 2) {
             fastCdnUrls.push(
+                `https://ssl.gstatic.com/dictionary/static/sounds/oxford/${sanitized}--_gb_1.mp3`,
                 `https://ssl.gstatic.com/dictionary/static/sounds/oxford/${sanitized}--_us_1.mp3`,
                 buildOxfordUrl(sanitized)
             );
         }
 
-        const stage1 = await raceAudioSources(fastCdnUrls, 2400);
+        const stage1 = await raceAudioSources(fastCdnUrls, 2000);
         if (stage1) {
             setCached(cacheKey, stage1);
             return toResponse(stage1);
         }
     }
 
-    // Stage 2: Race high-speed English TTS endpoints in parallel
+    // Stage 2: Fast English TTS fallback without invalid Referer headers
     if (spokenText) {
         const ttsUrls = [
-            `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(spokenText)}&type=2`,
             `https://translate.google.com/translate_tts?ie=UTF-8&tl=en-GB&client=tw-ob&q=${encodeURIComponent(spokenText)}`,
+            `https://translate.google.com/translate_tts?ie=UTF-8&tl=en-US&client=tw-ob&q=${encodeURIComponent(spokenText)}`,
         ];
-        const stage2 = await raceAudioSources(ttsUrls, 3200);
+        const stage2 = await raceAudioSources(ttsUrls, 2600);
         if (stage2) {
             setCached(cacheKey, stage2);
             return toResponse(stage2);

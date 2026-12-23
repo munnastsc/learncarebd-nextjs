@@ -201,9 +201,9 @@ export default function PrepositionSheetsPage() {
                 </div>
 
                 {viewMode === 'reader' ? (
-                    <div className="grid lg:grid-cols-[260px_1fr] gap-4 items-start">
+                    <div className="grid grid-cols-1 lg:grid-cols-[260px_minmax(0,1fr)] gap-4 items-start">
                         {/* Desktop Quick Jump Sidebar / Mobile Page Strip */}
-                        <aside className="bg-white rounded-2xl border border-slate-200 p-3 shadow-2xs space-y-2.5 lg:sticky lg:top-20">
+                        <aside className="w-full min-w-0 bg-white rounded-2xl border border-slate-200 p-3 shadow-2xs space-y-2.5 lg:sticky lg:top-20">
                             <div className="flex items-center justify-between">
                                 <span className="text-xs font-black text-slate-800">
                                     পাতা নির্বাচন ({filteredNumbers.length}টি)
@@ -241,7 +241,7 @@ export default function PrepositionSheetsPage() {
                         </aside>
 
                         {/* Main A4 Sheet Reader */}
-                        <section className="space-y-3">
+                        <section className="w-full min-w-0 space-y-3">
                             {/* Toolbar */}
                             <div className="bg-white rounded-2xl border border-slate-200 p-3 sm:p-4 flex flex-wrap items-center justify-between gap-2.5 shadow-2xs">
                                 <div className="min-w-0">
