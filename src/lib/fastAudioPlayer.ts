@@ -24,7 +24,7 @@ export function cleanSpokenText(raw: string): string {
     return raw.split('/')[0].replace(/[0-9]+$/g, '').trim();
 }
 
-export function buildAudioCandidates(wordOrText: string, audioFile?: string): string[] {
+export function buildAudioCandidates(wordOrText: string, audioFile?: string, lang?: string): string[] {
     const clean = cleanSpokenText(wordOrText);
     const candidates: string[] = [];
     const singleAlpha = clean.toLowerCase().replace(/[^a-z]/g, '');
@@ -32,8 +32,13 @@ export function buildAudioCandidates(wordOrText: string, audioFile?: string): st
 
     // 1. Google Oxford Edge CDN responds in ~120-200ms directly in browser for single words
     if (isSingleWord) {
-        candidates.push(`${GSTATIC_OXFORD_BASE}${singleAlpha}--_gb_1.mp3`);
-        candidates.push(`${GSTATIC_OXFORD_BASE}${singleAlpha}--_us_1.mp3`);
+        const gb = `${GSTATIC_OXFORD_BASE}${singleAlpha}--_gb_1.mp3`;
+        const us = `${GSTATIC_OXFORD_BASE}${singleAlpha}--_us_1.mp3`;
+        if (lang && lang.toLowerCase().startsWith('en-us')) {
+            candidates.push(us, gb);
+        } else {
+            candidates.push(gb, us);
+        }
     }
 
     // 2. Fast Vercel-cached Oxford proxy (works for both words & full sentences)
@@ -190,7 +195,7 @@ export function playFastAudio(options: {
 
     const key = getCacheKey(clean, options.audioFile);
     const cachedBlob = blobCache.get(key);
-    const rawCandidates = buildAudioCandidates(clean, options.audioFile);
+    const rawCandidates = buildAudioCandidates(clean, options.audioFile, options.lang);
     const queue = cachedBlob ? [cachedBlob, ...rawCandidates] : rawCandidates;
 
     const tryIdx = (idx: number) => {
