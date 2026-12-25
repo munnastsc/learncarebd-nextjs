@@ -5,12 +5,172 @@ import Link from "next/link";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import {
-  Zap, Phone, MessageSquare, Crown, Mic, GraduationCap, CheckCircle2,
-  ArrowRight, Sparkles, BookOpen, Compass, Award, Headphones, FilePenLine,
-  Layers, Repeat, Radio, Library, SpellCheck, TrendingUp, ClipboardList
+  ArrowRight,
+  ArrowUpRight,
+  BookOpen,
+  Compass,
+  Crown,
+  GraduationCap,
+  Library,
+  MessageSquare,
+  Mic,
+  Phone,
+  Sparkles,
+  SpellCheck,
+  Zap,
 } from "lucide-react";
 
 export const revalidate = 60;
+
+interface PillarLinkItem {
+  label: string;
+  sub: string;
+  href: string;
+}
+
+interface PillarCardConfig {
+  id: string;
+  step: string;
+  title: string;
+  tagline: string;
+  href: string;
+  ctaText: string;
+  topBar: string;
+  border: string;
+  iconBg: string;
+  badge: string;
+  itemHover: string;
+  ctaBtn: string;
+  icon: "book" | "mic" | "grammar" | "ielts";
+  links: PillarLinkItem[];
+}
+
+const FOUR_PILLARS: PillarCardConfig[] = [
+  {
+    id: "starter",
+    step: "STEP 1 · শূন্য থেকে",
+    title: "Reading & Phonics Starter",
+    tagline: "অক্ষরের ধ্বনি থেকে ইংরেজি রিডিং ও ব্রিটিশ IPA",
+    href: "/learn/foundations/sounds",
+    ctaText: "শূন্য থেকে শুরু করুন",
+    topBar: "bg-red-600",
+    border: "border-red-200/90 hover:border-red-400",
+    iconBg: "bg-gradient-to-br from-red-600 to-rose-600",
+    badge: "bg-red-50 text-red-700 border-red-200",
+    itemHover: "hover:bg-red-50/80 hover:border-red-300",
+    ctaBtn: "bg-red-600 hover:bg-red-700 text-white",
+    icon: "book",
+    links: [
+      { label: "A–Z আসল ধ্বনি ও বানান", sub: "শুরু করার প্রথম ধাপ", href: "/learn/foundations/sounds" },
+      { label: "CVC শব্দ জোড়া লাগিয়ে পড়া", sub: "শব্দ ভাঙা ও রিডিং", href: "/learn/foundations/reading" },
+      { label: "৪৪ ব্রিটিশ IPA ও মুখের চিত্র", sub: "শুদ্ধ উচ্চারণ", href: "/learn/foundations/ipa" },
+      { label: "সহজ প্রথম ইংরেজি বাক্য", sub: "দৈনন্দিন বাক্য পাঠ", href: "/learn/foundations/sentences" },
+    ],
+  },
+  {
+    id: "spoken",
+    step: "STEP 2 · কথা বলা",
+    title: "Spoken English Hub",
+    tagline: "১০০ ইউনিট, ৯/১২ Tense ও ৪৮+ কথা বলার ল্যাব",
+    href: "/dashboard/spoken-english",
+    ctaText: "স্পোকেন হাবে যান",
+    topBar: "bg-emerald-600",
+    border: "border-emerald-200/90 hover:border-emerald-400",
+    iconBg: "bg-gradient-to-br from-emerald-600 to-teal-600",
+    badge: "bg-emerald-50 text-emerald-700 border-emerald-200",
+    itemHover: "hover:bg-emerald-50/80 hover:border-emerald-300",
+    ctaBtn: "bg-emerald-600 hover:bg-emerald-700 text-white",
+    icon: "mic",
+    links: [
+      { label: "১০০ Unit + ৫০০ সহজ বাক্য", sub: "A1 থেকে C1 পথ", href: "/dashboard/spoken-english" },
+      { label: "১ শব্দে ৯/১২ Tense SVO", sub: "দ্রুত Tense মনে রাখা", href: "/dashboard/spoken-english?tab=tense" },
+      { label: "Causative ও Spoken Passive", sub: "৮ সেশন + ৫০ টেস্ট", href: "/dashboard/spoken-english/causative-verbs" },
+      { label: "৫০ Roleplay ও Headway Audio", sub: "বাস্তব কথোপকথন", href: "/dashboard/spoken-english/conversations" },
+    ],
+  },
+  {
+    id: "grammar",
+    step: "STEP 3 · সম্পূর্ণ গ্রামার",
+    title: "Grammar Mastery Hub",
+    tagline: "৮৫ লেকচার, ১৪৫ ইউনিট বই, ১,১০০+ কুইজ ও PDF",
+    href: "/dashboard/grammar",
+    ctaText: "সব Grammar দেখুন",
+    topBar: "bg-slate-900",
+    border: "border-indigo-200/90 hover:border-indigo-400",
+    iconBg: "bg-gradient-to-br from-slate-900 to-indigo-800",
+    badge: "bg-indigo-50 text-indigo-800 border-indigo-200",
+    itemHover: "hover:bg-indigo-50/80 hover:border-indigo-300",
+    ctaBtn: "bg-slate-900 hover:bg-indigo-800 text-white",
+    icon: "grammar",
+    links: [
+      { label: "৮৫ লেকচার + ১৪৫ ইউনিট বই", sub: "১০ সম্পূর্ণ কোর্স", href: "/dashboard/grammar/editions" },
+      { label: "Preposition ১০০ শিট + ৩D POS", sub: "ছবি দেখে শেখা", href: "/dashboard/spoken-english/preposition-sheets" },
+      { label: "১,০০০ Quiz + ১০০ নং Live Exam", sub: "দুর্বলতা রিপোর্টসহ", href: "/dashboard/grammar-practice" },
+      { label: "৭টি PDF ও AI Grammar Checker", sub: "ভুলের বাংলা ব্যাখ্যা", href: "/dashboard/grammar?tab=ai" },
+    ],
+  },
+  {
+    id: "ielts",
+    step: "STEP 4 · Band 7.5+",
+    title: "IELTS AI Workspace",
+    tagline: "Cambridge 9–20, ১০ ফুল মক টেস্ট ও AI স্কোরিং",
+    href: "/dashboard",
+    ctaText: "IELTS ওয়ার্কস্পেস খুলুন",
+    topBar: "bg-rose-600",
+    border: "border-violet-200/90 hover:border-violet-400",
+    iconBg: "bg-gradient-to-br from-violet-700 to-indigo-700",
+    badge: "bg-violet-50 text-violet-800 border-violet-200",
+    itemHover: "hover:bg-violet-50/80 hover:border-violet-300",
+    ctaBtn: "bg-violet-700 hover:bg-violet-800 text-white",
+    icon: "ielts",
+    links: [
+      { label: "Cambridge 9–20 (Listening & Reading)", sub: "৪৮ অফিশিয়াল টেস্ট", href: "/dashboard" },
+      { label: "১০টি Full Mock Tests", sub: "রিয়েল এক্সাম টাইমার", href: "/dashboard/mock" },
+      { label: "AI Writing & Speaking Evaluator", sub: "তাৎক্ষণিক Band Score", href: "/dashboard/writing" },
+      { label: "IELTS Grammar ও Paraphrase", sub: "Band 7+ বাক্য গঠন", href: "/dashboard?tab=grammar" },
+    ],
+  },
+];
+
+const QUICK_TOOLS_GROUPS = [
+  {
+    groupTitle: "স্পোকেন ও শব্দ ভান্ডার (ক্লিক করেই খুলুন)",
+    accent: "text-emerald-700 bg-emerald-50 border-emerald-200",
+    highlightHover: "hover:border-emerald-500 hover:bg-emerald-50/50",
+    items: [
+      { icon: "📖", title: "Oxford 3000™ Audio App", tag: "৩০০০ শব্দ + IPA", href: "/3000-words" },
+      { icon: "⚡", title: "৫০০ Verbs + ৩D POS ল্যাব", tag: "শব্দ চেনার জাদু", href: "/dashboard/spoken-english/pos-mastery" },
+      { icon: "💡", title: "বাক্য গঠনের ২৪ সূত্র", tag: "দ্রুত বাক্য মেকার", href: "/dashboard/spoken-english/patterns" },
+      { icon: "🎙️", title: "১-মিনিট Solo Speech Jam", tag: "ভয়ে ছাড়া Speaking", href: "/dashboard/spoken-english/solo-speech" },
+      { icon: "🎧", title: "Headway Dictation Audio", tag: "ব্রিটিশ শ্যাডোয়িং", href: "/dashboard/spoken-english/headway" },
+      { icon: "🚫", title: "বাঙালিদের ২৫+ কমন ভুল", tag: "তাৎক্ষণিক সংশোধন", href: "/dashboard/spoken-english/common-mistakes" },
+      { icon: "🤖", title: "AI Voice Conversation", tag: "সরাসরি ইংরেজি কথা", href: "/dashboard/ai-conversation" },
+      { icon: "🧪", title: "সকল ৪৮+ Academy Labs", tag: "Tense, Modal, Dialogue", href: "/dashboard/spoken-english/academy-labs" },
+    ],
+  },
+  {
+    groupTitle: "গ্রামার ও IELTS এক্সাম (ক্লিক করেই খুলুন)",
+    accent: "text-red-700 bg-red-50 border-red-200",
+    highlightHover: "hover:border-red-500 hover:bg-red-50/40",
+    items: [
+      { icon: "📘", title: "৮৫ লেকচার Grammar Portal", tag: "১০ সম্পূর্ণ কোর্স", href: "/dashboard/grammar/editions?edition=portal" },
+      { icon: "📗", title: "Grammar in Use (১৪৫ ইউনিট)", tag: "সম্পূর্ণ ডিজিটাল বই", href: "/dashboard/grammar/editions?edition=giu" },
+      { icon: "🖼️", title: "Preposition ১০০ শিট + PDF", tag: "রঙিন A4 ভিজ্যুয়াল", href: "/dashboard/spoken-english/preposition-sheets" },
+      { icon: "🔄", title: "Spoken Passive & Causative", tag: "Make/Have/Get-Passive", href: "/dashboard/spoken-english/passive-voice" },
+      { icon: "🏆", title: "১০০ নম্বরের Tenses/Modals Exam", tag: "৩০ মি. লাইভ পরীক্ষা", href: "/dashboard/spoken-english/online-test" },
+      { icon: "🔁", title: "IELTS Paraphrase Master", tag: "Band 7–9 ভোকাবুলারি", href: "/dashboard/paraphrase" },
+      { icon: "🎤", title: "AI Speaking Simulator", tag: "IELTS Part 1–3", href: "/dashboard/speaking" },
+      { icon: "📈", title: "IELTS Band Predictor", tag: "স্কোর ও অ্যানালাইসিস", href: "/dashboard/band-predictor" },
+    ],
+  },
+];
+
+function PillarIcon({ kind }: { kind: PillarCardConfig["icon"] }) {
+  if (kind === "book") return <BookOpen size={22} />;
+  if (kind === "mic") return <Mic size={22} />;
+  if (kind === "grammar") return <SpellCheck size={22} />;
+  return <GraduationCap size={22} />;
+}
 
 export default async function HomePage() {
   const settings = await getHomepageSettings();
@@ -25,165 +185,39 @@ export default async function HomePage() {
 
   const noticeText =
     settings.noticeText ||
-    "📢 নোটিশ: LearnCare Academy-র ফ্রি Level Test দিন, ৪৮টি Interactive Lab ব্যবহার করুন এবং ৩০-দিনের স্টাডি রোডম্যাপ দেখে শেখা শুরু করুন!";
-
-  const spokenTools = [
-    {
-      title: "Step-by-Step Spoken Lessons",
-      badge: "Flagship",
-      badgeColor: "bg-indigo-100 text-indigo-800",
-      desc: "am/is/are থেকে শুরু করে Tense, Modals ও ৬-ধাপের বাক্য রূপান্তর Practice।",
-      href: "/dashboard/spoken-english/lessons",
-      icon: "📘",
-    },
-    {
-      title: "Causative Verbs Master Lab",
-      badge: "8 Sessions",
-      badgeColor: "bg-cyan-100 text-cyan-800",
-      desc: "Make, Have, Get, Let, Help দিয়ে নিজে না করে অন্যকে দিয়ে কাজ করানোর সম্পূর্ণ Practice।",
-      href: "/dashboard/spoken-english/causative-verbs",
-      icon: "⚡",
-    },
-    {
-      title: "Spoken Passive Sentences",
-      badge: "New Lab",
-      badgeColor: "bg-teal-100 text-teal-800",
-      desc: "দৈনন্দিন কথায় ৮টি Tense-এর Passive ও Native Get-Passive শেখার প্র্যাকটিক্যাল Workbook।",
-      href: "/dashboard/spoken-english/passive-voice",
-      icon: "🔄",
-    },
-    {
-      title: "Sentence Formulas & Patterns",
-      badge: "Patterns",
-      badgeColor: "bg-amber-100 text-amber-800",
-      desc: "মুখস্থ ছাড়াই সহজ Formula ব্যবহার করে দ্রুত শত শত ইংরেজি বাক্য তৈরি করুন।",
-      href: "/dashboard/spoken-english/patterns",
-      icon: "💡",
-    },
-    {
-      title: "50 Real-Life Situations",
-      badge: "Roleplay",
-      badgeColor: "bg-emerald-100 text-emerald-800",
-      desc: "অফিস, এয়ারপোর্ট, ডাক্তার, হোটেল ও ইন্টারভিউয়ের Roleplay Dialogue ও Audio।",
-      href: "/dashboard/spoken-english/conversations",
-      icon: "💬",
-    },
-    {
-      title: "Common Mistakes & Fixes",
-      badge: "Must Learn",
-      badgeColor: "bg-rose-100 text-rose-800",
-      desc: "বাঙালিদের ২৫+ বহুল প্রচলিত ইংরেজি ভুলের সহজ সমাধান ও সঠিক ব্যবহার।",
-      href: "/dashboard/spoken-english/common-mistakes",
-      icon: "⚠️",
-    },
-    {
-      title: "1-Minute Solo Speech Jam",
-      badge: "Speaking",
-      badgeColor: "bg-teal-100 text-teal-800",
-      desc: "Partner ছাড়াই ১৫ সেকেন্ড ভেবে ৬০ সেকেন্ড অনর্গল বলার Practice Simulator।",
-      href: "/dashboard/spoken-english/solo-speech",
-      icon: "🎙️",
-    },
-    {
-      title: "Headway Dictation & Phonetics",
-      badge: "Audio",
-      badgeColor: "bg-sky-100 text-sky-800",
-      desc: "New Headway ব্রিটিশ Audio Dictation, Shadowing ও Tongue Twister উচ্চারণ চর্চা।",
-      href: "/dashboard/spoken-english/headway",
-      icon: "🎧",
-    },
-    {
-      title: "Oxford 3000™ Audio App",
-      badge: "3000 Words",
-      badgeColor: "bg-purple-100 text-purple-800",
-      desc: "ব্রিটিশ IPA উচ্চারণ, বাংলা অর্থ এবং মাইক্রোফোন Speech-Checker সহ ৩০০০ শব্দ।",
-      href: "/3000-words",
-      icon: "📖",
-    },
-  ];
-
-  const ieltsTools = [
-    {
-      title: "Cambridge Books 9–20",
-      badge: "12 Books",
-      badgeColor: "bg-blue-100 text-blue-800",
-      desc: "অফিশিয়াল Listening Audio ও Reading প্যাসেজসহ ৪৮টি Set Practice।",
-      href: "/dashboard",
-      icon: "📚",
-    },
-    {
-      title: "Full Mock Tests 1–10",
-      badge: "Exam Mode",
-      badgeColor: "bg-amber-100 text-amber-800",
-      desc: "রিয়েল পরীক্ষার টাইমার ও এনভায়রনমেন্টে পূর্ণাঙ্গ IELTS মক Test।",
-      href: "/dashboard/mock",
-      icon: "🧪",
-    },
-    {
-      title: "AI Writing Evaluator",
-      badge: "Task 1 & 2",
-      badgeColor: "bg-violet-100 text-violet-800",
-      desc: "আপনার লেখা রচনা ও গ্রাফ রিপোর্টের তাৎক্ষণিক Band Score ও ভুল সংশোধন।",
-      href: "/dashboard/writing",
-      icon: "✍️",
-    },
-    {
-      title: "AI Speaking Simulator",
-      badge: "Part 1–3",
-      badgeColor: "bg-rose-100 text-rose-800",
-      desc: "ভয়েস রেকর্ড করে এআই পরীক্ষকের কাছ থেকে Band Score ও ফিডব্যাক নিন।",
-      href: "/dashboard/speaking",
-      icon: "🎤",
-    },
-    {
-      title: "Paraphrase & Synonyms Master",
-      badge: "Band 7–9",
-      badgeColor: "bg-indigo-100 text-indigo-800",
-      desc: "IELTS Writing ও Reading-এর জন্য Smart প্যারাফ্রেজিং ও উন্নত Vocabulary।",
-      href: "/dashboard/paraphrase",
-      icon: "🔁",
-    },
-    {
-      title: "Band Predictor & Analytics",
-      badge: "Progress",
-      badgeColor: "bg-emerald-100 text-emerald-800",
-      desc: "আপনার পরীক্ষার ফলাফল অনুযায়ী আনুমানিক IELTS Band Score এবং দুর্বলতা দেখুন।",
-      href: "/dashboard/band-predictor",
-      icon: "📈",
-    },
-  ];
+    "📢 নোটিশ: ফ্রি Level Test দিয়ে নিজের লেভেল জানুন, নতুন How to Read English (৳৪৫০) বই + ফ্রি Audio প্যাক ও সম্পূর্ণ Grammar Hub ব্যবহার করুন!";
 
   return (
-    <div className="min-h-screen bg-[#FAF9F6] text-slate-900 font-sans selection:bg-indigo-600 selection:text-white">
-      {/* Top Flash News & Contact Bar */}
-      <div className="bg-slate-900 text-slate-200 text-[11px] px-3 sm:px-4 py-2 border-b border-slate-800 overflow-x-clip">
+    <div className="min-h-screen bg-[#FAF9F6] text-slate-900 font-sans selection:bg-red-600 selection:text-white">
+      {/* Top Flash News & Direct Contact Bar */}
+      <div className="bg-slate-950 text-slate-200 text-[11px] px-3 sm:px-4 py-2 border-b border-red-900/40 overflow-x-clip">
         <div className="mx-auto max-w-7xl flex items-center justify-between gap-2 sm:gap-4 min-w-0">
           <div className="flex items-center gap-2 overflow-hidden w-full min-w-0 md:w-auto flex-1">
-            <span className="bg-rose-600/20 text-rose-400 font-bold px-2 py-0.5 rounded-full uppercase tracking-wider flex-shrink-0 flex items-center gap-1 border border-rose-500/30">
+            <span className="bg-red-600 text-white font-black px-2.5 py-0.5 rounded-full uppercase tracking-wider flex-shrink-0 flex items-center gap-1 shadow-2xs">
               <Zap size={10} className="animate-pulse" />
-              Flash News
+              Live Notice
             </span>
             <div className="overflow-hidden whitespace-nowrap min-w-0 flex-1">
-              <p className="animate-marquee inline-block font-medium tracking-wide">
+              <p className="animate-marquee inline-block font-semibold tracking-wide">
                 {noticeText}
               </p>
             </div>
           </div>
 
-          <div className="hidden md:flex items-center gap-4 flex-shrink-0 font-medium">
+          <div className="hidden md:flex items-center gap-4 flex-shrink-0 font-bold">
             <a
               href={`tel:${settings.contact?.hotlinePhone || "01714740430"}`}
               className="hover:text-white transition flex items-center gap-1"
             >
-              <Phone size={11} className="text-slate-400" />
-              Call: {settings.contact?.hotlinePhone || "01714740430"}
+              <Phone size={11} className="text-red-400" />
+              {settings.contact?.hotlinePhone || "01714740430"}
             </a>
             <span className="text-slate-700">|</span>
             <a
               href={`https://wa.me/88${settings.contact?.whatsappNumber || "01714740430"}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-emerald-400 transition flex items-center gap-1 text-emerald-400"
+              className="hover:text-emerald-300 transition flex items-center gap-1 text-emerald-400"
             >
               <MessageSquare size={11} />
               WhatsApp: {settings.contact?.hotlinePhone || "01714740430"}
@@ -195,12 +229,12 @@ export default async function HomePage() {
       {/* Unified Site Navbar */}
       <Navbar />
 
-      {/* Custom Dynamic Menu Links Strip (if admin added extra links) */}
+      {/* Custom Dynamic Menu Links Strip */}
       {menuLinks.length > 0 && (
-        <div className="bg-slate-50 border-b border-slate-200 px-4 py-2">
-          <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-center gap-4 text-xs font-bold text-slate-600">
+        <div className="bg-white border-b border-slate-200 px-4 py-2">
+          <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-center gap-4 text-xs font-bold text-slate-700">
             {menuLinks.map((link) => (
-              <a key={link.id} href={link.url} className="hover:text-indigo-600 transition">
+              <a key={link.id} href={link.url} className="hover:text-red-600 transition">
                 {link.label}
               </a>
             ))}
@@ -208,628 +242,413 @@ export default async function HomePage() {
         </div>
       )}
 
-      {/* HERO SECTION */}
-      <section className="relative overflow-hidden bg-[#FAFAFA] pt-8 sm:pt-14 pb-12 sm:pb-20 border-b border-slate-200">
-        <div className="absolute top-0 left-1/4 w-96 h-96 bg-emerald-300/20 rounded-full blur-[120px] pointer-events-none" />
-        <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-indigo-300/20 rounded-full blur-[120px] pointer-events-none" />
+      {/* PRO HERO SECTION — DEEP NAVY + CRIMSON RED IDENTITY */}
+      <section className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-[#0f172a] to-[#230b14] text-white pt-8 sm:pt-12 pb-12 sm:pb-16">
+        <div className="absolute -top-24 -right-24 w-96 h-96 bg-red-600/20 rounded-full blur-[130px] pointer-events-none" />
+        <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-indigo-500/20 rounded-full blur-[130px] pointer-events-none" />
 
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="text-center max-w-4xl mx-auto mb-12">
-            <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-1.5 text-xs font-bold text-slate-700 shadow-sm mb-5">
-              <Crown size={14} className="text-amber-500" />
-              <span>{settings.hero?.badge || "দেশের সেরা AI Spoken & IELTS লার্নিং প্ল্যাটফর্ম"}</span>
+        <div className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 relative z-10 space-y-7 sm:space-y-9">
+          {/* Compact Pro Hero Headline + Action Row */}
+          <div className="text-center max-w-4xl mx-auto space-y-4">
+            <div className="inline-flex items-center gap-2 rounded-full border border-red-400/35 bg-red-500/15 px-3.5 py-1 text-[11px] font-black text-red-200 shadow-xs">
+              <Crown size={13} className="text-amber-300" />
+              <span>{settings.hero?.badge || "LearnCare Academy · Starter · Spoken · Grammar · IELTS"}</span>
             </div>
 
-            <h1 className="text-3xl sm:text-5xl lg:text-[52px] font-black tracking-tight text-slate-900 leading-[1.22]">
-              {settings.hero?.title || "সহজ পদ্ধতিতে স্পোকেন English ও"}{" "}
-              <br className="hidden md:block" />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 to-teal-500">
-                {settings.hero?.highlightText || "IELTS Band 7.5+ প্রস্তুতি"}
+            <h1 className="text-2xl sm:text-5xl font-black tracking-tight leading-[1.2]">
+              {settings.hero?.title || "শূন্য থেকে ইংরেজি পড়া, বলা ও"}{" "}
+              <span className="bg-gradient-to-r from-red-400 via-amber-300 to-emerald-300 bg-clip-text text-transparent">
+                {settings.hero?.highlightText || "IELTS Band 7.5+"}
               </span>
             </h1>
 
-            <p className="mt-5 text-sm sm:text-base text-slate-600 font-medium leading-relaxed max-w-2xl mx-auto">
-              {settings.hero?.subtitle ||
-                "একেবারে শূন্য (A–Z ধ্বনি ও Reading) থেকে শুরু করে ব্রিটিশ উচ্চারণ (IPA), স্পোকেন English-এর ৪৮টি Interactive Lab এবং Cambridge 9–20 AI মূল্যায়নে নিজেকে প্রস্তুত করুন।"}
+            <p className="text-xs sm:text-base text-slate-300 font-medium max-w-2xl mx-auto leading-relaxed">
+              ক্লিক করুন আর সরাসরি শিখুন — প্রতিটি কার্ডের ভেতরের যেকোনো টপিকে ট্যাপ করলেই সাথে সাথে সেই ক্লাস বা টেস্ট খুলে যাবে।
             </p>
 
             {/* Primary Student Quick CTAs */}
-            <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
-              <Link
-                href="/dashboard/account"
-                className="inline-flex items-center gap-2 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-3 text-xs sm:text-sm font-black shadow-lg shadow-emerald-600/20 transition hover:scale-[1.02]"
-              >
-                <Crown size={16} />
-                <span>আমার অ্যাকাউন্ট / কেনা কোর্স</span>
-              </Link>
+            <div className="pt-1 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
               <Link
                 href="/learn/foundations/sounds"
-                className="inline-flex items-center gap-2 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white px-5 py-3 text-xs sm:text-sm font-black shadow-lg shadow-indigo-600/20 transition hover:scale-[1.02]"
+                className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-black shadow-lg shadow-red-950/50 transition active:scale-95"
               >
-                <BookOpen size={16} />
+                <BookOpen size={15} />
                 <span>শূন্য থেকে শুরু (Starter)</span>
               </Link>
               <Link
-                href="/level-test"
-                className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-rose-500 to-orange-500 hover:opacity-95 text-white px-5 py-3 text-xs sm:text-sm font-black shadow-lg shadow-rose-500/20 transition hover:scale-[1.02]"
+                href="/dashboard/grammar"
+                className="inline-flex items-center gap-2 rounded-2xl bg-white text-slate-950 hover:bg-amber-50 px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-black shadow-lg transition active:scale-95"
               >
-                <Sparkles size={16} />
-                <span>ফ্রি Level Test দিন</span>
+                <SpellCheck size={15} className="text-red-600" />
+                <span>সব Grammar হাব</span>
+              </Link>
+              <Link
+                href="/dashboard/account"
+                className="inline-flex items-center gap-2 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-black shadow-lg transition active:scale-95"
+              >
+                <Crown size={15} />
+                <span>আমার অ্যাকাউন্ট</span>
+              </Link>
+              <Link
+                href="/level-test"
+                className="inline-flex items-center gap-2 rounded-2xl border border-white/25 bg-white/10 hover:bg-white/20 text-white px-4 py-2.5 sm:py-3 text-xs sm:text-sm font-black transition"
+              >
+                <Sparkles size={15} className="text-amber-300" />
+                <span>ফ্রি Level Test</span>
               </Link>
               <Link
                 href="/dashboard/payment"
-                className="inline-flex items-center gap-2 rounded-2xl bg-white border border-slate-200 hover:border-teal-400 text-slate-800 px-5 py-3 text-xs sm:text-sm font-black shadow-xs transition"
+                className="inline-flex items-center gap-1.5 rounded-2xl border border-amber-400/40 bg-amber-400/15 hover:bg-amber-400/25 text-amber-200 px-4 py-2.5 sm:py-3 text-xs sm:text-sm font-black transition"
               >
-                <Compass size={16} className="text-teal-600" />
-                <span>প্যাকেজ ও মূল্য দেখুন</span>
+                <Compass size={15} />
+                <span>প্যাকেজ ও মূল্য</span>
               </Link>
             </div>
           </div>
 
-          {/* 4 Main Portals Grid (Starter + Spoken + Grammar + IELTS) */}
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 max-w-7xl mx-auto">
-            {/* Portal 1: Starter Foundations */}
-            <Link
-              href="/learn/foundations/sounds"
-              className="group relative rounded-3xl border border-indigo-200/80 bg-white p-6 sm:p-7 shadow-sm hover:shadow-xl hover:border-indigo-400 transition-all duration-300 hover:-translate-y-1 flex flex-col"
-            >
-              <div className="flex items-center justify-between mb-5">
-                <div className="h-12 w-12 rounded-2xl bg-gradient-to-br from-indigo-500 to-blue-600 flex items-center justify-center text-white shadow-md">
-                  <BookOpen size={24} />
+          {/* 4 Pro Metrics Strip (2x2 on phone, 4 cols on desktop) */}
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3 max-w-5xl mx-auto">
+            {[
+              { val: "১০০ + ৪৮", lbl: "Spoken ইউনিট ও ল্যাব", href: "/dashboard/spoken-english" },
+              { val: "৮৫ + ১৪৫", lbl: "Grammar লেকচার ও বই", href: "/dashboard/grammar" },
+              { val: "১,১০০+", lbl: "Grammar কুইজ ও পরীক্ষা", href: "/dashboard/grammar-practice" },
+              { val: "১২ + ১০", lbl: "Cambridge ও Mock Tests", href: "/dashboard" },
+            ].map((stat) => (
+              <Link
+                key={stat.lbl}
+                href={stat.href}
+                className="group rounded-2xl border border-white/15 bg-white/5 hover:bg-white/10 hover:border-red-400/50 px-3.5 py-3 flex items-center justify-between gap-2 backdrop-blur-xs transition"
+              >
+                <div className="min-w-0">
+                  <p className="text-lg sm:text-2xl font-black text-amber-300 leading-none">{stat.val}</p>
+                  <p className="text-[11px] sm:text-xs font-bold text-slate-200 mt-1 truncate">{stat.lbl}</p>
                 </div>
-                <span className="bg-indigo-100 text-indigo-800 text-[10px] font-black px-2.5 py-1 rounded-full uppercase">
-                  Step 1 · Beginner
-                </span>
-              </div>
-              <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-2">
-                Reading & Phonics Starter
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-500 mb-5 leading-relaxed">
-                ইংরেজি পড়তে বা উচ্চারণ করতে সমস্যা? একদম শূন্য থেকে শুরু করুন।
-              </p>
-              <ul className="space-y-2 mb-6 flex-1 text-xs sm:text-sm text-slate-600 font-medium">
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-indigo-500 shrink-0" /> A–Z ধ্বনি ও বানানের ধরন
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-indigo-500 shrink-0" /> CVC শব্দ জোড়া লাগানো ও পড়া
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-indigo-500 shrink-0" /> ৪৪টি ব্রিটিশ IPA ধ্বনি ও মুখের চিত্র
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-indigo-500 shrink-0" /> সহজ প্রথম ইংরেজি বাক্য পাঠ
-                </li>
-              </ul>
-              <span className="inline-flex items-center justify-center gap-2 w-full rounded-xl bg-indigo-600 group-hover:bg-indigo-500 text-white py-3 text-xs font-black transition">
-                শূন্য থেকে শুরু করুন <ArrowRight size={15} />
-              </span>
-            </Link>
+                <ArrowUpRight size={15} className="text-red-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition shrink-0" />
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
 
-            {/* Portal 2: Spoken English Hub */}
-            <Link
-              href="/dashboard/spoken-english"
-              className="group relative rounded-3xl border border-emerald-200/80 bg-white p-6 sm:p-7 shadow-sm hover:shadow-xl hover:border-emerald-400 transition-all duration-300 hover:-translate-y-1 flex flex-col"
+      {/* 4 MAIN INTERACTIVE PILLARS (EVERY HIGHLIGHTED BULLET IS DIRECTLY CLICKABLE) */}
+      <section className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 -mt-6 relative z-20 pb-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-5">
+          {FOUR_PILLARS.map((pillar) => (
+            <div
+              key={pillar.id}
+              className={`relative rounded-3xl border-2 ${pillar.border} bg-white shadow-md hover:shadow-xl transition overflow-hidden flex flex-col`}
             >
-              <div className="flex items-center justify-between mb-5">
-                <div className="h-12 w-12 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-white shadow-md">
-                  <Mic size={24} />
-                </div>
-                <span className="bg-emerald-100 text-emerald-800 text-[10px] font-black px-2.5 py-1 rounded-full uppercase">
-                  Step 2 · Spoken
-                </span>
-              </div>
-              <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-2">
-                Spoken English Hub
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-500 mb-5 leading-relaxed">
-                দৈনন্দিন কথা বলার Formula, ৪৮টি Practice Lab এবং AI ভয়েস Partner।
-              </p>
-              <ul className="space-y-2 mb-6 flex-1 text-xs sm:text-sm text-slate-600 font-medium">
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-emerald-500 shrink-0" /> ৪৮টি ইন্টারঅ্যাক্টিভ Master Lab
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-emerald-500 shrink-0" /> Causative ও Spoken Passive Lab
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-emerald-500 shrink-0" /> ৫০টি Roleplay ও Headway Audio
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-emerald-500 shrink-0" /> ১০০ নম্বরের Live Grammar Exam
-                </li>
-              </ul>
-              <span className="inline-flex items-center justify-center gap-2 w-full rounded-xl bg-emerald-600 group-hover:bg-emerald-500 text-white py-3 text-xs font-black transition">
-                স্পোকেন হাবে প্রবেশ করুন <ArrowRight size={15} />
-              </span>
-            </Link>
+              <div className={`h-1.5 w-full ${pillar.topBar}`} />
 
-            {/* Portal 3: Grammar Mastery Hub */}
-            <Link
-              href="/dashboard/grammar"
-              className="group relative rounded-3xl border border-blue-200/80 bg-white p-6 sm:p-7 shadow-sm hover:shadow-xl hover:border-blue-400 transition-all duration-300 hover:-translate-y-1 flex flex-col"
-            >
-              <div className="flex items-center justify-between mb-5">
-                <div className="h-12 w-12 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center text-white shadow-md">
-                  <SpellCheck size={24} />
-                </div>
-                <span className="bg-blue-100 text-blue-800 text-[10px] font-black px-2.5 py-1 rounded-full uppercase">
-                  Complete · Grammar
-                </span>
-              </div>
-              <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-2">
-                Grammar Mastery Hub
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-500 mb-5 leading-relaxed">
-                ৮৫ লেকচার, ১৪৫ ইউনিট বই, Preposition ১০০ শিট, ১,১০০+ কুইজ ও PDF।
-              </p>
-              <ul className="space-y-2 mb-6 flex-1 text-xs sm:text-sm text-slate-600 font-medium">
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-blue-500 shrink-0" /> ১০ কোর্সের ৮৫ লেকচার + ১৪৫ ইউনিট বই
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-blue-500 shrink-0" /> Preposition ১০০ শিট, Tense ও ২২ Modals
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-blue-500 shrink-0" /> ১,০০০ Quiz, ১০০ নং Exam ও ৭টি PDF
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-blue-500 shrink-0" /> ৩D POS, Causative/Passive ও AI Checker
-                </li>
-              </ul>
-              <span className="inline-flex items-center justify-center gap-2 w-full rounded-xl bg-blue-600 group-hover:bg-blue-500 text-white py-3 text-xs font-black transition">
-                Grammar হাব খুলুন <ArrowRight size={15} />
-              </span>
-            </Link>
+              <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-4">
+                <div className="space-y-3.5">
+                  {/* Card Header (Clickable to Pillar Root) */}
+                  <Link href={pillar.href} className="group block space-y-2">
+                    <div className="flex items-center justify-between gap-2">
+                      <div className={`h-11 w-11 rounded-2xl ${pillar.iconBg} text-white flex items-center justify-center shadow-sm`}>
+                        <PillarIcon kind={pillar.icon} />
+                      </div>
+                      <span className={`rounded-full border px-2.5 py-0.5 text-[10px] font-black uppercase ${pillar.badge}`}>
+                        {pillar.step}
+                      </span>
+                    </div>
+                    <div>
+                      <h2 className="text-lg sm:text-xl font-black text-slate-900 group-hover:text-red-600 transition leading-snug">
+                        {pillar.title}
+                      </h2>
+                      <p className="text-xs font-bold text-slate-500 mt-0.5 leading-snug">
+                        {pillar.tagline}
+                      </p>
+                    </div>
+                  </Link>
 
-            {/* Portal 4: IELTS Hub */}
-            <Link
-              href="/dashboard"
-              className="group relative rounded-3xl border border-violet-200/80 bg-white p-6 sm:p-7 shadow-sm hover:shadow-xl hover:border-violet-400 transition-all duration-300 hover:-translate-y-1 flex flex-col"
-            >
-              <div className="flex items-center justify-between mb-5">
-                <div className="h-12 w-12 rounded-2xl bg-gradient-to-br from-violet-600 to-indigo-700 flex items-center justify-center text-white shadow-md">
-                  <GraduationCap size={24} />
+                  {/* 4 Highlighted Individually Clickable Quick-Links */}
+                  <div className="space-y-1.5">
+                    {pillar.links.map((item) => (
+                      <Link
+                        key={item.href + item.label}
+                        href={item.href}
+                        className={`group/item rounded-xl border border-slate-200 bg-[#FAF9F6] ${pillar.itemHover} px-3 py-2 flex items-center justify-between gap-2 transition`}
+                      >
+                        <div className="min-w-0">
+                          <p className="text-xs font-black text-slate-900 truncate underline decoration-transparent group-hover/item:decoration-current underline-offset-2">
+                            {item.label}
+                          </p>
+                          <p className="text-[10px] font-bold text-slate-500 truncate">{item.sub}</p>
+                        </div>
+                        <span className="text-red-600 font-black text-xs shrink-0 group-hover/item:translate-x-0.5 transition">
+                          →
+                        </span>
+                      </Link>
+                    ))}
+                  </div>
                 </div>
-                <span className="bg-violet-100 text-violet-800 text-[10px] font-black px-2.5 py-1 rounded-full uppercase">
-                  Step 3 · IELTS
-                </span>
+
+                <Link
+                  href={pillar.href}
+                  className={`inline-flex items-center justify-center gap-2 w-full rounded-xl py-2.5 px-4 text-xs font-black transition shadow-2xs ${pillar.ctaBtn}`}
+                >
+                  <span>{pillar.ctaText}</span>
+                  <ArrowRight size={14} />
+                </Link>
               </div>
-              <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-2">
-                IELTS Band 7.5+ Hub
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-500 mb-5 leading-relaxed">
-                Cambridge Books 9–20, ১০টি ফুল মক Test এবং AI Writing & Speaking স্কোরিং।
-              </p>
-              <ul className="space-y-2 mb-6 flex-1 text-xs sm:text-sm text-slate-600 font-medium">
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-violet-500 shrink-0" /> Cambridge 9–20 Listening & Reading
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-violet-500 shrink-0" /> AI Writing Task 1 & 2 মূল্যায়ন
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-violet-500 shrink-0" /> AI Speaking Part 1–3 Simulator
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-violet-500 shrink-0" /> Band Predictor ও Analytics
-                </li>
-              </ul>
-              <span className="inline-flex items-center justify-center gap-2 w-full rounded-xl bg-slate-900 group-hover:bg-slate-800 text-white py-3 text-xs font-black transition">
-                IELTS ওয়ার্কস্পেস খুলুন <ArrowRight size={15} />
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* BOOKS & FREE DIGITAL PACKS SHOWCASE */}
+      <section className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 pb-10 sm:pb-12">
+        <div className="rounded-3xl border border-red-200/80 bg-white p-4 sm:p-6 shadow-xs space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <span className="inline-flex items-center gap-1 rounded-full bg-red-600 text-white px-3 py-0.5 text-[10px] font-black uppercase">
+                🎁 প্রিন্টেড বই + ফ্রি Audio Digital Pack
               </span>
+              <h2 className="text-lg sm:text-2xl font-black text-slate-900 mt-1">
+                আমাদের প্রকাশিত বইসমূহ (সারা বাংলাদেশে কুরিয়ার)
+              </h2>
+            </div>
+            <Link
+              href="/books"
+              className="rounded-xl bg-slate-900 hover:bg-red-600 text-white px-4 py-2 text-xs font-black transition inline-flex items-center gap-1.5"
+            >
+              সব বই দেখুন <ArrowRight size={14} />
             </Link>
           </div>
-          {/* Quick Books + Free Digital Packs Showcase */}
-          <div className="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-7xl mx-auto">
-            <Link
-              href="/books/phonics-4-books"
-              className="rounded-2xl border border-rose-200 bg-gradient-to-br from-rose-50 to-amber-50 p-5 flex items-center justify-between gap-4 hover:border-rose-400 transition shadow-xs"
-            >
-              <div>
-                <span className="inline-block rounded-full bg-rose-600 text-white px-2.5 py-0.5 text-[10px] font-black mb-1.5">
-                  🎁 প্রিন্টেড + ফ্রি Digital Pack
-                </span>
-                <h3 className="text-base font-black text-slate-900">Phonics ৪-বই কম্বো (Hardcopy)</h3>
-                <p className="text-xs text-slate-600 mt-0.5">ছাপানো ৪টি বই কিনলেই ২৭০ পাতার অডিও ডিজিটাল প্যাক ফ্রি!</p>
-              </div>
-              <span className="shrink-0 rounded-xl bg-white border border-rose-200 px-3 py-2 text-xs font-black text-rose-700">
-                দেখুন →
-              </span>
-            </Link>
 
-            <Link
-              href="/3000-words"
-              className="rounded-2xl border border-purple-200 bg-gradient-to-br from-purple-50 to-indigo-50 p-5 flex items-center justify-between gap-4 hover:border-purple-400 transition shadow-xs"
-            >
-              <div>
-                <span className="inline-block rounded-full bg-purple-600 text-white px-2.5 py-0.5 text-[10px] font-black mb-1.5">
-                  📖 বই + Oxford Audio App
-                </span>
-                <h3 className="text-base font-black text-slate-900">Oxford 3000™ Word Pack</h3>
-                <p className="text-xs text-slate-600 mt-0.5">৫০০ Verb, POS, Flashcard ও উচ্চারণ টেস্টসহ সম্পূর্ণ প্যাক।</p>
-              </div>
-              <span className="shrink-0 rounded-xl bg-white border border-purple-200 px-3 py-2 text-xs font-black text-purple-700">
-                খুলুন →
-              </span>
-            </Link>
-
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {/* Book 1: How to Read English */}
             <Link
               href="/books/how-to-read-english"
-              className="rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 to-slate-50 p-5 flex items-center justify-between gap-4 hover:border-indigo-400 transition shadow-xs"
+              className="group rounded-2xl border-2 border-red-200 hover:border-red-500 bg-gradient-to-br from-amber-50/70 via-white to-red-50/40 p-4 flex items-center gap-3.5 transition shadow-2xs hover:shadow-md"
             >
-              <div className="flex items-center gap-3.5 min-w-0">
-                <img
-                  src="/images/how-to-read-cover.jpg"
-                  alt="How to Read English Cover"
-                  className="h-20 w-auto rounded-lg border border-indigo-200 shadow-sm shrink-0 object-cover"
-                />
-                <div className="min-w-0">
-                  <span className="inline-block rounded-full bg-indigo-700 text-white px-2.5 py-0.5 text-[10px] font-black mb-1.5">
-                    📘 ৳৪৫০ বই + ফ্রি Audio Pack
-                  </span>
-                  <h3 className="text-base font-black text-slate-900">How to Read English (২৪ অধ্যায়)</h3>
-                  <p className="text-xs text-slate-600 mt-0.5">রিডিং, ৪৪ IPA ও নেটিভ উচ্চারণের সম্পূর্ণ বই + UK/US Audio।</p>
-                </div>
+              <img
+                src="/images/how-to-read-cover.jpg"
+                alt="How to Read English Cover"
+                className="h-24 w-auto rounded-lg border border-red-200 shadow-sm shrink-0 object-cover group-hover:scale-105 transition"
+              />
+              <div className="min-w-0 flex-1 space-y-1">
+                <span className="inline-block rounded-full bg-red-600 text-white px-2 py-0.5 text-[10px] font-black">
+                  ৳৪৫০ · ২৪ অধ্যায় + Audio
+                </span>
+                <h3 className="text-sm font-black text-slate-900 group-hover:text-red-700 leading-snug">
+                  How to Read English
+                </h3>
+                <p className="text-[11px] font-medium text-slate-600 line-clamp-2">
+                  রিডিং, ৪৪ IPA ও নেটিভ উচ্চারণের সম্পূর্ণ বই + ফ্রি Digital Pack।
+                </p>
+                <span className="inline-flex items-center gap-1 text-[11px] font-black text-red-700 pt-0.5">
+                  বিস্তারিত ও অর্ডার →
+                </span>
               </div>
-              <span className="shrink-0 rounded-xl bg-white border border-indigo-200 px-3 py-2 text-xs font-black text-indigo-700">
-                দেখুন →
-              </span>
             </Link>
 
-            <div className="rounded-2xl border border-slate-200 bg-white p-5 flex items-center justify-between gap-4 sm:col-span-2 lg:col-span-3">
-              <div>
-                <span className="inline-block rounded-full bg-slate-800 text-amber-300 px-2.5 py-0.5 text-[10px] font-black mb-1.5">
-                  🎙️ শীঘ্রই আসছে (Coming Soon)
-                </span>
-                <h3 className="text-base font-black text-slate-900">American Pronunciation Course</h3>
-                <p className="text-xs text-slate-600 mt-0.5">নেটিভ আমেরিকান অ্যাক্সেন্ট, ফ্ল্যাপ-টি ও ইন্টোনেশন মাস্টারি।</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* FLAGSHIP SHOWCASE: 50 ACADEMY MASTER LABS */}
-      <section id="academy-labs" className="py-12 sm:py-20 bg-white border-b border-slate-200 relative overflow-hidden">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="flex flex-col items-center text-center mb-12">
-            <span className="bg-indigo-50 text-indigo-700 border border-indigo-200 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest mb-3">
-              🏛️ LearnCare Academy Interactive Portal
-            </span>
-            <h2 className="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight">
-              ৪৮টি ফুল ইন্টারঅ্যাক্টিভ স্পোকেন Master Lab
-            </h2>
-            <p className="mt-3 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
-              কোনো কঠিন নিয়ম ছাড়াই — ১-Click বাক্য মেকার, Audio ড্রিল ও তাৎক্ষণিক পরীক্ষার মাধ্যমে স্পোকেন ও Grammar আয়ত্ত করুন।
-            </p>
-
-            <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl w-full">
-              <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
-                <p className="text-2xl font-black text-emerald-600">৪৮টি</p>
-                <p className="text-xs text-slate-500 font-bold mt-0.5">মাস্টার Practice Sheet</p>
-              </div>
-              <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
-                <p className="text-2xl font-black text-indigo-600">৯০০+</p>
-                <p className="text-xs text-slate-500 font-bold mt-0.5">বিকল্প Sentence রূপ</p>
-              </div>
-              <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
-                <p className="text-2xl font-black text-cyan-600">৫০০</p>
-                <p className="text-xs text-slate-500 font-bold mt-0.5">Verbs কনজুগেশন ইঞ্জিন</p>
-              </div>
-              <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
-                <p className="text-2xl font-black text-amber-600">১০০%</p>
-                <p className="text-xs text-slate-500 font-bold mt-0.5">ইন্টারঅ্যাক্টিভ ও সহজ</p>
-              </div>
-            </div>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <div className="rounded-3xl bg-[#f8fafc] border border-slate-200 hover:border-cyan-400 p-6 transition flex flex-col justify-between">
-              <div>
-                <span className="bg-cyan-100 text-cyan-800 text-[10px] font-black px-2.5 py-1 rounded-lg uppercase">⚡ 8 Practice Modes</span>
-                <h3 className="text-lg font-black text-slate-900 mt-3">Causative Verbs Master Lab</h3>
-                <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                  Make, Have, Get, Let, Help এর ৬০টি সহজ স্পোকেন বাক্য, ৩-Click মেকার, ২০টি Quiz, ফিল-ইন-চিপস ও Dialogue।
-                </p>
-              </div>
-              <Link href="/dashboard/spoken-english/causative-verbs" className="mt-5 inline-flex items-center justify-between text-xs font-black text-cyan-700 hover:underline">
-                <span>Lab শুরু করুন</span> <ArrowRight size={14} />
-              </Link>
-            </div>
-
-            <div className="rounded-3xl bg-[#f8fafc] border border-slate-200 hover:border-teal-400 p-6 transition flex flex-col justify-between">
-              <div>
-                <span className="bg-teal-100 text-teal-800 text-[10px] font-black px-2.5 py-1 rounded-lg uppercase">🔄 8 Tenses Passive</span>
-                <h3 className="text-lg font-black text-slate-900 mt-3">Master Spoken Passive Sentences</h3>
-                <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                  কথ্য ভাষায় ৮টি Tense-এর Passive, Modal Passive এবং Native-দের Get-Passive শেখার Practice Workbook।
-                </p>
-              </div>
-              <Link href="/dashboard/spoken-english/passive-voice" className="mt-5 inline-flex items-center justify-between text-xs font-black text-teal-700 hover:underline">
-                <span>Lab শুরু করুন</span> <ArrowRight size={14} />
-              </Link>
-            </div>
-
-            <div className="rounded-3xl bg-[#f8fafc] border border-slate-200 hover:border-purple-400 p-6 transition flex flex-col justify-between">
-              <div>
-                <span className="bg-purple-100 text-purple-800 text-[10px] font-black px-2.5 py-1 rounded-lg uppercase">💎 900 Variations</span>
-                <h3 className="text-lg font-black text-slate-900 mt-3">300 Daily Sentences & 3 Variations</h3>
-                <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                  ৩০০টি নিত্যদিনের বাক্যের Smart, Casual ও Formal রূপ, Audio Listening এবং ১০০ নম্বরের Mega Test।
-                </p>
-              </div>
-              <Link href="/dashboard/spoken-english/academy-labs/view?file=Master_300_Daily_Spoken_Sentences_Mega_Lab.html" className="mt-5 inline-flex items-center justify-between text-xs font-black text-purple-700 hover:underline">
-                <span>Mega Lab খুলুন</span> <ArrowRight size={14} />
-              </Link>
-            </div>
-
-            <div className="rounded-3xl bg-[#f8fafc] border border-slate-200 hover:border-emerald-400 p-6 transition flex flex-col justify-between">
-              <div>
-                <span className="bg-emerald-100 text-emerald-800 text-[10px] font-black px-2.5 py-1 rounded-lg uppercase">💬 300+ Dialogues</span>
-                <h3 className="text-lg font-black text-slate-900 mt-3">১০০ ও ২০০ রিয়েল-লাইফ Conversation</h3>
-                <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                  অফিস, বিমানবন্দর, হোটেল, ডাক্তার ও দৈনন্দিন জীবনের পূর্ণাঙ্গ Audio Dialogue ও Practice Sheet।
-                </p>
-              </div>
-              <Link href="/dashboard/spoken-english/academy-labs?category=conversations" className="mt-5 inline-flex items-center justify-between text-xs font-black text-emerald-700 hover:underline">
-                <span>Conversation Lab দেখুন</span> <ArrowRight size={14} />
-              </Link>
-            </div>
-
-            <div className="rounded-3xl bg-[#f8fafc] border border-slate-200 hover:border-indigo-400 p-6 transition flex flex-col justify-between">
-              <div>
-                <span className="bg-indigo-100 text-indigo-800 text-[10px] font-black px-2.5 py-1 rounded-lg uppercase">⏳ 13 Tense Sheets</span>
-                <h3 className="text-lg font-black text-slate-900 mt-3">১২টি Tense ও ৫০০ Verbs বিল্ডার</h3>
-                <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                  প্রতিটি Tense-এর পৃথক Master Sheet এবং ৫০০টি ইংরেজি Verb দিয়ে নিজে বাক্য তৈরির Interactive ইঞ্জিন।
-                </p>
-              </div>
-              <Link href="/dashboard/spoken-english/academy-labs?category=tenses" className="mt-5 inline-flex items-center justify-between text-xs font-black text-indigo-700 hover:underline">
-                <span>Tense Sheet-সমূহ দেখুন</span> <ArrowRight size={14} />
-              </Link>
-            </div>
-
-            <div className="rounded-3xl bg-[#f8fafc] border border-slate-200 hover:border-rose-400 p-6 transition flex flex-col justify-between">
-              <div>
-                <span className="bg-rose-100 text-rose-800 text-[10px] font-black px-2.5 py-1 rounded-lg uppercase">🛡️ 23 Modal Sheets</span>
-                <h3 className="text-lg font-black text-slate-900 mt-3">২২টি Modal Verbs Encyclopedia</h3>
-                <p className="text-xs text-slate-600 mt-2 leading-relaxed">
-                  Should have, Would rather, Had better, Be supposed to সহ সকল Modal-এর সহজ বাংলা অনুশীলন।
-                </p>
-              </div>
-              <Link href="/dashboard/spoken-english/academy-labs?category=modals" className="mt-5 inline-flex items-center justify-between text-xs font-black text-rose-700 hover:underline">
-                <span>Modal Lab-সমূহ দেখুন</span> <ArrowRight size={14} />
-              </Link>
-            </div>
-          </div>
-
-          <div className="mt-10 text-center">
+            {/* Book 2: Phonics 4-Book Combo */}
             <Link
-              href="/dashboard/spoken-english/academy-labs"
-              className="inline-flex items-center gap-2 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-black text-sm px-8 py-4 transition shadow-lg"
+              href="/books/phonics-4-books"
+              className="group rounded-2xl border border-rose-200 hover:border-rose-500 bg-gradient-to-br from-rose-50/60 via-white to-amber-50/40 p-4 flex items-center gap-3.5 transition shadow-2xs hover:shadow-md"
             >
-              <span>সকল ৪৮টি Academy Lab ও PDF Sheet দেখুন</span>
-              <span className="bg-emerald-500 text-white text-[11px] font-bold px-2 py-0.5 rounded-full">All 48</span>
-              <ArrowRight size={16} />
+              <img
+                src="/phonics-assets/illustrations/cover_l1.png"
+                alt="Phonics 4-Books Cover"
+                className="h-24 w-auto rounded-lg border border-rose-200 shadow-sm shrink-0 object-cover group-hover:scale-105 transition"
+              />
+              <div className="min-w-0 flex-1 space-y-1">
+                <span className="inline-block rounded-full bg-rose-600 text-white px-2 py-0.5 text-[10px] font-black">
+                  ৳১,৭০০ · ৪ বই (২৭০ পাতা)
+                </span>
+                <h3 className="text-sm font-black text-slate-900 group-hover:text-rose-700 leading-snug">
+                  Phonics ৪-বই রঙিন কম্বো
+                </h3>
+                <p className="text-[11px] font-medium text-slate-600 line-clamp-2">
+                  ছাপানো ৪টি বই কিনলেই ১,৩৫০+ অডিও ডিজিটাল প্যাক সম্পূর্ণ ফ্রি!
+                </p>
+                <span className="inline-flex items-center gap-1 text-[11px] font-black text-rose-700 pt-0.5">
+                  অর্ডার ও ফ্রি প্রিভিউ →
+                </span>
+              </div>
+            </Link>
+
+            {/* Book 3: Oxford 3000+ */}
+            <Link
+              href="/books/3000-words"
+              className="group rounded-2xl border border-indigo-200 hover:border-indigo-500 bg-gradient-to-br from-indigo-50/60 via-white to-slate-50 p-4 flex items-center gap-3.5 transition shadow-2xs hover:shadow-md sm:col-span-2 lg:col-span-1"
+            >
+              <img
+                src="/book-cover.png"
+                alt="Oxford 3000 Words Book"
+                className="h-24 w-auto rounded-lg border border-indigo-200 shadow-sm shrink-0 object-cover group-hover:scale-105 transition"
+              />
+              <div className="min-w-0 flex-1 space-y-1">
+                <span className="inline-block rounded-full bg-indigo-700 text-white px-2 py-0.5 text-[10px] font-black">
+                  ৳৪০০ · + Oxford App
+                </span>
+                <h3 className="text-sm font-black text-slate-900 group-hover:text-indigo-700 leading-snug">
+                  শিখতেই হবে ৩০০০+ শব্দ
+                </h3>
+                <p className="text-[11px] font-medium text-slate-600 line-clamp-2">
+                  ৫০০ Verb, POS, Flashcard ও ভয়েস চেকসহ পূর্ণাঙ্গ ভোকাবুলারি।
+                </p>
+                <span className="inline-flex items-center gap-1 text-[11px] font-black text-indigo-700 pt-0.5">
+                  বই ও অ্যাপ দেখুন →
+                </span>
+              </div>
             </Link>
           </div>
         </div>
       </section>
 
-      {/* ORGANIZED COMPLETE TOOLS DIRECTORY (NO DUPLICATES) */}
-      <section className="py-12 sm:py-20 bg-[#f8fafc] border-b border-slate-200">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-14">
-          {/* Spoken Tools */}
-          <div>
-            <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
-              <div>
-                <span className="text-xs font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full uppercase">
-                  Spoken Ecosystem
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mt-2">
-                  স্পোকেন English ও Fluency টুলস
-                </h2>
-              </div>
-              <Link href="/dashboard/spoken-english" className="text-xs font-black text-emerald-700 hover:underline flex items-center gap-1">
-                সম্পূর্ণ স্পোকেন হাব <ArrowRight size={14} />
-              </Link>
-            </div>
+      {/* CLEAN HIGHLIGHTS DIRECTORY (NO CLUTTER, EVERY ITEM CLICKABLE) */}
+      <section className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 pb-12">
+        <div className="grid lg:grid-cols-2 gap-5">
+          {QUICK_TOOLS_GROUPS.map((grp) => (
+            <div
+              key={grp.groupTitle}
+              className="rounded-3xl border border-slate-200 bg-white p-4 sm:p-6 shadow-xs space-y-4"
+            >
+              <span className={`inline-block rounded-full border px-3 py-1 text-xs font-black ${grp.accent}`}>
+                {grp.groupTitle}
+              </span>
 
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {spokenTools.map((tool) => (
-                <Link
-                  key={tool.href}
-                  href={tool.href}
-                  className="bg-white border border-slate-200 hover:border-emerald-300 rounded-2xl p-5 shadow-xs hover:shadow-md transition flex flex-col justify-between group"
-                >
-                  <div>
-                    <div className="flex items-center justify-between mb-3">
-                      <span className="text-2xl">{tool.icon}</span>
-                      <span className={`text-[10px] font-black px-2.5 py-0.5 rounded-full ${tool.badgeColor}`}>
-                        {tool.badge}
-                      </span>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                {grp.items.map((item) => (
+                  <Link
+                    key={item.href + item.title}
+                    href={item.href}
+                    className={`group rounded-2xl border border-slate-200 bg-[#FAF9F6] ${grp.highlightHover} p-3 flex items-center justify-between gap-2.5 transition`}
+                  >
+                    <div className="flex items-center gap-2.5 min-w-0">
+                      <span className="text-xl shrink-0">{item.icon}</span>
+                      <div className="min-w-0">
+                        <p className="text-xs sm:text-[13px] font-black text-slate-900 truncate underline decoration-transparent group-hover:decoration-current">
+                          {item.title}
+                        </p>
+                        <p className="text-[10px] font-bold text-slate-500 truncate">{item.tag}</p>
+                      </div>
                     </div>
-                    <h3 className="text-base font-black text-slate-900 group-hover:text-emerald-700 transition">
-                      {tool.title}
-                    </h3>
-                    <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">{tool.desc}</p>
-                  </div>
-                  <div className="mt-4 text-xs font-bold text-emerald-700 flex items-center gap-1">
-                    Practice করুন <ArrowRight size={13} />
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
-
-          {/* IELTS Tools */}
-          <div id="ielts-portal">
-            <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
-              <div>
-                <span className="text-xs font-black text-indigo-700 bg-indigo-50 border border-indigo-200 px-3 py-1 rounded-full uppercase">
-                  IELTS AI Suite
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mt-2">
-                  IELTS প্রস্তুতি ও এআই ইভ্যালুয়েটর
-                </h2>
+                    <ArrowUpRight size={15} className="text-red-600 shrink-0 group-hover:translate-x-0.5 transition" />
+                  </Link>
+                ))}
               </div>
-              <Link href="/dashboard" className="text-xs font-black text-indigo-700 hover:underline flex items-center gap-1">
-                সম্পূর্ণ IELTS হাব <ArrowRight size={14} />
-              </Link>
             </div>
-
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {ieltsTools.map((tool) => (
-                <Link
-                  key={tool.href}
-                  href={tool.href}
-                  className="bg-white border border-slate-200 hover:border-indigo-300 rounded-2xl p-5 shadow-xs hover:shadow-md transition flex flex-col justify-between group"
-                >
-                  <div>
-                    <div className="flex items-center justify-between mb-3">
-                      <span className="text-2xl">{tool.icon}</span>
-                      <span className={`text-[10px] font-black px-2.5 py-0.5 rounded-full ${tool.badgeColor}`}>
-                        {tool.badge}
-                      </span>
-                    </div>
-                    <h3 className="text-base font-black text-slate-900 group-hover:text-indigo-700 transition">
-                      {tool.title}
-                    </h3>
-                    <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">{tool.desc}</p>
-                  </div>
-                  <div className="mt-4 text-xs font-bold text-indigo-700 flex items-center gap-1">
-                    শুরু করুন <ArrowRight size={13} />
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
+          ))}
         </div>
       </section>
 
-      {/* PREMIUM COURSES SECTION */}
-      <section id="premium-courses" className="py-12 sm:py-20 bg-white border-b border-slate-200">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col items-center text-center mb-12">
-            <span className="bg-amber-100 text-amber-800 border border-amber-200 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest flex items-center gap-2 mb-3">
-              <Crown size={14} />
-              {settings.coursesSection?.badge || "PREMIUM COURSES"}
-            </span>
-            <h2 className="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight">
-              {settings.coursesSection?.title || "আমাদের জনপ্রিয় Course-সমূহ"}
-            </h2>
-            <p className="mt-3 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto">
-              {settings.coursesSection?.subtitle || "আপনার লক্ষ্য অনুযায়ী সঠিক মেন্টরশিপ বা বুটক্যাম্প Course নির্বাচন করুন"}
-            </p>
+      {/* FLAGSHIP COURSES SECTION */}
+      <section id="premium-courses" className="py-10 sm:py-16 bg-white border-y border-slate-200">
+        <div className="mx-auto max-w-6xl px-3.5 sm:px-6 lg:px-8 space-y-7">
+          <div className="flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-red-50 text-red-700 border border-red-200 px-3 py-1 text-[11px] font-black uppercase">
+                <Crown size={13} />
+                {settings.coursesSection?.badge || "FEATURED COURSES"}
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mt-1.5">
+                {settings.coursesSection?.title || "আমাদের লাইভ ও প্রিমিয়াম কোর্সসমূহ"}
+              </h2>
+            </div>
+            <div className="flex gap-2">
+              <Link
+                href="/courses"
+                className="rounded-xl border border-slate-300 bg-white hover:bg-slate-50 px-4 py-2 text-xs font-black text-slate-800 transition"
+              >
+                সকল কোর্স →
+              </Link>
+              <Link
+                href="/study-plan"
+                className="rounded-xl bg-red-600 hover:bg-red-700 text-white px-4 py-2 text-xs font-black transition"
+              >
+                ৩০-দিনের রোডম্যাপ →
+              </Link>
+            </div>
           </div>
 
-          <div className="mb-8 rounded-3xl bg-gradient-to-r from-slate-950 via-indigo-950 to-emerald-950 text-white p-5 sm:p-7 shadow-lg border border-indigo-900/40 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          {/* Live Batch Crimson Highlight Banner */}
+          <Link
+            href="/courses/reading-pronunciation"
+            className="group rounded-3xl bg-gradient-to-r from-slate-950 via-[#2a0a14] to-red-950 text-white p-5 sm:p-7 shadow-lg border border-red-800/40 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 hover:brightness-110 transition"
+          >
             <div>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-500 px-3 py-1 text-[10px] sm:text-xs font-black text-white uppercase tracking-wider mb-2">
-                🔥 নতুন Batch: ২১ জানুয়ারি ২০২৭ · ৫০% ছাড়
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-red-600 px-3 py-1 text-[10px] sm:text-xs font-black text-white uppercase tracking-wider mb-2">
+                🔥 ২১ জানুয়ারি ২০২৭ নতুন ব্যাচ · ৫০% ছাড়
               </span>
               <h3 className="text-lg sm:text-2xl font-black leading-snug">
-                English Reading &amp; Pronunciation Full Course (Phonics · Phonetics · 44 IPA · Book Reading)
+                English Reading &amp; Pronunciation Full Course (Phonics · 44 IPA · Reading)
               </h3>
-              <p className="text-xs sm:text-sm text-slate-300 mt-1">
-                নিয়মিত ফি <span className="line-through text-slate-400">৳৩,০০০</span> · ৫০% ছাড়ে মাত্র{' '}
-                <strong className="text-emerald-300 text-base">৳১,৫০০ টাকা</strong> — সরাসরি Online Payment ও Admission ফর্ম চালু হয়েছে।
+              <p className="text-xs sm:text-sm text-slate-200 mt-1">
+                ফি <span className="line-through text-slate-400">৳৩,০০০</span> → এখন মাত্র{" "}
+                <strong className="text-amber-300 text-base">৳১,৫০০ টাকা</strong> — ক্লিক করে সরাসরি ভর্তি ও পেমেন্ট করুন।
               </p>
             </div>
-            <Link
-              href="/courses/reading-pronunciation"
-              className="shrink-0 inline-flex items-center gap-2 rounded-2xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black px-5 py-3 text-xs sm:text-sm shadow-md transition"
-            >
-              ভর্তি ও বিস্তারিত দেখুন <ArrowRight size={15} />
-            </Link>
-          </div>
+            <span className="shrink-0 inline-flex items-center gap-2 rounded-2xl bg-white text-red-700 font-black px-5 py-3 text-xs sm:text-sm shadow-md">
+              ভর্তি ও বিস্তারিত <ArrowRight size={15} />
+            </span>
+          </Link>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 gap-6">
             {(settings.coursesSection?.items || []).map((course, idx) => (
               <div
                 key={course.id || idx}
-                className="bg-white border border-slate-200 hover:border-emerald-300 rounded-[28px] overflow-hidden shadow-md hover:shadow-xl transition flex flex-col"
+                className="bg-[#FAF9F6] border border-slate-200 hover:border-red-300 rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition flex flex-col"
               >
                 <div className="aspect-video w-full relative overflow-hidden bg-slate-100">
                   {idx === 0 && (
-                    <div className="absolute top-0 right-0 bg-emerald-600 text-white text-[10px] font-black px-4 py-1.5 rounded-bl-xl uppercase z-10 shadow">
+                    <div className="absolute top-0 right-0 bg-red-600 text-white text-[10px] font-black px-4 py-1.5 rounded-bl-xl uppercase z-10 shadow">
                       Best Value
                     </div>
                   )}
                   <img
                     src={
-                      course.id === 'oxford3000-mastery' && (!course.image || course.image.includes('wp-content'))
-                        ? '/images/oxford-vocabulary.png?v=2'
-                        : course.image === '/images/ielts.png'
-                          ? '/images/ielts.png?v=2'
-                          : course.image === '/images/bootcamp.png'
-                            ? '/images/bootcamp.png?v=2'
-                            : course.image || '/images/bootcamp.png?v=2'
+                      course.id === "oxford3000-mastery" && (!course.image || course.image.includes("wp-content"))
+                        ? "/images/oxford-vocabulary.png?v=2"
+                        : course.image === "/images/ielts.png"
+                          ? "/images/ielts.png?v=2"
+                          : course.image === "/images/bootcamp.png"
+                            ? "/images/bootcamp.png?v=2"
+                            : course.image || "/images/bootcamp.png?v=2"
                     }
                     alt={course.title}
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <div className="p-5 sm:p-7 flex flex-col flex-1">
-                  <span className="bg-emerald-50 text-emerald-700 text-[10px] font-black uppercase tracking-wider px-2.5 py-0.5 rounded border border-emerald-200 w-fit mb-2">
-                    Premium
-                  </span>
-                  <h3 className="text-xl font-black text-slate-900 mb-2 leading-snug">{course.title}</h3>
-                  <p className="text-sm text-slate-600 mb-6 flex-1 leading-relaxed">{course.subtitle}</p>
-                  <div className="flex items-end justify-between mb-5">
-                    <div>
-                      <p className="text-xs text-slate-500 mb-0.5">Course Fee</p>
-                      <div className="flex items-center gap-2">
-                        {course.originalPrice && (
-                          <span className="line-through text-sm text-slate-400">৳{course.originalPrice}</span>
-                        )}
-                        <span className="text-3xl font-black text-emerald-600">৳{course.price}</span>
-                      </div>
+                <div className="p-5 sm:p-6 flex flex-col flex-1">
+                  <h3 className="text-lg sm:text-xl font-black text-slate-900 mb-1.5 leading-snug">{course.title}</h3>
+                  <p className="text-xs sm:text-sm text-slate-600 mb-4 flex-1 leading-relaxed">{course.subtitle}</p>
+                  <div className="flex items-center justify-between gap-3 pt-2 border-t border-slate-200/80">
+                    <div className="flex items-baseline gap-2">
+                      <span className="text-2xl sm:text-3xl font-black text-red-600">৳{course.price}</span>
+                      {course.originalPrice && (
+                        <span className="line-through text-xs sm:text-sm text-slate-400">৳{course.originalPrice}</span>
+                      )}
                     </div>
+                    <Link
+                      href={course.url || "/courses"}
+                      className="inline-flex items-center gap-1.5 bg-slate-900 hover:bg-red-600 text-white px-4 py-2.5 rounded-xl text-xs font-black transition"
+                    >
+                      কোর্স দেখুন <ArrowRight size={14} />
+                    </Link>
                   </div>
-                  <Link
-                    href={course.url || "/courses"}
-                    className="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white py-3.5 rounded-2xl text-sm font-black transition"
-                  >
-                    Explore Course <ArrowRight size={16} />
-                  </Link>
                 </div>
               </div>
             ))}
-          </div>
-
-          {/* Quick links to all courses & books */}
-          <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-            <Link
-              href="/courses"
-              className="inline-flex items-center gap-2 rounded-2xl border border-slate-300 bg-white hover:bg-slate-50 px-6 py-3 text-sm font-bold text-slate-800 transition"
-            >
-              সকল Course দেখুন <ArrowRight size={15} />
-            </Link>
-            <Link
-              href="/books"
-              className="inline-flex items-center gap-2 rounded-2xl border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 px-6 py-3 text-sm font-bold text-indigo-800 transition"
-            >
-              <Library size={16} /> আমাদের বই সম্ভার দেখুন
-            </Link>
           </div>
         </div>
       </section>
 
       {/* FAQ SECTION */}
       {faqs.length > 0 && (
-        <section className="py-12 sm:py-20 bg-[#f8fafc]">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6">
-            <div className="text-center mb-8 sm:mb-12">
-              <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mb-3 tracking-tight">Frequently Asked Questions</h2>
-              <p className="text-slate-500 text-sm">আমাদের প্ল্যাটফর্ম ও Course সম্পর্কে সাধারণ কিছু প্রশ্নের উত্তর।</p>
+        <section className="py-10 sm:py-14 bg-[#FAF9F6]">
+          <div className="max-w-4xl mx-auto px-3.5 sm:px-6">
+            <div className="text-center mb-7">
+              <h2 className="text-xl sm:text-3xl font-black text-slate-900">সাধারণ প্রশ্ন ও উত্তর (FAQ)</h2>
             </div>
-            <div className="space-y-4">
+            <div className="space-y-3">
               {faqs.map((faq: any, i: number) => (
-                <div key={i} className="p-4 sm:p-6 bg-white rounded-2xl border border-slate-200 shadow-2xs">
-                  <h4 className="text-base font-black text-slate-900 mb-2">{faq.q}</h4>
-                  <p className="text-slate-600 text-sm leading-relaxed">{faq.a}</p>
+                <div key={i} className="p-4 sm:p-5 bg-white rounded-2xl border border-slate-200 shadow-2xs">
+                  <h4 className="text-sm sm:text-base font-black text-slate-900 mb-1.5">{faq.q}</h4>
+                  <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">{faq.a}</p>
                 </div>
               ))}
             </div>
