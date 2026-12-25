@@ -1,6 +1,6 @@
 import { ACADEMY_LABS_DATA, type AcademyLabItem } from './academyLabsData';
 
-export type GrammarTrack = 'books' | 'foundations' | 'tenses-verbs' | 'tests';
+export type GrammarStepId = 1 | 2 | 3 | 4;
 
 export type GrammarTopicId =
     | 'all'
@@ -16,12 +16,16 @@ export type GrammarTopicId =
 
 export interface GrammarResourceItem {
     id: string;
+    step: GrammarStepId;
+    orderLabel: string;
     title: string;
     titleBn: string;
     subtitleBn: string;
+    highlights: string[];
+    audienceBn: string;
     badge: string;
+    ctaLabel: string;
     href: string;
-    track: GrammarTrack;
     level: 'Beginner' | 'Intermediate' | 'Advanced' | 'All Levels';
     topics: Exclude<GrammarTopicId, 'all'>[];
     forSpoken: boolean;
@@ -48,17 +52,179 @@ export interface GrammarCourseOverview {
     href: string;
 }
 
+export interface GrammarStepMeta {
+    step: GrammarStepId;
+    tag: string;
+    titleBn: string;
+    goalBn: string;
+    accentClass: string;
+}
+
+export interface QuickTopicDirectoryItem {
+    no: string;
+    topicBn: string;
+    subtextBn: string;
+    href: string;
+    tag: string;
+}
+
+export const GRAMMAR_STEPS_META: GrammarStepMeta[] = [
+    {
+        step: 1,
+        tag: 'ধাপ ১ · একদম শুরু (Foundation)',
+        titleBn: 'শব্দ চেনা, Preposition ও বাক্য তৈরির আসল সূত্র',
+        goalBn: 'ইংরেজি দুর্বল হলে এখান থেকেই শুরু করুন — আগে শব্দ, Preposition ও সহজ বাক্য গঠনের ফর্মুলা বুঝুন।',
+        accentClass: 'from-emerald-600 to-teal-700',
+    },
+    {
+        step: 2,
+        tag: 'ধাপ ২ · কাল, ক্রিয়া ও বিশেষ গঠন',
+        titleBn: '১২ Tense, ২২ Modal Verbs, Causative ও Passive Voice',
+        goalBn: 'বাক্যের সময় (Tense), মোডাল (Can/Should/Must), অন্যকে দিয়ে কাজ করানো (Causative) ও Passive আয়ত্ত করুন।',
+        accentClass: 'from-amber-600 to-orange-700',
+    },
+    {
+        step: 3,
+        tag: 'ধাপ ৩ · সম্পূর্ণ গ্রামার বই ও ৮৫ লেকচার',
+        titleBn: '১০ কোর্সের ভিজ্যুয়াল পোর্টাল ও ১৪৫ ইউনিট সম্পূর্ণ বই',
+        goalBn: 'একটার পর একটা সম্পূর্ণ কোর্স, স্লাইড, Grammar in Use বই ও IELTS Writing/Speaking কাঠামো শিখুন।',
+        accentClass: 'from-blue-600 to-indigo-700',
+    },
+    {
+        step: 4,
+        tag: 'ধাপ ৪ · পরীক্ষা, প্রিন্ট PDF ও AI চেক',
+        titleBn: '১,০০০ কুইজ, ১০০ নম্বরের লাইভ পরীক্ষা, PDF ও AI Checker',
+        goalBn: 'কতটুকু শিখলেন তা পরীক্ষা দিয়ে যাচাই করুন, দুর্বলতা দেখুন, PDF ডাউনলোড করুন ও AI দিয়ে লেখা চেক করুন।',
+        accentClass: 'from-violet-600 to-purple-700',
+    },
+];
+
 export const GRAMMAR_TOPIC_FILTERS: { id: GrammarTopicId; label: string }[] = [
-    { id: 'all', label: 'সকল টপিক' },
-    { id: 'tense', label: '⏳ Tense (৯/১২ সূত্র)' },
+    { id: 'all', label: 'সব টপিক' },
+    { id: 'pos', label: '🧊 POS ও Verbs' },
+    { id: 'preposition', label: '🖼️ Preposition (১০০)' },
+    { id: 'tense', label: '⏳ Tense (৯/১২)' },
     { id: 'modals', label: '🛡️ ২২ Modal Verbs' },
-    { id: 'preposition', label: '🖼️ Preposition (১০০ শিট)' },
-    { id: 'pos', label: '🧊 Parts of Speech & Verbs' },
-    { id: 'voice', label: '🔄 Voice & Narration' },
-    { id: 'causative', label: '⚡ Causative Verbs' },
-    { id: 'sentences', label: '🧩 Sentence & Paraphrase' },
-    { id: 'mistakes', label: '🚫 Common Mistakes' },
-    { id: 'tests', label: '🎯 টেস্ট ও AI Checker' },
+    { id: 'causative', label: '⚡ Causative' },
+    { id: 'voice', label: '🔄 Voice ও Narration' },
+    { id: 'sentences', label: '🧩 বাক্য ও Paraphrase' },
+    { id: 'mistakes', label: '🚫 কমন ভুল ফিক্স' },
+    { id: 'tests', label: '🎯 টেস্ট ও AI' },
+];
+
+export const GRAMMAR_QUICK_TOPIC_INDEX: QuickTopicDirectoryItem[] = [
+    {
+        no: '01',
+        topicBn: 'Parts of Speech (Noun, Verb, Adj, Adv...)',
+        subtextBn: '3D চিত্র, Word X-Ray ও Sentence Mark',
+        href: '/dashboard/spoken-english/pos-mastery',
+        tag: 'ভিত্তি',
+    },
+    {
+        no: '02',
+        topicBn: 'Preposition (In, On, At, Into... ১০০ শিট)',
+        subtextBn: '১০০ রঙিন A4 শিট + সম্পূর্ণ PDF বই',
+        href: '/dashboard/spoken-english/preposition-sheets',
+        tag: '১০০ শিট',
+    },
+    {
+        no: '03',
+        topicBn: 'Article (A, An, The & Zero Article)',
+        subtextBn: 'Sound Magic Trick ও ব্যতিক্রমসমূহ (৮ লেকচার)',
+        href: '/dashboard/grammar/editions?edition=portal',
+        tag: 'কোর্স ২',
+    },
+    {
+        no: '04',
+        topicBn: '9 / 12 Tense SVO (১ শব্দে সব Tense)',
+        subtextBn: 'Verb-এর জায়গা বদলে বাংলা অর্থসহ ১২ Tense',
+        href: '/dashboard/spoken-english?tab=tense',
+        tag: 'সুপার ট্রিক',
+    },
+    {
+        no: '05',
+        topicBn: 'Right Form of Verbs & ৫০০ Verb ফর্ম',
+        subtextBn: '২০ গোল্ডেন রুল + ৪০ Irregular Verb + V1–V5',
+        href: '/dashboard/spoken-english/academy-labs/view?file=Master_All_Tenses_Mega_Interactive_Practice_Lab.html',
+        tag: 'Verb ল্যাব',
+    },
+    {
+        no: '06',
+        topicBn: '22 Modal Verbs (Can, Could, Must, Had better...)',
+        subtextBn: '২২টি Modal-এর বিশ্বকোষ + আলাদা প্র্যাকটিস শিট',
+        href: '/dashboard/spoken-english/academy-labs/view?file=Master_All_Modal_Verbs_Mega_Encyclopedia.html',
+        tag: '২২ Modal',
+    },
+    {
+        no: '07',
+        topicBn: 'Causative Verbs (Make, Have, Get, Let, Help)',
+        subtextBn: '৬০ সহজ উদাহরণ, ৮ সেশন ও ৫০ টেস্ট',
+        href: '/dashboard/spoken-english/causative-verbs',
+        tag: '৮ সেশন',
+    },
+    {
+        no: '08',
+        topicBn: 'Passive Voice & Get-Passive (৮ Tense)',
+        subtextBn: 'Spoken + IELTS Writing-এর Passive ও ৫০ টেস্ট',
+        href: '/dashboard/spoken-english/passive-voice',
+        tag: 'Passive',
+    },
+    {
+        no: '09',
+        topicBn: 'Narration (Direct ↔ Indirect + SON Rule)',
+        subtextBn: '৫ ধরনের Sentence-এর সহজ পরিবর্তন সূত্র',
+        href: '/dashboard/grammar/editions?edition=portal',
+        tag: 'কোর্স ৭',
+    },
+    {
+        no: '10',
+        topicBn: 'Transformation (Simple-Complex-Compound)',
+        subtextBn: 'Affirmative/Negative ও Sentence Connectors',
+        href: '/dashboard/grammar/editions?edition=portal',
+        tag: 'কোর্স ৮',
+    },
+    {
+        no: '11',
+        topicBn: 'Prefix, Suffix, Punctuation & Tag/WH',
+        subtextBn: 'বানান, যতিচিহ্ন, Gerund/Participle ও প্রশ্ন তৈরি',
+        href: '/dashboard/grammar/editions?edition=portal',
+        tag: 'কোর্স ৬ ও ৯',
+    },
+    {
+        no: '12',
+        topicBn: '24 Spoken & Written Sentence Formulas',
+        subtextBn: 'I feel like, Looking forward to সহ ২৪ কাঠামো',
+        href: '/dashboard/spoken-english/patterns',
+        tag: '২৪ সূত্র',
+    },
+    {
+        no: '13',
+        topicBn: 'Common Grammar Mistakes Detox (২৫+ ভুল)',
+        subtextBn: 'বাঙালিদের নিত্যদিনের ভুল ও সঠিক ব্যবহার',
+        href: '/dashboard/spoken-english/common-mistakes',
+        tag: 'ভুল সংশোধন',
+    },
+    {
+        no: '14',
+        topicBn: 'IELTS Paraphrase & Band 7+ Structure',
+        subtextBn: 'Synonyms, Sentence Variety ও Quiz',
+        href: '/dashboard/paraphrase',
+        tag: 'IELTS',
+    },
+    {
+        no: '15',
+        topicBn: '1,000 Grammar Quiz + 100-Mark Live Exam',
+        subtextBn: 'টাইমার পরীক্ষা, মার্কস ও দুর্বলতা বিশ্লেষণ',
+        href: '/dashboard/grammar-practice',
+        tag: 'পরীক্ষা',
+    },
+    {
+        no: '16',
+        topicBn: 'AI Grammar Checker (ভুল ধরে বাংলা ব্যাখ্যা)',
+        subtextBn: 'নিজের লেখা ইংরেজি টেস্ট করে Band Score দেখুন',
+        href: '/dashboard/grammar?tab=ai',
+        tag: 'AI চেকার',
+    },
 ];
 
 export const GRAMMAR_PORTAL_10_COURSES: GrammarCourseOverview[] = [
@@ -145,79 +311,19 @@ export const GRAMMAR_PORTAL_10_COURSES: GrammarCourseOverview[] = [
 ];
 
 export const GRAMMAR_RESOURCES: GrammarResourceItem[] = [
-    {
-        id: 'portal-85',
-        title: 'LearnCare Grammar Interactive Portal',
-        titleBn: '৮৫ লেকচার + ২০০ টেস্ট (১০ সম্পূর্ণ কোর্স)',
-        subtitleBn:
-            'Article, Preposition, 12 Tense, Right Form of Verbs, Voice, Narration, Transformation ও Model Test — বাংলা আড়াল ও লাইভ ক্লাস মোডসহ।',
-        badge: '৮৫ লেকচার + ২০০ টেস্ট',
-        href: '/dashboard/grammar/editions?edition=portal',
-        track: 'books',
-        level: 'All Levels',
-        topics: ['pos', 'preposition', 'tense', 'modals', 'voice', 'sentences', 'tests'],
-        forSpoken: true,
-        forIelts: true,
-        featured: true,
-        accent: 'blue',
-    },
-    {
-        id: 'giu-145',
-        title: 'English Grammar in Use (145 Units)',
-        titleBn: '১৪৫ ইউনিট সম্পূর্ণ ডিজিটাল বই',
-        subtitleBn:
-            'বিশ্ববিখ্যাত Grammar in Use-এর ১৪৫টি ইউনিটের বাংলা ব্যাখ্যা, ইনস্ট্যান্ট সার্চ, Eye-Comfort থিম ও অনুশীলনী।',
-        badge: '১৪৫ ইউনিট বই',
-        href: '/dashboard/grammar/editions?edition=giu',
-        track: 'books',
-        level: 'All Levels',
-        topics: ['tense', 'modals', 'preposition', 'voice', 'sentences'],
-        forSpoken: true,
-        forIelts: true,
-        featured: true,
-        accent: 'emerald',
-    },
-    {
-        id: 'grammar-academy-12',
-        title: 'Grammar Academy (12 IELTS Chapters)',
-        titleBn: '১২টি গ্রামার ও বাক্য-গঠন অধ্যায়',
-        subtitleBn:
-            'Sentence-Making Formulas, Duolingo-স্টাইল অনুবাদ, ওয়ার্ড-টাইল এবং স্পিকিং-মাইক প্র্যাকটিস ল্যাব।',
-        badge: '১২ অধ্যায় + Mic',
-        href: '/dashboard/spoken-english/grammar-academy',
-        track: 'books',
-        level: 'Intermediate',
-        topics: ['tense', 'voice', 'sentences', 'tests'],
-        forSpoken: true,
-        forIelts: true,
-        featured: true,
-        accent: 'violet',
-    },
-    {
-        id: 'tense-svo-9',
-        title: '9/12 Tense SVO Matrix (1-Word Method)',
-        titleBn: '১ শব্দে ৯/১২ Tense বাংলা ফিল ও SVO ইঞ্জিন',
-        subtitleBn:
-            'শুধু Verb-এর জায়গা বদলে (I do / I am doing / I have done / I did...) মুহূর্তেই সব Tense ও বাংলা অর্থ আয়ত্ত করুন।',
-        badge: '⭐ ৯-Tense ফর্মুলা',
-        href: '/dashboard/spoken-english?tab=tense',
-        track: 'tenses-verbs',
-        level: 'Beginner',
-        topics: ['tense', 'sentences'],
-        forSpoken: true,
-        forIelts: true,
-        featured: true,
-        accent: 'amber',
-    },
+    // STEP 1: FOUNDATIONS
     {
         id: 'pos-3d',
+        step: 1,
+        orderLabel: '১.১',
         title: '3D Parts of Speech & Word-Mark Lab',
-        titleBn: '3D Parts of Speech (শব্দ ও বাক্য X-Ray)',
-        subtitleBn:
-            'শব্দ বা বাক্য দেখেই Noun, Verb, Adjective, Adverb চেনার জাদু, 3D ডায়াগ্রাম এবং IELTS/Spoken-এ প্রয়োগ।',
-        badge: '3D + Word Mark',
+        titleBn: '৩D Parts of Speech ও শব্দ চেনার X-Ray ল্যাব',
+        subtitleBn: 'বাক্যের কোন শব্দ Noun, Verb, Adjective বা Adverb তা চোখে আঙুল দিয়ে চেনার কৌশল।',
+        highlights: ['৮টি POS-এর 3D ডায়াগ্রাম', 'Sentence Mark অনুশীলন', 'Spoken ও IELTS প্রয়োগ'],
+        audienceBn: 'শুরু করার ১নং ধাপ',
+        badge: '🧊 3D + Word Mark',
+        ctaLabel: 'POS ল্যাব খুলুন',
         href: '/dashboard/spoken-english/pos-mastery',
-        track: 'foundations',
         level: 'Beginner',
         topics: ['pos', 'sentences', 'tests'],
         forSpoken: true,
@@ -227,13 +333,16 @@ export const GRAMMAR_RESOURCES: GrammarResourceItem[] = [
     },
     {
         id: 'preposition-100',
+        step: 1,
+        orderLabel: '১.২',
         title: 'Preposition 100-Sheet Visual Masterbook',
-        titleBn: 'Preposition ১০০ ভিজ্যুয়াল শিট + PDF',
-        subtitleBn:
-            'ছবি, Preposition Circle ও বাংলা বিভক্তিসহ ৮ অধ্যায়ে সাজানো ১০০টি রঙিন A4 শিট ও পূর্ণাঙ্গ PDF বই।',
-        badge: '১০০ A4 শিট',
+        titleBn: 'Preposition ১০০ রঙিন ভিজ্যুয়াল শিট + PDF বই',
+        subtitleBn: 'In, On, At, Into, Through-এর ছবি ও বাংলা বিভক্তিসহ ৮ অধ্যায়ে ১০০টি A4 শিট।',
+        highlights: ['১–১০ পাতা ফ্রি প্রিভিউ', 'Preposition Circle সূত্র', '১০০ পাতার PDF ডাউনলোড'],
+        audienceBn: 'ছবি দেখে সহজ শিক্ষা',
+        badge: '🖼️ ১০০ A4 শিট',
+        ctaLabel: 'Preposition শিট পড়ুন',
         href: '/dashboard/spoken-english/preposition-sheets',
-        track: 'foundations',
         level: 'All Levels',
         topics: ['preposition', 'tests'],
         forSpoken: true,
@@ -243,13 +352,16 @@ export const GRAMMAR_RESOURCES: GrammarResourceItem[] = [
     },
     {
         id: 'sentence-patterns-24',
+        step: 1,
+        orderLabel: '১.৩',
         title: '24 Spoken & Written Sentence Formulas',
-        titleBn: 'বাক্য গঠনের ২৪টি স্মার্ট ফর্মুলা',
-        subtitleBn:
-            'I feel like, Looking forward to, There is no point in, Likely to-এর মতো ২৪টি হাই-ইমপ্যাক্ট বাক্য কাঠামো।',
-        badge: '২৪ ফর্মুলা',
+        titleBn: 'বাক্য গঠনের ২৪টি স্মার্ট ফর্মুলা (Bangla ↔ English)',
+        subtitleBn: 'মুখস্থ ছাড়াই বড় ও সুন্দর ইংরেজি বাক্য বানানোর ২৪টি রেডিমেড ফর্মুলা।',
+        highlights: ['I feel like / Looking forward to', 'ইন্টারঅ্যাক্টিভ Sentence Builder', 'অডিও উচ্চারণসহ উদাহরণ'],
+        audienceBn: 'দ্রুত বাক্য তৈরির সূত্র',
+        badge: '🧩 ২৪ ফর্মুলা',
+        ctaLabel: '২৪ সূত্র দেখুন',
         href: '/dashboard/spoken-english/patterns',
-        track: 'foundations',
         level: 'Intermediate',
         topics: ['sentences', 'pos'],
         forSpoken: true,
@@ -258,28 +370,55 @@ export const GRAMMAR_RESOURCES: GrammarResourceItem[] = [
     },
     {
         id: 'common-mistakes-25',
+        step: 1,
+        orderLabel: '১.৪',
         title: 'Common Mistakes Detox Lab',
-        titleBn: 'বাঙালিদের ২৫+ কমন গ্রামার ভুল সংশোধন',
-        subtitleBn:
-            'I am agree, didn’t knew, told to me-এর মতো প্রচলিত ভুলগুলো কেন হয় ও সঠিক রূপ কী — বাংলা ব্যাখ্যা ও অডিওসহ।',
-        badge: '২৫+ ভুল ফিক্স',
+        titleBn: 'বাঙালিদের ২৫+ কমন গ্রামার ভুল সংশোধন ল্যাব',
+        subtitleBn: 'I am agree, didn’t knew, told to me — এমন ভুল কেন হয় এবং সঠিক কী হবে তার সহজ ব্যাখ্যা।',
+        highlights: ['❌ ভুল বনাম ✅ সঠিক তুলনা', 'বাংলায় কারণ ব্যাখ্যা', 'দ্রুত সংশোধন Quiz'],
+        audienceBn: 'ভুল এড়ানোর গাইড',
+        badge: '🚫 ২৫+ ভুল ফিক্স',
+        ctaLabel: 'ভুল সংশোধন করুন',
         href: '/dashboard/spoken-english/common-mistakes',
-        track: 'foundations',
         level: 'All Levels',
         topics: ['mistakes', 'pos', 'preposition', 'tense'],
         forSpoken: true,
         forIelts: true,
         accent: 'rose',
     },
+
+    // STEP 2: TENSE, MODALS, CAUSATIVE & VOICE
+    {
+        id: 'tense-svo-9',
+        step: 2,
+        orderLabel: '২.১',
+        title: '9/12 Tense SVO Matrix (1-Word Method)',
+        titleBn: '১ শব্দে ৯/১২ Tense বাংলা ফিল ও SVO ইঞ্জিন',
+        subtitleBn: 'I do (করি) → I am doing (করছি) → I have done (করেছি) — মাত্র ১টি শব্দ বদলেই সব Tense!',
+        highlights: ['৯টি কোর + ১২টি পূর্ণ Tense', 'বাংলা অর্থ ফিল করার কৌশল', 'Subject-Verb-Object চাকা'],
+        audienceBn: 'Tense মনে রাখার জাদু',
+        badge: '⭐ ৯-Tense ফর্মুলা',
+        ctaLabel: '৯-Tense স্টুডিও খুলুন',
+        href: '/dashboard/spoken-english?tab=tense',
+        level: 'Beginner',
+        topics: ['tense', 'sentences'],
+        forSpoken: true,
+        forIelts: true,
+        featured: true,
+        accent: 'amber',
+    },
     {
         id: 'tenses-500-verbs',
+        step: 2,
+        orderLabel: '২.২',
         title: 'All Tenses Mega Lab & 500 Verbs Builder',
-        titleBn: '১২ Tense মেগা ল্যাব ও ৫০০ Verbs বিল্ডার',
-        subtitleBn:
-            'V1–V5 কনজুগেশন, প্রশ্ন ও না-বোধক রূপান্তরসহ ১২টি Tense-এর পূর্ণাঙ্গ ইন্টারঅ্যাক্টিভ ল্যাব।',
-        badge: '১২ Tense + ৫০০ Verbs',
+        titleBn: '১২ Tense মেগা প্র্যাকটিস ল্যাব ও ৫০০ Verbs বিল্ডার',
+        subtitleBn: '৫০০টি প্রয়োজনীয় Verb-এর V1–V5 রূপান্তর ও ১২টি Tense-এ বাক্য বানানোর ওয়ার্কশপ।',
+        highlights: ['৫০০ Verbs কনজুগেশন', 'Positive / Negative / Question', 'বাস্তব অনুশীলন কার্ড'],
+        audienceBn: 'Verb ও Tense মাস্টারি',
+        badge: '🎯 ১২ Tense + ৫০০ Verbs',
+        ctaLabel: 'Tense ল্যাব ওপেন করুন',
         href: '/dashboard/spoken-english/academy-labs/view?file=Master_All_Tenses_Mega_Interactive_Practice_Lab.html',
-        track: 'tenses-verbs',
         level: 'All Levels',
         topics: ['tense', 'pos'],
         forSpoken: true,
@@ -288,13 +427,16 @@ export const GRAMMAR_RESOURCES: GrammarResourceItem[] = [
     },
     {
         id: 'modals-22-encyclopedia',
+        step: 2,
+        orderLabel: '২.৩',
         title: '22 Modal Verbs Mega Encyclopedia',
         titleBn: '২২টি Modal Verbs বিশ্বকোষ ও তুলনা',
-        subtitleBn:
-            'Can, Could, Should, Must, Have to, Would rather, Had better ও Perfect Modals-এর তুলনামূলক গাইড।',
-        badge: '২২ Modal Verbs',
+        subtitleBn: 'Can, Could, Should, Must, Have to, Used to, Had better, Would rather — সব Modal একসাথে।',
+        highlights: ['২২টি Modal ও Semi-Modal', 'May vs Might ও Should vs Must', 'Should have / Could have + V3'],
+        audienceBn: 'Modals-এর পূর্ণ গাইড',
+        badge: '🛡️ ২২ Modal Verbs',
+        ctaLabel: 'Modal বিশ্বকোষ দেখুন',
         href: '/dashboard/spoken-english/academy-labs/view?file=Master_All_Modal_Verbs_Mega_Encyclopedia.html',
-        track: 'tenses-verbs',
         level: 'All Levels',
         topics: ['modals'],
         forSpoken: true,
@@ -303,13 +445,16 @@ export const GRAMMAR_RESOURCES: GrammarResourceItem[] = [
     },
     {
         id: 'causative-verbs',
+        step: 2,
+        orderLabel: '২.৪',
         title: 'Causative Verbs Master Lab',
         titleBn: 'Causative Verbs (Make, Have, Get, Let, Help)',
-        subtitleBn:
-            'অন্যকে দিয়ে কাজ করানোর Active/Passive রুলস, ৬০টি সহজ উদাহরণ, ৮ প্র্যাকটিস সেশন ও ৫০ নম্বরের ওয়ার্কবুক।',
-        badge: '৮ সেশন + ৫০ টেস্ট',
+        subtitleBn: 'নিজে না করে অন্যকে দিয়ে কাজ করানোর সহজ বাংলা সূত্র, ৬০টি ছোট বাক্য ও ৮ প্র্যাকটিস সেশন।',
+        highlights: ['Active ও Passive সূত্র', '৮টি আলাদা প্র্যাকটিস সেশন', '৫০ নম্বরের ওয়ার্কবুক টেস্ট'],
+        audienceBn: 'Spoken ও পরীক্ষা',
+        badge: '⚡ ৮ সেশন + ৫০ টেস্ট',
+        ctaLabel: 'Causative অনুশীলন করুন',
         href: '/dashboard/spoken-english/causative-verbs',
-        track: 'tenses-verbs',
         level: 'Intermediate',
         topics: ['causative', 'sentences', 'tests'],
         forSpoken: true,
@@ -318,28 +463,113 @@ export const GRAMMAR_RESOURCES: GrammarResourceItem[] = [
     },
     {
         id: 'passive-voice-lab',
+        step: 2,
+        orderLabel: '২.৫',
         title: 'Spoken & Academic Passive Voice Lab',
         titleBn: '৮ Tense Passive ও Get-Passive মাস্টার ল্যাব',
-        subtitleBn:
-            'IELTS Writing Task 1/2 এবং বাস্তব কথায় Passive Voice-এর ব্যবহার, ৫০টি প্র্যাকটিস ও স্কোরবোর্ড।',
-        badge: '৮ Tense Passive',
+        subtitleBn: 'কথায় ও IELTS Writing Task 1/2-এ Passive Voice ব্যবহারের সহজ ধাপ ও ৫০ টেস্ট।',
+        highlights: ['৮ Tense-এর Active ↔ Passive', 'ইনফরমাল Get-Passive ব্যবহার', '৫০ প্রশ্নের লাইভ স্কোরবোর্ড'],
+        audienceBn: 'Writing + Spoken',
+        badge: '🔄 ৮ Tense Passive',
+        ctaLabel: 'Passive ল্যাব খুলুন',
         href: '/dashboard/spoken-english/passive-voice',
-        track: 'tenses-verbs',
         level: 'Intermediate',
         topics: ['voice', 'tense', 'tests'],
         forSpoken: true,
         forIelts: true,
         accent: 'teal',
     },
+
+    // STEP 3: FULL BOOKS & 10-COURSE PORTAL
+    {
+        id: 'portal-85',
+        step: 3,
+        orderLabel: '৩.১',
+        title: 'LearnCare Grammar Interactive Portal',
+        titleBn: '১০ সম্পূর্ণ কোর্স: ৮৫ ভিজ্যুয়াল লেকচার + ২০০ টেস্ট',
+        subtitleBn: 'নোটবুক-স্টাইল ৮৫টি পরিষ্কার স্লাইড, ১৬০ MCQ + ৪০ লিখে প্র্যাকটিস, বাংলা আড়াল ও লাইভ ক্লাস মোড।',
+        highlights: ['Preposition, Article, Tense, RFV', 'Voice, Narration, Transformation', 'Prefix-Suffix ও ৩ মডেল টেস্ট'],
+        audienceBn: 'স্কুল–কলেজ থেকে চাকুরি',
+        badge: '📚 ৮৫ লেকচার + ২০০ টেস্ট',
+        ctaLabel: '৮৫ লেকচার পোর্টাল খুলুন',
+        href: '/dashboard/grammar/editions?edition=portal',
+        level: 'All Levels',
+        topics: ['pos', 'preposition', 'tense', 'modals', 'voice', 'sentences', 'tests'],
+        forSpoken: true,
+        forIelts: true,
+        featured: true,
+        accent: 'blue',
+    },
+    {
+        id: 'giu-145',
+        step: 3,
+        orderLabel: '৩.২',
+        title: 'English Grammar in Use (145 Units)',
+        titleBn: 'English Grammar in Use (১৪৫ ইউনিট সম্পূর্ণ বই)',
+        subtitleBn: 'বিশ্বসেরা Grammar বইয়ের ১৪৫টি ইউনিটের বাংলা ব্যাখ্যা, ইনস্ট্যান্ট সার্চ ও Eye-Comfort থিম।',
+        highlights: ['১৪৫টি পূর্ণাঙ্গ ইউনিট', 'ইউনিট সার্চ ও অগ্রগতি ট্র্যাকার', 'Off-White ও Night রিডিং মোড'],
+        audienceBn: 'সেলফ-স্টাডি মূল বই',
+        badge: '📘 ১৪৫ ইউনিট বই',
+        ctaLabel: '১৪৫ ইউনিট বই পড়ুন',
+        href: '/dashboard/grammar/editions?edition=giu',
+        level: 'All Levels',
+        topics: ['tense', 'modals', 'preposition', 'voice', 'sentences'],
+        forSpoken: true,
+        forIelts: true,
+        featured: true,
+        accent: 'emerald',
+    },
+    {
+        id: 'grammar-academy-12',
+        step: 3,
+        orderLabel: '৩.৩',
+        title: 'Grammar Academy (12 IELTS Chapters)',
+        titleBn: 'Grammar Academy (১২ অধ্যায় + অনুবাদ ও Mic ল্যাব)',
+        subtitleBn: 'Sentence-Making রুলস, ওয়ার্ড-টাইল সাজানো এবং মাইকে ইংরেজি বলে প্র্যাকটিস করার ১২ অধ্যায়।',
+        highlights: ['১২ অধ্যায়ের নোট ও ফর্মুলা', 'Duolingo-স্টাইল বাক্য সাজানো', 'AI মাইক উচ্চারণ পরীক্ষা'],
+        audienceBn: 'IELTS + Spoken সমন্বয়',
+        badge: '🎓 ১২ অধ্যায় + Mic',
+        ctaLabel: 'অ্যাকাডেমি অধ্যায় দেখুন',
+        href: '/dashboard/spoken-english/grammar-academy',
+        level: 'Intermediate',
+        topics: ['tense', 'voice', 'sentences', 'tests'],
+        forSpoken: true,
+        forIelts: true,
+        featured: true,
+        accent: 'violet',
+    },
+    {
+        id: 'paraphrase-master',
+        step: 3,
+        orderLabel: '৩.৪',
+        title: 'IELTS Paraphrase & Complex Sentence Lab',
+        titleBn: 'IELTS Paraphrase ও Complex বাক্য মাস্টার',
+        subtitleBn: 'IELTS Writing ও Speaking-এ একই কথাকে স্মার্ট ও Band 7+ বাক্যে রূপান্তরের ট্রেনিং।',
+        highlights: ['Academic Synonyms ব্যাংক', 'বাক্য রূপান্তর অনুশীলন', 'Band 7+ Vocabulary Quiz'],
+        audienceBn: 'IELTS Band 7+ টার্গেট',
+        badge: '🚀 IELTS Band 7+',
+        ctaLabel: 'Paraphrase ল্যাব খুলুন',
+        href: '/dashboard/paraphrase',
+        level: 'Intermediate',
+        topics: ['sentences', 'mistakes'],
+        forSpoken: false,
+        forIelts: true,
+        accent: 'blue',
+    },
+
+    // STEP 4: EXAMS, QUIZZES & CHECKER
     {
         id: 'grammar-practice-1000',
+        step: 4,
+        orderLabel: '৪.১',
         title: '1,000 Grammar Test & Quiz Bank',
-        titleBn: '১,০০০ গ্রামার প্রশ্ন (Easy → Hard)',
-        subtitleBn:
-            'টপিক ও লেভেল অনুযায়ী ফিল্টার করে প্র্যাকটিস বা Quiz দিন — প্রতিটি উত্তরের সাথে বাংলা রুল ও ব্যাখ্যা।',
-        badge: '১,০০০ প্রশ্ন',
+        titleBn: '১,০০০ গ্রামার প্রশ্ন ব্যাংক (Easy → Medium → Hard)',
+        subtitleBn: 'টপিক ও কঠিনতা অনুযায়ী বাছাই করে Quiz দিন — প্রতিটি প্রশ্নে ভুল হলে বাংলা Rule দেখাবে।',
+        highlights: ['১,০০০ বাছাইকৃত প্রশ্ন', 'টপিক ও লেভেল ফিল্টার', 'প্রতি উত্তরে বাংলায় Rule'],
+        audienceBn: 'সবচেয়ে বড় Quiz ব্যাংক',
+        badge: '🏆 ১,০০০ প্রশ্ন',
+        ctaLabel: 'Quiz শুরু করুন',
         href: '/dashboard/grammar-practice',
-        track: 'tests',
         level: 'All Levels',
         topics: ['tests', 'tense', 'preposition', 'pos', 'modals', 'voice'],
         forSpoken: true,
@@ -349,33 +579,21 @@ export const GRAMMAR_RESOURCES: GrammarResourceItem[] = [
     },
     {
         id: 'live-exam-100',
+        step: 4,
+        orderLabel: '৪.২',
         title: '100-Mark Live Exam (Tenses & Modals)',
-        titleBn: '১০০ নম্বরের লাইভ পরীক্ষা (৩০ মিনিট)',
-        subtitleBn:
-            'টাইমারসহ ১০০টি প্রশ্ন, সাবমিট করার পর স্বয়ংক্রিয় মার্কস, কমপ্লিমেন্ট ও কোথায় ভুল হয়েছে তার Weakness Report।',
-        badge: '১০০ মার্কস • ৩০ মি.',
+        titleBn: '১০০ নম্বরের লাইভ পরীক্ষা (৩০ মিনিট + দুর্বলতা রিপোর্ট)',
+        subtitleBn: '৩০ মিনিটের টাইমারে ১০০ প্রশ্নের পরীক্ষা দিয়ে জেনে নিন কোন Tense বা Modal-এ আপনার দুর্বলতা।',
+        highlights: ['৩০ মিনিটের রিয়েল টাইমার', 'সাবমিটের সাথে সাথে মার্কস', 'কোন বিষয়ে ভুল তার রিপোর্ট'],
+        audienceBn: 'পূর্ণাঙ্গ মূল্যায়ন',
+        badge: '⏱️ ১০০ মার্কস • ৩০ মি.',
+        ctaLabel: 'লাইভ পরীক্ষা দিন',
         href: '/dashboard/spoken-english/online-test',
-        track: 'tests',
         level: 'All Levels',
         topics: ['tests', 'tense', 'modals'],
         forSpoken: true,
         forIelts: true,
         accent: 'violet',
-    },
-    {
-        id: 'paraphrase-master',
-        title: 'IELTS Paraphrase & Complex Sentence Lab',
-        titleBn: 'IELTS Paraphrase ও বাক্য রূপান্তর',
-        subtitleBn:
-            'Band 7+ Writing ও Speaking-এর জন্য সমার্থক শব্দ, Sentence Transformation ও Quiz।',
-        badge: 'IELTS Band 7+',
-        href: '/dashboard/paraphrase',
-        track: 'foundations',
-        level: 'Intermediate',
-        topics: ['sentences', 'mistakes'],
-        forSpoken: false,
-        forIelts: true,
-        accent: 'blue',
     },
 ];
 

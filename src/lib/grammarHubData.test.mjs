@@ -48,3 +48,13 @@ test('all academy lab grammar HTML files exist on disk', () => {
         assert.ok(fs.existsSync(full), `Missing HTML lab in academyLabsData: ${full}`);
     }
 });
+
+test('grammar hub organizes all 4 progressive steps and 16 quick topics', () => {
+    const src = fs.readFileSync(path.join(ROOT, 'src', 'lib', 'grammarHubData.ts'), 'utf8');
+    const stepMatches = [...src.matchAll(/step:\s*([1-4]),/g)].map((m) => Number(m[1]));
+    for (const s of [1, 2, 3, 4]) {
+        assert.ok(stepMatches.includes(s), `Expected Step ${s} in grammarHubData`);
+    }
+    const topicNos = [...src.matchAll(/no:\s*'(\d{2})'/g)].map((m) => m[1]);
+    assert.equal(topicNos.length, 16, `Expected 16 quick directory topics, got ${topicNos.length}`);
+});
