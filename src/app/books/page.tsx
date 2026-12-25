@@ -30,6 +30,30 @@ export default async function BooksGallery() {
                 </div>
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    {/* Flagship Phonics 4-Books Hardcopy + Free Digital Pack */}
+                    <Link href="/books/phonics-4-books" className="bg-white rounded-2xl shadow-lg border-2 border-rose-200 overflow-hidden hover:shadow-xl transition group flex flex-col block">
+                        <div className="bg-gradient-to-br from-rose-50 to-amber-50 aspect-[4/3] flex items-center justify-center p-6 relative">
+                            <span className="absolute top-3 left-3 bg-rose-600 text-white text-[10px] font-black px-2.5 py-1 rounded-full">🎁 ফ্রি Digital Pack</span>
+                            <img src="/phonics-assets/illustrations/cover_l1.png" alt="Phonics 4-Book Combo" className="h-full object-contain drop-shadow-2xl group-hover:scale-105 transition duration-500 rounded-lg" />
+                        </div>
+                        <div className="p-6 flex flex-col flex-1">
+                            <div className="flex items-center gap-2 mb-3 text-rose-600 text-sm font-bold">
+                                <BookOpen size={16} /> <span>4-Book Printed Combo</span>
+                            </div>
+                            <h3 className="text-xl font-bold text-slate-900 mb-2">Phonics 4-Book Series (Hardcopy + Digital)</h3>
+                            <p className="text-slate-500 text-sm mb-6 flex-1">৪টি রঙিন বই (২৭০ পৃষ্ঠা) — প্রিন্টেড কপি নিলেই ১,৩৫০+ অডিওসহ ডিজিটাল প্যাক সম্পূর্ণ ফ্রি!</p>
+                            <div className="flex items-center justify-between mt-auto">
+                                <div className="flex items-center gap-2">
+                                    <span className="text-accent font-black text-2xl">৳ ১,৭০০</span>
+                                    <span className="text-slate-400 line-through text-sm">৳ ১,৯১০</span>
+                                </div>
+                                <span className="bg-rose-600 hover:bg-rose-700 text-white px-5 py-2.5 rounded-lg text-sm font-bold transition flex items-center gap-2">
+                                    অর্ডার করুন <ArrowRight size={16} />
+                                </span>
+                            </div>
+                        </div>
+                    </Link>
+
                     {/* The original hardcoded 3000 words book - keeping it visible in the gallery */}
                     <Link href="/books/3000-words" className="bg-white rounded-2xl shadow-lg border border-slate-100 overflow-hidden hover:shadow-xl transition group flex flex-col block">
                         <div className="bg-slate-100 aspect-[4/3] flex items-center justify-center p-8">

@@ -734,6 +734,18 @@ export default function PhonicsBooksPage() {
                             >
                                 <Sparkles size={15} /> ৳{PHONICS_OFFER_PRICE}-এ আনলক করুন →
                             </Link>
+                            <Link
+                                href="/books/phonics-4-books"
+                                className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-black text-rose-800 hover:bg-rose-100 transition"
+                            >
+                                📚 প্রিন্টেড বই কিনলে ফ্রি!
+                            </Link>
+                            <Link
+                                href="/dashboard/account"
+                                className="rounded-2xl border border-indigo-200 bg-indigo-50 px-4 py-3 text-xs font-black text-indigo-800 hover:bg-indigo-100 transition"
+                            >
+                                🔑 কোড দিয়ে আনলক করুন
+                            </Link>
                             <button
                                 type="button"
                                 onClick={() => handleSelectPage(1)}

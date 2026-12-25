@@ -6,31 +6,43 @@ import Link from 'next/link';
 export default function GenericBookDetails({ book }: { book: any }) {
     const [name, setName] = useState('');
     const [phone, setPhone] = useState('');
+    const [email, setEmail] = useState('');
+    const [password, setPassword] = useState('');
     const [address, setAddress] = useState('');
     const [loading, setLoading] = useState(false);
+    const [errorMsg, setErrorMsg] = useState('');
     const [success, setSuccess] = useState(false);
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
         setLoading(true);
+        setErrorMsg('');
         try {
             const res = await fetch('/api/book-orders', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
                     bookId: book.id,
+                    bookSlug: book.slug,
+                    bookTitle: book.title,
+                    digitalProductId: book.digitalProductId,
                     customerName: name,
                     phone,
+                    email,
+                    password,
                     address,
                     totalAmount: book.price
                 })
             });
+            const data = await res.json();
             if (res.ok) {
                 setSuccess(true);
+            } else {
+                setErrorMsg(data.error || 'Failed to place order. Please try again.');
             }
         } catch (err) {
             console.error(err);
-            alert('Failed to place order. Please try again.');
+            setErrorMsg('Failed to place order. Please try again.');
         } finally {
             setLoading(false);
         }
@@ -38,14 +50,21 @@ export default function GenericBookDetails({ book }: { book: any }) {
 
     if (success) {
         return (
-            <div className="min-h-screen bg-slate-50 py-20 flex items-center justify-center">
-                <div className="bg-white p-10 rounded-2xl shadow-xl text-center max-w-md">
-                    <CheckCircle2 size={64} className="text-emerald-500 mx-auto mb-6" />
-                    <h2 className="text-3xl font-bold text-slate-800 mb-4">Order Confirmed!</h2>
-                    <p className="text-slate-600 mb-8">Thank you for ordering <strong>{book.title}</strong>. Our team will contact you shortly.</p>
-                    <Link href="/books" className="inline-flex items-center gap-2 bg-brand text-white px-8 py-3 rounded-full font-bold">
-                        Browse More Books <ArrowRight size={20} />
-                    </Link>
+            <div className="min-h-screen bg-[#FAF9F6] py-16 px-4 flex items-center justify-center">
+                <div className="bg-white p-8 sm:p-10 rounded-3xl shadow-xl border border-slate-200 text-center max-w-md w-full">
+                    <CheckCircle2 size={60} className="text-emerald-500 mx-auto mb-5" />
+                    <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mb-3">অর্ডার কনফার্মড!</h2>
+                    <p className="text-sm text-slate-600 mb-6 leading-relaxed">
+                        <strong>{book.title}</strong> অর্ডার করার জন্য ধন্যবাদ। আপনার অ্যাকাউন্ট তৈরি ও লগইন হয়েছে — অর্ডারটি কনফার্ম হলেই ফ্রি ডিজিটাল প্যাকটি আপনার অ্যাকাউন্টে আনলক হয়ে যাবে!
+                    </p>
+                    <div className="flex flex-col gap-3">
+                        <Link href="/dashboard/account" className="inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white px-6 py-3.5 rounded-xl font-black text-sm transition">
+                            আমার অ্যাকাউন্ট ও ডিজিটাল প্যাক দেখুন <ArrowRight size={17} />
+                        </Link>
+                        <Link href="/books" className="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 px-6 py-3 rounded-xl font-bold text-xs transition">
+                            আরও বই দেখুন
+                        </Link>
+                    </div>
                 </div>
             </div>
         );
@@ -186,31 +205,50 @@ export default function GenericBookDetails({ book }: { book: any }) {
                             <p className="text-slate-500 font-medium">Fill out the form below and we will deliver it to you.</p>
                         </div>
                         
-                        <form onSubmit={handleSubmit} className="space-y-5">
-                            <div>
-                                <label className="block text-sm font-bold text-slate-700 mb-2">Full Name</label>
-                                <input required type="text" value={name} onChange={e => setName(e.target.value)} className="w-full bg-slate-50 border border-slate-200 rounded-xl p-4 outline-none focus:border-brand focus:ring-4 focus:ring-brand/10 transition font-medium" placeholder="Enter your full name" />
+                        <form onSubmit={handleSubmit} className="space-y-4">
+                            <div className="rounded-xl bg-emerald-50 border border-emerald-200 px-3.5 py-2.5 text-xs font-bold text-emerald-800">
+                                🎁 এই প্রিন্টেড বইয়ের সাথে <strong>ফ্রি ডিজিটাল প্যাক</strong> আপনার ইমেইল অ্যাকাউন্টে অটো যুক্ত হবে!
                             </div>
                             <div>
-                                <label className="block text-sm font-bold text-slate-700 mb-2">Phone Number</label>
-                                <input required type="tel" value={phone} onChange={e => setPhone(e.target.value)} className="w-full bg-slate-50 border border-slate-200 rounded-xl p-4 outline-none focus:border-brand focus:ring-4 focus:ring-brand/10 transition font-medium" placeholder="0171XXXXXXX" />
+                                <label className="block text-sm font-bold text-slate-700 mb-1.5">আপনার নাম (Full Name)</label>
+                                <input required type="text" value={name} onChange={e => setName(e.target.value)} className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3.5 outline-none focus:border-brand focus:ring-4 focus:ring-brand/10 transition font-medium" placeholder="আপনার পূর্ণ নাম লিখুন" />
                             </div>
                             <div>
-                                <label className="block text-sm font-bold text-slate-700 mb-2">Full Address</label>
-                                <textarea required value={address} onChange={e => setAddress(e.target.value)} rows={3} className="w-full bg-slate-50 border border-slate-200 rounded-xl p-4 outline-none focus:border-brand focus:ring-4 focus:ring-brand/10 transition font-medium" placeholder="House no, Road no, Area, City" />
+                                <label className="block text-sm font-bold text-slate-700 mb-1.5">মোবাইল নম্বর (Phone Number)</label>
+                                <input required type="tel" value={phone} onChange={e => setPhone(e.target.value)} className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3.5 outline-none focus:border-brand focus:ring-4 focus:ring-brand/10 transition font-medium" placeholder="0171XXXXXXX" />
                             </div>
-                            
-                            <div className="bg-slate-50 p-4 rounded-xl flex justify-between items-center border border-slate-200 mt-6">
-                                <span className="font-bold text-slate-600">Total Amount:</span>
+                            <div className="grid sm:grid-cols-2 gap-3">
+                                <div>
+                                    <label className="block text-sm font-bold text-slate-700 mb-1.5">Email (ডিজিটাল প্যাকের জন্য)</label>
+                                    <input required type="email" value={email} onChange={e => setEmail(e.target.value)} className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3.5 outline-none focus:border-brand focus:ring-4 focus:ring-brand/10 transition font-medium" placeholder="you@example.com" />
+                                </div>
+                                <div>
+                                    <label className="block text-sm font-bold text-slate-700 mb-1.5">অ্যাকাউন্ট পাসওয়ার্ড</label>
+                                    <input required type="password" value={password} onChange={e => setPassword(e.target.value)} className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3.5 outline-none focus:border-brand focus:ring-4 focus:ring-brand/10 transition font-medium" placeholder="পাসওয়ার্ড (যেমন: 123456)" />
+                                </div>
+                            </div>
+                            <div>
+                                <label className="block text-sm font-bold text-slate-700 mb-1.5">ডেলিভারি ঠিকানা (Full Address)</label>
+                                <textarea required value={address} onChange={e => setAddress(e.target.value)} rows={3} className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3.5 outline-none focus:border-brand focus:ring-4 focus:ring-brand/10 transition font-medium" placeholder="বাসা নং, রোড, এলাকা, জেলা" />
+                            </div>
+
+                            {errorMsg && (
+                                <div className="rounded-xl bg-rose-50 border border-rose-200 p-3 text-xs font-bold text-rose-700">
+                                    ⚠️ {errorMsg}
+                                </div>
+                            )}
+
+                            <div className="bg-slate-50 p-4 rounded-xl flex justify-between items-center border border-slate-200 mt-4">
+                                <span className="font-bold text-slate-600">মোট মূল্য (Total Amount):</span>
                                 <span className="text-2xl font-black text-brand">৳ {book.price}</span>
                             </div>
 
-                            <button 
-                                type="submit" 
+                            <button
+                                type="submit"
                                 disabled={loading}
-                                className="w-full bg-accent hover:bg-orange-600 text-white font-black text-xl py-5 rounded-xl transition mt-4 disabled:opacity-70 shadow-lg shadow-accent/30"
+                                className="w-full bg-accent hover:bg-orange-600 text-white font-black text-lg py-4 rounded-xl transition mt-2 disabled:opacity-70 shadow-lg shadow-accent/30 cursor-pointer"
                             >
-                                {loading ? 'Processing...' : 'Confirm Order'}
+                                {loading ? 'অর্ডার প্রসেস হচ্ছে...' : 'অর্ডার কনফার্ম ও অ্যাকাউন্ট তৈরি করুন →'}
                             </button>
                         </form>
                     </div>

@@ -26,6 +26,25 @@ const PLANS = {
         ],
         notIncluded: ['Spoken Pro ১০০ Modules', 'IELTS AI Tutor'],
     },
+    oxford_3000: {
+        id: 'oxford_3000',
+        name: 'Oxford 3000™ Audio Word Pack',
+        price: 149,
+        original: 400,
+        periodLabel: '/একবার (Lifetime)',
+        color: 'from-indigo-600 to-purple-600',
+        borderColor: 'border-purple-300',
+        bgColor: 'bg-purple-50',
+        badgeColor: 'bg-purple-100 text-purple-800',
+        badge: '📖 Lifetime Word App',
+        features: [
+            { icon: BookOpen, text: '৩,০০০ গুরুত্বপূর্ণ শব্দ + ৫০০ গুরুত্বপূর্ণ Verb ও POS তালিকা' },
+            { icon: Mic, text: 'অফিশিয়াল Oxford ব্রিটিশ অডিও + মাইক্রোফোন উচ্চারণ টেস্ট' },
+            { icon: Layers, text: 'Flashcard, Quiz, Daily Words ও SRS স্মার্ট রিভিশন' },
+            { icon: Sparkles, text: 'একবার পেমেন্টে আপনার অ্যাকাউন্টে আজীবন আনলক!' },
+        ],
+        notIncluded: ['Phonics 4 Books', 'IELTS AI Tutor'],
+    },
     spoken: {
         id: 'spoken',
         name: 'Spoken English',
@@ -95,13 +114,14 @@ function PaymentContent() {
     const getInitialPlan = (): PlanId => {
         const key = planParam || required;
         if (key === 'phonics') return 'phonics';
+        if (key === 'oxford_3000') return 'oxford_3000';
         if (key === 'unlimited_chat') return 'unlimited_chat';
         if (key === 'ielts_spoken') return 'ielts_spoken';
         return 'spoken';
     };
 
     const [selectedPlan, setSelectedPlan] = useState<PlanId>(getInitialPlan());
-    const [form, setForm] = useState({ email: '', password: '', transactionId: '' });
+    const [form, setForm] = useState({ name: '', email: '', password: '', transactionId: '' });
     const [loading, setLoading] = useState(false);
     const [message, setMessage] = useState('');
     const [messageType, setMessageType] = useState<'success' | 'error'>('error');
@@ -117,6 +137,7 @@ function PaymentContent() {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
+                    name: form.name,
                     email: form.email,
                     password: form.password,
                     transactionId: form.transactionId,
@@ -132,10 +153,13 @@ function PaymentContent() {
             }
             setMessageType('success');
             if (data.instantActivation) {
-                setMessage('⚡ Payment ভেরিফাই হয়েছে! আপনার প্রিমিয়াম অ্যাকাউন্ট ইনস্ট্যান্ট অ্যাক্টিভেট হয়েছে। Login করে প্রিপারেশন শুরু করুন!');
+                setMessage('⚡ পেমেন্ট ভেরিফাই হয়েছে ও আপনার অ্যাকাউন্ট অটো-লগইন হয়ে গেছে! এখনই কোর্সে যাচ্ছি...');
             } else {
-                setMessage('Payment request Submit হয়েছে। এডমিন ভেরিফাই করে ১-২ ঘণ্টার মধ্যে অ্যাক্টিভেট করে দেবে।');
+                setMessage('✅ পেমেন্ট রিকোয়েস্ট সাবমিট হয়েছে এবং আপনার অ্যাকাউন্ট অটো-লগইন হয়েছে! আপনার অ্যাকাউন্টে পেন্ডিং স্ট্যাটাস দেখতে পাচ্ছেন — অ্যাপ্রুভ হলেই অটো আনলক হবে।');
             }
+            window.setTimeout(() => {
+                window.location.href = '/dashboard/account';
+            }, 1400);
         } catch {
             setMessageType('error');
             setMessage('Network সমস্যা। আবার try করো।');
@@ -165,7 +189,7 @@ function PaymentContent() {
                 )}
 
                 {/* Plan cards */}
-                <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+                <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
                     {(Object.values(PLANS) as typeof PLANS[PlanId][]).map((p) => (
                         <button
                             key={p.id}
@@ -270,7 +294,14 @@ function PaymentContent() {
                             <div className="space-y-3">
                                 <input
                                     className="w-full rounded-lg border border-slate-200 px-3 py-2.5 text-sm outline-none focus:border-blue-500"
-                                    placeholder="তোমার Email"
+                                    placeholder="আপনার নাম (Full Name)"
+                                    type="text"
+                                    value={form.name}
+                                    onChange={(e) => setForm((p) => ({ ...p, name: e.target.value }))}
+                                />
+                                <input
+                                    className="w-full rounded-lg border border-slate-200 px-3 py-2.5 text-sm outline-none focus:border-blue-500"
+                                    placeholder="তোমার Email (এটিই আপনার লগইন আইডি হবে)"
                                     type="email"
                                     value={form.email}
                                     onChange={(e) => setForm((p) => ({ ...p, email: e.target.value }))}
@@ -278,7 +309,7 @@ function PaymentContent() {
                                 />
                                 <input
                                     className="w-full rounded-lg border border-slate-200 px-3 py-2.5 text-sm outline-none focus:border-blue-500"
-                                    placeholder="অ্যাকাউন্টের পাসওয়ার্ড (Password)"
+                                    placeholder="অ্যাকাউন্টের পাসওয়ার্ড (নতুন বা পুরোনো)"
                                     type="password"
                                     value={form.password}
                                     onChange={(e) => setForm((p) => ({ ...p, password: e.target.value }))}
@@ -294,9 +325,9 @@ function PaymentContent() {
                                 <button
                                     type="submit"
                                     disabled={loading}
-                                    className="w-full rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-blue-500 disabled:bg-slate-200 disabled:text-slate-400 disabled:cursor-not-allowed"
+                                    className="w-full rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-blue-500 disabled:bg-slate-200 disabled:text-slate-400 disabled:cursor-not-allowed cursor-pointer"
                                 >
-                                    {loading ? 'Submitting...' : 'Submit Request'}
+                                    {loading ? 'প্রসেস হচ্ছে...' : 'সাবমিট ও অ্যাকাউন্টে প্রবেশ করুন →'}
                                 </button>
                             </div>
                         </form>
@@ -310,7 +341,7 @@ function PaymentContent() {
                         }`}>
                         {message}
                         {messageType === 'success' && (
-                            <Link href="/dashboard" className="ml-2 underline font-bold">Dashboard →</Link>
+                            <Link href="/dashboard/account" className="ml-2 underline font-bold">আমার অ্যাকাউন্ট দেখুন →</Link>
                         )}
                     </div>
                 )}

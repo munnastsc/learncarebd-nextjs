@@ -1,11 +1,11 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
     Menu, X, Sparkles, BookOpen, Mic, GraduationCap,
-    Compass, FileCheck2, Library, LogIn, Home, Layers
+    Compass, FileCheck2, Library, LogIn, Home, Layers, UserCheck, SpellCheck
 } from 'lucide-react';
 
 interface NavbarProps {
@@ -14,18 +14,37 @@ interface NavbarProps {
 
 const NAV_LINKS = [
     { href: '/', label: 'হোম', icon: Home },
-    { href: '/learn/foundations/sounds', label: 'শূন্য থেকে শুরু (Starter)', match: '/learn/foundations', icon: BookOpen },
+    { href: '/learn/foundations/sounds', label: 'Starter · Phonics', match: '/learn/foundations', icon: BookOpen },
     { href: '/dashboard/spoken-english', label: 'Spoken Hub', match: '/dashboard/spoken-english', icon: Mic },
+    { href: '/dashboard/grammar/editions', label: 'Grammar', match: '/dashboard/grammar', icon: SpellCheck },
     { href: '/dashboard', label: 'IELTS Hub', exact: true, icon: GraduationCap },
-    { href: '/study-plan', label: 'Study Roadmap', match: '/study-plan', icon: Compass },
-    { href: '/level-test', label: 'Level Test', match: '/level-test', icon: FileCheck2 },
-    { href: '/courses', label: 'Course ও বই', match: '/courses', icon: Layers },
+    { href: '/study-plan', label: 'Roadmap', match: '/study-plan', icon: Compass },
+    { href: '/courses', label: 'Course', match: '/courses', icon: Layers },
     { href: '/books', label: 'বই সম্ভার', match: '/books', icon: Library },
 ];
 
 export default function Navbar({ dark = false }: NavbarProps) {
     const pathname = usePathname() || '/';
     const [mobileOpen, setMobileOpen] = useState(false);
+    const [accountState, setAccountState] = useState<{ loggedIn: boolean; hasPending: boolean }>({
+        loggedIn: false,
+        hasPending: false,
+    });
+
+    useEffect(() => {
+        fetch('/api/account/me')
+            .then((r) => (r.ok ? r.json() : null))
+            .then((acc) => {
+                if (acc?.loggedIn) {
+                    const pendingCount =
+                        (acc.payments || []).filter((p: any) => p.status === 'PENDING').length +
+                        (acc.bookOrders || []).filter((b: any) => b.status === 'PENDING').length +
+                        (acc.admissions || []).filter((a: any) => a.status === 'PENDING').length;
+                    setAccountState({ loggedIn: true, hasPending: pendingCount > 0 });
+                }
+            })
+            .catch(() => {});
+    }, [pathname]);
 
     const isActive = (link: typeof NAV_LINKS[number]) => {
         if (link.exact) return pathname === link.href;
@@ -93,15 +112,20 @@ export default function Navbar({ dark = false }: NavbarProps) {
                     </Link>
 
                     <Link
-                        href="/login"
-                        className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold border transition ${
-                            dark
-                                ? 'bg-slate-900 border-slate-700 text-slate-200 hover:bg-slate-800'
-                                : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'
+                        href={accountState.loggedIn ? '/dashboard/account' : '/login'}
+                        className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold border transition relative ${
+                            accountState.loggedIn
+                                ? 'bg-emerald-600 border-emerald-500 text-white hover:bg-emerald-500'
+                                : dark
+                                  ? 'bg-slate-900 border-slate-700 text-slate-200 hover:bg-slate-800'
+                                  : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'
                         }`}
                     >
-                        <LogIn size={13} />
-                        <span>Login</span>
+                        {accountState.loggedIn ? <UserCheck size={13} /> : <LogIn size={13} />}
+                        <span>{accountState.loggedIn ? 'আমার অ্যাকাউন্ট' : 'Login'}</span>
+                        {accountState.loggedIn && accountState.hasPending && (
+                            <span className="h-2 w-2 rounded-full bg-amber-300 animate-pulse" title="Pending Order" />
+                        )}
                     </Link>
 
                     <button
@@ -146,6 +170,22 @@ export default function Navbar({ dark = false }: NavbarProps) {
                                 </Link>
                             );
                         })}
+                        <Link
+                            href="/level-test"
+                            onClick={() => setMobileOpen(false)}
+                            className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs font-black bg-gradient-to-r from-rose-500 to-indigo-600 text-white"
+                        >
+                            <FileCheck2 size={15} />
+                            <span>ফ্রি Level Test দিন</span>
+                        </Link>
+                        <Link
+                            href={accountState.loggedIn ? '/dashboard/account' : '/login'}
+                            onClick={() => setMobileOpen(false)}
+                            className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs font-black bg-emerald-600 text-white"
+                        >
+                            <UserCheck size={15} />
+                            <span>{accountState.loggedIn ? 'আমার অ্যাকাউন্ট ও কোর্সসমূহ' : 'লগইন / অ্যাকাউন্ট খুলুন'}</span>
+                        </Link>
                     </div>
                 </div>
             )}

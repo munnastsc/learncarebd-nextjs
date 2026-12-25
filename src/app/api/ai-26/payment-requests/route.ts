@@ -3,6 +3,7 @@ import { prisma } from '../../../../lib/prisma';
 import { listLocalPaymentRequests, updateLocalPaymentStatus } from '../../../../lib/localStore';
 import { notifyStudentApproval } from '../../../../lib/email';
 import { getSubscriptionDurationDays } from '../../../../lib/phonicsBooksMeta';
+import { grantEntitlement, type ProductId } from '../../../../lib/entitlements';
 
 type PatchBody = {
     id?: string;
@@ -62,6 +63,14 @@ export async function PATCH(request: Request) {
                         plan,
                         subscriptionEnd: subEnd
                     }
+                });
+
+                await grantEntitlement({
+                    email: req.email,
+                    productId: plan as ProductId,
+                    source: 'subscription',
+                    expiresAt: subEnd,
+                    note: `Approved TxID: ${req.transactionId}`,
                 });
 
                 // Send confirmation email to student

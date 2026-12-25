@@ -120,6 +120,23 @@ export default function ThreeThousandWordsApp() {
                 setIsActivated(true);
                 setActiveLetter('A');
             }
+            // Check account-based entitlement so paid/redeemed students stay unlocked across devices
+            fetch('/api/account/me')
+                .then((r) => (r.ok ? r.json() : null))
+                .then((acc) => {
+                    const ids: string[] = acc?.activeProductIds || [];
+                    if (
+                        ids.includes('oxford_3000') ||
+                        ids.includes('spoken') ||
+                        ids.includes('ielts_spoken') ||
+                        ids.includes('unlimited_chat')
+                    ) {
+                        localStorage.setItem('lcbd_activated', '1');
+                        setIsActivated(true);
+                        setActiveLetter((prev) => (prev === 'ALL' ? 'A' : prev));
+                    }
+                })
+                .catch(() => {});
             try {
                 const s = JSON.parse(localStorage.getItem('lcbd_saved_v1') || '[]');
                 if (Array.isArray(s)) setSavedSnos(s);
@@ -215,6 +232,12 @@ export default function ThreeThousandWordsApp() {
                 if (activeTab === 'all') {
                     setActiveLetter('A');
                 }
+                // Persist unlock to student's account if logged in
+                fetch('/api/account/redeem', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ code: codeInput, source: 'google_sheet' }),
+                }).catch(() => {});
             } else {
                 const msgs: any = {
                     'used': '❌ এই Code আজ ওকটি Device এ ব্যবহার হয়েছে',

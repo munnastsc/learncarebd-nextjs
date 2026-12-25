@@ -16,7 +16,7 @@ function LoginForm() {
     const [success, setSuccess] = useState('');
     const [loading, setLoading] = useState(false);
 
-    const redirectPath = params.get('from') || '/dashboard';
+    const redirectPath = params.get('from') || '/dashboard/account';
 
     async function handleSubmit(e: React.FormEvent) {
         e.preventDefault();

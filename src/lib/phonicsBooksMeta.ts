@@ -81,6 +81,8 @@ export function isPhonicsPageAccessible(pageNumber: number, hasUnlockedSubscript
 }
 
 export function getSubscriptionDurationDays(plan: string | null | undefined): number {
-    if (plan === 'phonics') return 3650; // 10 years (One-Time Lifetime access)
+    if (plan === 'phonics' || plan === 'oxford_3000' || plan === 'reading_pronunciation') {
+        return 3650; // 10 years (One-Time Lifetime access)
+    }
     return 30;
 }

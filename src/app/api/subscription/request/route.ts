@@ -4,15 +4,20 @@ import { createLocalPaymentRequest, findLocalPaymentByTransaction } from '../../
 import { sendWhatsApp } from '../../../../lib/whatsapp';
 import { notifyAdminNewOrder } from '../../../../lib/email';
 import { getSubscriptionDurationDays } from '../../../../lib/phonicsBooksMeta';
+import { setStudentSessionCookie } from '../../../../lib/authCookie';
+import { ensureCheckoutUser, grantEntitlement, type ProductId } from '../../../../lib/entitlements';
 
 const PLAN_LABELS: Record<string, string> = {
     phonics: 'Phonics 4-Books Combo (৳199 One-Time | নিয়মিত ৳999)',
+    oxford_3000: 'Oxford 3000™ Audio Word Pack (৳149 One-Time)',
+    grammar_pro: 'Grammar Mastery Edition (৳199)',
     spoken: 'Spoken English (৳199)',
     ielts_spoken: 'IELTS + Spoken English (৳499)',
     unlimited_chat: 'Unlimited AI Chat (৳799)',
 };
 
 type Body = {
+    name?: string;
     email?: string;
     password?: string;
     transactionId?: string;
@@ -35,19 +40,17 @@ export async function POST(request: Request) {
 
         try {
             const existing = await prisma.paymentRequest.findUnique({ where: { transactionId } });
-            
-            // Check if user already exists
-            const user = await prisma.user.findUnique({ where: { email } });
-            if (user) {
-                const dbPassword = user.password || '123456';
-                if (password && password !== dbPassword) {
-                    return NextResponse.json({ error: 'Incorrect password for this email account.' }, { status: 401 });
-                }
+            const ensureRes = await ensureCheckoutUser({
+                email,
+                password,
+                name: body.name,
+            });
+            if (!ensureRes.ok) {
+                return NextResponse.json({ error: ensureRes.error }, { status: 401 });
             }
 
             if (existing) {
                 if (existing.email === 'SMS_WEBHOOK_RECEIVED' && existing.status === 'APPROVED') {
-                    // Instantly approve since the SMS webhook already received the payment!
                     await prisma.paymentRequest.update({
                         where: { transactionId },
                         data: { email, plan }
@@ -56,39 +59,27 @@ export async function POST(request: Request) {
                     const days = getSubscriptionDurationDays(plan);
                     const subEnd = new Date(Date.now() + days * 24 * 60 * 60 * 1000);
 
-                    // Activate User Subscription
-                    await prisma.user.upsert({
+                    await prisma.user.update({
                         where: { email },
-                        update: {
-                            password: password || undefined,
-                            isSubscribed: true,
-                            plan,
-                            subscriptionEnd: subEnd
-                        },
-                        create: {
-                            email,
-                            password: password || '123456',
+                        data: {
                             isSubscribed: true,
                             plan,
                             subscriptionEnd: subEnd
                         }
                     });
+                    await grantEntitlement({
+                        email,
+                        productId: plan as ProductId,
+                        source: 'subscription',
+                        expiresAt: subEnd,
+                        note: `Instant TxID: ${transactionId}`,
+                    });
 
-                    return NextResponse.json({ success: true, status: 'APPROVED', instantActivation: true });
+                    const okRes = NextResponse.json({ success: true, status: 'APPROVED', instantActivation: true, loggedIn: true });
+                    setStudentSessionCookie(okRes, email);
+                    return okRes;
                 }
                 return NextResponse.json({ error: 'Transaction ID already submitted.' }, { status: 409 });
-            }
-
-            // Create account immediately in database (isSubscribed will be set to true by Admin or SMS webhook later)
-            if (!user) {
-                await prisma.user.create({
-                    data: {
-                        email,
-                        password: password || '123456',
-                        isSubscribed: false,
-                        plan
-                    }
-                });
             }
 
             const row = await prisma.paymentRequest.create({
@@ -114,7 +105,9 @@ Approve: ${process.env.NEXT_PUBLIC_APP_URL || 'https://iltes.vercel.app'}/ai-26/
                 transactionId,
             });
 
-            return NextResponse.json({ success: true, id: row.id, status: row.status, source: 'database' });
+            const pendingRes = NextResponse.json({ success: true, id: row.id, status: row.status, source: 'database', loggedIn: true });
+            setStudentSessionCookie(pendingRes, email);
+            return pendingRes;
         } catch {
             const existing = await findLocalPaymentByTransaction(transactionId);
             if (existing) return NextResponse.json({ error: 'Transaction ID already submitted.' }, { status: 409 });

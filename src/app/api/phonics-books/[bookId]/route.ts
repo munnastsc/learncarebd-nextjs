@@ -2,11 +2,8 @@ import { NextResponse } from 'next/server';
 import { cookies } from 'next/headers';
 import path from 'path';
 import { readFile } from 'fs/promises';
-import { prisma } from '../../../../lib/prisma';
-import {
-    PHONICS_FREE_PAGES_LIMIT,
-    isValidPhonicsBookId,
-} from '../../../../lib/phonicsBooksMeta';
+import { PHONICS_FREE_PAGES_LIMIT, isValidPhonicsBookId } from '../../../../lib/phonicsBooksMeta';
+import { getAccountSummary } from '../../../../lib/entitlements';
 
 export const dynamic = 'force-dynamic';
 
@@ -52,14 +49,8 @@ export async function GET(
         let isUnlocked = false;
         if (email) {
             try {
-                const user = await prisma.user.findUnique({
-                    where: { email: email.trim().toLowerCase() },
-                    select: { isSubscribed: true, subscriptionEnd: true },
-                });
-                if (user?.isSubscribed) {
-                    const validUntil = user.subscriptionEnd ? new Date(user.subscriptionEnd) : null;
-                    isUnlocked = !validUntil || new Date() <= validUntil;
-                }
+                const summary = await getAccountSummary(email);
+                isUnlocked = Boolean(summary?.activeProductIds.includes('phonics') || summary?.user.isSubscribed);
             } catch {
                 isUnlocked = false;
             }

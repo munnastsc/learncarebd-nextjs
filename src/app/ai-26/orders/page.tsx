@@ -55,9 +55,23 @@ type User = {
 };
 
 const PLAN_LABELS: Record<string, string> = {
+    phonics: 'Phonics 4-Books (৳199 Lifetime)',
+    oxford_3000: 'Oxford 3000™ Pack (৳149 Lifetime)',
+    grammar_pro: 'Grammar Mastery (৳199/মাস)',
     spoken: 'Spoken English (৳199)',
     ielts_spoken: 'IELTS + Spoken (৳499)',
     unlimited_chat: 'Unlimited AI Chat (৳799)',
+    reading_pronunciation: 'Reading & Pronunciation (৳1,500)',
+};
+
+type Voucher = {
+    id: string;
+    code: string;
+    productId: string;
+    label: string;
+    usedByEmail: string | null;
+    usedAt: string | null;
+    createdAt: string;
 };
 
 const STATUS_COLORS: Record<string, string> = {
@@ -67,14 +81,20 @@ const STATUS_COLORS: Record<string, string> = {
 };
 
 export default function AdminDashboardPage() {
-    const [activeTab, setActiveTab] = useState<'orders' | 'admissions' | 'students' | 'add_student' | 'certificates'>('orders');
+    const [activeTab, setActiveTab] = useState<'orders' | 'admissions' | 'students' | 'add_student' | 'certificates' | 'vouchers'>('orders');
     const [orders, setOrders] = useState<Order[]>([]);
     const [admissions, setAdmissions] = useState<CourseAdmission[]>([]);
     const [certOrders, setCertOrders] = useState<CertificateOrder[]>([]);
+    const [vouchers, setVouchers] = useState<Voucher[]>([]);
     const [users, setUsers] = useState<User[]>([]);
     const [loading, setLoading] = useState(true);
     const [updating, setUpdating] = useState<string | null>(null);
     const [message, setMessage] = useState('');
+
+    // Voucher generator state
+    const [vProduct, setVProduct] = useState<'phonics' | 'oxford_3000' | 'spoken' | 'ielts_spoken'>('phonics');
+    const [vCount, setVCount] = useState<number>(10);
+    const [generatingVouchers, setGeneratingVouchers] = useState(false);
 
     // Add Student Form State
     const [newEmail, setNewEmail] = useState('');
@@ -108,6 +128,13 @@ export default function AdminDashboardPage() {
             if (admRes.ok) {
                 const admData = await admRes.json();
                 setAdmissions(admData.items || []);
+            }
+
+            // Fetch Printable Book Vouchers
+            const vRes = await fetch('/api/ai-26/vouchers');
+            if (vRes.ok) {
+                const vData = await vRes.json();
+                setVouchers(vData.items || []);
             }
         } catch {
             setMessage('Failed to load data.');
@@ -324,6 +351,16 @@ export default function AdminDashboardPage() {
                         Certificate Hardcopy ({certOrders.length})
                     </button>
                     <button
+                        onClick={() => setActiveTab('vouchers')}
+                        className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all ${activeTab === 'vouchers'
+                                ? 'bg-rose-600 text-white shadow-md'
+                                : 'text-slate-500 hover:bg-slate-100 hover:text-slate-800'
+                            }`}
+                    >
+                        <Key size={16} />
+                        বইয়ের কোড (Vouchers: {vouchers.length})
+                    </button>
+                    <button
                         onClick={() => setActiveTab('add_student')}
                         className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-bold transition-all ${activeTab === 'add_student'
                                 ? 'bg-indigo-600 text-white shadow-md shadow-indigo-600/15'
@@ -493,6 +530,9 @@ export default function AdminDashboardPage() {
                                             value={newPlan}
                                             onChange={e => setNewPlan(e.target.value)}
                                         >
+                                            <option value="phonics">Phonics 4-Books (৳199 Lifetime)</option>
+                                            <option value="oxford_3000">Oxford 3000™ Pack (৳149 Lifetime)</option>
+                                            <option value="grammar_pro">Grammar Mastery (৳199/মাস)</option>
                                             <option value="spoken">Spoken English (৳199)</option>
                                             <option value="ielts_spoken">IELTS + Spoken English (৳499)</option>
                                             <option value="unlimited_chat">Unlimited AI Chat (৳799)</option>
@@ -641,6 +681,132 @@ export default function AdminDashboardPage() {
                                         </div>
                                     ))
                                 )}
+                            </div>
+                        )}
+
+                        {activeTab === 'vouchers' && (
+                            <div className="space-y-6">
+                                <div className="bg-white border border-slate-200 rounded-2xl p-6 space-y-4">
+                                    <div>
+                                        <h3 className="text-lg font-black text-slate-900">🎟️ প্রিন্টেড বইয়ের সাথে ফ্রি Digital Pack কোড জেনারেটর</h3>
+                                        <p className="text-xs text-slate-500 mt-1">
+                                            কুরিয়ার বা অফলাইনে Phonics ৪-বই অথবা Oxford 3000 বই দিলে প্রতিটি বইয়ের জন্য ইউনিক ওয়ান-টাইম কোড তৈরি করে প্রিন্ট করুন। শিক্ষার্থী `/dashboard/account` থেকে রিডিম করতে পারবে।
+                                        </p>
+                                    </div>
+                                    <div className="flex flex-wrap items-end gap-3">
+                                        <div>
+                                            <label className="text-xs font-bold text-slate-500 block mb-1">প্যাক নির্বাচন</label>
+                                            <select
+                                                value={vProduct}
+                                                onChange={(e) => setVProduct(e.target.value as any)}
+                                                className="rounded-xl border border-slate-200 px-3 py-2 text-sm font-bold text-slate-800"
+                                            >
+                                                <option value="phonics">Phonics 4-Books Digital Pack</option>
+                                                <option value="oxford_3000">Oxford 3000™ Word Pack</option>
+                                                <option value="spoken">Spoken English Pro</option>
+                                                <option value="ielts_spoken">IELTS + Spoken Combo</option>
+                                            </select>
+                                        </div>
+                                        <div>
+                                            <label className="text-xs font-bold text-slate-500 block mb-1">কতগুলো কোড?</label>
+                                            <input
+                                                type="number"
+                                                min={1}
+                                                max={100}
+                                                value={vCount}
+                                                onChange={(e) => setVCount(Number(e.target.value || 10))}
+                                                className="rounded-xl border border-slate-200 px-3 py-2 text-sm font-bold w-28"
+                                            />
+                                        </div>
+                                        <button
+                                            type="button"
+                                            disabled={generatingVouchers}
+                                            onClick={async () => {
+                                                setGeneratingVouchers(true);
+                                                try {
+                                                    const res = await fetch('/api/ai-26/vouchers', {
+                                                        method: 'POST',
+                                                        headers: { 'Content-Type': 'application/json' },
+                                                        body: JSON.stringify({ productId: vProduct, count: vCount }),
+                                                    });
+                                                    const d = await res.json();
+                                                    if (res.ok && d.items) {
+                                                        setVouchers((prev) => [...d.items, ...prev]);
+                                                        setMessage(`✅ ${d.items.length}টি নতুন কোড তৈরি হয়েছে!`);
+                                                    }
+                                                } finally {
+                                                    setGeneratingVouchers(false);
+                                                }
+                                            }}
+                                            className="rounded-xl bg-rose-600 hover:bg-rose-500 text-white px-5 py-2.5 text-sm font-black cursor-pointer disabled:opacity-50"
+                                        >
+                                            {generatingVouchers ? 'তৈরি হচ্ছে...' : '+ কোড জেনারেট করুন'}
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div className="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+                                    <table className="w-full text-left text-xs sm:text-sm">
+                                        <thead className="bg-slate-50 border-b border-slate-200 text-slate-600">
+                                            <tr>
+                                                <th className="px-4 py-3 font-black">Code</th>
+                                                <th className="px-4 py-3 font-black">Product</th>
+                                                <th className="px-4 py-3 font-black">Status / Used By</th>
+                                                <th className="px-4 py-3 text-right font-black">Action</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody className="divide-y divide-slate-100">
+                                            {vouchers.map((v) => (
+                                                <tr key={v.id}>
+                                                    <td className="px-4 py-3 font-mono font-black text-indigo-700">{v.code}</td>
+                                                    <td className="px-4 py-3 font-bold text-slate-700">{v.label}</td>
+                                                    <td className="px-4 py-3">
+                                                        {v.usedByEmail ? (
+                                                            <span className="rounded-full bg-emerald-100 text-emerald-800 px-2.5 py-0.5 text-[11px] font-bold">
+                                                                Used: {v.usedByEmail}
+                                                            </span>
+                                                        ) : (
+                                                            <span className="rounded-full bg-amber-100 text-amber-800 px-2.5 py-0.5 text-[11px] font-bold">
+                                                                Available (অব্যবহৃত)
+                                                            </span>
+                                                        )}
+                                                    </td>
+                                                    <td className="px-4 py-3 text-right space-x-2">
+                                                        <button
+                                                            type="button"
+                                                            onClick={() => {
+                                                                navigator.clipboard.writeText(v.code);
+                                                                setMessage(`Copied: ${v.code}`);
+                                                            }}
+                                                            className="text-indigo-600 font-bold hover:underline"
+                                                        >
+                                                            Copy
+                                                        </button>
+                                                        {!v.usedByEmail && (
+                                                            <button
+                                                                type="button"
+                                                                onClick={async () => {
+                                                                    await fetch(`/api/ai-26/vouchers?id=${v.id}`, { method: 'DELETE' });
+                                                                    setVouchers((prev) => prev.filter((x) => x.id !== v.id));
+                                                                }}
+                                                                className="text-rose-600 font-bold hover:underline"
+                                                            >
+                                                                Delete
+                                                            </button>
+                                                        )}
+                                                    </td>
+                                                </tr>
+                                            ))}
+                                            {vouchers.length === 0 && (
+                                                <tr>
+                                                    <td colSpan={4} className="px-4 py-8 text-center text-slate-400 font-bold">
+                                                        এখনো কোনো কোড তৈরি করা হয়নি।
+                                                    </td>
+                                                </tr>
+                                            )}
+                                        </tbody>
+                                    </table>
+                                </div>
                             </div>
                         )}
                     </>

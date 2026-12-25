@@ -1,6 +1,6 @@
 import { cookies } from 'next/headers';
-import { prisma } from '../../lib/prisma';
 import SubscriptionGuard from '../../components/SubscriptionGuard';
+import { getAccountSummary } from '../../lib/entitlements';
 
 export const dynamic = 'force-dynamic';
 
@@ -12,18 +12,20 @@ export default async function DashboardLayout({ children }: { children: React.Re
     let subscriptionEnd: string | null = null;
     let hasExpired = true;
     let plan: string | null = null;
+    let activeProductIds: string[] = [];
 
     if (email) {
-        const user = await prisma.user.findUnique({
-            where: { email: email.trim().toLowerCase() },
-            select: { isSubscribed: true, subscriptionEnd: true, plan: true }
-        });
-
-        if (user) {
-            isSubscribed = user.isSubscribed;
-            subscriptionEnd = user.subscriptionEnd ? user.subscriptionEnd.toISOString() : null;
-            hasExpired = user.subscriptionEnd ? new Date() > new Date(user.subscriptionEnd) : true;
-            plan = user.plan;
+        try {
+            const summary = await getAccountSummary(email);
+            if (summary) {
+                isSubscribed = summary.user.isSubscribed;
+                subscriptionEnd = summary.user.subscriptionEnd;
+                activeProductIds = summary.activeProductIds;
+                plan = summary.user.plan || (activeProductIds[0] ?? null);
+                hasExpired = !isSubscribed;
+            }
+        } catch {
+            // Fallback gracefully
         }
     }
 
@@ -33,6 +35,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
             subscriptionEnd={subscriptionEnd}
             hasExpired={hasExpired}
             plan={plan}
+            activeProductIds={activeProductIds}
         >
             {children}
         </SubscriptionGuard>

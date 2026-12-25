@@ -1,5 +1,7 @@
 import { NextResponse } from 'next/server';
 import { prisma } from '../../../lib/prisma';
+import { setStudentSessionCookie } from '../../../lib/authCookie';
+import { ensureCheckoutUser, grantEntitlement } from '../../../lib/entitlements';
 
 const ADMISSION_TYPE = 'COURSE_ADMISSION';
 
@@ -97,6 +99,11 @@ export async function POST(req: Request) {
             );
         }
 
+        await ensureCheckoutUser({
+            email,
+            name: studentName,
+        });
+
         const admissionCode = `LC-RP-${Date.now().toString().slice(-6)}`;
         const payload: Omit<CourseAdmissionPayload, 'id'> = {
             admissionCode,
@@ -126,10 +133,13 @@ export async function POST(req: Request) {
             },
         });
 
-        return NextResponse.json({
+        const res = NextResponse.json({
             success: true,
             admission: { id: created.id, ...payload },
+            loggedIn: true,
         });
+        setStudentSessionCookie(res, email);
+        return res;
     } catch (e: any) {
         return NextResponse.json({ error: e.message || 'ভর্তি আবেদন Submit করা যায়নি।' }, { status: 500 });
     }
@@ -162,6 +172,15 @@ export async function PATCH(req: Request) {
             where: { id },
             data: { content: JSON.stringify(parsed) },
         });
+
+        if (status === 'CONFIRMED' && parsed.email) {
+            await grantEntitlement({
+                email: String(parsed.email),
+                productId: 'reading_pronunciation',
+                source: 'course_admission',
+                note: `Admission ${parsed.admissionCode || ''}`,
+            });
+        }
 
         return NextResponse.json({ success: true, status });
     } catch (e: any) {

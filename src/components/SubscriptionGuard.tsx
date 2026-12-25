@@ -11,6 +11,7 @@ interface SubscriptionContextType {
     hasExpired: boolean;
     plan: string | null;
     isTrial: boolean;
+    activeProductIds: string[];
 }
 
 const SubscriptionContext = createContext<SubscriptionContextType>({
@@ -19,6 +20,7 @@ const SubscriptionContext = createContext<SubscriptionContextType>({
     hasExpired: true,
     plan: null,
     isTrial: true,
+    activeProductIds: [],
 });
 
 export const useSubscription = () => useContext(SubscriptionContext);
@@ -29,6 +31,7 @@ interface SubscriptionGuardProps {
     subscriptionEnd: string | null;
     hasExpired: boolean;
     plan: string | null;
+    activeProductIds?: string[];
 }
 
 export default function SubscriptionGuard({
@@ -37,6 +40,7 @@ export default function SubscriptionGuard({
     subscriptionEnd,
     hasExpired,
     plan,
+    activeProductIds = [],
 }: SubscriptionGuardProps) {
     const pathname = usePathname();
     const router = useRouter();
@@ -79,19 +83,22 @@ export default function SubscriptionGuard({
                         <Link href="/dashboard" className="shrink-0 whitespace-nowrap px-2 sm:px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-violet-50 text-violet-700 transition">
                             IELTS Hub
                         </Link>
+                        <Link href="/dashboard/account" className="shrink-0 whitespace-nowrap px-2 sm:px-2.5 py-1 rounded-lg bg-slate-900 text-white hover:bg-slate-800 transition">
+                            অ্যাকাউন্ট
+                        </Link>
                     </div>
                 </div>
             </div>
         );
     };
 
-    // Allow access to the payment page without restriction
-    if (pathname === '/dashboard/payment') {
+    // Allow access to payment and account status pages without restriction
+    if (pathname === '/dashboard/payment' || pathname === '/dashboard/account') {
         return (
-            <>
+            <SubscriptionContext.Provider value={{ isSubscribed, subscriptionEnd, hasExpired, plan, isTrial, activeProductIds }}>
                 <SubpageBrandBar />
                 {children}
-            </>
+            </SubscriptionContext.Provider>
         );
     }
 
@@ -109,8 +116,14 @@ export default function SubscriptionGuard({
         pathname.startsWith('/dashboard/band-predictor') ||
         pathname.startsWith('/dashboard/mock');
 
-    // If they have spoken or phonics plan only and try to access IELTS route, block and ask to upgrade
-    if ((plan === 'spoken' || plan === 'phonics') && isIeltsRoute) {
+    const hasIeltsAccess =
+        activeProductIds.includes('ielts_spoken') ||
+        activeProductIds.includes('unlimited_chat') ||
+        plan === 'ielts_spoken' ||
+        plan === 'unlimited_chat';
+
+    // If they have only non-IELTS packs and try to access IELTS route, ask to upgrade
+    if (isSubscribed && !hasExpired && !hasIeltsAccess && isIeltsRoute) {
         return (
             <div className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 flex items-center justify-center px-4 relative overflow-hidden">
                 <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl" />
@@ -162,7 +175,7 @@ export default function SubscriptionGuard({
     }
 
     return (
-        <SubscriptionContext.Provider value={{ isSubscribed, subscriptionEnd, hasExpired, plan, isTrial }}>
+        <SubscriptionContext.Provider value={{ isSubscribed, subscriptionEnd, hasExpired, plan, isTrial, activeProductIds }}>
             {/* Top Alert Banner for Free Trial / Guest Mode */}
             {isTrial &&
                 !pathname?.startsWith('/dashboard/spoken-english/academy-labs/view') &&
