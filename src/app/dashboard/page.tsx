@@ -1,8 +1,9 @@
 'use client';
 
 import Link from 'next/link';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Navbar from '../../components/Navbar';
+import GrammarQuickPanel from '../../components/GrammarQuickPanel';
 import {
     ArrowUpRight, BarChart3, Bot, CircleHelp, FilePenLine,
     Headphones, BookOpen, PenLine, Mic, Layers3, Sparkles,
@@ -23,8 +24,16 @@ const MODULE_DOTS = [
 
 export default function DashboardPage() {
     const { isTrial } = useSubscription();
+    const [workspaceTab, setWorkspaceTab] = useState<'overview' | 'grammar'>('overview');
     const [activeTab, setActiveTab] = useState<'cambridge' | 'mock'>('cambridge');
     const [toolFilter, setToolFilter] = useState<'all' | 'ai' | 'modules' | 'grammar'>('all');
+
+    useEffect(() => {
+        try {
+            const tab = new URLSearchParams(window.location.search).get('tab');
+            if (tab === 'grammar') setWorkspaceTab('grammar');
+        } catch { /* ignore */ }
+    }, []);
     const [chatInput, setChatInput] = useState('');
     const [chatLoading, setChatLoading] = useState(false);
     const [chatMessages, setChatMessages] = useState<Message[]>([
@@ -128,6 +137,44 @@ export default function DashboardPage() {
 
             <div className="mx-auto max-w-7xl px-5 py-8 lg:px-8">
 
+                {/* Main Workspace Tab Switcher (IELTS Overview vs IELTS Grammar Tab) */}
+                <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-xs">
+                    <div className="flex flex-wrap gap-1.5">
+                        <button
+                            type="button"
+                            onClick={() => setWorkspaceTab('overview')}
+                            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-black transition cursor-pointer ${
+                                workspaceTab === 'overview'
+                                    ? 'bg-slate-900 text-white shadow-xs'
+                                    : 'text-slate-600 hover:bg-slate-100'
+                            }`}
+                        >
+                            🎯 IELTS ওয়ার্কস্পেস ও Cambridge (84 Tests)
+                        </button>
+                        <button
+                            type="button"
+                            onClick={() => setWorkspaceTab('grammar')}
+                            className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-black transition cursor-pointer ${
+                                workspaceTab === 'grammar'
+                                    ? 'bg-indigo-700 text-white shadow-xs'
+                                    : 'text-indigo-700 bg-indigo-50/60 hover:bg-indigo-100'
+                            }`}
+                        >
+                            <SpellCheck size={15} /> IELTS Grammar হাব (Band 7+)
+                        </button>
+                    </div>
+                    <Link
+                        href="/dashboard/grammar"
+                        className="px-3 py-1.5 text-xs font-black text-indigo-700 hover:underline inline-flex items-center gap-1"
+                    >
+                        সব Grammar ডকুমেন্ট ↗
+                    </Link>
+                </div>
+
+                {workspaceTab === 'grammar' ? (
+                    <GrammarQuickPanel context="ielts" />
+                ) : (
+                    <>
                 {/* Quick Tool Filter Bar */}
                 <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
                     <div className="flex flex-wrap gap-2">
@@ -577,6 +624,8 @@ export default function DashboardPage() {
                         </div>
                     </div>
                 </div>
+                    </>
+                )}
             </div>
         </div>
     );

@@ -149,7 +149,15 @@ export default function PrepositionSheetsPage() {
                         </div>
                     </div>
 
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-2 flex-wrap">
+                        <a
+                            href="/academy-labs/pdfs/LearnCare_Academy_100_Preposition_Visual_Masterbook.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-50 border border-indigo-200 px-2.5 py-1.5 text-[11px] font-black text-indigo-800 hover:bg-indigo-100 transition"
+                        >
+                            📥 ১০০ পাতা PDF
+                        </a>
                         <span className="rounded-xl bg-emerald-50 border border-emerald-200 px-2.5 py-1.5 text-[11px] font-black text-emerald-800">
                             ✅ {doneSheets.length}/100 সম্পন্ন
                         </span>

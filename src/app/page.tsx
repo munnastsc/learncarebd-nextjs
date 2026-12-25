@@ -344,9 +344,9 @@ export default async function HomePage() {
               </span>
             </Link>
 
-            {/* Portal 3: Grammar Mastery Editions */}
+            {/* Portal 3: Grammar Mastery Hub */}
             <Link
-              href="/dashboard/grammar/editions"
+              href="/dashboard/grammar"
               className="group relative rounded-3xl border border-blue-200/80 bg-white p-6 sm:p-7 shadow-sm hover:shadow-xl hover:border-blue-400 transition-all duration-300 hover:-translate-y-1 flex flex-col"
             >
               <div className="flex items-center justify-between mb-5">
@@ -354,31 +354,31 @@ export default async function HomePage() {
                   <SpellCheck size={24} />
                 </div>
                 <span className="bg-blue-100 text-blue-800 text-[10px] font-black px-2.5 py-1 rounded-full uppercase">
-                  New · Grammar
+                  Complete · Grammar
                 </span>
               </div>
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-2">
                 Grammar Mastery Hub
               </h2>
               <p className="text-xs sm:text-sm text-slate-500 mb-5 leading-relaxed">
-                ৮৫টি লেকচার, ২০০ টেস্ট, Grammar in Use (১৪৫ ইউনিট) ও ১,০০০+ কুইজ।
+                ৮৫ লেকচার, ১৪৫ ইউনিট বই, Preposition ১০০ শিট, ১,১০০+ কুইজ ও PDF।
               </p>
               <ul className="space-y-2 mb-6 flex-1 text-xs sm:text-sm text-slate-600 font-medium">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-blue-500 shrink-0" /> ১০ কোর্সের ৮৫ লেকচার পোর্টাল
+                  <CheckCircle2 size={14} className="text-blue-500 shrink-0" /> ১০ কোর্সের ৮৫ লেকচার + ১৪৫ ইউনিট বই
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-blue-500 shrink-0" /> Grammar in Use (১৪৫ ইউনিট বই)
+                  <CheckCircle2 size={14} className="text-blue-500 shrink-0" /> Preposition ১০০ শিট, Tense ও ২২ Modals
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-blue-500 shrink-0" /> ১,০০০+ Easy–Hard Grammar Quiz
+                  <CheckCircle2 size={14} className="text-blue-500 shrink-0" /> ১,০০০ Quiz, ১০০ নং Exam ও ৭টি PDF
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 size={14} className="text-blue-500 shrink-0" /> লাইভ ক্লাস ও AI ভুল সংশোধন
+                  <CheckCircle2 size={14} className="text-blue-500 shrink-0" /> ৩D POS, Causative/Passive ও AI Checker
                 </li>
               </ul>
               <span className="inline-flex items-center justify-center gap-2 w-full rounded-xl bg-blue-600 group-hover:bg-blue-500 text-white py-3 text-xs font-black transition">
-                Grammar পোর্টাল খুলুন <ArrowRight size={15} />
+                Grammar হাব খুলুন <ArrowRight size={15} />
               </span>
             </Link>
 

@@ -9,6 +9,7 @@ import SpokenPracticeArena from '../../../components/SpokenPracticeArena';
 import TenseMatrixStudio from '../../../components/TenseMatrixStudio';
 import OxfordConversationStudio from '../../../components/OxfordConversationStudio';
 import Fluency500Studio from '../../../components/Fluency500Studio';
+import GrammarQuickPanel from '../../../components/GrammarQuickPanel';
 import { CEFR_LEVELS, SPOKEN_CURRICULUM_UNITS } from '../../../lib/spokenCurriculumData';
 import {
     type CefrLevel,
@@ -23,7 +24,7 @@ import {
     CheckCircle2, Target, Play, AlertTriangle, Mic, Repeat, Lock, Volume2, Compass
 } from 'lucide-react';
 
-type HubView = 'path' | 'fluency' | 'tense' | 'oxford' | 'practice' | 'missions' | 'labs';
+type HubView = 'path' | 'fluency' | 'tense' | 'oxford' | 'grammar' | 'practice' | 'missions' | 'labs';
 
 export default function SpokenEnglishDashboard() {
     const { isTrial, plan } = useSubscription();
@@ -85,7 +86,7 @@ export default function SpokenEnglishDashboard() {
 
         try {
             const tab = new URLSearchParams(window.location.search).get('tab');
-            if (tab === 'fluency' || tab === 'tense' || tab === 'oxford' || tab === 'practice' || tab === 'missions' || tab === 'labs') {
+            if (tab === 'fluency' || tab === 'tense' || tab === 'oxford' || tab === 'grammar' || tab === 'practice' || tab === 'missions' || tab === 'labs') {
                 setActiveView(tab);
             }
         } catch { /* ignore */ }
@@ -474,7 +475,7 @@ export default function SpokenEnglishDashboard() {
 
             {/* Unified Navigation Switcher Bar */}
             <div className="mx-auto max-w-6xl px-3 sm:px-4 -mt-4 relative z-20">
-                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-md flex overflow-x-auto no-scrollbar lg:grid lg:grid-cols-7 gap-1.5">
+                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-md flex overflow-x-auto no-scrollbar lg:grid lg:grid-cols-8 gap-1.5">
                     <button
                         type="button"
                         onClick={() => setActiveView('path')}
@@ -510,6 +511,15 @@ export default function SpokenEnglishDashboard() {
                         }`}
                     >
                         📘 Oxford ৬-বই
+                    </button>
+                    <button
+                        type="button"
+                        onClick={() => setActiveView('grammar')}
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
+                            activeView === 'grammar' ? 'bg-indigo-700 text-white shadow-xs' : 'text-slate-700 hover:bg-indigo-50'
+                        }`}
+                    >
+                        📖 Grammar
                     </button>
                     <button
                         type="button"
@@ -867,6 +877,13 @@ export default function SpokenEnglishDashboard() {
                     isTrial={isTrial}
                     onEarnXp={handleEarnXp}
                 />
+            )}
+
+            {/* VIEW 3B: DEDICATED SPOKEN GRAMMAR HUB */}
+            {activeView === 'grammar' && (
+                <div className="mx-auto max-w-6xl px-3 sm:px-4 pt-6">
+                    <GrammarQuickPanel context="spoken" />
+                </div>
             )}
 
             {/* VIEW 4: MEGA 7-MODE UNLIMITED PRACTICE ARENA */}
