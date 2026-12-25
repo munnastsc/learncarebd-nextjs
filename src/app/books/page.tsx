@@ -56,7 +56,7 @@ export default async function BooksGallery() {
 
                     {/* Flagship How to Read English (Reading & Pronunciation) Hardcopy + Free Digital Pack */}
                     <Link href="/books/how-to-read-english" className="bg-white rounded-2xl shadow-lg border-2 border-indigo-200 overflow-hidden hover:shadow-xl transition group flex flex-col block">
-                        <div className="bg-slate-950 aspect-[4/3] flex items-center justify-center p-5 relative">
+                        <div className="bg-gradient-to-br from-amber-50 via-stone-100 to-indigo-50 aspect-[4/3] flex items-center justify-center p-5 relative">
                             <span className="absolute top-3 left-3 bg-indigo-600 text-white text-[10px] font-black px-2.5 py-1 rounded-full">🎁 ফ্রি Digital Pack</span>
                             <img src="/images/how-to-read-cover.jpg" alt="How to Read English Book" className="h-full object-contain drop-shadow-2xl group-hover:scale-105 transition duration-500 rounded-lg" />
                         </div>
