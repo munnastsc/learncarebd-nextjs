@@ -82,6 +82,9 @@ const CH1_FEATURE_WORDS = [
 ];
 
 function extractSpeakableEnglish(cellText: string): string {
+    // Do not turn letter formulas ("c + a + t", "Un + Happy") or standalone single letters into spoken audio
+    if (/\s\+\s/.test(cellText) || cellText.includes('=')) return '';
+
     const clean = cellText
         .replace(/\([^)]*[\u0980-\u09FF][^)]*\)/g, ' ')
         .replace(/[\u0980-\u09FF]+/g, ' ')
@@ -91,7 +94,11 @@ function extractSpeakableEnglish(cellText: string): string {
         .trim();
     const letters = clean.match(/[A-Za-z]+/g);
     if (!letters || letters.join('').length < 2) return '';
-    if (clean.length > 90) return clean.split(/[.!?,;]/)[0].trim();
+    // Skip single short isolated sound codes like "bl", "ch", "sh" in Sound columns unless actual word/sentence
+    if (letters.length === 1 && letters[0].length <= 2 && !['go', 'do', 'to', 'in', 'on', 'at', 'it', 'is', 'he', 'we', 'my', 'no', 'up', 'by', 'or', 'us', 'as', 'an', 'of'].includes(letters[0].toLowerCase())) {
+        return '';
+    }
+    if (clean.length > 110) return clean.split(/[.!?,;]/)[0].trim();
     return clean;
 }
 
@@ -608,6 +615,38 @@ export default function HowToReadDigitalPackPage() {
                                     }
 
                                     if (blk.type === 'table' && blk.rows && blk.rows.length > 0) {
+                                        // 1-Column Quote / Dialogue Cards (Ch 6 Quotes & Ch 21 Native Conversations)
+                                        if (blk.rows[0].length === 1) {
+                                            return (
+                                                <div key={bi} className="space-y-2 rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50/60 via-white to-amber-50/40 p-3.5 sm:p-4">
+                                                    {blk.rows.map((row, ri) => {
+                                                        const cell = row[0] || '';
+                                                        const speakVal = extractSpeakableEnglish(cell);
+                                                        const k = `q-${bi}-${ri}`;
+                                                        const active = speakingKey === k;
+                                                        return (
+                                                            <div key={ri} className="flex items-start justify-between gap-3 rounded-xl bg-white border border-slate-200/80 px-3.5 py-2.5 shadow-2xs">
+                                                                <p className="text-xs sm:text-sm font-semibold text-slate-800 leading-relaxed whitespace-pre-line">
+                                                                    {cell}
+                                                                </p>
+                                                                {speakVal && (
+                                                                    <button
+                                                                        type="button"
+                                                                        onClick={() => speakWordOxford(speakVal, k)}
+                                                                        className={`shrink-0 inline-flex items-center gap-1 rounded-xl px-2.5 py-1 text-[11px] font-black cursor-pointer transition ${
+                                                                            active ? 'bg-indigo-600 text-white' : 'bg-indigo-50 text-indigo-700 hover:bg-indigo-100'
+                                                                        }`}
+                                                                    >
+                                                                        <Volume2 size={12} /> শুনুন
+                                                                    </button>
+                                                                )}
+                                                            </div>
+                                                        );
+                                                    })}
+                                                </div>
+                                            );
+                                        }
+
                                         if (isWordGridTable(blk.rows)) {
                                             const bodyRows = blk.rows[0].join(' ').toLowerCase().includes('word')
                                                 ? blk.rows.slice(1)

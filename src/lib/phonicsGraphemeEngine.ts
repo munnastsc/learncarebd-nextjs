@@ -261,11 +261,16 @@ export function isWordGridTable(rows: string[][]): boolean {
     if (!rows || rows.length < 2) return false;
     const cols = rows[0]?.length || 0;
     if (cols < 3) return false;
-    // If header says Word / Word (উচ্চারণ) OR body cells match word(bn) patterns cleanly
-    const hdrText = rows[0].join(' ').toLowerCase();
-    if (hdrText.includes('word') && !hdrText.includes('rule') && !hdrText.includes('vowel') && !hdrText.includes('sound')) {
-        return true;
-    }
+
+    const firstRow = rows[0].map((c) => c.trim());
+    // Case 1: Explicit multi-column Word grid header where ALL columns start with "Word"
+    const allWordHeaders = firstRow.every((c) => /^word(\b|\s*\()/i.test(c));
+    if (allWordHeaders) return true;
+
+    // Case 2: Headerless word grid (e.g. Cap | Map | Tap | Gap, Dumb | Knot | Wrap | Where)
+    const firstRowAllChips = firstRow.every((c) => c.length > 0 && parseInteractiveWordChips(c).length === 1);
+    if (!firstRowAllChips) return false;
+
     const sampleRows = rows.slice(0, Math.min(3, rows.length));
     let cellCount = 0;
     let chipMatchCount = 0;

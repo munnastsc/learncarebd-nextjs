@@ -58,4 +58,21 @@ test('isWordGridTable identifies word-grid tables vs explanatory rule tables', (
         ]),
         false
     );
+
+    assert.equal(
+        isWordGridTable([
+            ['C + V + C', 'বাংলা ব্রেকডাউন', 'Word', 'উচ্চারণ'],
+            ['c + a + t', 'খ + অ্যা + ট', 'Cat (বিড়াল)', 'খ্যাট'],
+            ['b + a + t', 'ব + অ্যা + ট', 'Bat (ব্যাট)', 'ব্যাট'],
+        ]),
+        false
+    );
+
+    assert.equal(
+        isWordGridTable([
+            ['Word (উচ্চারণ)', 'Word (উচ্চারণ)', 'Word (উচ্চারণ)', 'Word (উচ্চারণ)'],
+            ['Mat (ম্যাট)', 'Mate (মেইট)', 'Hat (হ্যাট)', 'Hate (হেইট)'],
+        ]),
+        true
+    );
 });
