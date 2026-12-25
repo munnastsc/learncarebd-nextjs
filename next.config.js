@@ -17,6 +17,7 @@ const nextConfig = {
     outputFileTracingIncludes: {
         '/api/chat': ['./data/**/*'],
         '/api/phonics-books/[bookId]': ['./data/phonics-books/**/*'],
+        '/api/how-to-read': ['./data/books/**/*'],
     },
     async rewrites() {
         return [

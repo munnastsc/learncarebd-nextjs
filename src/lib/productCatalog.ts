@@ -1,5 +1,6 @@
 export type ProductId =
     | 'phonics'
+    | 'how_to_read'
     | 'oxford_3000'
     | 'spoken'
     | 'grammar_pro'
@@ -30,6 +31,17 @@ export const PRODUCT_CATALOG: Record<ProductId, ProductMeta> = {
         href: '/dashboard/spoken-english/phonics-books',
         gradient: 'from-rose-600 to-amber-500',
         descriptionBn: '৪টি রঙিন বই, ব্রিটিশ ধ্বনি ও Live Blending প্র্যাকটিস।',
+    },
+    how_to_read: {
+        id: 'how_to_read',
+        title: 'How to Read English Digital Pack',
+        titleBn: 'How to Read English — সম্পূর্ণ ডিজিটাল প্যাক (২৪ অধ্যায় + Audio)',
+        price: 149,
+        originalPrice: 450,
+        billingLabel: 'Lifetime',
+        href: '/dashboard/books/how-to-read-english',
+        gradient: 'from-slate-800 to-indigo-700',
+        descriptionBn: '৪৪ IPA, Silent E, Bossy R, US vs UK ও ২০০ মাস্টার বাক্য Audio-সহ।',
     },
     oxford_3000: {
         id: 'oxford_3000',
@@ -115,10 +127,12 @@ export function expandProductAccess(ownedIds: Iterable<string>): Set<ProductId> 
             out.add('spoken');
             out.add('grammar_pro');
             out.add('phonics');
+            out.add('how_to_read');
             out.add('oxford_3000');
         }
         if (id === 'reading_pronunciation') {
             out.add('phonics');
+            out.add('how_to_read');
         }
     }
     return out;
@@ -131,6 +145,7 @@ export function inferBookDigitalPack(slugOrTitle?: string | null): ProductId | n
     const s = (slugOrTitle || '').toLowerCase();
     if (!s) return null;
     if (s.includes('phonics')) return 'phonics';
+    if (s.includes('how-to-read') || s.includes('how to read') || s.includes('reading & pronunciation')) return 'how_to_read';
     if (s.includes('3000') || s.includes('oxford') || s.includes('শব্দ')) return 'oxford_3000';
     return null;
 }

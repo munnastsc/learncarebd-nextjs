@@ -121,9 +121,16 @@ export default function GenericBookDetails({ book }: { book: any }) {
                             </div>
                         )}
 
-                        <a href="#checkout" className="bg-accent hover:bg-orange-600 text-white text-center py-4 rounded-xl font-black text-xl transition shadow-lg shadow-accent/30 flex items-center justify-center gap-2">
-                            Order Now <ArrowRight size={24} />
-                        </a>
+                        <div className="flex flex-col sm:flex-row gap-3">
+                            <a href="#checkout" className="flex-1 bg-accent hover:bg-orange-600 text-white text-center py-4 px-5 rounded-xl font-black text-lg transition shadow-lg shadow-accent/30 flex items-center justify-center gap-2">
+                                অর্ডার করুন <ArrowRight size={20} />
+                            </a>
+                            {book.digitalPreviewHref && (
+                                <Link href={book.digitalPreviewHref} className="flex-1 bg-indigo-50 hover:bg-indigo-100 border-2 border-indigo-200 text-indigo-800 text-center py-4 px-5 rounded-xl font-black text-sm sm:text-base transition flex items-center justify-center gap-2">
+                                    <PlayCircle size={20} /> ফ্রি ডিজিটাল প্রিভিউ
+                                </Link>
+                            )}
+                        </div>
                     </div>
                 </div>
 

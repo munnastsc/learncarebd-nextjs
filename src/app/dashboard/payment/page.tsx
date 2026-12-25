@@ -26,6 +26,25 @@ const PLANS = {
         ],
         notIncluded: ['Spoken Pro ১০০ Modules', 'IELTS AI Tutor'],
     },
+    how_to_read: {
+        id: 'how_to_read',
+        name: 'How to Read English Digital Pack',
+        price: 149,
+        original: 450,
+        periodLabel: '/একবার (Lifetime)',
+        color: 'from-slate-800 to-indigo-700',
+        borderColor: 'border-indigo-300',
+        bgColor: 'bg-indigo-50',
+        badgeColor: 'bg-indigo-100 text-indigo-800',
+        badge: '📖 ২৪ অধ্যায় + Audio Pack',
+        features: [
+            { icon: BookOpen, text: '১২৫ পৃষ্ঠা ও ২৪ অধ্যায়: Sounds, Magic E, Bossy R, Schwa ও 44 IPA' },
+            { icon: Mic, text: 'প্রতিটি শব্দ ও বাক্যে ক্লিক করে 🇬🇧 UK ও 🇺🇸 US উচ্চারণ Audio' },
+            { icon: Layers, text: 'US vs UK, Top 50 Mispronounced Words ও ২০০ Master Sentences' },
+            { icon: Sparkles, text: 'একবার পেমেন্টেই আজীবন Access (৳৪৫০ প্রিন্টেড বইয়ের ডিজিটাল সংস্করণ)' },
+        ],
+        notIncluded: ['Spoken Pro ১০০ Modules', 'IELTS AI Tutor'],
+    },
     oxford_3000: {
         id: 'oxford_3000',
         name: 'Oxford 3000™ Audio Word Pack',
@@ -114,6 +133,7 @@ function PaymentContent() {
     const getInitialPlan = (): PlanId => {
         const key = planParam || required;
         if (key === 'phonics') return 'phonics';
+        if (key === 'how_to_read') return 'how_to_read';
         if (key === 'oxford_3000') return 'oxford_3000';
         if (key === 'unlimited_chat') return 'unlimited_chat';
         if (key === 'ielts_spoken') return 'ielts_spoken';

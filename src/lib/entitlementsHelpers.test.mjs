@@ -23,6 +23,8 @@ test('expandProductAccess unlocks bundled digital packs properly for each plan',
 test('inferBookDigitalPack matches Phonics and Oxford 3000 printed books accurately', () => {
     assert.equal(inferBookDigitalPack('phonics-4-books'), 'phonics');
     assert.equal(inferBookDigitalPack('LearnCare 4-Book Illustrated Phonics Combo'), 'phonics');
+    assert.equal(inferBookDigitalPack('how-to-read-english'), 'how_to_read');
+    assert.equal(inferBookDigitalPack('How to Read English (Reading & Pronunciation)'), 'how_to_read');
     assert.equal(inferBookDigitalPack('3000-words'), 'oxford_3000');
     assert.equal(inferBookDigitalPack('শিখতেই হবে ৩০০০ শব্দ'), 'oxford_3000');
     assert.equal(inferBookDigitalPack('unrelated-guide'), null);
@@ -30,9 +32,11 @@ test('inferBookDigitalPack matches Phonics and Oxford 3000 printed books accurat
 
 test('PRODUCT_CATALOG and durations assign Lifetime to digital books and 30 days to monthly plans', () => {
     assert.equal(getSubscriptionDurationDays('phonics'), 3650);
+    assert.equal(getSubscriptionDurationDays('how_to_read'), 3650);
     assert.equal(getSubscriptionDurationDays('oxford_3000'), 3650);
     assert.equal(getSubscriptionDurationDays('reading_pronunciation'), 3650);
     assert.equal(getSubscriptionDurationDays('spoken'), 30);
     assert.ok(PRODUCT_CATALOG.phonics.price === 199);
+    assert.ok(PRODUCT_CATALOG.how_to_read.price === 149);
     assert.ok(PRODUCT_CATALOG.oxford_3000.price === 149);
 });

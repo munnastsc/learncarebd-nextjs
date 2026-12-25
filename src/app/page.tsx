@@ -454,7 +454,23 @@ export default async function HomePage() {
               </span>
             </Link>
 
-            <div className="rounded-2xl border border-slate-200 bg-white p-5 flex items-center justify-between gap-4">
+            <Link
+              href="/books/how-to-read-english"
+              className="rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50 to-slate-50 p-5 flex items-center justify-between gap-4 hover:border-indigo-400 transition shadow-xs"
+            >
+              <div>
+                <span className="inline-block rounded-full bg-indigo-700 text-white px-2.5 py-0.5 text-[10px] font-black mb-1.5">
+                  📘 ৳৪৫০ বই + ফ্রি Audio Pack
+                </span>
+                <h3 className="text-base font-black text-slate-900">How to Read English (২৪ অধ্যায়)</h3>
+                <p className="text-xs text-slate-600 mt-0.5">রিডিং, ৪৪ IPA ও নেটিভ উচ্চারণের সম্পূর্ণ বই + UK/US Audio।</p>
+              </div>
+              <span className="shrink-0 rounded-xl bg-white border border-indigo-200 px-3 py-2 text-xs font-black text-indigo-700">
+                দেখুন →
+              </span>
+            </Link>
+
+            <div className="rounded-2xl border border-slate-200 bg-white p-5 flex items-center justify-between gap-4 sm:col-span-2 lg:col-span-3">
               <div>
                 <span className="inline-block rounded-full bg-slate-800 text-amber-300 px-2.5 py-0.5 text-[10px] font-black mb-1.5">
                   🎙️ শীঘ্রই আসছে (Coming Soon)

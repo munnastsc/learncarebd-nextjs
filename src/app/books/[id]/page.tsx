@@ -21,6 +21,35 @@ export default async function DynamicBookPage({ params }: { params: Promise<{ id
         );
     }
 
+    if (decodedId === 'how-to-read-english') {
+        const howToReadBook = {
+            id: '',
+            slug: 'how-to-read-english',
+            digitalProductId: 'how_to_read',
+            digitalPreviewHref: '/dashboard/books/how-to-read-english',
+            title: 'How to Read English (Reading & Pronunciation) — The Ultimate Master Guide',
+            price: 450,
+            originalPrice: 600,
+            imageUrl: '/images/how-to-read-cover.jpg',
+            description:
+                '<p>যেকোনো বয়স ও স্তরের শিক্ষার্থীদের জন্য বাংলায় ইংরেজি রিডিং এবং নেটিভ (British & American) উচ্চারণ শেখার ১২৫ পৃষ্ঠা ও ২৪ অধ্যায়ের পূর্ণাঙ্গ গাইড। <strong>বিনিময় মূল্য মাত্র ৳৪৫০ টাকা — প্রিন্টেড বই অর্ডার করলেই প্রতিটি শব্দ ও বাক্যের UK/US অডিওসহ সম্পূর্ণ ডিজিটাল প্যাক আপনার অ্যাকাউন্টে ফ্রি আনলক হবে!</strong></p>',
+            features: [
+                '২৪টি পরিপূর্ণ অধ্যায় (১২৫ পৃষ্ঠা): Sounds, Blending, Silent E, Bossy R, Schwa ও 44 IPA',
+                'US vs UK Pronunciation, Clear L vs Dark L, Top 50 Mispronounced Words ও Homophones',
+                'Connected Speech, Chunking, Intonation এবং ২০০টি Master Sentences + Master Words',
+                '🎁 সাথে ফ্রি: Interactive Digital Pack (যেকোনো শব্দ ও বাক্যে ক্লিক করে UK/US Audio শুনুন!)',
+                'কুরিয়ারে সারা বাংলাদেশে ক্যাশ অন ডেলিভারি ও অর্ডার কনফার্মেই অ্যাকাউন্টে অটো আনলক',
+            ],
+        };
+        return (
+            <>
+                <Navbar />
+                <GenericBookDetails book={howToReadBook} />
+                <Footer />
+            </>
+        );
+    }
+
     if (decodedId === 'phonics-4-books') {
         const phonicsComboBook = {
             id: '',

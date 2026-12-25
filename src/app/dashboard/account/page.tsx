@@ -72,6 +72,7 @@ interface AccountMeResponse {
 
 const ORDERED_SHOWCASE_IDS: ProductId[] = [
     'phonics',
+    'how_to_read',
     'oxford_3000',
     'spoken',
     'grammar_pro',

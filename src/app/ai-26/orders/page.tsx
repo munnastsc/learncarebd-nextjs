@@ -56,6 +56,7 @@ type User = {
 
 const PLAN_LABELS: Record<string, string> = {
     phonics: 'Phonics 4-Books (৳199 Lifetime)',
+    how_to_read: 'How to Read English (৳149 Lifetime)',
     oxford_3000: 'Oxford 3000™ Pack (৳149 Lifetime)',
     grammar_pro: 'Grammar Mastery (৳199/মাস)',
     spoken: 'Spoken English (৳199)',
@@ -92,7 +93,7 @@ export default function AdminDashboardPage() {
     const [message, setMessage] = useState('');
 
     // Voucher generator state
-    const [vProduct, setVProduct] = useState<'phonics' | 'oxford_3000' | 'spoken' | 'ielts_spoken'>('phonics');
+    const [vProduct, setVProduct] = useState<'phonics' | 'how_to_read' | 'oxford_3000' | 'spoken' | 'ielts_spoken'>('phonics');
     const [vCount, setVCount] = useState<number>(10);
     const [generatingVouchers, setGeneratingVouchers] = useState(false);
 
@@ -531,6 +532,7 @@ export default function AdminDashboardPage() {
                                             onChange={e => setNewPlan(e.target.value)}
                                         >
                                             <option value="phonics">Phonics 4-Books (৳199 Lifetime)</option>
+                                            <option value="how_to_read">How to Read English (৳149 Lifetime)</option>
                                             <option value="oxford_3000">Oxford 3000™ Pack (৳149 Lifetime)</option>
                                             <option value="grammar_pro">Grammar Mastery (৳199/মাস)</option>
                                             <option value="spoken">Spoken English (৳199)</option>
@@ -702,6 +704,7 @@ export default function AdminDashboardPage() {
                                                 className="rounded-xl border border-slate-200 px-3 py-2 text-sm font-bold text-slate-800"
                                             >
                                                 <option value="phonics">Phonics 4-Books Digital Pack</option>
+                                                <option value="how_to_read">How to Read English Digital Pack</option>
                                                 <option value="oxford_3000">Oxford 3000™ Word Pack</option>
                                                 <option value="spoken">Spoken English Pro</option>
                                                 <option value="ielts_spoken">IELTS + Spoken Combo</option>
