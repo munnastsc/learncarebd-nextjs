@@ -538,7 +538,7 @@ export default async function HomePage() {
 
       {/* FLAGSHIP COURSES SECTION */}
       <section id="premium-courses" className="py-10 sm:py-16 bg-white border-y border-slate-200">
-        <div className="mx-auto max-w-6xl px-3.5 sm:px-6 lg:px-8 space-y-7">
+        <div className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 space-y-7">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
               <span className="inline-flex items-center gap-1.5 rounded-full bg-red-50 text-red-700 border border-red-200 px-3 py-1 text-[11px] font-black uppercase">
@@ -587,52 +587,61 @@ export default async function HomePage() {
             </span>
           </Link>
 
-          <div className="grid md:grid-cols-2 gap-6">
-            {(settings.coursesSection?.items || []).map((course, idx) => (
-              <div
-                key={course.id || idx}
-                className="bg-[#FAF9F6] border border-slate-200 hover:border-red-300 rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition flex flex-col"
-              >
-                <div className="aspect-video w-full relative overflow-hidden bg-slate-100">
-                  {idx === 0 && (
-                    <div className="absolute top-0 right-0 bg-red-600 text-white text-[10px] font-black px-4 py-1.5 rounded-bl-xl uppercase z-10 shadow">
-                      Best Value
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+            {(settings.coursesSection?.items || []).map((course, idx) => {
+              const imgSrc =
+                course.id === "oxford3000-mastery" && (!course.image || course.image.includes("wp-content"))
+                  ? "/images/oxford-vocabulary.png?v=2"
+                  : course.image === "/images/ielts.png"
+                    ? "/images/ielts.png?v=2"
+                    : course.image === "/images/bootcamp.png"
+                      ? "/images/bootcamp.png?v=2"
+                      : course.image || "/images/bootcamp.png?v=2";
+
+              return (
+                <Link
+                  key={course.id || idx}
+                  href={course.url || "/courses"}
+                  className="group bg-[#FAF9F6] border border-slate-200 hover:border-red-400 rounded-3xl p-3.5 shadow-xs hover:shadow-lg transition flex flex-col justify-between gap-3"
+                >
+                  <div className="space-y-3">
+                    <div className="relative h-36 sm:h-40 w-full rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80">
+                      {idx === 0 && (
+                        <div className="absolute top-2 left-2 bg-red-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase z-10 shadow">
+                          Best Value
+                        </div>
+                      )}
+                      <img
+                        src={imgSrc}
+                        alt={course.title}
+                        className="w-full h-full object-cover object-center group-hover:scale-105 transition duration-300"
+                      />
                     </div>
-                  )}
-                  <img
-                    src={
-                      course.id === "oxford3000-mastery" && (!course.image || course.image.includes("wp-content"))
-                        ? "/images/oxford-vocabulary.png?v=2"
-                        : course.image === "/images/ielts.png"
-                          ? "/images/ielts.png?v=2"
-                          : course.image === "/images/bootcamp.png"
-                            ? "/images/bootcamp.png?v=2"
-                            : course.image || "/images/bootcamp.png?v=2"
-                    }
-                    alt={course.title}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-                <div className="p-5 sm:p-6 flex flex-col flex-1">
-                  <h3 className="text-lg sm:text-xl font-black text-slate-900 mb-1.5 leading-snug">{course.title}</h3>
-                  <p className="text-xs sm:text-sm text-slate-600 mb-4 flex-1 leading-relaxed">{course.subtitle}</p>
-                  <div className="flex items-center justify-between gap-3 pt-2 border-t border-slate-200/80">
+
+                    <div className="px-1 space-y-1.5">
+                      <h3 className="text-sm sm:text-base font-black text-slate-900 group-hover:text-red-700 leading-snug underline decoration-transparent group-hover:decoration-red-600 transition">
+                        {course.title}
+                      </h3>
+                      <p className="text-xs text-slate-600 leading-relaxed line-clamp-2">
+                        {course.subtitle}
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="px-1 flex items-center justify-between gap-3 pt-2.5 border-t border-slate-200/80">
                     <div className="flex items-baseline gap-2">
-                      <span className="text-2xl sm:text-3xl font-black text-red-600">৳{course.price}</span>
+                      <span className="text-xl sm:text-2xl font-black text-red-600">৳{course.price}</span>
                       {course.originalPrice && (
-                        <span className="line-through text-xs sm:text-sm text-slate-400">৳{course.originalPrice}</span>
+                        <span className="line-through text-xs text-slate-400">৳{course.originalPrice}</span>
                       )}
                     </div>
-                    <Link
-                      href={course.url || "/courses"}
-                      className="inline-flex items-center gap-1.5 bg-slate-900 hover:bg-red-600 text-white px-4 py-2.5 rounded-xl text-xs font-black transition"
-                    >
-                      কোর্স দেখুন <ArrowRight size={14} />
-                    </Link>
+                    <span className="inline-flex items-center gap-1.5 bg-slate-900 group-hover:bg-red-600 text-white px-3.5 py-2 rounded-xl text-xs font-black transition">
+                      কোর্স দেখুন <ArrowRight size={13} />
+                    </span>
                   </div>
-                </div>
-              </div>
-            ))}
+                </Link>
+              );
+            })}
           </div>
         </div>
       </section>
