@@ -990,6 +990,20 @@ export default function ThreeThousandWordsApp() {
                             </div>
 
                             <div className="flex items-center gap-1.5 shrink-0">
+                                <a
+                                    href="/downloads/LearnCare-Oxford-3000.apk"
+                                    download="LearnCare-Oxford-3000.apk"
+                                    className="px-2.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-extrabold transition active:scale-95 inline-flex items-center gap-1"
+                                    title="Android App ডাউনলোড (.apk)"
+                                >
+                                    📱 App
+                                </a>
+                                <a
+                                    href="/courses/oxford-3000-vocabulary-mastery#buy"
+                                    className="hidden sm:inline-flex px-2.5 py-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-[11px] font-extrabold transition active:scale-95"
+                                >
+                                    কিনুন ৳১৪৯
+                                </a>
                                 {studyMode !== 'home' && (
                                     <button
                                         type="button"
@@ -1246,6 +1260,38 @@ export default function ThreeThousandWordsApp() {
                                             <div className="text-xs sm:text-sm font-black text-slate-900">সংরক্ষিত শব্দ</div>
                                             <div className="text-[11px] font-semibold text-slate-500 mt-0.5">{tabCounts.saved}টি বুকমার্ক</div>
                                         </button>
+                                    </div>
+                                </div>
+
+                                {/* Android App Download + Direct Purchase Strip */}
+                                <div className="rounded-2xl border border-emerald-200 bg-gradient-to-r from-emerald-50 via-white to-indigo-50 p-3.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-2xs">
+                                    <div className="flex items-center gap-3">
+                                        <div className="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-xl shrink-0">
+                                            📱
+                                        </div>
+                                        <div>
+                                            <p className="text-xs sm:text-sm font-black text-slate-900">
+                                                LearnCare Android App (অফলাইন ও ফোনে ব্যবহারের জন্য)
+                                            </p>
+                                            <p className="text-[11px] text-slate-600">
+                                                সরাসরি Android APK ডাউনলোড করুন (4.4 MB) অথবা বই / App প্যাকেজ অর্ডার করুন।
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div className="flex flex-wrap items-center gap-2 shrink-0">
+                                        <a
+                                            href="/downloads/LearnCare-Oxford-3000.apk"
+                                            download="LearnCare-Oxford-3000.apk"
+                                            className="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-black transition shadow-xs"
+                                        >
+                                            📥 Android APK ডাউনলোড
+                                        </a>
+                                        <a
+                                            href="/courses/oxford-3000-vocabulary-mastery"
+                                            className="px-3.5 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-black transition shadow-xs"
+                                        >
+                                            💳 প্যাকেজ ও বই কিনুন →
+                                        </a>
                                     </div>
                                 </div>
                             </div>
@@ -2350,6 +2396,22 @@ export default function ThreeThousandWordsApp() {
                                     )}
                                     <div className="lcbd-gate-note">
                                         বইয়ের ভেতরে থাকা Code টাইপ করুন • প্রতিটি Code শুধুমাত্র একজন ব্যবহার করতে পারবেন
+                                    </div>
+
+                                    <div className="mt-4 pt-4 border-t border-slate-200 grid sm:grid-cols-2 gap-2.5">
+                                        <a
+                                            href="/courses/oxford-3000-vocabulary-mastery#buy"
+                                            className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white py-2.5 px-3 text-xs font-black transition text-center"
+                                        >
+                                            💳 কোড কিনুন (৳১৪৯ App / ৳৪০০ বই)
+                                        </a>
+                                        <a
+                                            href="/downloads/LearnCare-Oxford-3000.apk"
+                                            download="LearnCare-Oxford-3000.apk"
+                                            className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white py-2.5 px-3 text-xs font-black transition text-center"
+                                        >
+                                            📱 Android App (.apk) ডাউনলোড
+                                        </a>
                                     </div>
                                 </div>
                             </div>

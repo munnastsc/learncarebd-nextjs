@@ -16,14 +16,17 @@ export interface CourseItem {
  * Resolves a valid local public image path for any course item, repairing legacy/broken URLs.
  */
 export function resolveCourseImage(id?: string, image?: string | null): string {
-    if (id === 'oxford3000-mastery' && (!image || image.includes('wp-content'))) {
-        return '/images/oxford-vocabulary.png?v=2';
+    if (id === 'oxford3000-mastery' || image === '/images/oxford-vocabulary.png' || image === '/images/oxford-vocabulary.png?v=2') {
+        return '/images/oxford-3000-cover.jpg';
     }
-    if (image === '/images/ielts.png') return '/images/ielts.png?v=2';
-    if (image === '/images/bootcamp.png') return '/images/bootcamp.png?v=2';
+    if (id === 'mentorship' || image === '/images/ielts.png' || image === '/images/ielts.png?v=2') {
+        return '/images/mentorship-cover.jpg';
+    }
+    if (id === 'bootcamp' || image === '/images/bootcamp.png' || image === '/images/bootcamp.png?v=2') {
+        return '/images/bootcamp-cover.jpg';
+    }
     if (image && !image.includes('wp-content')) return image;
-    if (id === 'mentorship') return '/images/ielts.png?v=2';
-    return '/images/bootcamp.png?v=2';
+    return '/images/bootcamp-cover.jpg';
 }
 
 export interface HomepageSettings {
@@ -139,7 +142,7 @@ export const DEFAULT_HOMEPAGE_SETTINGS: HomepageSettings = {
                 id: 'mentorship',
                 title: 'One-on-One English Mentorship',
                 subtitle: 'ব্যক্তিগত কেয়ার ও ডেডিকেটেড মেন্টরশিপের মাধ্যমে Speaking, Reading ও Writing দক্ষতা বাড়ানোর স্পেশাল প্রোগ্রাম।',
-                image: '/images/ielts.png',
+                image: '/images/mentorship-cover.jpg',
                 price: '50,000',
                 originalPrice: null,
                 instructor: 'admin',
@@ -152,7 +155,7 @@ export const DEFAULT_HOMEPAGE_SETTINGS: HomepageSettings = {
                 id: 'bootcamp',
                 title: 'Premium Spoken English & Pronunciation Challenge (90-Day Bootcamp)',
                 subtitle: '৯০ দিনের চ্যালেঞ্জে সঠিক ব্রিটিশ উচ্চারণ এবং Smart স্পোকেন English মাস্টার করার স্পেশাল বুটক্যাম্প Course।',
-                image: '/images/bootcamp.png',
+                image: '/images/bootcamp-cover.jpg',
                 price: '10,000',
                 originalPrice: '15,000',
                 instructor: 'admin',
@@ -165,7 +168,7 @@ export const DEFAULT_HOMEPAGE_SETTINGS: HomepageSettings = {
                 id: 'oxford3000-mastery',
                 title: 'Oxford 3000™ Vocabulary Mastery: IPA & Live Strategy Sessions',
                 subtitle: 'আন্তর্জাতিক ব্রিটিশ ফনেটিক্স (IPA) ও বাস্তব ব্যবহারের মাধ্যমে বহুল ব্যবহৃত ৩০০০ শব্দ আয়ত্ত করার Course।',
-                image: '/images/oxford-vocabulary.png',
+                image: '/images/oxford-3000-cover.jpg',
                 price: '149',
                 originalPrice: '2,500',
                 instructor: 'admin',
