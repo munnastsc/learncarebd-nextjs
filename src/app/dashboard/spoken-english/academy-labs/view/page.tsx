@@ -110,7 +110,7 @@ function LabViewerContent() {
 
                     <div className="min-w-0">
                         <div className="flex items-center gap-1.5 sm:gap-2">
-                            <span className="hidden xs:inline-block text-[10px] font-black px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 border border-indigo-200 flex-shrink-0">
+                            <span className="hidden xs:inline-block text-[10px] font-black px-2 py-0.5 rounded-md bg-red-50 text-red-700 border border-red-200 flex-shrink-0">
                                 {activeItem?.badge || 'Master Lab'}
                             </span>
                             <h1 className="text-xs sm:text-sm font-black text-slate-900 truncate">
@@ -193,7 +193,7 @@ function LabViewerContent() {
             <div className="relative flex-1 w-full h-full bg-[#FAF9F6] overflow-hidden">
                 {isLoading && (
                     <div className="absolute inset-0 bg-[#FAF9F6] flex flex-col items-center justify-center gap-3 text-slate-700 z-20">
-                        <div className="w-9 h-9 border-4 border-indigo-600 border-t-transparent rounded-full animate-spin" />
+                        <div className="w-9 h-9 border-4 border-red-600 border-t-transparent rounded-full animate-spin" />
                         <p className="text-xs font-bold text-slate-600 animate-pulse">
                             Interactive Lab লোড হচ্ছে...
                         </p>
@@ -217,7 +217,7 @@ export default function AcademyLabViewPage() {
     return (
         <Suspense fallback={
             <div className="min-h-screen bg-[#FAF9F6] flex items-center justify-center text-slate-700">
-                <div className="w-8 h-8 border-4 border-indigo-600 border-t-transparent rounded-full animate-spin" />
+                <div className="w-8 h-8 border-4 border-red-600 border-t-transparent rounded-full animate-spin" />
             </div>
         }>
             <LabViewerContent />
