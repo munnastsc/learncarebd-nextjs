@@ -1,5 +1,6 @@
 import { prisma } from "../lib/prisma";
 import { getHomepageSettings } from "../lib/homepageSettings";
+import { resolveCourseImage } from "../lib/homepageTypes";
 import { getDynamicPageContent } from "../lib/dynamicPages";
 import Link from "next/link";
 import Navbar from "../components/Navbar";
@@ -589,14 +590,7 @@ export default async function HomePage() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
             {(settings.coursesSection?.items || []).map((course, idx) => {
-              const imgSrc =
-                course.id === "oxford3000-mastery" && (!course.image || course.image.includes("wp-content"))
-                  ? "/images/oxford-vocabulary.png?v=2"
-                  : course.image === "/images/ielts.png"
-                    ? "/images/ielts.png?v=2"
-                    : course.image === "/images/bootcamp.png"
-                      ? "/images/bootcamp.png?v=2"
-                      : course.image || "/images/bootcamp.png?v=2";
+              const imgSrc = resolveCourseImage(course.id, course.image);
 
               return (
                 <Link

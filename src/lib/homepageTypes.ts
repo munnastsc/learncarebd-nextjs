@@ -12,6 +12,20 @@ export interface CourseItem {
     htmlContent?: string;
 }
 
+/**
+ * Resolves a valid local public image path for any course item, repairing legacy/broken URLs.
+ */
+export function resolveCourseImage(id?: string, image?: string | null): string {
+    if (id === 'oxford3000-mastery' && (!image || image.includes('wp-content'))) {
+        return '/images/oxford-vocabulary.png?v=2';
+    }
+    if (image === '/images/ielts.png') return '/images/ielts.png?v=2';
+    if (image === '/images/bootcamp.png') return '/images/bootcamp.png?v=2';
+    if (image && !image.includes('wp-content')) return image;
+    if (id === 'mentorship') return '/images/ielts.png?v=2';
+    return '/images/bootcamp.png?v=2';
+}
+
 export interface HomepageSettings {
     noticeText: string;
     hero: {

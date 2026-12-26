@@ -8,7 +8,7 @@ import {
     Clock, Gift, BookOpen, GraduationCap, Phone, Star, ShieldCheck, 
     Award, Layers, ArrowUpRight, ArrowLeft
 } from 'lucide-react';
-import { CourseItem, DEFAULT_HOMEPAGE_SETTINGS } from '../../../lib/homepageTypes';
+import { CourseItem, DEFAULT_HOMEPAGE_SETTINGS, resolveCourseImage } from '../../../lib/homepageTypes';
 import Navbar from '../../../components/Navbar';
 
 export default function CourseDetailsPage() {
@@ -116,7 +116,7 @@ export default function CourseDetailsPage() {
                         <div className="flex flex-wrap items-center gap-6 pt-6 border-t border-slate-100">
                             <div>
                                 <p className="text-[10px] font-black uppercase tracking-wider text-slate-400">Course Fee</p>
-                                <p className="text-3xl font-black text-emerald-600">৳{courseData?.price || '30,000'} BDT</p>
+                                <p className="text-3xl font-black text-emerald-600">৳{courseData?.price || '50,000'} BDT</p>
                             </div>
                             <div className="h-8 w-px bg-slate-200 hidden sm:block" />
                             <div>
@@ -142,6 +142,9 @@ export default function CourseDetailsPage() {
                         </div>
                     </div>
                 </div>
+                <footer className="mt-12 border-t border-slate-200 bg-white py-6 text-center text-xs text-slate-500">
+                    © 2026 LearnCare Academy. All rights reserved.
+                </footer>
             </div>
         );
     }
@@ -171,7 +174,7 @@ export default function CourseDetailsPage() {
                             <div>
                                 <p className="text-[10px] font-black uppercase tracking-wider text-slate-400">Course Fee</p>
                                 <div className="flex items-baseline gap-2">
-                                    <span className="text-3xl font-black text-emerald-600">৳{courseData?.price || '5,000'} BDT</span>
+                                    <span className="text-3xl font-black text-emerald-600">৳{courseData?.price || '10,000'} BDT</span>
                                     {courseData?.originalPrice && (
                                         <span className="text-sm line-through text-slate-400">৳{courseData.originalPrice}</span>
                                     )}
@@ -204,11 +207,15 @@ export default function CourseDetailsPage() {
 
                 <div className="max-w-4xl mx-auto px-6 pt-8">
                     <div className="bg-white border border-slate-200 rounded-3xl p-8 md:p-12 mb-8 shadow-sm">
-                        {course.image && (
-                            <img src={course.image} alt={course.title} className="w-full h-64 object-cover rounded-2xl mb-6 border border-slate-100" />
+                        {(course.image || course.imageUrl) && (
+                            <img
+                                src={resolveCourseImage(course.id, course.image || course.imageUrl)}
+                                alt={course.title}
+                                className="w-full h-52 object-cover rounded-2xl mb-6 border border-slate-100"
+                            />
                         )}
                         <h1 className="text-2xl md:text-3xl font-black text-slate-950 mb-4">{course.title}</h1>
-                        <p className="text-sm text-slate-600 mb-6">{course.subtitle || course.content}</p>
+                        <p className="text-sm text-slate-600 mb-6">{course.subtitle || (course.content || '').replace(/<[^>]+>/g, ' ').trim()}</p>
 
                         {course.price && (
                             <div className="mb-6 p-4 rounded-2xl bg-emerald-50 border border-emerald-200 inline-block">
@@ -229,6 +236,9 @@ export default function CourseDetailsPage() {
                         </div>
                     </div>
                 </div>
+                <footer className="mt-12 border-t border-slate-200 bg-white py-6 text-center text-xs text-slate-500">
+                    © 2026 LearnCare Academy. All rights reserved.
+                </footer>
             </div>
         );
     }
