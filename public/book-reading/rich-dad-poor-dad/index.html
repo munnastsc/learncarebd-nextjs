@@ -797,45 +797,154 @@
       window.speechSynthesis.speak(utterance);
     }
 
+    const AVAILABLE_AUDIO_SET = new Set(["p0_0_0","p0_1_0","p0_2_0","p0_3_0","p0_3_1","p0_3_2","p0_3_3","p0_3_4","p0_4_0","p0_4_1","p0_4_2","p0_4_3","p0_4_4","p0_4_5","p0_5_0","p0_5_1","p0_5_2","p0_6_0","p0_6_1","p0_7_0","p0_7_1","p10_0_0","p10_1_0","p10_1_1","p10_1_2","p10_1_3","p10_2_0","p10_3_0","p10_3_1","p10_3_2","p10_4_0","p10_4_1","p10_4_2","p10_5_0","p10_5_1","p10_5_2","p10_5_3","p10_5_4","p10_5_5","p10_5_6","p10_6_0","p10_6_1","p10_6_2","p10_6_3","p10_6_4","p10_7_0","p10_7_1","p10_7_2","p10_8_0","p10_8_1","p10_9_0","p10_9_1","p11_0_0","p11_0_1","p11_1_0","p11_1_1","p11_1_2","p11_1_3","p11_1_4","p11_2_0","p11_2_1","p11_2_2","p11_2_3","p11_3_0","p11_3_1","p11_3_2","p11_3_3","p11_3_4","p11_3_5","p11_3_6","p11_3_7","p11_3_8","p11_4_0","p11_4_1","p11_5_0","p11_5_1","p11_5_2","p11_5_3","p11_5_4","p11_5_5","p11_6_0","p11_6_1","p11_6_2","p11_6_3","p11_7_0","p11_7_1","p11_7_2","p11_7_3","p11_8_0","p11_8_1","p11_8_2","p11_9_0","p11_9_1","p12_0_0","p12_0_1","p12_0_2","p12_0_3","p12_0_4","p12_0_5","p12_0_6","p12_1_0","p12_1_1","p12_1_2","p12_1_3","p12_1_4","p12_1_5","p12_2_0","p12_2_1","p12_2_2","p12_3_0","p12_3_1","p12_3_2","p12_3_3","p12_4_0","p12_5_0","p12_6_0","p12_6_1","p12_6_2","p12_6_3","p12_7_0","p12_8_0","p12_8_1","p12_8_2","p12_8_3","p12_9_0","p12_9_1","p13_0_0","p13_0_1","p13_0_2","p13_0_3","p13_0_4","p13_0_5","p13_1_0","p13_1_1","p13_1_2","p13_1_3","p13_1_4","p13_1_5","p13_2_0","p13_2_1","p13_2_2","p13_3_0","p13_3_1","p13_3_2","p13_3_3","p13_4_0","p13_4_1","p13_5_0","p13_5_1","p13_5_2","p13_5_3","p13_5_4","p13_5_5","p13_6_0","p13_6_1","p13_7_0","p13_7_1","p13_7_2","p13_7_3","p14_0_0","p14_0_1","p14_0_2","p14_0_3","p14_1_0","p14_1_1","p14_1_2","p14_1_3","p14_1_4","p14_1_5","p14_1_6","p14_2_0","p14_2_1","p14_2_2","p14_2_3","p14_2_4","p14_2_5","p14_2_6","p14_2_7","p14_2_8","p14_3_0","p14_3_1","p14_3_2","p14_3_3","p14_3_4","p14_3_5","p14_4_0","p14_4_1","p14_4_2","p14_5_0","p14_6_0","p14_7_0","p14_7_1","p14_7_2","p14_7_3","p14_7_4","p14_7_5","p15_0_0","p15_0_1","p15_0_2","p15_0_3","p15_0_4","p15_0_5","p15_1_0","p15_1_1","p15_1_2","p15_1_3","p15_2_0","p15_2_1","p15_2_2","p15_3_0","p15_3_1","p15_3_2","p15_4_0","p15_4_1","p15_4_2","p15_4_3","p15_4_4","p15_5_0","p15_5_1","p15_5_2","p15_6_0","p15_6_1","p15_6_2","p15_6_3","p15_6_4","p15_6_5","p15_6_6","p15_7_0","p15_7_1","p15_7_2","p16_0_0","p16_10_0","p16_11_0","p16_11_1","p16_12_0","p16_12_1","p16_12_2","p16_12_3","p16_1_0","p16_1_1","p16_1_2","p16_2_0","p16_2_1","p16_3_0","p16_4_0","p16_5_0","p16_5_1","p16_6_0","p16_6_1","p16_6_2","p16_7_0","p16_7_1","p16_7_2","p16_8_0","p16_8_1","p16_8_2","p16_9_0","p17_0_0","p17_0_1","p17_0_2","p17_0_3","p17_0_4","p17_0_5","p17_1_0","p17_2_0","p17_2_1","p17_3_0","p17_3_1","p17_3_2","p17_3_3","p17_3_4","p17_3_5","p17_3_6","p17_4_0","p17_4_1","p17_4_2","p17_4_3","p17_4_4","p17_4_5","p17_4_6","p17_4_7","p17_4_8","p17_4_9","p17_5_0","p17_5_1","p17_6_0","p17_6_1","p17_6_2","p17_6_3","p17_6_4","p17_7_0","p17_8_0","p17_8_1","p17_9_0","p17_9_1","p17_9_2","p17_9_3","p17_9_4","p17_9_5","p17_9_6","p17_9_7","p18_0_0","p18_0_1","p18_0_2","p18_0_3","p18_0_4","p18_1_0","p18_1_1","p18_1_2","p18_1_3","p18_1_4","p18_1_5","p18_1_6","p18_2_0","p18_2_1","p18_2_2","p18_2_3","p18_2_4","p18_2_5","p18_2_6","p18_2_7","p18_3_0","p18_3_1","p18_3_2","p18_3_3","p18_4_0","p18_4_1","p18_4_2","p18_4_3","p18_4_4","p18_4_5","p18_4_6","p18_5_0","p18_5_1","p18_5_2","p18_5_3","p18_5_4","p18_5_5","p18_5_6","p18_5_7","p18_5_8","p19_0_0","p19_0_1","p19_0_2","p19_0_3","p19_0_4","p19_1_0","p19_1_1","p19_2_0","p19_2_1","p19_2_2","p19_2_3","p19_3_0","p19_3_1","p19_3_2","p19_3_3","p19_3_4","p19_4_0","p19_4_1","p19_4_2","p19_5_0","p19_5_1","p19_5_2","p19_5_3","p19_5_4","p19_5_5","p19_5_6","p19_6_0","p19_6_1","p19_6_2","p19_6_3","p19_6_4","p19_6_5","p1_0_0","p1_0_1","p1_0_2","p1_1_0","p1_1_1","p1_2_0","p1_2_1","p1_2_2","p1_2_3","p1_3_0","p1_3_1","p1_3_2","p1_3_3","p1_3_4","p1_3_5","p1_4_0","p1_4_1","p1_4_2","p1_4_3","p1_4_4","p1_5_0","p1_5_1","p1_5_2","p1_5_3","p20_0_0","p20_0_1","p20_0_2","p20_1_0","p20_2_0","p20_2_1","p20_2_2","p20_2_3","p20_3_0","p20_3_1","p20_3_2","p20_4_0","p20_4_1","p20_4_2","p20_4_3","p20_5_0","p20_5_1","p20_5_2","p20_6_0","p20_6_1","p20_7_0","p20_7_1","p20_8_0","p20_8_1","p20_9_0","p20_9_1","p20_9_2","p21_0_0","p21_0_1","p21_0_2","p21_0_3","p21_1_0","p21_2_0","p21_2_1","p21_2_2","p21_2_3","p21_2_4","p21_2_5","p21_2_6","p21_3_0","p21_3_1","p21_3_2","p21_3_3","p21_3_4","p21_3_5","p21_4_0","p21_4_1","p21_4_2","p21_4_3","p21_4_4","p21_4_5","p21_4_6","p21_5_0","p21_5_1","p21_6_0","p21_6_1","p21_6_2","p21_6_3","p21_7_0","p21_7_1","p21_7_2","p21_7_3","p21_7_4","p21_7_5","p21_7_6","p22_0_0","p22_0_1","p22_0_2","p22_1_0","p22_1_1","p22_1_2","p22_1_3","p22_1_4","p22_2_0","p22_2_1","p22_3_0","p22_3_1","p22_3_2","p22_3_3","p22_3_4","p22_4_0","p22_4_1","p22_4_2","p22_4_3","p22_4_4","p22_4_5","p22_5_0","p22_5_1","p22_6_0","p22_6_1","p22_7_0","p23_0_0","p23_0_1","p23_0_2","p23_1_0","p23_1_1","p23_2_0","p23_2_1","p23_3_0","p23_3_1","p23_4_0","p23_4_1","p23_4_2","p23_4_3","p23_4_4","p23_4_5","p23_4_6","p23_5_0","p23_5_1","p23_5_2","p23_5_3","p23_6_0","p23_6_1","p23_6_2","p23_6_3","p23_7_0","p23_7_1","p23_7_10","p23_7_2","p23_7_3","p23_7_4","p23_7_5","p23_7_6","p23_7_7","p23_7_8","p23_7_9","p23_8_0","p23_8_1","p24_0_0","p24_0_1","p24_0_2","p24_0_3","p24_0_4","p24_0_5","p24_0_6","p24_1_0","p24_1_1","p24_1_2","p24_1_3","p24_2_0","p24_2_1","p24_2_2","p24_2_3","p24_2_4","p24_2_5","p24_3_0","p24_3_1","p24_3_2","p24_4_0","p24_4_1","p24_4_2","p24_4_3","p24_4_4","p24_4_5","p24_4_6","p24_5_0","p24_5_1","p24_5_2","p24_5_3","p24_5_4","p25_0_0","p25_0_1","p25_1_0","p25_1_1","p25_2_0","p25_3_0","p25_3_1","p25_4_0","p25_4_1","p25_5_0","p25_5_1","p25_5_2","p25_5_3","p25_6_0","p25_6_1","p25_6_2","p25_7_0","p25_7_1","p25_7_2","p25_7_3","p25_7_4","p25_8_0","p25_9_0","p25_9_1","p25_9_2","p26_0_0","p26_0_1","p26_0_2","p26_0_3","p26_1_0","p26_1_1","p26_1_2","p26_2_0","p26_2_1","p26_2_2","p26_2_3","p26_2_4","p26_2_5","p26_3_0","p26_3_1","p26_4_0","p26_4_1","p26_5_0","p26_5_1","p26_6_0","p26_6_1","p26_6_2","p26_6_3","p26_6_4","p26_6_5","p26_7_0","p26_7_1","p26_7_2","p26_7_3","p26_7_4","p26_7_5","p26_7_6","p26_7_7","p26_7_8","p26_8_0","p26_8_1","p26_8_2","p27_0_0","p27_0_1","p27_0_2","p27_1_0","p27_1_1","p27_1_2","p27_1_3","p27_1_4","p27_1_5","p27_1_6","p27_1_7","p27_2_0","p27_2_1","p27_3_0","p27_3_1","p27_4_0","p27_5_0","p27_5_1","p27_5_2","p27_5_3","p27_5_4","p27_6_0","p27_6_1","p27_6_2","p27_6_3","p27_6_4","p27_6_5","p27_7_0","p27_7_1","p27_7_2","p27_7_3","p27_7_4","p27_7_5","p27_7_6","p27_7_7","p27_8_0","p27_8_1","p27_8_2","p27_9_0","p27_9_1","p28_0_0","p28_0_1","p28_1_0","p28_1_1","p28_1_2","p28_1_3","p28_1_4","p28_2_0","p28_2_1","p28_3_0","p28_3_1","p28_3_2","p28_3_3","p28_3_4","p28_3_5","p28_4_0","p28_4_1","p28_4_10","p28_4_2","p28_4_3","p28_4_4","p28_4_5","p28_4_6","p28_4_7","p28_4_8","p28_4_9","p28_5_0","p28_5_1","p28_5_2","p28_5_3","p28_6_0","p28_6_1","p28_6_2","p29_0_0","p29_0_1","p29_0_10","p29_0_2","p29_0_3","p29_0_4","p29_0_5","p29_0_6","p29_0_7","p29_0_8","p29_0_9","p29_1_0","p29_1_1","p29_1_10","p29_1_11","p29_1_12","p29_1_13","p29_1_2","p29_1_3","p29_1_4","p29_1_5","p29_1_6","p29_1_7","p29_1_8","p29_1_9","p29_2_0","p29_2_1","p29_2_2","p29_2_3","p29_3_0","p29_3_1","p29_4_0","p29_4_1","p29_5_0","p29_5_1","p2_0_0","p2_0_1","p2_0_2","p2_0_3","p2_1_0","p2_1_1","p2_1_10","p2_1_11","p2_1_12","p2_1_13","p2_1_2","p2_1_3","p2_1_4","p2_1_5","p2_1_6","p2_1_7","p2_1_8","p2_1_9","p2_2_0","p2_2_1","p2_2_2","p2_2_3","p2_3_0","p2_3_1","p2_3_2","p30_0_0","p30_0_1","p30_0_2","p30_0_3","p30_0_4","p30_10_0","p30_10_1","p30_10_2","p30_10_3","p30_10_4","p30_11_0","p30_11_1","p30_11_2","p30_12_0","p30_12_1","p30_12_2","p30_1_0","p30_2_0","p30_3_0","p30_3_1","p30_4_0","p30_5_0","p30_6_0","p30_6_1","p30_6_2","p30_7_0","p30_8_0","p30_8_1","p30_8_2","p30_8_3","p30_9_0","p30_9_1","p30_9_2","p30_9_3","p30_9_4","p30_9_5","p31_0_0","p31_0_1","p31_1_0","p31_2_0","p31_2_1","p31_2_2","p31_3_0","p31_3_1","p31_3_2","p31_3_3","p31_3_4","p31_3_5","p31_3_6","p31_4_0","p31_4_1","p31_4_2","p31_4_3","p31_5_0","p31_5_1","p31_5_2","p31_5_3","p31_6_0","p31_6_1","p31_6_2","p31_6_3","p31_6_4","p31_6_5","p31_6_6","p31_6_7","p31_7_0","p31_7_1","p31_7_2","p31_7_3","p31_7_4","p32_0_0","p32_1_0","p32_1_1","p32_1_2","p32_2_0","p32_2_1","p32_2_2","p32_3_0","p32_3_1","p32_4_0","p32_4_1","p32_4_10","p32_4_2","p32_4_3","p32_4_4","p32_4_5","p32_4_6","p32_4_7","p32_4_8","p32_4_9","p32_5_0","p32_5_1","p32_6_0","p32_6_1","p32_6_2","p32_7_0","p32_7_1","p32_7_2","p32_7_3","p32_7_4","p33_0_0","p33_1_0","p33_1_1","p33_2_0","p33_2_1","p33_2_2","p33_2_3","p33_2_4","p33_3_0","p33_3_1","p33_3_2","p33_3_3","p33_4_0","p33_4_1","p33_4_10","p33_4_11","p33_4_12","p33_4_13","p33_4_2","p33_4_3","p33_4_4","p33_4_5","p33_4_6","p33_4_7","p33_4_8","p33_4_9","p33_5_0","p33_5_1","p33_6_0","p33_6_1","p33_6_2","p33_6_3","p33_6_4","p33_6_5","p34_0_0","p34_0_1","p34_0_2","p34_0_3","p34_0_4","p34_0_5","p34_0_6","p34_1_0","p34_1_1","p34_1_2","p34_1_3","p34_1_4","p34_1_5","p34_1_6","p34_2_0","p34_2_1","p34_2_2","p34_3_0","p34_3_1","p34_3_2","p34_3_3","p34_3_4","p34_3_5","p34_3_6","p34_3_7","p34_4_0","p34_4_1","p34_4_2","p34_4_3","p34_4_4","p34_4_5","p34_5_0","p34_5_1","p35_0_0","p35_0_1","p35_0_2","p35_1_0","p35_1_1","p35_1_2","p35_1_3","p35_2_0","p35_3_0","p35_3_1","p35_3_2","p35_3_3","p35_3_4","p35_4_0","p35_4_1","p35_4_2","p35_4_3","p35_4_4","p35_4_5","p35_4_6","p35_4_7","p35_5_0","p35_5_1","p35_5_2","p35_5_3","p35_6_0","p35_6_1","p35_6_2","p35_6_3","p35_6_4","p35_6_5","p35_6_6","p35_7_0","p35_7_1","p36_0_0","p36_0_1","p36_0_2","p36_0_3","p36_0_4","p36_0_5","p36_0_6","p36_0_7","p36_0_8","p36_1_0","p36_1_1","p36_1_2","p36_1_3","p36_1_4","p36_2_0","p36_2_1","p36_2_2","p36_2_3","p36_2_4","p36_3_0","p36_3_1","p36_4_0","p36_4_1","p36_5_0","p36_6_0","p36_7_0","p36_7_1","p37_0_0","p37_0_1","p37_0_2","p37_0_3","p37_0_4","p37_0_5","p37_1_0","p37_1_1","p37_2_0","p37_2_1","p37_3_0","p37_3_1","p37_3_2","p37_4_0","p37_4_1","p37_4_2","p37_4_3","p37_4_4","p37_5_0","p37_5_1","p37_5_2","p37_6_0","p37_6_1","p37_6_2","p37_6_3","p37_6_4","p37_6_5","p37_6_6","p38_0_0","p38_0_1","p38_1_0","p38_1_1","p38_1_2","p38_1_3","p38_2_0","p38_2_1","p38_2_2","p38_2_3","p38_2_4","p38_3_0","p38_3_1","p38_3_2","p38_3_3","p38_3_4","p38_3_5","p38_3_6","p38_3_7","p38_3_8","p38_4_0","p39_0_0","p39_1_0","p39_2_0","p39_3_0","p39_4_0","p39_4_1","p39_4_2","p39_4_3","p39_5_0","p39_5_1","p39_5_2","p39_5_3","p39_5_4","p39_5_5","p39_5_6","p39_5_7","p39_6_0","p39_6_1","p39_6_2","p39_6_3","p39_6_4","p39_6_5","p39_6_6","p3_0_0","p3_0_1","p3_1_0","p3_1_1","p3_2_0","p3_3_0","p3_3_1","p3_3_2","p3_4_0","p3_4_1","p3_5_0","p3_6_0","p3_6_1","p3_6_2","p3_6_3","p3_6_4","p3_6_5","p3_6_6","p3_7_0","p3_7_1","p3_7_2","p3_8_0","p3_8_1","p3_8_2","p3_8_3","p40_0_0","p40_1_0","p40_1_1","p40_1_2","p40_1_3","p40_1_4","p40_1_5","p40_2_0","p40_2_1","p40_2_2","p40_2_3","p40_2_4","p40_2_5","p40_2_6","p40_2_7","p40_2_8","p41_0_0","p41_0_1","p41_0_2","p41_0_3","p41_0_4","p41_1_0","p41_1_1","p41_1_2","p41_1_3","p41_1_4","p41_2_0","p41_2_1","p41_2_2","p41_3_0","p41_3_1","p41_3_2","p41_4_0","p41_4_1","p41_5_0","p41_5_1","p41_5_2","p41_6_0","p41_6_1","p41_6_2","p41_6_3","p42_0_0","p42_1_0","p42_1_1","p42_1_2","p42_2_0","p42_3_0","p42_3_1","p42_3_2","p42_4_0","p42_4_1","p42_5_0","p42_5_1","p42_5_2","p42_6_0","p42_7_0","p42_7_1","p42_8_0","p42_8_1","p42_8_2","p42_8_3","p43_0_0","p43_1_0","p43_1_1","p43_1_2","p43_1_3","p43_1_4","p43_2_0","p43_2_1","p43_3_0","p43_3_1","p43_3_2","p43_4_0","p43_4_1","p43_4_2","p43_4_3","p43_4_4","p43_4_5","p43_5_0","p43_5_1","p43_6_0","p43_6_1","p43_6_2","p43_6_3","p43_6_4","p43_6_5","p43_7_0","p43_7_1","p43_8_0","p43_9_0","p43_9_1","p43_9_2","p43_9_3","p44_0_0","p44_0_1","p44_1_0","p44_2_0","p44_2_1","p44_2_2","p44_2_3","p44_3_0","p44_3_1","p44_3_2","p44_4_0","p44_4_1","p44_5_0","p44_5_1","p44_5_2","p44_5_3","p44_5_4","p44_5_5","p44_5_6","p44_5_7","p44_6_0","p44_6_1","p44_6_2","p44_7_0","p44_7_1","p45_0_0","p45_1_0","p45_2_0","p45_3_0","p45_4_0","p45_5_0","p45_6_0","p45_7_0","p45_7_1","p45_7_2","p45_7_3","p45_7_4","p45_8_0","p45_8_1","p46_0_0","p46_1_0","p46_2_0","p46_3_0","p46_4_0","p46_5_0","p46_6_0","p46_7_0","p46_7_1","p46_7_2","p46_7_3","p46_7_4","p46_7_5","p46_8_0","p46_8_1","p46_8_2","p46_8_3","p47_0_0","p47_0_1","p47_0_2","p47_0_3","p47_0_4","p47_0_5","p47_1_0","p47_2_0","p47_3_0","p47_4_0","p47_5_0","p47_6_0","p47_7_0","p47_8_0","p47_9_0","p48_0_0","p48_10_0","p48_1_0","p48_2_0","p48_3_0","p48_4_0","p48_5_0","p48_6_0","p48_7_0","p48_8_0","p48_9_0","p49_0_0","p49_1_0","p49_2_0","p49_3_0","p49_4_0","p49_5_0","p49_6_0","p49_7_0","p49_8_0","p49_9_0","p4_0_0","p4_0_1","p4_1_0","p4_1_1","p4_1_2","p4_1_3","p4_1_4","p4_1_5","p4_1_6","p4_1_7","p4_2_0","p4_2_1","p4_3_0","p4_4_0","p4_4_1","p4_4_2","p4_5_0","p4_5_1","p4_5_2","p4_5_3","p4_6_0","p4_6_1","p4_6_2","p4_6_3","p4_6_4","p4_6_5","p4_7_0","p4_7_1","p5_0_0","p5_0_1","p5_0_2","p5_10_0","p5_11_0","p5_1_0","p5_2_0","p5_3_0","p5_4_0","p5_5_0","p5_6_0","p5_7_0","p5_8_0","p5_8_1","p5_9_0","p6_0_0","p6_0_1","p6_0_2","p6_1_0","p6_1_1","p6_1_2","p6_2_0","p6_2_1","p6_2_2","p6_2_3","p6_3_0","p6_3_1","p6_3_2","p6_3_3","p7_0_0","p7_1_0","p7_2_0","p7_3_0","p7_4_0","p7_4_1","p7_4_2","p7_5_0","p7_5_1","p7_5_2","p7_6_0","p7_6_1","p7_6_2","p7_6_3","p7_7_0","p7_7_1","p7_7_2","p7_7_3","p7_7_4","p7_7_5","p7_7_6","p7_7_7","p8_0_0","p8_0_1","p8_0_2","p8_1_0","p8_1_1","p8_1_2","p8_1_3","p8_2_0","p8_2_1","p8_2_2","p8_2_3","p8_3_0","p8_4_0","p8_4_1","p8_4_2","p8_4_3","p8_4_4","p8_5_0","p8_5_1","p8_5_2","p8_5_3","p8_6_0","p8_6_1","p8_6_10","p8_6_2","p8_6_3","p8_6_4","p8_6_5","p8_6_6","p8_6_7","p8_6_8","p8_6_9","p9_0_0","p9_0_1","p9_0_2","p9_0_3","p9_1_0","p9_1_1","p9_1_2","p9_2_0","p9_2_1","p9_2_2","p9_2_3","p9_2_4","p9_3_0","p9_3_1","p9_3_2","p9_4_0","p9_4_1","p9_4_2","p9_4_3","p9_5_0","p9_5_1","p9_5_2","p9_6_0","p9_6_1","p9_6_2","p9_6_3","p9_6_4","p9_6_5"]);
+    const AUDIO_BLOB_CACHE = new Map();
+    const AUDIO_INFLIGHT = new Map();
+    const MAX_AUDIO_CACHE = 140;
+    let activePlayToken = 0;
+
+    function getAudioKey(page, para, sent) {
+      return `p${page}_${para}_${sent}`;
+    }
+
+    function ensureAudioBlob(audioKey) {
+      if (!AVAILABLE_AUDIO_SET.has(audioKey)) return Promise.resolve(null);
+      if (AUDIO_BLOB_CACHE.has(audioKey)) {
+        const url = AUDIO_BLOB_CACHE.get(audioKey);
+        AUDIO_BLOB_CACHE.delete(audioKey);
+        AUDIO_BLOB_CACHE.set(audioKey, url);
+        return Promise.resolve(url);
+      }
+      if (AUDIO_INFLIGHT.has(audioKey)) return AUDIO_INFLIGHT.get(audioKey);
+
+      const promise = fetch(`audio/${audioKey}.mp3`)
+        .then((res) => {
+          if (!res.ok) throw new Error('Audio fetch failed');
+          return res.blob();
+        })
+        .then((blob) => {
+          const objUrl = URL.createObjectURL(blob);
+          AUDIO_BLOB_CACHE.set(audioKey, objUrl);
+          if (AUDIO_BLOB_CACHE.size > MAX_AUDIO_CACHE) {
+            const oldestKey = AUDIO_BLOB_CACHE.keys().next().value;
+            if (oldestKey) {
+              const oldUrl = AUDIO_BLOB_CACHE.get(oldestKey);
+              AUDIO_BLOB_CACHE.delete(oldestKey);
+              if (oldUrl) URL.revokeObjectURL(oldUrl);
+            }
+          }
+          AUDIO_INFLIGHT.delete(audioKey);
+          return objUrl;
+        })
+        .catch(() => {
+          AUDIO_INFLIGHT.delete(audioKey);
+          return null;
+        });
+
+      AUDIO_INFLIGHT.set(audioKey, promise);
+      return promise;
+    }
+
+    function collectPageAudioKeys(pageIdx, limit = 999) {
+      const pageData = BOOK_PAGES[pageIdx];
+      if (!pageData) return [];
+      const out = [];
+      for (let p = 0; p < pageData.paragraphs.length; p++) {
+        const sents = pageData.paragraphs[p].sentences;
+        for (let s = 0; s < sents.length; s++) {
+          const key = getAudioKey(pageIdx, p, s);
+          if (AVAILABLE_AUDIO_SET.has(key) && !AUDIO_BLOB_CACHE.has(key)) {
+            out.push(key);
+            if (out.length >= limit) return out;
+          }
+        }
+      }
+      return out;
+    }
+
+    let prefetchRunId = 0;
+    function prefetchPageAudio(pageIdx) {
+      const runId = ++prefetchRunId;
+      const queue = [
+        ...collectPageAudioKeys(pageIdx, 60),
+        ...collectPageAudioKeys(pageIdx + 1, 4),
+      ];
+      if (queue.length === 0) return;
+
+      let cursor = 0;
+      const workers = Math.min(4, queue.length);
+      async function worker() {
+        while (cursor < queue.length && runId === prefetchRunId) {
+          const key = queue[cursor++];
+          await ensureAudioBlob(key);
+        }
+      }
+      for (let i = 0; i < workers; i++) worker();
+    }
+
     let currentAudio = null;
     let pageQueueCancelled = false;
 
+    function speakWithTtsFallback(text, rate, onEnded, token) {
+      if (!('speechSynthesis' in window)) {
+        if (onEnded && !pageQueueCancelled && token === activePlayToken) onEnded();
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = 'en-GB';
+      utterance.rate = rate;
+      utterance.pitch = 1;
+      const voices = window.speechSynthesis.getVoices();
+      const enVoice = voices.find((v) => v.lang === 'en-GB') || voices.find((v) => v.lang.startsWith('en'));
+      if (enVoice) utterance.voice = enVoice;
+      utterance.onend = () => {
+        if (onEnded && !pageQueueCancelled && token === activePlayToken) onEnded();
+      };
+      window.speechSynthesis.speak(utterance);
+    }
+
     function playSentenceAudio(page, para, sent, text, rate = 1.0, onEnded = null) {
       stopSpeech(false);
-      const audioPath = `audio/p${page}_${para}_${sent}.mp3`;
-      const audio = new Audio(audioPath);
-      audio.playbackRate = rate;
-      currentAudio = audio;
+      const token = ++activePlayToken;
+      const audioKey = getAudioKey(page, para, sent);
 
-      audio.onended = () => {
-        if (currentAudio === audio) currentAudio = null;
-        if (onEnded && !pageQueueCancelled) onEnded();
-      };
+      if (!AVAILABLE_AUDIO_SET.has(audioKey)) {
+        speakWithTtsFallback(text, rate, onEnded, token);
+        return;
+      }
 
-      audio.onerror = () => {
-        if (currentAudio === audio) currentAudio = null;
-        // Fallback to browser TTS if cloned .mp3 is not generated yet
-        if (!('speechSynthesis' in window)) {
-          if (onEnded && !pageQueueCancelled) onEnded();
-          return;
-        }
-        window.speechSynthesis.cancel();
-        const utterance = new SpeechSynthesisUtterance(text);
-        utterance.lang = 'en-GB';
-        utterance.rate = rate;
-        utterance.pitch = 1;
-        const voices = window.speechSynthesis.getVoices();
-        const enVoice = voices.find((v) => v.lang === 'en-GB') || voices.find((v) => v.lang.startsWith('en'));
-        if (enVoice) utterance.voice = enVoice;
-        utterance.onend = () => {
-          if (onEnded && !pageQueueCancelled) onEnded();
+      const cachedUrl = AUDIO_BLOB_CACHE.get(audioKey);
+      const startPlay = (src) => {
+        if (token !== activePlayToken) return;
+        const audio = new Audio(src);
+        audio.playbackRate = rate;
+        currentAudio = audio;
+
+        audio.onended = () => {
+          if (currentAudio === audio) currentAudio = null;
+          if (onEnded && !pageQueueCancelled && token === activePlayToken) onEnded();
         };
-        window.speechSynthesis.speak(utterance);
+
+        audio.onerror = () => {
+          if (currentAudio === audio) currentAudio = null;
+          speakWithTtsFallback(text, rate, onEnded, token);
+        };
+
+        audio.play().catch(() => {
+          if (audio.onerror) audio.onerror();
+        });
       };
 
-      audio.play().catch(() => {
-        if (audio.onerror) audio.onerror();
-      });
+      if (cachedUrl) {
+        startPlay(cachedUrl);
+      } else {
+        ensureAudioBlob(audioKey).then((blobUrl) => {
+          if (token !== activePlayToken) return;
+          if (blobUrl) startPlay(blobUrl);
+          else speakWithTtsFallback(text, rate, onEnded, token);
+        });
+      }
     }
 
     function speakSelected(rate) {
@@ -867,6 +976,7 @@
     }
 
     function stopSpeech(cancelQueue = true) {
+      activePlayToken++;
       if (cancelQueue) pageQueueCancelled = true;
       if (currentAudio) {
         currentAudio.pause();
@@ -880,38 +990,63 @@
 
     function playChunkAudio(chunkText, startRatio, endRatio, rate = 0.85) {
       stopSpeech(true);
+      const token = ++activePlayToken;
       const { page, para, sent } = selectedSentenceRef;
-      const audioPath = `audio/p${page}_${para}_${sent}.mp3`;
-      const audio = new Audio(audioPath);
-      audio.playbackRate = rate;
-      currentAudio = audio;
+      const audioKey = getAudioKey(page, para, sent);
 
-      let endTime = null;
-      audio.addEventListener('loadedmetadata', () => {
-        if (!isFinite(audio.duration) || audio.duration <= 0) return;
-        const startTime = Math.max(0, audio.duration * startRatio - 0.08);
-        endTime = Math.min(audio.duration, audio.duration * endRatio + 0.12);
-        audio.currentTime = startTime;
-        audio.play().catch(() => speakText(chunkText, rate));
-      });
-
-      audio.addEventListener('timeupdate', () => {
-        if (endTime !== null && audio.currentTime >= endTime) {
-          audio.pause();
-          if (currentAudio === audio) currentAudio = null;
-        }
-      });
-
-      audio.onended = () => {
-        if (currentAudio === audio) currentAudio = null;
-      };
-
-      audio.onerror = () => {
-        if (currentAudio === audio) currentAudio = null;
+      if (!AVAILABLE_AUDIO_SET.has(audioKey)) {
         speakText(chunkText, rate);
+        return;
+      }
+
+      const startChunkPlay = (src) => {
+        if (token !== activePlayToken) return;
+        const audio = new Audio(src);
+        audio.playbackRate = rate;
+        currentAudio = audio;
+
+        let endTime = null;
+        const playSlice = () => {
+          if (!isFinite(audio.duration) || audio.duration <= 0) return;
+          const startTime = Math.max(0, audio.duration * startRatio - 0.08);
+          endTime = Math.min(audio.duration, audio.duration * endRatio + 0.12);
+          audio.currentTime = startTime;
+          audio.play().catch(() => speakText(chunkText, rate));
+        };
+
+        if (audio.readyState >= 1) {
+          playSlice();
+        } else {
+          audio.addEventListener('loadedmetadata', playSlice, { once: true });
+        }
+
+        audio.addEventListener('timeupdate', () => {
+          if (endTime !== null && audio.currentTime >= endTime) {
+            audio.pause();
+            if (currentAudio === audio) currentAudio = null;
+          }
+        });
+
+        audio.onended = () => {
+          if (currentAudio === audio) currentAudio = null;
+        };
+
+        audio.onerror = () => {
+          if (currentAudio === audio) currentAudio = null;
+          speakText(chunkText, rate);
+        };
       };
 
-      audio.load();
+      const cachedUrl = AUDIO_BLOB_CACHE.get(audioKey);
+      if (cachedUrl) {
+        startChunkPlay(cachedUrl);
+      } else {
+        ensureAudioBlob(audioKey).then((blobUrl) => {
+          if (token !== activePlayToken) return;
+          if (blobUrl) startChunkPlay(blobUrl);
+          else speakText(chunkText, rate);
+        });
+      }
     }
 
     function formatChunkingPills(chunkStr) {
@@ -981,6 +1116,7 @@
     const _origRenderPage = renderPage;
     renderPage = function(pageIdx) {
       _origRenderPage(pageIdx);
+      prefetchPageAudio(pageIdx);
       const inp = document.getElementById('pageJumpInput');
       if (inp) {
         inp.max = BOOK_PAGES.length;

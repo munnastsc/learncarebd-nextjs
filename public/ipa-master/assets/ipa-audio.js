@@ -3,6 +3,28 @@
   const player = new Audio();
   let audioEnabled = true;
   let audioCtx = null;
+  const blobCache = new Map();
+  const inflight = new Map();
+
+  function preloadBlob(src) {
+    if (blobCache.has(src)) return Promise.resolve(blobCache.get(src));
+    if (inflight.has(src)) return inflight.get(src);
+    const p = fetch(src)
+      .then((r) => (r.ok ? r.blob() : null))
+      .then((b) => {
+        inflight.delete(src);
+        if (!b) return null;
+        const u = URL.createObjectURL(b);
+        blobCache.set(src, u);
+        return u;
+      })
+      .catch(() => {
+        inflight.delete(src);
+        return null;
+      });
+    inflight.set(src, p);
+    return p;
+  }
 
   function playChime(ok) {
     try {
@@ -28,12 +50,20 @@
     if (!audioEnabled) return;
     clearHi();
     if (el) el.classList.add('speaking-now');
-    player.pause();
-    player.currentTime = 0;
-    player.src = src;
-    player.onended = () => clearHi();
-    player.onerror = () => clearHi();
-    player.play().catch(() => clearHi());
+    const cached = blobCache.get(src);
+    const start = (resolved) => {
+      player.pause();
+      player.currentTime = 0;
+      player.src = resolved;
+      player.onended = () => clearHi();
+      player.onerror = () => clearHi();
+      player.play().catch(() => clearHi());
+    };
+    if (cached) {
+      start(cached);
+    } else {
+      preloadBlob(src).then((u) => start(u || src));
+    }
   }
 
   function speakSentence(text, el) {

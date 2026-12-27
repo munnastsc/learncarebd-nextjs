@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { Lock, Play, Sparkles, Volume2 } from 'lucide-react';
 
@@ -209,24 +209,68 @@ export default function IpaCoursePreviewWidget({ buyHref = '#buy' }: { buyHref?:
     const [activeSlug, setActiveSlug] = useState<string>(DEMO_SOUNDS[0].slug);
     const [playingToken, setPlayingToken] = useState<string>('');
     const audioRef = useRef<HTMLAudioElement | null>(null);
+    const blobCacheRef = useRef<Map<string, string>>(new Map());
+    const inflightRef = useRef<Map<string, Promise<string | null>>>(new Map());
 
     const active = DEMO_SOUNDS.find((s) => s.slug === activeSlug) || DEMO_SOUNDS[0];
 
+    const preloadSrc = (src: string): Promise<string | null> => {
+        const cached = blobCacheRef.current.get(src);
+        if (cached) return Promise.resolve(cached);
+        const inflight = inflightRef.current.get(src);
+        if (inflight) return inflight;
+        const p = fetch(src)
+            .then((r) => (r.ok ? r.blob() : null))
+            .then((blob) => {
+                inflightRef.current.delete(src);
+                if (!blob) return null;
+                const url = URL.createObjectURL(blob);
+                blobCacheRef.current.set(src, url);
+                return url;
+            })
+            .catch(() => {
+                inflightRef.current.delete(src);
+                return null;
+            });
+        inflightRef.current.set(src, p);
+        return p;
+    };
+
+    useEffect(() => {
+        // Prefetch 6 demo phonemes + active sound's 8 words so clicks play instantaneously
+        for (const s of DEMO_SOUNDS) {
+            preloadSrc(`/ipa-master/assets/ipa_sounds/${s.slug}.mp3`);
+        }
+        for (const [word] of active.words) {
+            const slug = word.toLowerCase().replace(/[^a-z]/g, '');
+            if (slug) preloadSrc(`/ipa-master/assets/words/${slug}.mp3`);
+        }
+    }, [active]);
+
     const playAudioFile = (src: string, token: string) => {
         setPlayingToken(token);
-        try {
-            if (!audioRef.current) {
-                audioRef.current = new Audio();
+        const start = (resolvedSrc: string) => {
+            try {
+                if (!audioRef.current) {
+                    audioRef.current = new Audio();
+                }
+                const player = audioRef.current;
+                player.pause();
+                player.currentTime = 0;
+                player.src = resolvedSrc;
+                player.onended = () => setPlayingToken('');
+                player.onerror = () => setPlayingToken('');
+                player.play().catch(() => setPlayingToken(''));
+            } catch {
+                setPlayingToken('');
             }
-            const player = audioRef.current;
-            player.pause();
-            player.currentTime = 0;
-            player.src = src;
-            player.onended = () => setPlayingToken('');
-            player.onerror = () => setPlayingToken('');
-            player.play().catch(() => setPlayingToken(''));
-        } catch {
-            setPlayingToken('');
+        };
+
+        const cached = blobCacheRef.current.get(src);
+        if (cached) {
+            start(cached);
+        } else {
+            preloadSrc(src).then((blobUrl) => start(blobUrl || src));
         }
     };
 
