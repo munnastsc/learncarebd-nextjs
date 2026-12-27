@@ -232,10 +232,14 @@ export default async function HomePage() {
 
       {/* Custom Dynamic Menu Links Strip */}
       {menuLinks.length > 0 && (
-        <div className="bg-white border-b border-slate-200 px-4 py-2">
-          <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-center gap-4 text-xs font-bold text-slate-700">
+        <div className="bg-white border-b border-slate-200 px-3 sm:px-4 py-2.5">
+          <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-xs font-bold text-slate-800">
             {menuLinks.map((link) => (
-              <a key={link.id} href={link.url} className="hover:text-red-600 transition">
+              <a
+                key={link.id}
+                href={link.url}
+                className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-red-50 active:bg-red-100 text-slate-800 hover:text-red-700 border border-slate-200/80 hover:border-red-200 transition touch-manipulation"
+              >
                 {link.label}
               </a>
             ))}
@@ -332,7 +336,7 @@ export default async function HomePage() {
       </section>
 
       {/* 4 MAIN INTERACTIVE PILLARS (EVERY HIGHLIGHTED BULLET IS DIRECTLY CLICKABLE) */}
-      <section className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 -mt-6 relative z-20 pb-10">
+      <section id="services" className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 -mt-6 relative z-20 pb-10 scroll-mt-20">
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-5">
           {FOUR_PILLARS.map((pillar) => (
             <div
@@ -399,7 +403,7 @@ export default async function HomePage() {
       </section>
 
       {/* BOOKS & FREE DIGITAL PACKS SHOWCASE */}
-      <section className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 pb-10 sm:pb-12">
+      <section id="books" className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 pb-10 sm:pb-12 scroll-mt-20">
         <div className="rounded-3xl border border-red-200/80 bg-white p-4 sm:p-6 shadow-xs space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
