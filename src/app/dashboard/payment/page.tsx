@@ -64,6 +64,25 @@ const PLANS = {
         ],
         notIncluded: ['Phonics 4 Books', 'IELTS AI Tutor'],
     },
+    ipa_phonetics: {
+        id: 'ipa_phonetics',
+        name: 'IPA 44 Sounds & Phonetics Master',
+        price: 199,
+        original: 550,
+        periodLabel: '/একবার (Lifetime)',
+        color: 'from-red-600 to-rose-700',
+        borderColor: 'border-red-300',
+        bgColor: 'bg-red-50',
+        badgeColor: 'bg-red-100 text-red-800',
+        badge: '🎙️ 44 IPA + 3D Studio',
+        features: [
+            { icon: BookOpen, text: '৭৮ পৃষ্ঠার সম্পূর্ণ IPA ও British Phonetics বই (অডিও-সহ)' },
+            { icon: Mic, text: '৪৪টি ৩-ধাপের 3D মুখ-জিহ্বা চিত্র + ৮৮০ শব্দের UK স্টুডিও অডিও' },
+            { icon: Layers, text: '44 IPA Classifier + ৫টি লাইভ Phonetics Practice গেম' },
+            { icon: Sparkles, text: 'একবার পেমেন্টে (৳৫৫০ → ৳১৯৯) আজীবন আনলক!' },
+        ],
+        notIncluded: ['Spoken Pro ১০০ Modules', 'IELTS AI Tutor'],
+    },
     spoken: {
         id: 'spoken',
         name: 'Spoken English',
@@ -135,6 +154,7 @@ function PaymentContent() {
         if (key === 'phonics') return 'phonics';
         if (key === 'how_to_read') return 'how_to_read';
         if (key === 'oxford_3000') return 'oxford_3000';
+        if (key === 'ipa_phonetics') return 'ipa_phonetics';
         if (key === 'unlimited_chat') return 'unlimited_chat';
         if (key === 'ielts_spoken') return 'ielts_spoken';
         return 'spoken';

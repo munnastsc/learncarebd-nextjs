@@ -80,6 +80,27 @@ export default async function BooksGallery() {
                         </div>
                     </Link>
 
+                    {/* Flagship IPA 44 Sounds & Phonetics 78-Page Book + Free Online Course */}
+                    <Link href="/books/ipa-phonetics-master" className="bg-white rounded-2xl shadow-lg border-2 border-red-200 overflow-hidden hover:shadow-xl transition group flex flex-col block">
+                        <div className="bg-gradient-to-br from-red-50 via-white to-teal-50 aspect-[4/3] flex items-center justify-center p-5 relative">
+                            <span className="absolute top-3 left-3 z-10 bg-red-600 text-white text-[10px] font-black px-2.5 py-1 rounded-full">🎁 ফ্রি 3D IPA Course</span>
+                            <img src="/ipa-master/assets/mouth_3d/anatomy_master.png" alt="IPA 44 Sounds & British Phonetics Book" className="h-full object-contain drop-shadow-xl group-hover:scale-105 transition duration-500 rounded-lg" />
+                        </div>
+                        <div className="p-6 flex flex-col flex-1">
+                            <div className="flex items-center gap-2 mb-3 text-red-700 text-sm font-bold">
+                                <BookOpen size={16} /> <span>78 Pages · 8 Modules · 44 IPA</span>
+                            </div>
+                            <h3 className="text-xl font-bold text-slate-900 mb-2">IPA 44 Sounds &amp; British Phonetics Master Book</h3>
+                            <p className="text-slate-500 text-sm mb-6 flex-1">৪৪টি ব্রিটিশ IPA ধ্বনি, ৩-ধাপের 3D মুখ-জিহ্বা চিত্র ও ৮৮০ শব্দ — প্রিন্ট বই নিলেই অনলাইন 3D IPA স্টুডিও ফ্রি!</p>
+                            <div className="flex items-center justify-between mt-auto">
+                                <div className="text-accent font-black text-2xl">৳ ৫৫০</div>
+                                <span className="bg-red-600 hover:bg-red-700 text-white px-5 py-2.5 rounded-lg text-sm font-bold transition flex items-center gap-2">
+                                    অর্ডার ও ডেমো <ArrowRight size={16} />
+                                </span>
+                            </div>
+                        </div>
+                    </Link>
+
                     {/* The original hardcoded 3000 words book - keeping it visible in the gallery */}
                     <Link href="/books/3000-words" className="bg-white rounded-2xl shadow-lg border border-slate-100 overflow-hidden hover:shadow-xl transition group flex flex-col block">
                         <div className="bg-slate-100 aspect-[4/3] flex items-center justify-center p-8">

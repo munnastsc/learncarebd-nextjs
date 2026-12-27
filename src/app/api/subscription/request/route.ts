@@ -11,6 +11,7 @@ const PLAN_LABELS: Record<string, string> = {
     phonics: 'Phonics 4-Books Combo (৳199 One-Time | নিয়মিত ৳999)',
     how_to_read: 'How to Read English Digital Pack (৳149 One-Time | বই ৳450)',
     oxford_3000: 'Oxford 3000™ Audio Word Pack (৳149 One-Time)',
+    ipa_phonetics: 'IPA 44 Sounds & British Phonetics Master (৳199 Lifetime | প্রিন্ট বই ৳550)',
     grammar_pro: 'Grammar Mastery Edition (৳199)',
     spoken: 'Spoken English (৳199)',
     ielts_spoken: 'IELTS + Spoken English (৳499)',

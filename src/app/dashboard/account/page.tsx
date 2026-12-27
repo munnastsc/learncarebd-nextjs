@@ -71,6 +71,7 @@ interface AccountMeResponse {
 }
 
 const ORDERED_SHOWCASE_IDS: ProductId[] = [
+    'ipa_phonetics',
     'phonics',
     'how_to_read',
     'oxford_3000',

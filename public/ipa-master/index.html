@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnCare Academy — Online Interactive IPA 44 Sounds &amp; British Phonetics Academy</title>
+  <link rel="stylesheet" href="assets/ipa-course.css">
+  <style>
+    .site-nav {
+      position: sticky; top: 0; z-index: 1000;
+      background: linear-gradient(90deg, #7F1D1D 0%, #B91C1C 48%, #0F766E 100%);
+      border-bottom: 3px solid #FBBF24;
+      padding: 10px 18px;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.22);
+    }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF; }
+    .nav-logo {
+      width: 38px; height: 38px; border-radius: 11px;
+      background: linear-gradient(135deg, #FBBF24, #EA580C);
+      display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 0.95rem; color: #fff;
+      flex-shrink: 0;
+    }
+    .nav-brand strong { font-family: 'Fredoka', sans-serif; font-size: 1.08rem; display: block; line-height: 1.1; }
+    .nav-brand small { font-size: 0.74rem; color: #FEF3C7; display: block; }
+    .nav-links { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .nav-pill {
+      padding: 7px 13px; border-radius: 20px; font-weight: 800; font-size: 0.84rem;
+      text-decoration: none; color: #111827; background: rgba(255,255,255,0.95);
+      border: 1.5px solid rgba(255,255,255,0.35); transition: all 0.15s ease; white-space: nowrap;
+    }
+    .nav-pill:hover, .nav-pill.active { background: #FBBF24; color: #7F1D1D; border-color: #FEF3C7; transform: translateY(-1px); }
+
+    .ipa-hub-hero {
+      background:
+        radial-gradient(circle at 18% 20%, rgba(251,191,36,0.24) 0%, transparent 40%),
+        radial-gradient(circle at 82% 80%, rgba(16,185,129,0.24) 0%, transparent 44%),
+        linear-gradient(125deg, #7F1D1D 0%, #C81E3A 44%, #0F766E 100%);
+      color: #FFFFFF; padding: 34px 18px 54px; text-align: center;
+      border-bottom: 6px solid #FBBF24; box-shadow: 0 14px 40px rgba(127,29,29,0.28);
+    }
+    .hero-inner { max-width: 1040px; margin: 0 auto; }
+    .seal {
+      display: inline-block; background: rgba(255,255,255,0.14); border: 1.5px solid #FDE68A;
+      padding: 6px 18px; border-radius: 30px; font-weight: 800; color: #FEF3C7; font-size: 0.84rem; margin-bottom: 12px;
+    }
+    .ipa-hub-hero h1 { font-family: 'Fredoka', sans-serif; font-size: clamp(1.7rem, 4.4vw, 3.1rem); line-height: 1.08; }
+    .ipa-hub-hero .sub-bn { font-size: clamp(0.98rem, 2.2vw, 1.18rem); color: #FEF08A; font-weight: 700; margin-top: 8px; }
+    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 10px; max-width: 900px; margin: 18px auto 0; }
+    .mpill { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); border-radius: 15px; padding: 10px; }
+    .mpill strong { display: block; font-family: 'Fredoka', sans-serif; font-size: 1.18rem; color: #FDE68A; }
+    .mpill span { font-size: 0.82rem; color: #F1F5F9; font-weight: 700; }
+
+    .wrap { max-width: 1220px; margin: -28px auto 0; padding: 0 14px 56px; position: relative; z-index: 3; }
+    .card-box {
+      background: #FFFFFF; border-radius: 22px; border: 2px solid #E2E8F0;
+      padding: 20px 22px; margin-bottom: 22px; box-shadow: 0 14px 36px rgba(15,43,70,0.10);
+    }
+    .sec-h { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; border-bottom: 2px dashed #E2E8F0; padding-bottom: 10px; margin-bottom: 16px; }
+    .sec-h h2 { font-family: 'Fredoka', 'Hind Siliguri', sans-serif; font-size: clamp(1.18rem, 2.5vw, 1.45rem); color: #991B1B; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 9px; }
+    .cta-btn {
+      padding: 10px 16px; border-radius: 13px; font-weight: 800; text-decoration: none; font-size: 0.9rem;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px; transition: all 0.16s ease; border: none; cursor: pointer;
+    }
+    .cta-btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+    .cta-red { background: linear-gradient(135deg, #DC2626, #EA580C); color: #fff; }
+    .cta-teal { background: linear-gradient(135deg, #0F766E, #16A34A); color: #fff; }
+    .cta-blue { background: #EFF6FF; color: #1D4ED8; border: 2px solid #93C5FD; }
+    .cta-purple { background: linear-gradient(135deg, #6D28D9, #4F46E5); color: #fff; }
+
+    /* CLASSIFICATION FILTER BAR */
+    .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .flt-btn {
+      padding: 8px 14px; border-radius: 22px; border: 2px solid #CBD5E1; background: #F8FAFC;
+      font-family: 'Nunito', 'Hind Siliguri', sans-serif; font-weight: 800; font-size: 0.88rem;
+      color: #1E293B; cursor: pointer; transition: all 0.15s ease;
+    }
+    .flt-btn:hover { border-color: #DC2626; background: #FFF1F2; color: #991B1B; }
+    .flt-btn.active { background: linear-gradient(135deg, #991B1B, #DC2626); border-color: #7F1D1D; color: #FFFFFF; box-shadow: 0 4px 12px rgba(185,28,28,0.24); }
+    .flt-info-banner {
+      background: linear-gradient(90deg, #FFFBEB, #EFF6FF); border: 1.8px solid #FDBA74;
+      border-radius: 13px; padding: 10px 14px; margin-bottom: 14px; font-weight: 700; color: #1E293B; font-size: 0.94rem;
+    }
+
+    /* INTERACTIVE 44-SOUND CHART */
+    .ipa-chart-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; margin-bottom: 14px; }
+    .ipa-btn {
+      background: #FFFFFF; border: 2px solid #CBD5E1; border-radius: 13px; padding: 8px 4px; text-align: center;
+      cursor: pointer; transition: all 0.15s ease;
+    }
+    .ipa-btn:hover { transform: translateY(-2px); border-color: #DC2626; background: #FFF1F2; }
+    .ipa-btn.active { background: linear-gradient(135deg, #B91C1C, #DC2626); border-color: #7F1D1D; color: #FFFFFF; }
+    .ipa-btn.active .ib-sym, .ipa-btn.active .ib-w, .ipa-btn.active .ib-pg { color: #FFFFFF !important; }
+    .ib-sym { font-family: 'Segoe UI', 'Lucida Sans Unicode', Arial, sans-serif; font-size: 1.45rem; font-weight: 800; color: #B91C1C; line-height: 1.05; }
+    .ib-w { font-size: 0.78rem; font-weight: 800; color: #334155; margin-top: 2px; }
+    .ib-pg { font-size: 0.68rem; font-weight: 700; color: #64748B; margin-top: 1px; }
+
+    /* SAME-SOUND COMPARISON PAIRS GRID */
+    .pair-compare-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .pair-box {
+      background: #FFFDF7; border: 2px solid #F59E0B; border-radius: 15px; padding: 12px;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .pair-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; }
+
+    /* STAGE PANEL */
+    .stage-panel {
+      background: linear-gradient(180deg, #FFF8F8 0%, #FFFFFF 45%);
+      border: 2.5px solid #DC2626; border-radius: 18px; padding: 18px 20px;
+    }
+    .stage-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+    .stage-sym-big {
+      font-family: 'Segoe UI', Arial, sans-serif; font-size: 2.6rem; font-weight: 800; color: #B91C1C;
+      background: #FFF1F2; border: 2.5px solid #DC2626; padding: 4px 18px; border-radius: 16px; cursor: pointer;
+    }
+    .stage-mouth-img { width: 100%; max-height: 310px; object-fit: contain; display: block; margin: 10px auto 14px; border-radius: 12px; border: 1.5px solid #CBD5E1; background: #fff; }
+    .words-20-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 9px; margin-top: 12px; }
+
+    /* QUIZ LAB */
+    .qz-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .qz-tab {
+      flex: 1 1 170px; padding: 10px 12px; border-radius: 14px; border: 2px solid #CBD5E1;
+      background: #F8FAFC; font-family: 'Fredoka', 'Hind Siliguri', sans-serif; font-size: 0.95rem; font-weight: 700; cursor: pointer;
+    }
+    .qz-tab.active { background: linear-gradient(135deg, #B91C1C, #DC2626); border-color: #991B1B; color: #FFFFFF; }
+    .qz-box { background: #F8FAFC; border: 2px solid #CBD5E1; border-radius: 16px; padding: 18px; text-align: center; }
+    .qz-opts { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
+    .qz-opt {
+      min-width: 110px; padding: 10px 16px; border-radius: 14px; border: 2.5px solid #1D4ED8; background: #fff;
+      font-family: 'Segoe UI', 'Fredoka', sans-serif; font-size: 1.15rem; font-weight: 800; cursor: pointer;
+    }
+    .qz-opt.ok { background: #16A34A !important; border-color: #15803D !important; color: #fff !important; }
+    .qz-opt.bad { background: #FEE2E2 !important; border-color: #DC2626 !important; color: #991B1B !important; }
+
+    @media screen and (max-width: 768px) {
+      .site-nav { padding: 9px 12px; }
+      .nav-links { width: 100%; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+      .card-box { padding: 15px 14px; border-radius: 16px; }
+      .stage-panel { padding: 14px 12px; }
+      .stage-sym-big { font-size: 2.1rem; padding: 4px 14px; }
+      .cta-row { width: 100%; }
+      .cta-btn { flex: 1 1 100%; text-align: center; }
+      .ipa-chart-grid { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+      .words-20-grid { grid-template-columns: repeat(2, 1fr); gap: 7px; }
+      .pair-compare-grid { grid-template-columns: 1fr; }
+      .metrics { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media screen and (max-width: 440px) {
+      .ipa-chart-grid { grid-template-columns: repeat(3, 1fr); }
+      .metrics { grid-template-columns: 1fr; }
+    }
+</style>
+</head>
+<body>
+  
+  <nav class="site-nav">
+    <a class="nav-brand" href="index.html">
+      <div class="nav-logo">IPA</div>
+      <div>
+        <strong>LearnCare Academy</strong>
+        <small>IPA 44 Sounds &amp; British Phonetics</small>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a class="nav-pill active" href="index.html">🏠 Home</a>
+      <a class="nav-pill" href="ipa-explorer.html">🧩 44 IPA Classification</a>
+      <a class="nav-pill" href="index.html#quizLab">🎮 Practice Lab</a>
+      <a class="nav-pill" href="LearnCare-IPA-44-Phonetics-Master-Book.html">📖 78p Book</a>
+    </div>
+  </nav>
+  <header class="ipa-hub-hero">
+    <div class="hero-inner">
+      <div class="seal">🎙️ LEARNCARE ACADEMY • STANDALONE PHONETICS &amp; IPA MASTER SYSTEM</div>
+      <h1>IPA 44 Sounds &amp; British Phonetics Academy</h1>
+      <div class="sub-bn bn">ফনিক্স থেকে আলাদা পূর্ণাঙ্গ ফোনেটিক্স কোর্স — ৪৪টি ব্রিটিশ IPA ধ্বনি, ৩-ধাপের 3D মুখ-জিহ্বা চিত্র, ৮৮০ শব্দ, Stress ও Intonation!</div>
+      <div class="metrics">
+        <div class="mpill"><strong>44 British RP Sounds</strong><span class="bn">১২ Monophthong • ৮ Diphthong • ২৪ Consonant</span></div>
+        <div class="mpill"><strong>44 Three-Stage 3D Art</strong><span class="bn">আগে → সময় → পর (১০০% চোখবিহীন)</span></div>
+        <div class="mpill"><strong>880 IPA Words</strong><span class="bn">প্রতি ধ্বনিতে ২০টি শব্দ + অফলাইন UK অডিও</span></div>
+        <div class="mpill"><strong>78-Page Full Course</strong><span class="bn">Print PDF + Editable Word (.docx) • ৳৫৫০</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- BOOK DOWNLOAD & COURSE OVERVIEW -->
+    <section class="card-box" style="border-top: 6px solid #DC2626;">
+      <div class="sec-h">
+        <div>
+          <h2>📕 Complete 78-Page IPA &amp; Phonetics Master Course Book</h2>
+          <p class="bn" style="font-weight:700; color:#4B5E78;">স্কুল, কলেজ, বিশ্ববিদ্যালয়, IELTS Speaking ও শিক্ষকদের জন্য আন্তর্জাতিক মানের সম্পূর্ণ বই + অনলাইন প্র্যাকটিস সিস্টেম</p>
+        </div>
+        <div class="cta-row">
+          <a class="cta-btn cta-purple" href="ipa-explorer.html">🧩 44 IPA Classifier Page</a>
+          <a class="cta-btn cta-red" href="LearnCare-IPA-44-Phonetics-Master-Book.html">🔊 Open Interactive 78p Book</a>
+        </div>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px;">
+        <div style="background:#FFF8F8; border:1.6px solid #FDA4AF; border-radius:14px; padding:12px;">
+          <strong style="color:#B91C1C;">🎯 কাদের জন্য (Who It's For)</strong>
+          <div class="bn" style="font-size:0.9rem; font-weight:700; color:#2B3A50; margin-top:4px; line-height:1.5;">স্কুল-কলেজ-ভার্সিটি শিক্ষার্থী, IELTS প্রার্থী, স্পোকেন ইংলিশ শিক্ষার্থী এবং ইংরেজি শিক্ষক।</div>
+        </div>
+        <div style="background:#ECFDF5; border:1.6px solid #6EE7B7; border-radius:14px; padding:12px;">
+          <strong style="color:#15803D;">🧠 ফুল কোর্স সিলেবাস (8 Modules)</strong>
+          <div class="bn" style="font-size:0.9rem; font-weight:700; color:#2B3A50; margin-top:4px; line-height:1.5;">৪৪ IPA ধ্বনি + Aspiration + -s/-ed + Syllabic + Word/Sentence Stress + Contractions + Glottal Stop + UK vs US + Intonation!</div>
+        </div>
+        <div style="background:#FFFBEB; border:1.6px solid #FDBA74; border-radius:14px; padding:12px;">
+          <strong style="color:#C2410C;">🏷️ প্রিন্ট বইয়ের মূল্য ও অনলাইন সুবিধা</strong>
+          <div class="bn" style="font-size:0.9rem; font-weight:700; color:#2B3A50; margin-top:4px; line-height:1.5;">প্রিন্ট বই (৭৮ পাতা, রঙিন): <strong style="color:#DC2626;">৳৫৫০</strong> — সাথে এই অনলাইন 3D IPA ল্যাব ও অডিও সম্পূর্ণ ফ্রি!</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 44-SOUND 3D ARTICULATION STUDIO -->
+    <section class="card-box" style="border-top: 6px solid #0F766E;">
+      <div class="sec-h">
+        <div>
+          <h2 style="color:#0F766E;">👄 Interactive 44-Sound 3D Studio &amp; Smart Classification</h2>
+          <p class="bn" style="font-weight:700; color:#4B5E78;">উপরের বাটন দিয়ে ধ্বনির ধরন (Monophthong, Diphthong, Consonant বা একই রকম ধ্বনির জুটি) বেছে নিয়ে যেকোনো IPA-তে ক্লিক করো!</p>
+        </div>
+        <a class="cta-btn cta-blue" href="ipa-explorer.html">🔍 Full-Screen Classifier Page →</a>
+      </div>
+      
+      <div class="filter-bar">
+        <button type="button" class="flt-btn active" data-flt="all">🌟 All 44 Sounds</button>
+        <button type="button" class="flt-btn" data-flt="mono">🔴 Monophthongs (12)</button>
+        <button type="button" class="flt-btn" data-flt="diph">🟠 Diphthongs (8)</button>
+        <button type="button" class="flt-btn" data-flt="cons">🔵 Consonants (24)</button>
+        <button type="button" class="flt-btn" data-flt="pairs">⚡ Same / Similar Sound Pairs</button>
+        <button type="button" class="flt-btn" data-flt="voiced">🗣️ Voiced vs Voiceless</button>
+        <button type="button" class="flt-btn" data-flt="traps">🇧🇩 Bengali Traps (12)</button>
+      </div>
+      <div class="flt-info-banner bn" id="filterBanner"></div>
+      <div id="chartsHost"></div>
+
+      <div class="stage-panel" id="ipaStage"></div>
+    </section>
+
+    <!-- INTERACTIVE PHONETICS QUIZ LAB -->
+    <section class="card-box" id="quizLab" style="border-top: 6px solid #6D28D9;">
+      <div class="sec-h">
+        <div>
+          <h2 style="color:#6D28D9;">🎮 Interactive Phonetics Practice Lab — ৫টি লাইভ প্র্যাকটিস গেম!</h2>
+          <p class="bn" style="font-weight:700; color:#4B5E78;">Minimal Pairs, Dictionary IPA ডিকোডার, Word Stress, Aspiration/-ed/-s এবং UK vs US কুইজ!</p>
+        </div>
+        <div style="background:#FFFBEB; border:2px solid #F59E0B; border-radius:14px; padding:6px 14px; font-weight:800;">
+          ⭐ IPA Stars: <strong id="ipaStars">0</strong> &nbsp;|&nbsp; ✅ Correct: <strong id="ipaSolved">0</strong>
+        </div>
+      </div>
+
+      <div class="qz-tabs">
+        <button type="button" class="qz-tab active" data-qmode="minimal">🎧 1. Minimal Pairs</button>
+        <button type="button" class="qz-tab" data-qmode="decoder">🔍 2. IPA Decoder</button>
+        <button type="button" class="qz-tab" data-qmode="stress">🎵 3. Word Stress &amp; Tone</button>
+        <button type="button" class="qz-tab" data-qmode="rules">💨 4. Aspiration &amp; -ed/-s</button>
+        <button type="button" class="qz-tab" data-qmode="ukus">🇬🇧 5. UK vs US</button>
+      </div>
+      <div id="ipaQuizStage"></div>
+    </section>
+
+    <footer style="text-align:center; padding:18px 10px; font-weight:700; color:#4B5E78; font-size:0.92rem;">
+      <div>🎙️ <strong>LearnCare Academy</strong> • Standalone IPA 44 Sounds &amp; British Phonetics Master System (78 Pages • 100% Offline Audio)</div>
+      <div class="bn" style="color:#0F766E; margin-top:3px;">খাঁটি ব্রিটিশ উচ্চারণ, 3D আর্টিকুলেশন, স্ট্রেস ও ইন্টোনেশন শেখার বিশ্বমানের বাংলা-ইংরেজি একাডেমি</div>
+    </footer>
+  </main>
+
+  <script src="assets/ipa-audio.js"></script>
+  <script>
+    
+    const IPA_DATA = [{"slug": "i_long", "ipa": "iː", "cat": "mono", "sub": "Long Close Front Vowel", "voiced": true, "bn_sound": "দীর্ঘ ঈ (টেনে বলবে)", "key_word": "sheep", "key_ipa": "/ʃiːp/", "lips_bn": "হাসির মতো দুই ঠোঁট পাশে টেনে চওড়া করো (Wide Smile)।", "tongue_bn": "জিহ্বার সামনের অংশ উঁচু করে ওপরের তালুর কাছাকাছি রাখো।", "air_bn": "কণ্ঠস্বর চালু রেখে লম্বা করে (ː = দীর্ঘ) 'ঈঈঈ' বলো।", "trap_bn": "বাঙালিরা sheep (/ʃiːp/) আর ship (/ʃɪp/) একইভাবে বলে! /iː/ অবশ্যই লম্বা ও হাসি-ঠোঁটে বলতে হবে।", "words": [["see", "/siː/", "দেখা"], ["sea", "/siː/", "সাগর"], ["sheep", "/ʃiːp/", "ভেড়া"], ["tree", "/triː/", "গাছ"], ["green", "/ɡriːn/", "সবুজ"], ["sleep", "/sliːp/", "ঘুমানো"], ["sweet", "/swiːt/", "মিষ্টি"], ["read", "/riːd/", "পড়া"], ["eat", "/iːt/", "খাওয়া"], ["tea", "/tiː/", "চা"], ["key", "/kiː/", "চাবি"], ["bee", "/biː/", "মৌমাছি"], ["free", "/friː/", "মুক্ত"], ["keep", "/kiːp/", "রাখা"], ["meet", "/miːt/", "সাক্ষাৎ করা"], ["clean", "/kliːn/", "পরিষ্কার"], ["speak", "/spiːk/", "কথা বলা"], ["teach", "/tiːtʃ/", "শেখানো"], ["peace", "/piːs/", "শান্তি"], ["please", "/pliːz/", "দয়া করে"]], "sent": ["Please keep the sweet green tea clean.", "/pliːz kiːp ðə swiːt ɡriːn tiː kliːn/", "দয়া করে মিষ্টি গ্রিন টি পরিষ্কার রাখো।"], "book_page": 9, "subcat": "long"}, {"slug": "i_short", "ipa": "ɪ", "cat": "mono", "sub": "Short Near-Close Front Vowel", "voiced": true, "bn_sound": "হ্রস্ব ই (খুব দ্রুত ও হালকা)", "key_word": "ship", "key_ipa": "/ʃɪp/", "lips_bn": "ঠোঁট একদম স্বাভাবিক ও হালকা খোলা রাখো (হাসির মতো টানবে না)।", "tongue_bn": "জিহ্বা /iː/-এর চেয়ে একটু নিচে ও শিথিল রাখো।", "air_bn": "খুব দ্রুত ও ছোট্ট করে 'ই' বলে থেমে যাও।", "trap_bn": "অনেকে 'live' (/lɪv/ = বাস করা) কে 'leave' (/liːv/ = চলে যাওয়া) বলে ফেলে! /ɪ/ হবে খুব খাটো।", "words": [["ship", "/ʃɪp/", "জাহাজ"], ["sit", "/sɪt/", "বসা"], ["big", "/bɪɡ/", "বড়"], ["fish", "/fɪʃ/", "মাছ"], ["milk", "/mɪlk/", "দুধ"], ["drink", "/drɪŋk/", "পান করা"], ["live", "/lɪv/", "বাস করা"], ["give", "/ɡɪv/", "দেওয়া"], ["king", "/kɪŋ/", "রাজা"], ["ring", "/rɪŋ/", "আংটি"], ["sing", "/sɪŋ/", "গান গাওয়া"], ["swim", "/swɪm/", "সাঁতার কাটা"], ["win", "/wɪn/", "জেতা"], ["pin", "/pɪn/", "পিন"], ["hill", "/hɪl/", "পাহাড়"], ["city", "/ˈsɪt.i/", "শহর"], ["busy", "/ˈbɪz.i/", "ব্যস্ত"], ["build", "/bɪld/", "নির্মাণ করা"], ["quick", "/kwɪk/", "দ্রুত"], ["rich", "/rɪtʃ/", "ধনী"]], "sent": ["The big fish can swim quick in this river.", "/ðə bɪɡ fɪʃ kən swɪm kwɪk ɪn ðɪs ˈrɪv.ə/", "বড় মাছটি এই নদীতে দ্রুত সাঁতার কাটতে পারে।"], "book_page": 10, "subcat": "short"}, {"slug": "u_short", "ipa": "ʊ", "cat": "mono", "sub": "Short Near-Close Back Vowel", "voiced": true, "bn_sound": "হ্রস্ব উ (হালকা ও খাটো)", "key_word": "book", "key_ipa": "/bʊk/", "lips_bn": "ঠোঁট আলতো করে একটু গোল করো (খুব শক্ত নয়)।", "tongue_bn": "জিহ্বার পেছনের অংশ হালকা উঁচু ও শিথিল রাখো।", "air_bn": "খুব দ্রুত ও ছোট্ট করে 'উ' উচ্চারণ করো।", "trap_bn": "'full' (/fʊl/) আর 'fool' (/fuːl/) এক নয়! book, look, good সবগুলোতে খাটো /ʊ/ হয়।", "words": [["book", "/bʊk/", "বই"], ["look", "/lʊk/", "তাকানো"], ["good", "/ɡʊd/", "ভালো"], ["foot", "/fʊt/", "পায়ের পাতা"], ["wood", "/wʊd/", "কাঠ"], ["cook", "/kʊk/", "রান্না করা"], ["wool", "/wʊl/", "পশম"], ["full", "/fʊl/", "ভরা"], ["pull", "/pʊl/", "টানা"], ["push", "/pʊʃ/", "ধাক্কা দেওয়া"], ["put", "/pʊt/", "রাখা"], ["bull", "/bʊl/", "ষাঁড়"], ["bush", "/bʊʃ/", "ঝোপ"], ["sugar", "/ˈʃʊɡ.ə/", "চিনি"], ["woman", "/ˈwʊm.ən/", "মহিলা"], ["wolf", "/wʊlf/", "নেকড়ে"], ["could", "/kʊd/", "পারত"], ["would", "/wʊd/", "করত"], ["should", "/ʃʊd/", "উচিত"], ["stood", "/stʊd/", "দাঁড়িয়েছিল"]], "sent": ["The good cook put a full book on the wood.", "/ðə ɡʊd kʊk pʊt ə fʊl bʊk ɒn ðə wʊd/", "ভালো রাঁধুনি কাঠের ওপর একটি ভরা বই রাখল।"], "book_page": 11, "subcat": "short"}, {"slug": "u_long", "ipa": "uː", "cat": "mono", "sub": "Long Close Back Rounded Vowel", "voiced": true, "bn_sound": "দীর্ঘ ঊ (ঠোঁট গোল করে টেনে)", "key_word": "moon", "key_ipa": "/muːn/", "lips_bn": "দুই ঠোঁট সামনে বাড়িয়ে ছোট্ট গোল (O) বানাও।", "tongue_bn": "জিহ্বার পেছনের অংশ অনেক উঁচুতে তোলো।", "air_bn": "টেনে দীর্ঘ করে 'ঊঊঊ' উচ্চারণ করো।", "trap_bn": "ঠোঁট গোল না করলে food, moon, school-এর খাঁটি ব্রিটিশ সৌন্দর্য আসে না।", "words": [["moon", "/muːn/", "চাঁদ"], ["food", "/fuːd/", "খাবার"], ["school", "/skuːl/", "স্কুল"], ["room", "/ruːm/", "ঘর"], ["soon", "/suːn/", "শীঘ্রই"], ["spoon", "/spuːn/", "চামচ"], ["noon", "/nuːn/", "দুপুর"], ["cool", "/kuːl/", "ঠান্ডা"], ["pool", "/puːl/", "পুকুর"], ["tool", "/tuːl/", "যন্ত্র"], ["blue", "/bluː/", "নীল"], ["true", "/truː/", "সত্য"], ["fruit", "/fruːt/", "ফল"], ["juice", "/dʒuːs/", "রস"], ["shoe", "/ʃuː/", "জুতো"], ["two", "/tuː/", "দুই"], ["who", "/huː/", "কে"], ["move", "/muːv/", "নড়া"], ["group", "/ɡruːp/", "দল"], ["music", "/ˈmjuː.zɪk/", "সঙ্গীত"]], "sent": ["We ate cool blue fruit in the school room at noon.", "/wiː eɪt kuːl bluː fruːt ɪn ðə skuːl ruːm ət nuːn/", "আমরা দুপুরে স্কুলের ঘরে ঠান্ডা ফল খেলাম।"], "book_page": 12, "subcat": "long"}, {"slug": "e_short", "ipa": "e", "cat": "mono", "sub": "Short Mid Front Vowel", "voiced": true, "bn_sound": "খাটো এ (স্পষ্ট ও দ্রুত)", "key_word": "bed", "key_ipa": "/bed/", "lips_bn": "ঠোঁট মাঝারি খোলা ও হালকা হাসির ভঙ্গিতে রাখো।", "tongue_bn": "জিহ্বার সামনের অংশ মাঝামাঝি উচ্চতায় রাখো।", "air_bn": "দ্রুত ও পরিষ্কার করে 'এ' বলো (টেনে 'এই' বোলো না)।", "trap_bn": "'bed' (/bed/) আর 'bad' (/bæd/) আলাদা! /e/ হলে মুখ কম খুলবে, /æ/ হলে মুখ বড় খুলবে।", "words": [["bed", "/bed/", "বিছানা"], ["pen", "/pen/", "কলম"], ["red", "/red/", "লাল"], ["ten", "/ten/", "দশ"], ["men", "/men/", "পুরুষেরা"], ["egg", "/eɡ/", "ডিম"], ["leg", "/leɡ/", "পা"], ["head", "/hed/", "মাথা"], ["bread", "/bred/", "রুটি"], ["friend", "/frend/", "বন্ধু"], ["help", "/help/", "সাহায্য করা"], ["desk", "/desk/", "ডেস্ক"], ["best", "/best/", "সেরা"], ["rest", "/rest/", "বিশ্রাম"], ["west", "/west/", "পশ্চিম"], ["bell", "/bel/", "ঘণ্টা"], ["tell", "/tel/", "বলা"], ["well", "/wel/", "ভালো"], ["dress", "/dres/", "পোশাক"], ["seven", "/ˈsev.ən/", "সাত"]], "sent": ["My best friend left ten red pens on the desk.", "/maɪ best frend left ten red penz ɒn ðə desk/", "আমার সেরা বন্ধু ডেস্কে দশটি লাল কলম রেখে গেছে।"], "book_page": 13, "subcat": "short"}, {"slug": "schwa", "ipa": "ə", "cat": "mono", "sub": "Central Weak Vowel (Schwa)", "voiced": true, "bn_sound": "অত্যন্ত হালকা 'আ/অ' (রিল্যাক্সড)", "key_word": "about", "key_ipa": "/əˈbaʊt/", "lips_bn": "মুখ, চোয়াল ও ঠোঁট ১০০% শিথিল (রিল্যাক্স) রাখো।", "tongue_bn": "জিহ্বা একদম মাঝখানে আরামে শুয়ে থাকবে — কোনো চাপ নেই!", "air_bn": "অতি হালকা নিঃশ্বাসের মতো 'অ্যা/আ' বলো (কখনো জোর দেবে না)।", "trap_bn": "ইংরেজির সবচেয়ে বেশি ব্যবহৃত ধ্বনি /ə/! doctor (/ˈdɒk.tə/), teacher (/ˈtiː.tʃə/)-এর শেষে 'র' না বলে হালকা /ə/ বলো।", "words": [["about", "/əˈbaʊt/", "সম্পর্কে"], ["again", "/əˈɡen/", "আবার"], ["alone", "/əˈləʊn/", "একা"], ["agree", "/əˈɡriː/", "একমত হওয়া"], ["away", "/əˈweɪ/", "দূরে"], ["banana", "/bəˈnɑː.nə/", "কলা"], ["sofa", "/ˈsəʊ.fə/", "সোফা"], ["teacher", "/ˈtiː.tʃə/", "শিক্ষক"], ["doctor", "/ˈdɒk.tə/", "ডাক্তার"], ["mother", "/ˈmʌð.ə/", "মা"], ["father", "/ˈfɑː.ðə/", "বাবা"], ["water", "/ˈwɔː.tə/", "পানি"], ["paper", "/ˈpeɪ.pə/", "কাগজ"], ["colour", "/ˈkʌl.ə/", "রঙ"], ["picture", "/ˈpɪk.tʃə/", "ছবি"], ["zebra", "/ˈzeb.rə/", "জেব্রা"], ["camera", "/ˈkæm.rə/", "ক্যামেরা"], ["family", "/ˈfæm.ə.li/", "পরিবার"], ["problem", "/ˈprɒb.ləm/", "সমস্যা"], ["today", "/təˈdeɪ/", "আজ"]], "sent": ["The teacher and doctor talked about a banana today.", "/ðə ˈtiː.tʃər ən ˈdɒk.tə tɔːkt əˈbaʊt ə bəˈnɑː.nə təˈdeɪ/", "শিক্ষক ও ডাক্তার আজ একটি কলা নিয়ে কথা বললেন।"], "book_page": 14, "subcat": "short"}, {"slug": "er_long", "ipa": "ɜː", "cat": "mono", "sub": "Long Mid Central Vowel", "voiced": true, "bn_sound": "দীর্ঘ 'আঅ...' (র ছাড়া ব্রিটিশ আর্)", "key_word": "bird", "key_ipa": "/bɜːd/", "lips_bn": "ঠোঁট মাঝারি স্বাভাবিক রাখো (খুব গোল নয়, খুব চওড়াও নয়)।", "tongue_bn": "জিহ্বার মাঝের অংশ সামান্য উঁচু করে স্থির রাখো (জিহ্বা উল্টাবে না)।", "air_bn": "ব্রিটিশ উচ্চারণে 'r' না বাজিয়ে দীর্ঘ করে 'আঅঅ...' বলো।", "trap_bn": "বাঙালিরা bird, girl, work-এ কড়া 'র' বলে ফেলে! ব্রিটিশ RP-তে 'r' নীরব থাকে: bird = /bɜːd/।", "words": [["bird", "/bɜːd/", "পাখি"], ["girl", "/ɡɜːl/", "মেয়ে"], ["word", "/wɜːd/", "শব্দ"], ["work", "/wɜːk/", "কাজ"], ["world", "/wɜːld/", "পৃথিবী"], ["first", "/fɜːst/", "প্রথম"], ["third", "/θɜːd/", "তৃতীয়"], ["shirt", "/ʃɜːt/", "জামা"], ["skirt", "/skɜːt/", "স্কার্ট"], ["dirty", "/ˈdɜː.ti/", "নোংরা"], ["nurse", "/nɜːs/", "নার্স"], ["turn", "/tɜːn/", "ঘোরা"], ["burn", "/bɜːn/", "পোড়া"], ["hurt", "/hɜːt/", "ব্যথা পাওয়া"], ["learn", "/lɜːn/", "শেখা"], ["earth", "/ɜːθ/", "পৃথিবী"], ["early", "/ˈɜː.li/", "তাড়াতাড়ি"], ["herb", "/hɜːb/", "ভেষজ"], ["purple", "/ˈpɜː.pəl/", "বেগুনি"], ["circle", "/ˈsɜː.kəl/", "বৃত্ত"]], "sent": ["The early girl learned thirty new words at work.", "/ði ˈɜː.li ɡɜːl lɜːnd ˈθɜː.ti njuː wɜːdz ət wɜːk/", "মেয়েটি ভোরে কাজে গিয়ে ত্রিশটি নতুন শব্দ শিখল।"], "book_page": 15, "subcat": "long"}, {"slug": "or_long", "ipa": "ɔː", "cat": "mono", "sub": "Long Open-Mid Back Rounded Vowel", "voiced": true, "bn_sound": "দীর্ঘ গোলাকার 'অঅঅ'", "key_word": "door", "key_ipa": "/dɔː/", "lips_bn": "ঠোঁট গোল করে একটু সামনে বাড়িয়ে রাখো।", "tongue_bn": "জিহ্বার পেছনের অংশ মাঝারি-নিচে নামিয়ে রাখো।", "air_bn": "গভীর ও লম্বা করে 'অঅঅ...' উচ্চারণ করো।", "trap_bn": "walk (/wɔːk/), talk (/tɔːk/), water (/ˈwɔː.tə/)-এ 'l' বা 'r' উচ্চারণ না করে দীর্ঘ /ɔː/ বলো।", "words": [["door", "/dɔː/", "দরজা"], ["more", "/mɔː/", "আরও"], ["four", "/fɔː/", "চার"], ["floor", "/flɔː/", "মেঝে"], ["short", "/ʃɔːt/", "খাটো"], ["sport", "/spɔːt/", "খেলাধুলা"], ["horse", "/hɔːs/", "ঘোড়া"], ["morning", "/ˈmɔː.nɪŋ/", "সকাল"], ["ball", "/bɔːl/", "বল"], ["tall", "/tɔːl/", "লম্বা"], ["wall", "/wɔːl/", "দেয়াল"], ["call", "/kɔːl/", "ডাকা"], ["walk", "/wɔːk/", "হাঁটা"], ["talk", "/tɔːk/", "কথা বলা"], ["water", "/ˈwɔː.tə/", "পানি"], ["warm", "/wɔːm/", "উষ্ণ"], ["saw", "/sɔː/", "দেখেছিল"], ["draw", "/drɔː/", "আঁকা"], ["law", "/lɔː/", "আইন"], ["daughter", "/ˈdɔː.tə/", "কন্যা"]], "sent": ["In the morning, Paul walked past four tall walls.", "/ɪn ðə ˈmɔː.nɪŋ pɔːl wɔːkt pɑːst fɔː tɔːl wɔːlz/", "সকালে পল চারটি লম্বা দেয়ালের পাশ দিয়ে হাঁটল।"], "book_page": 16, "subcat": "long"}, {"slug": "ae_short", "ipa": "æ", "cat": "mono", "sub": "Short Near-Open Front Vowel", "voiced": true, "bn_sound": "খোলা 'অ্যা' (বড় করে হাঁ)", "key_word": "cat", "key_ipa": "/kæt/", "lips_bn": "মুখ বড় করে খোলো এবং ঠোঁট পাশে টানো।", "tongue_bn": "জিহ্বার সামনের অংশ একদম নিচে নামিয়ে রাখো।", "air_bn": "স্পষ্ট ও প্রাণবন্ত করে 'অ্যা' বলো (cat, hat, apple)।", "trap_bn": "man (/mæn/) ও men (/men/) গুলিয়ে ফেলো না! /æ/ বলতে চোয়াল নিচে নামাও।", "words": [["cat", "/kæt/", "বিড়াল"], ["hat", "/hæt/", "টুপি"], ["bat", "/bæt/", "ব্যাট"], ["mat", "/mæt/", "মাদুর"], ["man", "/mæn/", "মানুষ"], ["bag", "/bæɡ/", "ব্যাগ"], ["hand", "/hænd/", "হাত"], ["land", "/lænd/", "ভূমি"], ["lamp", "/læmp/", "বাতি"], ["map", "/mæp/", "মানচিত্র"], ["apple", "/ˈæp.əl/", "আপেল"], ["happy", "/ˈhæp.i/", "খুশি"], ["family", "/ˈfæm.ə.li/", "পরিবার"], ["rabbit", "/ˈræb.ɪt/", "খরগোশ"], ["black", "/blæk/", "কালো"], ["flag", "/flæɡ/", "পতাকা"], ["glad", "/ɡlæd/", "আনন্দিত"], ["clap", "/klæp/", "তালি দেওয়া"], ["sad", "/sæd/", "দুঃখিত"], ["thank", "/θæŋk/", "ধন্যবাদ দেওয়া"]], "sent": ["The happy black cat sat on a flat mat.", "/ðə ˈhæp.i blæk kæt sæt ɒn ə flæt mæt/", "খুশি কালো বিড়ালটি সমান মাদুরে বসল।"], "book_page": 17, "subcat": "short"}, {"slug": "uh_short", "ipa": "ʌ", "cat": "mono", "sub": "Short Open-Mid Back/Central Vowel", "voiced": true, "bn_sound": "খাটো 'আ' (হালকা ও ঝটপট)", "key_word": "cup", "key_ipa": "/kʌp/", "lips_bn": "ঠোঁট স্বাভাবিক হালকা খোলা রাখো।", "tongue_bn": "জিহ্বার মাঝের অংশ সামান্য নিচে নামিয়ে রাখো।", "air_bn": "খুব দ্রুত ও খাটো করে 'আ' বলো (cup, sun, love)।", "trap_bn": "love (/lʌv/), come (/kʌm/), son (/sʌn/)-এ 'o' লেখা থাকলেও উচ্চারণ 'ও' নয় — খাটো /ʌ/!", "words": [["cup", "/kʌp/", "কাপ"], ["sun", "/sʌn/", "সূর্য"], ["run", "/rʌn/", "দৌড়ানো"], ["fun", "/fʌn/", "মজা"], ["bus", "/bʌs/", "বাস"], ["duck", "/dʌk/", "হাঁস"], ["luck", "/lʌk/", "ভাগ্য"], ["jump", "/dʒʌmp/", "লাফানো"], ["up", "/ʌp/", "ওপরে"], ["cut", "/kʌt/", "কাটা"], ["hut", "/hʌt/", "কুঁড়েঘর"], ["nut", "/nʌt/", "বাদাম"], ["love", "/lʌv/", "ভালোবাসা"], ["come", "/kʌm/", "আসা"], ["some", "/sʌm/", "কিছু"], ["son", "/sʌn/", "পুত্র"], ["mother", "/ˈmʌð.ə/", "মা"], ["brother", "/ˈbrʌð.ə/", "ভাই"], ["honey", "/ˈhʌn.i/", "মধু"], ["money", "/ˈmʌn.i/", "টাকা"]], "sent": ["My brother loves to run in the warm sun for fun.", "/maɪ ˈbrʌð.ə lʌvz tə rʌn ɪn ðə wɔːm sʌn fə fʌn/", "আমার ভাই আনন্দের জন্য রোদে দৌড়াতে ভালোবাসে।"], "book_page": 18, "subcat": "short"}, {"slug": "ar_long", "ipa": "ɑː", "cat": "mono", "sub": "Long Open Back Vowel", "voiced": true, "bn_sound": "দীর্ঘ গভীর 'আআআ' (ডাক্তারের সামনে 'আ' করার মতো)", "key_word": "car", "key_ipa": "/kɑː/", "lips_bn": "মুখ বড় করে খোলো (গোল করবে না)।", "tongue_bn": "জিহ্বা একদম নিচে ও পেছনে সমান করে রাখো।", "air_bn": "গলার ভেতর থেকে লম্বা করে 'আআআ...' বলো।", "trap_bn": "ব্রিটিশ RP-তে car (/kɑː/), star (/stɑː/), park (/pɑːk/)-এ 'r' নীরব থাকে, শুধু দীর্ঘ /ɑː/ শোনা যায়!", "words": [["car", "/kɑː/", "গাড়ি"], ["star", "/stɑː/", "তারা"], ["far", "/fɑː/", "দূরে"], ["park", "/pɑːk/", "পার্ক"], ["dark", "/dɑːk/", "অন্ধকার"], ["farm", "/fɑːm/", "খামার"], ["arm", "/ɑːm/", "বাহু"], ["art", "/ɑːt/", "শিল্পকলা"], ["card", "/kɑːd/", "কার্ড"], ["hard", "/hɑːd/", "শক্ত/কঠিন"], ["garden", "/ˈɡɑː.dən/", "বাগান"], ["market", "/ˈmɑː.kɪt/", "বাজার"], ["father", "/ˈfɑː.ðə/", "বাবা"], ["heart", "/hɑːt/", "হৃদয়"], ["class", "/klɑːs/", "শ্রেণি"], ["glass", "/ɡlɑːs/", "গ্লাস"], ["grass", "/ɡrɑːs/", "ঘাস"], ["fast", "/fɑːst/", "দ্রুত"], ["bath", "/bɑːθ/", "গোসল"], ["laugh", "/lɑːf/", "হাসা"]], "sent": ["Father parked the fast car near the dark garden.", "/ˈfɑː.ðə pɑːkt ðə fɑːst kɑː nɪə ðə dɑːk ˈɡɑː.dən/", "বাবা অন্ধকার বাগানের কাছে দ্রুতগতির গাড়ি পার্ক করলেন।"], "book_page": 19, "subcat": "long"}, {"slug": "o_short", "ipa": "ɒ", "cat": "mono", "sub": "Short Open Back Rounded Vowel", "voiced": true, "bn_sound": "খাটো গোলাকার 'অ' (ব্রিটিশ হট)", "key_word": "hot", "key_ipa": "/hɒt/", "lips_bn": "মুখ নিচে নামিয়ে ঠোঁট হালকা গোল করো।", "tongue_bn": "জিহ্বা নিচে ও পেছনের দিকে রাখো।", "air_bn": "খুব দ্রুত ও পরিষ্কার করে খাটো 'অ' বলো।", "trap_bn": "ব্রিটিশ উচ্চারণে hot (/hɒt/), box (/bɒks/), coffee (/ˈkɒf.i/) — খাটো 'অ' হবে, 'ও' বা দীর্ঘ 'অঅ' নয়।", "words": [["hot", "/hɒt/", "গরম"], ["pot", "/pɒt/", "পাতিল"], ["not", "/nɒt/", "না"], ["lot", "/lɒt/", "অনেক"], ["box", "/bɒks/", "বাক্স"], ["fox", "/fɒks/", "শেয়াল"], ["dog", "/dɒɡ/", "কুকুর"], ["frog", "/frɒɡ/", "ব্যাঙ"], ["clock", "/klɒk/", "ঘড়ি"], ["rock", "/rɒk/", "পাথর"], ["shop", "/ʃɒp/", "দোকান"], ["stop", "/stɒp/", "থামা"], ["drop", "/drɒp/", "ফোঁটা"], ["top", "/tɒp/", "শীর্ষ"], ["wash", "/wɒʃ/", "ধোয়া"], ["watch", "/wɒtʃ/", "হাতঘড়ি"], ["want", "/wɒnt/", "চাওয়া"], ["what", "/wɒt/", "কী"], ["doctor", "/ˈdɒk.tə/", "ডাক্তার"], ["coffee", "/ˈkɒf.i/", "কফি"]], "sent": ["The doctor stopped at the shop for a hot coffee.", "/ðə ˈdɒk.tə stɒpt ət ðə ʃɒp fər ə hɒt ˈkɒf.i/", "ডাক্তার এক কাপ গরম কফির জন্য দোকানে থামলেন।"], "book_page": 20, "subcat": "short"}, {"slug": "ia_diph", "ipa": "ɪə", "cat": "diph", "sub": "Centring Diphthong (/ɪ/ → /ə/)", "voiced": true, "bn_sound": "ইআ (ই থেকে রিল্যাক্স অ-এ গ্লাইড)", "key_word": "ear", "key_ipa": "/ɪə/", "lips_bn": "প্রথমে হালকা হাসির মতো /ɪ/, তারপর শিথিল হয়ে /ə/।", "tongue_bn": "জিহ্বা সামনে-উঁচু থেকে মসৃণভাবে মাঝখানে নেমে আসে।", "air_bn": "এক নিঃশ্বাসে দুটি ধ্বনি মিলিয়ে 'ইআ' বলো (শেষে র বলবে না)।", "trap_bn": "ear (/ɪə/), here (/hɪə/), dear (/dɪə/)-এ শেষে কড়া 'র' না বলে মসৃণ /ɪə/ গ্লাইড করো!", "words": [["ear", "/ɪə/", "কান"], ["hear", "/hɪə/", "শোনা"], ["here", "/hɪə/", "এখানে"], ["near", "/nɪə/", "কাছে"], ["dear", "/dɪə/", "প্রিয়"], ["fear", "/fɪə/", "ভয়"], ["clear", "/klɪə/", "পরিষ্কার"], ["year", "/jɪə/", "বছর"], ["tear", "/tɪə/", "অশ্রু"], ["deer", "/dɪə/", "হরিণ"], ["cheer", "/tʃɪə/", "উল্লাস"], ["steer", "/stɪə/", "পরিচালনা করা"], ["idea", "/aɪˈdɪə/", "ধারণা"], ["real", "/rɪəl/", "আসল"], ["meal", "/mɪəl/", "খাবার"], ["beard", "/bɪəd/", "দাড়ি"], ["appear", "/əˈpɪə/", "দৃশ্যমান হওয়া"], ["career", "/kəˈrɪə/", "পেশা"], ["museum", "/mjuːˈzɪəm/", "জাদুঘর"], ["serious", "/ˈsɪə.ri.əs/", "গুরুত্বপূর্ণ"]], "sent": ["Come here near the deer and hear a clear idea.", "/kʌm hɪə nɪə ðə dɪər ənd hɪər ə klɪər aɪˈdɪə/", "হরিণের কাছে এখানে এসো ও একটি পরিষ্কার ধারণা শোনো।"], "book_page": 21, "subcat": "diphthong"}, {"slug": "ei_diph", "ipa": "eɪ", "cat": "diph", "sub": "Closing Diphthong (/e/ → /ɪ/)", "voiced": true, "bn_sound": "এই (এ থেকে ই-তে ওঠা)", "key_word": "day", "key_ipa": "/deɪ/", "lips_bn": "মাঝারি খোলা থেকে ধীরে ধীরে হাসির মতো ছড়িয়ে যায়।", "tongue_bn": "জিহ্বা মাঝারি-সামনে (/e/) থেকে ওপর-সামনে (/ɪ/)-এ ওঠে।", "air_bn": "শুধু 'এ' নয় — পরিষ্কার গ্লাইড করে 'এই' বলো (day = ডেই)।", "trap_bn": "বাঙালিরা 'cake' (/keɪk/) কে 'কেক' আর 'name' (/neɪm/) কে 'নেম' বলে! খাঁটি ইংরেজিতে 'কে-ইক', 'নে-ইম'!", "words": [["day", "/deɪ/", "দিন"], ["say", "/seɪ/", "বলা"], ["way", "/weɪ/", "পথ"], ["play", "/pleɪ/", "খেলা"], ["pray", "/preɪ/", "দোয়া/নামাজ পড়া"], ["stay", "/steɪ/", "থাকা"], ["rain", "/reɪn/", "বৃষ্টি"], ["train", "/treɪn/", "ট্রেন"], ["name", "/neɪm/", "নাম"], ["game", "/ɡeɪm/", "খেলা"], ["cake", "/keɪk/", "কেক"], ["make", "/meɪk/", "তৈরি করা"], ["lake", "/leɪk/", "হ্রদ"], ["take", "/teɪk/", "নেওয়া"], ["late", "/leɪt/", "দেরি"], ["gate", "/ɡeɪt/", "ফটক"], ["face", "/feɪs/", "মুখ"], ["place", "/pleɪs/", "জায়গা"], ["table", "/ˈteɪ.bəl/", "টেবিল"], ["eight", "/eɪt/", "আট"]], "sent": ["They made eight sweet cakes on a rainy day.", "/ðeɪ meɪd eɪt swiːt keɪks ɒn ə ˈreɪ.ni deɪ/", "তারা এক বৃষ্টির দিনে আটটি মিষ্টি কেক বানাল।"], "book_page": 22, "subcat": "diphthong"}, {"slug": "ua_diph", "ipa": "ʊə", "cat": "diph", "sub": "Centring Diphthong (/ʊ/ → /ə/)", "voiced": true, "bn_sound": "উআ (উ থেকে হালকা অ-এ গ্লাইড)", "key_word": "tour", "key_ipa": "/tʊə/", "lips_bn": "প্রথমে হালকা গোল (/ʊ/), তারপর খুলে রিল্যাক্স (/ə/)।", "tongue_bn": "জিহ্বা পেছন-উঁচু থেকে মাঝখানে মসৃণভাবে নামে।", "air_bn": "একটানা নরম গ্লাইডে 'উআ' উচ্চারণ করো।", "trap_bn": "tour (/tʊə/), pure (/pjʊə/), cure (/kjʊə/) — 'টুর' না বলে নরম করে 'টুআ', 'পিউআ' বলো।", "words": [["tour", "/tʊə/", "ভ্রমণ"], ["pure", "/pjʊə/", "খাঁটি"], ["cure", "/kjʊə/", "নিরাময়"], ["sure", "/ʃʊə/", "নিশ্চিত"], ["poor", "/pʊə/", "দরিদ্র"], ["moor", "/mʊə/", "প্রান্তর"], ["lure", "/lʊə/", "প্রলোভন"], ["endure", "/ɪnˈdʒʊə/", "সহ্য করা"], ["mature", "/məˈtʃʊə/", "পরিপক্ক"], ["secure", "/sɪˈkjʊə/", "নিরাপদ"], ["curious", "/ˈkjʊə.ri.əs/", "কৌতূহলী"], ["furious", "/ˈfjʊə.ri.əs/", "ক্রুদ্ধ"], ["tourist", "/ˈtʊə.rɪst/", "পর্যটক"], ["during", "/ˈdʒʊə.rɪŋ/", "সময়কালে"], ["Europe", "/ˈjʊə.rəp/", "ইউরোপ"], ["plural", "/ˈplʊə.rəl/", "বহুবচন"], ["rural", "/ˈrʊə.rəl/", "গ্রামীণ"], ["fuel", "/fjʊəl/", "জ্বালানি"], ["cruel", "/krʊəl/", "নিষ্ঠুর"], ["jewel", "/ˈdʒuː.əl/", "রত্ন"]], "sent": ["The curious tourist enjoyed a pure rural tour.", "/ðə ˈkjʊə.ri.əs ˈtʊə.rɪst ɪnˈdʒɔɪd ə pjʊə ˈrʊə.rəl tʊə/", "কৌতূহলী পর্যটকটি খাঁটি গ্রামীণ ভ্রমণ উপভোগ করল।"], "book_page": 23, "subcat": "diphthong"}, {"slug": "oi_diph", "ipa": "ɔɪ", "cat": "diph", "sub": "Closing Diphthong (/ɔː/ → /ɪ/)", "voiced": true, "bn_sound": "অয় (গোল অ থেকে হাসি ই-তে গ্লাইড)", "key_word": "boy", "key_ipa": "/bɔɪ/", "lips_bn": "প্রথমে গোল (/ɔː/), তারপর দ্রুত পাশে ছড়িয়ে হাসির মতো (/ɪ/)।", "tongue_bn": "জিহ্বা পেছন-নিচে থেকে সামনে-ওপরে ছুটে যায়।", "air_bn": "স্পষ্ট গ্লাইড করে 'অ-ই / অয়' বলো।", "trap_bn": "oil (/ɔɪl/), coin (/kɔɪn/), voice (/vɔɪs/) — প্রথম অংশে ঠোঁট গোল করতে ভুলবে না!", "words": [["boy", "/bɔɪ/", "বালক"], ["toy", "/tɔɪ/", "খেলনা"], ["joy", "/dʒɔɪ/", "আনন্দ"], ["enjoy", "/ɪnˈdʒɔɪ/", "উপভোগ করা"], ["coin", "/kɔɪn/", "মুদ্রা"], ["join", "/dʒɔɪn/", "যোগ দেওয়া"], ["point", "/pɔɪnt/", "নির্দেশ করা"], ["oil", "/ɔɪl/", "তেল"], ["boil", "/bɔɪl/", "ফোটানো"], ["soil", "/sɔɪl/", "মাটি"], ["noise", "/nɔɪz/", "শব্দ/গোলমাল"], ["voice", "/vɔɪs/", "কণ্ঠস্বর"], ["choice", "/tʃɔɪs/", "পছন্দ"], ["royal", "/ˈrɔɪ.əl/", "রাজকীয়"], ["loyal", "/ˈlɔɪ.əl/", "বিশ্বস্ত"], ["toilet", "/ˈtɔɪ.lət/", "টয়লেট"], ["destroy", "/dɪˈstrɔɪ/", "ধ্বংস করা"], ["employ", "/ɪmˈplɔɪ/", "নিয়োগ করা"], ["avoid", "/əˈvɔɪd/", "এড়িয়ে চলা"], ["spoil", "/spɔɪl/", "নষ্ট করা"]], "sent": ["The loyal boy enjoyed his noisy new toy with joy.", "/ðə ˈlɔɪ.əl bɔɪ ɪnˈdʒɔɪd hɪz ˈnɔɪ.zi njuː tɔɪ wɪð dʒɔɪ/", "বিশ্বস্ত ছেলেটি আনন্দের সাথে তার খেলনা উপভোগ করল।"], "book_page": 24, "subcat": "diphthong"}, {"slug": "ou_diph", "ipa": "əʊ", "cat": "diph", "sub": "Closing Diphthong (/ə/ → /ʊ/)", "voiced": true, "bn_sound": "ওউ (রিল্যাক্স অ থেকে গোল উ-তে)", "key_word": "go", "key_ipa": "/ɡəʊ/", "lips_bn": "প্রথমে স্বাভাবিক (/ə/), তারপর সামনে গোল হয়ে ছোট্ট O (/ʊ/)।", "tongue_bn": "জিহ্বা মাঝখান থেকে পেছনে-ওপরে ওঠে।", "air_bn": "শুধু 'ও' নয় — ব্রিটিশ স্টাইলে মসৃণ 'ওউ' বলো (go = গোউ)।", "trap_bn": "বাঙালিরা 'go' কে 'গো' আর 'home' কে 'হোম' বলে! খাঁটি ব্রিটিশ উচ্চারণে শেষে ঠোঁট গোল করে 'গো-উ', 'হো-উম'!", "words": [["go", "/ɡəʊ/", "যাওয়া"], ["no", "/nəʊ/", "না"], ["so", "/səʊ/", "তাই"], ["home", "/həʊm/", "বাড়ি"], ["hope", "/həʊp/", "আশা"], ["rose", "/rəʊz/", "গোলাপ"], ["nose", "/nəʊz/", "নাক"], ["bone", "/bəʊn/", "হাড়"], ["phone", "/fəʊn/", "ফোন"], ["stone", "/stəʊn/", "পাথর"], ["boat", "/bəʊt/", "নৌকা"], ["coat", "/kəʊt/", "কোট"], ["road", "/rəʊd/", "রাস্তা"], ["soap", "/səʊp/", "সাবান"], ["snow", "/snəʊ/", "তুষার"], ["grow", "/ɡrəʊ/", "বাড়া"], ["know", "/nəʊ/", "জানা"], ["slow", "/sləʊ/", "ধীর"], ["window", "/ˈwɪn.dəʊ/", "জানালা"], ["yellow", "/ˈjel.əʊ/", "হলুদ"]], "sent": ["Go home slowly down the yellow snow road.", "/ɡəʊ həʊm ˈsləʊ.li daʊn ðə ˈjel.əʊ snəʊ rəʊd/", "হলুদ তুষারপথে ধীরে ধীরে বাড়ি যাও।"], "book_page": 25, "subcat": "diphthong"}, {"slug": "ea_diph", "ipa": "eə", "cat": "diph", "sub": "Centring Diphthong (/e/ → /ə/)", "voiced": true, "bn_sound": "এআ (খোলা এ থেকে নরম অ-এ)", "key_word": "hair", "key_ipa": "/heə/", "lips_bn": "মাঝারি খোলা (/e/) থেকে নরম রিল্যাক্স (/ə/)-এ নামে।", "tongue_bn": "জিহ্বা সামনে-মাঝারি থেকে কেন্দ্রের দিকে শিথিল হয়।", "air_bn": "শেষে 'র' না বলে মসৃণ করে 'এআ' বলো (care = কেআ)।", "trap_bn": "air (/eə/), chair (/tʃeə/), care (/keə/) — 'চেয়ার' না বলে ব্রিটিশ উচ্চারণে নরম 'চেআ' বলার চর্চা করো!", "words": [["hair", "/heə/", "চুল"], ["air", "/eə/", "বাতাস"], ["chair", "/tʃeə/", "চেয়ার"], ["pair", "/peə/", "জোড়া"], ["fair", "/feə/", "ন্যায্য/মেলা"], ["stair", "/steə/", "সিঁড়ি"], ["care", "/keə/", "যত্ন"], ["share", "/ʃeə/", "ভাগ করা"], ["dare", "/deə/", "সাহস করা"], ["rare", "/reə/", "বিরল"], ["square", "/skweə/", "বর্গক্ষেত্র"], ["bear", "/beə/", "ভালুক"], ["pear", "/peə/", "নাশপাতি"], ["wear", "/weə/", "পরিধান করা"], ["there", "/ðeə/", "সেখানে"], ["where", "/weə/", "কোথায়"], ["their", "/ðeə/", "তাদের"], ["parent", "/ˈpeə.rənt/", "অভিভাবক"], ["careful", "/ˈkeə.fəl/", "সতর্ক"], ["airport", "/ˈeə.pɔːt/", "বিমানবন্দর"]], "sent": ["Be careful where you share that pair of pears on the chair.", "/bi ˈkeə.fəl weə juː ʃeə ðæt peər əv peəz ɒn ðə tʃeə/", "চেয়ারে নাশপাতি জোড়া ভাগ করার সময় সতর্ক থেকো।"], "book_page": 26, "subcat": "diphthong"}, {"slug": "ai_diph", "ipa": "aɪ", "cat": "diph", "sub": "Closing Diphthong (/a/ → /ɪ/)", "voiced": true, "bn_sound": "আই (খোলা আ থেকে ই-তে ওঠা)", "key_word": "my", "key_ipa": "/maɪ/", "lips_bn": "প্রথমে মুখ বড় খোলা (/a/), তারপর হাসির মতো (/ɪ/)।", "tongue_bn": "জিহ্বা নিচ থেকে দ্রুত ওপর-সামনে উঠে আসে।", "air_bn": "স্পষ্ট দুই ধাপ মিলিয়ে 'আ-ই' বলো।", "trap_bn": "my, time, night, bright — প্রতিটি শব্দেই শেষে হালকা /ɪ/ গ্লাইড স্পষ্ট রেখো।", "words": [["my", "/maɪ/", "আমার"], ["by", "/baɪ/", "দ্বারা"], ["sky", "/skaɪ/", "আকাশ"], ["fly", "/flaɪ/", "ওড়া"], ["cry", "/kraɪ/", "কাঁদা"], ["try", "/traɪ/", "চেষ্টা করা"], ["time", "/taɪm/", "সময়"], ["fine", "/faɪn/", "চমৎকার"], ["line", "/laɪn/", "রেখা"], ["nine", "/naɪn/", "নয়"], ["bike", "/baɪk/", "সাইকেল"], ["like", "/laɪk/", "পছন্দ করা"], ["kite", "/kaɪt/", "ঘুড়ি"], ["white", "/waɪt/", "সাদা"], ["write", "/raɪt/", "লেখা"], ["light", "/laɪt/", "আলো"], ["night", "/naɪt/", "রাত"], ["bright", "/braɪt/", "উজ্জ্বল"], ["smile", "/smaɪl/", "হাসা"], ["kind", "/kaɪnd/", "দয়ালু"]], "sent": ["My kind friend likes to fly a bright white kite.", "/maɪ kaɪnd frend laɪks tə flaɪ ə braɪt waɪt kaɪt/", "আমার দয়ালু বন্ধু উজ্জ্বল সাদা ঘুড়ি ওড়াতে ভালোবাসে।"], "book_page": 27, "subcat": "diphthong"}, {"slug": "au_diph", "ipa": "aʊ", "cat": "diph", "sub": "Closing Diphthong (/a/ → /ʊ/)", "voiced": true, "bn_sound": "আউ (খোলা আ থেকে গোল উ-তে)", "key_word": "now", "key_ipa": "/naʊ/", "lips_bn": "প্রথমে মুখ বড় খোলা (/a/), শেষে গোল O (/ʊ/)।", "tongue_bn": "জিহ্বা নিচ থেকে পেছন-ওপরে উঠে আসে।", "air_bn": "একসাথে গ্লাইড করে 'আ-উ' বলো (house = হাউস)।", "trap_bn": "about (/əˈbaʊt/), house (/haʊs/), cloud (/klaʊd/) — শেষে ঠোঁট গোল না করলে ধ্বনি অসম্পূর্ণ শোনায়!", "words": [["now", "/naʊ/", "এখন"], ["how", "/haʊ/", "কীভাবে"], ["cow", "/kaʊ/", "গরু"], ["brown", "/braʊn/", "বাদামি"], ["town", "/taʊn/", "শহর"], ["down", "/daʊn/", "নিচে"], ["crown", "/kraʊn/", "মুকুট"], ["flower", "/ˈflaʊ.ə/", "ফুল"], ["power", "/ˈpaʊ.ə/", "শক্তি"], ["tower", "/ˈtaʊ.ə/", "মিনার"], ["house", "/haʊs/", "বাড়ি"], ["mouse", "/maʊs/", "ইঁদুর"], ["mouth", "/maʊθ/", "মুখ"], ["out", "/aʊt/", "বাইরে"], ["about", "/əˈbaʊt/", "সম্পর্কে"], ["cloud", "/klaʊd/", "মেঘ"], ["loud", "/laʊd/", "জোরালো"], ["sound", "/saʊnd/", "শব্দ"], ["round", "/raʊnd/", "গোল"], ["mountain", "/ˈmaʊn.tɪn/", "পর্বত"]], "sent": ["A brown cow found a round flower outside the house.", "/ə braʊn kaʊ faʊnd ə raʊnd ˈflaʊ.ər aʊtˈsaɪd ðə haʊs/", "একটি বাদামি গরু বাড়ির বাইরে গোল ফুল খুঁজে পেল।"], "book_page": 28, "subcat": "diphthong"}, {"slug": "p", "ipa": "p", "cat": "cons", "sub": "Voiceless Bilabial Plosive", "voiced": false, "bn_sound": "ফুঁ দিয়ে 'প্ / প্‌হ্' (Aspirated)", "key_word": "pen", "key_ipa": "/pen/", "lips_bn": "দুই ঠোঁট শক্ত করে চেপে ধরে ভেতরে বাতাস জমাও।", "tongue_bn": "জিহ্বা মুখের ভেতর স্বাভাবিক ও আরামে রাখো।", "air_bn": "হঠাৎ ঠোঁট খুলে জোরে বাতাসের ঝাপটা ছাড়ো (গলা কাঁপবে না — Voiceless)।", "trap_bn": "শব্দের শুরুতে ইংরেজি /p/-এ হালকা ফুঁ (Aspiration) থাকে: pen = ফুঁ দিয়ে 'প্‌হেন'! মুখের সামনে কাগজ ধরলে নড়বে।", "words": [["pen", "/pen/", "কলম"], ["pan", "/pæn/", "প্যান"], ["pin", "/pɪn/", "পিন"], ["pig", "/pɪɡ/", "শূকর"], ["pot", "/pɒt/", "পাতিল"], ["park", "/pɑːk/", "পার্ক"], ["paper", "/ˈpeɪ.pə/", "কাগজ"], ["pencil", "/ˈpen.səl/", "পেন্সিল"], ["pear", "/peə/", "নাশপাতি"], ["peach", "/piːtʃ/", "পিচ ফল"], ["people", "/ˈpiː.pəl/", "মানুষজন"], ["parent", "/ˈpeə.rənt/", "অভিভাবক"], ["peace", "/piːs/", "শান্তি"], ["play", "/pleɪ/", "খেলা"], ["pray", "/preɪ/", "দোয়া করা"], ["please", "/pliːz/", "দয়া করে"], ["apple", "/ˈæp.əl/", "আপেল"], ["happy", "/ˈhæp.i/", "খুশি"], ["cup", "/kʌp/", "কাপ"], ["stop", "/stɒp/", "থামা"]], "sent": ["Please put the purple pen and paper in the park.", "/pliːz pʊt ðə ˈpɜː.pəl pen ənd ˈpeɪ.pər ɪn ðə pɑːk/", "দয়া করে বেগুনি কলম ও কাগজ পার্কে রাখো।"], "book_page": 29, "subcat": "plosive"}, {"slug": "b", "ipa": "b", "cat": "cons", "sub": "Voiced Bilabial Plosive", "voiced": true, "bn_sound": "ভরাট 'ব্' (কণ্ঠস্বরসহ)", "key_word": "book", "key_ipa": "/bʊk/", "lips_bn": "/p/-এর মতোই দুই ঠোঁট নরম করে একসাথে চেপে ধরো।", "tongue_bn": "জিহ্বা মুখের নিচে শিথিল রাখো।", "air_bn": "গলায় হাত দিয়ে অনুভব করো — স্বরতন্ত্রী কাঁপিয়ে (Voiced!) ঠোঁট খুলে 'ব্' বলো।", "trap_bn": "বাঙালিরা 'b' (/b/) আর 'v' (/v/) গুলিয়ে ফেলে! /b/ হয় দুই ঠোঁট মিলিয়ে, আর /v/ হয় ওপরের দাঁত + নিচের ঠোঁটে।", "words": [["book", "/bʊk/", "বই"], ["bag", "/bæɡ/", "ব্যাগ"], ["bed", "/bed/", "বিছানা"], ["big", "/bɪɡ/", "বড়"], ["bird", "/bɜːd/", "পাখি"], ["blue", "/bluː/", "নীল"], ["boat", "/bəʊt/", "নৌকা"], ["box", "/bɒks/", "বাক্স"], ["boy", "/bɔɪ/", "বালক"], ["bread", "/bred/", "রুটি"], ["bridge", "/brɪdʒ/", "সেতু"], ["bright", "/braɪt/", "উজ্জ্বল"], ["brother", "/ˈbrʌð.ə/", "ভাই"], ["brown", "/braʊn/", "বাদামি"], ["bus", "/bʌs/", "বাস"], ["baby", "/ˈbeɪ.bi/", "শিশু"], ["banana", "/bəˈnɑː.nə/", "কলা"], ["table", "/ˈteɪ.bəl/", "টেবিল"], ["rabbit", "/ˈræb.ɪt/", "খরগোশ"], ["job", "/dʒɒb/", "চাকরি"]], "sent": ["The brave boy brought a big blue book on the bus.", "/ðə breɪv bɔɪ brɔːt ə bɪɡ bluː bʊk ɒn ðə bʌs/", "সাহসী ছেলেটি বাসে একটি বড় নীল বই আনল।"], "book_page": 30, "subcat": "plosive"}, {"slug": "t", "ipa": "t", "cat": "cons", "sub": "Voiceless Alveolar Plosive", "voiced": false, "bn_sound": "হালকা ফুঁসহ 'ট্‌হ্' (দাঁতের পেছনের মাড়ি)", "key_word": "tea", "key_ipa": "/tiː/", "lips_bn": "ঠোঁট স্বাভাবিক ও হালকা খোলা রাখো।", "tongue_bn": "জিহ্বার ডগা ওপরের দাঁতের ঠিক পেছনের উঁচু মাড়িতে (Alveolar Ridge) লাগাও।", "air_bn": "হঠাৎ জিহ্বা নামিয়ে বাতাসের ফুঁসহ (Voiceless) 'ট্‌হ্' ছাড়ো।", "trap_bn": "বাংলা 'ট'-এর মতো জিহ্বা বেশি পেছনে উল্টাবে না — ওপরের দাঁতের ঠিক পেছনের মাড়িতে লাগালেই খাঁটি ইংরেজি /t/ হবে!", "words": [["tea", "/tiː/", "চা"], ["ten", "/ten/", "দশ"], ["top", "/tɒp/", "শীর্ষ"], ["two", "/tuː/", "দুই"], ["time", "/taɪm/", "সময়"], ["tree", "/triː/", "গাছ"], ["train", "/treɪn/", "ট্রেন"], ["table", "/ˈteɪ.bəl/", "টেবিল"], ["teacher", "/ˈtiː.tʃə/", "শিক্ষক"], ["tiger", "/ˈtaɪ.ɡə/", "বাঘ"], ["today", "/təˈdeɪ/", "আজ"], ["tomorrow", "/təˈmɒr.əʊ/", "আগামীকাল"], ["tall", "/tɔːl/", "লম্বা"], ["talk", "/tɔːk/", "কথা বলা"], ["take", "/teɪk/", "নেওয়া"], ["water", "/ˈwɔː.tə/", "পানি"], ["letter", "/ˈlet.ə/", "চিঠি"], ["cat", "/kæt/", "বিড়াল"], ["hat", "/hæt/", "টুপি"], ["sweet", "/swiːt/", "মিষ্টি"]], "sent": ["Ten tall teachers took tea at two today.", "/ten tɔːl ˈtiː.tʃəz tʊk tiː ət tuː təˈdeɪ/", "দশজন লম্বা শিক্ষক আজ দুটোর সময় চা খেলেন।"], "book_page": 31, "subcat": "plosive"}, {"slug": "d", "ipa": "d", "cat": "cons", "sub": "Voiced Alveolar Plosive", "voiced": true, "bn_sound": "ভরাট 'ড্' (মাড়িতে জিহ্বা + গলায় কম্পন)", "key_word": "day", "key_ipa": "/deɪ/", "lips_bn": "ঠোঁট হালকা খোলা ও স্বাভাবিক।", "tongue_bn": "/t/-এর মতোই জিহ্বার ডগা ওপরের দাঁতের পেছনের মাড়িতে লাগাও।", "air_bn": "গলার স্বরতন্ত্রী কাঁপিয়ে (Voiced!) মসৃণভাবে 'ড্' বলো।", "trap_bn": "বাংলা 'ড'-এর মতো জিহ্বা উল্টাবে না — দাঁতের ঠিক পেছনে মাড়ি ছুঁয়ে বলো: day, door, good!", "words": [["day", "/deɪ/", "দিন"], ["dad", "/dæd/", "বাবা"], ["dog", "/dɒɡ/", "কুকুর"], ["door", "/dɔː/", "দরজা"], ["desk", "/desk/", "ডেস্ক"], ["dark", "/dɑːk/", "অন্ধকার"], ["deep", "/diːp/", "গভীর"], ["deer", "/dɪə/", "হরিণ"], ["doctor", "/ˈdɒk.tə/", "ডাক্তার"], ["duck", "/dʌk/", "হাঁস"], ["drink", "/drɪŋk/", "পান করা"], ["draw", "/drɔː/", "আঁকা"], ["dream", "/driːm/", "স্বপ্ন"], ["dress", "/dres/", "পোশাক"], ["driver", "/ˈdraɪ.və/", "চালক"], ["dates", "/deɪts/", "খেজুর"], ["garden", "/ˈɡɑː.dən/", "বাগান"], ["good", "/ɡʊd/", "ভালো"], ["red", "/red/", "লাল"], ["read", "/riːd/", "পড়া"]], "sent": ["The good doctor drew a red door in the garden.", "/ðə ɡʊd ˈdɒk.tə druː ə red dɔːr ɪn ðə ˈɡɑː.dən/", "ভালো ডাক্তার বাগানে একটি লাল দরজা আঁকলেন।"], "book_page": 32, "subcat": "plosive"}, {"slug": "k", "ipa": "k", "cat": "cons", "sub": "Voiceless Velar Plosive", "voiced": false, "bn_sound": "ফুঁসহ 'ক্‌হ্' (c, k, ck, q — সবই /k/!)", "key_word": "key", "key_ipa": "/kiː/", "lips_bn": "ঠোঁট স্বাভাবিক খোলা রাখো।", "tongue_bn": "জিহ্বার পেছনের অংশ উঁচু করে নরম তালুতে (Velum) লাগিয়ে বাতাস আটকাও।", "air_bn": "হঠাৎ জিহ্বার পেছন নামিয়ে ফুঁসহ (Voiceless) 'ক্‌হ্' ছাড়ো।", "trap_bn": "শব্দের শুরুতে cat, key, car-এ হালকা ফুঁ ('ক্‌হ্যাট', 'ক্‌হী') দিলে উচ্চারণ দারুণ স্মার্ট শোনায়!", "words": [["key", "/kiː/", "চাবি"], ["cat", "/kæt/", "বিড়াল"], ["car", "/kɑː/", "গাড়ি"], ["cake", "/keɪk/", "কেক"], ["cup", "/kʌp/", "কাপ"], ["cow", "/kaʊ/", "গরু"], ["coat", "/kəʊt/", "কোট"], ["cold", "/kəʊld/", "ঠান্ডা"], ["king", "/kɪŋ/", "রাজা"], ["kind", "/kaɪnd/", "দয়ালু"], ["kite", "/kaɪt/", "ঘুড়ি"], ["kitchen", "/ˈkɪtʃ.ɪn/", "রান্নাঘর"], ["clean", "/kliːn/", "পরিষ্কার"], ["clock", "/klɒk/", "ঘড়ি"], ["cloud", "/klaʊd/", "মেঘ"], ["school", "/skuːl/", "স্কুল"], ["book", "/bʊk/", "বই"], ["cook", "/kʊk/", "রান্না করা"], ["milk", "/mɪlk/", "দুধ"], ["quick", "/kwɪk/", "দ্রুত"]], "sent": ["The kind king kept a cool cake in the clean kitchen.", "/ðə kaɪnd kɪŋ kept ə kuːl keɪk ɪn ðə kliːn ˈkɪtʃ.ɪn/", "দয়ালু রাজা পরিষ্কার রান্নাঘরে ঠান্ডা কেক রাখলেন।"], "book_page": 33, "subcat": "plosive"}, {"slug": "g", "ipa": "ɡ", "cat": "cons", "sub": "Voiced Velar Plosive", "voiced": true, "bn_sound": "ভরাট 'গ্' (পেছনের তালু + গলায় কম্পন)", "key_word": "go", "key_ipa": "/ɡəʊ/", "lips_bn": "ঠোঁট স্বাভাবিক খোলা।", "tongue_bn": "/k/-এর মতোই জিহ্বার পেছনের অংশ নরম তালুতে (Velum) লাগাও।", "air_bn": "গলার স্বরতন্ত্রী কাঁপিয়ে (Voiced!) 'গ্' উচ্চারণ করো।", "trap_bn": "bag (/bæɡ/), big (/bɪɡ/), dog (/dɒɡ/) — শব্দের শেষে /g/ যেন /k/ (ব্যাক, বিক) না হয়ে যায়!", "words": [["go", "/ɡəʊ/", "যাওয়া"], ["good", "/ɡʊd/", "ভালো"], ["girl", "/ɡɜːl/", "মেয়ে"], ["game", "/ɡeɪm/", "খেলা"], ["gate", "/ɡeɪt/", "ফটক"], ["garden", "/ˈɡɑː.dən/", "বাগান"], ["gift", "/ɡɪft/", "উপহার"], ["give", "/ɡɪv/", "দেওয়া"], ["glad", "/ɡlæd/", "আনন্দিত"], ["glass", "/ɡlɑːs/", "গ্লাস"], ["glove", "/ɡlʌv/", "দস্তানা"], ["goat", "/ɡəʊt/", "ছাগল"], ["gold", "/ɡəʊld/", "সোনা"], ["green", "/ɡriːn/", "সবুজ"], ["grass", "/ɡrɑːs/", "ঘাস"], ["grape", "/ɡreɪp/", "আঙুর"], ["grow", "/ɡrəʊ/", "বাড়া"], ["big", "/bɪɡ/", "বড়"], ["bag", "/bæɡ/", "ব্যাগ"], ["egg", "/eɡ/", "ডিম"]], "sent": ["The glad girl gave green grapes to the big goat.", "/ðə ɡlæd ɡɜːl ɡeɪv ɡriːn ɡreɪps tə ðə bɪɡ ɡəʊt/", "খুশি মেয়েটি বড় ছাগলটিকে সবুজ আঙুর দিল।"], "book_page": 34, "subcat": "plosive"}, {"slug": "tsh", "ipa": "tʃ", "cat": "cons", "sub": "Voiceless Post-Alveolar Affricate", "voiced": false, "bn_sound": "স্পষ্ট 'চ্' (ঠোঁট গোল করে, বাতাসসহ)", "key_word": "chair", "key_ipa": "/tʃeə/", "lips_bn": "দুই ঠোঁট একটু সামনে বাড়িয়ে গোল করো।", "tongue_bn": "প্রথমে /t/-এর মতো জিহ্বা লাগিয়ে হঠাৎ /ʃ/-এর ঘর্ষণে ছাড়ো।", "air_bn": "কণ্ঠস্বর ছাড়া (Voiceless) জোরালো বাতাসসহ 'চ্' বলো।", "trap_bn": "picture (/ˈpɪk.tʃə/), nature (/ˈneɪ.tʃə/), question (/ˈkwes.tʃən/)-এও /tʃ/ ধ্বনি হয়!", "words": [["chair", "/tʃeə/", "চেয়ার"], ["child", "/tʃaɪld/", "শিশু"], ["cheese", "/tʃiːz/", "পনির"], ["chicken", "/ˈtʃɪk.ɪn/", "মুরগি"], ["chocolate", "/ˈtʃɒk.lət/", "চকোলেট"], ["cheap", "/tʃiːp/", "সস্তা"], ["check", "/tʃek/", "যাচাই করা"], ["cheer", "/tʃɪə/", "উল্লাস"], ["chin", "/tʃɪn/", "চিবুক"], ["chip", "/tʃɪp/", "চিপস"], ["choice", "/tʃɔɪs/", "পছন্দ"], ["choose", "/tʃuːz/", "বেছে নেওয়া"], ["teacher", "/ˈtiː.tʃə/", "শিক্ষক"], ["kitchen", "/ˈkɪtʃ.ɪn/", "রান্নাঘর"], ["picture", "/ˈpɪk.tʃə/", "ছবি"], ["nature", "/ˈneɪ.tʃə/", "প্রকৃতি"], ["watch", "/wɒtʃ/", "ঘড়ি"], ["catch", "/kætʃ/", "ধরা"], ["rich", "/rɪtʃ/", "ধনী"], ["peach", "/piːtʃ/", "পিচ ফল"]], "sent": ["The cheerful teacher chose sweet peaches in the kitchen.", "/ðə ˈtʃɪə.fəl ˈtiː.tʃə tʃəʊz swiːt ˈpiː.tʃɪz ɪn ðə ˈkɪtʃ.ɪn/", "হাসিখুশি শিক্ষক রান্নাঘরে মিষ্টি পিচ বেছে নিলেন।"], "book_page": 35, "subcat": "affricate"}, {"slug": "dzh", "ipa": "dʒ", "cat": "cons", "sub": "Voiced Post-Alveolar Affricate", "voiced": true, "bn_sound": "ভরাট 'জ্' (কণ্ঠস্বরসহ, জ্যাম)", "key_word": "jam", "key_ipa": "/dʒæm/", "lips_bn": "/tʃ/-এর মতোই দুই ঠোঁট সামনে বাড়িয়ে গোল করো।", "tongue_bn": "প্রথমে /d/-এর জায়গায় জিহ্বা লাগিয়ে /ʒ/-এর ঘর্ষণে ছাড়ো।", "air_bn": "গলায় স্পষ্ট কম্পন (Voiced!) অনুভব করে 'জ্' বলো।", "trap_bn": "'z' (/z/ = zoo) আর 'j/g' (/dʒ/ = jam, orange) আলাদা! /z/-এ জিহ্বা লাগবে না, কিন্তু /dʒ/-এ প্রথমে থেমে ছাড়বে।", "words": [["jam", "/dʒæm/", "জ্যাম"], ["jar", "/dʒɑː/", "বয়াম"], ["job", "/dʒɒb/", "কাজ"], ["joy", "/dʒɔɪ/", "আনন্দ"], ["join", "/dʒɔɪn/", "যোগ দেওয়া"], ["jump", "/dʒʌmp/", "লাফানো"], ["juice", "/dʒuːs/", "রস"], ["jacket", "/ˈdʒæk.ɪt/", "জ্যাকেট"], ["January", "/ˈdʒæn.jʊ.ə.ri/", "জানুয়ারি"], ["June", "/dʒuːn/", "জুন"], ["July", "/dʒʊˈlaɪ/", "জুলাই"], ["jungle", "/ˈdʒʌŋ.ɡəl/", "জঙ্গল"], ["gentle", "/ˈdʒen.təl/", "নম্র"], ["giant", "/ˈdʒaɪ.ənt/", "বিশাল"], ["giraffe", "/dʒɪˈrɑːf/", "জিরাফ"], ["orange", "/ˈɒr.ɪndʒ/", "কমলা"], ["page", "/peɪdʒ/", "পৃষ্ঠা"], ["bridge", "/brɪdʒ/", "সেতু"], ["large", "/lɑːdʒ/", "বড়"], ["village", "/ˈvɪl.ɪdʒ/", "গ্রাম"]], "sent": ["In June, the joyful giraffe jumped near the large bridge.", "/ɪn dʒuːn ðə ˈdʒɔɪ.fəl dʒɪˈrɑːf dʒʌmpt nɪə ðə lɑːdʒ brɪdʒ/", "জুন মাসে আনন্দিত জিরাফটি বড় সেতুর কাছে লাফাল।"], "book_page": 36, "subcat": "affricate"}, {"slug": "f", "ipa": "f", "cat": "cons", "sub": "Voiceless Labiodental Fricative", "voiced": false, "bn_sound": "দাঁত-ঠোঁটের হালকা 'ফ্' (দুই ঠোঁট নয়!)", "key_word": "fish", "key_ipa": "/fɪʃ/", "lips_bn": "ওপরের পাটির দাঁত আলতো করে নিচের ঠোঁটের ভেতরে লাগাও।", "tongue_bn": "জিহ্বা একদম আরামে রাখো।", "air_bn": "কণ্ঠস্বর ছাড়া (Voiceless) দাঁত ও ঠোঁটের ফাঁক দিয়ে লম্বা বাতাস ছাড়ো: 'ফ্‌ফ্‌ফ্'!", "trap_bn": "⚠️ বাঙালিদের #১ ভুল: দুই ঠোঁট লাগিয়ে বাংলা 'ফ' বললে /p/-এর মতো শোনায়! /f/ সবসময় ওপরের দাঁত + নিচের ঠোঁটে!", "words": [["fish", "/fɪʃ/", "মাছ"], ["fan", "/fæn/", "পাখা"], ["fat", "/fæt/", "মোটা"], ["fast", "/fɑːst/", "দ্রুত"], ["far", "/fɑː/", "দূরে"], ["farm", "/fɑːm/", "খামার"], ["face", "/feɪs/", "মুখ"], ["family", "/ˈfæm.ə.li/", "পরিবার"], ["father", "/ˈfɑː.ðə/", "বাবা"], ["five", "/faɪv/", "পাঁচ"], ["four", "/fɔː/", "চার"], ["flower", "/ˈflaʊ.ə/", "ফুল"], ["fly", "/flaɪ/", "ওড়া"], ["food", "/fuːd/", "খাবার"], ["foot", "/fʊt/", "পা"], ["friend", "/frend/", "বন্ধু"], ["phone", "/fəʊn/", "ফোন"], ["photo", "/ˈfəʊ.təʊ/", "ছবি"], ["coffee", "/ˈkɒf.i/", "কফি"], ["leaf", "/liːf/", "পাতা"]], "sent": ["My four funny friends found five fresh fish.", "/maɪ fɔː ˈfʌn.i frendz faʊnd faɪv freʃ fɪʃ/", "আমার চার মজার বন্ধু পাঁচটি তাজা মাছ খুঁজে পেল।"], "book_page": 37, "subcat": "fricative"}, {"slug": "v", "ipa": "v", "cat": "cons", "sub": "Voiced Labiodental Fricative", "voiced": true, "bn_sound": "দাঁত-ঠোঁটের গুঞ্জন 'ভ্' (বাংলা 'ভ' নয়!)", "key_word": "van", "key_ipa": "/væn/", "lips_bn": "/f/-এর মতোই ওপরের দাঁত নিচের ঠোঁটে আলতো করে বসাও।", "tongue_bn": "জিহ্বা শিথিল রাখো।", "air_bn": "গলায় কম্পন (Voiced!) চালু করে নিচের ঠোঁটে ভাইব্রেশন অনুভব করো: 'ভ্‌ভ্‌ভ্'!", "trap_bn": "⚠️ বাঙালিদের সবচেয়ে বড় ভুল: দুই ঠোঁটে 'ভ্যান/ভেরি' বলা! ওপরের দাঁত নিচের ঠোঁটে রেখে 'very' বললেই ১০০% ব্রিটিশ শোনাবে!", "words": [["van", "/væn/", "ভ্যানগাড়ি"], ["very", "/ˈver.i/", "খুব"], ["voice", "/vɔɪs/", "কণ্ঠস্বর"], ["visit", "/ˈvɪz.ɪt/", "ভ্রমণ করা"], ["village", "/ˈvɪl.ɪdʒ/", "গ্রাম"], ["vase", "/vɑːz/", "ফুলদানি"], ["vest", "/vest/", "গেঞ্জি/ভেস্ট"], ["vet", "/vet/", "পশুচিকিৎসক"], ["video", "/ˈvɪd.i.əʊ/", "ভিডিও"], ["view", "/vjuː/", "দৃশ্য"], ["violet", "/ˈvaɪə.lət/", "বেগুনি"], ["valley", "/ˈvæl.i/", "উপত্যকা"], ["vegetable", "/ˈvedʒ.tə.bəl/", "সবজি"], ["seven", "/ˈsev.ən/", "সাত"], ["river", "/ˈrɪv.ə/", "নদী"], ["five", "/faɪv/", "পাঁচ"], ["love", "/lʌv/", "ভালোবাসা"], ["live", "/lɪv/", "বাস করা"], ["give", "/ɡɪv/", "দেওয়া"], ["brave", "/breɪv/", "সাহসী"]], "sent": ["Seven brave visitors love the green river valley.", "/ˈsev.ən breɪv ˈvɪz.ɪ.təz lʌv ðə ɡriːn ˈrɪv.ə ˈvæl.i/", "সাতজন সাহসী ভ্রমণকারী সবুজ নদী-উপত্যকা ভালোবাসেন।"], "book_page": 38, "subcat": "fricative"}, {"slug": "th_u", "ipa": "θ", "cat": "cons", "sub": "Voiceless Dental Fricative", "voiced": false, "bn_sound": "জিহ্বার ডগায় নরম 'থ্' (আরবি ث-এর মতো!)", "key_word": "think", "key_ipa": "/θɪŋk/", "lips_bn": "ঠোঁট হালকা খোলা রাখো যাতে জিহ্বার ডগা দেখা যায়।", "tongue_bn": "জিহ্বার ডগা ওপর ও নিচের দাঁতের মাঝখানে আলতো করে বের করো।", "air_bn": "গলা না কাঁপিয়ে (Voiceless) শুধু নরম বাতাস ছাড়ো (আরবি 'সা/ث'-এর মতো)!", "trap_bn": "⚠️ 'thank' কে বাংলা 'থ্যাংক' বা 'ট্যাংক' বোলো না! জিহ্বা দাঁতের মাঝে দিয়ে বাতাস ছাড়ো: /θæŋk/!", "words": [["think", "/θɪŋk/", "ভাবা"], ["thank", "/θæŋk/", "ধন্যবাদ দেওয়া"], ["thin", "/θɪn/", "পাতলা"], ["thick", "/θɪk/", "মোটা"], ["three", "/θriː/", "তিন"], ["thirteen", "/ˌθɜːˈtiːn/", "তেরো"], ["thirty", "/ˈθɜː.ti/", "ত্রিশ"], ["thousand", "/ˈθaʊ.zənd/", "হাজার"], ["thing", "/θɪŋ/", "জিনিস"], ["thumb", "/θʌm/", "বৃদ্ধাঙ্গুলি"], ["Thursday", "/ˈθɜːz.deɪ/", "বৃহস্পতিবার"], ["throat", "/θrəʊt/", "গলা"], ["throw", "/θrəʊ/", "ছোড়া"], ["bath", "/bɑːθ/", "গোসল"], ["path", "/pɑːθ/", "পথ"], ["mouth", "/maʊθ/", "মুখ"], ["tooth", "/tuːθ/", "দাঁত"], ["earth", "/ɜːθ/", "পৃথিবী"], ["north", "/nɔːθ/", "উত্তর"], ["month", "/mʌnθ/", "মাস"]], "sent": ["Thank you for thinking of three healthy things on Thursday.", "/θæŋk juː fə ˈθɪŋ.kɪŋ əv θriː ˈhel.θi θɪŋz ɒn ˈθɜːz.deɪ/", "বৃহস্পতিবারে তিনটি ভালো জিনিস ভাবার জন্য ধন্যবাদ।"], "book_page": 39, "subcat": "fricative"}, {"slug": "th_v", "ipa": "ð", "cat": "cons", "sub": "Voiced Dental Fricative", "voiced": true, "bn_sound": "জিহ্বার ডগায় নরম 'দ্' (আরবি ذ-এর মতো!)", "key_word": "this", "key_ipa": "/ðɪs/", "lips_bn": "/θ/-এর মতোই ঠোঁট হালকা খোলা রাখো।", "tongue_bn": "জিহ্বার ডগা দুই পাটি দাঁতের মাঝে আলতো করে রাখো।", "air_bn": "গলায় কম্পন (Voiced!) দিয়ে নরম করে 'দ্' বলো (আরবি 'যাল/ذ'-এর মতো)!", "trap_bn": "the (/ðə/), this (/ðɪs/), mother (/ˈmʌð.ə/) — জিহ্বা দাঁতের মাঝে আনলে 'দা/দিস' একদম ন্যাচারাল ইংরেজি শোনাবে!", "words": [["the", "/ðə/", "টি/টা"], ["this", "/ðɪs/", "এইটি"], ["that", "/ðæt/", "ঐটি"], ["these", "/ðiːz/", "এইগুলো"], ["those", "/ðəʊz/", "ঐগুলো"], ["they", "/ðeɪ/", "তারা"], ["them", "/ðem/", "তাদেরকে"], ["their", "/ðeə/", "তাদের"], ["there", "/ðeə/", "সেখানে"], ["then", "/ðen/", "তারপর"], ["than", "/ðæn/", "চেয়ে"], ["though", "/ðəʊ/", "যদিও"], ["mother", "/ˈmʌð.ə/", "মা"], ["father", "/ˈfɑː.ðə/", "বাবা"], ["brother", "/ˈbrʌð.ə/", "ভাই"], ["other", "/ˈʌð.ə/", "অন্য"], ["another", "/əˈnʌð.ə/", "আরেকটি"], ["weather", "/ˈweð.ə/", "আবহাওয়া"], ["feather", "/ˈfeð.ə/", "পালক"], ["with", "/wɪð/", "সাথে"]], "sent": ["This mother and that father live together with their brothers.", "/ðɪs ˈmʌð.ər ənd ðæt ˈfɑː.ðə lɪv təˈɡeð.ə wɪð ðeə ˈbrʌð.əz/", "এই মা ও ওই বাবা তাঁদের ভাইদের সাথে একসাথে থাকেন।"], "book_page": 40, "subcat": "fricative"}, {"slug": "s", "ipa": "s", "cat": "cons", "sub": "Voiceless Alveolar Fricative", "voiced": false, "bn_sound": "সরু শিস 'স্স্স্' (সাপের মতো)", "key_word": "sun", "key_ipa": "/sʌn/", "lips_bn": "ঠোঁট হালকা হাসির মতো পাশে ছড়ানো।", "tongue_bn": "জিহ্বার ডগা ওপরের মাড়ির খুব কাছে রাখো (ছোঁবে না, সরু ফাঁক থাকবে)।", "air_bn": "গলা না কাঁপিয়ে (Voiceless) সরু করে 'স্স্স্' বাতাস ছাড়ো।", "trap_bn": "সিলেট/আঞ্চলিক টানে 'sun' যেন 'shun' (/ʃ/) না হয়ে যায়! /s/ বলতে ঠোঁট গোল না করে পাশে ছড়াও।", "words": [["sun", "/sʌn/", "সূর্য"], ["sea", "/siː/", "সাগর"], ["see", "/siː/", "দেখা"], ["sit", "/sɪt/", "বসা"], ["six", "/sɪks/", "ছয়"], ["seven", "/ˈsev.ən/", "সাত"], ["sing", "/sɪŋ/", "গান গাওয়া"], ["sky", "/skaɪ/", "আকাশ"], ["sleep", "/sliːp/", "ঘুমানো"], ["smile", "/smaɪl/", "হাসা"], ["snow", "/snəʊ/", "তুষার"], ["soap", "/səʊp/", "সাবান"], ["soft", "/sɒft/", "নরম"], ["star", "/stɑː/", "তারা"], ["story", "/ˈstɔː.ri/", "গল্প"], ["school", "/skuːl/", "স্কুল"], ["sister", "/ˈsɪs.tə/", "বোন"], ["city", "/ˈsɪt.i/", "শহর"], ["bus", "/bʌs/", "বাস"], ["peace", "/piːs/", "শান্তি"]], "sent": ["Seven smiling sisters sat softly in the sunny sky.", "/ˈsev.ən ˈsmaɪ.lɪŋ ˈsɪs.təz sæt ˈsɒft.li ɪn ðə ˈsʌn.i skaɪ/", "সাতজন হাস্যোজ্জ্বল বোন রোদেলা আকাশের নিচে বসল।"], "book_page": 41, "subcat": "fricative"}, {"slug": "z", "ipa": "z", "cat": "cons", "sub": "Voiced Alveolar Fricative", "voiced": true, "bn_sound": "মৌমাছির গুঞ্জন 'য্‌য্‌য্' (গলা কাঁপবে!)", "key_word": "zoo", "key_ipa": "/zuː/", "lips_bn": "/s/-এর মতোই ঠোঁট হালকা হাসির মতো।", "tongue_bn": "/s/-এর জায়গাতেই জিহ্বার ডগা মাড়ির খুব কাছে।", "air_bn": "গলায় মৌমাছির মতো গুঞ্জন (Voiced!) যোগ করে 'য্‌য্‌য্' বলো।", "trap_bn": "is (/ɪz/), has (/hæz/), rose (/rəʊz/), music (/ˈmjuː.zɪk/) — 's' লেখা থাকলেও উচ্চারণ /z/!", "words": [["zoo", "/zuː/", "চিড়িয়াখানা"], ["zero", "/ˈzɪə.rəʊ/", "শূন্য"], ["zip", "/zɪp/", "জিপার"], ["zebra", "/ˈzeb.rə/", "জেব্রা"], ["zone", "/zəʊn/", "অঞ্চল"], ["zoom", "/zuːm/", "দ্রুত চলা"], ["lazy", "/ˈleɪ.zi/", "অলস"], ["crazy", "/ˈkreɪ.zi/", "পাগল"], ["busy", "/ˈbɪz.i/", "ব্যস্ত"], ["easy", "/ˈiː.zi/", "সহজ"], ["music", "/ˈmjuː.zɪk/", "সঙ্গীত"], ["visit", "/ˈvɪz.ɪt/", "ভ্রমণ করা"], ["rose", "/rəʊz/", "গোলাপ"], ["nose", "/nəʊz/", "নাক"], ["close", "/kləʊz/", "বন্ধ করা"], ["please", "/pliːz/", "দয়া করে"], ["cheese", "/tʃiːz/", "পনির"], ["noise", "/nɔɪz/", "শব্দ"], ["is", "/ɪz/", "হয়"], ["dogs", "/dɒɡz/", "কুকুরগুলো"]], "sent": ["The busy zebra visited the zoo with easy music.", "/ðə ˈbɪz.i ˈzeb.rə ˈvɪz.ɪ.tɪd ðə zuː wɪð ˈiː.zi ˈmjuː.zɪk/", "ব্যস্ত জেব্রাটি সহজ সুরে চিড়িয়াখানা ঘুরল।"], "book_page": 42, "subcat": "fricative"}, {"slug": "sh", "ipa": "ʃ", "cat": "cons", "sub": "Voiceless Post-Alveolar Fricative", "voiced": false, "bn_sound": "নরম 'শ্‌শ্‌শ্' (চুপ করার শব্দ)", "key_word": "ship", "key_ipa": "/ʃɪp/", "lips_bn": "দুই ঠোঁট সামনে বাড়িয়ে একটু গোল করো।", "tongue_bn": "জিহ্বার সামনের পাতা ওপরের তালুর দিকে তোলো (ছোঁবে না)।", "air_bn": "কণ্ঠস্বর ছাড়া (Voiceless) চওড়া বাতাস ছেড়ে 'শ্‌শ্‌শ্' বলো।", "trap_bn": "sugar (/ˈʃʊɡ.ə/), sure (/ʃʊə/), station (/ˈsteɪ.ʃən/), ocean (/ˈəʊ.ʃən/) — বানান ভিন্ন হলেও ধ্বনি /ʃ/!", "words": [["ship", "/ʃɪp/", "জাহাজ"], ["sheep", "/ʃiːp/", "ভেড়া"], ["shop", "/ʃɒp/", "দোকান"], ["shoe", "/ʃuː/", "জুতো"], ["shirt", "/ʃɜːt/", "জামা"], ["short", "/ʃɔːt/", "খাটো"], ["share", "/ʃeə/", "ভাগ করা"], ["shine", "/ʃaɪn/", "চমকানো"], ["shell", "/ʃel/", "ঝিনুক"], ["shout", "/ʃaʊt/", "চিৎকার করা"], ["show", "/ʃəʊ/", "দেখানো"], ["shut", "/ʃʌt/", "বন্ধ করা"], ["sugar", "/ˈʃʊɡ.ə/", "চিনি"], ["sure", "/ʃʊə/", "নিশ্চিত"], ["station", "/ˈsteɪ.ʃən/", "স্টেশন"], ["nation", "/ˈneɪ.ʃən/", "জাতি"], ["fish", "/fɪʃ/", "মাছ"], ["dish", "/dɪʃ/", "থালা"], ["wash", "/wɒʃ/", "ধোয়া"], ["fresh", "/freʃ/", "তাজা"]], "sent": ["She shared fresh fish and shiny shells near the shop.", "/ʃiː ʃeəd freʃ fɪʃ ənd ˈʃaɪ.ni ʃelz nɪə ðə ʃɒp/", "সে দোকানের কাছে তাজা মাছ ও চকচকে ঝিনুক ভাগ করল।"], "book_page": 43, "subcat": "fricative"}, {"slug": "zh", "ipa": "ʒ", "cat": "cons", "sub": "Voiced Post-Alveolar Fricative", "voiced": true, "bn_sound": "কোমল গুঞ্জন 'ঝ্/য্‌শ্' (টেলিভিশন, মেজার)", "key_word": "measure", "key_ipa": "/ˈmeʒ.ə/", "lips_bn": "/ʃ/-এর মতোই দুই ঠোঁট সামনে হালকা গোল করো।", "tongue_bn": "/ʃ/-এর অবস্থানেই জিহ্বা ওপরের তালুর কাছে রাখো।", "air_bn": "গলায় মিষ্টি কম্পন (Voiced!) যোগ করে নরম করে 'ঝ্‌ঝ্' বলো।", "trap_bn": "⚠️ বাঙালিরা television, pleasure, measure কে 'শ' (/ʃ/) বলে ফেলে! গলায় কম্পন দিয়ে /ʒ/ বললে দারুণ অভিজাত শোনায়!", "words": [["measure", "/ˈmeʒ.ə/", "মাপা"], ["treasure", "/ˈtreʒ.ə/", "গুপ্তধন"], ["pleasure", "/ˈpleʒ.ə/", "আনন্দ"], ["leisure", "/ˈleʒ.ə/", "অবসর"], ["vision", "/ˈvɪʒ.ən/", "দৃষ্টি"], ["television", "/ˈtel.ɪ.vɪʒ.ən/", "টেলিভিশন"], ["decision", "/dɪˈsɪʒ.ən/", "সিদ্ধান্ত"], ["occasion", "/əˈkeɪ.ʒən/", "অনুষ্ঠান"], ["usual", "/ˈjuː.ʒu.əl/", "সাধারণ"], ["usually", "/ˈjuː.ʒu.ə.li/", "সাধারণত"], ["casual", "/ˈkæʒ.u.əl/", "সহজ/সাধারণ"], ["visual", "/ˈvɪʒ.u.əl/", "দৃশ্যমান"], ["Asia", "/ˈeɪ.ʒə/", "এশিয়া"], ["garage", "/ˈɡær.ɑːʒ/", "গ্যারেজ"], ["beige", "/beɪʒ/", "হালকা বাদামি"], ["massage", "/ˈmæs.ɑːʒ/", "ম্যাসাজ"], ["mirage", "/mɪˈrɑːʒ/", "মরীচিকা"], ["collage", "/ˈkɒl.ɑːʒ/", "কোলাজ"], ["confusion", "/kənˈfjuː.ʒən/", "বিভ্রান্তি"], ["explosion", "/ɪkˈspləʊ.ʒən/", "বিস্ফোরণ"]], "sent": ["It is a pleasure to measure the usual visual treasure.", "/ɪt ɪz ə ˈpleʒ.ə tə ˈmeʒ.ə ðə ˈjuː.ʒu.əl ˈvɪʒ.u.əl ˈtreʒ.ə/", "এই দৃশ্যমান রত্ন মাপা সত্যিই আনন্দের।"], "book_page": 44, "subcat": "fricative"}, {"slug": "h", "ipa": "h", "cat": "cons", "sub": "Voiceless Glottal Fricative", "voiced": false, "bn_sound": "উষ্ণ শ্বাস 'হ্' (আয়নায় ভাপ দেওয়ার মতো)", "key_word": "hat", "key_ipa": "/hæt/", "lips_bn": "ঠোঁট আলতো করে খোলা রাখো।", "tongue_bn": "জিহ্বা পরের ভাওয়েলের অবস্থানে প্রস্তুত থাকে।", "air_bn": "গলার ভেতর থেকে হালকা উষ্ণ শ্বাস ছাড়ো (Voiceless): 'হ্'!", "trap_bn": "hour (/aʊə/), honest (/ˈɒn.ɪst/), honour (/ˈɒn.ə/) — এই শব্দগুলোতে 'h' সম্পূর্ণ নীরব (Silent)!", "words": [["hat", "/hæt/", "টুপি"], ["hand", "/hænd/", "হাত"], ["happy", "/ˈhæp.i/", "খুশি"], ["home", "/həʊm/", "বাড়ি"], ["house", "/haʊs/", "ঘর"], ["head", "/hed/", "মাথা"], ["heart", "/hɑːt/", "হৃদয়"], ["hair", "/heə/", "চুল"], ["help", "/help/", "সাহায্য করা"], ["hello", "/heˈləʊ/", "হ্যালো"], ["here", "/hɪə/", "এখানে"], ["hear", "/hɪə/", "শোনা"], ["hill", "/hɪl/", "পাহাড়"], ["horse", "/hɔːs/", "ঘোড়া"], ["hot", "/hɒt/", "গরম"], ["honey", "/ˈhʌn.i/", "মধু"], ["hope", "/həʊp/", "আশা"], ["hospital", "/ˈhɒs.pɪ.təl/", "হাসপাতাল"], ["who", "/huː/", "কে"], ["behind", "/bɪˈhaɪnd/", "পেছনে"]], "sent": ["Happy Hasan helped his horse up the high hill.", "/ˈhæp.i ˈhæ.sən helpt hɪz hɔːs ʌp ðə haɪ hɪl/", "খুশি হাসান তার ঘোড়াকে উঁচু পাহাড়ে উঠতে সাহায্য করল।"], "book_page": 45, "subcat": "fricative"}, {"slug": "m", "ipa": "m", "cat": "cons", "sub": "Voiced Bilabial Nasal", "voiced": true, "bn_sound": "অনুনাসিক 'ম্' (ঠোঁট বন্ধ, নাক দিয়ে সুর)", "key_word": "moon", "key_ipa": "/muːn/", "lips_bn": "দুই ঠোঁট কোমলভাবে একসাথে বন্ধ করো।", "tongue_bn": "নরম তালু (Velum) নিচে নেমে নাকের পথ খুলে দেয়।", "air_bn": "গলায় কম্পনসহ (Voiced!) সব বাতাস নাক দিয়ে বের করো: 'ম্ম্ম্'!", "trap_bn": "lamb (/læm/), climb (/klaɪm/), comb (/kəʊm/)-এর শেষে 'b' নীরব, শুধু /m/ উচ্চারিত হয়!", "words": [["moon", "/muːn/", "চাঁদ"], ["man", "/mæn/", "মানুষ"], ["map", "/mæp/", "মানচিত্র"], ["mat", "/mæt/", "মাদুর"], ["mango", "/ˈmæŋ.ɡəʊ/", "আম"], ["milk", "/mɪlk/", "দুধ"], ["mother", "/ˈmʌð.ə/", "মা"], ["morning", "/ˈmɔː.nɪŋ/", "সকাল"], ["market", "/ˈmɑː.kɪt/", "বাজার"], ["mosque", "/mɒsk/", "মসজিদ"], ["mouse", "/maʊs/", "ইঁদুর"], ["mouth", "/maʊθ/", "মুখ"], ["music", "/ˈmjuː.zɪk/", "সঙ্গীত"], ["make", "/meɪk/", "তৈরি করা"], ["meet", "/miːt/", "সাক্ষাৎ করা"], ["summer", "/ˈsʌm.ə/", "গ্রীষ্মকাল"], ["home", "/həʊm/", "বাড়ি"], ["name", "/neɪm/", "নাম"], ["time", "/taɪm/", "সময়"], ["warm", "/wɔːm/", "উষ্ণ"]], "sent": ["Mother made warm milk and mango every morning.", "/ˈmʌð.ə meɪd wɔːm mɪlk ənd ˈmæŋ.ɡəʊ ˈev.ri ˈmɔː.nɪŋ/", "মা প্রতিদিন সকালে গরম দুধ ও আম তৈরি করতেন।"], "book_page": 46, "subcat": "nasal"}, {"slug": "n", "ipa": "n", "cat": "cons", "sub": "Voiced Alveolar Nasal", "voiced": true, "bn_sound": "অনুনাসিক 'ন্' (জিহ্বা মাড়িতে, নাক দিয়ে সুর)", "key_word": "net", "key_ipa": "/net/", "lips_bn": "ঠোঁট আলতো খোলা রাখো।", "tongue_bn": "জিহ্বার ডগা ওপরের দাঁতের পেছনের মাড়িতে লাগিয়ে মুখের পথ বন্ধ করো।", "air_bn": "নরম তালু নামিয়ে নাক দিয়ে (Voiced!) 'ন্ন্ন্' উচ্চারণ করো।", "trap_bn": "know (/nəʊ/), knee (/niː/), knife (/naɪf/) — শুরুর 'k' নীরব, সরাসরি /n/ দিয়ে শুরু হবে!", "words": [["net", "/net/", "জাল"], ["name", "/neɪm/", "নাম"], ["nice", "/naɪs/", "সুন্দর"], ["nine", "/naɪn/", "নয়"], ["night", "/naɪt/", "রাত"], ["near", "/nɪə/", "কাছে"], ["new", "/njuː/", "নতুন"], ["nose", "/nəʊz/", "নাক"], ["noon", "/nuːn/", "দুপুর"], ["north", "/nɔːθ/", "উত্তর"], ["nurse", "/nɜːs/", "নার্স"], ["nature", "/ˈneɪ.tʃə/", "প্রকৃতি"], ["know", "/nəʊ/", "জানা"], ["knee", "/niː/", "হাঁটু"], ["knife", "/naɪf/", "ছুরি"], ["funny", "/ˈfʌn.i/", "মজার"], ["sun", "/sʌn/", "সূর্য"], ["pen", "/pen/", "কলম"], ["green", "/ɡriːn/", "সবুজ"], ["clean", "/kliːn/", "পরিষ্কার"]], "sent": ["Nine nice nurses knew a new name at noon.", "/naɪn naɪs ˈnɜː.sɪz njuː ə njuː neɪm ət nuːn/", "নয়জন ভালো নার্স দুপুরে একটি নতুন নাম জানলেন।"], "book_page": 47, "subcat": "nasal"}, {"slug": "ng", "ipa": "ŋ", "cat": "cons", "sub": "Voiced Velar Nasal", "voiced": true, "bn_sound": "বাংলা 'ঙ' (নাকের ভেতর দিয়ে গুঞ্জন)", "key_word": "sing", "key_ipa": "/sɪŋ/", "lips_bn": "ঠোঁট হালকা খোলা রাখো।", "tongue_bn": "জিহ্বার পেছনের অংশ নরম তালুতে (/k, g/-এর জায়গায়) লাগিয়ে দাও।", "air_bn": "মুখ দিয়ে নয় — নাক দিয়ে (Voiced!) সুরেলা 'ঙ' উচ্চারণ করো।", "trap_bn": "⚠️ sing (/sɪŋ/), king (/kɪŋ/), morning (/ˈmɔː.nɪŋ/)-এর শেষে আলাদা করে 'গ্' উচ্চারণ করবে না! শুধু নরম /ŋ/!", "words": [["sing", "/sɪŋ/", "গান গাওয়া"], ["ring", "/rɪŋ/", "আংটি"], ["king", "/kɪŋ/", "রাজা"], ["wing", "/wɪŋ/", "ডানা"], ["thing", "/θɪŋ/", "জিনিস"], ["bring", "/brɪŋ/", "আনা"], ["spring", "/sprɪŋ/", "বসন্তকাল"], ["long", "/lɒŋ/", "লম্বা"], ["song", "/sɒŋ/", "গান"], ["strong", "/strɒŋ/", "শক্তিশালী"], ["wrong", "/rɒŋ/", "ভুল"], ["young", "/jʌŋ/", "তরুণ"], ["morning", "/ˈmɔː.nɪŋ/", "সকাল"], ["evening", "/ˈiːv.nɪŋ/", "সন্ধ্যা"], ["reading", "/ˈriː.dɪŋ/", "পড়া"], ["writing", "/ˈraɪ.tɪŋ/", "লেখা"], ["pink", "/pɪŋk/", "গোলাপি"], ["drink", "/drɪŋk/", "পান করা"], ["thank", "/θæŋk/", "ধন্যবাদ"], ["english", "/ˈɪŋ.ɡlɪʃ/", "ইংরেজি"]], "sent": ["The young king sang a strong song every spring morning.", "/ðə jʌŋ kɪŋ sæŋ ə strɒŋ sɒŋ ˈev.ri sprɪŋ ˈmɔː.nɪŋ/", "তরুণ রাজা প্রতি বসন্তের সকালে একটি দৃঢ় গান গাইতেন।"], "book_page": 48, "subcat": "nasal"}, {"slug": "l", "ipa": "l", "cat": "cons", "sub": "Voiced Alveolar Lateral", "voiced": true, "bn_sound": "তরল 'ল্' (জিহ্বার দুই পাশ দিয়ে বাতাস)", "key_word": "lion", "key_ipa": "/ˈlaɪ.ən/", "lips_bn": "ঠোঁট স্বাভাবিক খোলা।", "tongue_bn": "জিহ্বার ডগা ওপরের দাঁতের পেছনের মাড়িতে আলতো করে ছুঁইয়ে রাখো।", "air_bn": "গলা কাঁপিয়ে (Voiced!) জিহ্বার দুই পাশ দিয়ে মসৃণভাবে বাতাস ছাড়ো।", "trap_bn": "walk (/wɔːk/), talk (/tɔːk/), half (/hɑːf/), calm (/kɑːm/) — এই শব্দগুলোতে 'l' নীরব (Silent)!", "words": [["lion", "/ˈlaɪ.ən/", "সিংহ"], ["lamp", "/læmp/", "বাতি"], ["lake", "/leɪk/", "হ্রদ"], ["leaf", "/liːf/", "পাতা"], ["leg", "/leɡ/", "পা"], ["lemon", "/ˈlem.ən/", "লেবু"], ["letter", "/ˈlet.ə/", "চিঠি"], ["light", "/laɪt/", "আলো"], ["like", "/laɪk/", "পছন্দ করা"], ["line", "/laɪn/", "রেখা"], ["little", "/ˈlɪt.əl/", "ছোট্ট"], ["live", "/lɪv/", "বাস করা"], ["long", "/lɒŋ/", "লম্বা"], ["look", "/lʊk/", "তাকানো"], ["love", "/lʌv/", "ভালোবাসা"], ["library", "/ˈlaɪ.brə.ri/", "গ্রন্থাগার"], ["blue", "/bluː/", "নীল"], ["clean", "/kliːn/", "পরিষ্কার"], ["ball", "/bɔːl/", "বল"], ["school", "/skuːl/", "স্কুল"]], "sent": ["The little lion loves the lovely light by the lake.", "/ðə ˈlɪt.əl ˈlaɪ.ən lʌvz ðə ˈlʌv.li laɪt baɪ ðə leɪk/", "ছোট্ট সিংহটি হ্রদের পাশের সুন্দর আলো ভালোবাসে।"], "book_page": 49, "subcat": "glide"}, {"slug": "r", "ipa": "r", "cat": "cons", "sub": "Voiced Post-Alveolar Approximant", "voiced": true, "bn_sound": "কোমল 'র্' (জিহ্বা তালু ছোঁবে না!)", "key_word": "red", "key_ipa": "/red/", "lips_bn": "দুই ঠোঁট আলতো করে একটু গোল করো।", "tongue_bn": "জিহ্বার ডগা হালকা পেছনে বাঁকাও — কিন্তু ওপরের তালুতে একদমই লাগাবে না!", "air_bn": "কোমল কণ্ঠস্বরসহ (Voiced!) মসৃণ 'র্' উচ্চারণ করো।", "trap_bn": "⚠️ ব্রিটিশ RP-তে 'r' শুধু ভাওয়েলের আগে উচ্চারিত হয় (red, rain), শেষে নয় (car = /kɑː/, father = /ˈfɑː.ðə/)!", "words": [["red", "/red/", "লাল"], ["rain", "/reɪn/", "বৃষ্টি"], ["rabbit", "/ˈræb.ɪt/", "খরগোশ"], ["read", "/riːd/", "পড়া"], ["ready", "/ˈred.i/", "প্রস্তুত"], ["real", "/rɪəl/", "আসল"], ["rest", "/rest/", "বিশ্রাম"], ["rice", "/raɪs/", "ভাত"], ["rich", "/rɪtʃ/", "ধনী"], ["right", "/raɪt/", "সঠিক"], ["ring", "/rɪŋ/", "আংটি"], ["river", "/ˈrɪv.ə/", "নদী"], ["road", "/rəʊd/", "রাস্তা"], ["rock", "/rɒk/", "পাথর"], ["roof", "/ruːf/", "ছাদ"], ["room", "/ruːm/", "ঘর"], ["rose", "/rəʊz/", "গোলাপ"], ["round", "/raʊnd/", "গোল"], ["run", "/rʌn/", "দৌড়ানো"], ["write", "/raɪt/", "লেখা"]], "sent": ["The red rabbit ran right down the rainy river road.", "/ðə red ˈræb.ɪt ræn raɪt daʊn ðə ˈreɪ.ni ˈrɪv.ə rəʊd/", "লাল খরগোশটি বৃষ্টির নদীর রাস্তা দিয়ে দৌড়ে গেল।"], "book_page": 50, "subcat": "glide"}, {"slug": "j", "ipa": "j", "cat": "cons", "sub": "Voiced Palatal Approximant (Glide)", "voiced": true, "bn_sound": "কোমল 'ইয়' (যেমন yes, you — 'জ' নয়!)", "key_word": "yes", "key_ipa": "/jes/", "lips_bn": "ঠোঁট হাসির মতো পাশে ছড়ানো থাকে।", "tongue_bn": "জিহ্বার মাঝের অংশ /iː/-এর মতো ওপরের তালুর কাছে তুলেই দ্রুত নামাও।", "air_bn": "কণ্ঠস্বরসহ (Voiced!) খুব দ্রুত 'ইয়' গ্লাইড করো।", "trap_bn": "⚠️ IPA-তে /j/ মানে ইংরেজি 'y' (yes = /jes/), কখনোই 'j' নয়! ইংরেজি 'j' (jam)-এর IPA হলো /dʒ/!", "words": [["yes", "/jes/", "হ্যাঁ"], ["yellow", "/ˈjel.əʊ/", "হলুদ"], ["year", "/jɪə/", "বছর"], ["young", "/jʌŋ/", "তরুণ"], ["you", "/juː/", "তুমি"], ["your", "/jɔː/", "তোমার"], ["yard", "/jɑːd/", "উঠান"], ["yarn", "/jɑːn/", "সুতা"], ["yawn", "/jɔːn/", "হাই তোলা"], ["yesterday", "/ˈjes.tə.deɪ/", "গতকাল"], ["yet", "/jet/", "এখনও"], ["yogurt", "/ˈjɒɡ.ət/", "দই"], ["use", "/juːz/", "ব্যবহার করা"], ["useful", "/ˈjuːs.fəl/", "উপকারী"], ["unit", "/ˈjuː.nɪt/", "একক"], ["music", "/ˈmjuː.zɪk/", "সঙ্গীত"], ["new", "/njuː/", "নতুন"], ["few", "/fjuː/", "অল্প"], ["cute", "/kjuːt/", "মিষ্টি"], ["beautiful", "/ˈbjuː.tɪ.fəl/", "সুন্দর"]], "sent": ["Yesterday your young friend enjoyed yellow yogurt and music.", "/ˈjes.tə.deɪ jɔː jʌŋ frend ɪnˈdʒɔɪd ˈjel.əʊ ˈjɒɡ.ət ənd ˈmjuː.zɪk/", "গতকাল তোমার তরুণ বন্ধু হলুদ দই ও সুর উপভোগ করল।"], "book_page": 51, "subcat": "glide"}, {"slug": "w", "ipa": "w", "cat": "cons", "sub": "Voiced Labio-Velar Approximant", "voiced": true, "bn_sound": "গোল ঠোঁটের 'ওয়া' (দাঁত লাগবে না!)", "key_word": "water", "key_ipa": "/ˈwɔː.tə/", "lips_bn": "দুই ঠোঁট সামনে বাড়িয়ে ছোট্ট গোল (O) বানাও — দাঁত ঠোঁটে লাগবে না!", "tongue_bn": "জিহ্বার পেছন /uː/-এর মতো উঁচু করে দ্রুত খুলে দাও।", "air_bn": "গোল ঠোঁট থেকে কণ্ঠস্বরসহ (Voiced!) দ্রুত 'ওয়া' বলো।", "trap_bn": "⚠️ বাঙালিদের আরেকটি বড় ভুল: 'water' (/ˈwɔː.tə/) বা 'west' (/west/)-এ /v/ বলে ফেলা! /w/ সবসময় গোল ঠোঁটে!", "words": [["water", "/ˈwɔː.tə/", "পানি"], ["warm", "/wɔːm/", "উষ্ণ"], ["walk", "/wɔːk/", "হাঁটা"], ["wall", "/wɔːl/", "দেয়াল"], ["watch", "/wɒtʃ/", "ঘড়ি"], ["wash", "/wɒʃ/", "ধোয়া"], ["want", "/wɒnt/", "চাওয়া"], ["way", "/weɪ/", "পথ"], ["wake", "/weɪk/", "জেগে ওঠা"], ["wait", "/weɪt/", "অপেক্ষা করা"], ["week", "/wiːk/", "সপ্তাহ"], ["well", "/wel/", "ভালো"], ["west", "/west/", "পশ্চিম"], ["wet", "/wet/", "ভেজা"], ["wind", "/wɪnd/", "বাতাস"], ["window", "/ˈwɪn.dəʊ/", "জানালা"], ["winter", "/ˈwɪn.tə/", "শীতকাল"], ["white", "/waɪt/", "সাদা"], ["where", "/weə/", "কোথায়"], ["quick", "/kwɪk/", "দ্রুত"]], "sent": ["We walked quietly in the wet winter wind toward the warm water.", "/wiː wɔːkt ˈkwaɪ.ət.li ɪn ðə wet ˈwɪn.tə wɪnd təˈwɔːd ðə wɔːm ˈwɔː.tə/", "আমরা ভেজা শীতের বাতাসে উষ্ণ পানির দিকে নীরবে হাঁটলাম।"], "book_page": 52, "subcat": "glide"}];
+    let activeSlug = IPA_DATA[0].slug;
+    let activeFilter = 'all';
+
+    const SAME_PAIRS = [
+      { title:'Long /iː/ vs Short /ɪ/', a:'i_long', b:'i_short', exA:'sheep /ʃiːp/', exB:'ship /ʃɪp/', tip:'লম্বা হাসি-ঠোঁটে /iː/, ঝটপট খাটো /ɪ/' },
+      { title:'Long /uː/ vs Short /ʊ/', a:'u_long', b:'u_short', exA:'fool /fuːl/', exB:'full /fʊl/', tip:'গোল ঠোঁটে লম্বা /uː/, হালকা ছোট /ʊ/' },
+      { title:'Long /ɔː/ vs Short /ɒ/', a:'or_long', b:'o_short', exA:'sport /spɔːt/', exB:'spot /spɒt/', tip:'গোল করে টানা /ɔː/, খাটো খোলা /ɒ/' },
+      { title:'Long /ɑː/ vs Short /ʌ/', a:'ar_long', b:'uh_short', exA:'heart /hɑːt/', exB:'hut /hʌt/', tip:'মুখ খুলে দীর্ঘ /ɑː/, হালকা ছোট /ʌ/' },
+      { title:'Long /ɜː/ vs Schwa /ə/', a:'er_long', b:'schwa', exA:'bird /bɜːd/', exB:'about /əˈbaʊt/', tip:'জোরযুক্ত দীর্ঘ /ɜː/, সবচেয়ে নরম /ə/' },
+      { title:'Open /æ/ vs Mid /e/', a:'ae_short', b:'e_short', exA:'bad /bæd/', exB:'bed /bed/', tip:'মুখ চওড়া খুলে /æ/, হালকা /e/' },
+      { title:'Teeth-Lip /f/ vs Two-Lip /p/', a:'f', b:'p', exA:'fan /fæn/', exB:'pan /pæn/', tip:'ওপরের দাঁত + নিচের ঠোঁটে /f/, দুই ঠোঁটে /p/' },
+      { title:'Teeth-Lip /v/ vs Round /w/', a:'v', b:'w', exA:'vest /vest/', exB:'west /west/', tip:'দাঁত-ঠোঁট কাঁপিয়ে /v/, দাঁত ছাড়া গোল ঠোঁটে /w/' },
+      { title:'Teeth /θ/ vs Gum /t/', a:'th_u', b:'t', exA:'think /θɪŋk/', exB:'tick /tɪk/', tip:'জিহ্বা দাঁতের মাঝে /θ/, মাড়িতে টোকা /t/' },
+      { title:'Teeth /ð/ vs Gum /d/', a:'th_v', b:'d', exA:'they /ðeɪ/', exB:'day /deɪ/', tip:'জিহ্বা দাঁতের মাঝে নরম /ð/, মাড়িতে /d/' },
+      { title:'Thin /s/ vs Wide /ʃ/', a:'s', b:'sh', exA:'sip /sɪp/', exB:'ship /ʃɪp/', tip:'হাসি ঠোঁটে /s/, গোল ঠোঁটে চওড়া /ʃ/' },
+      { title:'Buzz /z/ vs Stop /dʒ/', a:'z', b:'dzh', exA:'zoo /zuː/', exB:'joy /dʒɔɪ/', tip:'টানা মৌমাছির গুঞ্জন /z/, বিস্ফোরক /dʒ/' }
+    ];
+
+    const BENGALI_TRAPS = new Set(['f','v','th_u','th_v','zh','ng','w','j','ae_short','er_long','ou_diph','ei_diph']);
+
+    const FILTER_INFO = {
+      all: '🌟 <strong>সব ৪৪টি ব্রিটিশ RP IPA ধ্বনি:</strong> যেকোনো ধ্বনিতে ক্লিক করলে অডিও বাজবে এবং নিচে তার সম্পূর্ণ 3D মুখ-চিত্র ও ২০টি উদাহরণ খুলে যাবে!',
+      mono: '🔴 <strong>১২টি Monophthongs (একক স্বরধ্বনি):</strong> এগুলোর উচ্চারণ শুরু থেকে শেষ পর্যন্ত একই থাকে। (ː) চিহ্ন মানে লম্বা ধ্বনি, আর ছাড়া মানে খাটো ধ্বনি!',
+      diph: '🟠 <strong>৮টি Diphthongs (যৌগিক স্বরধ্বনি):</strong> এখানে মুখ ১টি স্বরধ্বনি থেকে গ্লাইড করে আরেকটি স্বরধ্বনিতে যায় (যেমন /eɪ/, /aɪ/, /əʊ/)।',
+      cons: '🔵 <strong>২৪টি Consonants (ব্যঞ্জনধ্বনি):</strong> নীল বর্ডার = Voiceless (শুধু বাতাস), সবুজ বর্ডার = Voiced (গলা কাঁপে)।',
+      pairs: '⚡ <strong>একই রকম শোনায় এমন ধ্বনির তুলনা (Same/Similar Sound Pairs):</strong> পাশাপাশি দুটিতে ক্লিক করে সূক্ষ্ম পার্থক্য শুনুন ও প্র্যাকটিস করুন!',
+      voiced: '🗣️ <strong>Voiced vs Voiceless:</strong> গলায় আঙুল রেখে বলুন — যেগুলো সবুজ/লাল সেগুলোতে গলা কাঁপবে, আর নীলগুলোতে শুধু বাতাস বের হবে!',
+      traps: '🇧🇩 <strong>বাঙালিদের সাধারণ ভুলের ১২টি ধ্বনি (Bengali Traps):</strong> এই ১২টি ধ্বনি ঠিক করলেই আপনার ইংরেজি উচ্চারণ ৮০% বেশি শুদ্ধ ও ব্রিটিশ শোনাবে!'
+    };
+
+    function makeTileHtml(item, borderCol) {
+      return `
+        <button type="button" class="ipa-btn${item.slug === activeSlug ? ' active' : ''}" data-pick="${item.slug}" style="border-color:${borderCol || (item.voiced ? '#6EE7B7' : '#93C5FD')};">
+          <div class="ib-sym">/${item.ipa}/</div>
+          <div class="ib-w">${item.key_word}</div>
+          <div class="ib-pg">Page ${item.book_page}</div>
+        </button>`;
+    }
+
+    function attachTileClicks(container) {
+      container.querySelectorAll('[data-pick]').forEach(btn => {
+        btn.onclick = () => {
+          activeSlug = btn.getAttribute('data-pick');
+          renderCharts();
+          renderStage(true);
+          const stage = document.getElementById('ipaStage');
+          if (stage) stage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        };
+      });
+    }
+
+    function renderCharts() {
+      const banner = document.getElementById('filterBanner');
+      if (banner) banner.innerHTML = FILTER_INFO[activeFilter] || FILTER_INFO.all;
+      const host = document.getElementById('chartsHost');
+      if (!host) return;
+
+      if (activeFilter === 'all') {
+        host.innerHTML = `
+          <div style="font-weight:800; color:#B91C1C; margin-bottom:6px;">🔴 12 Monophthongs (একক স্বরধ্বনি • Pages 9–20)</div>
+          <div class="ipa-chart-grid">${IPA_DATA.slice(0,12).map(x => makeTileHtml(x, '#FDA4AF')).join('')}</div>
+          <div style="font-weight:800; color:#C2410C; margin-bottom:6px;">🟠 8 Diphthongs (যৌগিক গ্লাইডিং স্বরধ্বনি • Pages 21–28)</div>
+          <div class="ipa-chart-grid">${IPA_DATA.slice(12,20).map(x => makeTileHtml(x, '#FDBA74')).join('')}</div>
+          <div style="font-weight:800; color:#1D4ED8; margin-bottom:6px;">🔵 24 Consonants (ব্যঞ্জনধ্বনি — নীল অঘোষ • সবুজ ঘোষ • Pages 29–52)</div>
+          <div class="ipa-chart-grid">${IPA_DATA.slice(20).map(x => makeTileHtml(x, null)).join('')}</div>`;
+      } else if (activeFilter === 'mono') {
+        const shorts = IPA_DATA.slice(0,12).filter(x => x.subcat === 'short');
+        const longs = IPA_DATA.slice(0,12).filter(x => x.subcat === 'long');
+        host.innerHTML = `
+          <div style="font-weight:800; color:#B91C1C; margin-bottom:6px;">⏱️ Long Vowels (ː চিহ্ন — টেনে লম্বা করবে • ৫টি)</div>
+          <div class="ipa-chart-grid">${longs.map(x => makeTileHtml(x, '#DC2626')).join('')}</div>
+          <div style="font-weight:800; color:#0F766E; margin-bottom:6px;">⚡ Short Vowels (খাটো ও দ্রুত বলবে • ৭টি)</div>
+          <div class="ipa-chart-grid">${shorts.map(x => makeTileHtml(x, '#5EEAD4')).join('')}</div>`;
+      } else if (activeFilter === 'diph') {
+        host.innerHTML = `
+          <div style="font-weight:800; color:#C2410C; margin-bottom:6px;">🟠 All 8 Diphthongs (২ স্বরধ্বনির গ্লাইড)</div>
+          <div class="ipa-chart-grid">${IPA_DATA.slice(12,20).map(x => makeTileHtml(x, '#FDBA74')).join('')}</div>`;
+      } else if (activeFilter === 'cons') {
+        const groups = [
+          ['💥 6 Plosives (বিস্ফোরক)', IPA_DATA.filter(x => x.subcat === 'plosive'), '#FDA4AF'],
+          ['⚡ 2 Affricates (ঘৃষ্ট-স্পর্শ)', IPA_DATA.filter(x => x.subcat === 'affricate'), '#FDBA74'],
+          ['🌬️ 9 Fricatives (ঘর্ষণ বাতাস)', IPA_DATA.filter(x => x.subcat === 'fricative'), '#93C5FD'],
+          ['👃 3 Nasals (নাসিক্য)', IPA_DATA.filter(x => x.subcat === 'nasal'), '#6EE7B7'],
+          ['🌊 4 Liquids & Glides (তরল)', IPA_DATA.filter(x => x.subcat === 'glide'), '#C4B5FD'],
+        ];
+        host.innerHTML = groups.map(([t, arr, col]) => `
+          <div style="font-weight:800; color:#1E293B; margin-bottom:6px;">${t}</div>
+          <div class="ipa-chart-grid">${arr.map(x => makeTileHtml(x, col)).join('')}</div>`).join('');
+      } else if (activeFilter === 'pairs') {
+        host.innerHTML = `<div class="pair-compare-grid">${SAME_PAIRS.map(p => {
+          const a = IPA_DATA.find(x => x.slug === p.a);
+          const b = IPA_DATA.find(x => x.slug === p.b);
+          return `<div class="pair-box">
+            <div style="font-weight:800; color:#B91C1C; font-size:0.92rem;">${p.title}</div>
+            <div class="pair-row">
+              <button type="button" class="ipa-btn${a.slug === activeSlug ? ' active' : ''}" data-pick="${a.slug}" style="border-color:#93C5FD;">
+                <div class="ib-sym">/${a.ipa}/</div>
+                <div class="ib-w">${p.exA}</div>
+              </button>
+              <strong style="color:#DC2626;">VS</strong>
+              <button type="button" class="ipa-btn${b.slug === activeSlug ? ' active' : ''}" data-pick="${b.slug}" style="border-color:#6EE7B7;">
+                <div class="ib-sym">/${b.ipa}/</div>
+                <div class="ib-w">${p.exB}</div>
+              </button>
+            </div>
+            <div class="bn" style="font-size:0.84rem; font-weight:700; color:#0F766E;">👉 ${p.tip}</div>
+          </div>`;
+        }).join('')}</div>`;
+      } else if (activeFilter === 'voiced') {
+        const vl = IPA_DATA.filter(x => !x.voiced);
+        const vd = IPA_DATA.filter(x => x.voiced);
+        host.innerHTML = `
+          <div style="font-weight:800; color:#1D4ED8; margin-bottom:6px;">⚪ 9 Voiceless Sounds (অঘোষ — গলা কাঁপে না, শুধু বাতাস!)</div>
+          <div class="ipa-chart-grid">${vl.map(x => makeTileHtml(x, '#93C5FD')).join('')}</div>
+          <div style="font-weight:800; color:#15803D; margin-bottom:6px;">🔴 35 Voiced Sounds (ঘোষ — গলায় কম্পন অনুভব করবে!)</div>
+          <div class="ipa-chart-grid">${vd.map(x => makeTileHtml(x, '#6EE7B7')).join('')}</div>`;
+      } else if (activeFilter === 'traps') {
+        const tr = IPA_DATA.filter(x => BENGALI_TRAPS.has(x.slug));
+        host.innerHTML = `
+          <div style="font-weight:800; color:#B91C1C; margin-bottom:6px;">🇧🇩 Top 12 Bengali Speaker Traps (ক্লিক করে সঠিক উচ্চারণ শিখুন!)</div>
+          <div class="ipa-chart-grid">${tr.map(x => makeTileHtml(x, '#DC2626')).join('')}</div>`;
+      }
+      attachTileClicks(host);
+    }
+
+    function renderStage(autoPlay) {
+      const item = IPA_DATA.find(x => x.slug === activeSlug) || IPA_DATA[0];
+      const host = document.getElementById('ipaStage');
+      if (!host) return;
+      const vText = item.voiced ? '🔴 VOICED (গলা কাঁপবে)' : '⚪ VOICELESS (শুধু বাতাস)';
+      host.innerHTML = `
+        <div class="stage-top">
+          <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
+            <div class="stage-sym-big" onclick="LearnCareIPA.playPhoneme('${item.slug}', this)">/${item.ipa}/ 🔊</div>
+            <div>
+              <div style="font-family:Fredoka; font-size:1.3rem; color:#111827; font-weight:700;">${item.sub}</div>
+              <div class="bn" style="font-size:1rem; font-weight:800; color:#B91C1C;">বাংলা ধ্বনি: ${item.bn_sound} &nbsp;•&nbsp; ${vText}</div>
+            </div>
+          </div>
+          <div class="cta-row">
+            <button type="button" class="cta-btn cta-teal" onclick="LearnCareIPA.playWord('${item.key_word}', this)">🔊 Key Word: ${item.key_word} (${item.key_ipa})</button>
+            <a class="cta-btn cta-red" href="LearnCare-IPA-44-Phonetics-Master-Book.html#page-${item.book_page}">📖 Open Book Page #${item.book_page}</a>
+          </div>
+        </div>
+        <img class="stage-mouth-img" src="assets/mouth_3d/${item.slug}.png" alt="3-Stage 3D Mouth Position">
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:12px;">
+          <div style="background:#EFF6FF; border:1.6px solid #93C5FD; border-radius:12px; padding:12px;">
+            <strong style="color:#1D4ED8;">🎯 ধাপে ধাপে উচ্চারণ (Bangla Guide)</strong>
+            <div class="bn" style="font-size:0.94rem; font-weight:700; margin-top:4px; line-height:1.55;">
+              <strong>১. ঠোঁট:</strong> ${item.lips_bn}<br>
+              <strong>২. জিহ্বা:</strong> ${item.tongue_bn}<br>
+              <strong>৩. বাতাস ও কণ্ঠ:</strong> ${item.air_bn}
+            </div>
+          </div>
+          <div style="background:#FFF1F2; border:1.6px solid #FDA4AF; border-radius:12px; padding:12px;">
+            <strong style="color:#B91C1C;">⚠️ বাঙালিদের সাধারণ ভুল ও সমাধান</strong>
+            <div class="bn" style="font-size:0.94rem; font-weight:700; margin-top:4px; line-height:1.55;">${item.trap_bn}</div>
+          </div>
+        </div>
+        <div style="margin-top:14px; font-weight:800; color:#0F766E;">📚 20 Example Words with IPA (যেকোনো শব্দে ক্লিক করে ব্রিটিশ উচ্চারণ শোনো!):</div>
+        <div class="words-20-grid">
+          ${item.words.map((w, i) => `
+            <div class="ipa-wcard" onclick="LearnCareIPA.playWord('${w[0]}', this)">
+              <div class="w-en">${i+1}. ${w[0]}</div>
+              <div class="w-ipa">${w[1]}</div>
+              <div class="w-bn bn">${w[2]}</div>
+            </div>`).join('')}
+        </div>
+        <div class="ipa-sent-bar" style="margin-top:14px;" onclick="LearnCareIPA.speak('${item.sent[0].replace(/'/g, "\'")}', this)">
+          <div style="font-size:1.02rem; font-weight:800;">🔊 Practice Sentence: ${item.sent[0]}</div>
+          <div class="ipa-font" style="color:#B91C1C; font-weight:700;">${item.sent[1]}</div>
+          <div class="bn" style="color:#0F766E; font-weight:700;">${item.sent[2]}</div>
+        </div>`;
+      if (autoPlay) LearnCareIPA.playPhoneme(item.slug);
+    }
+
+    document.querySelectorAll('.flt-btn').forEach(b => {
+      b.onclick = () => {
+        document.querySelectorAll('.flt-btn').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        activeFilter = b.getAttribute('data-flt');
+        renderCharts();
+      };
+    });
+
+    const urlSound = new URLSearchParams(window.location.search).get('sound');
+    if (urlSound && IPA_DATA.some(x => x.slug === urlSound)) activeSlug = urlSound;
+    renderCharts();
+    renderStage(false);
+
+
+    const QUIZZES = {
+      minimal: [
+        { prompt:"🔊 Listen carefully! Which word did you hear?", w:"sheep", bn:"দীর্ঘ /iː/ না খাটো /ɪ/?", opts:["sheep (/ʃiːp/)","ship (/ʃɪp/)"], ans:"sheep (/ʃiːp/)" },
+        { prompt:"🔊 Listen carefully! Which word did you hear?", w:"full", bn:"খাটো /ʊ/ না দীর্ঘ /uː/?", opts:["fool (/fuːl/)","full (/fʊl/)"], ans:"full (/fʊl/)" },
+        { prompt:"🔊 Listen carefully! Which word did you hear?", w:"think", bn:"দাঁতের মাঝে /θ/ না /t/?", opts:["think (/θɪŋk/)","tick (/tɪk/)"], ans:"think (/θɪŋk/)" },
+        { prompt:"🔊 Listen carefully! Which word did you hear?", w:"vest", bn:"দাঁত-ঠোঁট /v/ না গোল ঠোঁট /w/?", opts:["vest (/vest/)","west (/west/)"], ans:"vest (/vest/)" },
+        { prompt:"🔊 Listen carefully! Which word did you hear?", w:"heart", bn:"দীর্ঘ /ɑː/ না খাটো /ʌ/?", opts:["heart (/hɑːt/)","hut (/hʌt/)"], ans:"heart (/hɑːt/)" },
+        { prompt:"🔊 Listen carefully! Which word did you hear?", w:"bad", bn:"খোলা /æ/ না /e/?", opts:["bad (/bæd/)","bed (/bed/)"], ans:"bad (/bæd/)" },
+      ],
+      decoder: [
+        { prompt:"Decode this Dictionary IPA:  /ˈwenz.deɪ/", w:"wednesday", bn:"সপ্তাহের একটি দিন", opts:["Wednesday","Thursday","Window"], ans:"Wednesday" },
+        { prompt:"Decode this Dictionary IPA:  /ˈmeʒ.ə/", w:"measure", bn:"কোনো কিছু মাপা", opts:["major","measure","message"], ans:"measure" },
+        { prompt:"Decode this Dictionary IPA:  /ˈbjuː.tɪ.fəl/", w:"beautiful", bn:"অত্যন্ত সুন্দর", opts:["butterfly","beautiful","bountiful"], ans:"beautiful" },
+        { prompt:"Decode this Dictionary IPA:  /rɪˈsiːt/", w:"receipt", bn:"টাকা দেওয়ার রসিদ", opts:["repeat","receipt","respect"], ans:"receipt" },
+        { prompt:"Decode this Dictionary IPA:  /ˈaɪ.lənd/", w:"island", bn:"চারদিকে পানি ঘেরা দ্বীপ", opts:["iceland","island","inland"], ans:"island" },
+        { prompt:"Decode this Dictionary IPA:  /ˈtʃɒk.lət/", w:"chocolate", bn:"মজার খাবার", opts:["chocolate","chalk","clock"], ans:"chocolate" },
+      ],
+      stress: [
+        { prompt:"Which syllable has Primary Stress in 'hotel'?", w:"hotel", bn:"সঠিক Word Stress বেছে নাও", opts:["HO-tel","ho-TEL"], ans:"ho-TEL" },
+        { prompt:"Which syllable has Primary Stress in 'education'?", w:"education", bn:"-tion-এর ঠিক আগের সিলেবলে জোর!", opts:["ED-u-ca-tion","ed-u-CA-tion"], ans:"ed-u-CA-tion" },
+        { prompt:"Which syllable has Primary Stress in 'engineer'?", w:"engineer", bn:"-eer নিজেই জোর টেনে নেয়!", opts:["EN-gi-neer","en-gi-NEER"], ans:"en-gi-NEER" },
+        { prompt:"What intonation fits: 'Are you ready?'", w:"ready", bn:"Yes/No প্রশ্নে সুর কোন দিকে যায়?", opts:["↘ Falling","↗ Rising"], ans:"↗ Rising" },
+        { prompt:"What intonation fits: 'Where do you live?'", w:"where", bn:"Wh-প্রশ্নে সুর কোন দিকে যায়?", opts:["↘ Falling","↗ Rising"], ans:"↘ Falling" },
+        { prompt:"'re-CORD' (stress on 2nd syllable) is a:", w:"record", bn:"২য় সিলেবলে জোর হলে কী হয়?", opts:["Noun (নথি)","Verb (রেকর্ড করা)"], ans:"Verb (রেকর্ড করা)" },
+      ],
+      rules: [
+        { prompt:"Which word has ASPIRATION (/pʰ, tʰ, kʰ/ puff of air)?", w:"pencil", bn:"শব্দের শুরুতে থাকলে ফুঁ হয়, /s/-এর পরে নয়!", opts:["pencil","spoon","star"], ans:"pencil" },
+        { prompt:"How is '-ed' pronounced in 'stopped'?", w:"stopped", bn:"Voiceless /p/-এর পর '-ed' কী হয়?", opts:["/t/","/d/","/ɪd/"], ans:"/t/" },
+        { prompt:"How is '-ed' pronounced in 'wanted'?", w:"wanted", bn:"/t/ বা /d/-এর পর '-ed' কী হয়?", opts:["/t/","/d/","/ɪd/"], ans:"/ɪd/" },
+        { prompt:"How is '-s' pronounced in 'dogs'?", w:"dogs", bn:"Voiced /ɡ/-এর পর '-s' কী হয়?", opts:["/s/","/z/","/ɪz/"], ans:"/z/" },
+      ],
+      ukus: [
+        { prompt:"What is the British RP pronunciation of 'schedule'?", w:"schedule", bn:"ব্রিটিশ RP-তে শুরু হয় /ʃ/ দিয়ে!", opts:["/ˈʃed.juːl/","/ˈskedʒ.uːl/"], ans:"/ˈʃed.juːl/" },
+        { prompt:"What is the British RP pronunciation of 'tomato'?", w:"tomato", bn:"ব্রিটিশ ইংরেজিতে দীর্ঘ /ɑː/ হয়!", opts:["/təˈmɑː.təʊ/","/təˈmeɪ.toʊ/"], ans:"/təˈmɑː.təʊ/" },
+        { prompt:"What is the British RP pronunciation of 'water'?", w:"water", bn:"ব্রিটিশ RP-তে শেষে r নীরব!", opts:["/ˈwɔː.tə/","/ˈwɑː.tɚ/"], ans:"/ˈwɔː.tə/" },
+        { prompt:"What is the British RP pronunciation of 'vitamin'?", w:"vitamin", bn:"ব্রিটিশ ইংরেজিতে /ˈvɪt.ə.mɪn/", opts:["/ˈvɪt.ə.mɪn/","/ˈvaɪ.tə.mɪn/"], ans:"/ˈvɪt.ə.mɪn/" },
+      ]
+    };
+
+    let qMode = 'minimal', qIdx = 0, stars = 0, solved = 0, qTimer = null;
+
+    function renderQuiz() {
+      if (qTimer) { clearTimeout(qTimer); qTimer = null; }
+      const list = QUIZZES[qMode];
+      const item = list[qIdx % list.length];
+      const host = document.getElementById('ipaQuizStage');
+      host.innerHTML = `
+        <div class="qz-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+            <span style="background:#FFF1F2; color:#B91C1C; padding:4px 12px; border-radius:12px; font-weight:800;">Question ${(qIdx % list.length) + 1} / ${list.length}</span>
+            <button type="button" class="cta-btn cta-blue" style="padding:6px 14px; font-size:0.86rem;" id="ipaQzHear">🔊 Hear British Audio</button>
+          </div>
+          <div class="ipa-font" style="font-size:1.35rem; font-weight:800; color:#111827;">${item.prompt}</div>
+          <div class="bn" style="color:#0F766E; font-weight:700; margin-top:4px;">ক্লু: ${item.bn}</div>
+          <div class="qz-opts">
+            ${item.opts.map(o => `<button type="button" class="qz-opt" data-val="${o}">${o}</button>`).join('')}
+          </div>
+          <div id="ipaQzFb" class="bn" style="font-weight:800; min-height:24px; color:#4B5E78;">🔊 অডিও শুনে সঠিক উত্তরটি বেছে নাও!</div>
+        </div>`;
+      document.getElementById('ipaQzHear').onclick = () => LearnCareIPA.playWord(item.w);
+      host.querySelectorAll('.qz-opt').forEach(btn => {
+        btn.onclick = () => {
+          const fb = document.getElementById('ipaQzFb');
+          if (btn.getAttribute('data-val') === item.ans) {
+            btn.classList.add('ok');
+            LearnCareIPA.chime(true);
+            stars++; solved++;
+            document.getElementById('ipaStars').textContent = stars;
+            document.getElementById('ipaSolved').textContent = solved;
+            fb.textContent = '✅ চমৎকার! একদম সঠিক উত্তর! ⭐ +1 Star';
+            fb.style.color = '#15803D';
+            qTimer = setTimeout(() => { qIdx++; renderQuiz(); }, 950);
+          } else {
+            btn.classList.add('bad');
+            LearnCareIPA.chime(false);
+            fb.textContent = '❌ আরেকবার শুনে চেষ্টা করো!';
+            fb.style.color = '#B91C1C';
+          }
+        };
+      });
+    }
+
+    document.querySelectorAll('.qz-tab').forEach(t => {
+      t.onclick = () => {
+        document.querySelectorAll('.qz-tab').forEach(x => x.classList.remove('active'));
+        t.classList.add('active');
+        qMode = t.getAttribute('data-qmode');
+        qIdx = 0;
+        renderQuiz();
+      };
+    });
+
+    renderQuiz();
+  </script>
+</body>
+</html>

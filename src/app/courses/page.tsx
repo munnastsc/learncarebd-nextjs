@@ -10,6 +10,7 @@ import { PRODUCT_CATALOG, type ProductId } from '../../lib/productCatalog';
 export const dynamic = 'force-dynamic';
 
 const DIGITAL_PACK_ORDER: ProductId[] = [
+    'ipa_phonetics',
     'spoken',
     'grammar_pro',
     'phonics',
@@ -81,28 +82,50 @@ export default async function CoursesPage() {
             </section>
 
             <main className="mx-auto max-w-7xl px-3.5 sm:px-6 py-8 sm:py-12 flex-1 w-full space-y-12">
-                {/* Highlighted Live Batch Banner */}
+                {/* Highlighted Course Banners */}
                 <section className="space-y-6">
-                    <Link
-                        href="/courses/reading-pronunciation"
-                        className="group rounded-3xl bg-gradient-to-r from-slate-950 via-[#2a0a14] to-red-950 text-white p-5 sm:p-7 shadow-lg border border-red-800/40 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 hover:brightness-110 transition"
-                    >
-                        <div className="space-y-1.5">
-                            <span className="inline-flex items-center gap-1.5 rounded-full bg-red-600 px-3 py-1 text-[10px] sm:text-xs font-black text-white uppercase tracking-wider">
-                                🔥 নতুন লাইভ ব্যাচ: ২১ জানুয়ারি ২০২৭ · ৫০% ছাড়
+                    <div className="grid lg:grid-cols-2 gap-4">
+                        <Link
+                            href="/courses/ipa-phonetics-master"
+                            className="group rounded-3xl bg-gradient-to-r from-[#581018] via-[#88131B] to-[#0F3D3E] text-white p-5 sm:p-6 shadow-lg border border-red-700/40 flex flex-col justify-between gap-4 hover:brightness-110 transition"
+                        >
+                            <div className="space-y-1.5">
+                                <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400 text-slate-950 px-3 py-1 text-[10px] font-black uppercase tracking-wider">
+                                    🎙️ NEW MASTER COURSE · ৪৪ IPA + 3D Studio
+                                </span>
+                                <h2 className="text-lg sm:text-xl font-black leading-snug">
+                                    IPA 44 Sounds &amp; British Phonetics Master (৭৮ পাতা + Audio)
+                                </h2>
+                                <p className="text-xs text-red-100">
+                                    অনলাইন কোর্স মাত্র <strong className="text-amber-300 text-sm">৳১৯৯</strong> (নিয়মিত ৳৫৫০) · প্রিন্টেড বই নিলে অনলাইন ফ্রি!
+                                </p>
+                            </div>
+                            <span className="self-start inline-flex items-center gap-2 rounded-xl bg-white text-red-700 font-black px-4 py-2.5 text-xs shadow-md">
+                                ফ্রি ডেমো ও ভর্তি <ArrowRight size={14} />
                             </span>
-                            <h2 className="text-lg sm:text-2xl font-black leading-snug">
-                                English Reading &amp; Pronunciation Full Course (Phonics · Phonetics · 44 IPA)
-                            </h2>
-                            <p className="text-xs sm:text-sm text-slate-200">
-                                নিয়মিত ফি <span className="line-through text-slate-400">৳৩,০০০</span> → এখন মাত্র{' '}
-                                <strong className="text-amber-300 text-base">৳১,৫০০ টাকা</strong> — অনলাইন অ্যাডমিশন ও পেমেন্ট চালু আছে।
-                            </p>
-                        </div>
-                        <span className="shrink-0 inline-flex items-center gap-2 rounded-2xl bg-white text-red-700 font-black px-5 py-3 text-xs sm:text-sm shadow-md">
-                            ভর্তি ও বিস্তারিত <ArrowRight size={15} />
-                        </span>
-                    </Link>
+                        </Link>
+
+                        <Link
+                            href="/courses/reading-pronunciation"
+                            className="group rounded-3xl bg-gradient-to-r from-slate-950 via-[#2a0a14] to-red-950 text-white p-5 sm:p-6 shadow-lg border border-red-800/40 flex flex-col justify-between gap-4 hover:brightness-110 transition"
+                        >
+                            <div className="space-y-1.5">
+                                <span className="inline-flex items-center gap-1.5 rounded-full bg-red-600 px-3 py-1 text-[10px] font-black text-white uppercase tracking-wider">
+                                    🔥 লাইভ ব্যাচ: ২১ জানুয়ারি ২০২৭ · ৫০% ছাড়
+                                </span>
+                                <h2 className="text-lg sm:text-xl font-black leading-snug">
+                                    English Reading &amp; Pronunciation Live Course
+                                </h2>
+                                <p className="text-xs text-slate-200">
+                                    নিয়মিত ফি <span className="line-through text-slate-400">৳৩,০০০</span> → এখন মাত্র{' '}
+                                    <strong className="text-amber-300 text-sm">৳১,৫০০ টাকা</strong> — ভর্তি ও পেমেন্ট চালু আছে।
+                                </p>
+                            </div>
+                            <span className="self-start inline-flex items-center gap-2 rounded-xl bg-white text-red-700 font-black px-4 py-2.5 text-xs shadow-md">
+                                ভর্তি ও বিস্তারিত <ArrowRight size={14} />
+                            </span>
+                        </Link>
+                    </div>
 
                     {/* Flagship Courses Grid */}
                     <div>
@@ -269,13 +292,13 @@ export default async function CoursesPage() {
 
                                 <div className="flex items-center gap-2 pt-2 border-t border-slate-100">
                                     <Link
-                                        href={`/dashboard/payment?plan=${pack.id}`}
+                                        href={pack.id === 'ipa_phonetics' ? '/courses/ipa-phonetics-master#buy' : `/dashboard/payment?plan=${pack.id}`}
                                         className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-slate-900 hover:bg-red-600 text-white py-2.5 text-xs font-black transition"
                                     >
                                         আনলক করুন <ArrowRight size={13} />
                                     </Link>
                                     <Link
-                                        href={pack.href}
+                                        href={pack.id === 'ipa_phonetics' ? '/courses/ipa-phonetics-master' : pack.href}
                                         className="rounded-xl border border-slate-200 bg-[#FAF9F6] hover:bg-slate-100 px-3 py-2.5 text-xs font-black text-slate-700 transition"
                                     >
                                         প্রিভিউ

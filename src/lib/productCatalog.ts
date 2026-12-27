@@ -6,7 +6,8 @@ export type ProductId =
     | 'grammar_pro'
     | 'ielts_spoken'
     | 'unlimited_chat'
-    | 'reading_pronunciation';
+    | 'reading_pronunciation'
+    | 'ipa_phonetics';
 
 export interface ProductMeta {
     id: ProductId;
@@ -109,6 +110,17 @@ export const PRODUCT_CATALOG: Record<ProductId, ProductMeta> = {
         gradient: 'from-emerald-600 to-indigo-700',
         descriptionBn: 'Phonics, Phonetics, ৪৪ IPA ও Standard Reading লাইভ কোর্স + পোর্টাল অ্যাক্সেস।',
     },
+    ipa_phonetics: {
+        id: 'ipa_phonetics',
+        title: 'IPA 44 Sounds & Phonetics Master',
+        titleBn: 'IPA ৪৪ Sounds ও British Phonetics মাস্টার (৭৮ পাতা + 3D Audio)',
+        price: 199,
+        originalPrice: 550,
+        billingLabel: 'Lifetime',
+        href: '/dashboard/ipa-phonetics',
+        gradient: 'from-red-600 to-rose-700',
+        descriptionBn: '৪৪ ব্রিটিশ IPA ধ্বনি, ৩-ধাপের 3D মুখ-জিহ্বা চিত্র, ৮৮০ শব্দ, Stress ও ৭৮ পৃষ্ঠার বই।',
+    },
 };
 
 /**
@@ -129,10 +141,12 @@ export function expandProductAccess(ownedIds: Iterable<string>): Set<ProductId> 
             out.add('phonics');
             out.add('how_to_read');
             out.add('oxford_3000');
+            out.add('ipa_phonetics');
         }
         if (id === 'reading_pronunciation') {
             out.add('phonics');
             out.add('how_to_read');
+            out.add('ipa_phonetics');
         }
     }
     return out;
@@ -145,6 +159,7 @@ export function inferBookDigitalPack(slugOrTitle?: string | null): ProductId | n
     const s = (slugOrTitle || '').toLowerCase();
     if (!s) return null;
     if (s.includes('phonics')) return 'phonics';
+    if (s.includes('ipa') || s.includes('phonetics')) return 'ipa_phonetics';
     if (s.includes('how-to-read') || s.includes('how to read') || s.includes('reading & pronunciation')) return 'how_to_read';
     if (s.includes('3000') || s.includes('oxford') || s.includes('শব্দ')) return 'oxford_3000';
     return null;

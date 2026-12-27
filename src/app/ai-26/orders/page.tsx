@@ -58,6 +58,7 @@ const PLAN_LABELS: Record<string, string> = {
     phonics: 'Phonics 4-Books (৳199 Lifetime)',
     how_to_read: 'How to Read English (৳149 Lifetime)',
     oxford_3000: 'Oxford 3000™ Pack (৳149 Lifetime)',
+    ipa_phonetics: 'IPA 44 Sounds Master (৳199 Lifetime)',
     grammar_pro: 'Grammar Mastery (৳199/মাস)',
     spoken: 'Spoken English (৳199)',
     ielts_spoken: 'IELTS + Spoken (৳499)',
@@ -93,7 +94,7 @@ export default function AdminDashboardPage() {
     const [message, setMessage] = useState('');
 
     // Voucher generator state
-    const [vProduct, setVProduct] = useState<'phonics' | 'how_to_read' | 'oxford_3000' | 'spoken' | 'ielts_spoken'>('phonics');
+    const [vProduct, setVProduct] = useState<'phonics' | 'how_to_read' | 'oxford_3000' | 'ipa_phonetics' | 'spoken' | 'ielts_spoken'>('phonics');
     const [vCount, setVCount] = useState<number>(10);
     const [generatingVouchers, setGeneratingVouchers] = useState(false);
 
@@ -706,6 +707,7 @@ export default function AdminDashboardPage() {
                                                 <option value="phonics">Phonics 4-Books Digital Pack</option>
                                                 <option value="how_to_read">How to Read English Digital Pack</option>
                                                 <option value="oxford_3000">Oxford 3000™ Word Pack</option>
+                                                <option value="ipa_phonetics">IPA 44 Sounds &amp; Phonetics Master</option>
                                                 <option value="spoken">Spoken English Pro</option>
                                                 <option value="ielts_spoken">IELTS + Spoken Combo</option>
                                             </select>

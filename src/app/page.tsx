@@ -422,7 +422,33 @@ export default async function HomePage() {
             </Link>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {/* 4th Pillar QUICK TOOLS & IPA Card inside BOOKS SHOWCASE */}
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            {/* Book 0: IPA 44 Sounds & British Phonetics Master */}
+            <Link
+              href="/courses/ipa-phonetics-master"
+              className="group rounded-2xl border-2 border-red-300 hover:border-red-600 bg-gradient-to-br from-red-50/70 via-white to-teal-50/40 p-4 flex items-center gap-3.5 transition shadow-2xs hover:shadow-md"
+            >
+              <img
+                src="/ipa-master/assets/mouth_3d/anatomy_master.png"
+                alt="IPA 44 Sounds Master Book"
+                className="h-24 w-20 rounded-lg border border-red-200 bg-white p-1 shadow-sm shrink-0 object-contain group-hover:scale-105 transition"
+              />
+              <div className="min-w-0 flex-1 space-y-1">
+                <span className="inline-block rounded-full bg-red-600 text-white px-2 py-0.5 text-[10px] font-black">
+                  ৳১৯৯ কোর্স · ৳৫৫০ বই
+                </span>
+                <h3 className="text-sm font-black text-slate-900 group-hover:text-red-700 leading-snug">
+                  IPA 44 Sounds &amp; Phonetics
+                </h3>
+                <p className="text-[11px] font-medium text-slate-600 line-clamp-2">
+                  ৪৪টি 3D মুখ চিত্র, ৮৮০ শব্দ ও ৭৮ পৃষ্ঠার সম্পূর্ণ মাস্টার কোর্স।
+                </p>
+                <span className="inline-flex items-center gap-1 text-[11px] font-black text-red-700 pt-0.5">
+                  ফ্রি ডেমো ও ভর্তি →
+                </span>
+              </div>
+            </Link>
             {/* Book 1: How to Read English */}
             <Link
               href="/books/how-to-read-english"
@@ -478,7 +504,7 @@ export default async function HomePage() {
             {/* Book 3: Oxford 3000+ */}
             <Link
               href="/books/3000-words"
-              className="group rounded-2xl border border-indigo-200 hover:border-indigo-500 bg-gradient-to-br from-indigo-50/60 via-white to-slate-50 p-4 flex items-center gap-3.5 transition shadow-2xs hover:shadow-md sm:col-span-2 lg:col-span-1"
+              className="group rounded-2xl border border-indigo-200 hover:border-indigo-500 bg-gradient-to-br from-indigo-50/60 via-white to-slate-50 p-4 flex items-center gap-3.5 transition shadow-2xs hover:shadow-md"
             >
               <img
                 src="/book-cover.png"

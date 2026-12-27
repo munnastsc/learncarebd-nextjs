@@ -50,6 +50,34 @@ export default async function DynamicBookPage({ params }: { params: Promise<{ id
         );
     }
 
+    if (decodedId === 'ipa-phonetics-master') {
+        const ipaBook = {
+            id: '',
+            slug: 'ipa-phonetics-master',
+            digitalProductId: 'ipa_phonetics',
+            digitalPreviewHref: '/dashboard/ipa-phonetics',
+            title: 'IPA 44 Sounds & British Phonetics Master Book (78 Full-Color Pages)',
+            price: 550,
+            originalPrice: 700,
+            imageUrl: '/ipa-master/assets/mouth_3d/anatomy_master.png',
+            description:
+                '<p>৪৪টি ব্রিটিশ RP IPA ধ্বনি, প্রতিটি ধ্বনির ৩-ধাপের 3D মুখ-জিহ্বা চিত্র (আগে → সময় → পর), ৮৮০টি IPA শব্দ, Word &amp; Sentence Stress, Aspiration ও Intonation-এর ৭৮ পৃষ্ঠার রঙিন মাস্টার বই। <strong>প্রিন্টেড বই অর্ডার করলেই অনলাইন 3D IPA Studio + ৫টি গেম + ৭৮ পৃষ্ঠার অডিও-সহ ডিজিটাল কোর্স সম্পূর্ণ ফ্রি আনলক হবে!</strong></p>',
+            features: [
+                '৪৪টি ব্রিটিশ IPA ধ্বনি (১২ Monophthong + ৮ Diphthong + ২৪ Consonant) ও ৩-ধাপের 3D মুখ চিত্র',
+                '৮৮০টি উদাহরণ শব্দ + বাঙালিদের কমন ভুলের সমাধান ও বাংলায় ধাপে ধাপে উচ্চারণ গাইড',
+                '৮টি সম্পূর্ণ মডিউল (৭৮ রঙিন A4 পাতা): Stress, Weak Forms, Linking, UK vs US ও Intonation',
+                '🎁 সাথে ফ্রি: Online 3D IPA Studio + 44 Classifier + ৫ Practice গেম ও স্টুডিও UK অডিও',
+            ],
+        };
+        return (
+            <>
+                <Navbar />
+                <GenericBookDetails book={ipaBook} />
+                <Footer />
+            </>
+        );
+    }
+
     if (decodedId === 'phonics-4-books') {
         const phonicsComboBook = {
             id: '',
