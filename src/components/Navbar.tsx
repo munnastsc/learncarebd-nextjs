@@ -17,6 +17,7 @@ const NAV_LINKS = [
     { href: '/learn/foundations/sounds', label: 'Starter · Phonics', match: '/learn/foundations', icon: BookOpen },
     { href: '/dashboard/spoken-english', label: 'Spoken Hub', match: '/dashboard/spoken-english', icon: Mic },
     { href: '/dashboard/grammar', label: 'Grammar', match: '/dashboard/grammar', icon: SpellCheck },
+    { href: '/book-reading', label: 'Book Reading', match: '/book-reading', icon: BookOpen },
     { href: '/dashboard', label: 'IELTS Hub', exact: true, icon: GraduationCap },
     { href: '/study-plan', label: 'Roadmap', match: '/study-plan', icon: Compass },
     { href: '/courses', label: 'Course', match: '/courses', icon: Layers },

@@ -11,6 +11,7 @@ export default async function Footer() {
                 { label: 'ধাপ ১: শূন্য থেকে Reading ও IPA (Starter)', url: '/learn/foundations/sounds' },
                 { label: 'ধাপ ২: Spoken English Hub', url: '/dashboard/spoken-english' },
                 { label: 'ধাপ ৩: ৪৮টি মাস্টার Labs', url: '/dashboard/spoken-english/academy-labs' },
+                { label: 'বই পড়া ও Chunking (ফ্রি: Rich Dad Poor Dad)', url: '/book-reading' },
                 { label: 'ধাপ ৪: IELTS Band 7.5+ Workspace', url: '/dashboard' },
                 { label: '৩০-দিনের Study Roadmap', url: '/study-plan' },
             ]

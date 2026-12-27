@@ -402,6 +402,42 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* NEW SECTION: INTERACTIVE BOOK READING PRACTICE (FREE) */}
+      <section id="book-reading" className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 pb-8 sm:pb-10 scroll-mt-20">
+        <div className="rounded-3xl bg-gradient-to-r from-[#23102E] via-[#4A1259] to-[#7F1D1D] text-white p-5 sm:p-7 shadow-lg border border-amber-400/35 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5">
+          <div className="space-y-2 max-w-3xl">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500 text-white px-3 py-0.5 text-[10px] sm:text-xs font-black uppercase">
+                🆕 নতুন সেকশন · এখন সম্পূর্ণ ফ্রি
+              </span>
+              <span className="inline-flex items-center gap-1 rounded-full bg-white/15 border border-amber-300/40 text-amber-200 px-3 py-0.5 text-[10px] sm:text-xs font-bold">
+                🎧 ১,৪০১+ স্টুডিও Audio · ৪,৬০৯টি বাক্য
+              </span>
+            </div>
+            <h2 className="text-xl sm:text-2xl font-black leading-snug">
+              📖 Interactive Book Reading Studio: Rich Dad Poor Dad (বই পড়ে ইংরেজি ও IELTS শেখা)
+            </h2>
+            <p className="text-xs sm:text-sm text-amber-100/90 leading-relaxed">
+              যেকোনো ইংরেজি বাক্যে ক্লিক করলেই সাথে সাথে পাবেন <strong>সহজ বাংলা ভাব</strong>, <strong>রঙিন Chunking (অংশ ভেঙে পড়া)</strong>, Vocabulary, Tense বিশ্লেষণ এবং Slow/Normal আসল অডিও!
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2.5 shrink-0">
+            <Link
+              href="/book-reading/rich-dad-poor-dad"
+              className="inline-flex items-center gap-2 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black px-5 py-3 text-xs sm:text-sm shadow-md transition"
+            >
+              ▶ ফ্রি পড়া শুরু করুন <ArrowRight size={15} />
+            </Link>
+            <Link
+              href="/book-reading"
+              className="inline-flex items-center gap-2 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-black px-4 py-3 text-xs sm:text-sm transition"
+            >
+              সব ফিচার দেখুন
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* BOOKS & FREE DIGITAL PACKS SHOWCASE */}
       <section id="books" className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 pb-10 sm:pb-12 scroll-mt-20">
         <div className="rounded-3xl border border-red-200/80 bg-white p-4 sm:p-6 shadow-xs space-y-5">
