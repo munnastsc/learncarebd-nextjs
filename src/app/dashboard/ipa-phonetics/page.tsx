@@ -14,6 +14,7 @@ import {
     Volume2,
 } from 'lucide-react';
 import IpaCoursePreviewWidget from '../../../components/IpaCoursePreviewWidget';
+import IpaPaymentSection from '../../../components/IpaPaymentSection';
 
 type TabKey = 'studio' | 'explorer' | 'book';
 
@@ -158,12 +159,12 @@ export default function IpaPhoneticsDashboardPage() {
                         >
                             <KeyRound size={13} /> কোড রিডিম
                         </Link>
-                        <Link
-                            href="/courses/ipa-phonetics-master#buy"
+                        <a
+                            href="#buy"
                             className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-black transition shadow-xs"
                         >
                             🔓 আনলক (৳১৯৯)
-                        </Link>
+                        </a>
                     </div>
                 </div>
             </header>
@@ -188,17 +189,17 @@ export default function IpaPhoneticsDashboardPage() {
                         </p>
                     </div>
                     <div className="flex flex-wrap gap-2 shrink-0">
-                        <Link
-                            href="/courses/ipa-phonetics-master#buy"
+                        <a
+                            href="#buy"
                             className="rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 px-4 py-2.5 text-xs font-black transition"
                         >
-                            এখনই আনলক করুন (৳১৯৯) →
-                        </Link>
+                            এখনই পেমেন্ট ও আনলক (৳১৯৯) ↓
+                        </a>
                         <Link
                             href="/dashboard/payment?plan=ipa_phonetics"
                             className="rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white px-4 py-2.5 text-xs font-black transition"
                         >
-                            বিকাশ পেমেন্ট পেজ
+                            মেইন পেমেন্ট পেজ
                         </Link>
                     </div>
                 </div>
@@ -228,7 +229,9 @@ export default function IpaPhoneticsDashboardPage() {
                     </div>
                 </div>
 
-                <IpaCoursePreviewWidget buyHref="/courses/ipa-phonetics-master#buy" />
+                <IpaCoursePreviewWidget buyHref="#buy" />
+
+                <IpaPaymentSection onUnlocked={() => setUnlocked(true)} />
             </main>
         </div>
     );
