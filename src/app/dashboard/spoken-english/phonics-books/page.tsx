@@ -729,16 +729,16 @@ export default function PhonicsBooksPage() {
                         </div>
                         <div className="flex flex-wrap items-center justify-center gap-2.5">
                             <Link
-                                href="/dashboard/payment?plan=phonics"
-                                className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-rose-600 to-amber-500 text-white px-5 py-3 text-xs sm:text-sm font-black shadow-md hover:brightness-105 transition"
+                                href="/books/phonics-4-books?mode=digital#checkout"
+                                className="inline-flex items-center gap-2 rounded-2xl bg-red-600 hover:bg-red-700 text-white px-5 py-3 text-xs sm:text-sm font-black shadow-md transition"
                             >
-                                <Sparkles size={15} /> ৳{PHONICS_OFFER_PRICE}-এ আনলক করুন →
+                                <Sparkles size={15} /> শুধু ডিজিটাল প্যাক (৳{PHONICS_OFFER_PRICE}) →
                             </Link>
                             <Link
-                                href="/books/phonics-4-books"
-                                className="rounded-2xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-black text-rose-800 hover:bg-rose-100 transition"
+                                href="/books/phonics-4-books#checkout"
+                                className="rounded-2xl bg-slate-900 hover:bg-slate-800 text-white px-4 py-3 text-xs font-black transition"
                             >
-                                📚 প্রিন্টেড বই কিনলে ফ্রি!
+                                📚 হার্ডকপি + ফ্রি ডিজিটাল (৳১,৭০০)
                             </Link>
                             <Link
                                 href="/dashboard/account"

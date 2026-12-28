@@ -545,16 +545,16 @@ export default function HowToReadDigitalPackPage() {
                             </div>
                             <div className="flex flex-wrap items-center justify-center gap-2.5">
                                 <Link
-                                    href="/dashboard/payment?plan=how_to_read"
-                                    className="inline-flex items-center gap-1.5 rounded-2xl bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-5 py-3 text-xs sm:text-sm font-black shadow-md"
+                                    href="/books/how-to-read-english?mode=digital#checkout"
+                                    className="inline-flex items-center gap-1.5 rounded-2xl bg-red-600 hover:bg-red-700 text-white px-5 py-3 text-xs sm:text-sm font-black shadow-md transition"
                                 >
-                                    <Sparkles size={15} /> ৳১৪৯-এ ডিজিটাল প্যাক আনলক →
+                                    <Sparkles size={15} /> শুধু ডিজিটাল প্যাক (৳১৪৯) →
                                 </Link>
                                 <Link
-                                    href="/books/how-to-read-english"
-                                    className="inline-flex items-center gap-1.5 rounded-2xl bg-rose-50 border border-rose-200 text-rose-800 px-4 py-3 text-xs font-black hover:bg-rose-100"
+                                    href="/books/how-to-read-english#checkout"
+                                    className="inline-flex items-center gap-1.5 rounded-2xl bg-slate-900 hover:bg-slate-800 text-white px-4 py-3 text-xs font-black transition"
                                 >
-                                    <BookOpen size={14} /> ৳৪৫০ প্রিন্টেড বই কিনলে ফ্রি!
+                                    <BookOpen size={14} /> হার্ডকপি + ফ্রি ডিজিটাল (৳৪৫০)
                                 </Link>
                                 <Link
                                     href="/dashboard/account"
