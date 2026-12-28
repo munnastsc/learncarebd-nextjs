@@ -31,6 +31,7 @@ export default async function Footer() {
             links: [
                 { label: 'Student Login', url: '/login' },
                 { label: 'আমাদের সম্পর্কে (About)', url: '/about' },
+                { label: 'Return & Refund Policy', url: '/return-refund-policy' },
                 { label: 'ব্লগ ও Guide', url: '/blog' },
                 { label: 'WhatsApp Support: 01714740430', url: 'https://wa.me/8801714740430' },
             ]
@@ -84,9 +85,10 @@ export default async function Footer() {
 
                 <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
                     <p>© {new Date().getFullYear()} LearnCare Academy. All rights reserved.</p>
-                    <div className="flex gap-4">
+                    <div className="flex flex-wrap gap-4 justify-center">
                         <Link href="/terms" className="hover:text-slate-300">Terms</Link>
-                        <Link href="/privacy" className="hover:text-slate-300">Privacy Policy</Link>
+                        <Link href="/privacy" className="hover:text-slate-300">Privacy &amp; Data Security</Link>
+                        <Link href="/return-refund-policy" className="hover:text-slate-300">Return &amp; Refund Policy</Link>
                         <Link href="/about" className="hover:text-slate-300">About Us</Link>
                     </div>
                 </div>

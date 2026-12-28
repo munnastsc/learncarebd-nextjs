@@ -4,70 +4,137 @@ import Footer from '../../components/Footer';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: 'Privacy Policy - LearnCare Academy',
-    description: 'Privacy Policy and data security measures of LearnCare Academy & AI Platform.',
+    title: 'Privacy Policy & Data Security — LearnCare Academy',
+    description:
+        'Official Privacy Policy and Data Security standards of LearnCare Academy (learncarebd.com), covering encryption, payment security, voice AI data, and user rights.',
 };
 
 export default function PrivacyPage() {
     return (
-        <div className="min-h-screen flex flex-col bg-white">
+        <div className="min-h-screen flex flex-col bg-[#FAF9F6] text-slate-900">
             <Navbar />
             <main className="flex-1">
-                <div className="max-w-4xl mx-auto px-6 py-12 md:py-20 font-sans text-slate-800 space-y-8">
-                    <div>
-                        <span className="text-xs font-bold text-teal-600 uppercase tracking-widest bg-teal-50 px-3 py-1 rounded-full border border-teal-200">
-                            Data Protection & Privacy
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 md:py-16 font-sans space-y-6">
+                    <div className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-xs space-y-3">
+                        <span className="inline-block text-[11px] font-black text-red-700 uppercase tracking-widest bg-red-50 px-3 py-1 rounded-full border border-red-200">
+                            Privacy Policy &amp; Data Security
                         </span>
-                        <h1 className="text-3xl sm:text-4xl font-black text-slate-950 mt-3 mb-2">গোপনীয়তা নীতিমালা (Privacy Policy)</h1>
-                        <p className="text-sm text-slate-500">সর্বশেষ আপডেট: অক্টোবর ২০২৬ | LearnCare Academy</p>
+                        <h1 className="text-2xl sm:text-4xl font-black text-slate-950 leading-tight">
+                            Privacy Policy &amp; Data Security (গোপনীয়তা ও ডেটা নিরাপত্তা নীতিমালা)
+                        </h1>
+                        <p className="text-xs sm:text-sm text-slate-500 font-semibold">
+                            Effective Date: October 2026 | Last Updated: December 2026 | LearnCare Academy (
+                            <a href="https://learncarebd.com" className="text-red-600 underline">
+                                https://learncarebd.com
+                            </a>
+                            )
+                        </p>
+                        <p className="text-sm text-slate-700 leading-relaxed pt-1">
+                            LearnCare Academy is committed to protecting the privacy, personal information, and payment security of all learners, parents, and customers using our website and mobile learning apps. This policy explains what data we collect, how we secure it, and your rights.
+                        </p>
                     </div>
 
-                    <div className="bg-slate-50 border border-slate-200 p-6 rounded-2xl text-sm leading-relaxed text-slate-700">
-                        LearnCare Academy (<a href="https://learncarebd.com" className="text-teal-600 font-semibold underline">learncarebd.com</a>) আপনার ব্যক্তিগত তথ্যের নিরাপত্তা এবং গোপনীয়তা বজায় রাখতে প্রতিশ্রুতিবদ্ধ। আমাদের প্ল্যাটফর্ম ব্যবহার করার সময় আমরা কীভাবে আপনার তথ্য সংগ্রহ, সংরক্ষণ ও সুরক্ষা করি, তা নিচে স্পষ্ট করা হয়েছে।
-                    </div>
-
-                    <section className="space-y-3">
-                        <h2 className="text-xl font-bold text-slate-900 border-b border-slate-200 pb-2">১. আমরা কী কী তথ্য সংগ্রহ করি</h2>
+                    <section className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-2xs space-y-3">
+                        <h2 className="text-lg sm:text-xl font-black text-slate-900 border-b border-slate-200 pb-2">
+                            1. Information We Collect (আমরা কী কী তথ্য সংগ্রহ করি)
+                        </h2>
                         <ul className="list-disc pl-5 space-y-2 text-sm text-slate-700 leading-relaxed">
-                            <li><b>অ্যাকাউন্ট সংক্রান্ত তথ্য:</b> রেজিস্ট্রেশন করার সময় আপনার নাম, ইমেইল ঠিকানা ও পাসওয়ার্ড।</li>
-                            <li><b>Payment তথ্য:</b> Subscription এবং বই অর্ডারের ক্ষেত্রে বিকাশ/নগদ ট্রানজেকশন আইডি (TrxID) এবং বই ডেলিভারির জন্য আপনার মোবাইল নম্বর ও ঠিকানা।</li>
-                            <li><b>মাইক্রোফোন ও Audio ডেটা:</b> এআই Speaking Test ও শ্যাডোয়িং Practice-এর জন্য শিক্ষার্থী যখন Browser-এ মাইক্রোফোনের অনুমতি প্রদান করেন, শুধুমাত্র তখনই Audio রেকর্ড ও তাৎক্ষণিক মূল্যায়নের জন্য প্রসেস করা হয়।</li>
-                            <li><b>শিক্ষণ অগ্রগতি (Learning Progress):</b> আপনার Quiz Score, Level Test-এর ফলাফল ও Vocabulary রিভিশন ডেটা।</li>
+                            <li>
+                                <b>Account &amp; Profile Details:</b> Name, email address, phone/WhatsApp number, and hashed/protected account credentials used for student login and course access.
+                            </li>
+                            <li>
+                                <b>Payment &amp; Order Information:</b> Transaction IDs (TrxID), selected course/subscription plan, and courier delivery address/phone number for printed books. We <b>never</b> store mobile wallet PINs, OTPs, or raw debit/credit card numbers on our servers.
+                            </li>
+                            <li>
+                                <b>Voice &amp; Microphone Audio (Optional):</b> Audio recorded during Speaking Practice or Pronunciation tests is processed solely upon explicit user microphone permission for real-time AI feedback and phonetic evaluation.
+                            </li>
+                            <li>
+                                <b>Learning Analytics:</b> Lesson progress, quiz scores, bookmarks, and exam results stored to personalize your dashboard.
+                            </li>
                         </ul>
                     </section>
 
-                    <section className="space-y-3">
-                        <h2 className="text-xl font-bold text-slate-900 border-b border-slate-200 pb-2">২. তথ্যের ব্যবহার ও উদ্দেশ্য</h2>
-                        <ul className="list-disc pl-5 space-y-2 text-sm text-slate-700 leading-relaxed">
-                            <li>আপনার ব্যক্তিগত লার্নিং Dashboard ও প্রিমিয়াম Feature Unlock রাখা।</li>
-                            <li>Speaking ও Writing Practice-এ রিয়েল-টাইম এআই স্কোরিং এবং ফিডব্যাক প্রদান।</li>
-                            <li>অর্ডার স্ট্যাটাস এবং Subscription অ্যাক্টিভেশন সংক্রান্ত WhatsApp/ইমেইল নোটিফিকেশন প্রদান।</li>
-                            <li>আমাদের এআই ও প্ল্যাটফর্মের নির্ভুলতা এবং গতি আরও উন্নত করা।</li>
-                        </ul>
-                    </section>
-
-                    <section className="space-y-3">
-                        <h2 className="text-xl font-bold text-slate-900 border-b border-slate-200 pb-2">৩. Audio ও ভয়েস ডেটা নিরাপত্তা</h2>
-                        <div className="bg-emerald-50 border border-emerald-200 p-5 rounded-2xl text-sm text-emerald-900 leading-relaxed space-y-2">
-                            <p className="font-bold">🔒 Audio প্রসেসিং নিশ্চয়তা:</p>
-                            <p>আপনার উচ্চারিত ভয়েস Audio File কোনো থার্ড পার্টির কাছে বিক্রি বা অপ্রয়োজনীয়ভাবে সংরক্ষণ করা হয় না। এটি শুধুমাত্র এআই Speech Recognition ও উচ্চারণ ত্রুটি চিহ্নিত করার জন্য ব্যবহৃত হয়।</p>
+                    <section className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-2xs space-y-3">
+                        <h2 className="text-lg sm:text-xl font-black text-slate-900 border-b border-slate-200 pb-2">
+                            2. Data Security &amp; Encryption Standards (ডেটা নিরাপত্তা ব্যবস্থা)
+                        </h2>
+                        <div className="bg-emerald-50 border border-emerald-200 p-5 rounded-2xl text-sm text-emerald-950 leading-relaxed space-y-2">
+                            <p className="font-black">🔒 End-to-End Transport &amp; Access Security:</p>
+                            <ul className="list-disc pl-5 space-y-1.5">
+                                <li>
+                                    <b>HTTPS / TLS Encryption:</b> All traffic between your browser/app and LearnCare Academy servers is encrypted in transit using industry-standard SSL/TLS certificates.
+                                </li>
+                                <li>
+                                    <b>Payment Gateway &amp; Wallet Safety:</b> Financial transactions via bKash Merchant, Nagad, Rocket, or authorized payment gateways are verified through official gateway channels/webhooks without storing sensitive financial credentials on our platform.
+                                </li>
+                                <li>
+                                    <b>Session &amp; Storage Protection:</b> Authentication sessions use secure HTTP-only cookies, strict server-side validation, and role-based administrative controls.
+                                </li>
+                                <li>
+                                    <b>Voice &amp; AI Privacy:</b> Practice audio is never sold, shared with advertisers, or used outside educational feedback.
+                                </li>
+                            </ul>
                         </div>
                     </section>
 
-                    <section className="space-y-3">
-                        <h2 className="text-xl font-bold text-slate-900 border-b border-slate-200 pb-2">৪. থার্ড-পার্টি ও ডেটা শেয়ারিং</h2>
+                    <section className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-2xs space-y-3">
+                        <h2 className="text-lg sm:text-xl font-black text-slate-900 border-b border-slate-200 pb-2">
+                            3. How We Use Information (তথ্যের ব্যবহার)
+                        </h2>
+                        <ul className="list-disc pl-5 space-y-2 text-sm text-slate-700 leading-relaxed">
+                            <li>To activate courses, digital books, and print book courier deliveries accurately.</li>
+                            <li>To provide automated IELTS Writing/Speaking scoring, pronunciation feedback, and progress tracking.</li>
+                            <li>To send order confirmation, invoice, or support updates via email or WhatsApp.</li>
+                            <li>To prevent fraud, duplicate transactions, and unauthorized account sharing.</li>
+                        </ul>
+                    </section>
+
+                    <section className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 shadow-2xs space-y-3">
+                        <h2 className="text-lg sm:text-xl font-black text-slate-900 border-b border-slate-200 pb-2">
+                            4. Third-Party Sharing &amp; User Rights (তথ্য শেয়ারিং ও আপনার অধিকার)
+                        </h2>
                         <p className="text-sm text-slate-700 leading-relaxed">
-                            আমরা কোনো অবস্থাতেই আপনার ফোন নম্বর, ইমেইল বা ব্যক্তিগত তথ্য বিজ্ঞাপনদাতা বা বাইরের কোনো বাণিজ্যিক প্রতিষ্ঠানের কাছে হস্তান্তর করি না। কেবল Payment ভেরিফিকেশন ও ডেলিভারি ছাড়া অন্য কোথাও তথ্য শেয়ার করা হয় না।
+                            LearnCare Academy never sells or rents student personal data to third-party marketers. Data is shared strictly as needed with trusted infrastructure/payment/courier partners solely to deliver purchased courses or books.
+                        </p>
+                        <p className="text-sm text-slate-700 leading-relaxed">
+                            You may request access, correction, or complete deletion of your account and associated personal data at any time by contacting our support team below.
                         </p>
                     </section>
 
-                    <section className="space-y-3">
-                        <h2 className="text-xl font-bold text-slate-900 border-b border-slate-200 pb-2">৫. যোগাযোগ করুন</h2>
-                        <p className="text-sm text-slate-700 leading-relaxed">আপনার অ্যাকাউন্ট বা ডেটা সংক্রান্ত যেকোনো প্রশ্ন বা ডেটা মুছে ফেলার অনুরোধের জন্য আমাদের সাথে যোগাযোগ করুন:</p>
-                        <div className="bg-slate-50 p-4 rounded-xl text-sm text-slate-700 space-y-1">
-                            <p>📧 <b>ইমেইল:</b> learncareofficial@gmail.com</p>
-                            <p>📞 <b>WhatsApp Support:</b> +8801714740430</p>
-                            <p>📄 <b>শর্তাবলী:</b> <Link href="/terms" className="text-teal-600 underline font-semibold">Terms of Service ও রিফান্ড পলিসি দেখুন</Link></p>
+                    <section className="rounded-3xl border border-red-200 bg-white p-6 sm:p-8 shadow-2xs space-y-3">
+                        <h2 className="text-lg sm:text-xl font-black text-slate-900 border-b border-slate-200 pb-2">
+                            5. Contact &amp; Related Policies (যোগাযোগ ও নীতিমালা)
+                        </h2>
+                        <div className="bg-[#FAF9F6] border border-slate-200 p-4 rounded-2xl text-sm text-slate-700 space-y-1.5">
+                            <p>
+                                🏢 <b>Organization:</b> LearnCare Academy
+                            </p>
+                            <p>
+                                📧 <b>Email:</b> learncareofficial@gmail.com
+                            </p>
+                            <p>
+                                📞 <b>Phone / WhatsApp Support:</b> +8801714740430
+                            </p>
+                            <p>
+                                🌐 <b>Website:</b>{' '}
+                                <a href="https://learncarebd.com" className="text-red-600 underline font-semibold">
+                                    https://learncarebd.com
+                                </a>
+                            </p>
+                        </div>
+                        <div className="flex flex-wrap gap-3 pt-1 text-xs font-black">
+                            <Link
+                                href="/return-refund-policy"
+                                className="px-4 py-2 rounded-xl bg-red-50 text-red-700 border border-red-200 hover:bg-red-100 transition"
+                            >
+                                Return &amp; Refund Policy →
+                            </Link>
+                            <Link
+                                href="/terms"
+                                className="px-4 py-2 rounded-xl bg-slate-100 text-slate-800 border border-slate-200 hover:bg-slate-200 transition"
+                            >
+                                Terms &amp; Conditions →
+                            </Link>
                         </div>
                     </section>
                 </div>

@@ -17,6 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         '/about',
         '/terms',
         '/privacy',
+        '/return-refund-policy',
         '/dashboard/spoken-english',
         '/dashboard/spoken-english/lessons',
         '/dashboard/spoken-english/patterns',
