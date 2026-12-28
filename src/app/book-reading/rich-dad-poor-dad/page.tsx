@@ -36,7 +36,7 @@ export default function RichDadInteractiveReaderPage() {
 
                 <div className="flex items-center gap-2 shrink-0">
                     <a
-                        href="/book-reading/rich-dad-poor-dad/index.html"
+                        href="/book-reading/rich-dad-poor-dad/index.html?v=20261228b"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-black transition shadow-2xs"
@@ -59,7 +59,7 @@ export default function RichDadInteractiveReaderPage() {
                 )}
 
                 <iframe
-                    src="/book-reading/rich-dad-poor-dad/index.html"
+                    src="/book-reading/rich-dad-poor-dad/index.html?v=20261228b"
                     title="Rich Dad Poor Dad Interactive Book Reader"
                     onLoad={() => setLoading(false)}
                     className="w-full h-full border-0"

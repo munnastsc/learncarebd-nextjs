@@ -59,7 +59,7 @@ export default function BookReadingStudioPage() {
                                 📖 এখনই Rich Dad Poor Dad পড়ুন (ফ্রি) <ArrowRight size={15} />
                             </Link>
                             <a
-                                href="/book-reading/rich-dad-poor-dad/index.html"
+                                href="/book-reading/rich-dad-poor-dad/index.html?v=20261228b"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex items-center gap-2 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/25 text-white px-4 py-3.5 text-xs sm:text-sm font-black transition"
@@ -181,7 +181,7 @@ export default function BookReadingStudioPage() {
                                 ▶ এখনই বই পড়া শুরু করুন (ফ্রি) <ArrowRight size={15} />
                             </Link>
                             <a
-                                href="/book-reading/rich-dad-poor-dad/index.html"
+                                href="/book-reading/rich-dad-poor-dad/index.html?v=20261228b"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex items-center gap-2 rounded-2xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 px-5 py-3.5 text-xs sm:text-sm font-black transition"

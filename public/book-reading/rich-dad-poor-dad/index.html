@@ -297,8 +297,19 @@
           title="বর্তমান অবস্থান থেকে একটানা বই পড়ুন / বিরতি দিন"
         >
           <span id="readPageIcon" aria-hidden="true">🔊</span>
-          <span id="readPageLabel" class="hidden sm:inline">Read Book</span>
+          <span id="readPageLabel" class="hidden sm:inline">Read Full Page</span>
           <span id="readPageMobileLabel" class="sm:hidden">Read</span>
+        </button>
+
+        <button
+          id="pauseHeaderBtn"
+          onclick="toggleGlobalPauseResume()"
+          disabled
+          class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[var(--border-color)] bg-[var(--paper-bg)] text-[var(--ink-color)] opacity-50 disabled:cursor-not-allowed transition active:scale-95"
+          title="পড়া থামান (Pause) / আবার চালু করুন (Resume)"
+        >
+          <span id="pauseHeaderIcon">⏸</span>
+          <span id="pauseHeaderLabel" class="hidden sm:inline">Pause</span>
         </button>
 
         <button
@@ -1058,11 +1069,33 @@
       const readLbl = document.getElementById('readPageLabel');
       const readMobLbl = document.getElementById('readPageMobileLabel');
       const stopHdr = document.getElementById('stopHeaderBtn');
+      const pauseHdr = document.getElementById('pauseHeaderBtn');
+      const pauseHdrIcon = document.getElementById('pauseHeaderIcon');
+      const pauseHdrLbl = document.getElementById('pauseHeaderLabel');
       const barIcon = document.getElementById('barPlayIcon');
       const barText = document.getElementById('barPlayText');
       const statusEl = document.getElementById('playbackStatusText');
       const autoNextBtn = document.getElementById('autoNextBtn');
       const autoNextLbl = document.getElementById('autoNextLabel');
+
+      if (pauseHdr) {
+        if (playbackState === 'playing') {
+          pauseHdr.disabled = false;
+          pauseHdr.className = 'inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-500 hover:bg-amber-600 text-white shadow-sm transition active:scale-95';
+          if (pauseHdrIcon) pauseHdrIcon.textContent = '⏸';
+          if (pauseHdrLbl) pauseHdrLbl.textContent = 'Pause';
+        } else if (playbackState === 'paused') {
+          pauseHdr.disabled = false;
+          pauseHdr.className = 'inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition active:scale-95';
+          if (pauseHdrIcon) pauseHdrIcon.textContent = '▶';
+          if (pauseHdrLbl) pauseHdrLbl.textContent = 'Resume';
+        } else {
+          pauseHdr.disabled = true;
+          pauseHdr.className = 'inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[var(--border-color)] bg-[var(--paper-bg)] text-[var(--ink-color)] opacity-50 disabled:cursor-not-allowed transition active:scale-95';
+          if (pauseHdrIcon) pauseHdrIcon.textContent = '⏸';
+          if (pauseHdrLbl) pauseHdrLbl.textContent = 'Pause';
+        }
+      }
 
       if (autoNextLbl) autoNextLbl.textContent = autoNextPage ? 'ON' : 'OFF';
       if (autoNextBtn) {
@@ -1092,7 +1125,7 @@
       } else {
         if (readIcon) readIcon.textContent = '🔊';
         const isMidPage = selectedSentenceRef.page === currentPage && (selectedSentenceRef.para > 0 || selectedSentenceRef.sent > 0);
-        if (readLbl) readLbl.textContent = isMidPage ? 'Continue' : 'Read Book';
+        if (readLbl) readLbl.textContent = isMidPage ? 'Continue Page' : 'Read Full Page';
         if (readMobLbl) readMobLbl.textContent = isMidPage ? 'Cont.' : 'Read';
         if (readBtn) readBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-600 hover:bg-amber-700 text-white shadow-sm transition active:scale-95';
         if (stopHdr) {
@@ -1335,6 +1368,14 @@
 
     function toggleContinuousPlayback() {
       toggleFullBookPlayback();
+    }
+
+    function toggleGlobalPauseResume() {
+      if (playbackState === 'playing') {
+        pauseSpeech();
+      } else if (playbackState === 'paused') {
+        resumeSpeech();
+      }
     }
 
     function toggleAutoNextPage() {
