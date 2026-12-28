@@ -266,34 +266,35 @@
 <body class="min-h-screen flex flex-col">
   <!-- Top Header -->
   <header class="sticky top-0 z-30 border-b border-[var(--border-color)] bg-[var(--panel-bg)]/95 backdrop-blur-md">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
-      <div class="flex items-center gap-3 min-w-0">
-        <div class="w-9 h-9 rounded-xl bg-amber-600 text-white flex items-center justify-center font-bold text-sm shadow-sm shrink-0">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 sm:py-3 flex flex-wrap items-center justify-between gap-2 sm:gap-3">
+      <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+        <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-amber-600 text-white flex items-center justify-center font-bold text-xs sm:text-sm shadow-sm shrink-0">
           LA
         </div>
         <div class="min-w-0">
-          <h1 class="font-bold text-base sm:text-lg leading-tight truncate">Learncare Academy</h1>
-          <p class="text-xs text-[var(--ink-muted)] font-bangla truncate">
+          <h1 class="font-bold text-sm sm:text-lg leading-tight truncate">Learncare Academy</h1>
+          <p class="hidden sm:block text-xs text-[var(--ink-muted)] font-bangla truncate">
             Real Book Interactive Reader • Rich Dad Poor Dad (Full Book)
           </p>
         </div>
       </div>
 
-      <div class="flex items-center gap-2 shrink-0">
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
         <button
           id="autoReadBtn"
           onclick="toggleAutoRead()"
-          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-emerald-500/40 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 transition active:scale-95"
+          class="inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold border border-emerald-500/40 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 transition active:scale-95"
           title="বাক্যে ক্লিক করলে অটোমেটিক পড়ে শোনাবে"
         >
           <span>🎧</span>
-          <span id="autoReadLabel">Auto-Read: ON</span>
+          <span id="autoReadLabel" class="hidden sm:inline">Auto-Read: ON</span>
+          <span id="autoReadMobLabel" class="sm:hidden">ON</span>
         </button>
 
         <button
           id="readPageBtn"
           onclick="toggleFullBookPlayback()"
-          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-600 hover:bg-amber-700 text-white shadow-sm transition active:scale-95"
+          class="inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-600 hover:bg-amber-700 text-white shadow-sm transition active:scale-95"
           title="বর্তমান অবস্থান থেকে একটানা বই পড়ুন / বিরতি দিন"
         >
           <span id="readPageIcon" aria-hidden="true">🔊</span>
@@ -305,7 +306,7 @@
           id="pauseHeaderBtn"
           onclick="toggleGlobalPauseResume()"
           disabled
-          class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[var(--border-color)] bg-[var(--paper-bg)] text-[var(--ink-color)] opacity-50 disabled:cursor-not-allowed transition active:scale-95"
+          class="inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[var(--border-color)] bg-[var(--paper-bg)] text-[var(--ink-color)] opacity-50 disabled:cursor-not-allowed transition active:scale-95"
           title="পড়া থামান (Pause) / আবার চালু করুন (Resume)"
         >
           <span id="pauseHeaderIcon">⏸</span>
@@ -315,7 +316,7 @@
         <button
           id="stopHeaderBtn"
           onclick="stopSpeech(true)"
-          class="hidden inline-flex items-center gap-1 px-2.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-rose-600 hover:bg-rose-700 text-white shadow-sm transition active:scale-95"
+          class="hidden inline-flex items-center gap-1 px-2 sm:px-2.5 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold bg-rose-600 hover:bg-rose-700 text-white shadow-sm transition active:scale-95"
           title="পড়া বন্ধ করুন (অবস্থান সেভ থাকবে)"
         >
           <span>⏹</span>
@@ -325,7 +326,7 @@
         <button
           id="themeToggle"
           onclick="toggleTheme()"
-          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-medium border border-[var(--border-color)] bg-[var(--paper-bg)] hover:opacity-90 transition active:scale-95"
+          class="inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-medium border border-[var(--border-color)] bg-[var(--paper-bg)] hover:opacity-90 transition active:scale-95"
           aria-label="Toggle Sepia or Night Reader Mode"
         >
           <span id="themeIcon">🌙</span>
@@ -595,12 +596,14 @@
     function toggleAutoRead() {
       autoReadEnabled = !autoReadEnabled;
       const lbl = document.getElementById('autoReadLabel');
+      const mobLbl = document.getElementById('autoReadMobLabel');
       const btn = document.getElementById('autoReadBtn');
       if (lbl) lbl.textContent = autoReadEnabled ? 'Auto-Read: ON' : 'Auto-Read: OFF';
+      if (mobLbl) mobLbl.textContent = autoReadEnabled ? 'ON' : 'OFF';
       if (btn) {
         btn.className = autoReadEnabled
-          ? 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-emerald-500/40 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 transition active:scale-95'
-          : 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[var(--border-color)] bg-[var(--paper-bg)] text-[var(--ink-muted)] transition active:scale-95';
+          ? 'inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold border border-emerald-500/40 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 transition active:scale-95'
+          : 'inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[var(--border-color)] bg-[var(--paper-bg)] text-[var(--ink-muted)] transition active:scale-95';
       }
     }
 
@@ -1081,17 +1084,17 @@
       if (pauseHdr) {
         if (playbackState === 'playing') {
           pauseHdr.disabled = false;
-          pauseHdr.className = 'inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-500 hover:bg-amber-600 text-white shadow-sm transition active:scale-95';
+          pauseHdr.className = 'inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-500 hover:bg-amber-600 text-white shadow-sm transition active:scale-95';
           if (pauseHdrIcon) pauseHdrIcon.textContent = '⏸';
           if (pauseHdrLbl) pauseHdrLbl.textContent = 'Pause';
         } else if (playbackState === 'paused') {
           pauseHdr.disabled = false;
-          pauseHdr.className = 'inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition active:scale-95';
+          pauseHdr.className = 'inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition active:scale-95';
           if (pauseHdrIcon) pauseHdrIcon.textContent = '▶';
           if (pauseHdrLbl) pauseHdrLbl.textContent = 'Resume';
         } else {
           pauseHdr.disabled = true;
-          pauseHdr.className = 'inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[var(--border-color)] bg-[var(--paper-bg)] text-[var(--ink-color)] opacity-50 disabled:cursor-not-allowed transition active:scale-95';
+          pauseHdr.className = 'inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold border border-[var(--border-color)] bg-[var(--paper-bg)] text-[var(--ink-color)] opacity-50 disabled:cursor-not-allowed transition active:scale-95';
           if (pauseHdrIcon) pauseHdrIcon.textContent = '⏸';
           if (pauseHdrLbl) pauseHdrLbl.textContent = 'Pause';
         }
@@ -1108,7 +1111,7 @@
         if (readIcon) readIcon.textContent = '⏸';
         if (readLbl) readLbl.textContent = 'Pause';
         if (readMobLbl) readMobLbl.textContent = 'Pause';
-        if (readBtn) readBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-rose-600 hover:bg-rose-700 text-white shadow-sm transition active:scale-95';
+        if (readBtn) readBtn.className = 'inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold bg-rose-600 hover:bg-rose-700 text-white shadow-sm transition active:scale-95';
         if (stopHdr) stopHdr.classList.remove('hidden');
         if (barIcon) barIcon.textContent = '⏸';
         if (barText) barText.textContent = 'Pause';
@@ -1117,7 +1120,7 @@
         if (readIcon) readIcon.textContent = '▶';
         if (readLbl) readLbl.textContent = 'Resume';
         if (readMobLbl) readMobLbl.textContent = 'Resume';
-        if (readBtn) readBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition active:scale-95';
+        if (readBtn) readBtn.className = 'inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shadow-sm transition active:scale-95';
         if (stopHdr) stopHdr.classList.remove('hidden');
         if (barIcon) barIcon.textContent = '▶';
         if (barText) barText.textContent = 'Resume (বিরতি থেকে)';
@@ -1127,7 +1130,7 @@
         const isMidPage = selectedSentenceRef.page === currentPage && (selectedSentenceRef.para > 0 || selectedSentenceRef.sent > 0);
         if (readLbl) readLbl.textContent = isMidPage ? 'Continue Page' : 'Read Full Page';
         if (readMobLbl) readMobLbl.textContent = isMidPage ? 'Cont.' : 'Read';
-        if (readBtn) readBtn.className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-600 hover:bg-amber-700 text-white shadow-sm transition active:scale-95';
+        if (readBtn) readBtn.className = 'inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-semibold bg-amber-600 hover:bg-amber-700 text-white shadow-sm transition active:scale-95';
         if (stopHdr) {
           if (playbackState !== 'idle') stopHdr.classList.remove('hidden');
           else stopHdr.classList.add('hidden');
