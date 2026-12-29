@@ -157,7 +157,7 @@ export default function AmericanPronunciationDashboardPage() {
     const [unlocked, setUnlocked] = useState(false);
     const [isPending, setIsPending] = useState(false);
     const [indexData, setIndexData] = useState<CourseIndexData | null>(null);
-    const [selectedModId, setSelectedModId] = useState('m000');
+    const [selectedModId, setSelectedModId] = useState('m001');
     const [moduleCache, setModuleCache] = useState<Record<string, ModuleDetailData>>({});
     const [modLoading, setModLoading] = useState(false);
 
@@ -169,8 +169,9 @@ export default function AmericanPronunciationDashboardPage() {
     const [practiceTab, setPracticeTab] = useState<PracticeTab>('practice');
     const [completedIds, setCompletedIds] = useState<string[]>([]);
 
-    // Audio player state (supports CDN MP3 + Guided Auto-Word-Shift + Pause/Resume)
+    // Audio player state (supports visible native MP3 + Guided Auto-Word-Shift + Pause/Resume)
     const audioRef = useRef<HTMLAudioElement | null>(null);
+    const nativeAudioRef = useRef<HTMLAudioElement | null>(null);
     const [audioState, setAudioState] = useState<'idle' | 'playing' | 'paused'>('idle');
     const [audioMode, setAudioMode] = useState<'none' | 'mp3' | 'guided'>('none');
     const [audioRate, setAudioRate] = useState<0.75 | 1.0>(1.0);
@@ -178,6 +179,7 @@ export default function AmericanPronunciationDashboardPage() {
     const [audioProgress, setAudioProgress] = useState<{ cur: number; dur: number }>({ cur: 0, dur: 0 });
     const [autoWordShift, setAutoWordShift] = useState(true);
     const [highlightedItemKey, setHighlightedItemKey] = useState<string | null>(null);
+    const [mp3ErrorMsg, setMp3ErrorMsg] = useState('');
 
     const guidedTokenRef = useRef(0);
     const guidedTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -242,6 +244,10 @@ export default function AmericanPronunciationDashboardPage() {
             audioRef.current.currentTime = 0;
             audioRef.current = null;
         }
+        if (nativeAudioRef.current) {
+            nativeAudioRef.current.pause();
+            nativeAudioRef.current.currentTime = 0;
+        }
         if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
             window.speechSynthesis.cancel();
         }
@@ -250,6 +256,7 @@ export default function AmericanPronunciationDashboardPage() {
         setActiveSpeakLabel('');
         setAudioProgress({ cur: 0, dur: 0 });
         setHighlightedItemKey(null);
+        setMp3ErrorMsg('');
     }, []);
 
     // Load active module JSON on demand (only ~7KB per module)
@@ -305,6 +312,7 @@ export default function AmericanPronunciationDashboardPage() {
     const canAccessCurrent = Boolean(unlocked || currentMeta?.isFreeDemo);
     const currentDetail = moduleCache[selectedModId] || null;
     const activeLesson = currentDetail?.lessons[activeLessonIdx] || currentDetail?.lessons[0] || null;
+    const activeLessonMp3Url = buildCdnUrl(activeLesson?.audioR2Key);
 
     // Update shadow target automatically when active lesson changes
     useEffect(() => {
@@ -342,6 +350,11 @@ export default function AmericanPronunciationDashboardPage() {
         });
         return seq;
     }, []);
+
+    const activeLessonSeq = useMemo(
+        () => (activeLesson ? buildLessonSequence(activeLesson) : []),
+        [activeLesson, buildLessonSequence]
+    );
 
     // Smooth auto-scroll whenever highlightedItemKey updates during playback
     useEffect(() => {
@@ -451,6 +464,29 @@ export default function AmericanPronunciationDashboardPage() {
     const playLessonAudio = (lesson: LessonItem, rate: 0.75 | 1.0) => {
         const seq = buildLessonSequence(lesson);
         const mp3Url = buildCdnUrl(lesson.audioR2Key);
+        if (mp3Url && nativeAudioRef.current) {
+            guidedTokenRef.current++;
+            guidedPausedRef.current = false;
+            if (guidedTimerRef.current) {
+                clearTimeout(guidedTimerRef.current);
+                guidedTimerRef.current = null;
+            }
+            if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+            }
+            setMp3ErrorMsg('');
+            setAudioRate(rate);
+            const el = nativeAudioRef.current;
+            el.playbackRate = rate;
+            setAudioMode('mp3');
+            setAudioState('playing');
+            setActiveSpeakLabel(lesson.audioTitle || lesson.title);
+            el.play().catch(() => {
+                setMp3ErrorMsg('MP3 প্লে হতে সমস্যা হলে নিচের "সব শব্দ পড়ুন" বাটনে ক্লিক করুন।');
+                if (seq.length > 0) startGuidedReadAll(lesson, rate);
+            });
+            return;
+        }
         if (mp3Url) {
             playStandaloneAudio(mp3Url, lesson.audioTitle || lesson.title, rate, seq);
             return;
@@ -469,6 +505,8 @@ export default function AmericanPronunciationDashboardPage() {
                 if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
                     window.speechSynthesis.cancel();
                 }
+            } else if (audioMode === 'mp3' && nativeAudioRef.current && !nativeAudioRef.current.paused) {
+                nativeAudioRef.current.pause();
             } else if (audioRef.current && !audioRef.current.paused) {
                 audioRef.current.pause();
             } else if (typeof window !== 'undefined' && window.speechSynthesis.speaking) {
@@ -482,7 +520,9 @@ export default function AmericanPronunciationDashboardPage() {
                 stepGuidedSequence(guidedTokenRef.current);
                 return;
             }
-            if (audioRef.current) {
+            if (audioMode === 'mp3' && nativeAudioRef.current) {
+                nativeAudioRef.current.play().catch(() => {});
+            } else if (audioRef.current) {
                 audioRef.current.play().catch(() => {});
             } else if (typeof window !== 'undefined' && window.speechSynthesis.paused) {
                 window.speechSynthesis.resume();
@@ -1023,6 +1063,70 @@ export default function AmericanPronunciationDashboardPage() {
                                         </div>
                                     </div>
 
+                                    {activeLessonMp3Url && (
+                                        <div className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-3.5 space-y-2">
+                                            <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                                                <span className="font-black text-emerald-900 flex items-center gap-1.5">
+                                                    <Headphones size={14} className="text-emerald-700" />
+                                                    স্টুডিও MP3 ক্লাস অডিও ({activeLesson.audioTitle || activeLesson.title})
+                                                </span>
+                                                <span className="text-[11px] font-bold text-emerald-700">
+                                                    GitHub CDN Connected · {audioRate}x
+                                                </span>
+                                            </div>
+                                            <audio
+                                                key={activeLessonMp3Url}
+                                                ref={nativeAudioRef}
+                                                controls
+                                                preload="metadata"
+                                                src={activeLessonMp3Url}
+                                                onPlay={() => {
+                                                    if (nativeAudioRef.current) {
+                                                        nativeAudioRef.current.playbackRate = audioRate;
+                                                    }
+                                                    setAudioMode('mp3');
+                                                    setAudioState('playing');
+                                                    setActiveSpeakLabel(activeLesson.audioTitle || activeLesson.title);
+                                                }}
+                                                onPause={() => {
+                                                    if (
+                                                        nativeAudioRef.current &&
+                                                        !nativeAudioRef.current.ended &&
+                                                        audioMode === 'mp3'
+                                                    ) {
+                                                        setAudioState('paused');
+                                                    }
+                                                }}
+                                                onTimeUpdate={() => {
+                                                    const el = nativeAudioRef.current;
+                                                    if (!el) return;
+                                                    const cur = el.currentTime || 0;
+                                                    const dur = el.duration || 0;
+                                                    setAudioProgress({ cur, dur });
+                                                    if (activeLessonSeq.length > 0 && dur > 0) {
+                                                        const ratio = Math.min(0.999, Math.max(0, cur / dur));
+                                                        const idx = Math.floor(ratio * activeLessonSeq.length);
+                                                        const item = activeLessonSeq[idx];
+                                                        if (item) setHighlightedItemKey(item.key);
+                                                    }
+                                                }}
+                                                onEnded={() => {
+                                                    setAudioState('idle');
+                                                    setAudioMode('none');
+                                                    setHighlightedItemKey(null);
+                                                    setAudioProgress({ cur: 0, dur: 0 });
+                                                }}
+                                                onError={() => {
+                                                    setMp3ErrorMsg('স্টুডিও MP3 লোড হতে সময় নিচ্ছে — "সব শব্দ পড়ুন" বাটনে US ভয়েস শুনতে পারেন।');
+                                                }}
+                                                className="w-full h-10"
+                                            />
+                                            {mp3ErrorMsg && (
+                                                <p className="text-[11px] font-bold text-amber-800">{mp3ErrorMsg}</p>
+                                            )}
+                                        </div>
+                                    )}
+
                                     {audioMode === 'mp3' && audioProgress.dur > 0 && (
                                         <div className="space-y-1 px-1">
                                             <div className="flex items-center justify-between text-[11px] font-bold text-slate-500">
@@ -1361,17 +1465,11 @@ export default function AmericanPronunciationDashboardPage() {
                                             return (
                                                 <div
                                                     key={idx}
-                                                    className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-3 flex items-center justify-between gap-2"
+                                                    className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-3 space-y-2"
                                                 >
                                                     <p className="text-xs font-bold text-slate-800 truncate">{ea.title}</p>
                                                     {eaUrl && (
-                                                        <button
-                                                            type="button"
-                                                            onClick={() => playStandaloneAudio(eaUrl, ea.title, audioRate)}
-                                                            className="shrink-0 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-1.5 text-[11px] font-black cursor-pointer"
-                                                        >
-                                                            ▶ শুনুন
-                                                        </button>
+                                                        <audio controls preload="none" src={eaUrl} className="w-full h-9" />
                                                     )}
                                                 </div>
                                             );
