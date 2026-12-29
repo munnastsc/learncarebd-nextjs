@@ -1,8 +1,7 @@
 import Link from 'next/link';
-import { ArrowRight, ArrowUpRight, Crown, Layers, Sparkles, Star } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Crown, Layers, Star } from 'lucide-react';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { prisma } from '../../lib/prisma';
 import { getHomepageSettings } from '../../lib/homepageSettings';
 import { resolveCourseImage } from '../../lib/homepageTypes';
 import { PRODUCT_CATALOG, type ProductId } from '../../lib/productCatalog';
@@ -21,23 +20,9 @@ const DIGITAL_PACK_ORDER: ProductId[] = [
     'unlimited_chat',
 ];
 
-function stripHtmlTags(html: string): string {
-    return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-}
-
 export default async function CoursesPage() {
     const settings = await getHomepageSettings();
     const flagshipCourses = settings.coursesSection?.items || [];
-
-    let customCourses: Awaited<ReturnType<typeof prisma.customPost.findMany>> = [];
-    try {
-        customCourses = await prisma.customPost.findMany({
-            where: { type: { in: ['COURSE', 'SERVICE'] } },
-            orderBy: { createdAt: 'desc' },
-        });
-    } catch {
-        customCourses = [];
-    }
 
     const digitalPacks = DIGITAL_PACK_ORDER.map((id) => PRODUCT_CATALOG[id]);
 
@@ -157,7 +142,7 @@ export default async function CoursesPage() {
                                 ১. মেন্টরশিপ ও স্পেশাল কোর্সসমূহ
                             </h2>
                             <span className="text-xs font-bold text-slate-500">
-                                {flagshipCourses.length + customCourses.length}টি কোর্স
+                                {flagshipCourses.length}টি কোর্স
                             </span>
                         </div>
 
@@ -209,58 +194,6 @@ export default async function CoursesPage() {
                                             </div>
                                             <span className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 group-hover:bg-red-600 px-3.5 py-2 text-xs font-black text-white transition">
                                                 বিস্তারিত ও ভর্তি <ArrowUpRight size={13} />
-                                            </span>
-                                        </div>
-                                    </Link>
-                                );
-                            })}
-
-                            {/* Admin Custom Courses (Cleanly Sanitized & Framed) */}
-                            {customCourses.map((c) => {
-                                const imgSrc = resolveCourseImage(c.id, c.imageUrl);
-                                const excerpt = stripHtmlTags(c.content || '');
-                                return (
-                                    <Link
-                                        key={c.id}
-                                        href={`/courses/${c.id}`}
-                                        className="group rounded-3xl border border-slate-200 hover:border-red-400 bg-white p-3.5 shadow-xs hover:shadow-lg transition flex flex-col justify-between gap-3"
-                                    >
-                                        <div className="space-y-3">
-                                            <div className="relative h-36 sm:h-40 w-full rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80">
-                                                {c.imageUrl && !c.imageUrl.includes('wp-content') ? (
-                                                    <img
-                                                        src={imgSrc}
-                                                        alt={c.title}
-                                                        className="w-full h-full object-cover object-center group-hover:scale-105 transition duration-300"
-                                                    />
-                                                ) : (
-                                                    <div className="h-full w-full flex items-center justify-center bg-gradient-to-br from-slate-900 to-indigo-950">
-                                                        <Sparkles className="text-amber-300" size={28} />
-                                                    </div>
-                                                )}
-                                            </div>
-                                            <div className="px-1 space-y-1.5">
-                                                <h3 className="text-sm sm:text-base font-black text-slate-900 group-hover:text-red-700 leading-snug underline decoration-transparent group-hover:decoration-red-600 transition">
-                                                    {c.title}
-                                                </h3>
-                                                {excerpt && (
-                                                    <p className="text-xs text-slate-600 leading-relaxed line-clamp-2">
-                                                        {excerpt}
-                                                    </p>
-                                                )}
-                                            </div>
-                                        </div>
-
-                                        <div className="px-1 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-3">
-                                            <div>
-                                                {c.price ? (
-                                                    <span className="text-xl font-black text-red-600">৳{c.price}</span>
-                                                ) : (
-                                                    <span className="text-xs font-black text-emerald-700">বিস্তারিত দেখুন</span>
-                                                )}
-                                            </div>
-                                            <span className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 group-hover:bg-red-600 px-3.5 py-2 text-xs font-black text-white transition">
-                                                ভর্তি ও বিস্তারিত <ArrowUpRight size={13} />
                                             </span>
                                         </div>
                                     </Link>

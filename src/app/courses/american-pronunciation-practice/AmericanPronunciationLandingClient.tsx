@@ -186,6 +186,18 @@ export default function AmericanPronunciationLandingClient() {
                             <p className="rounded-xl bg-black/30 border border-white/10 p-3 text-xs text-slate-100 leading-relaxed">
                                 💡 <strong>বাংলা গাইড:</strong> {activePair.rule}
                             </p>
+
+                            <div className="rounded-2xl bg-slate-900/80 border border-white/15 p-3 space-y-1.5">
+                                <p className="text-[11px] font-black text-amber-300 flex items-center gap-1.5">
+                                    <Headphones size={13} /> আসল স্টুডিও ক্লাস অডিও শুনুন (D vs TH Minimal Pairs):
+                                </p>
+                                <audio
+                                    controls
+                                    preload="none"
+                                    src="/data/american-pronunciation/demo-media/m001/01-part-two-voiced-th-vs-d-minimal-pairs.mp3"
+                                    className="w-full h-9"
+                                />
+                            </div>
                         </div>
                     </div>
                 </div>

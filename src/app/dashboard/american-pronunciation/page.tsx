@@ -98,8 +98,18 @@ const CDN_BASE = (process.env.NEXT_PUBLIC_AMERICAN_PRONUNCIATION_CDN_URL || '').
 const PROGRESS_KEY = 'learncare_american_pron_completed_v1';
 
 function buildCdnUrl(key: string | null | undefined): string | null {
-    if (!key || !CDN_BASE) return null;
-    return `${CDN_BASE}/${key.replace(/^\//, '')}`;
+    if (!key) return null;
+    const cleanKey = key.replace(/^\//, '');
+    if (CDN_BASE) return `${CDN_BASE}/${cleanKey}`;
+    // Serve bundled demo MP3/MP4 audio & videos locally for Free Demo modules (m001, m002)
+    if (
+        (cleanKey.startsWith('american-pronunciation/m001/') ||
+            cleanKey.startsWith('american-pronunciation/m002/')) &&
+        /\.(mp3|mp4)$/i.test(cleanKey)
+    ) {
+        return `/data/american-pronunciation/demo-media/${cleanKey.replace(/^american-pronunciation\//, '')}`;
+    }
+    return null;
 }
 
 function speakAmerican(text: string, rate = 0.9, onEnd?: () => void) {
