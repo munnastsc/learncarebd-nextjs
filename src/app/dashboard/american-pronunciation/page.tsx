@@ -123,7 +123,10 @@ function formatSec(sec: number): string {
 }
 
 function speakAmerican(text: string, rate = 0.9, onEnd?: () => void) {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
+        if (onEnd) setTimeout(onEnd, 600);
+        return;
+    }
     window.speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'en-US';
@@ -131,7 +134,21 @@ function speakAmerican(text: string, rate = 0.9, onEnd?: () => void) {
     const voices = window.speechSynthesis.getVoices();
     const usVoice = voices.find((v) => v.lang === 'en-US') || voices.find((v) => v.lang.startsWith('en'));
     if (usVoice) u.voice = usVoice;
-    if (onEnd) u.onend = onEnd;
+
+    if (onEnd) {
+        let done = false;
+        const finish = () => {
+            if (done) return;
+            done = true;
+            clearTimeout(safetyTimer);
+            onEnd();
+        };
+        const wordCount = Math.max(1, text.trim().split(/\s+/).length);
+        const safetyMs = Math.max(2500, Math.round((wordCount * 850) / Math.max(0.5, rate)));
+        const safetyTimer = setTimeout(finish, safetyMs);
+        u.onend = finish;
+        u.onerror = finish;
+    }
     window.speechSynthesis.speak(u);
 }
 
@@ -351,11 +368,6 @@ export default function AmericanPronunciationDashboardPage() {
         return seq;
     }, []);
 
-    const activeLessonSeq = useMemo(
-        () => (activeLesson ? buildLessonSequence(activeLesson) : []),
-        [activeLesson, buildLessonSequence]
-    );
-
     // Smooth auto-scroll whenever highlightedItemKey updates during playback
     useEffect(() => {
         if (!highlightedItemKey || !autoWordShift) return;
@@ -407,7 +419,7 @@ export default function AmericanPronunciationDashboardPage() {
         stepGuidedSequence(token);
     };
 
-    const playStandaloneAudio = (url: string, title: string, rate: 0.75 | 1.0, syncSeq?: Array<{ key: string; text: string; tab: PracticeTab }>) => {
+    const playStandaloneAudio = (url: string, title: string, rate: 0.75 | 1.0) => {
         stopAllAudio();
         setAudioRate(rate);
         const audio = new Audio(url);
@@ -421,39 +433,19 @@ export default function AmericanPronunciationDashboardPage() {
             const cur = audio.currentTime || 0;
             const dur = audio.duration || 0;
             setAudioProgress({ cur, dur });
-            if (syncSeq && syncSeq.length > 0 && dur > 0) {
-                const ratio = Math.min(0.999, Math.max(0, cur / dur));
-                const idx = Math.floor(ratio * syncSeq.length);
-                const item = syncSeq[idx];
-                if (item) {
-                    setHighlightedItemKey(item.key);
-                }
-            }
         };
 
         audio.onended = () => {
             if (audioRef.current === audio) audioRef.current = null;
             setAudioState('idle');
             setAudioMode('none');
-            setHighlightedItemKey(null);
             setAudioProgress({ cur: 0, dur: 0 });
         };
 
         audio.onerror = () => {
             if (audioRef.current === audio) audioRef.current = null;
-            if (syncSeq && syncSeq.length > 0) {
-                guidedTokenRef.current++;
-                guidedPausedRef.current = false;
-                guidedQueueRef.current = syncSeq;
-                guidedIdxRef.current = 0;
-                guidedRateRef.current = rate;
-                setAudioMode('guided');
-                setAudioState('playing');
-                stepGuidedSequence(guidedTokenRef.current);
-            } else {
-                setAudioState('idle');
-                setAudioMode('none');
-            }
+            setAudioState('idle');
+            setAudioMode('none');
         };
 
         audio.play().catch(() => {
@@ -461,10 +453,10 @@ export default function AmericanPronunciationDashboardPage() {
         });
     };
 
-    const playLessonAudio = (lesson: LessonItem, rate: 0.75 | 1.0) => {
-        const seq = buildLessonSequence(lesson);
+    const playStudioMp3 = (lesson: LessonItem, rate: 0.75 | 1.0) => {
         const mp3Url = buildCdnUrl(lesson.audioR2Key);
-        if (mp3Url && nativeAudioRef.current) {
+        if (!mp3Url) return;
+        if (nativeAudioRef.current) {
             guidedTokenRef.current++;
             guidedPausedRef.current = false;
             if (guidedTimerRef.current) {
@@ -474,6 +466,7 @@ export default function AmericanPronunciationDashboardPage() {
             if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
                 window.speechSynthesis.cancel();
             }
+            setHighlightedItemKey(null);
             setMp3ErrorMsg('');
             setAudioRate(rate);
             const el = nativeAudioRef.current;
@@ -482,15 +475,15 @@ export default function AmericanPronunciationDashboardPage() {
             setAudioState('playing');
             setActiveSpeakLabel(lesson.audioTitle || lesson.title);
             el.play().catch(() => {
-                setMp3ErrorMsg('MP3 প্লে হতে সমস্যা হলে নিচের "সব শব্দ পড়ুন" বাটনে ক্লিক করুন।');
-                if (seq.length > 0) startGuidedReadAll(lesson, rate);
+                setMp3ErrorMsg('MP3 প্লে হতে সমস্যা হলে উপরের "শব্দ-সিঙ্ক অডিও" বাটনে ক্লিক করুন।');
             });
             return;
         }
-        if (mp3Url) {
-            playStandaloneAudio(mp3Url, lesson.audioTitle || lesson.title, rate, seq);
-            return;
-        }
+        playStandaloneAudio(mp3Url, lesson.audioTitle || lesson.title, rate);
+    };
+
+    // Main Word-Synced Audio: guarantees audio voice matches highlighted word card 100%
+    const playLessonAudio = (lesson: LessonItem, rate: 0.75 | 1.0) => {
         startGuidedReadAll(lesson, rate);
     };
 
@@ -978,10 +971,11 @@ export default function AmericanPronunciationDashboardPage() {
                             {activeLesson && (
                                 <section className="rounded-3xl border border-slate-200 bg-white p-5 sm:p-6 shadow-2xs space-y-5">
                                     {/* Audio Bar + PDF Link */}
+                                    {/* Word-Synced Interactive Practice Player (100% matched to highlighted word) */}
                                     <div className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 flex flex-wrap items-center justify-between gap-3">
                                         <div className="min-w-0">
                                             <span className="text-[10px] font-black text-red-600 uppercase flex items-center gap-1">
-                                                <Headphones size={12} /> Lesson Audio Practice
+                                                <Headphones size={12} /> Word-by-Word Synced Practice Audio
                                             </span>
                                             <h3 className="text-sm sm:text-base font-black text-slate-900 truncate">
                                                 {activeLesson.title}
@@ -998,23 +992,17 @@ export default function AmericanPronunciationDashboardPage() {
                                                 type="button"
                                                 onClick={() => playLessonAudio(activeLesson, 0.75)}
                                                 className="inline-flex items-center gap-1 rounded-xl bg-amber-600 hover:bg-amber-700 text-white px-3 py-2 text-xs font-black transition cursor-pointer"
+                                                title="ধীরে প্রতিটি শব্দ উচ্চারণ ও সিঙ্কড হাইলাইট"
                                             >
                                                 🐢 Slow (0.75x)
                                             </button>
                                             <button
                                                 type="button"
                                                 onClick={() => playLessonAudio(activeLesson, 1.0)}
-                                                className="inline-flex items-center gap-1 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-2 text-xs font-black transition cursor-pointer"
-                                            >
-                                                <Play size={13} /> Normal (1.0x)
-                                            </button>
-                                            <button
-                                                type="button"
-                                                onClick={() => startGuidedReadAll(activeLesson, audioRate)}
                                                 className="inline-flex items-center gap-1 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white px-3 py-2 text-xs font-black transition cursor-pointer"
-                                                title="প্রতিটি শব্দ ও বাক্য হাইলাইট করে একে একে পড়ে শোনাবে"
+                                                title="প্রতিটি শব্দ ও বাক্য হাইলাইটের সাথে ১০০% মিলিয়ে পড়বে"
                                             >
-                                                ✨ সব শব্দ পড়ুন (Auto-Shift)
+                                                <Play size={13} /> Word Synced (1.0x)
                                             </button>
                                             <button
                                                 type="button"
@@ -1046,7 +1034,7 @@ export default function AmericanPronunciationDashboardPage() {
                                                         ? 'border-emerald-300 bg-emerald-50 text-emerald-800'
                                                         : 'border-slate-200 bg-white text-slate-500'
                                                 }`}
-                                                title="অডিওর সাথে শব্দে শব্দে অটো-ফোকাস ও স্ক্রল"
+                                                title="শব্দের সাথে স্বয়ংক্রিয় স্ক্রল ও হাইলাইট"
                                             >
                                                 🎯 Auto-Shift: {autoWordShift ? 'ON' : 'OFF'}
                                             </button>
@@ -1068,11 +1056,24 @@ export default function AmericanPronunciationDashboardPage() {
                                             <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                                                 <span className="font-black text-emerald-900 flex items-center gap-1.5">
                                                     <Headphones size={14} className="text-emerald-700" />
-                                                    স্টুডিও MP3 ক্লাস অডিও ({activeLesson.audioTitle || activeLesson.title})
+                                                    স্টুডিও ফুল লেকচার অডিও (MP3 — {activeLesson.audioTitle || activeLesson.title})
                                                 </span>
-                                                <span className="text-[11px] font-bold text-emerald-700">
-                                                    GitHub CDN Connected · {audioRate}x
-                                                </span>
+                                                <div className="flex items-center gap-1.5">
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => playStudioMp3(activeLesson, 0.75)}
+                                                        className="rounded-lg bg-white border border-emerald-300 px-2 py-1 text-[10px] font-black text-emerald-900 hover:bg-emerald-100 cursor-pointer"
+                                                    >
+                                                        0.75x
+                                                    </button>
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => playStudioMp3(activeLesson, 1.0)}
+                                                        className="rounded-lg bg-emerald-600 px-2 py-1 text-[10px] font-black text-white hover:bg-emerald-700 cursor-pointer"
+                                                    >
+                                                        1.0x ▶
+                                                    </button>
+                                                </div>
                                             </div>
                                             <audio
                                                 key={activeLessonMp3Url}
@@ -1081,6 +1082,16 @@ export default function AmericanPronunciationDashboardPage() {
                                                 preload="metadata"
                                                 src={activeLessonMp3Url}
                                                 onPlay={() => {
+                                                    guidedTokenRef.current++;
+                                                    guidedPausedRef.current = false;
+                                                    if (guidedTimerRef.current) {
+                                                        clearTimeout(guidedTimerRef.current);
+                                                        guidedTimerRef.current = null;
+                                                    }
+                                                    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+                                                        window.speechSynthesis.cancel();
+                                                    }
+                                                    setHighlightedItemKey(null);
                                                     if (nativeAudioRef.current) {
                                                         nativeAudioRef.current.playbackRate = audioRate;
                                                     }
@@ -1100,24 +1111,15 @@ export default function AmericanPronunciationDashboardPage() {
                                                 onTimeUpdate={() => {
                                                     const el = nativeAudioRef.current;
                                                     if (!el) return;
-                                                    const cur = el.currentTime || 0;
-                                                    const dur = el.duration || 0;
-                                                    setAudioProgress({ cur, dur });
-                                                    if (activeLessonSeq.length > 0 && dur > 0) {
-                                                        const ratio = Math.min(0.999, Math.max(0, cur / dur));
-                                                        const idx = Math.floor(ratio * activeLessonSeq.length);
-                                                        const item = activeLessonSeq[idx];
-                                                        if (item) setHighlightedItemKey(item.key);
-                                                    }
+                                                    setAudioProgress({ cur: el.currentTime || 0, dur: el.duration || 0 });
                                                 }}
                                                 onEnded={() => {
                                                     setAudioState('idle');
                                                     setAudioMode('none');
-                                                    setHighlightedItemKey(null);
                                                     setAudioProgress({ cur: 0, dur: 0 });
                                                 }}
                                                 onError={() => {
-                                                    setMp3ErrorMsg('স্টুডিও MP3 লোড হতে সময় নিচ্ছে — "সব শব্দ পড়ুন" বাটনে US ভয়েস শুনতে পারেন।');
+                                                    setMp3ErrorMsg('স্টুডিও MP3 লোড হতে সময় নিচ্ছে — উপরের Word Synced বাটনে সরাসরি প্রতিটি শব্দ শুনতে পারেন।');
                                                 }}
                                                 className="w-full h-10"
                                             />
