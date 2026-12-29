@@ -140,6 +140,24 @@ const PLANS = {
         ],
         notIncluded: [],
     },
+    american_pronunciation: {
+        id: 'american_pronunciation',
+        name: 'American Pronunciation',
+        price: 299,
+        original: 1200,
+        periodLabel: 'লাইফটাইম',
+        color: 'from-rose-600 to-red-600',
+        borderColor: 'border-rose-300',
+        bgColor: 'bg-rose-50',
+        badgeColor: 'bg-rose-100 text-rose-700',
+        badge: '১১O মডিউল',
+        features: [
+            { icon: Mic, text: '৩৬৫টি নেটিভ Audio + ৭১টি Mouth-Position ভিডিও' },
+            { icon: BookOpen, text: '৯,৫০০+ শব্দ ও ২,৭০০+ Interactive বাক্য' },
+            { icon: MessageSquare, text: 'AI Pronunciation Voice Check (Lifetime)' },
+        ],
+        notIncluded: [],
+    },
 };
 
 type PlanId = keyof typeof PLANS;
@@ -155,13 +173,15 @@ function PaymentContent() {
         if (key === 'how_to_read') return 'how_to_read';
         if (key === 'oxford_3000') return 'oxford_3000';
         if (key === 'ipa_phonetics') return 'ipa_phonetics';
+        if (key === 'american_pronunciation') return 'american_pronunciation';
         if (key === 'unlimited_chat') return 'unlimited_chat';
         if (key === 'ielts_spoken') return 'ielts_spoken';
         return 'spoken';
     };
 
     const [selectedPlan, setSelectedPlan] = useState<PlanId>(getInitialPlan());
-    const [form, setForm] = useState({ name: '', email: '', password: '', transactionId: '' });
+    const [paymentMethod, setPaymentMethod] = useState<'eps' | 'bkash'>('eps');
+    const [form, setForm] = useState({ name: '', phone: '', email: '', password: '', transactionId: '' });
     const [loading, setLoading] = useState(false);
     const [message, setMessage] = useState('');
     const [messageType, setMessageType] = useState<'success' | 'error'>('error');
@@ -173,6 +193,31 @@ function PaymentContent() {
         setLoading(true);
         setMessage('');
         try {
+            if (paymentMethod === 'eps') {
+                const res = await fetch('/api/payment/eps/init', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        kind: 'subscription',
+                        plan: selectedPlan,
+                        amount: plan.price,
+                        customerName: form.name,
+                        customerEmail: form.email,
+                        customerPhone: form.phone || '01700000000',
+                        password: form.password,
+                        productName: plan.name,
+                    }),
+                });
+                const data = await res.json();
+                if (!res.ok || !data.redirectUrl) {
+                    setMessageType('error');
+                    setMessage(data.error || 'EPS পেমেন্ট গেটওয়ে চালু করা যায়নি।');
+                    return;
+                }
+                window.location.href = data.redirectUrl;
+                return;
+            }
+
             const res = await fetch('/api/subscription/request', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
@@ -217,7 +262,7 @@ function PaymentContent() {
                     </Link>
                     <p className="text-xs font-semibold uppercase tracking-widest text-indigo-300">Subscription</p>
                     <h1 className="mt-2 text-3xl font-black text-white">Plan বেছে নাও</h1>
-                    <p className="mt-2 text-sm text-slate-400">bKash এ payment করো, admin approve করবে।</p>
+                    <p className="mt-2 text-sm text-slate-400">অনলাইন EPS (Card/bKash/Nagad/Bank) অথবা সরাসরি bKash Merchant-এ পেমেন্ট করো।</p>
                 </div>
             </div>
 
@@ -279,31 +324,75 @@ function PaymentContent() {
 
                 {/* Payment steps */}
                 <div className="mt-8 grid gap-4 lg:grid-cols-2">
-                    {/* Step 1: bKash Merchant Payment */}
+                    {/* Step 1: Payment Method Selection */}
                     <div className="rounded-2xl border border-slate-200 bg-white p-6">
                         <div className="flex items-center gap-3 mb-4">
                             <span className="w-7 h-7 rounded-full bg-pink-100 text-pink-700 text-xs font-black flex items-center justify-center">১</span>
-                            <h3 className="font-bold text-slate-900">bKash এ Payment করো</h3>
+                            <h3 className="font-bold text-slate-900">Payment মাধ্যম বেছে নাও</h3>
                         </div>
-                        <div className="rounded-xl bg-pink-50 border border-pink-100 p-4 text-center">
-                            <p className="text-xs text-pink-600 font-semibold uppercase tracking-wide">bKash Merchant Number</p>
-                            <p className="text-2xl font-black text-pink-700 mt-1">01965056156</p>
-                            <p className="text-xs text-pink-500 mt-1">(App-এ "Payment" অথবা *247# ডায়াল করে "Make Payment" করুন)</p>
+
+                        <div className="grid grid-cols-2 gap-2.5 mb-4">
+                            <button
+                                type="button"
+                                onClick={() => setPaymentMethod('eps')}
+                                className={`rounded-xl border-2 p-3 text-left transition cursor-pointer ${
+                                    paymentMethod === 'eps'
+                                        ? 'border-emerald-600 bg-emerald-50'
+                                        : 'border-slate-200 bg-white hover:border-emerald-300'
+                                }`}
+                            >
+                                <p className="text-xs font-black text-emerald-800">⚡ Pay Online (EPS)</p>
+                                <p className="text-[10px] font-semibold text-slate-600 mt-0.5">Card · bKash · Nagad · Bank</p>
+                            </button>
+                            <button
+                                type="button"
+                                onClick={() => setPaymentMethod('bkash')}
+                                className={`rounded-xl border-2 p-3 text-left transition cursor-pointer ${
+                                    paymentMethod === 'bkash'
+                                        ? 'border-pink-600 bg-pink-50'
+                                        : 'border-slate-200 bg-white hover:border-pink-300'
+                                }`}
+                            >
+                                <p className="text-xs font-black text-pink-700">📱 bKash Merchant</p>
+                                <p className="text-[10px] font-semibold text-slate-600 mt-0.5">01965056156 · TxID দিয়ে</p>
+                            </button>
                         </div>
-                        
-                        <div className="mt-4 space-y-2 text-xs text-slate-600 bg-slate-50 p-4 rounded-xl border border-slate-100">
-                            <p className="font-bold text-slate-800 uppercase tracking-wide text-[9px] mb-1">Payment করার নিয়মাবলী (Payment Rules):</p>
-                            <p>১. বিকাশ App-এর <b>"Payment" (Payment)</b> অপশনে যান অথবা <b>*247#</b> ডায়াল করে <b>Make Payment</b> সিলেক্ট করুন।</p>
-                            <p>২. মার্চেন্ট নম্বর দিন: <b>01965056156</b></p>
-                            <p>৩. টাকার পরিমাণ দিন: <b>৳{plan.price}</b></p>
-                            <p>৪. Payment সম্পন্ন হলে বিকাশ থেকে প্রাপ্ত <b>Transaction ID</b> সংগ্রহ করুন।</p>
-                            <div className="pt-2 border-t border-slate-200 flex items-center justify-between text-[11px]">
-                                <span className="text-slate-500">নগদ / রকেট বা সহায়তার জন্য:</span>
-                                <a href="https://wa.me/8801714740430?text=I%20need%20help%20with%20payment" target="_blank" rel="noopener noreferrer" className="font-bold text-emerald-600 hover:underline flex items-center gap-1">
-                                    💬 WhatsApp: 01714740430
-                                </a>
+
+                        {paymentMethod === 'eps' ? (
+                            <div className="rounded-xl bg-emerald-50 border border-emerald-200 p-4 space-y-2.5 text-xs text-emerald-950">
+                                <p className="font-black text-emerald-800 text-sm">নিরাপদ অনলাইন গেটওয়ে (EPS — Easy Payment System)</p>
+                                <p>
+                                    কোনো TxID ছাড়াই Visa, Mastercard, bKash, Nagad, Rocket বা ব্যাংক অ্যাকাউন্ট দিয়ে পেমেন্ট সম্পন্ন করতে পারবেন। পেমেন্ট শেষ হওয়া মাত্র কোর্স অটো আনলক হবে।
+                                </p>
+                                <img
+                                    src="/images/eps/checkout-pay-with-eps.png"
+                                    alt="Pay securely with EPS"
+                                    className="w-full max-w-xs h-auto rounded-lg border border-emerald-200 bg-white p-1"
+                                />
                             </div>
-                        </div>
+                        ) : (
+                            <>
+                                <div className="rounded-xl bg-pink-50 border border-pink-100 p-4 text-center">
+                                    <p className="text-xs text-pink-600 font-semibold uppercase tracking-wide">bKash Merchant Number</p>
+                                    <p className="text-2xl font-black text-pink-700 mt-1">01965056156</p>
+                                    <p className="text-xs text-pink-500 mt-1">(App-এ &quot;Payment&quot; অথবা *247# ডায়াল করে &quot;Make Payment&quot; করুন)</p>
+                                </div>
+
+                                <div className="mt-4 space-y-2 text-xs text-slate-600 bg-slate-50 p-4 rounded-xl border border-slate-100">
+                                    <p className="font-bold text-slate-800 uppercase tracking-wide text-[9px] mb-1">Payment করার নিয়মাবলী (Payment Rules):</p>
+                                    <p>১. বিকাশ App-এর <b>&quot;Payment&quot;</b> অপশনে যান অথবা <b>*247#</b> ডায়াল করে <b>Make Payment</b> সিলেক্ট করুন।</p>
+                                    <p>২. মার্চেন্ট নম্বর দিন: <b>01965056156</b></p>
+                                    <p>৩. টাকার পরিমাণ দিন: <b>৳{plan.price}</b></p>
+                                    <p>৪. Payment সম্পন্ন হলে বিকাশ থেকে প্রাপ্ত <b>Transaction ID</b> সংগ্রহ করুন।</p>
+                                    <div className="pt-2 border-t border-slate-200 flex items-center justify-between text-[11px]">
+                                        <span className="text-slate-500">নগদ / রকেট বা সহায়তার জন্য:</span>
+                                        <a href="https://wa.me/8801714740430?text=I%20need%20help%20with%20payment" target="_blank" rel="noopener noreferrer" className="font-bold text-emerald-600 hover:underline flex items-center gap-1">
+                                            💬 WhatsApp: 01714740430
+                                        </a>
+                                    </div>
+                                </div>
+                            </>
+                        )}
 
                         <div className="mt-4 rounded-xl bg-indigo-50/30 border border-indigo-100 p-4">
                             <div className="flex justify-between text-sm">
@@ -341,6 +430,14 @@ function PaymentContent() {
                                 />
                                 <input
                                     className="w-full rounded-lg border border-slate-200 px-3 py-2.5 text-sm outline-none focus:border-blue-500"
+                                    placeholder="মোবাইল / WhatsApp নম্বর *"
+                                    type="tel"
+                                    value={form.phone}
+                                    onChange={(e) => setForm((p) => ({ ...p, phone: e.target.value }))}
+                                    required={paymentMethod === 'eps'}
+                                />
+                                <input
+                                    className="w-full rounded-lg border border-slate-200 px-3 py-2.5 text-sm outline-none focus:border-blue-500"
                                     placeholder="তোমার Email (এটিই আপনার লগইন আইডি হবে)"
                                     type="email"
                                     value={form.email}
@@ -355,19 +452,27 @@ function PaymentContent() {
                                     onChange={(e) => setForm((p) => ({ ...p, password: e.target.value }))}
                                     required
                                 />
-                                <input
-                                    className="w-full rounded-lg border border-slate-200 px-3 py-2.5 text-sm outline-none focus:border-blue-500"
-                                    placeholder="bKash Transaction ID"
-                                    value={form.transactionId}
-                                    onChange={(e) => setForm((p) => ({ ...p, transactionId: e.target.value }))}
-                                    required
-                                />
+                                {paymentMethod !== 'eps' && (
+                                    <input
+                                        className="w-full rounded-lg border border-slate-200 px-3 py-2.5 text-sm outline-none focus:border-blue-500"
+                                        placeholder="bKash Transaction ID"
+                                        value={form.transactionId}
+                                        onChange={(e) => setForm((p) => ({ ...p, transactionId: e.target.value }))}
+                                        required
+                                    />
+                                )}
                                 <button
                                     type="submit"
                                     disabled={loading}
-                                    className="w-full rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-blue-500 disabled:bg-slate-200 disabled:text-slate-400 disabled:cursor-not-allowed cursor-pointer"
+                                    className={`w-full rounded-lg px-4 py-2.5 text-sm font-bold text-white disabled:bg-slate-200 disabled:text-slate-400 disabled:cursor-not-allowed cursor-pointer ${
+                                        paymentMethod === 'eps' ? 'bg-emerald-600 hover:bg-emerald-500' : 'bg-blue-600 hover:bg-blue-500'
+                                    }`}
                                 >
-                                    {loading ? 'প্রসেস হচ্ছে...' : 'সাবমিট ও অ্যাকাউন্টে প্রবেশ করুন →'}
+                                    {loading
+                                        ? 'প্রসেস হচ্ছে...'
+                                        : paymentMethod === 'eps'
+                                          ? `⚡ EPS দিয়ে ৳${plan.price} অনলাইন পেমেন্ট করুন →`
+                                          : 'সাবমিট ও অ্যাকাউন্টে প্রবেশ করুন →'}
                                 </button>
                             </div>
                         </form>

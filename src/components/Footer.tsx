@@ -83,6 +83,27 @@ export default async function Footer() {
                     ))}
                 </div>
 
+                {/* Official EPS Payment Gateway Accepted Methods Banner */}
+                <div className="mb-8 rounded-2xl border border-slate-800 bg-slate-950/60 p-4 sm:p-5">
+                    <div className="flex flex-col items-center gap-3">
+                        <p className="text-[11px] font-bold uppercase tracking-wider text-slate-400 text-center">
+                            Verified &amp; Secured Online Payment Partner — EPS (Easy Payment System)
+                        </p>
+                        <img
+                            src="/images/eps/footer-desktop-dark.png"
+                            alt="Pay securely with EPS - Visa, Mastercard, bKash, Nagad, Rocket & Bank Transfer"
+                            className="hidden md:block w-full max-w-4xl h-auto rounded-xl object-contain"
+                            loading="lazy"
+                        />
+                        <img
+                            src="/images/eps/footer-mobile-dark.png"
+                            alt="Pay securely with EPS - Visa, Mastercard, bKash, Nagad, Rocket & Bank Transfer"
+                            className="block md:hidden w-full max-w-md h-auto rounded-xl object-contain"
+                            loading="lazy"
+                        />
+                    </div>
+                </div>
+
                 <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
                     <p>© {new Date().getFullYear()} LearnCare Academy. All rights reserved.</p>
                     <div className="flex flex-wrap gap-4 justify-center">

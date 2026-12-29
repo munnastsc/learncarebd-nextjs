@@ -64,7 +64,7 @@ const PROFESSIONS = [
     'Other (অন্যান্য)',
 ];
 
-type PaymentMethod = 'bkash' | 'nagad' | 'rocket' | 'later';
+type PaymentMethod = 'eps' | 'bkash' | 'nagad' | 'rocket' | 'later';
 
 interface AdmissionSuccess {
     admissionCode: string;
@@ -103,13 +103,37 @@ export default function ReadingPronunciationCoursePage() {
             setError('নাম, WhatsApp নম্বর, ইমেইল এবং পেশা — সবগুলো তথ্য পূরণ করুন।');
             return;
         }
-        if (paymentMethod !== 'later' && !txId.trim()) {
+        if (paymentMethod !== 'later' && paymentMethod !== 'eps' && !txId.trim()) {
             setError('Payment করে Transaction ID দিন অথবা "পরে Payment (সিট বুকিং)" অপশন বেছে নিন।');
             return;
         }
 
         setSubmitting(true);
         try {
+            if (paymentMethod === 'eps') {
+                const res = await fetch('/api/payment/eps/init', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        kind: 'course_admission',
+                        plan: 'reading_pronunciation',
+                        amount: 1500,
+                        customerName: studentName.trim(),
+                        customerEmail: email.trim(),
+                        customerPhone: whatsapp.trim(),
+                        profession: finalProfession,
+                        productName: 'English Reading & Pronunciation Mastery (Batch: 21 Jan 2027)',
+                    }),
+                });
+                const data = await res.json();
+                if (!res.ok || !data.redirectUrl) {
+                    setError(data.error || 'EPS পেমেন্ট গেটওয়ে চালু করা যায়নি।');
+                    return;
+                }
+                window.location.href = data.redirectUrl;
+                return;
+            }
+
             const res = await fetch('/api/course-admissions', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
@@ -567,6 +591,26 @@ export default function ReadingPronunciationCoursePage() {
 
                                 {/* Payment Channel Selector */}
                                 <div className="grid grid-cols-2 gap-2">
+                                    <button
+                                        type="button"
+                                        onClick={() => setPaymentMethod('eps')}
+                                        className={`col-span-2 rounded-2xl border-2 p-3 text-left transition cursor-pointer flex items-center justify-between gap-2 ${
+                                            paymentMethod === 'eps'
+                                                ? 'border-emerald-600 bg-emerald-50/80'
+                                                : 'border-slate-200 bg-white hover:border-emerald-300'
+                                        }`}
+                                    >
+                                        <div>
+                                            <p className="text-xs sm:text-sm font-black text-emerald-800">⚡ Pay Online via EPS Gateway</p>
+                                            <p className="text-[10px] font-semibold text-slate-600 mt-0.5">Visa/Mastercard · bKash · Nagad · Bank · অটো সিট নিশ্চিত</p>
+                                        </div>
+                                        <img
+                                            src="/images/eps/checkout-pay-with-eps.png"
+                                            alt="Pay with EPS"
+                                            className="h-7 w-auto rounded object-contain shrink-0"
+                                        />
+                                    </button>
+
                                     {([
                                         { id: 'bkash', label: 'bKash Payment', sub: 'Merchant · দ্রুত ভেরিফাই' },
                                         { id: 'nagad', label: 'Nagad Send Money', sub: 'পার্সোনাল/হেল্পলাইন' },
@@ -590,6 +634,21 @@ export default function ReadingPronunciationCoursePage() {
                                 </div>
 
                                 {/* Active Payment Instructions */}
+                                {paymentMethod === 'eps' && (
+                                    <div className="rounded-2xl bg-emerald-50 border border-emerald-200 p-4 space-y-2 text-xs text-emerald-950">
+                                        <div className="flex items-center justify-between">
+                                            <span className="font-black text-emerald-800 uppercase">Instant Online Checkout</span>
+                                            <span className="font-black text-emerald-700">৳ ১,৫০০</span>
+                                        </div>
+                                        <p>পাশের ভর্তি ফর্ম পূরণ করে Submit করলে নিরাপদ <strong>EPS পেমেন্ট গেটওয়ে</strong> ওপেন হবে। কার্ড, বিকাশ, নগদ বা ব্যাংকে পেমেন্ট করলেই সাথে সাথে ভর্তি নিশ্চিত হবে!</p>
+                                        <img
+                                            src="/images/eps/checkout-pay-with-eps.png"
+                                            alt="EPS Checkout"
+                                            className="w-full max-w-xs h-auto rounded-lg border border-emerald-200 bg-white p-1"
+                                        />
+                                    </div>
+                                )}
+
                                 {paymentMethod === 'bkash' && (
                                     <div className="rounded-2xl bg-pink-50 border border-pink-200 p-4 space-y-2 text-xs text-slate-700">
                                         <div className="flex items-center justify-between">
@@ -722,7 +781,7 @@ export default function ReadingPronunciationCoursePage() {
                                     )}
                                 </div>
 
-                                {paymentMethod !== 'later' && (
+                                {paymentMethod !== 'later' && paymentMethod !== 'eps' && (
                                     <div className="grid sm:grid-cols-2 gap-3 pt-1">
                                         <div>
                                             <label className="block text-xs font-black text-slate-700 mb-1">
@@ -767,9 +826,11 @@ export default function ReadingPronunciationCoursePage() {
                                     <span>
                                         {submitting
                                             ? 'আবেদন জমা হচ্ছে...'
-                                            : paymentMethod === 'later'
-                                                ? 'সিট বুক করুন (৳১,৫০০ Offer লক)'
-                                                : 'ভর্তি আবেদন Submit করুন (৳১,৫০০)'}
+                                            : paymentMethod === 'eps'
+                                                ? '⚡ EPS দিয়ে ৳১,৫০০ পেমেন্ট ও ভর্তি সম্পন্ন করুন'
+                                                : paymentMethod === 'later'
+                                                    ? 'সিট বুক করুন (৳১,৫০০ Offer লক)'
+                                                    : 'ভর্তি আবেদন Submit করুন (৳১,৫০০)'}
                                     </span>
                                 </button>
                                 <p className="text-[11px] text-center text-slate-400">

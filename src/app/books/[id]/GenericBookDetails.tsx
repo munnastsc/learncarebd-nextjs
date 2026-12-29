@@ -18,7 +18,7 @@ import {
 import Link from 'next/link';
 
 type PurchaseMode = 'hardcopy' | 'digital';
-type PaymentChannel = 'cod' | 'bkash' | 'nagad' | 'rocket';
+type PaymentChannel = 'cod' | 'eps' | 'bkash' | 'nagad' | 'rocket';
 
 export default function GenericBookDetails({ book }: { book: any }) {
     const hasSeparateDigital = Boolean(book.digitalProductId && Number(book.digitalPrice) > 0);
@@ -70,7 +70,7 @@ export default function GenericBookDetails({ book }: { book: any }) {
         }
 
         if (purchaseMode === 'digital') {
-            if (!transactionId.trim()) {
+            if (paymentChannel !== 'eps' && !transactionId.trim()) {
                 setErrorMsg(`৳${payableAmount} পেমেন্ট করে Transaction ID (TxID) লিখুন।`);
                 return;
             }
@@ -79,7 +79,7 @@ export default function GenericBookDetails({ book }: { book: any }) {
                 setErrorMsg('প্রিন্টেড বই কুরিয়ার ডেলিভারির সম্পূর্ণ ঠিকানা দিন।');
                 return;
             }
-            if (paymentChannel !== 'cod' && !transactionId.trim()) {
+            if (paymentChannel !== 'cod' && paymentChannel !== 'eps' && !transactionId.trim()) {
                 setErrorMsg('আগে পেমেন্ট করলে Transaction ID দিন অথবা "Cash on Delivery" বেছে নিন।');
                 return;
             }
@@ -87,6 +87,37 @@ export default function GenericBookDetails({ book }: { book: any }) {
 
         setLoading(true);
         try {
+            if (paymentChannel === 'eps') {
+                const res = await fetch('/api/payment/eps/init', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        kind: purchaseMode === 'digital' && hasSeparateDigital ? 'subscription' : 'book_order',
+                        plan: book.digitalProductId || book.slug,
+                        amount: payableAmount,
+                        customerName: name.trim(),
+                        customerEmail: email.trim(),
+                        customerPhone: phone.trim(),
+                        password: password.trim() || '123456',
+                        address: purchaseMode === 'hardcopy' ? address.trim() : 'Online Digital Pack',
+                        bookId: book.id,
+                        bookSlug: book.slug,
+                        bookTitle: book.title,
+                        productName:
+                            purchaseMode === 'digital'
+                                ? `${book.title} (Digital Pack)`
+                                : `${book.title} (Hardcopy + Free Digital)`,
+                    }),
+                });
+                const data = await res.json();
+                if (!res.ok || !data.redirectUrl) {
+                    setErrorMsg(data.error || 'EPS পেমেন্ট গেটওয়ে চালু করা যায়নি।');
+                    return;
+                }
+                window.location.href = data.redirectUrl;
+                return;
+            }
+
             if (purchaseMode === 'digital' && hasSeparateDigital) {
                 const res = await fetch('/api/subscription/request', {
                     method: 'POST',
@@ -444,6 +475,26 @@ export default function GenericBookDetails({ book }: { book: any }) {
                             <div className="space-y-2.5">
                                 <p className="text-xs font-black text-slate-700 uppercase tracking-wide">২. পেমেন্ট মাধ্যম নির্বাচন করুন:</p>
                                 <div className="grid grid-cols-2 gap-2">
+                                    <button
+                                        type="button"
+                                        onClick={() => setPaymentChannel('eps')}
+                                        className={`col-span-2 rounded-xl border-2 p-2.5 text-left transition cursor-pointer flex items-center justify-between gap-2 ${
+                                            paymentChannel === 'eps'
+                                                ? 'border-emerald-600 bg-emerald-50'
+                                                : 'border-slate-200 bg-white hover:border-emerald-300'
+                                        }`}
+                                    >
+                                        <div>
+                                            <p className="text-xs font-black text-emerald-800">⚡ Pay Online via EPS Gateway</p>
+                                            <p className="text-[10px] font-bold text-slate-600">Card · bKash · Nagad · Rocket · অটো কনফার্ম</p>
+                                        </div>
+                                        <img
+                                            src="/images/eps/checkout-pay-with-eps.png"
+                                            alt="Pay with EPS"
+                                            className="h-7 w-auto rounded object-contain shrink-0"
+                                        />
+                                    </button>
+
                                     {purchaseMode === 'hardcopy' && (
                                         <button
                                             type="button"
@@ -500,6 +551,23 @@ export default function GenericBookDetails({ book }: { book: any }) {
                                         <p className="text-[10px] font-bold text-slate-600">Send Money</p>
                                     </button>
                                 </div>
+
+                                {paymentChannel === 'eps' && (
+                                    <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 space-y-2 text-xs text-emerald-950">
+                                        <div className="flex items-center justify-between gap-2">
+                                            <span className="font-black text-emerald-800 uppercase">Instant Online Checkout</span>
+                                            <span className="font-black text-emerald-700">৳{payableAmount}</span>
+                                        </div>
+                                        <p>
+                                            ফর্ম সাবমিট করলে নিরাপদ <strong>EPS পেমেন্ট গেটওয়ে</strong> ওপেন হবে — কার্ড, বিকাশ, নগদ বা ব্যাংকে পেমেন্ট করলেই সাথে সাথে অর্ডার কনফার্ম ও ডিজিটাল প্যাক আনলক হবে!
+                                        </p>
+                                        <img
+                                            src="/images/eps/checkout-pay-with-eps.png"
+                                            alt="EPS Checkout"
+                                            className="w-full max-w-xs h-auto rounded-lg border border-emerald-200 bg-white p-1"
+                                        />
+                                    </div>
+                                )}
 
                                 {paymentChannel === 'cod' && purchaseMode === 'hardcopy' && (
                                     <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 space-y-1 text-xs text-emerald-950">
@@ -627,7 +695,7 @@ export default function GenericBookDetails({ book }: { book: any }) {
                                     </div>
                                 </div>
 
-                                {(purchaseMode === 'digital' || paymentChannel !== 'cod') && (
+                                {(purchaseMode === 'digital' || (paymentChannel !== 'cod' && paymentChannel !== 'eps')) && paymentChannel !== 'eps' && (
                                     <div>
                                         <label className="block text-xs font-bold text-slate-700 mb-1">
                                             {paymentChannel.toUpperCase()} Transaction ID (TxID) *
@@ -666,9 +734,11 @@ export default function GenericBookDetails({ book }: { book: any }) {
                                 >
                                     {loading
                                         ? 'অর্ডার প্রসেস হচ্ছে...'
-                                        : purchaseMode === 'digital'
-                                          ? `✅ ৳${payableAmount} পেমেন্ট করে ডিজিটাল প্যাক আনলক করুন →`
-                                          : `📦 ৳${payableAmount} হার্ডকপি + ফ্রি ডিজিটাল অর্ডার করুন →`}
+                                        : paymentChannel === 'eps'
+                                          ? `⚡ EPS দিয়ে ৳${payableAmount} অনলাইন পেমেন্ট করুন →`
+                                          : purchaseMode === 'digital'
+                                            ? `✅ ৳${payableAmount} পেমেন্ট করে ডিজিটাল প্যাক আনলক করুন →`
+                                            : `📦 ৳${payableAmount} হার্ডকপি + ফ্রি ডিজিটাল অর্ডার করুন →`}
                                 </button>
                             </form>
                         </div>

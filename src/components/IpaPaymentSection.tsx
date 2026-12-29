@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { CheckCircle2, CreditCard, Phone, MessageCircle, ShieldCheck, Truck, Zap } from 'lucide-react';
 
 type BuyOption = 'online_course' | 'printed_book';
-type PaymentMethod = 'bkash' | 'nagad' | 'rocket' | 'cod';
+type PaymentMethod = 'eps' | 'bkash' | 'nagad' | 'rocket' | 'cod';
 
 interface IpaPaymentSectionProps {
     onUnlocked?: () => void;
@@ -43,7 +43,7 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
             return;
         }
 
-        if (buyOption === 'online_course' && !transactionId.trim()) {
+        if (buyOption === 'online_course' && paymentMethod !== 'eps' && !transactionId.trim()) {
             setErrorMsg('পেমেন্ট সম্পন্ন করে Transaction ID (TxID) দিন।');
             return;
         }
@@ -53,13 +53,43 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
             return;
         }
 
-        if (buyOption === 'printed_book' && paymentMethod !== 'cod' && !transactionId.trim()) {
+        if (buyOption === 'printed_book' && paymentMethod !== 'cod' && paymentMethod !== 'eps' && !transactionId.trim()) {
             setErrorMsg('আগে পেমেন্ট করলে Transaction ID দিন অথবা "Cash on Delivery" বেছে নিন।');
             return;
         }
 
         setSubmitting(true);
         try {
+            if (paymentMethod === 'eps') {
+                const res = await fetch('/api/payment/eps/init', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        kind: buyOption === 'online_course' ? 'subscription' : 'book_order',
+                        plan: 'ipa_phonetics',
+                        amount: payableAmount,
+                        customerName: name.trim(),
+                        customerEmail: email.trim(),
+                        customerPhone: phone.trim(),
+                        password: password.trim() || '123456',
+                        address: buyOption === 'printed_book' ? address.trim() : 'Online Course Access',
+                        bookSlug: 'ipa-phonetics-master',
+                        bookTitle: buyOption === 'printed_book' ? 'IPA 44 Sounds & British Phonetics Master Book' : '',
+                        productName:
+                            buyOption === 'online_course'
+                                ? 'IPA 44 Sounds & Phonetics Master Course'
+                                : 'IPA 44 Printed Book + Free Online Course',
+                    }),
+                });
+                const data = await res.json();
+                if (!res.ok || !data.redirectUrl) {
+                    setErrorMsg(data.error || 'EPS পেমেন্ট গেটওয়ে চালু করা যায়নি।');
+                    return;
+                }
+                window.location.href = data.redirectUrl;
+                return;
+            }
+
             if (buyOption === 'online_course') {
                 const res = await fetch('/api/subscription/request', {
                     method: 'POST',
@@ -194,6 +224,26 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
                         <div className="grid grid-cols-2 gap-2">
                             <button
                                 type="button"
+                                onClick={() => setPaymentMethod('eps')}
+                                className={`col-span-2 rounded-xl border-2 p-2.5 text-left transition cursor-pointer flex items-center justify-between gap-2 ${
+                                    paymentMethod === 'eps'
+                                        ? 'border-emerald-600 bg-emerald-50'
+                                        : 'border-slate-200 bg-white hover:border-emerald-300'
+                                }`}
+                            >
+                                <div>
+                                    <p className="text-xs font-black text-emerald-800">⚡ Pay Online via EPS Gateway</p>
+                                    <p className="text-[10px] font-bold text-slate-600">Card · bKash · Nagad · Rocket · অটো অ্যাক্সেস</p>
+                                </div>
+                                <img
+                                    src="/images/eps/checkout-pay-with-eps.png"
+                                    alt="Pay with EPS"
+                                    className="h-7 w-auto rounded object-contain shrink-0"
+                                />
+                            </button>
+
+                            <button
+                                type="button"
                                 onClick={() => setPaymentMethod('bkash')}
                                 className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer ${
                                     paymentMethod === 'bkash'
@@ -250,6 +300,23 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
                         </div>
 
                         {/* Channel Instruction Card */}
+                        {paymentMethod === 'eps' && (
+                            <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 space-y-2 text-xs text-emerald-950">
+                                <div className="flex items-center justify-between gap-2">
+                                    <span className="font-black text-emerald-800 uppercase">Instant Online Checkout</span>
+                                    <span className="font-black text-emerald-700">৳{payableAmount}</span>
+                                </div>
+                                <p>
+                                    ফর্ম পূরণ করে বাটনে ক্লিক করলে নিরাপদ <strong>EPS পেমেন্ট গেটওয়ে</strong> খুলবে। কার্ড, বিকাশ, নগদ, রকেট বা ব্যাংকে পেমেন্ট করলেই সাথে সাথে অ্যাক্সেস চালু হবে।
+                                </p>
+                                <img
+                                    src="/images/eps/checkout-pay-with-eps.png"
+                                    alt="EPS Checkout"
+                                    className="w-full max-w-xs h-auto rounded-lg border border-emerald-200 bg-white p-1"
+                                />
+                            </div>
+                        )}
+
                         {paymentMethod === 'bkash' && (
                             <div className="rounded-2xl border border-pink-200 bg-pink-50 p-4 space-y-1.5 text-xs text-slate-800">
                                 <div className="flex items-center justify-between gap-2">
@@ -404,7 +471,7 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
                                 </div>
                             </div>
 
-                            {(buyOption === 'online_course' || paymentMethod !== 'cod') && (
+                            {(buyOption === 'online_course' || (paymentMethod !== 'cod' && paymentMethod !== 'eps')) && paymentMethod !== 'eps' && (
                                 <div>
                                     <label className="block text-xs font-bold text-slate-700 mb-1">
                                         {paymentMethod.toUpperCase()} Transaction ID (TxID) *
@@ -443,9 +510,11 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
                             >
                                 {submitting
                                     ? 'প্রসেস হচ্ছে...'
-                                    : buyOption === 'online_course'
-                                      ? '✅ ৳১৯৯ পেমেন্ট কনফার্ম ও কোর্স আনলক করুন →'
-                                      : '📦 ৳৫৫০ প্রিন্টেড বই + ফ্রি কোর্স অর্ডার করুন →'}
+                                    : paymentMethod === 'eps'
+                                      ? `⚡ EPS দিয়ে ৳${payableAmount} অনলাইন পেমেন্ট করুন →`
+                                      : buyOption === 'online_course'
+                                        ? '✅ ৳১৯৯ পেমেন্ট কনফার্ম ও কোর্স আনলক করুন →'
+                                        : '📦 ৳৫৫০ প্রিন্টেড বই + ফ্রি কোর্স অর্ডার করুন →'}
                             </button>
 
                             <div className="flex items-center justify-center gap-2 text-[11px] text-slate-500 font-bold">
