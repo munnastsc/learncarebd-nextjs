@@ -86,7 +86,8 @@ export function getSubscriptionDurationDays(plan: string | null | undefined): nu
         plan === 'how_to_read' ||
         plan === 'oxford_3000' ||
         plan === 'reading_pronunciation' ||
-        plan === 'ipa_phonetics'
+        plan === 'ipa_phonetics' ||
+        plan === 'american_pronunciation'
     ) {
         return 3650; // 10 years (One-Time Lifetime access)
     }

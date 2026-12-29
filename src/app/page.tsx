@@ -633,26 +633,49 @@ export default async function HomePage() {
           </div>
 
           {/* Live Batch Crimson Highlight Banner */}
-          <Link
-            href="/courses/reading-pronunciation"
-            className="group rounded-3xl bg-gradient-to-r from-slate-950 via-[#2a0a14] to-red-950 text-white p-5 sm:p-7 shadow-lg border border-red-800/40 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 hover:brightness-110 transition"
-          >
-            <div>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-red-600 px-3 py-1 text-[10px] sm:text-xs font-black text-white uppercase tracking-wider mb-2">
-                🔥 ২১ জানুয়ারি ২০২৭ নতুন ব্যাচ · ৫০% ছাড়
+          <div className="grid lg:grid-cols-2 gap-4">
+            <Link
+              href="/courses/reading-pronunciation"
+              className="group rounded-3xl bg-gradient-to-r from-slate-950 via-[#2a0a14] to-red-950 text-white p-5 sm:p-6 shadow-lg border border-red-800/40 flex flex-col justify-between gap-4 hover:brightness-110 transition"
+            >
+              <div>
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-red-600 px-3 py-1 text-[10px] sm:text-xs font-black text-white uppercase tracking-wider mb-2">
+                  🔥 ২১ জানুয়ারি ২০২৭ নতুন ব্যাচ · ৫০% ছাড়
+                </span>
+                <h3 className="text-lg sm:text-xl font-black leading-snug">
+                  English Reading &amp; Pronunciation Full Course
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-200 mt-1">
+                  ফি <span className="line-through text-slate-400">৳৩,০০০</span> → এখন মাত্র{" "}
+                  <strong className="text-amber-300 text-base">৳১,৫০০ টাকা</strong> — ক্লিক করে সরাসরি ভর্তি ও পেমেন্ট করুন।
+                </p>
+              </div>
+              <span className="self-start inline-flex items-center gap-2 rounded-2xl bg-white text-red-700 font-black px-5 py-2.5 text-xs shadow-md">
+                ভর্তি ও বিস্তারিত <ArrowRight size={14} />
               </span>
-              <h3 className="text-lg sm:text-2xl font-black leading-snug">
-                English Reading &amp; Pronunciation Full Course (Phonics · 44 IPA · Reading)
-              </h3>
-              <p className="text-xs sm:text-sm text-slate-200 mt-1">
-                ফি <span className="line-through text-slate-400">৳৩,০০০</span> → এখন মাত্র{" "}
-                <strong className="text-amber-300 text-base">৳১,৫০০ টাকা</strong> — ক্লিক করে সরাসরি ভর্তি ও পেমেন্ট করুন।
-              </p>
-            </div>
-            <span className="shrink-0 inline-flex items-center gap-2 rounded-2xl bg-white text-red-700 font-black px-5 py-3 text-xs sm:text-sm shadow-md">
-              ভর্তি ও বিস্তারিত <ArrowRight size={15} />
-            </span>
-          </Link>
+            </Link>
+
+            <Link
+              href="/courses/american-pronunciation-practice"
+              className="group rounded-3xl bg-gradient-to-r from-[#0f172a] via-[#1e1b4b] to-[#7f1d1d] text-white p-5 sm:p-6 shadow-lg border border-indigo-700/40 flex flex-col justify-between gap-4 hover:brightness-110 transition"
+            >
+              <div>
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400 px-3 py-1 text-[10px] sm:text-xs font-black text-slate-950 uppercase tracking-wider mb-2">
+                  🇺🇸 নতুন · ১১০ মডিউল + ৩৭৪ লেসন + AI Voice Check
+                </span>
+                <h3 className="text-lg sm:text-xl font-black leading-snug">
+                  American Pronunciation Practice Mastery
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-200 mt-1">
+                  TH, V/W, R/L, Flap-T, Schwa ও Linking — মাত্র{" "}
+                  <strong className="text-amber-300 text-base">৳২৯৯ (Lifetime)</strong> · প্রথম ৩টি মডিউল ফ্রি!
+                </p>
+              </div>
+              <span className="self-start inline-flex items-center gap-2 rounded-2xl bg-white text-red-700 font-black px-5 py-2.5 text-xs shadow-md">
+                ফ্রি ডেমো ও ভর্তি <ArrowRight size={14} />
+              </span>
+            </Link>
+          </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
             {(settings.coursesSection?.items || []).map((course, idx) => {

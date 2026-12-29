@@ -10,6 +10,7 @@ import { PRODUCT_CATALOG, type ProductId } from '../../lib/productCatalog';
 export const dynamic = 'force-dynamic';
 
 const DIGITAL_PACK_ORDER: ProductId[] = [
+    'american_pronunciation',
     'ipa_phonetics',
     'spoken',
     'grammar_pro',
@@ -85,6 +86,28 @@ export default async function CoursesPage() {
                 {/* Highlighted Course Banners */}
                 <section className="space-y-6">
                     <div className="grid lg:grid-cols-2 gap-4">
+                        <Link
+                            href="/courses/american-pronunciation-practice"
+                            className="group rounded-3xl bg-gradient-to-r from-[#0f172a] via-[#1e1b4b] to-[#7f1d1d] text-white p-5 sm:p-6 shadow-lg border border-indigo-700/40 flex flex-col justify-between gap-4 hover:brightness-110 transition lg:col-span-2"
+                        >
+                            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                                <div className="space-y-1.5">
+                                    <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400 text-slate-950 px-3 py-1 text-[10px] font-black uppercase tracking-wider">
+                                        🇺🇸 NEW 110-MODULE STUDIO · 374 PDF + 365 Audio + 71 Videos
+                                    </span>
+                                    <h2 className="text-lg sm:text-2xl font-black leading-snug">
+                                        American Pronunciation Practice Mastery (AI Voice Shadowing)
+                                    </h2>
+                                    <p className="text-xs sm:text-sm text-slate-200">
+                                        TH, V/W, R/L, T-Flap, Schwa, Linking ও Reductions — নিয়মিত <span className="line-through text-slate-400">৳১,২০০</span> → এখন মাত্র <strong className="text-amber-300 text-sm">৳২৯৯ (Lifetime)</strong> · প্রথম ৩ মডিউল ফ্রি!
+                                    </p>
+                                </div>
+                                <span className="self-start md:self-center shrink-0 inline-flex items-center gap-2 rounded-xl bg-white text-red-700 font-black px-5 py-3 text-xs shadow-md">
+                                    ফ্রি ডেমো ও ভর্তি <ArrowRight size={14} />
+                                </span>
+                            </div>
+                        </Link>
+
                         <Link
                             href="/courses/ipa-phonetics-master"
                             className="group rounded-3xl bg-gradient-to-r from-[#581018] via-[#88131B] to-[#0F3D3E] text-white p-5 sm:p-6 shadow-lg border border-red-700/40 flex flex-col justify-between gap-4 hover:brightness-110 transition"

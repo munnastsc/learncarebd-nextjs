@@ -7,7 +7,8 @@ export type ProductId =
     | 'ielts_spoken'
     | 'unlimited_chat'
     | 'reading_pronunciation'
-    | 'ipa_phonetics';
+    | 'ipa_phonetics'
+    | 'american_pronunciation';
 
 export interface ProductMeta {
     id: ProductId;
@@ -121,6 +122,17 @@ export const PRODUCT_CATALOG: Record<ProductId, ProductMeta> = {
         gradient: 'from-red-600 to-rose-700',
         descriptionBn: '৪৪ ব্রিটিশ IPA ধ্বনি, ৩-ধাপের 3D মুখ-জিহ্বা চিত্র, ৮৮০ শব্দ, Stress ও ৭৮ পৃষ্ঠার বই।',
     },
+    american_pronunciation: {
+        id: 'american_pronunciation',
+        title: 'American Pronunciation Practice Mastery',
+        titleBn: 'American Pronunciation প্র্যাকটিস মাস্টার (১১০ মডিউল + ৩৭৪ লেসন + Audio/Video)',
+        price: 299,
+        originalPrice: 1200,
+        billingLabel: 'Lifetime',
+        href: '/dashboard/american-pronunciation',
+        gradient: 'from-blue-700 via-indigo-700 to-rose-600',
+        descriptionBn: '১১০টি আমেরিকান উচ্চারণ মডিউল, ৩৭৪ PDF লেসন, ৩৬৫ অডিও, ৭১ মাউথ-ভিডিও ও AI Voice Shadowing।',
+    },
 };
 
 /**
@@ -142,6 +154,9 @@ export function expandProductAccess(ownedIds: Iterable<string>): Set<ProductId> 
             out.add('how_to_read');
             out.add('oxford_3000');
             out.add('ipa_phonetics');
+            if (id === 'unlimited_chat') {
+                out.add('american_pronunciation');
+            }
         }
         if (id === 'reading_pronunciation') {
             out.add('phonics');
@@ -159,6 +174,7 @@ export function inferBookDigitalPack(slugOrTitle?: string | null): ProductId | n
     const s = (slugOrTitle || '').toLowerCase();
     if (!s) return null;
     if (s.includes('phonics')) return 'phonics';
+    if (s.includes('american') || s.includes('accent')) return 'american_pronunciation';
     if (s.includes('ipa') || s.includes('phonetics')) return 'ipa_phonetics';
     if (s.includes('how-to-read') || s.includes('how to read') || s.includes('reading & pronunciation')) return 'how_to_read';
     if (s.includes('3000') || s.includes('oxford') || s.includes('শব্দ')) return 'oxford_3000';

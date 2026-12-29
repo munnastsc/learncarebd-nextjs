@@ -39,9 +39,11 @@ test('PRODUCT_CATALOG and durations assign Lifetime to digital books and 30 days
     assert.equal(getSubscriptionDurationDays('oxford_3000'), 3650);
     assert.equal(getSubscriptionDurationDays('reading_pronunciation'), 3650);
     assert.equal(getSubscriptionDurationDays('ipa_phonetics'), 3650);
+    assert.equal(getSubscriptionDurationDays('american_pronunciation'), 3650);
     assert.equal(getSubscriptionDurationDays('spoken'), 30);
     assert.ok(PRODUCT_CATALOG.phonics.price === 199);
     assert.ok(PRODUCT_CATALOG.how_to_read.price === 149);
     assert.ok(PRODUCT_CATALOG.oxford_3000.price === 149);
     assert.ok(PRODUCT_CATALOG.ipa_phonetics.price === 199);
+    assert.ok(PRODUCT_CATALOG.american_pronunciation.price === 299);
 });
