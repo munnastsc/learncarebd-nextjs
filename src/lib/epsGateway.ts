@@ -24,7 +24,9 @@ export function getEpsConfig(): EpsConfig | null {
         process.env.EPS_SANDBOX === 'true'
             ? 'https://sandboxpgapi.eps.com.bd'
             : 'https://pgapi.eps.com.bd';
-    const apiBase = (process.env.EPS_API_BASE?.trim() || defaultBase).replace(/\/$/, '');
+    const apiBase = (process.env.EPS_API_BASE?.trim() || defaultBase)
+        .replace(/\/+$/, '')
+        .replace(/\/v1$/i, '');
 
     return { apiBase, userName, password, hashKey, merchantId, storeId };
 }

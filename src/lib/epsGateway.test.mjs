@@ -5,6 +5,7 @@ import {
     buildEpsInitPayload,
     generateEpsHash,
     generateMerchantTransactionId,
+    getEpsConfig,
     isEpsSuccessStatus,
 } from './epsGateway.ts';
 
@@ -64,4 +65,20 @@ test('isEpsSuccessStatus detects Success case-insensitively', () => {
     assert.equal(isEpsSuccessStatus('success'), true);
     assert.equal(isEpsSuccessStatus('Failed'), false);
     assert.equal(isEpsSuccessStatus('Pending'), false);
+});
+
+test('getEpsConfig strips trailing /v1 from EPS_API_BASE to prevent double /v1 path', () => {
+    const prev = { ...process.env };
+    try {
+        process.env.EPS_USERNAME = 'u@example.com';
+        process.env.EPS_PASSWORD = 'p';
+        process.env.EPS_HASH_KEY = 'k';
+        process.env.EPS_MERCHANT_ID = 'm';
+        process.env.EPS_STORE_ID = 's';
+        process.env.EPS_API_BASE = 'https://pgapi.eps.com.bd/v1/';
+        const cfg = getEpsConfig();
+        assert.equal(cfg?.apiBase, 'https://pgapi.eps.com.bd');
+    } finally {
+        process.env = prev;
+    }
 });
