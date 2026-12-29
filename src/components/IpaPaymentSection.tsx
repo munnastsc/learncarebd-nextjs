@@ -5,31 +5,29 @@ import Link from 'next/link';
 import { CheckCircle2, CreditCard, Phone, MessageCircle, ShieldCheck, Truck, Zap } from 'lucide-react';
 
 type BuyOption = 'online_course' | 'printed_book';
-type PaymentMethod = 'eps' | 'bkash' | 'nagad' | 'rocket' | 'cod';
+type PaymentMethod = 'eps' | 'cod';
 
 interface IpaPaymentSectionProps {
     onUnlocked?: () => void;
 }
 
-export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps) {
+export default function IpaPaymentSection({ onUnlocked: _onUnlocked }: IpaPaymentSectionProps) {
     const [buyOption, setBuyOption] = useState<BuyOption>('online_course');
-    const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('bkash');
+    const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('eps');
     const [name, setName] = useState('');
     const [phone, setPhone] = useState('');
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
     const [address, setAddress] = useState('');
-    const [transactionId, setTransactionId] = useState('');
     const [submitting, setSubmitting] = useState(false);
     const [errorMsg, setErrorMsg] = useState('');
     const [successMsg, setSuccessMsg] = useState('');
-    const [instantUnlocked, setInstantUnlocked] = useState(false);
 
     const handleSelectBuyOption = (opt: BuyOption) => {
         setBuyOption(opt);
         setErrorMsg('');
         if (opt === 'online_course' && paymentMethod === 'cod') {
-            setPaymentMethod('bkash');
+            setPaymentMethod('eps');
         }
     };
 
@@ -43,18 +41,8 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
             return;
         }
 
-        if (buyOption === 'online_course' && paymentMethod !== 'eps' && !transactionId.trim()) {
-            setErrorMsg('পেমেন্ট সম্পন্ন করে Transaction ID (TxID) দিন।');
-            return;
-        }
-
         if (buyOption === 'printed_book' && !address.trim()) {
             setErrorMsg('৭৮ পৃষ্ঠার প্রিন্টেড বই ডেলিভারির সম্পূর্ণ ঠিকানা দিন।');
-            return;
-        }
-
-        if (buyOption === 'printed_book' && paymentMethod !== 'cod' && paymentMethod !== 'eps' && !transactionId.trim()) {
-            setErrorMsg('আগে পেমেন্ট করলে Transaction ID দিন অথবা "Cash on Delivery" বেছে নিন।');
             return;
         }
 
@@ -90,61 +78,30 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
                 return;
             }
 
-            if (buyOption === 'online_course') {
-                const res = await fetch('/api/subscription/request', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        name: name.trim(),
-                        email: email.trim(),
-                        password: password.trim() || '123456',
-                        transactionId: transactionId.trim().toUpperCase(),
-                        amount: 199,
-                        plan: 'ipa_phonetics',
-                    }),
-                });
-                const data = await res.json();
-                if (!res.ok) {
-                    setErrorMsg(data.error || 'পেমেন্ট সাবমিট করা যায়নি।');
-                    return;
-                }
-                if (data.instantActivation) {
-                    setInstantUnlocked(true);
-                    setSuccessMsg('🎉 পেমেন্ট তাৎক্ষণিক ভেরিফাই হয়েছে! আপনার IPA 44 Sounds & Phonetics কোর্স সম্পূর্ণ আনলক হয়ে গেছে!');
-                    onUnlocked?.();
-                } else {
-                    setSuccessMsg('✅ আপনার পেমেন্ট রিকোয়েস্ট জমা হয়েছে এবং অ্যাকাউন্ট লগইন হয়েছে! অ্যাডমিন যাচাইয়ের সাথে সাথেই কোর্স আনলক হয়ে যাবে।');
-                }
-            } else {
-                const payNote =
-                    paymentMethod === 'cod'
-                        ? 'Cash on Delivery'
-                        : `${paymentMethod.toUpperCase()} TxID: ${transactionId.trim().toUpperCase()}`;
-                const res = await fetch('/api/book-orders', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        bookId: '',
-                        bookSlug: 'ipa-phonetics-master',
-                        bookTitle: `IPA 44 Sounds & British Phonetics Master Book (${payNote})`,
-                        digitalProductId: 'ipa_phonetics',
-                        customerName: name.trim(),
-                        phone: phone.trim(),
-                        email: email.trim(),
-                        password: password.trim() || '123456',
-                        address: `${address.trim()} [Payment: ${payNote}]`,
-                        totalAmount: 550,
-                    }),
-                });
-                const data = await res.json();
-                if (!res.ok) {
-                    setErrorMsg(data.error || 'বই অর্ডার করা যায়নি।');
-                    return;
-                }
-                setSuccessMsg(
-                    '✅ ৭৮ পৃষ্ঠার প্রিন্টেড বইয়ের অর্ডার সফল হয়েছে ও অ্যাকাউন্ট লগইন হয়েছে! অর্ডার কনফার্ম হলেই অনলাইন 3D IPA কোর্স ও বই ফ্রি আনলক হবে।'
-                );
+            const res = await fetch('/api/book-orders', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    bookId: '',
+                    bookSlug: 'ipa-phonetics-master',
+                    bookTitle: 'IPA 44 Sounds & British Phonetics Master Book (Cash on Delivery)',
+                    digitalProductId: 'ipa_phonetics',
+                    customerName: name.trim(),
+                    phone: phone.trim(),
+                    email: email.trim(),
+                    password: password.trim() || '123456',
+                    address: `${address.trim()} [Payment: Cash on Delivery]`,
+                    totalAmount: 550,
+                }),
+            });
+            const data = await res.json();
+            if (!res.ok) {
+                setErrorMsg(data.error || 'বই অর্ডার করা যায়নি।');
+                return;
             }
+            setSuccessMsg(
+                '✅ ৭৮ পৃষ্ঠার প্রিন্টেড বইয়ের অর্ডার সফল হয়েছে ও অ্যাকাউন্ট লগইন হয়েছে! অর্ডার কনফার্ম হলেই অনলাইন 3D IPA কোর্স ও বই ফ্রি আনলক হবে।'
+            );
         } catch {
             setErrorMsg('নেটওয়ার্ক সমস্যা হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।');
         } finally {
@@ -167,7 +124,7 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
                             প্যাকেজ ও পেমেন্ট পদ্ধতি বেছে নিন
                         </h2>
                         <p className="text-xs sm:text-sm text-slate-600 mt-1">
-                            bKash Merchant, Nagad, Rocket বা ক্যাশ অন ডেলিভারিতে অর্ডার করলেই অ্যাকাউন্ট তৈরি ও লগইন হবে।
+                            EPS অনলাইন গেটওয়ে (Card/bKash/Nagad/Rocket) বা ক্যাশ অন ডেলিভারিতে অর্ডার করলেই অ্যাকাউন্ট তৈরি ও লগইন হবে।
                         </p>
                     </div>
 
@@ -221,11 +178,11 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
                     {/* Step 2: Select Payment Method */}
                     <div className="space-y-2.5">
                         <p className="text-xs font-black text-slate-700 uppercase tracking-wide">২. পেমেন্ট মাধ্যম নির্বাচন করুন:</p>
-                        <div className="grid grid-cols-2 gap-2">
+                        <div className="grid grid-cols-1 gap-2">
                             <button
                                 type="button"
                                 onClick={() => setPaymentMethod('eps')}
-                                className={`col-span-2 rounded-xl border-2 p-2.5 text-left transition cursor-pointer flex items-center justify-between gap-2 ${
+                                className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer flex items-center justify-between gap-2 ${
                                     paymentMethod === 'eps'
                                         ? 'border-emerald-600 bg-emerald-50'
                                         : 'border-slate-200 bg-white hover:border-emerald-300'
@@ -240,45 +197,6 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
                                     alt="Pay with EPS"
                                     className="h-7 w-auto rounded object-contain shrink-0"
                                 />
-                            </button>
-
-                            <button
-                                type="button"
-                                onClick={() => setPaymentMethod('bkash')}
-                                className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer ${
-                                    paymentMethod === 'bkash'
-                                        ? 'border-pink-600 bg-pink-50'
-                                        : 'border-slate-200 bg-white hover:border-pink-300'
-                                }`}
-                            >
-                                <p className="text-xs font-black text-pink-700">bKash Payment</p>
-                                <p className="text-[10px] font-bold text-slate-600">Merchant · অটো ভেরিফাই</p>
-                            </button>
-
-                            <button
-                                type="button"
-                                onClick={() => setPaymentMethod('nagad')}
-                                className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer ${
-                                    paymentMethod === 'nagad'
-                                        ? 'border-amber-600 bg-amber-50'
-                                        : 'border-slate-200 bg-white hover:border-amber-300'
-                                }`}
-                            >
-                                <p className="text-xs font-black text-amber-800">Nagad (নগদ)</p>
-                                <p className="text-[10px] font-bold text-slate-600">Send Money</p>
-                            </button>
-
-                            <button
-                                type="button"
-                                onClick={() => setPaymentMethod('rocket')}
-                                className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer ${
-                                    paymentMethod === 'rocket'
-                                        ? 'border-purple-600 bg-purple-50'
-                                        : 'border-slate-200 bg-white hover:border-purple-300'
-                                }`}
-                            >
-                                <p className="text-xs font-black text-purple-800">Rocket / Upay</p>
-                                <p className="text-[10px] font-bold text-slate-600">Send Money</p>
                             </button>
 
                             {buyOption === 'printed_book' && (
@@ -317,39 +235,6 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
                             </div>
                         )}
 
-                        {paymentMethod === 'bkash' && (
-                            <div className="rounded-2xl border border-pink-200 bg-pink-50 p-4 space-y-1.5 text-xs text-slate-800">
-                                <div className="flex items-center justify-between gap-2">
-                                    <span className="font-black text-pink-700 uppercase">bKash Merchant Number</span>
-                                    <span className="text-lg font-black text-pink-700 tracking-wide">01965056156</span>
-                                </div>
-                                <p>
-                                    ১. বিকাশ App-এর <strong>&quot;Make Payment&quot;</strong> অথবা <strong>*247#</strong> ডায়াল করে <strong>Payment</strong>-এ যান।
-                                </p>
-                                <p>
-                                    ২. নম্বর <strong>01965056156</strong> ও পরিমাণ <strong>৳{payableAmount}</strong> দিয়ে পেমেন্ট করুন।
-                                </p>
-                                <p className="flex items-center gap-1 font-bold text-emerald-800 pt-1">
-                                    <Zap size={13} className="text-emerald-600 shrink-0" />
-                                    <span>SMS-এ আসা Transaction ID দিলে সাথে সাথে/ভেরিফাইয়ে আনলক হবে!</span>
-                                </p>
-                            </div>
-                        )}
-
-                        {(paymentMethod === 'nagad' || paymentMethod === 'rocket') && (
-                            <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 space-y-1.5 text-xs text-amber-950">
-                                <div className="flex items-center justify-between gap-2">
-                                    <span className="font-black uppercase">
-                                        {paymentMethod === 'nagad' ? 'Nagad Personal' : 'Rocket / Personal'}
-                                    </span>
-                                    <span className="text-lg font-black text-red-700 tracking-wide">01714740430</span>
-                                </div>
-                                <p>
-                                    <strong>01714740430</strong> নম্বরে <strong>৳{payableAmount}</strong> Send Money করে নিচের ফর্মে Transaction ID (TxID) দিন।
-                                </p>
-                            </div>
-                        )}
-
                         {paymentMethod === 'cod' && (
                             <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 space-y-1 text-xs text-emerald-950">
                                 <p className="font-black">📦 Cash on Delivery — বই হাতে পেয়ে ৳৫৫০ পরিশোধ করুন!</p>
@@ -385,11 +270,6 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
                             <div className="flex flex-wrap justify-center gap-3 pt-2">
                                 <Link
                                     href="/dashboard/ipa-phonetics"
-                                    onClick={() => {
-                                        if (instantUnlocked && typeof window !== 'undefined') {
-                                            window.location.href = '/dashboard/ipa-phonetics';
-                                        }
-                                    }}
                                     className="rounded-xl bg-red-600 hover:bg-red-700 text-white px-5 py-3 text-xs font-black transition"
                                 >
                                     IPA 44 কোর্স ওয়ার্কস্পেস খুলুন →
@@ -471,22 +351,6 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
                                 </div>
                             </div>
 
-                            {(buyOption === 'online_course' || (paymentMethod !== 'cod' && paymentMethod !== 'eps')) && paymentMethod !== 'eps' && (
-                                <div>
-                                    <label className="block text-xs font-bold text-slate-700 mb-1">
-                                        {paymentMethod.toUpperCase()} Transaction ID (TxID) *
-                                    </label>
-                                    <input
-                                        type="text"
-                                        required
-                                        value={transactionId}
-                                        onChange={(e) => setTransactionId(e.target.value)}
-                                        placeholder="যেমন: BKA8X92K10"
-                                        className="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-bold uppercase outline-none focus:border-red-500"
-                                    />
-                                </div>
-                            )}
-
                             {buyOption === 'printed_book' && (
                                 <div>
                                     <label className="block text-xs font-bold text-slate-700 mb-1">
@@ -512,9 +376,7 @@ export default function IpaPaymentSection({ onUnlocked }: IpaPaymentSectionProps
                                     ? 'প্রসেস হচ্ছে...'
                                     : paymentMethod === 'eps'
                                       ? `⚡ EPS দিয়ে ৳${payableAmount} অনলাইন পেমেন্ট করুন →`
-                                      : buyOption === 'online_course'
-                                        ? '✅ ৳১৯৯ পেমেন্ট কনফার্ম ও কোর্স আনলক করুন →'
-                                        : '📦 ৳৫৫০ প্রিন্টেড বই + ফ্রি কোর্স অর্ডার করুন →'}
+                                      : '📦 ৳৫৫০ প্রিন্টেড বই (Cash on Delivery) অর্ডার করুন →'}
                             </button>
 
                             <div className="flex items-center justify-center gap-2 text-[11px] text-slate-500 font-bold">

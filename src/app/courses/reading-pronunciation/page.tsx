@@ -64,7 +64,7 @@ const PROFESSIONS = [
     'Other (অন্যান্য)',
 ];
 
-type PaymentMethod = 'eps' | 'bkash' | 'nagad' | 'rocket' | 'later';
+type PaymentMethod = 'eps' | 'later';
 
 interface AdmissionSuccess {
     admissionCode: string;
@@ -83,8 +83,7 @@ export default function ReadingPronunciationCoursePage() {
     const [email, setEmail] = useState('');
     const [profession, setProfession] = useState(PROFESSIONS[0]);
     const [customProfession, setCustomProfession] = useState('');
-    const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('bkash');
-    const [senderNumber, setSenderNumber] = useState('');
+    const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('eps');
     const [txId, setTxId] = useState('');
 
     const [submitting, setSubmitting] = useState(false);
@@ -104,7 +103,7 @@ export default function ReadingPronunciationCoursePage() {
             return;
         }
         if (paymentMethod !== 'later' && paymentMethod !== 'eps' && !txId.trim()) {
-            setError('Payment করে Transaction ID দিন অথবা "পরে Payment (সিট বুকিং)" অপশন বেছে নিন।');
+            setError('অনলাইন পেমেন্টের জন্য EPS বেছে নিন অথবা "সিট বুক (পরে Payment)" সিলেক্ট করুন।');
             return;
         }
 
@@ -143,7 +142,7 @@ export default function ReadingPronunciationCoursePage() {
                     email: email.trim(),
                     profession: finalProfession,
                     paymentMethod,
-                    senderNumber: senderNumber.trim(),
+                    senderNumber: '',
                     txId: txId.trim(),
                     courseTitle: 'English Reading & Pronunciation Mastery (Batch: 21 Jan 2027)',
                     courseSlug: 'reading-pronunciation',
@@ -488,7 +487,7 @@ export default function ReadingPronunciationCoursePage() {
                             ভর্তি নিশ্চিত করতে ফর্মটি পূরণ করুন
                         </h2>
                         <p className="text-xs sm:text-sm text-slate-600 mt-2">
-                            Payment করে Transaction ID দিন অথবা সিট বুক করে আমাদের WhatsApp টিমের সহায়তা নিন। আপনার সকল তথ্য নিরাপদে Website-এ সংরক্ষিত হবে।
+                            EPS অনলাইন গেটওয়ের মাধ্যমে সরাসরি পেমেন্ট করুন অথবা সিট বুক করে আমাদের WhatsApp টিমের সহায়তা নিন। আপনার সকল তথ্য নিরাপদে Website-এ সংরক্ষিত হবে।
                         </p>
                     </div>
 
@@ -550,7 +549,6 @@ export default function ReadingPronunciationCoursePage() {
                                         setStudentName('');
                                         setWhatsapp('');
                                         setEmail('');
-                                        setSenderNumber('');
                                         setTxId('');
                                     }}
                                     className="inline-flex items-center justify-center rounded-2xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 font-bold px-5 py-3.5 text-sm transition"
@@ -590,11 +588,11 @@ export default function ReadingPronunciationCoursePage() {
                                 </div>
 
                                 {/* Payment Channel Selector */}
-                                <div className="grid grid-cols-2 gap-2">
+                                <div className="grid grid-cols-1 gap-2">
                                     <button
                                         type="button"
                                         onClick={() => setPaymentMethod('eps')}
-                                        className={`col-span-2 rounded-2xl border-2 p-3 text-left transition cursor-pointer flex items-center justify-between gap-2 ${
+                                        className={`rounded-2xl border-2 p-3 text-left transition cursor-pointer flex items-center justify-between gap-2 ${
                                             paymentMethod === 'eps'
                                                 ? 'border-emerald-600 bg-emerald-50/80'
                                                 : 'border-slate-200 bg-white hover:border-emerald-300'
@@ -611,26 +609,18 @@ export default function ReadingPronunciationCoursePage() {
                                         />
                                     </button>
 
-                                    {([
-                                        { id: 'bkash', label: 'bKash Payment', sub: 'Merchant · দ্রুত ভেরিফাই' },
-                                        { id: 'nagad', label: 'Nagad Send Money', sub: 'পার্সোনাল/হেল্পলাইন' },
-                                        { id: 'rocket', label: 'Rocket / Bank', sub: 'ব্যাংক বা রকেট' },
-                                        { id: 'later', label: 'সিট বুক (পরে Payment)', sub: 'আগে আবেদন, পরে পে' },
-                                    ] as const).map((pm) => (
-                                        <button
-                                            key={pm.id}
-                                            type="button"
-                                            onClick={() => setPaymentMethod(pm.id)}
-                                            className={`rounded-2xl border-2 p-3 text-left transition cursor-pointer ${
-                                                paymentMethod === pm.id
-                                                    ? 'border-indigo-600 bg-indigo-50/70'
-                                                    : 'border-slate-200 bg-white hover:border-slate-300'
-                                            }`}
-                                        >
-                                            <p className="text-xs sm:text-sm font-black text-slate-900">{pm.label}</p>
-                                            <p className="text-[10px] font-semibold text-slate-500 mt-0.5">{pm.sub}</p>
-                                        </button>
-                                    ))}
+                                    <button
+                                        type="button"
+                                        onClick={() => setPaymentMethod('later')}
+                                        className={`rounded-2xl border-2 p-3 text-left transition cursor-pointer ${
+                                            paymentMethod === 'later'
+                                                ? 'border-indigo-600 bg-indigo-50/70'
+                                                : 'border-slate-200 bg-white hover:border-slate-300'
+                                        }`}
+                                    >
+                                        <p className="text-xs sm:text-sm font-black text-slate-900">সিট বুক (পরে Payment)</p>
+                                        <p className="text-[10px] font-semibold text-slate-500 mt-0.5">আগে আবেদন করে ৫০% ছাড়ে আসন বুক রাখুন</p>
+                                    </button>
                                 </div>
 
                                 {/* Active Payment Instructions */}
@@ -646,30 +636,6 @@ export default function ReadingPronunciationCoursePage() {
                                             alt="EPS Checkout"
                                             className="w-full max-w-xs h-auto rounded-lg border border-emerald-200 bg-white p-1"
                                         />
-                                    </div>
-                                )}
-
-                                {paymentMethod === 'bkash' && (
-                                    <div className="rounded-2xl bg-pink-50 border border-pink-200 p-4 space-y-2 text-xs text-slate-700">
-                                        <div className="flex items-center justify-between">
-                                            <span className="font-black text-pink-700 uppercase">bKash Merchant Number</span>
-                                            <span className="font-black text-lg text-pink-700 tracking-wide">01965056156</span>
-                                        </div>
-                                        <p>১. বিকাশ App থেকে <strong>&quot;Make Payment&quot;</strong> (Payment) অপশনে যান অথবা <strong>*247#</strong> ডায়াল করুন।</p>
-                                        <p>২. নম্বর দিন: <strong>01965056156</strong> এবং পরিমাণ দিন: <strong>৳ ১,৫০০</strong>।</p>
-                                        <p>৩. Payment শেষে প্রাপ্ত <strong>Transaction ID</strong> পাশের ফর্মে লিখে Submit করুন।</p>
-                                    </div>
-                                )}
-
-                                {(paymentMethod === 'nagad' || paymentMethod === 'rocket') && (
-                                    <div className="rounded-2xl bg-amber-50 border border-amber-200 p-4 space-y-2 text-xs text-slate-700">
-                                        <div className="flex items-center justify-between">
-                                            <span className="font-black text-amber-800 uppercase">
-                                                {paymentMethod === 'nagad' ? 'Nagad / Help Number' : 'Rocket / Bank Transfer'}
-                                            </span>
-                                            <span className="font-black text-lg text-amber-900">01714740430</span>
-                                        </div>
-                                        <p>নগদ, রকেট বা ব্যাংক একাউন্টে <strong>৳ ১,৫০০</strong> পাঠানোর আগে বা পরে Transaction ID সংগ্রহ করুন। প্রয়োজনে WhatsApp: <strong>01714740430</strong></p>
                                     </div>
                                 )}
 
@@ -781,31 +747,14 @@ export default function ReadingPronunciationCoursePage() {
                                     )}
                                 </div>
 
-                                {paymentMethod !== 'later' && paymentMethod !== 'eps' && (
+                                {false && (
                                     <div className="grid sm:grid-cols-2 gap-3 pt-1">
                                         <div>
-                                            <label className="block text-xs font-black text-slate-700 mb-1">
-                                                যে নম্বর থেকে Payment করেছেন
-                                            </label>
-                                            <input
-                                                type="tel"
-                                                value={senderNumber}
-                                                onChange={(e) => setSenderNumber(e.target.value)}
-                                                placeholder="01XXXXXXXXX"
-                                                className="w-full rounded-xl border border-slate-200 bg-[#FAF9F6] px-3.5 py-2.5 text-sm font-semibold text-slate-900 outline-none focus:border-indigo-500 focus:bg-white transition"
-                                            />
-                                        </div>
-                                        <div>
-                                            <label className="block text-xs font-black text-slate-700 mb-1">
-                                                Transaction ID ({paymentMethod.toUpperCase()}) *
-                                            </label>
                                             <input
                                                 type="text"
                                                 value={txId}
                                                 onChange={(e) => setTxId(e.target.value)}
-                                                placeholder="যেমন: BKA8X92K10"
-                                                required
-                                                className="w-full rounded-xl border border-slate-200 bg-[#FAF9F6] px-3.5 py-2.5 text-sm font-mono font-bold text-slate-900 outline-none focus:border-indigo-500 focus:bg-white transition"
+                                                placeholder="TxID"
                                             />
                                         </div>
                                     </div>

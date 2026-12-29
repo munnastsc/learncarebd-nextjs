@@ -18,19 +18,18 @@ import {
 import Link from 'next/link';
 
 type PurchaseMode = 'hardcopy' | 'digital';
-type PaymentChannel = 'cod' | 'eps' | 'bkash' | 'nagad' | 'rocket';
+type PaymentChannel = 'eps' | 'cod';
 
 export default function GenericBookDetails({ book }: { book: any }) {
     const hasSeparateDigital = Boolean(book.digitalProductId && Number(book.digitalPrice) > 0);
     const [purchaseMode, setPurchaseMode] = useState<PurchaseMode>('hardcopy');
-    const [paymentChannel, setPaymentChannel] = useState<PaymentChannel>('cod');
+    const [paymentChannel, setPaymentChannel] = useState<PaymentChannel>('eps');
 
     const [name, setName] = useState('');
     const [phone, setPhone] = useState('');
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
     const [address, setAddress] = useState('');
-    const [transactionId, setTransactionId] = useState('');
 
     const [loading, setLoading] = useState(false);
     const [errorMsg, setErrorMsg] = useState('');
@@ -41,7 +40,7 @@ export default function GenericBookDetails({ book }: { book: any }) {
             const modeParam = new URLSearchParams(window.location.search).get('mode');
             if (modeParam === 'digital') {
                 setPurchaseMode('digital');
-                setPaymentChannel('bkash');
+                setPaymentChannel('eps');
             }
         }
     }, [hasSeparateDigital]);
@@ -50,7 +49,7 @@ export default function GenericBookDetails({ book }: { book: any }) {
         setPurchaseMode(mode);
         setErrorMsg('');
         if (mode === 'digital' && paymentChannel === 'cod') {
-            setPaymentChannel('bkash');
+            setPaymentChannel('eps');
         }
     };
 
@@ -69,20 +68,9 @@ export default function GenericBookDetails({ book }: { book: any }) {
             return;
         }
 
-        if (purchaseMode === 'digital') {
-            if (paymentChannel !== 'eps' && !transactionId.trim()) {
-                setErrorMsg(`৳${payableAmount} পেমেন্ট করে Transaction ID (TxID) লিখুন।`);
-                return;
-            }
-        } else {
-            if (!address.trim()) {
-                setErrorMsg('প্রিন্টেড বই কুরিয়ার ডেলিভারির সম্পূর্ণ ঠিকানা দিন।');
-                return;
-            }
-            if (paymentChannel !== 'cod' && paymentChannel !== 'eps' && !transactionId.trim()) {
-                setErrorMsg('আগে পেমেন্ট করলে Transaction ID দিন অথবা "Cash on Delivery" বেছে নিন।');
-                return;
-            }
+        if (purchaseMode === 'hardcopy' && !address.trim()) {
+            setErrorMsg('প্রিন্টেড বই কুরিয়ার ডেলিভারির সম্পূর্ণ ঠিকানা দিন।');
+            return;
         }
 
         setLoading(true);
@@ -118,58 +106,29 @@ export default function GenericBookDetails({ book }: { book: any }) {
                 return;
             }
 
-            if (purchaseMode === 'digital' && hasSeparateDigital) {
-                const res = await fetch('/api/subscription/request', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        name: name.trim(),
-                        email: email.trim(),
-                        password: password.trim() || '123456',
-                        transactionId: transactionId.trim().toUpperCase(),
-                        amount: payableAmount,
-                        plan: book.digitalProductId,
-                    }),
-                });
-                const data = await res.json();
-                if (!res.ok) {
-                    setErrorMsg(data.error || 'ডিজিটাল প্যাক পেমেন্ট সাবমিট করা যায়নি।');
-                    return;
-                }
+            const res = await fetch('/api/book-orders', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    bookId: book.id,
+                    bookSlug: book.slug,
+                    bookTitle: book.title,
+                    digitalProductId: book.digitalProductId,
+                    customerName: name.trim(),
+                    phone: phone.trim(),
+                    email: email.trim(),
+                    password: password.trim() || '123456',
+                    address: `${address.trim()} [Payment: Cash on Delivery]`,
+                    totalAmount: book.price,
+                }),
+            });
+            const data = await res.json();
+            if (res.ok) {
                 setSuccessMsg(
-                    data.instantActivation
-                        ? `🎉 পেমেন্ট ভেরিফাই হয়েছে! আপনার ডিজিটাল প্যাক এখনই আনলক হয়ে গেছে!`
-                        : `✅ আপনার ৳${payableAmount} ডিজিটাল প্যাকের পেমেন্ট জমা হয়েছে ও অ্যাকাউন্ট লগইন হয়েছে! অ্যাডমিন ভেরিফাই হলেই অ্যাক্সেস চালু হবে।`
+                    `✅ "${book.title}" (হার্ডকপি + ফ্রি ডিজিটাল প্যাক) অর্ডার সফল হয়েছে ও অ্যাকাউন্ট লগইন হয়েছে! অর্ডার কনফার্ম হলেই ডিজিটাল প্যাকটি ফ্রি আনলক হবে।`
                 );
             } else {
-                const payNote =
-                    paymentChannel === 'cod'
-                        ? 'Cash on Delivery'
-                        : `${paymentChannel.toUpperCase()} TxID: ${transactionId.trim().toUpperCase()}`;
-                const res = await fetch('/api/book-orders', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        bookId: book.id,
-                        bookSlug: book.slug,
-                        bookTitle: book.title,
-                        digitalProductId: book.digitalProductId,
-                        customerName: name.trim(),
-                        phone: phone.trim(),
-                        email: email.trim(),
-                        password: password.trim() || '123456',
-                        address: `${address.trim()} [Payment: ${payNote}]`,
-                        totalAmount: book.price,
-                    }),
-                });
-                const data = await res.json();
-                if (res.ok) {
-                    setSuccessMsg(
-                        `✅ "${book.title}" (হার্ডকপি + ফ্রি ডিজিটাল প্যাক) অর্ডার সফল হয়েছে ও অ্যাকাউন্ট লগইন হয়েছে! অর্ডার কনফার্ম হলেই ডিজিটাল প্যাকটি ফ্রি আনলক হবে।`
-                    );
-                } else {
-                    setErrorMsg(data.error || 'অর্ডার জমা দেওয়া যায়নি। আবার চেষ্টা করুন।');
-                }
+                setErrorMsg(data.error || 'অর্ডার জমা দেওয়া যায়নি। আবার চেষ্টা করুন।');
             }
         } catch (err) {
             console.error(err);
@@ -474,11 +433,11 @@ export default function GenericBookDetails({ book }: { book: any }) {
                             {/* Payment Channels */}
                             <div className="space-y-2.5">
                                 <p className="text-xs font-black text-slate-700 uppercase tracking-wide">২. পেমেন্ট মাধ্যম নির্বাচন করুন:</p>
-                                <div className="grid grid-cols-2 gap-2">
+                                <div className="grid grid-cols-1 gap-2">
                                     <button
                                         type="button"
                                         onClick={() => setPaymentChannel('eps')}
-                                        className={`col-span-2 rounded-xl border-2 p-2.5 text-left transition cursor-pointer flex items-center justify-between gap-2 ${
+                                        className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer flex items-center justify-between gap-2 ${
                                             paymentChannel === 'eps'
                                                 ? 'border-emerald-600 bg-emerald-50'
                                                 : 'border-slate-200 bg-white hover:border-emerald-300'
@@ -511,45 +470,6 @@ export default function GenericBookDetails({ book }: { book: any }) {
                                             <p className="text-[10px] font-bold text-slate-600">বই হাতে পেয়ে টাকা দিন</p>
                                         </button>
                                     )}
-
-                                    <button
-                                        type="button"
-                                        onClick={() => setPaymentChannel('bkash')}
-                                        className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer ${
-                                            paymentChannel === 'bkash'
-                                                ? 'border-pink-600 bg-pink-50'
-                                                : 'border-slate-200 bg-white hover:border-pink-300'
-                                        }`}
-                                    >
-                                        <p className="text-xs font-black text-pink-700">bKash Payment</p>
-                                        <p className="text-[10px] font-bold text-slate-600">Merchant · অটো ভেরিফাই</p>
-                                    </button>
-
-                                    <button
-                                        type="button"
-                                        onClick={() => setPaymentChannel('nagad')}
-                                        className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer ${
-                                            paymentChannel === 'nagad'
-                                                ? 'border-amber-600 bg-amber-50'
-                                                : 'border-slate-200 bg-white hover:border-amber-300'
-                                        }`}
-                                    >
-                                        <p className="text-xs font-black text-amber-800">Nagad (নগদ)</p>
-                                        <p className="text-[10px] font-bold text-slate-600">Send Money</p>
-                                    </button>
-
-                                    <button
-                                        type="button"
-                                        onClick={() => setPaymentChannel('rocket')}
-                                        className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer ${
-                                            paymentChannel === 'rocket'
-                                                ? 'border-purple-600 bg-purple-50'
-                                                : 'border-slate-200 bg-white hover:border-purple-300'
-                                        }`}
-                                    >
-                                        <p className="text-xs font-black text-purple-800">Rocket / Upay</p>
-                                        <p className="text-[10px] font-bold text-slate-600">Send Money</p>
-                                    </button>
                                 </div>
 
                                 {paymentChannel === 'eps' && (
@@ -573,36 +493,6 @@ export default function GenericBookDetails({ book }: { book: any }) {
                                     <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 space-y-1 text-xs text-emerald-950">
                                         <p className="font-black">📦 Cash on Delivery — বই হাতে পেয়ে ৳{book.price} পরিশোধ করুন!</p>
                                         <p>অর্ডার কনফার্ম হলেই ফ্রি ডিজিটাল প্যাকটি আপনার অ্যাকাউন্টে আনলক হয়ে যাবে।</p>
-                                    </div>
-                                )}
-
-                                {paymentChannel === 'bkash' && (
-                                    <div className="rounded-2xl border border-pink-200 bg-pink-50 p-4 space-y-1.5 text-xs text-slate-800">
-                                        <div className="flex items-center justify-between gap-2">
-                                            <span className="font-black text-pink-700 uppercase">bKash Merchant Number</span>
-                                            <span className="text-lg font-black text-pink-700 tracking-wide">01965056156</span>
-                                        </div>
-                                        <p>
-                                            ১. বিকাশ App-এর <strong>&quot;Make Payment&quot;</strong> অথবা <strong>*247#</strong> থেকে <strong>01965056156</strong> নম্বরে <strong>৳{payableAmount}</strong> পেমেন্ট করুন।
-                                        </p>
-                                        <p className="flex items-center gap-1 font-bold text-emerald-800">
-                                            <Zap size={13} className="text-emerald-600 shrink-0" />
-                                            <span>প্রাপ্ত Transaction ID দিলে অটো/ভেরিফাইয়ে সাথে সাথে আনলক হবে!</span>
-                                        </p>
-                                    </div>
-                                )}
-
-                                {(paymentChannel === 'nagad' || paymentChannel === 'rocket') && (
-                                    <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 space-y-1 text-xs text-amber-950">
-                                        <div className="flex items-center justify-between gap-2">
-                                            <span className="font-black uppercase">
-                                                {paymentChannel === 'nagad' ? 'Nagad Personal' : 'Rocket / Personal'}
-                                            </span>
-                                            <span className="text-lg font-black text-red-700 tracking-wide">01714740430</span>
-                                        </div>
-                                        <p>
-                                            <strong>01714740430</strong> নম্বরে <strong>৳{payableAmount}</strong> Send Money করে নিচের ফর্মে Transaction ID (TxID) দিন।
-                                        </p>
                                     </div>
                                 )}
                             </div>
@@ -695,38 +585,6 @@ export default function GenericBookDetails({ book }: { book: any }) {
                                     </div>
                                 </div>
 
-                                {(purchaseMode === 'digital' || (paymentChannel !== 'cod' && paymentChannel !== 'eps')) && paymentChannel !== 'eps' && (
-                                    <div>
-                                        <label className="block text-xs font-bold text-slate-700 mb-1">
-                                            {paymentChannel.toUpperCase()} Transaction ID (TxID) *
-                                        </label>
-                                        <input
-                                            required
-                                            type="text"
-                                            value={transactionId}
-                                            onChange={(e) => setTransactionId(e.target.value)}
-                                            className="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm font-bold uppercase outline-none focus:border-red-500"
-                                            placeholder="যেমন: BKA8X92K10"
-                                        />
-                                    </div>
-                                )}
-
-                                {purchaseMode === 'hardcopy' && (
-                                    <div>
-                                        <label className="block text-xs font-bold text-slate-700 mb-1">
-                                            কুরিয়ার ডেলিভারি ঠিকানা (বাসা নং, রোড, এলাকা, জেলা) *
-                                        </label>
-                                        <textarea
-                                            required
-                                            value={address}
-                                            onChange={(e) => setAddress(e.target.value)}
-                                            rows={3}
-                                            className="w-full bg-white border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm outline-none focus:border-slate-800"
-                                            placeholder="পুরো ঠিকানা লিখুন..."
-                                        />
-                                    </div>
-                                )}
-
                                 <button
                                     type="submit"
                                     disabled={loading}
@@ -736,9 +594,7 @@ export default function GenericBookDetails({ book }: { book: any }) {
                                         ? 'অর্ডার প্রসেস হচ্ছে...'
                                         : paymentChannel === 'eps'
                                           ? `⚡ EPS দিয়ে ৳${payableAmount} অনলাইন পেমেন্ট করুন →`
-                                          : purchaseMode === 'digital'
-                                            ? `✅ ৳${payableAmount} পেমেন্ট করে ডিজিটাল প্যাক আনলক করুন →`
-                                            : `📦 ৳${payableAmount} হার্ডকপি + ফ্রি ডিজিটাল অর্ডার করুন →`}
+                                          : `📦 ৳${payableAmount} হার্ডকপি (Cash on Delivery) অর্ডার করুন →`}
                                 </button>
                             </form>
                         </div>

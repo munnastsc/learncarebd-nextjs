@@ -11,18 +11,15 @@ interface AmericanPronunciationPaymentSectionProps {
 }
 
 export default function AmericanPronunciationPaymentSection({
-    onUnlocked,
+    onUnlocked: _onUnlocked,
 }: AmericanPronunciationPaymentSectionProps) {
-    const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('bkash');
     const [name, setName] = useState('');
     const [phone, setPhone] = useState('');
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
-    const [transactionId, setTransactionId] = useState('');
     const [submitting, setSubmitting] = useState(false);
     const [errorMsg, setErrorMsg] = useState('');
     const [successMsg, setSuccessMsg] = useState('');
-    const [instantUnlocked, setInstantUnlocked] = useState(false);
 
     const payableAmount = 299;
 
@@ -35,63 +32,29 @@ export default function AmericanPronunciationPaymentSection({
             setErrorMsg('আপনার নাম, মোবাইল নম্বর এবং ইমেইল অবশ্যই পূরণ করুন।');
             return;
         }
-        if (paymentMethod !== 'eps' && !transactionId.trim()) {
-            setErrorMsg('পেমেন্ট সম্পন্ন করে Transaction ID (TxID) দিন।');
-            return;
-        }
 
         setSubmitting(true);
         try {
-            if (paymentMethod === 'eps') {
-                const res = await fetch('/api/payment/eps/init', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        kind: 'subscription',
-                        plan: 'american_pronunciation',
-                        amount: payableAmount,
-                        customerName: name.trim(),
-                        customerEmail: email.trim(),
-                        customerPhone: phone.trim(),
-                        password: password.trim() || '123456',
-                        productName: 'American Pronunciation Mastery (Lifetime)',
-                    }),
-                });
-                const data = await res.json();
-                if (!res.ok || !data.redirectUrl) {
-                    setErrorMsg(data.error || 'EPS পেমেন্ট গেটওয়ে চালু করা যায়নি।');
-                    return;
-                }
-                window.location.href = data.redirectUrl;
-                return;
-            }
-
-            const res = await fetch('/api/subscription/request', {
+            const res = await fetch('/api/payment/eps/init', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
-                    name: name.trim(),
-                    email: email.trim(),
-                    password: password.trim() || '123456',
-                    transactionId: transactionId.trim().toUpperCase(),
-                    amount: payableAmount,
+                    kind: 'subscription',
                     plan: 'american_pronunciation',
+                    amount: payableAmount,
+                    customerName: name.trim(),
+                    customerEmail: email.trim(),
+                    customerPhone: phone.trim(),
+                    password: password.trim() || '123456',
+                    productName: 'American Pronunciation Mastery (Lifetime)',
                 }),
             });
             const data = await res.json();
-            if (!res.ok) {
-                setErrorMsg(data.error || 'পেমেন্ট সাবমিট করা যায়নি।');
+            if (!res.ok || !data.redirectUrl) {
+                setErrorMsg(data.error || 'EPS পেমেন্ট গেটওয়ে চালু করা যায়নি।');
                 return;
             }
-            if (data.instantActivation) {
-                setInstantUnlocked(true);
-                setSuccessMsg('🎉 পেমেন্ট তাৎক্ষণিক ভেরিফাই হয়েছে! আপনার American Pronunciation Practice (১১০ মডিউল) সম্পূর্ণ আনলক হয়েছে!');
-                onUnlocked?.();
-            } else {
-                setSuccessMsg(
-                    '✅ আপনার পেমেন্ট রিকোয়েস্ট জমা হয়েছে এবং অ্যাকাউন্ট লগইন হয়েছে! অ্যাডমিন যাচাইয়ের সাথে সাথেই সব ১১০টি মডিউল আনলক হয়ে যাবে।'
-                );
-            }
+            window.location.href = data.redirectUrl;
         } catch {
             setErrorMsg('নেটওয়ার্ক সমস্যা হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।');
         } finally {
@@ -112,7 +75,7 @@ export default function AmericanPronunciationPaymentSection({
                             ৳২৯৯ লাইফটাইম অ্যাক্সেস নিন
                         </h2>
                         <p className="text-xs sm:text-sm text-slate-600 mt-1">
-                            bKash Merchant, Nagad অথবা Rocket-এ পেমেন্ট করলেই স্টুডেন্ট অ্যাকাউন্ট তৈরি ও লগইন হবে।
+                            EPS অনলাইন গেটওয়ের মাধ্যমে Visa/Mastercard, bKash, Nagad, Rocket বা ব্যাংকে পেমেন্ট করলেই সাথে সাথে কোর্স আনলক হবে।
                         </p>
                     </div>
 
@@ -135,118 +98,22 @@ export default function AmericanPronunciationPaymentSection({
 
                     <div className="space-y-2.5">
                         <p className="text-xs font-black text-slate-700 uppercase tracking-wide">
-                            পেমেন্ট মাধ্যম বেছে নিন:
+                            অনলাইন পেমেন্ট (EPS Gateway):
                         </p>
-                        <div className="grid grid-cols-2 sm:grid-cols-2 gap-2">
-                            <button
-                                type="button"
-                                onClick={() => setPaymentMethod('eps')}
-                                className={`col-span-2 rounded-xl border-2 p-2.5 text-left transition cursor-pointer flex items-center justify-between gap-2 ${
-                                    paymentMethod === 'eps'
-                                        ? 'border-emerald-600 bg-emerald-50'
-                                        : 'border-slate-200 bg-white hover:border-emerald-300'
-                                }`}
-                            >
-                                <div>
-                                    <p className="text-xs font-black text-emerald-800">⚡ Pay Online via EPS Gateway</p>
-                                    <p className="text-[10px] font-bold text-slate-600">Visa/Mastercard · bKash · Nagad · Rocket · Bank</p>
-                                </div>
-                                <img
-                                    src="/images/eps/checkout-pay-with-eps.png"
-                                    alt="Pay with EPS"
-                                    className="h-7 w-auto rounded object-contain shrink-0"
-                                />
-                            </button>
-
-                            <button
-                                type="button"
-                                onClick={() => setPaymentMethod('bkash')}
-                                className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer ${
-                                    paymentMethod === 'bkash'
-                                        ? 'border-pink-600 bg-pink-50'
-                                        : 'border-slate-200 bg-white hover:border-pink-300'
-                                }`}
-                            >
-                                <p className="text-xs font-black text-pink-700">bKash</p>
-                                <p className="text-[10px] font-bold text-slate-600">Merchant · অটো</p>
-                            </button>
-
-                            <button
-                                type="button"
-                                onClick={() => setPaymentMethod('nagad')}
-                                className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer ${
-                                    paymentMethod === 'nagad'
-                                        ? 'border-amber-600 bg-amber-50'
-                                        : 'border-slate-200 bg-white hover:border-amber-300'
-                                }`}
-                            >
-                                <p className="text-xs font-black text-amber-800">Nagad</p>
-                                <p className="text-[10px] font-bold text-slate-600">Send Money</p>
-                            </button>
-
-                            <button
-                                type="button"
-                                onClick={() => setPaymentMethod('rocket')}
-                                className={`col-span-2 rounded-xl border-2 p-2.5 text-left transition cursor-pointer ${
-                                    paymentMethod === 'rocket'
-                                        ? 'border-purple-600 bg-purple-50'
-                                        : 'border-slate-200 bg-white hover:border-purple-300'
-                                }`}
-                            >
-                                <p className="text-xs font-black text-purple-800">Rocket / Upay</p>
-                                <p className="text-[10px] font-bold text-slate-600">Send Money</p>
-                            </button>
+                        <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 space-y-2 text-xs text-emerald-950">
+                            <div className="flex items-center justify-between gap-2">
+                                <span className="font-black text-emerald-800 uppercase">Instant Online Checkout</span>
+                                <span className="font-black text-emerald-700">৳{payableAmount}</span>
+                            </div>
+                            <p>
+                                কোনো Transaction ID টাইপ করতে হবে না! ফর্ম সাবমিট করলে নিরাপদ <strong>EPS গেটওয়ে</strong> খুলবে — কার্ড, বিকাশ, নগদ, রকেট বা ব্যাংকে পেমেন্ট করলেই সাথে সাথে কোর্স আনলক হবে।
+                            </p>
+                            <img
+                                src="/images/eps/checkout-pay-with-eps.png"
+                                alt="EPS Checkout"
+                                className="w-full max-w-xs h-auto rounded-lg border border-emerald-200 bg-white p-1"
+                            />
                         </div>
-
-                        {paymentMethod === 'eps' && (
-                            <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 space-y-2 text-xs text-emerald-950">
-                                <div className="flex items-center justify-between gap-2">
-                                    <span className="font-black text-emerald-800 uppercase">Instant Online Checkout</span>
-                                    <span className="font-black text-emerald-700">৳{payableAmount}</span>
-                                </div>
-                                <p>
-                                    কোনো Transaction ID টাইপ করতে হবে না! ফর্ম সাবমিট করলে নিরাপদ <strong>EPS গেটওয়ে</strong> খুলবে — কার্ড, বিকাশ, নগদ বা ব্যাংকে পেমেন্ট করলেই সাথে সাথে কোর্স আনলক হবে।
-                                </p>
-                                <img
-                                    src="/images/eps/checkout-pay-with-eps.png"
-                                    alt="EPS Checkout"
-                                    className="w-full max-w-xs h-auto rounded-lg border border-emerald-200 bg-white p-1"
-                                />
-                            </div>
-                        )}
-
-                        {paymentMethod === 'bkash' && (
-                            <div className="rounded-2xl border border-pink-200 bg-pink-50 p-4 space-y-1.5 text-xs text-slate-800">
-                                <div className="flex items-center justify-between gap-2">
-                                    <span className="font-black text-pink-700 uppercase">bKash Merchant Number</span>
-                                    <span className="text-lg font-black text-pink-700 tracking-wide">01965056156</span>
-                                </div>
-                                <p>
-                                    ১. বিকাশ App-এর <strong>&quot;Make Payment&quot;</strong> অথবা <strong>*247#</strong> ডায়াল করে <strong>Payment</strong>-এ যান।
-                                </p>
-                                <p>
-                                    ২. নম্বর <strong>01965056156</strong> ও পরিমাণ <strong>৳{payableAmount}</strong> দিয়ে পেমেন্ট করুন।
-                                </p>
-                                <p className="flex items-center gap-1 font-bold text-emerald-800 pt-1">
-                                    <Zap size={13} className="text-emerald-600 shrink-0" />
-                                    <span>SMS-এর Transaction ID দিলে সাথে সাথে/যাচাইয়ে কোর্স আনলক হবে!</span>
-                                </p>
-                            </div>
-                        )}
-
-                        {(paymentMethod === 'nagad' || paymentMethod === 'rocket') && (
-                            <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 space-y-1.5 text-xs text-amber-950">
-                                <div className="flex items-center justify-between gap-2">
-                                    <span className="font-black uppercase">
-                                        {paymentMethod === 'nagad' ? 'Nagad Personal' : 'Rocket / Upay Personal'}
-                                    </span>
-                                    <span className="text-lg font-black text-red-700 tracking-wide">01714740430</span>
-                                </div>
-                                <p>
-                                    <strong>01714740430</strong> নম্বরে <strong>৳{payableAmount}</strong> Send Money করে নিচের ফর্মে Transaction ID (TxID) দিন।
-                                </p>
-                            </div>
-                        )}
                     </div>
 
                     <div className="rounded-xl bg-slate-50 border border-slate-200 p-3 flex flex-wrap items-center justify-between gap-2 text-xs">
@@ -276,11 +143,6 @@ export default function AmericanPronunciationPaymentSection({
                             <div className="flex flex-wrap justify-center gap-3 pt-2">
                                 <Link
                                     href="/dashboard/american-pronunciation"
-                                    onClick={() => {
-                                        if (instantUnlocked && typeof window !== 'undefined') {
-                                            window.location.href = '/dashboard/american-pronunciation';
-                                        }
-                                    }}
                                     className="rounded-xl bg-red-600 hover:bg-red-700 text-white px-5 py-3 text-xs font-black transition"
                                 >
                                     American Pronunciation স্টুডিও খুলুন →
@@ -360,32 +222,14 @@ export default function AmericanPronunciationPaymentSection({
                                 </div>
                             </div>
 
-                            {paymentMethod !== 'eps' && (
-                                <div>
-                                    <label className="block text-xs font-bold text-slate-700 mb-1">
-                                        {paymentMethod.toUpperCase()} Transaction ID (TxID) *
-                                    </label>
-                                    <input
-                                        type="text"
-                                        required
-                                        value={transactionId}
-                                        onChange={(e) => setTransactionId(e.target.value)}
-                                        placeholder="যেমন: BKA8X92K10"
-                                        className="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-bold uppercase outline-none focus:border-red-500"
-                                    />
-                                </div>
-                            )}
-
                             <button
                                 type="submit"
                                 disabled={submitting}
-                                className="w-full rounded-2xl bg-red-600 hover:bg-red-700 text-white py-3.5 text-sm font-black shadow-md transition cursor-pointer disabled:opacity-60"
+                                className="w-full rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white py-3.5 text-sm font-black shadow-md transition cursor-pointer disabled:opacity-60"
                             >
                                 {submitting
                                     ? 'প্রসেস হচ্ছে...'
-                                    : paymentMethod === 'eps'
-                                      ? '⚡ EPS দিয়ে ৳২৯৯ অনলাইন পেমেন্ট করুন →'
-                                      : '✅ ৳২৯৯ পেমেন্ট কনফার্ম ও কোর্স আনলক করুন →'}
+                                    : '⚡ EPS দিয়ে ৳২৯৯ অনলাইন পেমেন্ট করুন →'}
                             </button>
 
                             <div className="flex items-center justify-center gap-2 text-[11px] text-slate-500 font-bold">

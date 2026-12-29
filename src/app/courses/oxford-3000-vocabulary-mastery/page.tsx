@@ -16,18 +16,29 @@ import {
 } from 'lucide-react';
 
 type BuyPlan = 'digital' | 'printed_book';
+type PaymentChannel = 'eps' | 'cod';
 
 export default function Oxford3000LandingPage() {
     const [buyPlan, setBuyPlan] = useState<BuyPlan>('digital');
+    const [paymentChannel, setPaymentChannel] = useState<PaymentChannel>('eps');
     const [name, setName] = useState('');
     const [phone, setPhone] = useState('');
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
     const [address, setAddress] = useState('');
-    const [transactionId, setTransactionId] = useState('');
     const [submitting, setSubmitting] = useState(false);
     const [errorMsg, setErrorMsg] = useState('');
     const [successMsg, setSuccessMsg] = useState('');
+
+    const payableAmount = buyPlan === 'digital' ? 149 : 400;
+
+    const switchBuyPlan = (plan: BuyPlan) => {
+        setBuyPlan(plan);
+        setErrorMsg('');
+        if (plan === 'digital' && paymentChannel === 'cod') {
+            setPaymentChannel('eps');
+        }
+    };
 
     const handlePurchase = async (e: React.FormEvent) => {
         e.preventDefault();
@@ -39,11 +50,6 @@ export default function Oxford3000LandingPage() {
             return;
         }
 
-        if (buyPlan === 'digital' && !transactionId.trim()) {
-            setErrorMsg('০১৭১৪৭৪০৪৩০ নম্বরে ৳১৪৯ টাকা সেন্ড মানি করে Transaction ID (TxID) দিন।');
-            return;
-        }
-
         if (buyPlan === 'printed_book' && !address.trim()) {
             setErrorMsg('প্রিন্টেড বই ডেলিভারির সম্পূর্ণ ঠিকানা দিন।');
             return;
@@ -51,57 +57,59 @@ export default function Oxford3000LandingPage() {
 
         setSubmitting(true);
         try {
-            if (buyPlan === 'digital') {
-                const res = await fetch('/api/subscription/request', {
+            if (paymentChannel === 'eps') {
+                const res = await fetch('/api/payment/eps/init', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({
-                        name: name.trim(),
-                        email: email.trim(),
-                        password: password.trim() || '123456',
-                        transactionId: transactionId.trim().toUpperCase(),
-                        amount: 149,
+                        kind: buyPlan === 'digital' ? 'subscription' : 'book_order',
                         plan: 'oxford_3000',
-                    }),
-                });
-                const data = await res.json();
-                if (!res.ok) {
-                    setErrorMsg(data.error || 'অর্ডার জমা দেওয়া যায়নি।');
-                } else {
-                    if (data.instantActivation && typeof window !== 'undefined') {
-                        localStorage.setItem('lcbd_activated', '1');
-                    }
-                    setSuccessMsg(
-                        data.instantActivation
-                            ? '🎉 পেমেন্ট ভেরিফাই হয়েছে! আপনার Oxford 3000™ App আনলক হয়ে গেছে!'
-                            : '✅ আপনার পেমেন্ট অনুরোধ জমা হয়েছে ও অ্যাকাউন্ট লগইন হয়েছে! যাচাইয়ের পরপরই App ও কোড স্বয়ংক্রিয়ভাবে আনলক হবে।'
-                    );
-                }
-            } else {
-                const res = await fetch('/api/book-orders', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        bookId: '',
-                        bookSlug: '3000-words',
-                        bookTitle: 'শিখতেই হবে ৩০০০ শব্দ (Printed Book + Free App Code)',
-                        digitalProductId: 'oxford_3000',
+                        amount: payableAmount,
                         customerName: name.trim(),
-                        phone: phone.trim(),
-                        email: email.trim(),
+                        customerEmail: email.trim(),
+                        customerPhone: phone.trim(),
                         password: password.trim() || '123456',
-                        address: address.trim(),
-                        totalAmount: 400,
+                        address: buyPlan === 'printed_book' ? address.trim() : 'Online App Access',
+                        bookSlug: '3000-words',
+                        bookTitle: buyPlan === 'printed_book' ? 'শিখতেই হবে ৩০০০ শব্দ (Printed Book + Free App Code)' : '',
+                        productName:
+                            buyPlan === 'digital'
+                                ? 'Oxford 3000 Digital App (Lifetime)'
+                                : 'Oxford 3000 Printed Book + Free App Code',
                     }),
                 });
                 const data = await res.json();
-                if (!res.ok) {
-                    setErrorMsg(data.error || 'বই অর্ডার করা যায়নি।');
-                } else {
-                    setSuccessMsg(
-                        '✅ ছাপানো বইয়ের অর্ডার সফল হয়েছে এবং আপনার অ্যাকাউন্ট লগইন হয়েছে! বই ডেলিভারির সাথে সাথে Oxford 3000 App-ও আনলক হবে।'
-                    );
+                if (!res.ok || !data.redirectUrl) {
+                    setErrorMsg(data.error || 'EPS পেমেন্ট গেটওয়ে চালু করা যায়নি।');
+                    return;
                 }
+                window.location.href = data.redirectUrl;
+                return;
+            }
+
+            const res = await fetch('/api/book-orders', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    bookId: '',
+                    bookSlug: '3000-words',
+                    bookTitle: 'শিখতেই হবে ৩০০০ শব্দ (Printed Book + Free App Code)',
+                    digitalProductId: 'oxford_3000',
+                    customerName: name.trim(),
+                    phone: phone.trim(),
+                    email: email.trim(),
+                    password: password.trim() || '123456',
+                    address: `${address.trim()} [Payment: Cash on Delivery]`,
+                    totalAmount: 400,
+                }),
+            });
+            const data = await res.json();
+            if (!res.ok) {
+                setErrorMsg(data.error || 'বই অর্ডার করা যায়নি।');
+            } else {
+                setSuccessMsg(
+                    '✅ ছাপানো বইয়ের অর্ডার সফল হয়েছে এবং আপনার অ্যাকাউন্ট লগইন হয়েছে! বই ডেলিভারির সাথে সাথে Oxford 3000 App-ও আনলক হবে।'
+                );
             }
         } catch {
             setErrorMsg('নেটওয়ার্ক সমস্যা হয়েছে। আবার চেষ্টা করুন।');
@@ -255,7 +263,7 @@ export default function Oxford3000LandingPage() {
                             <div className="space-y-3">
                                 <button
                                     type="button"
-                                    onClick={() => setBuyPlan('digital')}
+                                    onClick={() => switchBuyPlan('digital')}
                                     className={`w-full text-left rounded-2xl border-2 p-4 transition cursor-pointer ${
                                         buyPlan === 'digital'
                                             ? 'border-red-600 bg-red-50/50 shadow-sm'
@@ -275,7 +283,7 @@ export default function Oxford3000LandingPage() {
 
                                 <button
                                     type="button"
-                                    onClick={() => setBuyPlan('printed_book')}
+                                    onClick={() => switchBuyPlan('printed_book')}
                                     className={`w-full text-left rounded-2xl border-2 p-4 transition cursor-pointer ${
                                         buyPlan === 'printed_book'
                                             ? 'border-indigo-600 bg-indigo-50/50 shadow-sm'
@@ -294,11 +302,53 @@ export default function Oxford3000LandingPage() {
                                 </button>
                             </div>
 
-                            {buyPlan === 'digital' && (
-                                <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4 space-y-1.5 text-xs text-amber-950">
-                                    <p className="font-black">📲 পেমেন্ট নম্বর (bKash / Nagad / Rocket Personal):</p>
-                                    <p className="text-lg font-black text-red-700 tracking-wide">01714740430</p>
-                                    <p>৳১৪৯ টাকা Send Money করে নিচের ফর্মে Transaction ID (TxID) দিন।</p>
+                            <div className="space-y-2">
+                                <p className="text-xs font-black text-slate-700 uppercase tracking-wide">পেমেন্ট মাধ্যম:</p>
+                                <div className="grid grid-cols-1 gap-2">
+                                    <button
+                                        type="button"
+                                        onClick={() => setPaymentChannel('eps')}
+                                        className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer flex items-center justify-between gap-2 ${
+                                            paymentChannel === 'eps'
+                                                ? 'border-emerald-600 bg-emerald-50'
+                                                : 'border-slate-200 bg-white hover:border-emerald-300'
+                                        }`}
+                                    >
+                                        <div>
+                                            <p className="text-xs font-black text-emerald-800">⚡ Pay Online via EPS Gateway</p>
+                                            <p className="text-[10px] font-bold text-slate-600">Card · bKash · Nagad · Rocket · অটো আনলক</p>
+                                        </div>
+                                        <img
+                                            src="/images/eps/checkout-pay-with-eps.png"
+                                            alt="Pay with EPS"
+                                            className="h-7 w-auto rounded object-contain shrink-0"
+                                        />
+                                    </button>
+                                    {buyPlan === 'printed_book' && (
+                                        <button
+                                            type="button"
+                                            onClick={() => setPaymentChannel('cod')}
+                                            className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer ${
+                                                paymentChannel === 'cod'
+                                                    ? 'border-emerald-600 bg-emerald-50'
+                                                    : 'border-slate-200 bg-white hover:border-emerald-300'
+                                            }`}
+                                        >
+                                            <p className="text-xs font-black text-emerald-800">📦 Cash on Delivery (বই হাতে পেয়ে টাকা)</p>
+                                        </button>
+                                    )}
+                                </div>
+                            </div>
+
+                            {paymentChannel === 'eps' && (
+                                <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 space-y-2 text-xs text-emerald-950">
+                                    <p className="font-black text-emerald-800">⚡ EPS অনলাইন পেমেন্ট — ৳{payableAmount}</p>
+                                    <p>কোনো TxID ছাড়াই ফর্ম পূরণ করে সাবমিট করলে নিরাপদ EPS গেটওয়ে ওপেন হবে এবং পেমেন্টের পরপরই অটো আনলক হবে।</p>
+                                    <img
+                                        src="/images/eps/checkout-pay-with-eps.png"
+                                        alt="EPS Checkout"
+                                        className="w-full max-w-xs h-auto rounded-lg border border-emerald-200 bg-white p-1"
+                                    />
                                 </div>
                             )}
                         </div>
@@ -387,21 +437,7 @@ export default function Oxford3000LandingPage() {
                                         </div>
                                     </div>
 
-                                    {buyPlan === 'digital' ? (
-                                        <div>
-                                            <label className="block text-xs font-bold text-slate-700 mb-1">
-                                                bKash / Nagad / Rocket Transaction ID (TxID) *
-                                            </label>
-                                            <input
-                                                type="text"
-                                                required
-                                                value={transactionId}
-                                                onChange={(e) => setTransactionId(e.target.value)}
-                                                placeholder="যেমন: BKA8X92K10"
-                                                className="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-bold uppercase outline-none focus:border-red-500"
-                                            />
-                                        </div>
-                                    ) : (
+                                    {buyPlan === 'printed_book' && (
                                         <div>
                                             <label className="block text-xs font-bold text-slate-700 mb-1">
                                                 কুরিয়ার ডেলিভারি ঠিকানা (জেলা, থানা ও বাসা/রাস্তা) *
@@ -423,10 +459,10 @@ export default function Oxford3000LandingPage() {
                                         className="w-full rounded-2xl bg-red-600 hover:bg-red-700 text-white py-3.5 text-sm font-black shadow-md transition cursor-pointer disabled:opacity-60"
                                     >
                                         {submitting
-                                            ? 'অর্ডার জমা হচ্ছে...'
-                                            : buyPlan === 'digital'
-                                              ? '✅ ৳১৪৯ পেমেন্ট কনফার্ম ও আনলক করুন →'
-                                              : '📦 ৳৪০০ ছাপানো বই + ফ্রি App অর্ডার করুন →'}
+                                            ? 'প্রসেস হচ্ছে...'
+                                            : paymentChannel === 'eps'
+                                              ? `⚡ EPS দিয়ে ৳${payableAmount} অনলাইন পেমেন্ট করুন →`
+                                              : '📦 ৳৪০০ ছাপানো বই (Cash on Delivery) অর্ডার করুন →'}
                                     </button>
 
                                     <div className="flex items-center justify-center gap-2 text-[11px] text-slate-500 font-bold">

@@ -16,7 +16,7 @@ import {
 } from '../../../lib/homepageTypes';
 import Navbar from '../../../components/Navbar';
 
-type PaymentMethod = 'bkash' | 'nagad' | 'rocket' | 'later';
+type PaymentMethod = 'eps' | 'later';
 
 function CourseEnrollmentForm({
     courseTitle,
@@ -33,8 +33,7 @@ function CourseEnrollmentForm({
     const [whatsapp, setWhatsapp] = useState('');
     const [email, setEmail] = useState('');
     const [profession, setProfession] = useState('Student (শিক্ষার্থী)');
-    const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('bkash');
-    const [txId, setTxId] = useState('');
+    const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('eps');
     const [submitting, setSubmitting] = useState(false);
     const [error, setError] = useState('');
     const [admissionCode, setAdmissionCode] = useState('');
@@ -47,13 +46,33 @@ function CourseEnrollmentForm({
             setError('নাম, WhatsApp নম্বর ও ইমেইল পূরণ করুন।');
             return;
         }
-        if (paymentMethod !== 'later' && !txId.trim()) {
-            setError('পেমেন্ট করে Transaction ID দিন অথবা "পরে পেমেন্ট / সিট বুকিং" বেছে নিন।');
-            return;
-        }
 
         setSubmitting(true);
         try {
+            if (paymentMethod === 'eps') {
+                const res = await fetch('/api/payment/eps/init', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        kind: 'course_admission',
+                        plan: courseSlug || 'course_admission',
+                        amount: feeNumber,
+                        customerName: studentName.trim(),
+                        customerEmail: email.trim(),
+                        customerPhone: whatsapp.trim(),
+                        profession,
+                        productName: courseTitle,
+                    }),
+                });
+                const data = await res.json();
+                if (!res.ok || !data.redirectUrl) {
+                    setError(data.error || 'EPS পেমেন্ট গেটওয়ে চালু করা যায়নি।');
+                    return;
+                }
+                window.location.href = data.redirectUrl;
+                return;
+            }
+
             const res = await fetch('/api/course-admissions', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
@@ -66,8 +85,8 @@ function CourseEnrollmentForm({
                     courseSlug,
                     regularFee: regularFeeNumber,
                     fee: feeNumber,
-                    paymentMethod,
-                    txId: paymentMethod === 'later' ? 'Pending Payment' : txId.trim(),
+                    paymentMethod: 'later',
+                    txId: 'Pending Payment',
                 }),
             });
             const data = await res.json();
@@ -169,50 +188,55 @@ function CourseEnrollmentForm({
             </div>
 
             <div className="space-y-2">
-                <label className="block text-xs font-bold text-slate-700">পেমেন্ট মাধ্যম (Personal: 01714740430)</label>
-                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                    {[
-                        { id: 'bkash', label: 'bKash' },
-                        { id: 'nagad', label: 'Nagad' },
-                        { id: 'rocket', label: 'Rocket' },
-                        { id: 'later', label: 'পরে পেমেন্ট' },
-                    ].map((m) => (
-                        <button
-                            key={m.id}
-                            type="button"
-                            onClick={() => setPaymentMethod(m.id as PaymentMethod)}
-                            className={`rounded-xl border py-2 text-xs font-black cursor-pointer transition ${
-                                paymentMethod === m.id
-                                    ? 'border-red-600 bg-red-600 text-white'
-                                    : 'border-slate-300 bg-white text-slate-700'
-                            }`}
-                        >
-                            {m.label}
-                        </button>
-                    ))}
+                <label className="block text-xs font-bold text-slate-700">পেমেন্ট মাধ্যম নির্বাচন করুন:</label>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <button
+                        type="button"
+                        onClick={() => setPaymentMethod('eps')}
+                        className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer flex items-center justify-between gap-2 ${
+                            paymentMethod === 'eps'
+                                ? 'border-emerald-600 bg-emerald-50'
+                                : 'border-slate-300 bg-white text-slate-700 hover:border-emerald-300'
+                        }`}
+                    >
+                        <div>
+                            <p className="text-xs font-black text-emerald-800">⚡ Pay Online (EPS)</p>
+                            <p className="text-[10px] font-bold text-slate-600">Card · bKash · Nagad · Bank</p>
+                        </div>
+                        <img
+                            src="/images/eps/checkout-pay-with-eps.png"
+                            alt="Pay with EPS"
+                            className="h-6 w-auto rounded object-contain shrink-0"
+                        />
+                    </button>
+
+                    <button
+                        type="button"
+                        onClick={() => setPaymentMethod('later')}
+                        className={`rounded-xl border-2 p-2.5 text-left transition cursor-pointer ${
+                            paymentMethod === 'later'
+                                ? 'border-red-600 bg-red-600 text-white'
+                                : 'border-slate-300 bg-white text-slate-700 hover:border-red-300'
+                        }`}
+                    >
+                        <p className="text-xs font-black">পরে পেমেন্ট (সিট বুক)</p>
+                        <p className={`text-[10px] font-semibold ${paymentMethod === 'later' ? 'text-red-100' : 'text-slate-500'}`}>
+                            আগে আবেদন, পরে পেমেন্ট
+                        </p>
+                    </button>
                 </div>
             </div>
-
-            {paymentMethod !== 'later' && (
-                <div>
-                    <label className="block text-xs font-bold text-slate-700 mb-1">Transaction ID (TxID) *</label>
-                    <input
-                        type="text"
-                        required
-                        value={txId}
-                        onChange={(e) => setTxId(e.target.value)}
-                        placeholder="যেমন: BKA8X92K10"
-                        className="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm font-bold uppercase outline-none focus:border-red-500"
-                    />
-                </div>
-            )}
 
             <button
                 type="submit"
                 disabled={submitting}
                 className="w-full rounded-xl bg-red-600 hover:bg-red-700 text-white py-3 text-sm font-black transition cursor-pointer disabled:opacity-60"
             >
-                {submitting ? 'জমা হচ্ছে...' : '✅ সিট বুক ও ভর্তি কনফার্ম করুন →'}
+                {submitting
+                    ? 'জমা হচ্ছে...'
+                    : paymentMethod === 'eps'
+                      ? `⚡ EPS দিয়ে ৳${feeNumber.toLocaleString()} অনলাইন পেমেন্ট করুন →`
+                      : '✅ সিট বুক ও ভর্তি আবেদন জমা দিন →'}
             </button>
             <div className="flex items-center justify-center gap-1.5 text-[11px] font-bold text-slate-500">
                 <ShieldCheck size={14} className="text-emerald-600" />
