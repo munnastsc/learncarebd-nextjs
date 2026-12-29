@@ -776,7 +776,7 @@ export default function ReadingPronunciationCoursePage() {
                                         {submitting
                                             ? 'আবেদন জমা হচ্ছে...'
                                             : paymentMethod === 'eps'
-                                                ? '⚡ EPS দিয়ে ৳১,৫০০ পেমেন্ট ও ভর্তি সম্পন্ন করুন'
+                                                ? '⚡ ৳১,৫০০ পেমেন্ট ও ভর্তি সম্পন্ন করুন'
                                                 : paymentMethod === 'later'
                                                     ? 'সিট বুক করুন (৳১,৫০০ Offer লক)'
                                                     : 'ভর্তি আবেদন Submit করুন (৳১,৫০০)'}

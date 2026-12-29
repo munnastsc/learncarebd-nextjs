@@ -235,7 +235,7 @@ function CourseEnrollmentForm({
                 {submitting
                     ? 'জমা হচ্ছে...'
                     : paymentMethod === 'eps'
-                      ? `⚡ EPS দিয়ে ৳${feeNumber.toLocaleString()} অনলাইন পেমেন্ট করুন →`
+                      ? `⚡ ৳${feeNumber.toLocaleString()} অনলাইন পেমেন্ট করুন →`
                       : '✅ সিট বুক ও ভর্তি আবেদন জমা দিন →'}
             </button>
             <div className="flex items-center justify-center gap-1.5 text-[11px] font-bold text-slate-500">

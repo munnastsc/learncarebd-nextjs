@@ -461,7 +461,7 @@ export default function Oxford3000LandingPage() {
                                         {submitting
                                             ? 'প্রসেস হচ্ছে...'
                                             : paymentChannel === 'eps'
-                                              ? `⚡ EPS দিয়ে ৳${payableAmount} অনলাইন পেমেন্ট করুন →`
+                                              ? `⚡ ৳${payableAmount} অনলাইন পেমেন্ট করুন →`
                                               : '📦 ৳৪০০ ছাপানো বই (Cash on Delivery) অর্ডার করুন →'}
                                     </button>
 

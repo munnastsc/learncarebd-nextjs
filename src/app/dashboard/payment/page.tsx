@@ -375,7 +375,7 @@ function PaymentContent() {
                                     disabled={loading}
                                     className="w-full rounded-lg px-4 py-3 text-sm font-bold text-white bg-emerald-600 hover:bg-emerald-500 disabled:bg-slate-200 disabled:text-slate-400 disabled:cursor-not-allowed cursor-pointer"
                                 >
-                                    {loading ? 'প্রসেস হচ্ছে...' : `⚡ EPS দিয়ে ৳${plan.price} অনলাইন পেমেন্ট করুন →`}
+                                    {loading ? 'প্রসেস হচ্ছে...' : `⚡ ৳${plan.price} অনলাইন পেমেন্ট করুন →`}
                                 </button>
                             </div>
                         </form>

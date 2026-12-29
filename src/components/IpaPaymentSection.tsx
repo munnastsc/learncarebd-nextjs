@@ -375,7 +375,7 @@ export default function IpaPaymentSection({ onUnlocked: _onUnlocked }: IpaPaymen
                                 {submitting
                                     ? 'প্রসেস হচ্ছে...'
                                     : paymentMethod === 'eps'
-                                      ? `⚡ EPS দিয়ে ৳${payableAmount} অনলাইন পেমেন্ট করুন →`
+                                      ? `⚡ ৳${payableAmount} অনলাইন পেমেন্ট করুন →`
                                       : '📦 ৳৫৫০ প্রিন্টেড বই (Cash on Delivery) অর্ডার করুন →'}
                             </button>
 

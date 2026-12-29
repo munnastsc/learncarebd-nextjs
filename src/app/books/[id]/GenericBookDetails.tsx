@@ -593,7 +593,7 @@ export default function GenericBookDetails({ book }: { book: any }) {
                                     {loading
                                         ? 'অর্ডার প্রসেস হচ্ছে...'
                                         : paymentChannel === 'eps'
-                                          ? `⚡ EPS দিয়ে ৳${payableAmount} অনলাইন পেমেন্ট করুন →`
+                                          ? `⚡ ৳${payableAmount} অনলাইন পেমেন্ট করুন →`
                                           : `📦 ৳${payableAmount} হার্ডকপি (Cash on Delivery) অর্ডার করুন →`}
                                 </button>
                             </form>

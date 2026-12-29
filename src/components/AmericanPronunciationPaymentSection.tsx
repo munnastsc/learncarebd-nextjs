@@ -229,7 +229,7 @@ export default function AmericanPronunciationPaymentSection({
                             >
                                 {submitting
                                     ? 'প্রসেস হচ্ছে...'
-                                    : '⚡ EPS দিয়ে ৳২৯৯ অনলাইন পেমেন্ট করুন →'}
+                                    : '⚡ ৳২৯৯ অনলাইন পেমেন্ট করুন →'}
                             </button>
 
                             <div className="flex items-center justify-center gap-2 text-[11px] text-slate-500 font-bold">
