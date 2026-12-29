@@ -94,22 +94,32 @@ const PHASE_FILTERS = [
     { id: 'phase-4', label: '4 · Fluency & Stress' },
 ];
 
-const CDN_BASE = (process.env.NEXT_PUBLIC_AMERICAN_PRONUNCIATION_CDN_URL || '').replace(/\/$/, '');
+const CDN_BASE = (
+    process.env.NEXT_PUBLIC_AMERICAN_PRONUNCIATION_CDN_URL ||
+    'https://raw.githubusercontent.com/munnastsc/learncarebd-nextjs/american-pron-media'
+).replace(/\/$/, '');
 const PROGRESS_KEY = 'learncare_american_pron_completed_v1';
 
 function buildCdnUrl(key: string | null | undefined): string | null {
     if (!key) return null;
     const cleanKey = key.replace(/^\//, '');
-    if (CDN_BASE) return `${CDN_BASE}/${cleanKey}`;
-    // Serve bundled demo MP3/MP4 audio & videos locally for Free Demo modules (m001, m002)
+    // Prefer bundled local demo MP3/MP4 for Free Demo modules when custom CDN env is unset
     if (
+        !process.env.NEXT_PUBLIC_AMERICAN_PRONUNCIATION_CDN_URL &&
         (cleanKey.startsWith('american-pronunciation/m001/') ||
             cleanKey.startsWith('american-pronunciation/m002/')) &&
         /\.(mp3|mp4)$/i.test(cleanKey)
     ) {
         return `/data/american-pronunciation/demo-media/${cleanKey.replace(/^american-pronunciation\//, '')}`;
     }
-    return null;
+    return `${CDN_BASE}/${cleanKey}`;
+}
+
+function formatSec(sec: number): string {
+    if (!Number.isFinite(sec) || sec < 0) return '0:00';
+    const m = Math.floor(sec / 60);
+    const s = Math.floor(sec % 60);
+    return `${m}:${String(s).padStart(2, '0')}`;
 }
 
 function speakAmerican(text: string, rate = 0.9, onEnd?: () => void) {
@@ -159,11 +169,22 @@ export default function AmericanPronunciationDashboardPage() {
     const [practiceTab, setPracticeTab] = useState<PracticeTab>('practice');
     const [completedIds, setCompletedIds] = useState<string[]>([]);
 
-    // Audio player state (supports R2 MP3 + Pause/Resume + US Speech fallback)
+    // Audio player state (supports CDN MP3 + Guided Auto-Word-Shift + Pause/Resume)
     const audioRef = useRef<HTMLAudioElement | null>(null);
     const [audioState, setAudioState] = useState<'idle' | 'playing' | 'paused'>('idle');
+    const [audioMode, setAudioMode] = useState<'none' | 'mp3' | 'guided'>('none');
     const [audioRate, setAudioRate] = useState<0.75 | 1.0>(1.0);
     const [activeSpeakLabel, setActiveSpeakLabel] = useState('');
+    const [audioProgress, setAudioProgress] = useState<{ cur: number; dur: number }>({ cur: 0, dur: 0 });
+    const [autoWordShift, setAutoWordShift] = useState(true);
+    const [highlightedItemKey, setHighlightedItemKey] = useState<string | null>(null);
+
+    const guidedTokenRef = useRef(0);
+    const guidedTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+    const guidedQueueRef = useRef<Array<{ key: string; text: string; tab: PracticeTab }>>([]);
+    const guidedIdxRef = useRef(0);
+    const guidedRateRef = useRef<0.75 | 1.0>(1.0);
+    const guidedPausedRef = useRef(false);
 
     // AI Shadowing state
     const [shadowTarget, setShadowTarget] = useState('');
@@ -210,6 +231,12 @@ export default function AmericanPronunciationDashboardPage() {
     }, []);
 
     const stopAllAudio = useCallback(() => {
+        guidedTokenRef.current++;
+        guidedPausedRef.current = false;
+        if (guidedTimerRef.current) {
+            clearTimeout(guidedTimerRef.current);
+            guidedTimerRef.current = null;
+        }
         if (audioRef.current) {
             audioRef.current.pause();
             audioRef.current.currentTime = 0;
@@ -219,7 +246,10 @@ export default function AmericanPronunciationDashboardPage() {
             window.speechSynthesis.cancel();
         }
         setAudioState('idle');
+        setAudioMode('none');
         setActiveSpeakLabel('');
+        setAudioProgress({ cur: 0, dur: 0 });
+        setHighlightedItemKey(null);
     }, []);
 
     // Load active module JSON on demand (only ~7KB per module)
@@ -298,72 +328,160 @@ export default function AmericanPronunciationDashboardPage() {
         });
     };
 
-    const playLessonAudio = (lesson: LessonItem, rate: 0.75 | 1.0) => {
-        stopAllAudio();
-        setAudioRate(rate);
-        const mp3Url = buildCdnUrl(lesson.audioR2Key);
+    const buildLessonSequence = useCallback((lesson: LessonItem) => {
+        const seq: Array<{ key: string; text: string; tab: PracticeTab }> = [];
+        lesson.minimalPairs.forEach((p, idx) => {
+            seq.push({ key: `pair-${idx}-left`, text: p.left, tab: 'practice' });
+            seq.push({ key: `pair-${idx}-right`, text: p.right, tab: 'practice' });
+        });
+        lesson.practiceWords.forEach((w, idx) => {
+            seq.push({ key: `word-${idx}`, text: w, tab: 'practice' });
+        });
+        lesson.practiceSentences.forEach((s, idx) => {
+            seq.push({ key: `sent-${idx}`, text: s, tab: 'sentences' });
+        });
+        return seq;
+    }, []);
 
-        if (mp3Url) {
-            const audio = new Audio(mp3Url);
-            audio.playbackRate = rate;
-            audioRef.current = audio;
-            setAudioState('playing');
-            setActiveSpeakLabel(lesson.audioTitle || lesson.title);
+    // Smooth auto-scroll whenever highlightedItemKey updates during playback
+    useEffect(() => {
+        if (!highlightedItemKey || !autoWordShift) return;
+        const el = document.querySelector(`[data-auto-key="${highlightedItemKey}"]`);
+        if (el) {
+            el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    }, [highlightedItemKey, autoWordShift]);
 
-            audio.onended = () => {
-                if (audioRef.current === audio) audioRef.current = null;
-                setAudioState('idle');
-            };
-            audio.onerror = () => {
-                if (audioRef.current === audio) audioRef.current = null;
-                // Fallback to speaking extracted lesson content
-                const fallbackScript = [
-                    lesson.title,
-                    ...lesson.practiceWords.slice(0, 12),
-                    ...lesson.practiceSentences.slice(0, 6),
-                ]
-                    .filter(Boolean)
-                    .join('. ');
-                if (fallbackScript) {
-                    setAudioState('playing');
-                    setActiveSpeakLabel(`${lesson.title} (US Voice)`);
-                    speakAmerican(fallbackScript, rate, () => setAudioState('idle'));
-                } else {
-                    setAudioState('idle');
-                }
-            };
-            audio.play().catch(() => {
-                if (audio.onerror) audio.onerror(new Event('error'));
-            });
+    const stepGuidedSequence = useCallback((token: number) => {
+        if (token !== guidedTokenRef.current || guidedPausedRef.current) return;
+        const queue = guidedQueueRef.current;
+        const idx = guidedIdxRef.current;
+        if (idx >= queue.length) {
+            setAudioState('idle');
+            setAudioMode('none');
+            setActiveSpeakLabel('');
+            setHighlightedItemKey(null);
             return;
         }
+        const item = queue[idx];
+        setHighlightedItemKey(item.key);
+        setPracticeTab(item.tab);
+        setActiveSpeakLabel(`Word ${idx + 1}/${queue.length}: "${item.text.slice(0, 32)}${item.text.length > 32 ? '...' : ''}"`);
 
-        // Direct interactive US Speech fallback when R2 CDN URL is not yet attached
-        const speechScript = [
-            lesson.title,
-            ...lesson.minimalPairs.slice(0, 10).map((p) => `${p.left}. ${p.right}`),
-            ...lesson.practiceWords.slice(0, 14),
-            ...lesson.practiceSentences.slice(0, 6),
-        ]
-            .filter(Boolean)
-            .join('. ');
+        speakAmerican(item.text, guidedRateRef.current, () => {
+            if (token !== guidedTokenRef.current || guidedPausedRef.current) return;
+            guidedTimerRef.current = setTimeout(() => {
+                if (token !== guidedTokenRef.current || guidedPausedRef.current) return;
+                guidedIdxRef.current = idx + 1;
+                stepGuidedSequence(token);
+            }, 340);
+        });
+    }, []);
 
-        if (speechScript) {
-            setAudioState('playing');
-            setActiveSpeakLabel(`${lesson.title} (US Voice)`);
-            speakAmerican(speechScript, rate, () => setAudioState('idle'));
+    const startGuidedReadAll = (lesson: LessonItem, rate: 0.75 | 1.0, startFromKey?: string) => {
+        const seq = buildLessonSequence(lesson);
+        if (seq.length === 0) return;
+        stopAllAudio();
+        const token = ++guidedTokenRef.current;
+        guidedPausedRef.current = false;
+        guidedQueueRef.current = seq;
+        const foundIdx = startFromKey ? seq.findIndex((x) => x.key === startFromKey) : 0;
+        guidedIdxRef.current = foundIdx >= 0 ? foundIdx : 0;
+        guidedRateRef.current = rate;
+        setAudioRate(rate);
+        setAudioMode('guided');
+        setAudioState('playing');
+        stepGuidedSequence(token);
+    };
+
+    const playStandaloneAudio = (url: string, title: string, rate: 0.75 | 1.0, syncSeq?: Array<{ key: string; text: string; tab: PracticeTab }>) => {
+        stopAllAudio();
+        setAudioRate(rate);
+        const audio = new Audio(url);
+        audio.playbackRate = rate;
+        audioRef.current = audio;
+        setAudioMode('mp3');
+        setAudioState('playing');
+        setActiveSpeakLabel(title);
+
+        audio.ontimeupdate = () => {
+            const cur = audio.currentTime || 0;
+            const dur = audio.duration || 0;
+            setAudioProgress({ cur, dur });
+            if (syncSeq && syncSeq.length > 0 && dur > 0) {
+                const ratio = Math.min(0.999, Math.max(0, cur / dur));
+                const idx = Math.floor(ratio * syncSeq.length);
+                const item = syncSeq[idx];
+                if (item) {
+                    setHighlightedItemKey(item.key);
+                }
+            }
+        };
+
+        audio.onended = () => {
+            if (audioRef.current === audio) audioRef.current = null;
+            setAudioState('idle');
+            setAudioMode('none');
+            setHighlightedItemKey(null);
+            setAudioProgress({ cur: 0, dur: 0 });
+        };
+
+        audio.onerror = () => {
+            if (audioRef.current === audio) audioRef.current = null;
+            if (syncSeq && syncSeq.length > 0) {
+                guidedTokenRef.current++;
+                guidedPausedRef.current = false;
+                guidedQueueRef.current = syncSeq;
+                guidedIdxRef.current = 0;
+                guidedRateRef.current = rate;
+                setAudioMode('guided');
+                setAudioState('playing');
+                stepGuidedSequence(guidedTokenRef.current);
+            } else {
+                setAudioState('idle');
+                setAudioMode('none');
+            }
+        };
+
+        audio.play().catch(() => {
+            if (audio.onerror) audio.onerror(new Event('error'));
+        });
+    };
+
+    const playLessonAudio = (lesson: LessonItem, rate: 0.75 | 1.0) => {
+        const seq = buildLessonSequence(lesson);
+        const mp3Url = buildCdnUrl(lesson.audioR2Key);
+        if (mp3Url) {
+            playStandaloneAudio(mp3Url, lesson.audioTitle || lesson.title, rate, seq);
+            return;
         }
+        startGuidedReadAll(lesson, rate);
     };
 
     const togglePauseResume = () => {
         if (audioState === 'playing') {
-            if (audioRef.current && !audioRef.current.paused) {
+            if (audioMode === 'guided') {
+                guidedPausedRef.current = true;
+                if (guidedTimerRef.current) {
+                    clearTimeout(guidedTimerRef.current);
+                    guidedTimerRef.current = null;
+                }
+                if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+                    window.speechSynthesis.cancel();
+                }
+            } else if (audioRef.current && !audioRef.current.paused) {
                 audioRef.current.pause();
             } else if (typeof window !== 'undefined' && window.speechSynthesis.speaking) {
                 window.speechSynthesis.pause();
             }
             setAudioState('paused');
         } else if (audioState === 'paused') {
+            if (audioMode === 'guided') {
+                guidedPausedRef.current = false;
+                setAudioState('playing');
+                stepGuidedSequence(guidedTokenRef.current);
+                return;
+            }
             if (audioRef.current) {
                 audioRef.current.play().catch(() => {});
             } else if (typeof window !== 'undefined' && window.speechSynthesis.paused) {
@@ -852,9 +970,21 @@ export default function AmericanPronunciationDashboardPage() {
                                             </button>
                                             <button
                                                 type="button"
+                                                onClick={() => startGuidedReadAll(activeLesson, audioRate)}
+                                                className="inline-flex items-center gap-1 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white px-3 py-2 text-xs font-black transition cursor-pointer"
+                                                title="প্রতিটি শব্দ ও বাক্য হাইলাইট করে একে একে পড়ে শোনাবে"
+                                            >
+                                                ✨ সব শব্দ পড়ুন (Auto-Shift)
+                                            </button>
+                                            <button
+                                                type="button"
                                                 onClick={togglePauseResume}
                                                 disabled={audioState === 'idle'}
-                                                className="inline-flex items-center gap-1 rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs font-black text-slate-800 disabled:opacity-45 transition cursor-pointer"
+                                                className={`inline-flex items-center gap-1 rounded-xl px-3 py-2 text-xs font-black transition cursor-pointer ${
+                                                    audioState === 'paused'
+                                                        ? 'bg-emerald-600 text-white'
+                                                        : 'border border-slate-300 bg-white text-slate-800 disabled:opacity-45'
+                                                }`}
                                             >
                                                 {audioState === 'paused' ? <Play size={13} /> : <Pause size={13} />}
                                                 {audioState === 'paused' ? 'Resume' : 'Pause'}
@@ -868,6 +998,18 @@ export default function AmericanPronunciationDashboardPage() {
                                                     <Square size={12} /> Stop
                                                 </button>
                                             )}
+                                            <button
+                                                type="button"
+                                                onClick={() => setAutoWordShift((v) => !v)}
+                                                className={`inline-flex items-center gap-1 rounded-xl px-2.5 py-2 text-[11px] font-black border transition cursor-pointer ${
+                                                    autoWordShift
+                                                        ? 'border-emerald-300 bg-emerald-50 text-emerald-800'
+                                                        : 'border-slate-200 bg-white text-slate-500'
+                                                }`}
+                                                title="অডিওর সাথে শব্দে শব্দে অটো-ফোকাস ও স্ক্রল"
+                                            >
+                                                🎯 Auto-Shift: {autoWordShift ? 'ON' : 'OFF'}
+                                            </button>
                                             {buildCdnUrl(activeLesson.pdfR2Key) && (
                                                 <a
                                                     href={buildCdnUrl(activeLesson.pdfR2Key) || '#'}
@@ -880,6 +1022,23 @@ export default function AmericanPronunciationDashboardPage() {
                                             )}
                                         </div>
                                     </div>
+
+                                    {audioMode === 'mp3' && audioProgress.dur > 0 && (
+                                        <div className="space-y-1 px-1">
+                                            <div className="flex items-center justify-between text-[11px] font-bold text-slate-500">
+                                                <span>🎧 অডিও প্রোগ্রেস</span>
+                                                <span>
+                                                    {formatSec(audioProgress.cur)} / {formatSec(audioProgress.dur)}
+                                                </span>
+                                            </div>
+                                            <div className="h-2 rounded-full bg-slate-200 overflow-hidden">
+                                                <div
+                                                    className="h-full bg-red-600 transition-all duration-200"
+                                                    style={{ width: `${Math.min(100, (audioProgress.cur / audioProgress.dur) * 100)}%` }}
+                                                />
+                                            </div>
+                                        </div>
+                                    )}
 
                                     {/* Practice Sub-Tabs */}
                                     <div className="flex flex-wrap gap-2 border-b border-slate-200 pb-3">
@@ -913,28 +1072,48 @@ export default function AmericanPronunciationDashboardPage() {
                                                         Minimal Pairs (পাশাপাশি দুটি শব্দের উচ্চারণ পার্থক্য ট্যাপ করে শুনুন)
                                                     </h4>
                                                     <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
-                                                        {activeLesson.minimalPairs.map((pair, pIdx) => (
-                                                            <div
-                                                                key={`${pair.left}-${pair.right}-${pIdx}`}
-                                                                className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-2.5 flex items-center justify-between gap-2"
-                                                            >
-                                                                <button
-                                                                    type="button"
-                                                                    onClick={() => speakAmerican(pair.left, 0.85)}
-                                                                    className="flex-1 rounded-xl bg-white hover:bg-sky-50 border border-slate-200 py-2 px-2.5 text-center text-sm font-black text-slate-900 transition cursor-pointer"
+                                                        {activeLesson.minimalPairs.map((pair, pIdx) => {
+                                                            const lKey = `pair-${pIdx}-left`;
+                                                            const rKey = `pair-${pIdx}-right`;
+                                                            return (
+                                                                <div
+                                                                    key={`${pair.left}-${pair.right}-${pIdx}`}
+                                                                    className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-2.5 flex items-center justify-between gap-2"
                                                                 >
-                                                                    🔊 {pair.left}
-                                                                </button>
-                                                                <span className="text-[10px] font-black text-slate-400">VS</span>
-                                                                <button
-                                                                    type="button"
-                                                                    onClick={() => speakAmerican(pair.right, 0.85)}
-                                                                    className="flex-1 rounded-xl bg-white hover:bg-amber-50 border border-slate-200 py-2 px-2.5 text-center text-sm font-black text-red-700 transition cursor-pointer"
-                                                                >
-                                                                    🔊 {pair.right}
-                                                                </button>
-                                                            </div>
-                                                        ))}
+                                                                    <button
+                                                                        type="button"
+                                                                        data-auto-key={lKey}
+                                                                        onClick={() => {
+                                                                            setHighlightedItemKey(lKey);
+                                                                            speakAmerican(pair.left, 0.85);
+                                                                        }}
+                                                                        className={`flex-1 rounded-xl border py-2 px-2.5 text-center text-sm font-black transition cursor-pointer ${
+                                                                            highlightedItemKey === lKey
+                                                                                ? 'border-red-600 bg-red-600 text-white ring-2 ring-red-300 shadow-sm scale-[1.03]'
+                                                                                : 'bg-white hover:bg-sky-50 border-slate-200 text-slate-900'
+                                                                        }`}
+                                                                    >
+                                                                        🔊 {pair.left}
+                                                                    </button>
+                                                                    <span className="text-[10px] font-black text-slate-400">VS</span>
+                                                                    <button
+                                                                        type="button"
+                                                                        data-auto-key={rKey}
+                                                                        onClick={() => {
+                                                                            setHighlightedItemKey(rKey);
+                                                                            speakAmerican(pair.right, 0.85);
+                                                                        }}
+                                                                        className={`flex-1 rounded-xl border py-2 px-2.5 text-center text-sm font-black transition cursor-pointer ${
+                                                                            highlightedItemKey === rKey
+                                                                                ? 'border-red-600 bg-red-600 text-white ring-2 ring-red-300 shadow-sm scale-[1.03]'
+                                                                                : 'bg-white hover:bg-amber-50 border-slate-200 text-red-700'
+                                                                        }`}
+                                                                    >
+                                                                        🔊 {pair.right}
+                                                                    </button>
+                                                                </div>
+                                                            );
+                                                        })}
                                                     </div>
                                                 </div>
                                             )}
@@ -949,17 +1128,29 @@ export default function AmericanPronunciationDashboardPage() {
                                                     </p>
                                                 ) : (
                                                     <div className="flex flex-wrap gap-2">
-                                                        {activeLesson.practiceWords.map((w, wIdx) => (
-                                                            <button
-                                                                key={`${w}-${wIdx}`}
-                                                                type="button"
-                                                                onClick={() => speakAmerican(w, 0.85)}
-                                                                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-[#FAF9F6] hover:border-red-400 hover:bg-red-50/40 px-3 py-2 text-xs sm:text-sm font-bold text-slate-900 transition cursor-pointer"
-                                                            >
-                                                                <Volume2 size={13} className="text-red-600" />
-                                                                {w}
-                                                            </button>
-                                                        ))}
+                                                        {activeLesson.practiceWords.map((w, wIdx) => {
+                                                            const wKey = `word-${wIdx}`;
+                                                            const isHi = highlightedItemKey === wKey;
+                                                            return (
+                                                                <button
+                                                                    key={`${w}-${wIdx}`}
+                                                                    type="button"
+                                                                    data-auto-key={wKey}
+                                                                    onClick={() => {
+                                                                        setHighlightedItemKey(wKey);
+                                                                        speakAmerican(w, 0.85);
+                                                                    }}
+                                                                    className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs sm:text-sm font-bold transition cursor-pointer ${
+                                                                        isHi
+                                                                            ? 'border-red-600 bg-red-600 text-white ring-2 ring-red-300 shadow-sm scale-105'
+                                                                            : 'border-slate-200 bg-[#FAF9F6] hover:border-red-400 hover:bg-red-50/40 text-slate-900'
+                                                                    }`}
+                                                                >
+                                                                    <Volume2 size={13} className={isHi ? 'text-amber-300' : 'text-red-600'} />
+                                                                    {w}
+                                                                </button>
+                                                            );
+                                                        })}
                                                     </div>
                                                 )}
                                             </div>
@@ -974,45 +1165,68 @@ export default function AmericanPronunciationDashboardPage() {
                                                     এই PDF লেসনে আলাদা বাক্য নেই — Words & Minimal Pairs এবং Rules ট্যাব অনুশীলন করুন।
                                                 </p>
                                             ) : (
-                                                activeLesson.practiceSentences.map((sent, sIdx) => (
-                                                    <div
-                                                        key={sIdx}
-                                                        className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
-                                                    >
-                                                        <p className="text-sm font-bold text-slate-900 leading-relaxed">
-                                                            <span className="text-red-600 font-black mr-2">{sIdx + 1}.</span>
-                                                            {sent}
-                                                        </p>
-                                                        <div className="flex flex-wrap items-center gap-1.5 shrink-0">
-                                                            <button
-                                                                type="button"
-                                                                onClick={() => speakAmerican(sent, 0.72)}
-                                                                className="rounded-lg bg-amber-100 text-amber-900 hover:bg-amber-200 px-2.5 py-1.5 text-[11px] font-black cursor-pointer"
-                                                            >
-                                                                🐢 0.72x
-                                                            </button>
-                                                            <button
-                                                                type="button"
-                                                                onClick={() => speakAmerican(sent, 0.98)}
-                                                                className="rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 px-2.5 py-1.5 text-[11px] font-black cursor-pointer"
-                                                            >
-                                                                ▶ 1.0x
-                                                            </button>
-                                                            <button
-                                                                type="button"
-                                                                onClick={() => {
-                                                                    setPracticeTab('shadowing');
-                                                                    setShadowTarget(sent);
-                                                                    setShadowHeard('');
-                                                                    setShadowScore(null);
-                                                                }}
-                                                                className="rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 px-2.5 py-1.5 text-[11px] font-black cursor-pointer"
-                                                            >
-                                                                🎙️ বলুন
-                                                            </button>
+                                                activeLesson.practiceSentences.map((sent, sIdx) => {
+                                                    const sKey = `sent-${sIdx}`;
+                                                    const isHi = highlightedItemKey === sKey;
+                                                    return (
+                                                        <div
+                                                            key={sIdx}
+                                                            data-auto-key={sKey}
+                                                            className={`rounded-2xl border p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 transition ${
+                                                                isHi
+                                                                    ? 'border-red-600 bg-red-50/80 ring-2 ring-red-200 shadow-sm'
+                                                                    : 'border-slate-200 bg-[#FAF9F6]'
+                                                            }`}
+                                                        >
+                                                            <p className="text-sm font-bold text-slate-900 leading-relaxed">
+                                                                <span className="text-red-600 font-black mr-2">{sIdx + 1}.</span>
+                                                                {sent}
+                                                            </p>
+                                                            <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+                                                                <button
+                                                                    type="button"
+                                                                    onClick={() => {
+                                                                        setHighlightedItemKey(sKey);
+                                                                        speakAmerican(sent, 0.72);
+                                                                    }}
+                                                                    className="rounded-lg bg-amber-100 text-amber-900 hover:bg-amber-200 px-2.5 py-1.5 text-[11px] font-black cursor-pointer"
+                                                                >
+                                                                    🐢 0.72x
+                                                                </button>
+                                                                <button
+                                                                    type="button"
+                                                                    onClick={() => {
+                                                                        setHighlightedItemKey(sKey);
+                                                                        speakAmerican(sent, 0.98);
+                                                                    }}
+                                                                    className="rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 px-2.5 py-1.5 text-[11px] font-black cursor-pointer"
+                                                                >
+                                                                    ▶ 1.0x
+                                                                </button>
+                                                                <button
+                                                                    type="button"
+                                                                    onClick={() => startGuidedReadAll(activeLesson, audioRate, sKey)}
+                                                                    className="rounded-lg bg-slate-900 text-white hover:bg-slate-800 px-2.5 py-1.5 text-[11px] font-black cursor-pointer"
+                                                                    title="এই বাক্য থেকে একটানা পরেরগুলো পড়া শুরু করুন"
+                                                                >
+                                                                    ⏭ এখান থেকে
+                                                                </button>
+                                                                <button
+                                                                    type="button"
+                                                                    onClick={() => {
+                                                                        setPracticeTab('shadowing');
+                                                                        setShadowTarget(sent);
+                                                                        setShadowHeard('');
+                                                                        setShadowScore(null);
+                                                                    }}
+                                                                    className="rounded-lg bg-indigo-600 text-white hover:bg-indigo-700 px-2.5 py-1.5 text-[11px] font-black cursor-pointer"
+                                                                >
+                                                                    🎙️ বলুন
+                                                                </button>
+                                                            </div>
                                                         </div>
-                                                    </div>
-                                                ))
+                                                    );
+                                                })
                                             )}
                                         </div>
                                     )}
@@ -1131,6 +1345,38 @@ export default function AmericanPronunciationDashboardPage() {
                                             </div>
                                         </div>
                                     )}
+                                </section>
+                            )}
+
+                            {/* Standalone Extra Audio Tracks (if any MP3 in module didn't share a PDF filename) */}
+                            {currentDetail.extraAudio && currentDetail.extraAudio.length > 0 && (
+                                <section className="rounded-3xl border border-slate-200 bg-white p-5 shadow-2xs space-y-3">
+                                    <h3 className="text-xs font-black text-slate-700 uppercase flex items-center gap-1.5">
+                                        <Headphones size={14} className="text-red-600" />
+                                        এই মডিউলের অতিরিক্ত প্র্যাকটিস অডিও ({currentDetail.extraAudio.length})
+                                    </h3>
+                                    <div className="grid sm:grid-cols-2 gap-2.5">
+                                        {currentDetail.extraAudio.map((ea, idx) => {
+                                            const eaUrl = buildCdnUrl(ea.audioR2Key);
+                                            return (
+                                                <div
+                                                    key={idx}
+                                                    className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-3 flex items-center justify-between gap-2"
+                                                >
+                                                    <p className="text-xs font-bold text-slate-800 truncate">{ea.title}</p>
+                                                    {eaUrl && (
+                                                        <button
+                                                            type="button"
+                                                            onClick={() => playStandaloneAudio(eaUrl, ea.title, audioRate)}
+                                                            className="shrink-0 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-1.5 text-[11px] font-black cursor-pointer"
+                                                        >
+                                                            ▶ শুনুন
+                                                        </button>
+                                                    )}
+                                                </div>
+                                            );
+                                        })}
+                                    </div>
                                 </section>
                             )}
 
