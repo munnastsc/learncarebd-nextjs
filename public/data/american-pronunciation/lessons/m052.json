@@ -1,1 +1,858 @@
-{"id":"m052","order":53,"folderName":"52 IH + VS + EE","title":"IH VS EE","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[{"id":"m052-v1","title":"aaae sound","r2Key":"american-pronunciation/m052/video-01-aaae-sound.mp4"},{"id":"m052-v2","title":"iee sound","r2Key":"american-pronunciation/m052/video-02-iee-sound.mp4"}],"lessons":[{"id":"m052-l1","title":"“IH” vs. “EE” Minimal Pairs","pdfR2Key":"american-pronunciation/m052/pdf-01-part-three-ih-vs-ee-minimal-pairs.pdf","audioR2Key":"american-pronunciation/m052/01-part-three-ih-vs-ee-minimal-pairs.mp3","audioTitle":"PART THREE IH VS EE MINIMAL PAIRS","rules":[],"minimalPairs":[{"left":"Bid","right":"bead"},{"left":"bin","right":"bean"},{"left":"bit","right":"beat"},{"left":"bitch","right":"beach"},{"left":"biz","right":"bees"},{"left":"cyst","right":"ceased"},{"left":"chick","right":"cheek"},{"left":"chip","right":"cheap"},{"left":"crick","right":"creek"},{"left":"did","right":"deed"},{"left":"dip","right":"deep"},{"left":"fill","right":"feel"},{"left":"finned","right":"fiend"},{"left":"fist","right":"feast"},{"left":"fit","right":"feet"},{"left":"fizz","right":"fees"},{"left":"flit","right":"fleet"},{"left":"gin","right":"gene"},{"left":"gip","right":"jeep"},{"left":"grid","right":"greed"},{"left":"grin","right":"green"},{"left":"hid","right":"heed"},{"left":"hill","right":"he’ll"},{"left":"hip","right":"heap"},{"left":"his","right":"he’s"},{"left":"hit","right":"heat"},{"left":"ill","right":"eel"},{"left":"it","right":"eat"},{"left":"itch","right":"each"},{"left":"kid","right":"keyed"},{"left":"knit","right":"neat"},{"left":"lick","right":"leak"},{"left":"lip","right":"leap"},{"left":"live","right":"leave"},{"left":"mill","right":"meal"},{"left":"mitt","right":"meet"}],"practiceWords":["Bid","bead","bin","bean","bit","beat","bitch","beach","biz","bees","cyst","ceased","chick","cheek","chip","cheap","crick","creek","did","deed","dip","deep","fill","feel","finned","fiend","fist","feast","fit","feet","fizz","fees","flit","fleet","gin","gene","gip","jeep","grid","greed","grin","green","hid","heed","hill","he’ll","hip","heap"],"practiceSentences":[],"rawPreview":"“IH” vs. “EE” Minimal Pairs\n// “IH” /i/ “EE”\nBid bead\nbin bean\nbit beat\nbitch beach\nbiz bees\ncyst ceased\nchick cheek\nchip cheap\ncrick creek\ndid deed\ndip deep\nfill feel\nfinned fiend\nfist feast\nfit feet\nfizz fees\nflit fleet\ngin gene\ngip jeep\ngrid greed\ngrin green\nhid heed\nhill he’ll\nhip heap\nhis he’s\nhit heat"}],"extraAudio":[]}
+{
+  "id": "m052",
+  "order": 53,
+  "folderName": "52 IH + VS + EE",
+  "title": "IH VS EE",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m052-v1",
+      "title": "aaae sound",
+      "r2Key": "american-pronunciation/m052/video-01-aaae-sound.mp4"
+    },
+    {
+      "id": "m052-v2",
+      "title": "iee sound",
+      "r2Key": "american-pronunciation/m052/video-02-iee-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m052-l1",
+      "title": "“IH” vs. “EE” Minimal Pairs",
+      "pdfR2Key": "american-pronunciation/m052/pdf-01-part-three-ih-vs-ee-minimal-pairs.pdf",
+      "audioR2Key": "american-pronunciation/m052/01-part-three-ih-vs-ee-minimal-pairs.mp3",
+      "audioTitle": "PART THREE IH VS EE MINIMAL PAIRS",
+      "rules": [],
+      "minimalPairs": [
+        {
+          "left": "Bid",
+          "right": "bead"
+        },
+        {
+          "left": "bin",
+          "right": "bean"
+        },
+        {
+          "left": "bit",
+          "right": "beat"
+        },
+        {
+          "left": "bitch",
+          "right": "beach"
+        },
+        {
+          "left": "biz",
+          "right": "bees"
+        },
+        {
+          "left": "cyst",
+          "right": "ceased"
+        },
+        {
+          "left": "chick",
+          "right": "cheek"
+        },
+        {
+          "left": "chip",
+          "right": "cheap"
+        },
+        {
+          "left": "crick",
+          "right": "creek"
+        },
+        {
+          "left": "did",
+          "right": "deed"
+        },
+        {
+          "left": "dip",
+          "right": "deep"
+        },
+        {
+          "left": "fill",
+          "right": "feel"
+        },
+        {
+          "left": "finned",
+          "right": "fiend"
+        },
+        {
+          "left": "fist",
+          "right": "feast"
+        },
+        {
+          "left": "fit",
+          "right": "feet"
+        },
+        {
+          "left": "fizz",
+          "right": "fees"
+        },
+        {
+          "left": "flit",
+          "right": "fleet"
+        },
+        {
+          "left": "gin",
+          "right": "gene"
+        },
+        {
+          "left": "gip",
+          "right": "jeep"
+        },
+        {
+          "left": "grid",
+          "right": "greed"
+        },
+        {
+          "left": "grin",
+          "right": "green"
+        },
+        {
+          "left": "hid",
+          "right": "heed"
+        },
+        {
+          "left": "hill",
+          "right": "he’ll"
+        },
+        {
+          "left": "hip",
+          "right": "heap"
+        },
+        {
+          "left": "his",
+          "right": "he’s"
+        },
+        {
+          "left": "hit",
+          "right": "heat"
+        },
+        {
+          "left": "ill",
+          "right": "eel"
+        },
+        {
+          "left": "it",
+          "right": "eat"
+        },
+        {
+          "left": "itch",
+          "right": "each"
+        },
+        {
+          "left": "kid",
+          "right": "keyed"
+        },
+        {
+          "left": "knit",
+          "right": "neat"
+        },
+        {
+          "left": "lick",
+          "right": "leak"
+        },
+        {
+          "left": "lip",
+          "right": "leap"
+        },
+        {
+          "left": "live",
+          "right": "leave"
+        },
+        {
+          "left": "mill",
+          "right": "meal"
+        },
+        {
+          "left": "mitt",
+          "right": "meet"
+        }
+      ],
+      "practiceWords": [
+        "Bid",
+        "bead",
+        "bin",
+        "bean",
+        "bit",
+        "beat",
+        "bitch",
+        "beach",
+        "biz",
+        "bees",
+        "cyst",
+        "ceased",
+        "chick",
+        "cheek",
+        "chip",
+        "cheap",
+        "crick",
+        "creek",
+        "did",
+        "deed",
+        "dip",
+        "deep",
+        "fill",
+        "feel",
+        "finned",
+        "fiend",
+        "fist",
+        "feast",
+        "fit",
+        "feet",
+        "fizz",
+        "fees",
+        "flit",
+        "fleet",
+        "gin",
+        "gene",
+        "gip",
+        "jeep",
+        "grid",
+        "greed",
+        "grin",
+        "green",
+        "hid",
+        "heed",
+        "hill",
+        "he’ll",
+        "hip",
+        "heap"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "“IH” vs. “EE” Minimal Pairs\n// “IH” /i/ “EE”\nBid bead\nbin bean\nbit beat\nbitch beach\nbiz bees\ncyst ceased\nchick cheek\nchip cheap\ncrick creek\ndid deed\ndip deep\nfill feel\nfinned fiend\nfist feast\nfit feet\nfizz fees\nflit fleet\ngin gene\ngip jeep\ngrid greed\ngrin green\nhid heed\nhill he’ll\nhip heap\nhis he’s\nhit heat",
+      "audioSync": [
+        {
+          "t": 4.04,
+          "e": 8.81,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 9.65,
+          "e": 14.42,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 15.26,
+          "e": 20.03,
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 20.88,
+          "e": 25.65,
+          "keys": [
+            "pair-1-right",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 26.49,
+          "e": 31.26,
+          "keys": [
+            "pair-2-left",
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 32.1,
+          "e": 36.87,
+          "keys": [
+            "pair-2-right",
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 37.71,
+          "e": 42.48,
+          "keys": [
+            "pair-3-left",
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.32,
+          "e": 48.09,
+          "keys": [
+            "pair-3-right",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.93,
+          "e": 53.7,
+          "keys": [
+            "pair-4-left",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 54.55,
+          "e": 59.32,
+          "keys": [
+            "pair-4-right",
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 60.16,
+          "e": 64.93,
+          "keys": [
+            "pair-5-left",
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.77,
+          "e": 70.54,
+          "keys": [
+            "pair-5-right",
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 71.38,
+          "e": 76.15,
+          "keys": [
+            "pair-6-left",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 76.99,
+          "e": 81.76,
+          "keys": [
+            "pair-6-right",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 82.61,
+          "e": 87.38,
+          "keys": [
+            "pair-7-left",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 88.22,
+          "e": 92.99,
+          "keys": [
+            "pair-7-right",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 93.83,
+          "e": 98.6,
+          "keys": [
+            "pair-8-left",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 99.44,
+          "e": 104.21,
+          "keys": [
+            "pair-8-right",
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 105.05,
+          "e": 109.82,
+          "keys": [
+            "pair-9-left",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 110.66,
+          "e": 115.43,
+          "keys": [
+            "pair-9-right",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 116.28,
+          "e": 121.05,
+          "keys": [
+            "pair-10-left",
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 121.89,
+          "e": 126.66,
+          "keys": [
+            "pair-10-right",
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.5,
+          "e": 132.27,
+          "keys": [
+            "pair-11-left",
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 133.11,
+          "e": 137.88,
+          "keys": [
+            "pair-11-right",
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 138.72,
+          "e": 143.49,
+          "keys": [
+            "pair-12-left",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 144.34,
+          "e": 149.11,
+          "keys": [
+            "pair-12-right",
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 149.95,
+          "e": 154.72,
+          "keys": [
+            "pair-13-left",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 155.56,
+          "e": 160.33,
+          "keys": [
+            "pair-13-right",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 161.17,
+          "e": 165.94,
+          "keys": [
+            "pair-14-left",
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 166.78,
+          "e": 171.55,
+          "keys": [
+            "pair-14-right",
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 172.39,
+          "e": 177.16,
+          "keys": [
+            "pair-15-left",
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 178.01,
+          "e": 182.78,
+          "keys": [
+            "pair-15-right",
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 183.62,
+          "e": 188.39,
+          "keys": [
+            "pair-16-left",
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 189.23,
+          "e": 194.0,
+          "keys": [
+            "pair-16-right",
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 194.84,
+          "e": 199.61,
+          "keys": [
+            "pair-17-left",
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 200.45,
+          "e": 205.22,
+          "keys": [
+            "pair-17-right",
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 206.06,
+          "e": 210.84,
+          "keys": [
+            "pair-18-left",
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 211.68,
+          "e": 216.45,
+          "keys": [
+            "pair-18-right",
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 217.29,
+          "e": 222.06,
+          "keys": [
+            "pair-19-left",
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 222.9,
+          "e": 227.67,
+          "keys": [
+            "pair-19-right",
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 228.51,
+          "e": 233.28,
+          "keys": [
+            "pair-20-left",
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 234.12,
+          "e": 238.89,
+          "keys": [
+            "pair-20-right",
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 239.74,
+          "e": 244.51,
+          "keys": [
+            "pair-21-left",
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 245.35,
+          "e": 250.12,
+          "keys": [
+            "pair-21-right",
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 250.96,
+          "e": 255.73,
+          "keys": [
+            "pair-22-left",
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 256.57,
+          "e": 261.34,
+          "keys": [
+            "pair-22-right",
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 262.18,
+          "e": 266.95,
+          "keys": [
+            "pair-23-left",
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 267.79,
+          "e": 272.56,
+          "keys": [
+            "pair-23-right",
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 273.41,
+          "e": 278.18,
+          "keys": [
+            "pair-24-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 279.02,
+          "e": 283.79,
+          "keys": [
+            "pair-24-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 284.63,
+          "e": 289.4,
+          "keys": [
+            "pair-25-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 290.24,
+          "e": 295.01,
+          "keys": [
+            "pair-25-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 295.85,
+          "e": 300.62,
+          "keys": [
+            "pair-26-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 301.47,
+          "e": 306.24,
+          "keys": [
+            "pair-26-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 307.08,
+          "e": 311.85,
+          "keys": [
+            "pair-27-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 312.69,
+          "e": 317.46,
+          "keys": [
+            "pair-27-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 318.3,
+          "e": 323.07,
+          "keys": [
+            "pair-28-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 323.91,
+          "e": 328.68,
+          "keys": [
+            "pair-28-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 329.52,
+          "e": 334.29,
+          "keys": [
+            "pair-29-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 335.14,
+          "e": 339.91,
+          "keys": [
+            "pair-29-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 340.75,
+          "e": 345.52,
+          "keys": [
+            "pair-30-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 346.36,
+          "e": 351.13,
+          "keys": [
+            "pair-30-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 351.97,
+          "e": 356.74,
+          "keys": [
+            "pair-31-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 357.58,
+          "e": 362.35,
+          "keys": [
+            "pair-31-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 363.2,
+          "e": 367.97,
+          "keys": [
+            "pair-32-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 368.81,
+          "e": 373.58,
+          "keys": [
+            "pair-32-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 374.42,
+          "e": 379.19,
+          "keys": [
+            "pair-33-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 380.03,
+          "e": 384.8,
+          "keys": [
+            "pair-33-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 385.64,
+          "e": 390.41,
+          "keys": [
+            "pair-34-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 391.25,
+          "e": 396.02,
+          "keys": [
+            "pair-34-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 396.87,
+          "e": 401.64,
+          "keys": [
+            "pair-35-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 402.48,
+          "e": 407.25,
+          "keys": [
+            "pair-35-right"
+          ],
+          "tab": "practice"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

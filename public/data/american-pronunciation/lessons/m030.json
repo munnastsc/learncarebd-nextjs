@@ -1,1 +1,1062 @@
-{"id":"m030","order":31,"folderName":"30 L VS N","title":"L VS N","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।","isFreeDemo":false,"videos":[{"id":"m030-v1","title":"l sound","r2Key":"american-pronunciation/m030/video-01-l-sound.mp4"},{"id":"m030-v2","title":"N sound","r2Key":"american-pronunciation/m030/video-02-n-sound.mp4"}],"lessons":[{"id":"m030-l1","title":"N vs. L Minimal Pair Words","pdfR2Key":"american-pronunciation/m030/pdf-01-part-two-l-vs-n-minimal-pair-words.pdf","audioR2Key":"american-pronunciation/m030/01-part-two-l-vs-n-minimal-pair-words-power-point-audio.mp3","audioTitle":"PART TWO L VS N MINIMAL PAIR WORDS POWER POINT AUDIO","rules":[],"minimalPairs":[{"left":"no","right":"low"},{"left":"name","right":"lame"},{"left":"nap","right":"lap"},{"left":"neigh","right":"lay"},{"left":"net","right":"let"},{"left":"nice","right":"lice"},{"left":"night","right":"light"},{"left":"nine","right":"line"},{"left":"nip","right":"lip"},{"left":"knife","right":"life"},{"left":"knock","right":"lock"},{"left":"knot","right":"lot"},{"left":"barren","right":"barrel"},{"left":"Ben","right":"bell"},{"left":"bin","right":"bill"},{"left":"bone","right":"bowl"},{"left":"bun","right":"bull"},{"left":"chin","right":"chill"},{"left":"coin","right":"coil"},{"left":"con","right":"call"},{"left":"cone","right":"coal"},{"left":"dean","right":"deal"},{"left":"dawn","right":"doll"},{"left":"done","right":"dull"},{"left":"earn","right":"Earl"},{"left":"even","right":"evil"},{"left":"fin","right":"fill"},{"left":"fun","right":"full"},{"left":"gin","right":"Jill"},{"left":"gun","right":"gull"},{"left":"hen","right":"hell"},{"left":"hun","right":"hull"},{"left":"inn","right":"ill"},{"left":"Jane","right":"jail"},{"left":"Jen","right":"jell"},{"left":"keen","right":"keel"}],"practiceWords":["no","low","name","lame","nap","lap","neigh","lay","net","let","nice","lice","night","light","nine","line","nip","lip","knife","life","knock","lock","knot","lot","barren","barrel","Ben","bell","bin","bill","bone","bowl","bun","bull","chin","chill","coin","coil","con","call","cone","coal","dean","deal","dawn","doll","done","dull"],"practiceSentences":[],"rawPreview":"N vs. L Minimal Pair Words\nno low\nname lame\nnap lap\nneigh lay\nnet let\nnice lice\nnight light\nnine line\nnip lip\nknife life\nknock lock\nknot lot\nbarren barrel\nBen bell\nbin bill\nbone bowl\nbun bull\nchin chill\ncoin coil\ncon call\ncone coal\ndean deal\ndawn doll\ndone dull\nearn Earl\neven evil\nfin fill"},{"id":"m030-l2","title":"L vs. N Minimal Pair Sentences","pdfR2Key":"american-pronunciation/m030/pdf-02-part-two-l-vs-n-minimal-pair-sentences.pdf","audioR2Key":"american-pronunciation/m030/02-part-two-l-vs-n-minimal-pair-sentences-power-point-audio.mp3","audioTitle":"PART TWO L VS N MINIMAL PAIR SENTENCES POWER POINT AUDIO","rules":[],"minimalPairs":[],"practiceWords":["Dawn","lost","her","doll","Tell","me","ten","stories"],"practiceSentences":["There is no way I will go that low","I wish I didn’t have such a lame name","My dog took a nap on my lap","Let the net do the work","There is nothing nice about lice","Turn on the night light","There are nine people in line","This knife saved my life","Knock on the door. It’s locked.","I do not know a lot about knots","Earl earns a lot of money","Even evil people have basic rights","I am done dressing in dull colors","Jill will only drink gin and tonic","Everyone at the inn was ill","Jane went to jail for three years","Just put the mail in the main mailbox","Put all of the reports on the desk","When you do it well, you will know","We will win the next championship"],"rawPreview":"L vs. N Minimal Pair Sentences\nThere is no way I will go that low\nI wish I didn’t have such a lame name\nMy dog took a nap on my lap\nLet the net do the work\nThere is nothing nice about lice\nTurn on the night light\nThere are nine people in line\nThis knife saved my life\nKnock on the door. It’s locked.\nI do not know a lot about knots\nDawn lost her doll\nEarl earns a lot of money\nEven evil people have basic rights\nI am done dressing in dull colors\nJill will only drink gin and tonic\nEveryone at the inn was ill\nJane went to jail for three years\nJust put the mail in the main mailbox\nPut all of the reports on the desk\nTell me ten stories\nWhen you do it well, you will know\nWe will win the next championship"}],"extraAudio":[]}
+{
+  "id": "m030",
+  "order": 31,
+  "folderName": "30 L VS N",
+  "title": "L VS N",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m030-v1",
+      "title": "l sound",
+      "r2Key": "american-pronunciation/m030/video-01-l-sound.mp4"
+    },
+    {
+      "id": "m030-v2",
+      "title": "N sound",
+      "r2Key": "american-pronunciation/m030/video-02-n-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m030-l1",
+      "title": "N vs. L Minimal Pair Words",
+      "pdfR2Key": "american-pronunciation/m030/pdf-01-part-two-l-vs-n-minimal-pair-words.pdf",
+      "audioR2Key": "american-pronunciation/m030/01-part-two-l-vs-n-minimal-pair-words-power-point-audio.mp3",
+      "audioTitle": "PART TWO L VS N MINIMAL PAIR WORDS POWER POINT AUDIO",
+      "rules": [],
+      "minimalPairs": [
+        {
+          "left": "no",
+          "right": "low"
+        },
+        {
+          "left": "name",
+          "right": "lame"
+        },
+        {
+          "left": "nap",
+          "right": "lap"
+        },
+        {
+          "left": "neigh",
+          "right": "lay"
+        },
+        {
+          "left": "net",
+          "right": "let"
+        },
+        {
+          "left": "nice",
+          "right": "lice"
+        },
+        {
+          "left": "night",
+          "right": "light"
+        },
+        {
+          "left": "nine",
+          "right": "line"
+        },
+        {
+          "left": "nip",
+          "right": "lip"
+        },
+        {
+          "left": "knife",
+          "right": "life"
+        },
+        {
+          "left": "knock",
+          "right": "lock"
+        },
+        {
+          "left": "knot",
+          "right": "lot"
+        },
+        {
+          "left": "barren",
+          "right": "barrel"
+        },
+        {
+          "left": "Ben",
+          "right": "bell"
+        },
+        {
+          "left": "bin",
+          "right": "bill"
+        },
+        {
+          "left": "bone",
+          "right": "bowl"
+        },
+        {
+          "left": "bun",
+          "right": "bull"
+        },
+        {
+          "left": "chin",
+          "right": "chill"
+        },
+        {
+          "left": "coin",
+          "right": "coil"
+        },
+        {
+          "left": "con",
+          "right": "call"
+        },
+        {
+          "left": "cone",
+          "right": "coal"
+        },
+        {
+          "left": "dean",
+          "right": "deal"
+        },
+        {
+          "left": "dawn",
+          "right": "doll"
+        },
+        {
+          "left": "done",
+          "right": "dull"
+        },
+        {
+          "left": "earn",
+          "right": "Earl"
+        },
+        {
+          "left": "even",
+          "right": "evil"
+        },
+        {
+          "left": "fin",
+          "right": "fill"
+        },
+        {
+          "left": "fun",
+          "right": "full"
+        },
+        {
+          "left": "gin",
+          "right": "Jill"
+        },
+        {
+          "left": "gun",
+          "right": "gull"
+        },
+        {
+          "left": "hen",
+          "right": "hell"
+        },
+        {
+          "left": "hun",
+          "right": "hull"
+        },
+        {
+          "left": "inn",
+          "right": "ill"
+        },
+        {
+          "left": "Jane",
+          "right": "jail"
+        },
+        {
+          "left": "Jen",
+          "right": "jell"
+        },
+        {
+          "left": "keen",
+          "right": "keel"
+        }
+      ],
+      "practiceWords": [
+        "no",
+        "low",
+        "name",
+        "lame",
+        "nap",
+        "lap",
+        "neigh",
+        "lay",
+        "net",
+        "let",
+        "nice",
+        "lice",
+        "night",
+        "light",
+        "nine",
+        "line",
+        "nip",
+        "lip",
+        "knife",
+        "life",
+        "knock",
+        "lock",
+        "knot",
+        "lot",
+        "barren",
+        "barrel",
+        "Ben",
+        "bell",
+        "bin",
+        "bill",
+        "bone",
+        "bowl",
+        "bun",
+        "bull",
+        "chin",
+        "chill",
+        "coin",
+        "coil",
+        "con",
+        "call",
+        "cone",
+        "coal",
+        "dean",
+        "deal",
+        "dawn",
+        "doll",
+        "done",
+        "dull"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "N vs. L Minimal Pair Words\nno low\nname lame\nnap lap\nneigh lay\nnet let\nnice lice\nnight light\nnine line\nnip lip\nknife life\nknock lock\nknot lot\nbarren barrel\nBen bell\nbin bill\nbone bowl\nbun bull\nchin chill\ncoin coil\ncon call\ncone coal\ndean deal\ndawn doll\ndone dull\nearn Earl\neven evil\nfin fill",
+      "audioSync": [
+        {
+          "t": 5.7,
+          "e": 9.3,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 9.93,
+          "e": 13.53,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 14.17,
+          "e": 17.77,
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 18.4,
+          "e": 22.0,
+          "keys": [
+            "pair-1-right",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 22.64,
+          "e": 26.24,
+          "keys": [
+            "pair-2-left",
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 26.87,
+          "e": 30.47,
+          "keys": [
+            "pair-2-right",
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 31.11,
+          "e": 34.71,
+          "keys": [
+            "pair-3-left",
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.34,
+          "e": 38.94,
+          "keys": [
+            "pair-3-right",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 39.58,
+          "e": 43.18,
+          "keys": [
+            "pair-4-left",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.81,
+          "e": 47.41,
+          "keys": [
+            "pair-4-right",
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.05,
+          "e": 51.65,
+          "keys": [
+            "pair-5-left",
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 52.28,
+          "e": 55.88,
+          "keys": [
+            "pair-5-right",
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 56.52,
+          "e": 60.12,
+          "keys": [
+            "pair-6-left",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 60.75,
+          "e": 64.35,
+          "keys": [
+            "pair-6-right",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 64.99,
+          "e": 68.59,
+          "keys": [
+            "pair-7-left",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 69.22,
+          "e": 72.82,
+          "keys": [
+            "pair-7-right",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 73.46,
+          "e": 77.06,
+          "keys": [
+            "pair-8-left",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 77.69,
+          "e": 81.29,
+          "keys": [
+            "pair-8-right",
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 81.93,
+          "e": 85.52,
+          "keys": [
+            "pair-9-left",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 86.16,
+          "e": 89.76,
+          "keys": [
+            "pair-9-right",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 90.39,
+          "e": 93.99,
+          "keys": [
+            "pair-10-left",
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 94.63,
+          "e": 98.23,
+          "keys": [
+            "pair-10-right",
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 98.86,
+          "e": 102.46,
+          "keys": [
+            "pair-11-left",
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 103.1,
+          "e": 106.7,
+          "keys": [
+            "pair-11-right",
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 107.33,
+          "e": 110.93,
+          "keys": [
+            "pair-12-left",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 111.57,
+          "e": 115.17,
+          "keys": [
+            "pair-12-right",
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.8,
+          "e": 119.4,
+          "keys": [
+            "pair-13-left",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 120.04,
+          "e": 123.64,
+          "keys": [
+            "pair-13-right",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 124.27,
+          "e": 127.87,
+          "keys": [
+            "pair-14-left",
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 128.51,
+          "e": 132.11,
+          "keys": [
+            "pair-14-right",
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 132.74,
+          "e": 136.34,
+          "keys": [
+            "pair-15-left",
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 136.98,
+          "e": 140.58,
+          "keys": [
+            "pair-15-right",
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 141.21,
+          "e": 144.81,
+          "keys": [
+            "pair-16-left",
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 145.45,
+          "e": 149.05,
+          "keys": [
+            "pair-16-right",
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 149.68,
+          "e": 153.28,
+          "keys": [
+            "pair-17-left",
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 153.92,
+          "e": 157.51,
+          "keys": [
+            "pair-17-right",
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 158.15,
+          "e": 161.75,
+          "keys": [
+            "pair-18-left",
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 162.38,
+          "e": 165.98,
+          "keys": [
+            "pair-18-right",
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 166.62,
+          "e": 170.22,
+          "keys": [
+            "pair-19-left",
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 170.85,
+          "e": 174.45,
+          "keys": [
+            "pair-19-right",
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 175.09,
+          "e": 178.69,
+          "keys": [
+            "pair-20-left",
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 179.32,
+          "e": 182.92,
+          "keys": [
+            "pair-20-right",
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 183.56,
+          "e": 187.16,
+          "keys": [
+            "pair-21-left",
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 187.79,
+          "e": 191.39,
+          "keys": [
+            "pair-21-right",
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 192.03,
+          "e": 195.63,
+          "keys": [
+            "pair-22-left",
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 196.26,
+          "e": 199.86,
+          "keys": [
+            "pair-22-right",
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 200.5,
+          "e": 204.1,
+          "keys": [
+            "pair-23-left",
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.73,
+          "e": 208.33,
+          "keys": [
+            "pair-23-right",
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 208.97,
+          "e": 212.57,
+          "keys": [
+            "pair-24-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 213.2,
+          "e": 216.8,
+          "keys": [
+            "pair-24-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 217.44,
+          "e": 221.04,
+          "keys": [
+            "pair-25-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 221.67,
+          "e": 225.27,
+          "keys": [
+            "pair-25-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 225.91,
+          "e": 229.51,
+          "keys": [
+            "pair-26-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 230.14,
+          "e": 233.74,
+          "keys": [
+            "pair-26-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 234.38,
+          "e": 237.97,
+          "keys": [
+            "pair-27-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 238.61,
+          "e": 242.21,
+          "keys": [
+            "pair-27-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 242.84,
+          "e": 246.44,
+          "keys": [
+            "pair-28-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 247.08,
+          "e": 250.68,
+          "keys": [
+            "pair-28-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 251.31,
+          "e": 254.91,
+          "keys": [
+            "pair-29-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 255.55,
+          "e": 259.15,
+          "keys": [
+            "pair-29-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 259.78,
+          "e": 263.38,
+          "keys": [
+            "pair-30-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 264.02,
+          "e": 267.62,
+          "keys": [
+            "pair-30-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 268.25,
+          "e": 271.85,
+          "keys": [
+            "pair-31-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 272.49,
+          "e": 276.09,
+          "keys": [
+            "pair-31-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 276.72,
+          "e": 280.32,
+          "keys": [
+            "pair-32-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 280.96,
+          "e": 284.56,
+          "keys": [
+            "pair-32-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 285.19,
+          "e": 288.79,
+          "keys": [
+            "pair-33-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 289.43,
+          "e": 293.03,
+          "keys": [
+            "pair-33-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 293.66,
+          "e": 297.26,
+          "keys": [
+            "pair-34-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 297.9,
+          "e": 301.5,
+          "keys": [
+            "pair-34-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 302.13,
+          "e": 305.73,
+          "keys": [
+            "pair-35-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 306.37,
+          "e": 309.96,
+          "keys": [
+            "pair-35-right"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m030-l2",
+      "title": "L vs. N Minimal Pair Sentences",
+      "pdfR2Key": "american-pronunciation/m030/pdf-02-part-two-l-vs-n-minimal-pair-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m030/02-part-two-l-vs-n-minimal-pair-sentences-power-point-audio.mp3",
+      "audioTitle": "PART TWO L VS N MINIMAL PAIR SENTENCES POWER POINT AUDIO",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "Dawn",
+        "lost",
+        "her",
+        "doll",
+        "Tell",
+        "me",
+        "ten",
+        "stories"
+      ],
+      "practiceSentences": [
+        "There is no way I will go that low",
+        "I wish I didn’t have such a lame name",
+        "My dog took a nap on my lap",
+        "Let the net do the work",
+        "There is nothing nice about lice",
+        "Turn on the night light",
+        "There are nine people in line",
+        "This knife saved my life",
+        "Knock on the door. It’s locked.",
+        "I do not know a lot about knots",
+        "Earl earns a lot of money",
+        "Even evil people have basic rights",
+        "I am done dressing in dull colors",
+        "Jill will only drink gin and tonic",
+        "Everyone at the inn was ill",
+        "Jane went to jail for three years",
+        "Just put the mail in the main mailbox",
+        "Put all of the reports on the desk",
+        "When you do it well, you will know",
+        "We will win the next championship"
+      ],
+      "rawPreview": "L vs. N Minimal Pair Sentences\nThere is no way I will go that low\nI wish I didn’t have such a lame name\nMy dog took a nap on my lap\nLet the net do the work\nThere is nothing nice about lice\nTurn on the night light\nThere are nine people in line\nThis knife saved my life\nKnock on the door. It’s locked.\nI do not know a lot about knots\nDawn lost her doll\nEarl earns a lot of money\nEven evil people have basic rights\nI am done dressing in dull colors\nJill will only drink gin and tonic\nEveryone at the inn was ill\nJane went to jail for three years\nJust put the mail in the main mailbox\nPut all of the reports on the desk\nTell me ten stories\nWhen you do it well, you will know\nWe will win the next championship",
+      "audioSync": [
+        {
+          "t": 8.87,
+          "e": 17.12,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 18.57,
+          "e": 26.82,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 28.27,
+          "e": 36.52,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 37.98,
+          "e": 46.22,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 47.68,
+          "e": 55.92,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 57.38,
+          "e": 65.63,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 67.08,
+          "e": 75.33,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 76.78,
+          "e": 85.03,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 86.49,
+          "e": 94.73,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 96.19,
+          "e": 104.43,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 105.89,
+          "e": 114.14,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 115.59,
+          "e": 123.84,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 125.29,
+          "e": 133.54,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 135.0,
+          "e": 143.24,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 144.7,
+          "e": 152.94,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 154.4,
+          "e": 162.65,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 164.1,
+          "e": 172.35,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 173.8,
+          "e": 182.05,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 183.51,
+          "e": 191.75,
+          "keys": [
+            "sent-18"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 193.21,
+          "e": 201.45,
+          "keys": [
+            "sent-19"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

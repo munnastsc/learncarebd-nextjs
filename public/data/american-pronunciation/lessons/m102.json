@@ -1,1 +1,315 @@
-{"id":"m102","order":103,"folderName":"102 Contractions & Reductions Practice","title":"Contractions & Reductions Practice","phaseId":"phase-4","phaseLabel":"Phase 4 · Stress, Linking, Reductions & Interview Mastery","phaseLabelBn":"ধাপ ৪ · Word Stress, Linking, Reductions, Intonation ও ইন্টারভিউ প্র্যাকটিস","banglaTip":"দ্রুত ও স্বাভাবিক আমেরিকান কথায় ছোট শব্দগুলো (to, for, and, going to → gonna) সংকুচিত ও হালকা হয়—এখানে সেটির পূর্ণ প্র্যাকটিস পাবেন।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m102-l1","title":"Contractions & Reductions Practice","pdfR2Key":"american-pronunciation/m102/pdf-01-part-five-contractions-and-reductions-practice-sentences.pdf","audioR2Key":"american-pronunciation/m102/01-part-five-contractions-and-reductions-practice-sentences.mp3","audioTitle":"PART FIVE CONTRACTIONS AND REDUCTIONS PRACTICE SENTENCES","rules":["She did not go to the party, so he should not ask about it","Carlos would have gone, but he has never been there before","She would have gone to the movies with him if he had asked her","It will be cold tonight, so it would be wise if you would bring your jacket"],"minimalPairs":[],"practiceWords":["am","definitely","going","I’m"],"practiceSentences":["Would you like to ride with her? I can not drive. >","Would ”yuh” like ”tuh” ride with “er”? I “can’t” drive.","Sentence Practice: (Answer key below)","Send her paperwork to him","I do not know where you have gone!","She has not RSVP’d yet because he will not go with her","There is an exam this Thursday. I have got to study!","Who will bring the tickets and who will be driving?","You could have told me you would be going to the store","Who did you bring to the party and where did you go?","He is going to give me his files when they are complete","We would have finished the report if they had given us the figures we needed","Send er paperwork to um","I don’t know where you’ve gone!","She hasn’t RSVP’d yet because e won’t go with er","There’s uhn exam this Thursday. I’ve got tuh study!","Who’ll bring thuh tickets n who’ll be driving?","Yuh could’ve told me you’d be going tuh thuh store","Who’d yuh bring tuh thuh party and where’d yuh go?","He’s gonna give me iz files when they’re complete","She didn’t go duh thuh party, so he shouldn’t ask about it","Carlos would’ve gone, but ee’s never been there before","She would’ve gone tuh thuh movies with em if he’d asked er","It’ll be cold tonight, so it’d be wise if you’d bring yer jacket","It’s fer her so she could go tuh thuh store n buy whatever she’d want","We’d have finished thuh report if they’d given us thuh figures we needed","I have tuh make lunch fer my daughter, but she hasn’t brought er lunch box home"],"rawPreview":"Contractions & Reductions Practice\nThe sentences below are in full form. Try to insert as many reductions and contractions as you can in\neach sentence.\nExample:\nWould you like to ride with her? I can not drive. >\nWould ”yuh” like ”tuh” ride with “er”? I “can’t” drive.\nSentence Practice: (Answer key below)\nI am definitely going\nSend her paperwork to him\nI do not know where you have gone!\nShe has not RSVP’d yet because he will not go with her\nThere is an exam this Thursday. I have got to study!\nWho will bring the tickets and who will be driving?\nYou could have told me you would be going to the store\nWho did you bring to the party and where did you go?\nHe is going to give me his files when they are complete\nShe did not go to the party, so he should not ask about it\nCarlos would have gone, but he has never been there before\nShe would have gone to the movies with him if he had asked her\nIt will be cold tonight, so it would be wise if you would bring your jacket\nIt is for her so she could go to the store and buy whatever she would want\nWe would have finished the report if they had given us the figures we needed\nI wanted you to know that the part I wanted in the play was not the part I got\nI have to make lunch for my daughter, but she has not brought her lunch box home\nAnswer key:\nI’m definitely going\nSend er paperwork to um\nI don’t know where you’ve gone!"}],"extraAudio":[]}
+{
+  "id": "m102",
+  "order": 103,
+  "folderName": "102 Contractions & Reductions Practice",
+  "title": "Contractions & Reductions Practice",
+  "phaseId": "phase-4",
+  "phaseLabel": "Phase 4 · Stress, Linking, Reductions & Interview Mastery",
+  "phaseLabelBn": "ধাপ ৪ · Word Stress, Linking, Reductions, Intonation ও ইন্টারভিউ প্র্যাকটিস",
+  "banglaTip": "দ্রুত ও স্বাভাবিক আমেরিকান কথায় ছোট শব্দগুলো (to, for, and, going to → gonna) সংকুচিত ও হালকা হয়—এখানে সেটির পূর্ণ প্র্যাকটিস পাবেন।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m102-l1",
+      "title": "Contractions & Reductions Practice",
+      "pdfR2Key": "american-pronunciation/m102/pdf-01-part-five-contractions-and-reductions-practice-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m102/01-part-five-contractions-and-reductions-practice-sentences.mp3",
+      "audioTitle": "PART FIVE CONTRACTIONS AND REDUCTIONS PRACTICE SENTENCES",
+      "rules": [
+        "She did not go to the party, so he should not ask about it",
+        "Carlos would have gone, but he has never been there before",
+        "She would have gone to the movies with him if he had asked her",
+        "It will be cold tonight, so it would be wise if you would bring your jacket"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [
+        "am",
+        "definitely",
+        "going",
+        "I’m"
+      ],
+      "practiceSentences": [
+        "Would you like to ride with her? I can not drive. >",
+        "Would ”yuh” like ”tuh” ride with “er”? I “can’t” drive.",
+        "Sentence Practice: (Answer key below)",
+        "Send her paperwork to him",
+        "I do not know where you have gone!",
+        "She has not RSVP’d yet because he will not go with her",
+        "There is an exam this Thursday. I have got to study!",
+        "Who will bring the tickets and who will be driving?",
+        "You could have told me you would be going to the store",
+        "Who did you bring to the party and where did you go?",
+        "He is going to give me his files when they are complete",
+        "We would have finished the report if they had given us the figures we needed",
+        "Send er paperwork to um",
+        "I don’t know where you’ve gone!",
+        "She hasn’t RSVP’d yet because e won’t go with er",
+        "There’s uhn exam this Thursday. I’ve got tuh study!",
+        "Who’ll bring thuh tickets n who’ll be driving?",
+        "Yuh could’ve told me you’d be going tuh thuh store",
+        "Who’d yuh bring tuh thuh party and where’d yuh go?",
+        "He’s gonna give me iz files when they’re complete",
+        "She didn’t go duh thuh party, so he shouldn’t ask about it",
+        "Carlos would’ve gone, but ee’s never been there before",
+        "She would’ve gone tuh thuh movies with em if he’d asked er",
+        "It’ll be cold tonight, so it’d be wise if you’d bring yer jacket",
+        "It’s fer her so she could go tuh thuh store n buy whatever she’d want",
+        "We’d have finished thuh report if they’d given us thuh figures we needed",
+        "I have tuh make lunch fer my daughter, but she hasn’t brought er lunch box home"
+      ],
+      "rawPreview": "Contractions & Reductions Practice\nThe sentences below are in full form. Try to insert as many reductions and contractions as you can in\neach sentence.\nExample:\nWould you like to ride with her? I can not drive. >\nWould ”yuh” like ”tuh” ride with “er”? I “can’t” drive.\nSentence Practice: (Answer key below)\nI am definitely going\nSend her paperwork to him\nI do not know where you have gone!\nShe has not RSVP’d yet because he will not go with her\nThere is an exam this Thursday. I have got to study!\nWho will bring the tickets and who will be driving?\nYou could have told me you would be going to the store\nWho did you bring to the party and where did you go?\nHe is going to give me his files when they are complete\nShe did not go to the party, so he should not ask about it\nCarlos would have gone, but he has never been there before\nShe would have gone to the movies with him if he had asked her\nIt will be cold tonight, so it would be wise if you would bring your jacket\nIt is for her so she could go to the store and buy whatever she would want\nWe would have finished the report if they had given us the figures we needed\nI wanted you to know that the part I wanted in the play was not the part I got\nI have to make lunch for my daughter, but she has not brought her lunch box home\nAnswer key:\nI’m definitely going\nSend er paperwork to um\nI don’t know where you’ve gone!",
+      "audioSync": [
+        {
+          "t": 9.07,
+          "e": 22.02,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 24.31,
+          "e": 37.26,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 39.55,
+          "e": 52.5,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 54.79,
+          "e": 67.75,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 70.03,
+          "e": 82.99,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 85.27,
+          "e": 98.23,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 100.51,
+          "e": 113.47,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 115.75,
+          "e": 128.71,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 130.99,
+          "e": 143.95,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 146.23,
+          "e": 159.19,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 161.47,
+          "e": 174.43,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 176.71,
+          "e": 189.67,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 191.95,
+          "e": 204.91,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 207.19,
+          "e": 220.15,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 222.43,
+          "e": 235.39,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 237.67,
+          "e": 250.63,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 252.92,
+          "e": 265.87,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 268.16,
+          "e": 281.11,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 283.4,
+          "e": 296.35,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 298.64,
+          "e": 311.59,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 313.88,
+          "e": 326.83,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 329.12,
+          "e": 342.07,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 344.36,
+          "e": 357.31,
+          "keys": [
+            "sent-18"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 359.6,
+          "e": 372.55,
+          "keys": [
+            "sent-19"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 374.84,
+          "e": 387.79,
+          "keys": [
+            "sent-20"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 390.08,
+          "e": 403.03,
+          "keys": [
+            "sent-21"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 405.32,
+          "e": 418.27,
+          "keys": [
+            "sent-22"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 420.56,
+          "e": 433.51,
+          "keys": [
+            "sent-23"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 435.8,
+          "e": 448.75,
+          "keys": [
+            "sent-24"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 451.04,
+          "e": 463.99,
+          "keys": [
+            "sent-25"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 466.28,
+          "e": 479.23,
+          "keys": [
+            "sent-26"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

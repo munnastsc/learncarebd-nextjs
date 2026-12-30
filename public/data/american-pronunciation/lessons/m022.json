@@ -1,1 +1,1623 @@
-{"id":"m022","order":23,"folderName":"22 OR SOUNDS","title":"OR SOUNDS","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"আমেরিকান R-এ জিহ্বা মুখের ছাদে লাগবে না—হালকা পেছনে গুটিয়ে রাখুন; L-এ জিহ্বার ডগা ওপরের মাড়িতে ছোঁবে।","isFreeDemo":false,"videos":[{"id":"m022-v1","title":"or sound","r2Key":"american-pronunciation/m022/video-01-or-sound.mp4"}],"lessons":[{"id":"m022-l1","title":"OR Words","pdfR2Key":"american-pronunciation/m022/pdf-01-part-two-or-words.pdf","audioR2Key":"american-pronunciation/m022/01-part-two-or-words-power-point-audio.mp3","audioTitle":"PART TWO OR WORDS POWER POINT AUDIO","rules":[],"minimalPairs":[],"practiceWords":["abort","acorn","adore","adorn","aorta","board","bore","born","chord","chore","coral","cord","core","cork","corn","corny","corpse","course","court","decor","door","dork","dorm","floor","flora","foray","force","ford","forest","forge","forgo","fork","form","fort","forth","forty","forum","four","fours","fourth","glory","gore","gorge","gory","gourd","horde","horn","horse"],"practiceSentences":[],"rawPreview":"OR Words\nabort\nacorn\nadore\nadorn\naorta\nboard\nbore\nborn\nchord\nchore\ncoral\ncord\ncore\ncork\ncorn\ncorny\ncorpse\ncourse\ncourt\ndecor\ndoor\ndork\ndorm\nfloor\nflora\nforay\nforce"},{"id":"m022-l2","title":"OR Phrases","pdfR2Key":"american-pronunciation/m022/pdf-02-part-two-or-phrases.pdf","audioR2Key":"american-pronunciation/m022/02-part-two-or-phrases-power-point-audio.mp3","audioTitle":"PART TWO OR PHRASES POWER POINT AUDIO","rules":[],"minimalPairs":[{"left":"adore","right":"you"},{"left":"bored","right":"student"},{"left":"butter","right":"popcorn"},{"left":"buy","right":"shorts"},{"left":"church","right":"chorus"},{"left":"clean","right":"floor"},{"left":"clothing","right":"store"},{"left":"coral","right":"reef"},{"left":"core","right":"belief"},{"left":"corny","right":"joke"},{"left":"court","right":"jester"},{"left":"doing","right":"chores"},{"left":"dorm","right":"floor"},{"left":"fast","right":"horse"},{"left":"Ford","right":"sedan"},{"left":"forge","right":"steel"},{"left":"four","right":"cars"},{"left":"four","right":"courses"},{"left":"four","right":"more"},{"left":"fourth","right":"estate"},{"left":"front","right":"door"},{"left":"fun","right":"story"},{"left":"glory","right":"days"},{"left":"gory","right":"story"},{"left":"horse","right":"carriage"},{"left":"horseshoe","right":"game"},{"left":"loud","right":"horn"},{"left":"modern","right":"decor"},{"left":"morning","right":"glory"},{"left":"ocean","right":"shore"},{"left":"oral","right":"cavity"},{"left":"orange","right":"juice"},{"left":"orca","right":"whale"},{"left":"organ","right":"donor"},{"left":"peeled","right":"orange"},{"left":"play","right":"sports"}],"practiceWords":["adore","you","bored","student","born","to","fly","butter","popcorn","buy","shorts","church","chorus","clean","floor","clothing","store","coral","reef","core","belief","corkscrew","corn","on","the","cob","corny","joke","court","jester","doing","chores","door","dorm","fast","horse","floorboard","Ford","sedan","forge","steel","fork","and","knife","form-fitting","forty-four","four","cars"],"practiceSentences":[],"rawPreview":"OR Phrases\nadore you\nbored student\nborn to fly\nbutter popcorn\nbuy shorts\nchurch chorus\nclean floor\nclothing store\ncoral reef\ncore belief\ncorkscrew\ncorn on the cob\ncorny joke\ncourt jester\ndoing chores\ndoor to door\ndorm floor\nfast horse\nfloorboard\nFord sedan\nforge steel\nfork and knife\nform-fitting\nforty-four\nfour cars\nfour courses\nfour more"},{"id":"m022-l3","title":"OR Sentences","pdfR2Key":"american-pronunciation/m022/pdf-03-part-two-or-sentences.pdf","audioR2Key":"american-pronunciation/m022/03-part-two-or-sentences-power-point-audio.mp3","audioTitle":"PART TWO OR SENTENCES POWER POINT AUDIO","rules":["Let's eat popcorn during the movie, and I'll pour you more to drink","Four more pairs of shorts had stains on them after the boys played sports","The oar of the boat was caught in even more seaweed than before"],"minimalPairs":[],"practiceWords":["Get","more","iron","ore","Pour","the","coarse","flour","Put","your","fork","away"],"practiceSentences":["We haven’t had world war four","We need more forks on the table","A horse will never eat an orange","The landlord can’t afford new floors","This cord is too short to reach the floor","The forest floor was covered in thorns","I finished everything on my chore board","I’m going to knock on three more doors","The chorus sang beautifully with the organ","I read her a story during the lightning storm","She was bored doing her chores all morning","Let’s shop at more stores around the corner","There are four more storms on the north shore","There are three or four more reports over here","I want to open a store by the seashore up North","The corn from the store was even tastier than before","Another four more stories were heard before that one","There’s more rain coming in the storm","The poor girl was sitting on the floor","They declared war in the warm summer season","I have to finish four more courses"],"rawPreview":"OR Sentences\nGet more iron ore\nPour the coarse flour\nWe haven’t had world war four\nWe need more forks on the table\nA horse will never eat an orange\nThe landlord can’t afford new floors\nThis cord is too short to reach the floor\nThe forest floor was covered in thorns\nI finished everything on my chore board\nI’m going to knock on three more doors\nThe chorus sang beautifully with the organ\nI read her a story during the lightning storm\nShe was bored doing her chores all morning\nLet’s shop at more stores around the corner\nThere are four more storms on the north shore\nThere are three or four more reports over here\nI want to open a store by the seashore up North\nThe corn from the store was even tastier than before\nAnother four more stories were heard before that one\nLet's eat popcorn during the movie, and I'll pour you more to drink\nFour more pairs of shorts had stains on them after the boys played sports\nThere’s more rain coming in the storm\nPut your fork away\nThe poor girl was sitting on the floor\nThey declared war in the warm summer season\nI have to finish four more courses\nThe oar of the boat was caught in even more seaweed than before"}],"extraAudio":[]}
+{
+  "id": "m022",
+  "order": 23,
+  "folderName": "22 OR SOUNDS",
+  "title": "OR SOUNDS",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "আমেরিকান R-এ জিহ্বা মুখের ছাদে লাগবে না—হালকা পেছনে গুটিয়ে রাখুন; L-এ জিহ্বার ডগা ওপরের মাড়িতে ছোঁবে।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m022-v1",
+      "title": "or sound",
+      "r2Key": "american-pronunciation/m022/video-01-or-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m022-l1",
+      "title": "OR Words",
+      "pdfR2Key": "american-pronunciation/m022/pdf-01-part-two-or-words.pdf",
+      "audioR2Key": "american-pronunciation/m022/01-part-two-or-words-power-point-audio.mp3",
+      "audioTitle": "PART TWO OR WORDS POWER POINT AUDIO",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "abort",
+        "acorn",
+        "adore",
+        "adorn",
+        "aorta",
+        "board",
+        "bore",
+        "born",
+        "chord",
+        "chore",
+        "coral",
+        "cord",
+        "core",
+        "cork",
+        "corn",
+        "corny",
+        "corpse",
+        "course",
+        "court",
+        "decor",
+        "door",
+        "dork",
+        "dorm",
+        "floor",
+        "flora",
+        "foray",
+        "force",
+        "ford",
+        "forest",
+        "forge",
+        "forgo",
+        "fork",
+        "form",
+        "fort",
+        "forth",
+        "forty",
+        "forum",
+        "four",
+        "fours",
+        "fourth",
+        "glory",
+        "gore",
+        "gorge",
+        "gory",
+        "gourd",
+        "horde",
+        "horn",
+        "horse"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "OR Words\nabort\nacorn\nadore\nadorn\naorta\nboard\nbore\nborn\nchord\nchore\ncoral\ncord\ncore\ncork\ncorn\ncorny\ncorpse\ncourse\ncourt\ndecor\ndoor\ndork\ndorm\nfloor\nflora\nforay\nforce",
+      "audioSync": [
+        {
+          "t": 8.87,
+          "e": 17.11,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 18.56,
+          "e": 26.8,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 28.25,
+          "e": 36.49,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 37.95,
+          "e": 46.18,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 47.64,
+          "e": 55.88,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 57.33,
+          "e": 65.57,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 67.02,
+          "e": 75.26,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 76.71,
+          "e": 84.95,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 86.41,
+          "e": 94.64,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 96.1,
+          "e": 104.33,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 105.79,
+          "e": 114.03,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.48,
+          "e": 123.72,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 125.17,
+          "e": 133.41,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 134.86,
+          "e": 143.1,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 144.56,
+          "e": 152.79,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 154.25,
+          "e": 162.49,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 163.94,
+          "e": 172.18,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 173.63,
+          "e": 181.87,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 183.32,
+          "e": 191.56,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 193.02,
+          "e": 201.25,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 202.71,
+          "e": 210.95,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 212.4,
+          "e": 220.64,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 222.09,
+          "e": 230.33,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 231.78,
+          "e": 240.02,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 241.47,
+          "e": 249.71,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 251.17,
+          "e": 259.4,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 260.86,
+          "e": 269.1,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 270.55,
+          "e": 278.79,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 280.24,
+          "e": 288.48,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 289.93,
+          "e": 298.17,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 299.63,
+          "e": 307.86,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 309.32,
+          "e": 317.56,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 319.01,
+          "e": 327.25,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 328.7,
+          "e": 336.94,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 338.39,
+          "e": 346.63,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 348.09,
+          "e": 356.32,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 357.78,
+          "e": 366.02,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 367.47,
+          "e": 375.71,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 377.16,
+          "e": 385.4,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 386.85,
+          "e": 395.09,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 396.55,
+          "e": 404.78,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 406.24,
+          "e": 414.47,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 415.93,
+          "e": 424.17,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 425.62,
+          "e": 433.86,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 435.31,
+          "e": 443.55,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 445.0,
+          "e": 453.24,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 454.7,
+          "e": 462.93,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 464.39,
+          "e": 472.63,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m022-l2",
+      "title": "OR Phrases",
+      "pdfR2Key": "american-pronunciation/m022/pdf-02-part-two-or-phrases.pdf",
+      "audioR2Key": "american-pronunciation/m022/02-part-two-or-phrases-power-point-audio.mp3",
+      "audioTitle": "PART TWO OR PHRASES POWER POINT AUDIO",
+      "rules": [],
+      "minimalPairs": [
+        {
+          "left": "adore",
+          "right": "you"
+        },
+        {
+          "left": "bored",
+          "right": "student"
+        },
+        {
+          "left": "butter",
+          "right": "popcorn"
+        },
+        {
+          "left": "buy",
+          "right": "shorts"
+        },
+        {
+          "left": "church",
+          "right": "chorus"
+        },
+        {
+          "left": "clean",
+          "right": "floor"
+        },
+        {
+          "left": "clothing",
+          "right": "store"
+        },
+        {
+          "left": "coral",
+          "right": "reef"
+        },
+        {
+          "left": "core",
+          "right": "belief"
+        },
+        {
+          "left": "corny",
+          "right": "joke"
+        },
+        {
+          "left": "court",
+          "right": "jester"
+        },
+        {
+          "left": "doing",
+          "right": "chores"
+        },
+        {
+          "left": "dorm",
+          "right": "floor"
+        },
+        {
+          "left": "fast",
+          "right": "horse"
+        },
+        {
+          "left": "Ford",
+          "right": "sedan"
+        },
+        {
+          "left": "forge",
+          "right": "steel"
+        },
+        {
+          "left": "four",
+          "right": "cars"
+        },
+        {
+          "left": "four",
+          "right": "courses"
+        },
+        {
+          "left": "four",
+          "right": "more"
+        },
+        {
+          "left": "fourth",
+          "right": "estate"
+        },
+        {
+          "left": "front",
+          "right": "door"
+        },
+        {
+          "left": "fun",
+          "right": "story"
+        },
+        {
+          "left": "glory",
+          "right": "days"
+        },
+        {
+          "left": "gory",
+          "right": "story"
+        },
+        {
+          "left": "horse",
+          "right": "carriage"
+        },
+        {
+          "left": "horseshoe",
+          "right": "game"
+        },
+        {
+          "left": "loud",
+          "right": "horn"
+        },
+        {
+          "left": "modern",
+          "right": "decor"
+        },
+        {
+          "left": "morning",
+          "right": "glory"
+        },
+        {
+          "left": "ocean",
+          "right": "shore"
+        },
+        {
+          "left": "oral",
+          "right": "cavity"
+        },
+        {
+          "left": "orange",
+          "right": "juice"
+        },
+        {
+          "left": "orca",
+          "right": "whale"
+        },
+        {
+          "left": "organ",
+          "right": "donor"
+        },
+        {
+          "left": "peeled",
+          "right": "orange"
+        },
+        {
+          "left": "play",
+          "right": "sports"
+        }
+      ],
+      "practiceWords": [
+        "adore",
+        "you",
+        "bored",
+        "student",
+        "born",
+        "to",
+        "fly",
+        "butter",
+        "popcorn",
+        "buy",
+        "shorts",
+        "church",
+        "chorus",
+        "clean",
+        "floor",
+        "clothing",
+        "store",
+        "coral",
+        "reef",
+        "core",
+        "belief",
+        "corkscrew",
+        "corn",
+        "on",
+        "the",
+        "cob",
+        "corny",
+        "joke",
+        "court",
+        "jester",
+        "doing",
+        "chores",
+        "door",
+        "dorm",
+        "fast",
+        "horse",
+        "floorboard",
+        "Ford",
+        "sedan",
+        "forge",
+        "steel",
+        "fork",
+        "and",
+        "knife",
+        "form-fitting",
+        "forty-four",
+        "four",
+        "cars"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "OR Phrases\nadore you\nbored student\nborn to fly\nbutter popcorn\nbuy shorts\nchurch chorus\nclean floor\nclothing store\ncoral reef\ncore belief\ncorkscrew\ncorn on the cob\ncorny joke\ncourt jester\ndoing chores\ndoor to door\ndorm floor\nfast horse\nfloorboard\nFord sedan\nforge steel\nfork and knife\nform-fitting\nforty-four\nfour cars\nfour courses\nfour more",
+      "audioSync": [
+        {
+          "t": 1.66,
+          "e": 5.1,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 5.71,
+          "e": 9.16,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 9.76,
+          "e": 13.21,
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 13.82,
+          "e": 17.26,
+          "keys": [
+            "pair-1-right",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 17.87,
+          "e": 21.31,
+          "keys": [
+            "pair-2-left",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.92,
+          "e": 25.36,
+          "keys": [
+            "pair-2-right",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 25.97,
+          "e": 29.41,
+          "keys": [
+            "pair-3-left",
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 30.02,
+          "e": 33.47,
+          "keys": [
+            "pair-3-right",
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 34.07,
+          "e": 37.52,
+          "keys": [
+            "pair-4-left",
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.13,
+          "e": 41.57,
+          "keys": [
+            "pair-4-right",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.18,
+          "e": 45.62,
+          "keys": [
+            "pair-5-left",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 46.23,
+          "e": 49.67,
+          "keys": [
+            "pair-5-right",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 50.28,
+          "e": 53.72,
+          "keys": [
+            "pair-6-left",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 54.33,
+          "e": 57.78,
+          "keys": [
+            "pair-6-right",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 58.38,
+          "e": 61.83,
+          "keys": [
+            "pair-7-left",
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 62.44,
+          "e": 65.88,
+          "keys": [
+            "pair-7-right",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 66.49,
+          "e": 69.93,
+          "keys": [
+            "pair-8-left",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 70.54,
+          "e": 73.98,
+          "keys": [
+            "pair-8-right",
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 74.59,
+          "e": 78.04,
+          "keys": [
+            "pair-9-left",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 78.64,
+          "e": 82.09,
+          "keys": [
+            "pair-9-right",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 82.69,
+          "e": 86.14,
+          "keys": [
+            "pair-10-left",
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 86.75,
+          "e": 90.19,
+          "keys": [
+            "pair-10-right",
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 90.8,
+          "e": 94.24,
+          "keys": [
+            "pair-11-left",
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 94.85,
+          "e": 98.29,
+          "keys": [
+            "pair-11-right",
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 98.9,
+          "e": 102.35,
+          "keys": [
+            "pair-12-left",
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 102.95,
+          "e": 106.4,
+          "keys": [
+            "pair-12-right",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 107.01,
+          "e": 110.45,
+          "keys": [
+            "pair-13-left",
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 111.06,
+          "e": 114.5,
+          "keys": [
+            "pair-13-right",
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.11,
+          "e": 118.55,
+          "keys": [
+            "pair-14-left",
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 119.16,
+          "e": 122.6,
+          "keys": [
+            "pair-14-right",
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 123.21,
+          "e": 126.66,
+          "keys": [
+            "pair-15-left",
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.26,
+          "e": 130.71,
+          "keys": [
+            "pair-15-right",
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 131.32,
+          "e": 134.76,
+          "keys": [
+            "pair-16-left",
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 135.37,
+          "e": 138.81,
+          "keys": [
+            "pair-16-right",
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 139.42,
+          "e": 142.86,
+          "keys": [
+            "pair-17-left",
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 143.47,
+          "e": 146.92,
+          "keys": [
+            "pair-17-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 147.52,
+          "e": 150.97,
+          "keys": [
+            "pair-18-left",
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 151.57,
+          "e": 155.02,
+          "keys": [
+            "pair-18-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 155.63,
+          "e": 159.07,
+          "keys": [
+            "pair-19-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 159.68,
+          "e": 163.12,
+          "keys": [
+            "pair-19-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 163.73,
+          "e": 167.17,
+          "keys": [
+            "pair-20-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 167.78,
+          "e": 171.23,
+          "keys": [
+            "pair-20-right",
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 171.83,
+          "e": 175.28,
+          "keys": [
+            "pair-21-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 175.88,
+          "e": 179.33,
+          "keys": [
+            "pair-21-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 179.94,
+          "e": 183.38,
+          "keys": [
+            "pair-22-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 183.99,
+          "e": 187.43,
+          "keys": [
+            "pair-22-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 188.04,
+          "e": 191.48,
+          "keys": [
+            "pair-23-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 192.09,
+          "e": 195.54,
+          "keys": [
+            "pair-23-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 196.14,
+          "e": 199.59,
+          "keys": [
+            "pair-24-left",
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 200.2,
+          "e": 203.64,
+          "keys": [
+            "pair-24-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.25,
+          "e": 207.69,
+          "keys": [
+            "pair-25-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 208.3,
+          "e": 211.74,
+          "keys": [
+            "pair-25-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 212.35,
+          "e": 215.79,
+          "keys": [
+            "pair-26-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 216.4,
+          "e": 219.85,
+          "keys": [
+            "pair-26-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 220.45,
+          "e": 223.9,
+          "keys": [
+            "pair-27-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 224.51,
+          "e": 227.95,
+          "keys": [
+            "pair-27-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 228.56,
+          "e": 232.0,
+          "keys": [
+            "pair-28-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 232.61,
+          "e": 236.05,
+          "keys": [
+            "pair-28-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 236.66,
+          "e": 240.11,
+          "keys": [
+            "pair-29-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 240.71,
+          "e": 244.16,
+          "keys": [
+            "pair-29-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 244.76,
+          "e": 248.21,
+          "keys": [
+            "pair-30-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 248.82,
+          "e": 252.26,
+          "keys": [
+            "pair-30-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 252.87,
+          "e": 256.31,
+          "keys": [
+            "pair-31-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 256.92,
+          "e": 260.36,
+          "keys": [
+            "pair-31-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 260.97,
+          "e": 264.42,
+          "keys": [
+            "pair-32-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 265.02,
+          "e": 268.47,
+          "keys": [
+            "pair-32-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 269.08,
+          "e": 272.52,
+          "keys": [
+            "pair-33-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 273.13,
+          "e": 276.57,
+          "keys": [
+            "pair-33-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 277.18,
+          "e": 280.62,
+          "keys": [
+            "pair-34-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 281.23,
+          "e": 284.67,
+          "keys": [
+            "pair-34-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 285.28,
+          "e": 288.73,
+          "keys": [
+            "pair-35-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 289.33,
+          "e": 292.78,
+          "keys": [
+            "pair-35-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 293.39,
+          "e": 296.83,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 297.44,
+          "e": 300.88,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 301.49,
+          "e": 304.93,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 305.54,
+          "e": 308.98,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 309.59,
+          "e": 313.04,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 313.64,
+          "e": 317.09,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 317.7,
+          "e": 321.14,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 321.75,
+          "e": 325.19,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 325.8,
+          "e": 329.24,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 329.85,
+          "e": 333.3,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 333.9,
+          "e": 337.35,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 337.95,
+          "e": 341.4,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 342.01,
+          "e": 345.45,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 346.06,
+          "e": 349.5,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m022-l3",
+      "title": "OR Sentences",
+      "pdfR2Key": "american-pronunciation/m022/pdf-03-part-two-or-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m022/03-part-two-or-sentences-power-point-audio.mp3",
+      "audioTitle": "PART TWO OR SENTENCES POWER POINT AUDIO",
+      "rules": [
+        "Let's eat popcorn during the movie, and I'll pour you more to drink",
+        "Four more pairs of shorts had stains on them after the boys played sports",
+        "The oar of the boat was caught in even more seaweed than before"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [
+        "Get",
+        "more",
+        "iron",
+        "ore",
+        "Pour",
+        "the",
+        "coarse",
+        "flour",
+        "Put",
+        "your",
+        "fork",
+        "away"
+      ],
+      "practiceSentences": [
+        "We haven’t had world war four",
+        "We need more forks on the table",
+        "A horse will never eat an orange",
+        "The landlord can’t afford new floors",
+        "This cord is too short to reach the floor",
+        "The forest floor was covered in thorns",
+        "I finished everything on my chore board",
+        "I’m going to knock on three more doors",
+        "The chorus sang beautifully with the organ",
+        "I read her a story during the lightning storm",
+        "She was bored doing her chores all morning",
+        "Let’s shop at more stores around the corner",
+        "There are four more storms on the north shore",
+        "There are three or four more reports over here",
+        "I want to open a store by the seashore up North",
+        "The corn from the store was even tastier than before",
+        "Another four more stories were heard before that one",
+        "There’s more rain coming in the storm",
+        "The poor girl was sitting on the floor",
+        "They declared war in the warm summer season",
+        "I have to finish four more courses"
+      ],
+      "rawPreview": "OR Sentences\nGet more iron ore\nPour the coarse flour\nWe haven’t had world war four\nWe need more forks on the table\nA horse will never eat an orange\nThe landlord can’t afford new floors\nThis cord is too short to reach the floor\nThe forest floor was covered in thorns\nI finished everything on my chore board\nI’m going to knock on three more doors\nThe chorus sang beautifully with the organ\nI read her a story during the lightning storm\nShe was bored doing her chores all morning\nLet’s shop at more stores around the corner\nThere are four more storms on the north shore\nThere are three or four more reports over here\nI want to open a store by the seashore up North\nThe corn from the store was even tastier than before\nAnother four more stories were heard before that one\nLet's eat popcorn during the movie, and I'll pour you more to drink\nFour more pairs of shorts had stains on them after the boys played sports\nThere’s more rain coming in the storm\nPut your fork away\nThe poor girl was sitting on the floor\nThey declared war in the warm summer season\nI have to finish four more courses\nThe oar of the boat was caught in even more seaweed than before",
+      "audioSync": [
+        {
+          "t": 6.68,
+          "e": 17.08,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 18.92,
+          "e": 29.32,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 31.16,
+          "e": 41.56,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 43.39,
+          "e": 53.79,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 55.63,
+          "e": 66.03,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 67.87,
+          "e": 78.27,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 80.11,
+          "e": 90.51,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 92.34,
+          "e": 102.75,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 104.58,
+          "e": 114.98,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 116.82,
+          "e": 127.22,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 129.06,
+          "e": 139.46,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 141.29,
+          "e": 151.7,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 153.53,
+          "e": 163.93,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 165.77,
+          "e": 176.17,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 178.01,
+          "e": 188.41,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 190.24,
+          "e": 200.65,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 202.48,
+          "e": 212.88,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 214.72,
+          "e": 225.12,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 226.96,
+          "e": 237.36,
+          "keys": [
+            "sent-18"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 239.19,
+          "e": 249.6,
+          "keys": [
+            "sent-19"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 251.43,
+          "e": 261.83,
+          "keys": [
+            "sent-20"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

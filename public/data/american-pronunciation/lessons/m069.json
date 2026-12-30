@@ -1,1 +1,266 @@
-{"id":"m069","order":70,"folderName":"69 “EE” i Spelling","title":"“EE” i Spelling","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[{"id":"m069-v1","title":"iee sound","r2Key":"american-pronunciation/m069/video-01-iee-sound.mp4"}],"lessons":[{"id":"m069-l1","title":"“EE” /i/ Spelling","pdfR2Key":"american-pronunciation/m069/pdf-01-part-three-ee-spelling.pdf","audioR2Key":"american-pronunciation/m069/01-part-three-ee-spelling.mp3","audioTitle":"PART THREE EE SPELLING","rules":["The /i/ or \"ee\" sound is generally spelled with an \"e.\" Below are a few spelling variations that make the","Less common Spellings: These are best dealt with by memorizing the few","iu/ia/io – after another vowel at the end of syllables: radio, audio","With a silent “e” at the end in multisyllabic words police prestige tangerine","At the end of syllables followed by another vowel stadium piano radio"],"minimalPairs":[{"left":"exception","right":"words"}],"practiceWords":["baby","many","meat","team","meet","feed","sushi","exception","words","algae","quay","seize","protein","brief","piece","people","phoenix"],"practiceSentences":["same sound, /i/ or \"ee.\"","Most common Spellings: (98% of the time)","e: we, me, these, meme (44%)","i_e in multisyllabic words: regime","The ends of foreign words: spaghetti, sushi, Helsinki","The “i” only says /i/ in three instances:","At the ends of foreign words spaghetti sushi Helsinki"],"rawPreview":"“EE” /i/ Spelling\nThe /i/ or \"ee\" sound is generally spelled with an \"e.\" Below are a few spelling variations that make the\nsame sound, /i/ or \"ee.\"\nMost common Spellings: (98% of the time)\ne: we, me, these, meme (44%)\ny: baby, many (40%)\nea: meat, team\nee: meet, feed\ni: sushi\nLess common Spellings: These are best dealt with by memorizing the few\nexception words\nae: algae\nay: quay\nei: seize, protein\nie: brief, piece\neo/oe: people, phoenix\ni_e in multisyllabic words: regime\niu/ia/io – after another vowel at the end of syllables: radio, audio\nThe ends of foreign words: spaghetti, sushi, Helsinki\nThe “i” only says /i/ in three instances:\nWith a silent “e” at the end in multisyllabic words police prestige tangerine\nAt the end of syllables followed by another vowel stadium piano radio\nAt the ends of foreign words spaghetti sushi Helsinki"}],"extraAudio":[]}
+{
+  "id": "m069",
+  "order": 70,
+  "folderName": "69 “EE” i Spelling",
+  "title": "“EE” i Spelling",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m069-v1",
+      "title": "iee sound",
+      "r2Key": "american-pronunciation/m069/video-01-iee-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m069-l1",
+      "title": "“EE” /i/ Spelling",
+      "pdfR2Key": "american-pronunciation/m069/pdf-01-part-three-ee-spelling.pdf",
+      "audioR2Key": "american-pronunciation/m069/01-part-three-ee-spelling.mp3",
+      "audioTitle": "PART THREE EE SPELLING",
+      "rules": [
+        "The /i/ or \"ee\" sound is generally spelled with an \"e.\" Below are a few spelling variations that make the",
+        "Less common Spellings: These are best dealt with by memorizing the few",
+        "iu/ia/io – after another vowel at the end of syllables: radio, audio",
+        "With a silent “e” at the end in multisyllabic words police prestige tangerine",
+        "At the end of syllables followed by another vowel stadium piano radio"
+      ],
+      "minimalPairs": [
+        {
+          "left": "exception",
+          "right": "words"
+        }
+      ],
+      "practiceWords": [
+        "baby",
+        "many",
+        "meat",
+        "team",
+        "meet",
+        "feed",
+        "sushi",
+        "exception",
+        "words",
+        "algae",
+        "quay",
+        "seize",
+        "protein",
+        "brief",
+        "piece",
+        "people",
+        "phoenix"
+      ],
+      "practiceSentences": [
+        "same sound, /i/ or \"ee.\"",
+        "Most common Spellings: (98% of the time)",
+        "e: we, me, these, meme (44%)",
+        "i_e in multisyllabic words: regime",
+        "The ends of foreign words: spaghetti, sushi, Helsinki",
+        "The “i” only says /i/ in three instances:",
+        "At the ends of foreign words spaghetti sushi Helsinki"
+      ],
+      "rawPreview": "“EE” /i/ Spelling\nThe /i/ or \"ee\" sound is generally spelled with an \"e.\" Below are a few spelling variations that make the\nsame sound, /i/ or \"ee.\"\nMost common Spellings: (98% of the time)\ne: we, me, these, meme (44%)\ny: baby, many (40%)\nea: meat, team\nee: meet, feed\ni: sushi\nLess common Spellings: These are best dealt with by memorizing the few\nexception words\nae: algae\nay: quay\nei: seize, protein\nie: brief, piece\neo/oe: people, phoenix\ni_e in multisyllabic words: regime\niu/ia/io – after another vowel at the end of syllables: radio, audio\nThe ends of foreign words: spaghetti, sushi, Helsinki\nThe “i” only says /i/ in three instances:\nWith a silent “e” at the end in multisyllabic words police prestige tangerine\nAt the end of syllables followed by another vowel stadium piano radio\nAt the ends of foreign words spaghetti sushi Helsinki",
+      "audioSync": [
+        {
+          "t": 3.02,
+          "e": 10.56,
+          "keys": [
+            "pair-0-left",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 11.89,
+          "e": 19.43,
+          "keys": [
+            "pair-0-right",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 20.76,
+          "e": 28.3,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 29.63,
+          "e": 37.17,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.5,
+          "e": 46.04,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 47.37,
+          "e": 54.9,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 56.23,
+          "e": 63.77,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.1,
+          "e": 72.64,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 73.97,
+          "e": 81.51,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 82.84,
+          "e": 90.38,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 91.71,
+          "e": 99.25,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 100.58,
+          "e": 108.12,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.45,
+          "e": 116.99,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 118.32,
+          "e": 125.86,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.19,
+          "e": 134.73,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 136.06,
+          "e": 143.6,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 144.93,
+          "e": 152.47,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 153.8,
+          "e": 161.33,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 162.66,
+          "e": 170.2,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 171.53,
+          "e": 179.07,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 180.4,
+          "e": 187.94,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 189.27,
+          "e": 196.81,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 198.14,
+          "e": 205.68,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 207.01,
+          "e": 214.55,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

@@ -1,1 +1,373 @@
-{"id":"m043","order":44,"folderName":"43 L BLENDS WORDS","title":"L BLENDS WORDS","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।","isFreeDemo":false,"videos":[{"id":"m043-v1","title":"l sound","r2Key":"american-pronunciation/m043/video-01-l-sound.mp4"}],"lessons":[{"id":"m043-l1","title":"L Blend Words & Sentences","pdfR2Key":"american-pronunciation/m043/pdf-01-part-two-l-blends-words-and-sentences-review.pdf","audioR2Key":"american-pronunciation/m043/01-part-two-l-blends-words-and-sentences-review.mp3","audioTitle":"PART TWO L BLENDS WORDS AND SENTENCES REVIEW","rules":["I put the blocks on the blanket, but the blanket still blew away","I won the blue ribbon at the blueberry fair for my amazing blueberry pie","She played the flute in the flower garden while the florist arranged flowers","I left my flashlight in Florida by the flat-footed flamingos"],"minimalPairs":[{"left":"blue","right":"jeans"},{"left":"black","right":"sheep"},{"left":"blue","right":"ribbon"}],"practiceWords":["blade","blue","jeans","black","sheep","blocks","blanket","ribbon","blackberries","blouse","blackbird","The","blew","away","flag","flamingo","fly","floor","flute","flower","flashlight","flat","flow","slide","sleeping","slippers","sled","sleeve","sloth","slug","slow","slap","plane","plant","plum","pliers","planet","playing","pluto","plaster","please","cloud","clear","clap","claw","class","climb","clouds"],"practiceSentences":["The blackbird flew in the blue sky","He’s the black sheep of the family","She will only wear that black blouse","The knife blade was sharp and black","Those are my favourite pair of blue jeans","Blair loves blackberries and black sweaters","Be careful of flash floods","The flag flew high but landed flat on the floor","The floor was flooded, so the fly had nowhere to go","Your sleeve is slightly too long","The boy was sleeping with his slippers on","She slid down the slippery slide using a sled","The slippers kept the woman from slipping","The sloth moved slowly as he passed the slimy slug","Please keep playing nicely together","The plane plummeted to the ground","My plant is growing plenty of tomatoes","She planted the plum tree two years ago","I plan to use the biggest plug on the planet","I used the pliers to do some plumbing around the house","Clearly, the clip was broken","The crowd clapped for the clown","The bear claw was behind clear glass","He dragged clay in the class with his dirty shoes","The climbers climbed the cliff without their climbing gear","Glen glared at his boss","The lanterns glow brightly at night","Gloria was so glad she passed her exams","The glassblower blew beautiful glass bowls","I used clear glue to glue the globe pieces together"],"rawPreview":"L Blend Words & Sentences\nBL Words:\nblade\nblue jeans\nblack sheep\nblocks\nblanket\nblue ribbon\nblackberries\nblouse\nblackbird\nBL Sentences:\nThe blanket blew away\nThe blackbird flew in the blue sky\nHe’s the black sheep of the family\nShe will only wear that black blouse\nThe knife blade was sharp and black\nThose are my favourite pair of blue jeans\nBlair loves blackberries and black sweaters\nI put the blocks on the blanket, but the blanket still blew away\nI won the blue ribbon at the blueberry fair for my amazing blueberry pie\nFL Words:\nflag\nflamingo\nfly\nfloor\nflute\nflower"}],"extraAudio":[]}
+{
+  "id": "m043",
+  "order": 44,
+  "folderName": "43 L BLENDS WORDS",
+  "title": "L BLENDS WORDS",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m043-v1",
+      "title": "l sound",
+      "r2Key": "american-pronunciation/m043/video-01-l-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m043-l1",
+      "title": "L Blend Words & Sentences",
+      "pdfR2Key": "american-pronunciation/m043/pdf-01-part-two-l-blends-words-and-sentences-review.pdf",
+      "audioR2Key": "american-pronunciation/m043/01-part-two-l-blends-words-and-sentences-review.mp3",
+      "audioTitle": "PART TWO L BLENDS WORDS AND SENTENCES REVIEW",
+      "rules": [
+        "I put the blocks on the blanket, but the blanket still blew away",
+        "I won the blue ribbon at the blueberry fair for my amazing blueberry pie",
+        "She played the flute in the flower garden while the florist arranged flowers",
+        "I left my flashlight in Florida by the flat-footed flamingos"
+      ],
+      "minimalPairs": [
+        {
+          "left": "blue",
+          "right": "jeans"
+        },
+        {
+          "left": "black",
+          "right": "sheep"
+        },
+        {
+          "left": "blue",
+          "right": "ribbon"
+        }
+      ],
+      "practiceWords": [
+        "blade",
+        "blue",
+        "jeans",
+        "black",
+        "sheep",
+        "blocks",
+        "blanket",
+        "ribbon",
+        "blackberries",
+        "blouse",
+        "blackbird",
+        "The",
+        "blew",
+        "away",
+        "flag",
+        "flamingo",
+        "fly",
+        "floor",
+        "flute",
+        "flower",
+        "flashlight",
+        "flat",
+        "flow",
+        "slide",
+        "sleeping",
+        "slippers",
+        "sled",
+        "sleeve",
+        "sloth",
+        "slug",
+        "slow",
+        "slap",
+        "plane",
+        "plant",
+        "plum",
+        "pliers",
+        "planet",
+        "playing",
+        "pluto",
+        "plaster",
+        "please",
+        "cloud",
+        "clear",
+        "clap",
+        "claw",
+        "class",
+        "climb",
+        "clouds"
+      ],
+      "practiceSentences": [
+        "The blackbird flew in the blue sky",
+        "He’s the black sheep of the family",
+        "She will only wear that black blouse",
+        "The knife blade was sharp and black",
+        "Those are my favourite pair of blue jeans",
+        "Blair loves blackberries and black sweaters",
+        "Be careful of flash floods",
+        "The flag flew high but landed flat on the floor",
+        "The floor was flooded, so the fly had nowhere to go",
+        "Your sleeve is slightly too long",
+        "The boy was sleeping with his slippers on",
+        "She slid down the slippery slide using a sled",
+        "The slippers kept the woman from slipping",
+        "The sloth moved slowly as he passed the slimy slug",
+        "Please keep playing nicely together",
+        "The plane plummeted to the ground",
+        "My plant is growing plenty of tomatoes",
+        "She planted the plum tree two years ago",
+        "I plan to use the biggest plug on the planet",
+        "I used the pliers to do some plumbing around the house",
+        "Clearly, the clip was broken",
+        "The crowd clapped for the clown",
+        "The bear claw was behind clear glass",
+        "He dragged clay in the class with his dirty shoes",
+        "The climbers climbed the cliff without their climbing gear",
+        "Glen glared at his boss",
+        "The lanterns glow brightly at night",
+        "Gloria was so glad she passed her exams",
+        "The glassblower blew beautiful glass bowls",
+        "I used clear glue to glue the globe pieces together"
+      ],
+      "rawPreview": "L Blend Words & Sentences\nBL Words:\nblade\nblue jeans\nblack sheep\nblocks\nblanket\nblue ribbon\nblackberries\nblouse\nblackbird\nBL Sentences:\nThe blanket blew away\nThe blackbird flew in the blue sky\nHe’s the black sheep of the family\nShe will only wear that black blouse\nThe knife blade was sharp and black\nThose are my favourite pair of blue jeans\nBlair loves blackberries and black sweaters\nI put the blocks on the blanket, but the blanket still blew away\nI won the blue ribbon at the blueberry fair for my amazing blueberry pie\nFL Words:\nflag\nflamingo\nfly\nfloor\nflute\nflower",
+      "audioSync": [
+        {
+          "t": 8.61,
+          "e": 25.88,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 28.93,
+          "e": 46.19,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 49.24,
+          "e": 66.51,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 69.56,
+          "e": 86.82,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 89.87,
+          "e": 107.14,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 110.19,
+          "e": 127.45,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 130.5,
+          "e": 147.77,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 150.82,
+          "e": 168.09,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 171.13,
+          "e": 188.4,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 191.45,
+          "e": 208.72,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 211.76,
+          "e": 229.03,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 232.08,
+          "e": 249.35,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 252.39,
+          "e": 269.66,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 272.71,
+          "e": 289.98,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 293.02,
+          "e": 310.29,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 313.34,
+          "e": 330.61,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 333.66,
+          "e": 350.92,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 353.97,
+          "e": 371.24,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 374.29,
+          "e": 391.55,
+          "keys": [
+            "sent-18"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 394.6,
+          "e": 411.87,
+          "keys": [
+            "sent-19"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 414.92,
+          "e": 432.18,
+          "keys": [
+            "sent-20"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 435.23,
+          "e": 452.5,
+          "keys": [
+            "sent-21"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 455.55,
+          "e": 472.82,
+          "keys": [
+            "sent-22"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 475.86,
+          "e": 493.13,
+          "keys": [
+            "sent-23"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 496.18,
+          "e": 513.45,
+          "keys": [
+            "sent-24"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 516.49,
+          "e": 533.76,
+          "keys": [
+            "sent-25"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 536.81,
+          "e": 554.08,
+          "keys": [
+            "sent-26"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 557.12,
+          "e": 574.39,
+          "keys": [
+            "sent-27"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 577.44,
+          "e": 594.71,
+          "keys": [
+            "sent-28"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 597.75,
+          "e": 615.02,
+          "keys": [
+            "sent-29"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

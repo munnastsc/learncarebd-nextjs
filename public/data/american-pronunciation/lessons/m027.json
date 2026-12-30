@@ -1,1 +1,1094 @@
-{"id":"m027","order":28,"folderName":"27 RL WORDS","title":"RL WORDS","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m027-l1","title":"R+L Combination","pdfR2Key":"american-pronunciation/m027/pdf-01-part-two-rl-combination-words-phrases-and-sentences.pdf","audioR2Key":"american-pronunciation/m027/01-part-two-rl-combination-words-phrases-and-sentences-power-point-audio.mp3","audioTitle":"PART TWO RL COMBINATION WORDS PHRASES AND SENTENCES POWER POINT AUDIO","rules":["When a word has an /r/ followed shortly by an /L/, you can add a slight quick vowel sound between","them. Think of it as an “uh” sound as in uh-oh. So, the word “girl” might sound more like “ger uhl.” This","applies to one syllable words. The other words, you just transition from an /r/ to an /L/ by not adding a","The hairless overlord was sure to hold on to his family heirloom"],"minimalPairs":[{"left":"airless","right":"tires"},{"left":"airline","right":"pilot"},{"left":"barley","right":"soup"},{"left":"Berlin","right":"City"},{"left":"burlap","right":"bag"},{"left":"burley","right":"man"},{"left":"Charlie","right":"Chaplin"},{"left":"Christmas","right":"garland"},{"left":"curling","right":"champion"},{"left":"curly","right":"hair"},{"left":"darling","right":"girl"},{"left":"dearly","right":"beloved"},{"left":"early","right":"riser"},{"left":"elderly","right":"man"},{"left":"fairly","right":"easy"},{"left":"fatherly","right":"advice"},{"left":"garlic","right":"bread"},{"left":"gnarled","right":"edges"},{"left":"hairless","right":"cat"},{"left":"hourly","right":"work"},{"left":"majorly","right":"disappointed"},{"left":"motherly","right":"advice"},{"left":"nearly","right":"over"},{"left":"orderly","right":"group"},{"left":"overly","right":"opinionated"},{"left":"pearl","right":"necklace"},{"left":"poorly","right":"completed"},{"left":"priceless","right":"heirloom"},{"left":"Scarlet","right":"O’Hara"},{"left":"snarling","right":"dog"},{"left":"surly","right":"man"},{"left":"tearless","right":"shampoo"},{"left":"utterly","right":"obnoxious"},{"left":"warlock","right":"lord"},{"left":"waterlogged","right":"fingers"},{"left":"world","right":"order"}],"practiceWords":["airless","airlift","airline","barley","Berlin","burlap","burley","Carl","Charlie","clearly","curl","curling","curly","darling","dearly","Earl","earlobe","early","elderly","fairly","fatherly","furlough","garland","garlic","girl","gnarl","gnarly","hairless","harlot","heirloom","hourly","hurl","hurled","hurling","majorly","merlot","miserly","motherly","nearly","orderly","overlap","overlord","overly","parlor","pearl","poorly","scarlet","snarl"],"practiceSentences":["The girl twirled her curls","Carl arrived early to the yearly conference","Surely, the burlap is utterly useless in this situation","It’s the best thing in this whole wide world","Swirl the pearl in the ocean water","I left the bottle of Merlot in the parlor","I bought this barley in Berlin","He nearly dropped all of the garlic on the floor","That debate was dealt with poorly","Charlie helped the elderly in his neighborhood","Scarlet is so worldly. She knows nearly every band","Fatherly and motherly love is so valuable"],"rawPreview":"R+L Combination\nWhen a word has an /r/ followed shortly by an /L/, you can add a slight quick vowel sound between\nthem. Think of it as an “uh” sound as in uh-oh. So, the word “girl” might sound more like “ger uhl.” This\napplies to one syllable words. The other words, you just transition from an /r/ to an /L/ by not adding a\nvowel.\nWords:\nairless\nairlift\nairline\nbarley\nBerlin\nburlap\nburley\nCarl\nCharlie\nclearly\ncurl\ncurling\ncurly\ndarling\ndearly\nEarl\nearlobe\nearly\nelderly\nfairly\nfatherly\nfurlough"}],"extraAudio":[]}
+{
+  "id": "m027",
+  "order": 28,
+  "folderName": "27 RL WORDS",
+  "title": "RL WORDS",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m027-l1",
+      "title": "R+L Combination",
+      "pdfR2Key": "american-pronunciation/m027/pdf-01-part-two-rl-combination-words-phrases-and-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m027/01-part-two-rl-combination-words-phrases-and-sentences-power-point-audio.mp3",
+      "audioTitle": "PART TWO RL COMBINATION WORDS PHRASES AND SENTENCES POWER POINT AUDIO",
+      "rules": [
+        "When a word has an /r/ followed shortly by an /L/, you can add a slight quick vowel sound between",
+        "them. Think of it as an “uh” sound as in uh-oh. So, the word “girl” might sound more like “ger uhl.” This",
+        "applies to one syllable words. The other words, you just transition from an /r/ to an /L/ by not adding a",
+        "The hairless overlord was sure to hold on to his family heirloom"
+      ],
+      "minimalPairs": [
+        {
+          "left": "airless",
+          "right": "tires"
+        },
+        {
+          "left": "airline",
+          "right": "pilot"
+        },
+        {
+          "left": "barley",
+          "right": "soup"
+        },
+        {
+          "left": "Berlin",
+          "right": "City"
+        },
+        {
+          "left": "burlap",
+          "right": "bag"
+        },
+        {
+          "left": "burley",
+          "right": "man"
+        },
+        {
+          "left": "Charlie",
+          "right": "Chaplin"
+        },
+        {
+          "left": "Christmas",
+          "right": "garland"
+        },
+        {
+          "left": "curling",
+          "right": "champion"
+        },
+        {
+          "left": "curly",
+          "right": "hair"
+        },
+        {
+          "left": "darling",
+          "right": "girl"
+        },
+        {
+          "left": "dearly",
+          "right": "beloved"
+        },
+        {
+          "left": "early",
+          "right": "riser"
+        },
+        {
+          "left": "elderly",
+          "right": "man"
+        },
+        {
+          "left": "fairly",
+          "right": "easy"
+        },
+        {
+          "left": "fatherly",
+          "right": "advice"
+        },
+        {
+          "left": "garlic",
+          "right": "bread"
+        },
+        {
+          "left": "gnarled",
+          "right": "edges"
+        },
+        {
+          "left": "hairless",
+          "right": "cat"
+        },
+        {
+          "left": "hourly",
+          "right": "work"
+        },
+        {
+          "left": "majorly",
+          "right": "disappointed"
+        },
+        {
+          "left": "motherly",
+          "right": "advice"
+        },
+        {
+          "left": "nearly",
+          "right": "over"
+        },
+        {
+          "left": "orderly",
+          "right": "group"
+        },
+        {
+          "left": "overly",
+          "right": "opinionated"
+        },
+        {
+          "left": "pearl",
+          "right": "necklace"
+        },
+        {
+          "left": "poorly",
+          "right": "completed"
+        },
+        {
+          "left": "priceless",
+          "right": "heirloom"
+        },
+        {
+          "left": "Scarlet",
+          "right": "O’Hara"
+        },
+        {
+          "left": "snarling",
+          "right": "dog"
+        },
+        {
+          "left": "surly",
+          "right": "man"
+        },
+        {
+          "left": "tearless",
+          "right": "shampoo"
+        },
+        {
+          "left": "utterly",
+          "right": "obnoxious"
+        },
+        {
+          "left": "warlock",
+          "right": "lord"
+        },
+        {
+          "left": "waterlogged",
+          "right": "fingers"
+        },
+        {
+          "left": "world",
+          "right": "order"
+        }
+      ],
+      "practiceWords": [
+        "airless",
+        "airlift",
+        "airline",
+        "barley",
+        "Berlin",
+        "burlap",
+        "burley",
+        "Carl",
+        "Charlie",
+        "clearly",
+        "curl",
+        "curling",
+        "curly",
+        "darling",
+        "dearly",
+        "Earl",
+        "earlobe",
+        "early",
+        "elderly",
+        "fairly",
+        "fatherly",
+        "furlough",
+        "garland",
+        "garlic",
+        "girl",
+        "gnarl",
+        "gnarly",
+        "hairless",
+        "harlot",
+        "heirloom",
+        "hourly",
+        "hurl",
+        "hurled",
+        "hurling",
+        "majorly",
+        "merlot",
+        "miserly",
+        "motherly",
+        "nearly",
+        "orderly",
+        "overlap",
+        "overlord",
+        "overly",
+        "parlor",
+        "pearl",
+        "poorly",
+        "scarlet",
+        "snarl"
+      ],
+      "practiceSentences": [
+        "The girl twirled her curls",
+        "Carl arrived early to the yearly conference",
+        "Surely, the burlap is utterly useless in this situation",
+        "It’s the best thing in this whole wide world",
+        "Swirl the pearl in the ocean water",
+        "I left the bottle of Merlot in the parlor",
+        "I bought this barley in Berlin",
+        "He nearly dropped all of the garlic on the floor",
+        "That debate was dealt with poorly",
+        "Charlie helped the elderly in his neighborhood",
+        "Scarlet is so worldly. She knows nearly every band",
+        "Fatherly and motherly love is so valuable"
+      ],
+      "rawPreview": "R+L Combination\nWhen a word has an /r/ followed shortly by an /L/, you can add a slight quick vowel sound between\nthem. Think of it as an “uh” sound as in uh-oh. So, the word “girl” might sound more like “ger uhl.” This\napplies to one syllable words. The other words, you just transition from an /r/ to an /L/ by not adding a\nvowel.\nWords:\nairless\nairlift\nairline\nbarley\nBerlin\nburlap\nburley\nCarl\nCharlie\nclearly\ncurl\ncurling\ncurly\ndarling\ndearly\nEarl\nearlobe\nearly\nelderly\nfairly\nfatherly\nfurlough",
+      "audioSync": [
+        {
+          "t": 7.26,
+          "e": 13.21,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 14.26,
+          "e": 20.21,
+          "keys": [
+            "pair-0-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.26,
+          "e": 27.22,
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 28.27,
+          "e": 34.22,
+          "keys": [
+            "pair-1-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.27,
+          "e": 41.22,
+          "keys": [
+            "pair-2-left",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.27,
+          "e": 48.22,
+          "keys": [
+            "pair-2-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 49.27,
+          "e": 55.22,
+          "keys": [
+            "pair-3-left",
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 56.27,
+          "e": 62.22,
+          "keys": [
+            "pair-3-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 63.27,
+          "e": 69.23,
+          "keys": [
+            "pair-4-left",
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 70.28,
+          "e": 76.23,
+          "keys": [
+            "pair-4-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 77.28,
+          "e": 83.23,
+          "keys": [
+            "pair-5-left",
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 84.28,
+          "e": 90.23,
+          "keys": [
+            "pair-5-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 91.28,
+          "e": 97.23,
+          "keys": [
+            "pair-6-left",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 98.28,
+          "e": 104.24,
+          "keys": [
+            "pair-6-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 105.29,
+          "e": 111.24,
+          "keys": [
+            "pair-7-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 112.29,
+          "e": 118.24,
+          "keys": [
+            "pair-7-right",
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 119.29,
+          "e": 125.24,
+          "keys": [
+            "pair-8-left",
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 126.29,
+          "e": 132.24,
+          "keys": [
+            "pair-8-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 133.29,
+          "e": 139.24,
+          "keys": [
+            "pair-9-left",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 140.3,
+          "e": 146.25,
+          "keys": [
+            "pair-9-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 147.3,
+          "e": 153.25,
+          "keys": [
+            "pair-10-left",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 154.3,
+          "e": 160.25,
+          "keys": [
+            "pair-10-right",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 161.3,
+          "e": 167.25,
+          "keys": [
+            "pair-11-left",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 168.3,
+          "e": 174.25,
+          "keys": [
+            "pair-11-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 175.3,
+          "e": 181.26,
+          "keys": [
+            "pair-12-left",
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 182.31,
+          "e": 188.26,
+          "keys": [
+            "pair-12-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 189.31,
+          "e": 195.26,
+          "keys": [
+            "pair-13-left",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 196.31,
+          "e": 202.26,
+          "keys": [
+            "pair-13-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 203.31,
+          "e": 209.26,
+          "keys": [
+            "pair-14-left",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 210.31,
+          "e": 216.27,
+          "keys": [
+            "pair-14-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 217.32,
+          "e": 223.27,
+          "keys": [
+            "pair-15-left",
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 224.32,
+          "e": 230.27,
+          "keys": [
+            "pair-15-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 231.32,
+          "e": 237.27,
+          "keys": [
+            "pair-16-left",
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 238.32,
+          "e": 244.27,
+          "keys": [
+            "pair-16-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 245.32,
+          "e": 251.27,
+          "keys": [
+            "pair-17-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 252.32,
+          "e": 258.28,
+          "keys": [
+            "pair-17-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 259.33,
+          "e": 265.28,
+          "keys": [
+            "pair-18-left",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 266.33,
+          "e": 272.28,
+          "keys": [
+            "pair-18-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 273.33,
+          "e": 279.28,
+          "keys": [
+            "pair-19-left",
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 280.33,
+          "e": 286.28,
+          "keys": [
+            "pair-19-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 287.33,
+          "e": 293.29,
+          "keys": [
+            "pair-20-left",
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 294.34,
+          "e": 300.29,
+          "keys": [
+            "pair-20-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 301.34,
+          "e": 307.29,
+          "keys": [
+            "pair-21-left",
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 308.34,
+          "e": 314.29,
+          "keys": [
+            "pair-21-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 315.34,
+          "e": 321.29,
+          "keys": [
+            "pair-22-left",
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 322.34,
+          "e": 328.29,
+          "keys": [
+            "pair-22-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 329.34,
+          "e": 335.3,
+          "keys": [
+            "pair-23-left",
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 336.35,
+          "e": 342.3,
+          "keys": [
+            "pair-23-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 343.35,
+          "e": 349.3,
+          "keys": [
+            "pair-24-left",
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 350.35,
+          "e": 356.3,
+          "keys": [
+            "pair-24-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 357.35,
+          "e": 363.3,
+          "keys": [
+            "pair-25-left",
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 364.35,
+          "e": 370.31,
+          "keys": [
+            "pair-25-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 371.36,
+          "e": 377.31,
+          "keys": [
+            "pair-26-left",
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 378.36,
+          "e": 384.31,
+          "keys": [
+            "pair-26-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 385.36,
+          "e": 391.31,
+          "keys": [
+            "pair-27-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 392.36,
+          "e": 398.31,
+          "keys": [
+            "pair-27-right",
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 399.36,
+          "e": 405.31,
+          "keys": [
+            "pair-28-left",
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 406.37,
+          "e": 412.32,
+          "keys": [
+            "pair-28-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 413.37,
+          "e": 419.32,
+          "keys": [
+            "pair-29-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 420.37,
+          "e": 426.32,
+          "keys": [
+            "pair-29-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 427.37,
+          "e": 433.32,
+          "keys": [
+            "pair-30-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 434.37,
+          "e": 440.32,
+          "keys": [
+            "pair-30-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 441.37,
+          "e": 447.33,
+          "keys": [
+            "pair-31-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 448.38,
+          "e": 454.33,
+          "keys": [
+            "pair-31-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 455.38,
+          "e": 461.33,
+          "keys": [
+            "pair-32-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 462.38,
+          "e": 468.33,
+          "keys": [
+            "pair-32-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 469.38,
+          "e": 475.33,
+          "keys": [
+            "pair-33-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 476.38,
+          "e": 482.34,
+          "keys": [
+            "pair-33-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 483.39,
+          "e": 489.34,
+          "keys": [
+            "pair-34-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 490.39,
+          "e": 496.34,
+          "keys": [
+            "pair-34-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 497.39,
+          "e": 503.34,
+          "keys": [
+            "pair-35-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 504.39,
+          "e": 510.34,
+          "keys": [
+            "pair-35-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 511.39,
+          "e": 517.34,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 518.39,
+          "e": 524.35,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 525.4,
+          "e": 531.35,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 532.4,
+          "e": 538.35,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 539.4,
+          "e": 545.35,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 546.4,
+          "e": 552.35,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 553.4,
+          "e": 559.36,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 560.41,
+          "e": 566.36,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 567.41,
+          "e": 573.36,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 574.41,
+          "e": 580.36,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 581.41,
+          "e": 587.36,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 588.41,
+          "e": 594.36,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 595.41,
+          "e": 601.37,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 602.42,
+          "e": 608.37,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 609.42,
+          "e": 615.37,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 616.42,
+          "e": 622.37,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 623.42,
+          "e": 629.37,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 630.42,
+          "e": 636.38,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 637.43,
+          "e": 643.38,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 644.43,
+          "e": 650.38,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 651.43,
+          "e": 657.38,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 658.43,
+          "e": 664.38,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 665.43,
+          "e": 671.38,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 672.44,
+          "e": 678.39,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 679.44,
+          "e": 685.39,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 686.44,
+          "e": 692.39,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 693.44,
+          "e": 699.39,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 700.44,
+          "e": 706.39,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 707.44,
+          "e": 713.4,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 714.45,
+          "e": 720.4,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 721.45,
+          "e": 727.4,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

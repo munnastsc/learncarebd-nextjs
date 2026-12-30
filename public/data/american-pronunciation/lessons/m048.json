@@ -1,1 +1,415 @@
-{"id":"m048","order":49,"folderName":"48 Dropped Consonants","title":"Dropped Consonants","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m048-l1","title":"Dropped Consonants","pdfR2Key":"american-pronunciation/m048/pdf-01-01b-part-two-3-and-4-final-consonant-blends-dropped-sounds.pdf","audioR2Key":"american-pronunciation/m048/01-01b-part-two-3-and-4-final-consonant-blends-dropped-sounds-continued.mp3","audioTitle":"01B PART TWO 3 AND 4 FINAL CONSONANT BLENDS DROPPED SOUNDS CONTINUED","rules":["Even native English speakers often simplify these complex blends in running","speech by dropping one of the sounds, typically the middle consonant of the","three. Below are some common examples of when North American English","speakers reduce longer, more complex consonant blends. Again, look at the","middle consonant of 3-consonant blends and see how they have dropped"],"minimalPairs":[],"practiceWords":["risked","turns","to","asked","basked","masked","tasked","aspects","acts","ducts","facts","tracts","elects","evicts","ejects","affects","infects","objects","impacts","insects","diamonds","minds","finds","kinds","bends","bands","hands","lands","stands","wounds","friends","prompt","tempt","unkempt","exempt","attempt","preempt","contempt","camped","twelfth"],"practiceSentences":["/ndz/ turns to /nz/:","/mpt/ turns to /mt/:"],"rawPreview":"Dropped Consonants\nEven native English speakers often simplify these complex blends in running\nspeech by dropping one of the sounds, typically the middle consonant of the\nthree. Below are some common examples of when North American English\nspeakers reduce longer, more complex consonant blends. Again, look at the\nmiddle consonant of 3-consonant blends and see how they have dropped\naltogether!\n/skt/turns to /st/:\nrisked turns to “rist”\nasked turns to “ast”\nbasked turns to “bast”\nmasked turns to “mast”\ntasked turns to “tast”\n/kts/turns to /ks/:\naspects turns to “aspecs”\nacts turns to “aks”\nducts turns to “duks”\nfacts turns to “faks”\ntracts turns to “traks”\nelects turns to “uhleks”\nevicts turns to “uhviks”\nejects turns to “uhjeks”\naffects turns to “uhfeks”\ninfects turns to “infeks”\nobjects turns to “uhbjeks”\nimpacts turns to “impaks”\ninsects turns to “inseks”\n/ndz/ turns to /nz/:"}],"extraAudio":[]}
+{
+  "id": "m048",
+  "order": 49,
+  "folderName": "48 Dropped Consonants",
+  "title": "Dropped Consonants",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m048-l1",
+      "title": "Dropped Consonants",
+      "pdfR2Key": "american-pronunciation/m048/pdf-01-01b-part-two-3-and-4-final-consonant-blends-dropped-sounds.pdf",
+      "audioR2Key": "american-pronunciation/m048/01-01b-part-two-3-and-4-final-consonant-blends-dropped-sounds-continued.mp3",
+      "audioTitle": "01B PART TWO 3 AND 4 FINAL CONSONANT BLENDS DROPPED SOUNDS CONTINUED",
+      "rules": [
+        "Even native English speakers often simplify these complex blends in running",
+        "speech by dropping one of the sounds, typically the middle consonant of the",
+        "three. Below are some common examples of when North American English",
+        "speakers reduce longer, more complex consonant blends. Again, look at the",
+        "middle consonant of 3-consonant blends and see how they have dropped"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [
+        "risked",
+        "turns",
+        "to",
+        "asked",
+        "basked",
+        "masked",
+        "tasked",
+        "aspects",
+        "acts",
+        "ducts",
+        "facts",
+        "tracts",
+        "elects",
+        "evicts",
+        "ejects",
+        "affects",
+        "infects",
+        "objects",
+        "impacts",
+        "insects",
+        "diamonds",
+        "minds",
+        "finds",
+        "kinds",
+        "bends",
+        "bands",
+        "hands",
+        "lands",
+        "stands",
+        "wounds",
+        "friends",
+        "prompt",
+        "tempt",
+        "unkempt",
+        "exempt",
+        "attempt",
+        "preempt",
+        "contempt",
+        "camped",
+        "twelfth"
+      ],
+      "practiceSentences": [
+        "/ndz/ turns to /nz/:",
+        "/mpt/ turns to /mt/:"
+      ],
+      "rawPreview": "Dropped Consonants\nEven native English speakers often simplify these complex blends in running\nspeech by dropping one of the sounds, typically the middle consonant of the\nthree. Below are some common examples of when North American English\nspeakers reduce longer, more complex consonant blends. Again, look at the\nmiddle consonant of 3-consonant blends and see how they have dropped\naltogether!\n/skt/turns to /st/:\nrisked turns to “rist”\nasked turns to “ast”\nbasked turns to “bast”\nmasked turns to “mast”\ntasked turns to “tast”\n/kts/turns to /ks/:\naspects turns to “aspecs”\nacts turns to “aks”\nducts turns to “duks”\nfacts turns to “faks”\ntracts turns to “traks”\nelects turns to “uhleks”\nevicts turns to “uhviks”\nejects turns to “uhjeks”\naffects turns to “uhfeks”\ninfects turns to “infeks”\nobjects turns to “uhbjeks”\nimpacts turns to “impaks”\ninsects turns to “inseks”\n/ndz/ turns to /nz/:",
+      "audioSync": [
+        {
+          "t": 6.66,
+          "e": 14.99,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 16.46,
+          "e": 24.79,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 26.26,
+          "e": 34.59,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 36.06,
+          "e": 44.39,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 45.86,
+          "e": 54.19,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 55.66,
+          "e": 63.99,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.46,
+          "e": 73.79,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 75.26,
+          "e": 83.59,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 85.06,
+          "e": 93.39,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 94.86,
+          "e": 103.19,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 104.66,
+          "e": 113.0,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 114.47,
+          "e": 122.8,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 124.27,
+          "e": 132.6,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 134.07,
+          "e": 142.4,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 143.87,
+          "e": 152.2,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 153.67,
+          "e": 162.0,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 163.47,
+          "e": 171.8,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 173.27,
+          "e": 181.6,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 183.07,
+          "e": 191.4,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 192.87,
+          "e": 201.2,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 202.67,
+          "e": 211.0,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 212.47,
+          "e": 220.8,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 222.27,
+          "e": 230.6,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 232.07,
+          "e": 240.4,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 241.87,
+          "e": 250.2,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 251.67,
+          "e": 260.0,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 261.47,
+          "e": 269.8,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 271.27,
+          "e": 279.6,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 281.07,
+          "e": 289.4,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 290.87,
+          "e": 299.2,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 300.67,
+          "e": 309.0,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 310.47,
+          "e": 318.81,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 320.28,
+          "e": 328.61,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 330.08,
+          "e": 338.41,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 339.88,
+          "e": 348.21,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 349.68,
+          "e": 358.01,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 359.48,
+          "e": 367.81,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 369.28,
+          "e": 377.61,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 379.08,
+          "e": 387.41,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 388.88,
+          "e": 397.21,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 398.68,
+          "e": 407.01,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 408.48,
+          "e": 416.81,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

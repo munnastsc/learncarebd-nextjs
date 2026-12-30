@@ -1,1 +1,139 @@
-{"id":"m087","order":88,"folderName":"87 Dropped “OR” and “OL”","title":"Dropped “OR” and “OL”","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m087-l1","title":"Dropped “OR” and “OL”","pdfR2Key":"american-pronunciation/m087/pdf-01-part-four-or-and-ol-dropped-words-and-sentences.pdf","audioR2Key":"american-pronunciation/m087/01-part-four-or-and-ol-dropped-words-and-sentences.mp3","audioTitle":"PART FOUR OR AND OL DROPPED WORDS AND SENTENCES","rules":[],"minimalPairs":[],"practiceWords":["theory","Pronounced","favourite","Catholic","chocolate"],"practiceSentences":["The “o” is dropped for all","laboratory Pronounced “lab ruh tow ree”","memorable Pronounced “mem ruh bull”","The sophomore is learning science theory.","This is my favourite laboratory.","The Catholic priest learned religious theory during his education.","That’s my favourite kind of chocolate."],"rawPreview":"Dropped “OR” and “OL”\nThe “o” is dropped for all\nWords:\nlaboratory Pronounced “lab ruh tow ree”\ntheory Pronounced “thee ree”\nfavourite Pronounced “fave rut”\nCatholic Pronounced “cath lick”\nchocolate Pronounced “chock lit”\nmemorable Pronounced “mem ruh bull”\nSentences:\nThe sophomore is learning science theory.\nThis is my favourite laboratory.\nThe Catholic priest learned religious theory during his education.\nThat’s my favourite kind of chocolate."}],"extraAudio":[]}
+{
+  "id": "m087",
+  "order": 88,
+  "folderName": "87 Dropped “OR” and “OL”",
+  "title": "Dropped “OR” and “OL”",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m087-l1",
+      "title": "Dropped “OR” and “OL”",
+      "pdfR2Key": "american-pronunciation/m087/pdf-01-part-four-or-and-ol-dropped-words-and-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m087/01-part-four-or-and-ol-dropped-words-and-sentences.mp3",
+      "audioTitle": "PART FOUR OR AND OL DROPPED WORDS AND SENTENCES",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "theory",
+        "Pronounced",
+        "favourite",
+        "Catholic",
+        "chocolate"
+      ],
+      "practiceSentences": [
+        "The “o” is dropped for all",
+        "laboratory Pronounced “lab ruh tow ree”",
+        "memorable Pronounced “mem ruh bull”",
+        "The sophomore is learning science theory.",
+        "This is my favourite laboratory.",
+        "The Catholic priest learned religious theory during his education.",
+        "That’s my favourite kind of chocolate."
+      ],
+      "rawPreview": "Dropped “OR” and “OL”\nThe “o” is dropped for all\nWords:\nlaboratory Pronounced “lab ruh tow ree”\ntheory Pronounced “thee ree”\nfavourite Pronounced “fave rut”\nCatholic Pronounced “cath lick”\nchocolate Pronounced “chock lit”\nmemorable Pronounced “mem ruh bull”\nSentences:\nThe sophomore is learning science theory.\nThis is my favourite laboratory.\nThe Catholic priest learned religious theory during his education.\nThat’s my favourite kind of chocolate.",
+      "audioSync": [
+        {
+          "t": 4.95,
+          "e": 14.33,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 15.98,
+          "e": 25.36,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 27.02,
+          "e": 36.4,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.06,
+          "e": 47.43,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 49.09,
+          "e": 58.47,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 60.13,
+          "e": 69.5,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 71.16,
+          "e": 80.54,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 82.2,
+          "e": 91.57,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 93.23,
+          "e": 102.61,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 104.27,
+          "e": 113.64,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 115.3,
+          "e": 124.68,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 126.34,
+          "e": 135.71,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

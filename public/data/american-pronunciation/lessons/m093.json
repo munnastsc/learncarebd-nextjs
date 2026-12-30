@@ -1,1 +1,788 @@
-{"id":"m093","order":94,"folderName":"93 STRESS Content vs. Function Words","title":"STRESS Content vs. Function Words","phaseId":"phase-4","phaseLabel":"Phase 4 · Stress, Linking, Reductions & Interview Mastery","phaseLabelBn":"ধাপ ৪ · Word Stress, Linking, Reductions, Intonation ও ইন্টারভিউ প্র্যাকটিস","banglaTip":"শব্দ ও বাক্যে কোথায় জোর (Stress) দেবেন আর কোথায় কণ্ঠস্বর ওপরে-নিচে নামাবেন—তা আমেরিকান নেটিভ সুরে শিখুন।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m093-l1","title":"STRESS: Content vs. Function Words","pdfR2Key":"american-pronunciation/m093/pdf-01-part-five-content-vs-function-words-and-sentences.pdf","audioR2Key":"american-pronunciation/m093/01-part-five-content-vs-function-words-and-sentences.mp3","audioTitle":"PART FIVE CONTENT VS FUNCTION WORDS AND SENTENCES","rules":["In English, we stress or “linger” on the content words that hold meaning.","We de-stress or speed through the function words or the words that carry less meaning.","Content words are pretty much all the words that are not function words. For example,","• Words expressing quantities (e.g., a lot of, a couple, many, etc.)","Example: the, a, an, it, she, he, of, in, on, about, around, this, there, have, had. These include:","Notice the content stressed words are bold and held longer, while the de-stressed function words are"],"minimalPairs":[{"left":"Content","right":"words"},{"left":"Function","right":"words"}],"practiceWords":["Content","words","Function","Verbs","State","of","the","art","On","go","By","way","One","and","same","Out","bag","All","fence","Shoot","breeze","Over","counter","Clear","air","blue","Survival","fittest","Under","weather","Get","to","point","I’m","He’s","roll","John","met","Sarah","How","are","She","beat","me","eating","my","breakfast"],"practiceSentences":["• Nouns (e.g., paper, computer, Peter)","• (Most) main verbs (e.g., play, type)","• Adjectives (e.g., pretty, bright)","• Adverbs (e.g., often, quickly)","• Negatives including \"nothing,\" \"nowhere,\" etc.","Are typically little words that make the sentence grammatically make sense.","• Prepositions (in, on, before, after)","• Pronouns (he, she, they, we, us, them, )","• Determiners (the, a, some, an, a few)","• Conjunctions (but, while, as, and)","• Auxiliary verbs (am, can, were)","small and sped through:","I look forward to it","I go there from time to time","I’ve come to terms with it","We see eye to eye","Get me up to speed","He’s a pain in the neck","I’ll keep an eye on it","As a matter of fact","I’ll give it a whirl","Once in a blue moon","Take a look at it","How did you get there?","The boss is in the office","I walked to the beach","Don’t forget your water bottle","I’m almost done with my work for the day","I wish I hadn’t forgotten my bag","I love going for a walk on a bright sunny day in the city.","I’ve been learning English for a year.","I have so much to do this weekend.","Peter and Sarah will spend the weekend at the cottage with their friends.","I would not have eaten if I had known Dinner was almost ready."],"rawPreview":"STRESS: Content vs. Function Words\nIn English, we stress or “linger” on the content words that hold meaning.\nWe de-stress or speed through the function words or the words that carry less meaning.\nContent words\nContent words are pretty much all the words that are not function words. For example,\n• Nouns (e.g., paper, computer, Peter)\n• (Most) main verbs (e.g., play, type)\n• Adjectives (e.g., pretty, bright)\n• Adverbs (e.g., often, quickly)\n• Negatives including \"nothing,\" \"nowhere,\" etc.\n• Words expressing quantities (e.g., a lot of, a couple, many, etc.)\nFunction words\nAre typically little words that make the sentence grammatically make sense.\nExample: the, a, an, it, she, he, of, in, on, about, around, this, there, have, had. These include:\n• Prepositions (in, on, before, after)\n• Pronouns (he, she, they, we, us, them, )\n• Determiners (the, a, some, an, a few)\n• Verbs (have, be)\n• Conjunctions (but, while, as, and)\n• Auxiliary verbs (am, can, were)\nPractice\nNotice the content stressed words are bold and held longer, while the de-stressed function words are\nsmall and sped through:\nState of the art\nOn the go\nBy the way\nOne and the same\nOut of the bag"}],"extraAudio":[]}
+{
+  "id": "m093",
+  "order": 94,
+  "folderName": "93 STRESS Content vs. Function Words",
+  "title": "STRESS Content vs. Function Words",
+  "phaseId": "phase-4",
+  "phaseLabel": "Phase 4 · Stress, Linking, Reductions & Interview Mastery",
+  "phaseLabelBn": "ধাপ ৪ · Word Stress, Linking, Reductions, Intonation ও ইন্টারভিউ প্র্যাকটিস",
+  "banglaTip": "শব্দ ও বাক্যে কোথায় জোর (Stress) দেবেন আর কোথায় কণ্ঠস্বর ওপরে-নিচে নামাবেন—তা আমেরিকান নেটিভ সুরে শিখুন।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m093-l1",
+      "title": "STRESS: Content vs. Function Words",
+      "pdfR2Key": "american-pronunciation/m093/pdf-01-part-five-content-vs-function-words-and-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m093/01-part-five-content-vs-function-words-and-sentences.mp3",
+      "audioTitle": "PART FIVE CONTENT VS FUNCTION WORDS AND SENTENCES",
+      "rules": [
+        "In English, we stress or “linger” on the content words that hold meaning.",
+        "We de-stress or speed through the function words or the words that carry less meaning.",
+        "Content words are pretty much all the words that are not function words. For example,",
+        "• Words expressing quantities (e.g., a lot of, a couple, many, etc.)",
+        "Example: the, a, an, it, she, he, of, in, on, about, around, this, there, have, had. These include:",
+        "Notice the content stressed words are bold and held longer, while the de-stressed function words are"
+      ],
+      "minimalPairs": [
+        {
+          "left": "Content",
+          "right": "words"
+        },
+        {
+          "left": "Function",
+          "right": "words"
+        }
+      ],
+      "practiceWords": [
+        "Content",
+        "words",
+        "Function",
+        "Verbs",
+        "State",
+        "of",
+        "the",
+        "art",
+        "On",
+        "go",
+        "By",
+        "way",
+        "One",
+        "and",
+        "same",
+        "Out",
+        "bag",
+        "All",
+        "fence",
+        "Shoot",
+        "breeze",
+        "Over",
+        "counter",
+        "Clear",
+        "air",
+        "blue",
+        "Survival",
+        "fittest",
+        "Under",
+        "weather",
+        "Get",
+        "to",
+        "point",
+        "I’m",
+        "He’s",
+        "roll",
+        "John",
+        "met",
+        "Sarah",
+        "How",
+        "are",
+        "She",
+        "beat",
+        "me",
+        "eating",
+        "my",
+        "breakfast"
+      ],
+      "practiceSentences": [
+        "• Nouns (e.g., paper, computer, Peter)",
+        "• (Most) main verbs (e.g., play, type)",
+        "• Adjectives (e.g., pretty, bright)",
+        "• Adverbs (e.g., often, quickly)",
+        "• Negatives including \"nothing,\" \"nowhere,\" etc.",
+        "Are typically little words that make the sentence grammatically make sense.",
+        "• Prepositions (in, on, before, after)",
+        "• Pronouns (he, she, they, we, us, them, )",
+        "• Determiners (the, a, some, an, a few)",
+        "• Conjunctions (but, while, as, and)",
+        "• Auxiliary verbs (am, can, were)",
+        "small and sped through:",
+        "I look forward to it",
+        "I go there from time to time",
+        "I’ve come to terms with it",
+        "We see eye to eye",
+        "Get me up to speed",
+        "He’s a pain in the neck",
+        "I’ll keep an eye on it",
+        "As a matter of fact",
+        "I’ll give it a whirl",
+        "Once in a blue moon",
+        "Take a look at it",
+        "How did you get there?",
+        "The boss is in the office",
+        "I walked to the beach",
+        "Don’t forget your water bottle",
+        "I’m almost done with my work for the day",
+        "I wish I hadn’t forgotten my bag",
+        "I love going for a walk on a bright sunny day in the city.",
+        "I’ve been learning English for a year.",
+        "I have so much to do this weekend.",
+        "Peter and Sarah will spend the weekend at the cottage with their friends.",
+        "I would not have eaten if I had known Dinner was almost ready."
+      ],
+      "rawPreview": "STRESS: Content vs. Function Words\nIn English, we stress or “linger” on the content words that hold meaning.\nWe de-stress or speed through the function words or the words that carry less meaning.\nContent words\nContent words are pretty much all the words that are not function words. For example,\n• Nouns (e.g., paper, computer, Peter)\n• (Most) main verbs (e.g., play, type)\n• Adjectives (e.g., pretty, bright)\n• Adverbs (e.g., often, quickly)\n• Negatives including \"nothing,\" \"nowhere,\" etc.\n• Words expressing quantities (e.g., a lot of, a couple, many, etc.)\nFunction words\nAre typically little words that make the sentence grammatically make sense.\nExample: the, a, an, it, she, he, of, in, on, about, around, this, there, have, had. These include:\n• Prepositions (in, on, before, after)\n• Pronouns (he, she, they, we, us, them, )\n• Determiners (the, a, some, an, a few)\n• Verbs (have, be)\n• Conjunctions (but, while, as, and)\n• Auxiliary verbs (am, can, were)\nPractice\nNotice the content stressed words are bold and held longer, while the de-stressed function words are\nsmall and sped through:\nState of the art\nOn the go\nBy the way\nOne and the same\nOut of the bag",
+      "audioSync": [
+        {
+          "t": 6.76,
+          "e": 11.9,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 12.8,
+          "e": 17.94,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 18.85,
+          "e": 23.98,
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 24.89,
+          "e": 30.03,
+          "keys": [
+            "pair-1-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 30.93,
+          "e": 36.07,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 36.98,
+          "e": 42.11,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.02,
+          "e": 48.16,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 49.06,
+          "e": 54.2,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 55.11,
+          "e": 60.24,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 61.15,
+          "e": 66.29,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 67.19,
+          "e": 72.33,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 73.24,
+          "e": 78.37,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 79.28,
+          "e": 84.42,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 85.32,
+          "e": 90.46,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 91.37,
+          "e": 96.5,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 97.41,
+          "e": 102.55,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 103.45,
+          "e": 108.59,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.5,
+          "e": 114.63,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.54,
+          "e": 120.68,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 121.58,
+          "e": 126.72,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.63,
+          "e": 132.76,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 133.67,
+          "e": 138.81,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 139.71,
+          "e": 144.85,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 145.76,
+          "e": 150.89,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 151.8,
+          "e": 156.94,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 157.84,
+          "e": 162.98,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 163.89,
+          "e": 169.02,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 169.93,
+          "e": 175.07,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 175.97,
+          "e": 181.11,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 182.02,
+          "e": 187.15,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 188.06,
+          "e": 193.2,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 194.1,
+          "e": 199.24,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 200.15,
+          "e": 205.28,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 206.19,
+          "e": 211.33,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 212.23,
+          "e": 217.37,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 218.28,
+          "e": 223.41,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 224.32,
+          "e": 229.46,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 230.36,
+          "e": 235.5,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 236.41,
+          "e": 241.54,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 242.45,
+          "e": 247.59,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 248.49,
+          "e": 253.63,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 254.53,
+          "e": 259.67,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 260.58,
+          "e": 265.72,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 266.62,
+          "e": 271.76,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 272.66,
+          "e": 277.8,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 278.71,
+          "e": 283.84,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 284.75,
+          "e": 289.89,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 290.79,
+          "e": 295.93,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 296.84,
+          "e": 301.97,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 302.88,
+          "e": 308.02,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 308.92,
+          "e": 314.06,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 314.97,
+          "e": 320.1,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 321.01,
+          "e": 326.15,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 327.05,
+          "e": 332.19,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 333.1,
+          "e": 338.23,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 339.14,
+          "e": 344.28,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 345.18,
+          "e": 350.32,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 351.23,
+          "e": 356.36,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 357.27,
+          "e": 362.41,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 363.31,
+          "e": 368.45,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 369.36,
+          "e": 374.49,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 375.4,
+          "e": 380.54,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 381.44,
+          "e": 386.58,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 387.49,
+          "e": 392.62,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 393.53,
+          "e": 398.67,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 399.57,
+          "e": 404.71,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 405.62,
+          "e": 410.75,
+          "keys": [
+            "sent-18"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 411.66,
+          "e": 416.8,
+          "keys": [
+            "sent-19"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 417.7,
+          "e": 422.84,
+          "keys": [
+            "sent-20"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 423.75,
+          "e": 428.88,
+          "keys": [
+            "sent-21"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 429.79,
+          "e": 434.93,
+          "keys": [
+            "sent-22"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 435.83,
+          "e": 440.97,
+          "keys": [
+            "sent-23"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 441.88,
+          "e": 447.01,
+          "keys": [
+            "sent-24"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 447.92,
+          "e": 453.06,
+          "keys": [
+            "sent-25"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 453.96,
+          "e": 459.1,
+          "keys": [
+            "sent-26"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 460.01,
+          "e": 465.14,
+          "keys": [
+            "sent-27"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 466.05,
+          "e": 471.19,
+          "keys": [
+            "sent-28"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 472.09,
+          "e": 477.23,
+          "keys": [
+            "sent-29"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 478.14,
+          "e": 483.27,
+          "keys": [
+            "sent-30"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 484.18,
+          "e": 489.32,
+          "keys": [
+            "sent-31"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 490.22,
+          "e": 495.36,
+          "keys": [
+            "sent-32"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 496.27,
+          "e": 501.4,
+          "keys": [
+            "sent-33"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

@@ -1,1 +1,129 @@
-{"id":"m082","order":83,"folderName":"82 Two Accepted Pronunciations","title":"Two Accepted Pronunciations","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m082-l1","title":"Two Accepted Pronunciations","pdfR2Key":"american-pronunciation/m082/pdf-01-part-four-two-accepted-pronunciations.pdf","audioR2Key":"american-pronunciation/m082/01-part-four-two-accepted-pronunciations.mp3","audioTitle":"PART FOUR TWO ACCEPTED PRONUNCIATIONS","rules":[],"minimalPairs":[],"practiceWords":[],"practiceSentences":["pronounced slightly differently by various speakers, and each pronunciation is widely accepted.","Basil /e/ “EH EE” vs /æ/ “AA”","Apricot /e/ “EH EE” vs /æ/ “AA”","Roof /u/ “OO” vs /ʊ/ rhymes with “book”","Aunt /a/ “AH” vs /æ/ “AA”","Process /a/ “AH” vs /oʊ/ “OH WW”","Direct /a/ “AH EE” vs /ə/ “UH”","Economic /i/ “EE” vs /ε/ “EH”","Either /a/ “AH EE” vs /i/ “EE”","Envelope /a/ “AH” vs. /ε/ “EH”","With /ð/ voiced vs /θ/ voiceless"],"rawPreview":"Two Accepted Pronunciations\nIn English, there are a few words that most people accept as being pronounced in two ways. Each is\npronounced slightly differently by various speakers, and each pronunciation is widely accepted.\nBasil /e/ “EH EE” vs /æ/ “AA”\nApricot /e/ “EH EE” vs /æ/ “AA”\nRoof /u/ “OO” vs /ʊ/ rhymes with “book”\nAunt /a/ “AH” vs /æ/ “AA”\nProcess /a/ “AH” vs /oʊ/ “OH WW”\nDirect /a/ “AH EE” vs /ə/ “UH”\nEconomic /i/ “EE” vs /ε/ “EH”\nEither /a/ “AH EE” vs /i/ “EE”\nEnvelope /a/ “AH” vs. /ε/ “EH”\nWith /ð/ voiced vs /θ/ voiceless"}],"extraAudio":[]}
+{
+  "id": "m082",
+  "order": 83,
+  "folderName": "82 Two Accepted Pronunciations",
+  "title": "Two Accepted Pronunciations",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m082-l1",
+      "title": "Two Accepted Pronunciations",
+      "pdfR2Key": "american-pronunciation/m082/pdf-01-part-four-two-accepted-pronunciations.pdf",
+      "audioR2Key": "american-pronunciation/m082/01-part-four-two-accepted-pronunciations.mp3",
+      "audioTitle": "PART FOUR TWO ACCEPTED PRONUNCIATIONS",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [],
+      "practiceSentences": [
+        "pronounced slightly differently by various speakers, and each pronunciation is widely accepted.",
+        "Basil /e/ “EH EE” vs /æ/ “AA”",
+        "Apricot /e/ “EH EE” vs /æ/ “AA”",
+        "Roof /u/ “OO” vs /ʊ/ rhymes with “book”",
+        "Aunt /a/ “AH” vs /æ/ “AA”",
+        "Process /a/ “AH” vs /oʊ/ “OH WW”",
+        "Direct /a/ “AH EE” vs /ə/ “UH”",
+        "Economic /i/ “EE” vs /ε/ “EH”",
+        "Either /a/ “AH EE” vs /i/ “EE”",
+        "Envelope /a/ “AH” vs. /ε/ “EH”",
+        "With /ð/ voiced vs /θ/ voiceless"
+      ],
+      "rawPreview": "Two Accepted Pronunciations\nIn English, there are a few words that most people accept as being pronounced in two ways. Each is\npronounced slightly differently by various speakers, and each pronunciation is widely accepted.\nBasil /e/ “EH EE” vs /æ/ “AA”\nApricot /e/ “EH EE” vs /æ/ “AA”\nRoof /u/ “OO” vs /ʊ/ rhymes with “book”\nAunt /a/ “AH” vs /æ/ “AA”\nProcess /a/ “AH” vs /oʊ/ “OH WW”\nDirect /a/ “AH EE” vs /ə/ “UH”\nEconomic /i/ “EE” vs /ε/ “EH”\nEither /a/ “AH EE” vs /i/ “EE”\nEnvelope /a/ “AH” vs. /ε/ “EH”\nWith /ð/ voiced vs /θ/ voiceless",
+      "audioSync": [
+        {
+          "t": 4.66,
+          "e": 13.96,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 15.6,
+          "e": 24.9,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 26.54,
+          "e": 35.84,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 37.48,
+          "e": 46.78,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 48.42,
+          "e": 57.72,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 59.36,
+          "e": 68.66,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 70.31,
+          "e": 79.61,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 81.25,
+          "e": 90.55,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 92.19,
+          "e": 101.49,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 103.13,
+          "e": 112.43,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 114.07,
+          "e": 123.37,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

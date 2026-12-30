@@ -1,1 +1,102 @@
-{"id":"m084","order":85,"folderName":"84 When “th” is pronounced as “T","title":"When “th” is pronounced as “T","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান ইংরেজিতে TH ধ্বনির জন্য জিহ্বার ডগা দুই দাঁতের মাঝখানে হালকা ছুঁয়ে বাতাস ছাড়ুন—বাংলা দ/ত বা ট/ড বলবেন না।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m084-l1","title":"When “th” is pronounced as “T\"","pdfR2Key":"american-pronunciation/m084/pdf-01-part-four-when-th-is-pronounced-t.pdf","audioR2Key":"american-pronunciation/m084/01-part-four-when-th-is-pronounced-t.mp3","audioTitle":"PART FOUR WHEN TH IS PRONOUNCED T","rules":[],"minimalPairs":[],"practiceWords":["Thomas","Thompson","Thames","Thai","Thyme","Thailand","Theresa","Esther"],"practiceSentences":[],"rawPreview":"When “th” is pronounced as “T\"\nThomas\nThompson\nThames\nThai\nThyme\nThailand\nTheresa\nEsther"}],"extraAudio":[]}
+{
+  "id": "m084",
+  "order": 85,
+  "folderName": "84 When “th” is pronounced as “T",
+  "title": "When “th” is pronounced as “T",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান ইংরেজিতে TH ধ্বনির জন্য জিহ্বার ডগা দুই দাঁতের মাঝখানে হালকা ছুঁয়ে বাতাস ছাড়ুন—বাংলা দ/ত বা ট/ড বলবেন না।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m084-l1",
+      "title": "When “th” is pronounced as “T\"",
+      "pdfR2Key": "american-pronunciation/m084/pdf-01-part-four-when-th-is-pronounced-t.pdf",
+      "audioR2Key": "american-pronunciation/m084/01-part-four-when-th-is-pronounced-t.mp3",
+      "audioTitle": "PART FOUR WHEN TH IS PRONOUNCED T",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "Thomas",
+        "Thompson",
+        "Thames",
+        "Thai",
+        "Thyme",
+        "Thailand",
+        "Theresa",
+        "Esther"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "When “th” is pronounced as “T\"\nThomas\nThompson\nThames\nThai\nThyme\nThailand\nTheresa\nEsther",
+      "audioSync": [
+        {
+          "t": 5.08,
+          "e": 10.16,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 11.05,
+          "e": 16.13,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 17.03,
+          "e": 22.11,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 23.0,
+          "e": 28.08,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 28.98,
+          "e": 34.05,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 34.95,
+          "e": 40.03,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 40.92,
+          "e": 46.0,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 46.9,
+          "e": 51.97,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

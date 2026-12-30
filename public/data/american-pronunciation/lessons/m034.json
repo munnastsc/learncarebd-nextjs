@@ -1,1 +1,2645 @@
-{"id":"m034","order":35,"folderName":"34 D SOUNDS","title":"D SOUNDS","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।","isFreeDemo":false,"videos":[{"id":"m034-v1","title":"d sound","r2Key":"american-pronunciation/m034/video-01-d-sound.mp4"}],"lessons":[{"id":"m034-l1","title":"D Initial Words","pdfR2Key":"american-pronunciation/m034/pdf-01-part-two-d-initial-words.pdf","audioR2Key":"american-pronunciation/m034/01-part-two-d-initial-words-power-point-audio.mp3","audioTitle":"PART TWO D INITIAL WORDS POWER POINT AUDIO","rules":[],"minimalPairs":[],"practiceWords":["dad","dance","dark","date","day","dear","dentist","desk","dig","dime","dinner","dish","dive","do","doctor","does","dog","doll","done","door","dot","dove","down","duck","dusty"],"practiceSentences":[],"rawPreview":"D Initial Words\ndad\ndance\ndark\ndate\nday\ndear\ndentist\ndesk\ndig\ndime\ndinner\ndish\ndive\ndo\ndoctor\ndoes\ndog\ndoll\ndone\ndoor\ndot\ndove\ndown\nduck\ndusty"},{"id":"m034-l2","title":"D Middle Words","pdfR2Key":"american-pronunciation/m034/pdf-02-part-two-d-middle-words.pdf","audioR2Key":"american-pronunciation/m034/02-part-two-d-middle-words-power-point-audio.mp3","audioTitle":"PART TWO D MIDDLE WORDS POWER POINT AUDIO","rules":[],"minimalPairs":[{"left":"baby","right":"doll"}],"practiceWords":["baby","doll","birthday","body","calendar","Canada","daddy","feeding","hidden","hiding","idea","kindergarten","ladder","lady","louder","medicine","radio","reading","ready","riding","shadow","speeding","spider","Thursday","Tuesday","wedding"],"practiceSentences":[],"rawPreview":"D Middle Words\nbaby doll\nbirthday\nbody\ncalendar\nCanada\ndaddy\nfeeding\nhidden\nhiding\nidea\nkindergarten\nladder\nlady\nlouder\nmedicine\nradio\nreading\nready\nriding\nshadow\nspeeding\nspider\nThursday\nTuesday\nwedding"},{"id":"m034-l3","title":"D End Words","pdfR2Key":"american-pronunciation/m034/pdf-03-part-two-d-end-words.pdf","audioR2Key":"american-pronunciation/m034/03-part-two-d-end-words-power-point-audio.mp3","audioTitle":"PART TWO D END WORDS POWER POINT AUDIO","rules":["Turn your voice on for the /d/. Ensure the /d/ is not over exaggerated, but rather a soft production."],"minimalPairs":[],"practiceWords":["acid","add","aged","aid","avid","bad","bald","band","bead","bed","bend","bid","bind","bird","bold","bond","bread","bud","card","cod","cold","cord","cried","dad","dead","deed","did","dud","end","fad","fed","feed","fend","feud","find","fled","fond","food","ford","fund","glad","God","gold","good","grade","grid","had","hand"],"practiceSentences":[],"rawPreview":"D End Words\nTurn your voice on for the /d/. Ensure the /d/ is not over exaggerated, but rather a soft production.\nacid\nadd\naged\naid\navid\nbad\nbald\nband\nbead\nbed\nbend\nbid\nbind\nbird\nbold\nbond\nbread\nbud\ncard\ncod\ncold\ncord\ncried\ndad\ndead\ndeed"},{"id":"m034-l4","title":"D Initial Phrases","pdfR2Key":"american-pronunciation/m034/pdf-04-part-two-d-initial-phrases.pdf","audioR2Key":"american-pronunciation/m034/04-part-two-d-initial-phrases-power-point-audio.mp3","audioTitle":"PART TWO D INITIAL PHRASES POWER POINT AUDIO","rules":[],"minimalPairs":[{"left":"dancing","right":"dad"},{"left":"dark","right":"day"},{"left":"dentist","right":"drill"},{"left":"dig","right":"deeper"},{"left":"deep","right":"dive"},{"left":"Doctor","right":"Dave"},{"left":"dry","right":"dog"},{"left":"Daisy’s","right":"doll"},{"left":"dusty","right":"dish"},{"left":"damp","right":"doughnuts"},{"left":"dive","right":"down"},{"left":"Donald","right":"Duck"}],"practiceWords":["dancing","dad","dark","day","dentist","drill","dot","on","desk","dig","deeper","deep","dive","Doctor","Dave","dry","dog","Daisy’s","doll","dusty","dish","ding","the","doorbell","damp","doughnuts","down","Donald","Duck"],"practiceSentences":[],"rawPreview":"D Initial Phrases\ndancing dad\ndark day\ndentist drill\ndot on desk\ndig deeper\ndeep dive\nDoctor Dave\ndry dog\nDaisy’s doll\ndusty dish\nding the doorbell\ndamp doughnuts\ndive down\nDonald Duck"},{"id":"m034-l5","title":"D End Phrases","pdfR2Key":"american-pronunciation/m034/pdf-05-part-two-d-end-phrases.pdf","audioR2Key":"american-pronunciation/m034/05-part-two-d-end-phrases-power-point-audio.mp3","audioTitle":"PART TWO D END PHRASES POWER POINT AUDIO","rules":[],"minimalPairs":[{"left":"avid","right":"reader"},{"left":"bad","right":"dog"},{"left":"bad","right":"mood"},{"left":"bid","right":"goodbye"},{"left":"cold","right":"toad"},{"left":"dad","right":"said"},{"left":"family","right":"feud"},{"left":"funny","right":"kid"},{"left":"good","right":"deed"},{"left":"good","right":"kid"},{"left":"good","right":"lad"},{"left":"good","right":"seed"},{"left":"loud","right":"band"},{"left":"mad","right":"dad"},{"left":"mad","right":"man"},{"left":"mid","right":"jump"},{"left":"mild","right":"cold"},{"left":"moldy","right":"bread"},{"left":"mouse","right":"pad"},{"left":"mud","right":"puddle"},{"left":"new","right":"sod"},{"left":"nod","right":"yes"},{"left":"odd","right":"job"},{"left":"old","right":"bread"},{"left":"old","right":"fashioned"},{"left":"old","right":"shed"},{"left":"pond","right":"water"},{"left":"red","right":"bed"},{"left":"red","right":"sand"},{"left":"sped","right":"away"},{"left":"welded","right":"helmet"},{"left":"wizard","right":"wand"}],"practiceWords":["new","fad","add","and","subtract","afraid","of","sand","aid","the","young","avid","reader","bad","dog","mood","bedhead","bend","rules","bid","goodbye","bread","is","food","caught","cod","cold","toad","dad","said","end","road","family","feud","fed","group","fend","for","yourself","fled","to","safety","fond","idea","funny","kid","God","good"],"practiceSentences":[],"rawPreview":"D End Phrases\na new fad\nadd and subtract\nafraid of sand\naid the young\navid reader\nbad dog\nbad mood\nbedhead\nbend the rules\nbid goodbye\nbread is food\ncaught the cod\ncold toad\ndad said\nend of the road\nfamily feud\nfed the group\nfend for yourself\nfled to safety\nfond of the idea\nfunny kid\nGod is good\ngood deed\ngood kid\ngood lad\ngood seed\nhad my hand"},{"id":"m034-l6","title":"D Initial Sentences","pdfR2Key":"american-pronunciation/m034/pdf-06-part-two-d-initial-sentences.pdf","audioR2Key":"american-pronunciation/m034/06-part-two-d-initial-sentences-power-point-audio.mp3","audioTitle":"PART TWO D INITIAL SENTENCES POWER POINT AUDIO","rules":[],"minimalPairs":[],"practiceWords":[],"practiceSentences":["My dog chases ducks all day","Dolly loves to dance in a dress","Day in and day out, I do the dishes","My doctor does not do home visits","Dave dove down into the deep water","They have to dig a deep ditch by the driveway","My dad loves to draw dragons and play drums","I don’t play with dice when I’m doing desk work","The dentist did some drill work on my dentures"],"rawPreview":"D Initial Sentences\nMy dog chases ducks all day\nDolly loves to dance in a dress\nDay in and day out, I do the dishes\nMy doctor does not do home visits\nDave dove down into the deep water\nThey have to dig a deep ditch by the driveway\nMy dad loves to draw dragons and play drums\nI don’t play with dice when I’m doing desk work\nThe dentist did some drill work on my dentures"},{"id":"m034-l7","title":"D End Sentences","pdfR2Key":"american-pronunciation/m034/pdf-07-part-two-d-end-sentences.pdf","audioR2Key":"american-pronunciation/m034/07-part-two-d-end-sentences-power-point-audio.mp3","audioTitle":"PART TWO D END SENTENCES POWER POINT AUDIO","rules":["My friend said she wanted to have a child in her mid-thirties","There’s a weird kind of wild oat bread that my friend likes","I read about a boy who was sad because he knocked his head","I’m such an avid reader, I fell asleep reading and woke up with bed head"],"minimalPairs":[],"practiceWords":[],"practiceSentences":["Hand me the old bread","Could you send it to me?","Where did Brad find that bird?","I need to find a wide round bed","She made the bread in an old wood stove","There was a long pulled thread on my bed","The kid slid down the slide with her friend","My food always tastes weird when it’s cold","I ordered a salad, not a hand full of old lettuce","My old friend did a good job and got paid","I’m afraid the red bird is dead in the cold mud","She was mad that her friend was being so loud","My child loves to ride and slide in the playground","The bad dog is not afraid of sand","Dad said he was in a bad mood","They had to bend the rules when they got to the end of the road","I fed the group with bread and food so they didn’t have to fend for themselves","The cold toad fled to safety at the end of the pond","The kid was good at catching cod","I was very fond of the good little kid that ended the family feud","She opened the lid and found nothing but an old pea pod","We played with our dad near the pond water","She pulled the weed out of the sand with her hand quite easily","I felt both sad and mad when he got rid of my wizard wand","I thought he was a dud, but my friend thought he was a stud","She grabbed an old rod to take the wood out of the mud","The red-headed girl slid down the slide"],"rawPreview":"D End Sentences\nHand me the old bread\nCould you send it to me?\nWhere did Brad find that bird?\nI need to find a wide round bed\nShe made the bread in an old wood stove\nThere was a long pulled thread on my bed\nThe kid slid down the slide with her friend\nMy food always tastes weird when it’s cold\nI ordered a salad, not a hand full of old lettuce\nMy old friend did a good job and got paid\nI’m afraid the red bird is dead in the cold mud\nShe was mad that her friend was being so loud\nMy child loves to ride and slide in the playground\nMy friend said she wanted to have a child in her mid-thirties\nThere’s a weird kind of wild oat bread that my friend likes\nI read about a boy who was sad because he knocked his head\nThe bad dog is not afraid of sand\nDad said he was in a bad mood\nI’m such an avid reader, I fell asleep reading and woke up with bed head\nThey had to bend the rules when they got to the end of the road\nI fed the group with bread and food so they didn’t have to fend for themselves\nThe cold toad fled to safety at the end of the pond\nThe kid was good at catching cod\nI was very fond of the good little kid that ended the family feud\nShe opened the lid and found nothing but an old pea pod\nWe played with our dad near the pond water\nShe pulled the weed out of the sand with her hand quite easily"}],"extraAudio":[]}
+{
+  "id": "m034",
+  "order": 35,
+  "folderName": "34 D SOUNDS",
+  "title": "D SOUNDS",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m034-v1",
+      "title": "d sound",
+      "r2Key": "american-pronunciation/m034/video-01-d-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m034-l1",
+      "title": "D Initial Words",
+      "pdfR2Key": "american-pronunciation/m034/pdf-01-part-two-d-initial-words.pdf",
+      "audioR2Key": "american-pronunciation/m034/01-part-two-d-initial-words-power-point-audio.mp3",
+      "audioTitle": "PART TWO D INITIAL WORDS POWER POINT AUDIO",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "dad",
+        "dance",
+        "dark",
+        "date",
+        "day",
+        "dear",
+        "dentist",
+        "desk",
+        "dig",
+        "dime",
+        "dinner",
+        "dish",
+        "dive",
+        "do",
+        "doctor",
+        "does",
+        "dog",
+        "doll",
+        "done",
+        "door",
+        "dot",
+        "dove",
+        "down",
+        "duck",
+        "dusty"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "D Initial Words\ndad\ndance\ndark\ndate\nday\ndear\ndentist\ndesk\ndig\ndime\ndinner\ndish\ndive\ndo\ndoctor\ndoes\ndog\ndoll\ndone\ndoor\ndot\ndove\ndown\nduck\ndusty",
+      "audioSync": [
+        {
+          "t": 4.68,
+          "e": 5.6,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 7.5,
+          "e": 8.46,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 10.29,
+          "e": 11.12,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 12.97,
+          "e": 13.82,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 15.6,
+          "e": 16.36,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 18.25,
+          "e": 18.93,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 20.92,
+          "e": 21.83,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 23.67,
+          "e": 24.51,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 26.47,
+          "e": 27.27,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 29.16,
+          "e": 30.11,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 32.2,
+          "e": 32.98,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 34.98,
+          "e": 35.77,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 37.91,
+          "e": 38.78,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 40.77,
+          "e": 41.62,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.8,
+          "e": 44.82,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 46.78,
+          "e": 47.75,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 49.79,
+          "e": 50.7,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 53.08,
+          "e": 54.02,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 56.23,
+          "e": 57.11,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 59.27,
+          "e": 60.19,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 62.39,
+          "e": 63.21,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.39,
+          "e": 66.24,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 68.71,
+          "e": 69.7,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 72.03,
+          "e": 72.72,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 75.16,
+          "e": 76.29,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m034-l2",
+      "title": "D Middle Words",
+      "pdfR2Key": "american-pronunciation/m034/pdf-02-part-two-d-middle-words.pdf",
+      "audioR2Key": "american-pronunciation/m034/02-part-two-d-middle-words-power-point-audio.mp3",
+      "audioTitle": "PART TWO D MIDDLE WORDS POWER POINT AUDIO",
+      "rules": [],
+      "minimalPairs": [
+        {
+          "left": "baby",
+          "right": "doll"
+        }
+      ],
+      "practiceWords": [
+        "baby",
+        "doll",
+        "birthday",
+        "body",
+        "calendar",
+        "Canada",
+        "daddy",
+        "feeding",
+        "hidden",
+        "hiding",
+        "idea",
+        "kindergarten",
+        "ladder",
+        "lady",
+        "louder",
+        "medicine",
+        "radio",
+        "reading",
+        "ready",
+        "riding",
+        "shadow",
+        "speeding",
+        "spider",
+        "Thursday",
+        "Tuesday",
+        "wedding"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "D Middle Words\nbaby doll\nbirthday\nbody\ncalendar\nCanada\ndaddy\nfeeding\nhidden\nhiding\nidea\nkindergarten\nladder\nlady\nlouder\nmedicine\nradio\nreading\nready\nriding\nshadow\nspeeding\nspider\nThursday\nTuesday\nwedding",
+      "audioSync": [
+        {
+          "t": 0.82,
+          "e": 3.44,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 3.9,
+          "e": 6.52,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 6.98,
+          "e": 9.59,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 10.06,
+          "e": 12.67,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 13.14,
+          "e": 15.75,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 16.21,
+          "e": 18.83,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 19.29,
+          "e": 21.91,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 22.37,
+          "e": 24.99,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 25.45,
+          "e": 28.07,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 28.53,
+          "e": 31.15,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 31.61,
+          "e": 34.23,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 34.69,
+          "e": 37.3,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 37.77,
+          "e": 40.38,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 40.85,
+          "e": 43.46,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.92,
+          "e": 46.54,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 47.0,
+          "e": 49.62,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 50.08,
+          "e": 52.7,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 53.16,
+          "e": 55.78,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 56.24,
+          "e": 58.86,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 59.32,
+          "e": 61.94,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 62.4,
+          "e": 65.01,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.48,
+          "e": 68.09,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 68.55,
+          "e": 71.17,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 71.63,
+          "e": 74.25,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 74.71,
+          "e": 77.33,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 77.79,
+          "e": 80.41,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m034-l3",
+      "title": "D End Words",
+      "pdfR2Key": "american-pronunciation/m034/pdf-03-part-two-d-end-words.pdf",
+      "audioR2Key": "american-pronunciation/m034/03-part-two-d-end-words-power-point-audio.mp3",
+      "audioTitle": "PART TWO D END WORDS POWER POINT AUDIO",
+      "rules": [
+        "Turn your voice on for the /d/. Ensure the /d/ is not over exaggerated, but rather a soft production."
+      ],
+      "minimalPairs": [],
+      "practiceWords": [
+        "acid",
+        "add",
+        "aged",
+        "aid",
+        "avid",
+        "bad",
+        "bald",
+        "band",
+        "bead",
+        "bed",
+        "bend",
+        "bid",
+        "bind",
+        "bird",
+        "bold",
+        "bond",
+        "bread",
+        "bud",
+        "card",
+        "cod",
+        "cold",
+        "cord",
+        "cried",
+        "dad",
+        "dead",
+        "deed",
+        "did",
+        "dud",
+        "end",
+        "fad",
+        "fed",
+        "feed",
+        "fend",
+        "feud",
+        "find",
+        "fled",
+        "fond",
+        "food",
+        "ford",
+        "fund",
+        "glad",
+        "God",
+        "gold",
+        "good",
+        "grade",
+        "grid",
+        "had",
+        "hand"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "D End Words\nTurn your voice on for the /d/. Ensure the /d/ is not over exaggerated, but rather a soft production.\nacid\nadd\naged\naid\navid\nbad\nbald\nband\nbead\nbed\nbend\nbid\nbind\nbird\nbold\nbond\nbread\nbud\ncard\ncod\ncold\ncord\ncried\ndad\ndead\ndeed",
+      "audioSync": [
+        {
+          "t": 6.84,
+          "e": 13.0,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 14.09,
+          "e": 20.25,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.34,
+          "e": 27.5,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 28.59,
+          "e": 34.75,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.84,
+          "e": 42.0,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.09,
+          "e": 49.25,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 50.34,
+          "e": 56.5,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 57.58,
+          "e": 63.75,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 64.83,
+          "e": 71.0,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 72.08,
+          "e": 78.24,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 79.33,
+          "e": 85.49,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 86.58,
+          "e": 92.74,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 93.83,
+          "e": 99.99,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 101.08,
+          "e": 107.24,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 108.33,
+          "e": 114.49,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.58,
+          "e": 121.74,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 122.83,
+          "e": 128.99,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 130.08,
+          "e": 136.24,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 137.33,
+          "e": 143.49,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 144.57,
+          "e": 150.74,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 151.82,
+          "e": 157.99,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 159.07,
+          "e": 165.23,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 166.32,
+          "e": 172.48,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 173.57,
+          "e": 179.73,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 180.82,
+          "e": 186.98,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 188.07,
+          "e": 194.23,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 195.32,
+          "e": 201.48,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 202.57,
+          "e": 208.73,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 209.82,
+          "e": 215.98,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 217.07,
+          "e": 223.23,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 224.32,
+          "e": 230.48,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 231.56,
+          "e": 237.73,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 238.81,
+          "e": 244.98,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 246.06,
+          "e": 252.22,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 253.31,
+          "e": 259.47,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 260.56,
+          "e": 266.72,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 267.81,
+          "e": 273.97,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 275.06,
+          "e": 281.22,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 282.31,
+          "e": 288.47,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 289.56,
+          "e": 295.72,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 296.81,
+          "e": 302.97,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 304.06,
+          "e": 310.22,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 311.31,
+          "e": 317.47,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 318.55,
+          "e": 324.72,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 325.8,
+          "e": 331.97,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 333.05,
+          "e": 339.21,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 340.3,
+          "e": 346.46,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 347.55,
+          "e": 353.71,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m034-l4",
+      "title": "D Initial Phrases",
+      "pdfR2Key": "american-pronunciation/m034/pdf-04-part-two-d-initial-phrases.pdf",
+      "audioR2Key": "american-pronunciation/m034/04-part-two-d-initial-phrases-power-point-audio.mp3",
+      "audioTitle": "PART TWO D INITIAL PHRASES POWER POINT AUDIO",
+      "rules": [],
+      "minimalPairs": [
+        {
+          "left": "dancing",
+          "right": "dad"
+        },
+        {
+          "left": "dark",
+          "right": "day"
+        },
+        {
+          "left": "dentist",
+          "right": "drill"
+        },
+        {
+          "left": "dig",
+          "right": "deeper"
+        },
+        {
+          "left": "deep",
+          "right": "dive"
+        },
+        {
+          "left": "Doctor",
+          "right": "Dave"
+        },
+        {
+          "left": "dry",
+          "right": "dog"
+        },
+        {
+          "left": "Daisy’s",
+          "right": "doll"
+        },
+        {
+          "left": "dusty",
+          "right": "dish"
+        },
+        {
+          "left": "damp",
+          "right": "doughnuts"
+        },
+        {
+          "left": "dive",
+          "right": "down"
+        },
+        {
+          "left": "Donald",
+          "right": "Duck"
+        }
+      ],
+      "practiceWords": [
+        "dancing",
+        "dad",
+        "dark",
+        "day",
+        "dentist",
+        "drill",
+        "dot",
+        "on",
+        "desk",
+        "dig",
+        "deeper",
+        "deep",
+        "dive",
+        "Doctor",
+        "Dave",
+        "dry",
+        "dog",
+        "Daisy’s",
+        "doll",
+        "dusty",
+        "dish",
+        "ding",
+        "the",
+        "doorbell",
+        "damp",
+        "doughnuts",
+        "down",
+        "Donald",
+        "Duck"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "D Initial Phrases\ndancing dad\ndark day\ndentist drill\ndot on desk\ndig deeper\ndeep dive\nDoctor Dave\ndry dog\nDaisy’s doll\ndusty dish\nding the doorbell\ndamp doughnuts\ndive down\nDonald Duck",
+      "audioSync": [
+        {
+          "t": 1.48,
+          "e": 3.41,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 3.75,
+          "e": 5.68,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 6.02,
+          "e": 7.96,
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 8.3,
+          "e": 10.23,
+          "keys": [
+            "pair-1-right",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 10.57,
+          "e": 12.5,
+          "keys": [
+            "pair-2-left",
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 12.84,
+          "e": 14.77,
+          "keys": [
+            "pair-2-right",
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 15.11,
+          "e": 17.05,
+          "keys": [
+            "pair-3-left",
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 17.39,
+          "e": 19.32,
+          "keys": [
+            "pair-3-right",
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 19.66,
+          "e": 21.59,
+          "keys": [
+            "pair-4-left",
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.93,
+          "e": 23.86,
+          "keys": [
+            "pair-4-right",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 24.2,
+          "e": 26.13,
+          "keys": [
+            "pair-5-left",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 26.48,
+          "e": 28.41,
+          "keys": [
+            "pair-5-right",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 28.75,
+          "e": 30.68,
+          "keys": [
+            "pair-6-left",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 31.02,
+          "e": 32.95,
+          "keys": [
+            "pair-6-right",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 33.29,
+          "e": 35.22,
+          "keys": [
+            "pair-7-left",
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.56,
+          "e": 37.5,
+          "keys": [
+            "pair-7-right",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 37.84,
+          "e": 39.77,
+          "keys": [
+            "pair-8-left",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 40.11,
+          "e": 42.04,
+          "keys": [
+            "pair-8-right",
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.38,
+          "e": 44.31,
+          "keys": [
+            "pair-9-left",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 44.65,
+          "e": 46.59,
+          "keys": [
+            "pair-9-right",
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 46.93,
+          "e": 48.86,
+          "keys": [
+            "pair-10-left",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 49.2,
+          "e": 51.13,
+          "keys": [
+            "pair-10-right",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 51.47,
+          "e": 53.4,
+          "keys": [
+            "pair-11-left",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 53.74,
+          "e": 55.68,
+          "keys": [
+            "pair-11-right",
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 56.02,
+          "e": 57.95,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 58.29,
+          "e": 60.22,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 60.56,
+          "e": 62.49,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 62.83,
+          "e": 64.76,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.11,
+          "e": 67.04,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 67.38,
+          "e": 69.31,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m034-l5",
+      "title": "D End Phrases",
+      "pdfR2Key": "american-pronunciation/m034/pdf-05-part-two-d-end-phrases.pdf",
+      "audioR2Key": "american-pronunciation/m034/05-part-two-d-end-phrases-power-point-audio.mp3",
+      "audioTitle": "PART TWO D END PHRASES POWER POINT AUDIO",
+      "rules": [],
+      "minimalPairs": [
+        {
+          "left": "avid",
+          "right": "reader"
+        },
+        {
+          "left": "bad",
+          "right": "dog"
+        },
+        {
+          "left": "bad",
+          "right": "mood"
+        },
+        {
+          "left": "bid",
+          "right": "goodbye"
+        },
+        {
+          "left": "cold",
+          "right": "toad"
+        },
+        {
+          "left": "dad",
+          "right": "said"
+        },
+        {
+          "left": "family",
+          "right": "feud"
+        },
+        {
+          "left": "funny",
+          "right": "kid"
+        },
+        {
+          "left": "good",
+          "right": "deed"
+        },
+        {
+          "left": "good",
+          "right": "kid"
+        },
+        {
+          "left": "good",
+          "right": "lad"
+        },
+        {
+          "left": "good",
+          "right": "seed"
+        },
+        {
+          "left": "loud",
+          "right": "band"
+        },
+        {
+          "left": "mad",
+          "right": "dad"
+        },
+        {
+          "left": "mad",
+          "right": "man"
+        },
+        {
+          "left": "mid",
+          "right": "jump"
+        },
+        {
+          "left": "mild",
+          "right": "cold"
+        },
+        {
+          "left": "moldy",
+          "right": "bread"
+        },
+        {
+          "left": "mouse",
+          "right": "pad"
+        },
+        {
+          "left": "mud",
+          "right": "puddle"
+        },
+        {
+          "left": "new",
+          "right": "sod"
+        },
+        {
+          "left": "nod",
+          "right": "yes"
+        },
+        {
+          "left": "odd",
+          "right": "job"
+        },
+        {
+          "left": "old",
+          "right": "bread"
+        },
+        {
+          "left": "old",
+          "right": "fashioned"
+        },
+        {
+          "left": "old",
+          "right": "shed"
+        },
+        {
+          "left": "pond",
+          "right": "water"
+        },
+        {
+          "left": "red",
+          "right": "bed"
+        },
+        {
+          "left": "red",
+          "right": "sand"
+        },
+        {
+          "left": "sped",
+          "right": "away"
+        },
+        {
+          "left": "welded",
+          "right": "helmet"
+        },
+        {
+          "left": "wizard",
+          "right": "wand"
+        }
+      ],
+      "practiceWords": [
+        "new",
+        "fad",
+        "add",
+        "and",
+        "subtract",
+        "afraid",
+        "of",
+        "sand",
+        "aid",
+        "the",
+        "young",
+        "avid",
+        "reader",
+        "bad",
+        "dog",
+        "mood",
+        "bedhead",
+        "bend",
+        "rules",
+        "bid",
+        "goodbye",
+        "bread",
+        "is",
+        "food",
+        "caught",
+        "cod",
+        "cold",
+        "toad",
+        "dad",
+        "said",
+        "end",
+        "road",
+        "family",
+        "feud",
+        "fed",
+        "group",
+        "fend",
+        "for",
+        "yourself",
+        "fled",
+        "to",
+        "safety",
+        "fond",
+        "idea",
+        "funny",
+        "kid",
+        "God",
+        "good"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "D End Phrases\na new fad\nadd and subtract\nafraid of sand\naid the young\navid reader\nbad dog\nbad mood\nbedhead\nbend the rules\nbid goodbye\nbread is food\ncaught the cod\ncold toad\ndad said\nend of the road\nfamily feud\nfed the group\nfend for yourself\nfled to safety\nfond of the idea\nfunny kid\nGod is good\ngood deed\ngood kid\ngood lad\ngood seed\nhad my hand",
+      "audioSync": [
+        {
+          "t": 2.81,
+          "e": 6.31,
+          "keys": [
+            "pair-0-left",
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 6.92,
+          "e": 10.42,
+          "keys": [
+            "pair-0-right",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 11.04,
+          "e": 14.54,
+          "keys": [
+            "pair-1-left",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 15.15,
+          "e": 18.65,
+          "keys": [
+            "pair-1-right",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 19.27,
+          "e": 22.76,
+          "keys": [
+            "pair-2-left",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 23.38,
+          "e": 26.88,
+          "keys": [
+            "pair-2-right",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 27.49,
+          "e": 30.99,
+          "keys": [
+            "pair-3-left",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 31.61,
+          "e": 35.11,
+          "keys": [
+            "pair-3-right",
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.72,
+          "e": 39.22,
+          "keys": [
+            "pair-4-left",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 39.84,
+          "e": 43.33,
+          "keys": [
+            "pair-4-right",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.95,
+          "e": 47.45,
+          "keys": [
+            "pair-5-left",
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.06,
+          "e": 51.56,
+          "keys": [
+            "pair-5-right",
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 52.18,
+          "e": 55.68,
+          "keys": [
+            "pair-6-left",
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 56.29,
+          "e": 59.79,
+          "keys": [
+            "pair-6-right",
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 60.41,
+          "e": 63.9,
+          "keys": [
+            "pair-7-left",
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 64.52,
+          "e": 68.02,
+          "keys": [
+            "pair-7-right",
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 68.64,
+          "e": 72.13,
+          "keys": [
+            "pair-8-left",
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 72.75,
+          "e": 76.25,
+          "keys": [
+            "pair-8-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 76.86,
+          "e": 80.36,
+          "keys": [
+            "pair-9-left",
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 80.98,
+          "e": 84.47,
+          "keys": [
+            "pair-9-right",
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 85.09,
+          "e": 88.59,
+          "keys": [
+            "pair-10-left",
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 89.21,
+          "e": 92.7,
+          "keys": [
+            "pair-10-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 93.32,
+          "e": 96.82,
+          "keys": [
+            "pair-11-left",
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 97.43,
+          "e": 100.93,
+          "keys": [
+            "pair-11-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 101.55,
+          "e": 105.05,
+          "keys": [
+            "pair-12-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 105.66,
+          "e": 109.16,
+          "keys": [
+            "pair-12-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.78,
+          "e": 113.27,
+          "keys": [
+            "pair-13-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 113.89,
+          "e": 117.39,
+          "keys": [
+            "pair-13-right",
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 118.0,
+          "e": 121.5,
+          "keys": [
+            "pair-14-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 122.12,
+          "e": 125.62,
+          "keys": [
+            "pair-14-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 126.23,
+          "e": 129.73,
+          "keys": [
+            "pair-15-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 130.35,
+          "e": 133.84,
+          "keys": [
+            "pair-15-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 134.46,
+          "e": 137.96,
+          "keys": [
+            "pair-16-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 138.57,
+          "e": 142.07,
+          "keys": [
+            "pair-16-right",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 142.69,
+          "e": 146.19,
+          "keys": [
+            "pair-17-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 146.8,
+          "e": 150.3,
+          "keys": [
+            "pair-17-right",
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 150.92,
+          "e": 154.41,
+          "keys": [
+            "pair-18-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 155.03,
+          "e": 158.53,
+          "keys": [
+            "pair-18-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 159.15,
+          "e": 162.64,
+          "keys": [
+            "pair-19-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 163.26,
+          "e": 166.76,
+          "keys": [
+            "pair-19-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 167.37,
+          "e": 170.87,
+          "keys": [
+            "pair-20-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 171.49,
+          "e": 174.98,
+          "keys": [
+            "pair-20-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 175.6,
+          "e": 179.1,
+          "keys": [
+            "pair-21-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 179.72,
+          "e": 183.21,
+          "keys": [
+            "pair-21-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 183.83,
+          "e": 187.33,
+          "keys": [
+            "pair-22-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 187.94,
+          "e": 191.44,
+          "keys": [
+            "pair-22-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 192.06,
+          "e": 195.55,
+          "keys": [
+            "pair-23-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 196.17,
+          "e": 199.67,
+          "keys": [
+            "pair-23-right",
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 200.29,
+          "e": 203.78,
+          "keys": [
+            "pair-24-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.4,
+          "e": 207.9,
+          "keys": [
+            "pair-24-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 208.51,
+          "e": 212.01,
+          "keys": [
+            "pair-25-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 212.63,
+          "e": 216.13,
+          "keys": [
+            "pair-25-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 216.74,
+          "e": 220.24,
+          "keys": [
+            "pair-26-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 220.86,
+          "e": 224.35,
+          "keys": [
+            "pair-26-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 224.97,
+          "e": 228.47,
+          "keys": [
+            "pair-27-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 229.08,
+          "e": 232.58,
+          "keys": [
+            "pair-27-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 233.2,
+          "e": 236.7,
+          "keys": [
+            "pair-28-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 237.31,
+          "e": 240.81,
+          "keys": [
+            "pair-28-right",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 241.43,
+          "e": 244.92,
+          "keys": [
+            "pair-29-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 245.54,
+          "e": 249.04,
+          "keys": [
+            "pair-29-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 249.66,
+          "e": 253.15,
+          "keys": [
+            "pair-30-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 253.77,
+          "e": 257.27,
+          "keys": [
+            "pair-30-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 257.88,
+          "e": 261.38,
+          "keys": [
+            "pair-31-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 262.0,
+          "e": 265.49,
+          "keys": [
+            "pair-31-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 266.11,
+          "e": 269.61,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 270.23,
+          "e": 273.72,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 274.34,
+          "e": 277.84,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 278.45,
+          "e": 281.95,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 282.57,
+          "e": 286.06,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 286.68,
+          "e": 290.18,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 290.8,
+          "e": 294.29,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 294.91,
+          "e": 298.41,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 299.02,
+          "e": 302.52,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 303.14,
+          "e": 306.64,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 307.25,
+          "e": 310.75,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 311.37,
+          "e": 314.86,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 315.48,
+          "e": 318.98,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 319.59,
+          "e": 323.09,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 323.71,
+          "e": 327.21,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 327.82,
+          "e": 331.32,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 331.94,
+          "e": 335.43,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 336.05,
+          "e": 339.55,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 340.17,
+          "e": 343.66,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 344.28,
+          "e": 347.78,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 348.39,
+          "e": 351.89,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 352.51,
+          "e": 356.0,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 356.62,
+          "e": 360.12,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 360.74,
+          "e": 364.23,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 364.85,
+          "e": 368.35,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 368.96,
+          "e": 372.46,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 373.08,
+          "e": 376.57,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 377.19,
+          "e": 380.69,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 381.31,
+          "e": 384.8,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m034-l6",
+      "title": "D Initial Sentences",
+      "pdfR2Key": "american-pronunciation/m034/pdf-06-part-two-d-initial-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m034/06-part-two-d-initial-sentences-power-point-audio.mp3",
+      "audioTitle": "PART TWO D INITIAL SENTENCES POWER POINT AUDIO",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [],
+      "practiceSentences": [
+        "My dog chases ducks all day",
+        "Dolly loves to dance in a dress",
+        "Day in and day out, I do the dishes",
+        "My doctor does not do home visits",
+        "Dave dove down into the deep water",
+        "They have to dig a deep ditch by the driveway",
+        "My dad loves to draw dragons and play drums",
+        "I don’t play with dice when I’m doing desk work",
+        "The dentist did some drill work on my dentures"
+      ],
+      "rawPreview": "D Initial Sentences\nMy dog chases ducks all day\nDolly loves to dance in a dress\nDay in and day out, I do the dishes\nMy doctor does not do home visits\nDave dove down into the deep water\nThey have to dig a deep ditch by the driveway\nMy dad loves to draw dragons and play drums\nI don’t play with dice when I’m doing desk work\nThe dentist did some drill work on my dentures",
+      "audioSync": [
+        {
+          "t": 6.69,
+          "e": 14.94,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 16.4,
+          "e": 24.65,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 26.11,
+          "e": 34.36,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 35.82,
+          "e": 44.07,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 45.53,
+          "e": 53.78,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 55.23,
+          "e": 63.49,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 64.94,
+          "e": 73.2,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 74.65,
+          "e": 82.9,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 84.36,
+          "e": 92.61,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    },
+    {
+      "id": "m034-l7",
+      "title": "D End Sentences",
+      "pdfR2Key": "american-pronunciation/m034/pdf-07-part-two-d-end-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m034/07-part-two-d-end-sentences-power-point-audio.mp3",
+      "audioTitle": "PART TWO D END SENTENCES POWER POINT AUDIO",
+      "rules": [
+        "My friend said she wanted to have a child in her mid-thirties",
+        "There’s a weird kind of wild oat bread that my friend likes",
+        "I read about a boy who was sad because he knocked his head",
+        "I’m such an avid reader, I fell asleep reading and woke up with bed head"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [],
+      "practiceSentences": [
+        "Hand me the old bread",
+        "Could you send it to me?",
+        "Where did Brad find that bird?",
+        "I need to find a wide round bed",
+        "She made the bread in an old wood stove",
+        "There was a long pulled thread on my bed",
+        "The kid slid down the slide with her friend",
+        "My food always tastes weird when it’s cold",
+        "I ordered a salad, not a hand full of old lettuce",
+        "My old friend did a good job and got paid",
+        "I’m afraid the red bird is dead in the cold mud",
+        "She was mad that her friend was being so loud",
+        "My child loves to ride and slide in the playground",
+        "The bad dog is not afraid of sand",
+        "Dad said he was in a bad mood",
+        "They had to bend the rules when they got to the end of the road",
+        "I fed the group with bread and food so they didn’t have to fend for themselves",
+        "The cold toad fled to safety at the end of the pond",
+        "The kid was good at catching cod",
+        "I was very fond of the good little kid that ended the family feud",
+        "She opened the lid and found nothing but an old pea pod",
+        "We played with our dad near the pond water",
+        "She pulled the weed out of the sand with her hand quite easily",
+        "I felt both sad and mad when he got rid of my wizard wand",
+        "I thought he was a dud, but my friend thought he was a stud",
+        "She grabbed an old rod to take the wood out of the mud",
+        "The red-headed girl slid down the slide"
+      ],
+      "rawPreview": "D End Sentences\nHand me the old bread\nCould you send it to me?\nWhere did Brad find that bird?\nI need to find a wide round bed\nShe made the bread in an old wood stove\nThere was a long pulled thread on my bed\nThe kid slid down the slide with her friend\nMy food always tastes weird when it’s cold\nI ordered a salad, not a hand full of old lettuce\nMy old friend did a good job and got paid\nI’m afraid the red bird is dead in the cold mud\nShe was mad that her friend was being so loud\nMy child loves to ride and slide in the playground\nMy friend said she wanted to have a child in her mid-thirties\nThere’s a weird kind of wild oat bread that my friend likes\nI read about a boy who was sad because he knocked his head\nThe bad dog is not afraid of sand\nDad said he was in a bad mood\nI’m such an avid reader, I fell asleep reading and woke up with bed head\nThey had to bend the rules when they got to the end of the road\nI fed the group with bread and food so they didn’t have to fend for themselves\nThe cold toad fled to safety at the end of the pond\nThe kid was good at catching cod\nI was very fond of the good little kid that ended the family feud\nShe opened the lid and found nothing but an old pea pod\nWe played with our dad near the pond water\nShe pulled the weed out of the sand with her hand quite easily",
+      "audioSync": [
+        {
+          "t": 5.77,
+          "e": 19.32,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 21.71,
+          "e": 35.27,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 37.66,
+          "e": 51.21,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 53.6,
+          "e": 67.15,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 69.54,
+          "e": 83.1,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 85.49,
+          "e": 99.04,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 101.43,
+          "e": 114.98,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 117.38,
+          "e": 130.93,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 133.32,
+          "e": 146.87,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 149.26,
+          "e": 162.82,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 165.21,
+          "e": 178.76,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 181.15,
+          "e": 194.7,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 197.09,
+          "e": 210.65,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 213.04,
+          "e": 226.59,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 228.98,
+          "e": 242.53,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 244.93,
+          "e": 258.48,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 260.87,
+          "e": 274.42,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 276.81,
+          "e": 290.37,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 292.76,
+          "e": 306.31,
+          "keys": [
+            "sent-18"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 308.7,
+          "e": 322.25,
+          "keys": [
+            "sent-19"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 324.64,
+          "e": 338.2,
+          "keys": [
+            "sent-20"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 340.59,
+          "e": 354.14,
+          "keys": [
+            "sent-21"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 356.53,
+          "e": 370.08,
+          "keys": [
+            "sent-22"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 372.48,
+          "e": 386.03,
+          "keys": [
+            "sent-23"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 388.42,
+          "e": 401.97,
+          "keys": [
+            "sent-24"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 404.36,
+          "e": 417.91,
+          "keys": [
+            "sent-25"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 420.31,
+          "e": 433.86,
+          "keys": [
+            "sent-26"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

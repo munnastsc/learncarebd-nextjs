@@ -1,1 +1,1019 @@
-{"id":"m029","order":30,"folderName":"29 W VS L","title":"W VS L","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।","isFreeDemo":false,"videos":[{"id":"m029-v1","title":"l sound","r2Key":"american-pronunciation/m029/video-01-l-sound.mp4"},{"id":"m029-v2","title":"v w f b","r2Key":"american-pronunciation/m029/video-02-v-w-f-b.mp4"}],"lessons":[{"id":"m029-l1","title":"W vs. L Minimal Pair Words","pdfR2Key":"american-pronunciation/m029/pdf-01-part-two-l-vs-w-minimal-pair-words.pdf","audioR2Key":"american-pronunciation/m029/01-part-two-l-vs-w-minimal-pair-words-power-point-audio.mp3","audioTitle":"PART TWO L VS W MINIMAL PAIR WORDS POWER POINT AUDIO","rules":[],"minimalPairs":[{"left":"whoa","right":"low"},{"left":"why","right":"lie"},{"left":"wham","right":"lamb"},{"left":"wax","right":"lax"},{"left":"wag","right":"lag"},{"left":"whip","right":"lip"},{"left":"wit","right":"lit"},{"left":"way","right":"lay"},{"left":"wet","right":"let"},{"left":"wed","right":"led"},{"left":"weak","right":"leek"},{"left":"work","right":"lurk"},{"left":"where","right":"lair"},{"left":"wick","right":"lick"},{"left":"war","right":"lore"},{"left":"womb","right":"loom"},{"left":"wire","right":"liar"},{"left":"white","right":"light"},{"left":"walk","right":"lock"},{"left":"wimp","right":"limp"},{"left":"wean","right":"lean"},{"left":"west","right":"lest"},{"left":"wide","right":"lied"},{"left":"whim","right":"limb"},{"left":"went","right":"lent"},{"left":"weep","right":"leap"},{"left":"ward","right":"lord"},{"left":"wink","right":"link"},{"left":"wait","right":"late"},{"left":"wine","right":"line"},{"left":"wife","right":"life"},{"left":"ow","right":"owl"},{"left":"ew","right":"ill"},{"left":"Rio","right":"reel"},{"left":"toe","right":"toll"},{"left":"mayo","right":"mail"}],"practiceWords":["whoa","low","why","lie","wham","lamb","wax","lax","wag","lag","whip","lip","wit","lit","way","lay","wet","let","wed","led","weak","leek","work","lurk","where","lair","wick","lick","war","lore","womb","loom","wire","liar","white","light","walk","lock","wimp","limp","wean","lean","west","lest","wide","lied","whim","limb"],"practiceSentences":[],"rawPreview":"W vs. L Minimal Pair Words\nwhoa low\nwhy lie\nwham lamb\nwax lax\nwag lag\nwhip lip\nwit lit\nway lay\nwet let\nwed led\nweak leek\nwork lurk\nwhere lair\nwick lick\nwar lore\nwomb loom\nwire liar\nwhite light\nwalk lock\nwimp limp\nwean lean\nwest lest\nwide lied\nwhim limb\nwent lent\nweep leap\nward lord"},{"id":"m029-l2","title":"L vs. W Minimal Pair Sentences","pdfR2Key":"american-pronunciation/m029/pdf-02-part-two-l-vs-w-minimal-pair-sentences.pdf","audioR2Key":"american-pronunciation/m029/02-part-two-l-vs-w-minimal-pair-sentences-power-point-audio.mp3","audioTitle":"PART TWO L VS W MINIMAL PAIR SENTENCES POWER POINT AUDIO","rules":["That leek soup smells quite weak compared to the onion soup"],"minimalPairs":[],"practiceWords":[],"practiceSentences":["Whoa, that plane flew low","Why must you lie?","That elastic band whipped my lip","Your wit and charm lit up the room","That is the best way to lay on a couch","Let the wet clothes dry","The boss always lurks around when I work","Where is your secret lair?","Never lick a candle wick","The light is so bright and white","I can’t wait for you when you’re late","I waited in line to buy the wine","My wife makes my life so much better","It took a toll on me when I stubbed my toe","There’s a mayo coupon in the mail","Go, team. Get that goal!"],"rawPreview":"L vs. W Minimal Pair Sentences\nWhoa, that plane flew low\nWhy must you lie?\nThat elastic band whipped my lip\nYour wit and charm lit up the room\nThat is the best way to lay on a couch\nLet the wet clothes dry\nThat leek soup smells quite weak compared to the onion soup\nThe boss always lurks around when I work\nWhere is your secret lair?\nNever lick a candle wick\nThe light is so bright and white\nI can’t wait for you when you’re late\nI waited in line to buy the wine\nMy wife makes my life so much better\nIt took a toll on me when I stubbed my toe\nThere’s a mayo coupon in the mail\nGo, team. Get that goal!"}],"extraAudio":[]}
+{
+  "id": "m029",
+  "order": 30,
+  "folderName": "29 W VS L",
+  "title": "W VS L",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m029-v1",
+      "title": "l sound",
+      "r2Key": "american-pronunciation/m029/video-01-l-sound.mp4"
+    },
+    {
+      "id": "m029-v2",
+      "title": "v w f b",
+      "r2Key": "american-pronunciation/m029/video-02-v-w-f-b.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m029-l1",
+      "title": "W vs. L Minimal Pair Words",
+      "pdfR2Key": "american-pronunciation/m029/pdf-01-part-two-l-vs-w-minimal-pair-words.pdf",
+      "audioR2Key": "american-pronunciation/m029/01-part-two-l-vs-w-minimal-pair-words-power-point-audio.mp3",
+      "audioTitle": "PART TWO L VS W MINIMAL PAIR WORDS POWER POINT AUDIO",
+      "rules": [],
+      "minimalPairs": [
+        {
+          "left": "whoa",
+          "right": "low"
+        },
+        {
+          "left": "why",
+          "right": "lie"
+        },
+        {
+          "left": "wham",
+          "right": "lamb"
+        },
+        {
+          "left": "wax",
+          "right": "lax"
+        },
+        {
+          "left": "wag",
+          "right": "lag"
+        },
+        {
+          "left": "whip",
+          "right": "lip"
+        },
+        {
+          "left": "wit",
+          "right": "lit"
+        },
+        {
+          "left": "way",
+          "right": "lay"
+        },
+        {
+          "left": "wet",
+          "right": "let"
+        },
+        {
+          "left": "wed",
+          "right": "led"
+        },
+        {
+          "left": "weak",
+          "right": "leek"
+        },
+        {
+          "left": "work",
+          "right": "lurk"
+        },
+        {
+          "left": "where",
+          "right": "lair"
+        },
+        {
+          "left": "wick",
+          "right": "lick"
+        },
+        {
+          "left": "war",
+          "right": "lore"
+        },
+        {
+          "left": "womb",
+          "right": "loom"
+        },
+        {
+          "left": "wire",
+          "right": "liar"
+        },
+        {
+          "left": "white",
+          "right": "light"
+        },
+        {
+          "left": "walk",
+          "right": "lock"
+        },
+        {
+          "left": "wimp",
+          "right": "limp"
+        },
+        {
+          "left": "wean",
+          "right": "lean"
+        },
+        {
+          "left": "west",
+          "right": "lest"
+        },
+        {
+          "left": "wide",
+          "right": "lied"
+        },
+        {
+          "left": "whim",
+          "right": "limb"
+        },
+        {
+          "left": "went",
+          "right": "lent"
+        },
+        {
+          "left": "weep",
+          "right": "leap"
+        },
+        {
+          "left": "ward",
+          "right": "lord"
+        },
+        {
+          "left": "wink",
+          "right": "link"
+        },
+        {
+          "left": "wait",
+          "right": "late"
+        },
+        {
+          "left": "wine",
+          "right": "line"
+        },
+        {
+          "left": "wife",
+          "right": "life"
+        },
+        {
+          "left": "ow",
+          "right": "owl"
+        },
+        {
+          "left": "ew",
+          "right": "ill"
+        },
+        {
+          "left": "Rio",
+          "right": "reel"
+        },
+        {
+          "left": "toe",
+          "right": "toll"
+        },
+        {
+          "left": "mayo",
+          "right": "mail"
+        }
+      ],
+      "practiceWords": [
+        "whoa",
+        "low",
+        "why",
+        "lie",
+        "wham",
+        "lamb",
+        "wax",
+        "lax",
+        "wag",
+        "lag",
+        "whip",
+        "lip",
+        "wit",
+        "lit",
+        "way",
+        "lay",
+        "wet",
+        "let",
+        "wed",
+        "led",
+        "weak",
+        "leek",
+        "work",
+        "lurk",
+        "where",
+        "lair",
+        "wick",
+        "lick",
+        "war",
+        "lore",
+        "womb",
+        "loom",
+        "wire",
+        "liar",
+        "white",
+        "light",
+        "walk",
+        "lock",
+        "wimp",
+        "limp",
+        "wean",
+        "lean",
+        "west",
+        "lest",
+        "wide",
+        "lied",
+        "whim",
+        "limb"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "W vs. L Minimal Pair Words\nwhoa low\nwhy lie\nwham lamb\nwax lax\nwag lag\nwhip lip\nwit lit\nway lay\nwet let\nwed led\nweak leek\nwork lurk\nwhere lair\nwick lick\nwar lore\nwomb loom\nwire liar\nwhite light\nwalk lock\nwimp limp\nwean lean\nwest lest\nwide lied\nwhim limb\nwent lent\nweep leap\nward lord",
+      "audioSync": [
+        {
+          "t": 6.44,
+          "e": 9.14,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 9.62,
+          "e": 12.31,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 12.79,
+          "e": 15.49,
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 15.97,
+          "e": 18.67,
+          "keys": [
+            "pair-1-right",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 19.14,
+          "e": 21.84,
+          "keys": [
+            "pair-2-left",
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 22.32,
+          "e": 25.02,
+          "keys": [
+            "pair-2-right",
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 25.49,
+          "e": 28.19,
+          "keys": [
+            "pair-3-left",
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 28.67,
+          "e": 31.37,
+          "keys": [
+            "pair-3-right",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 31.84,
+          "e": 34.54,
+          "keys": [
+            "pair-4-left",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.02,
+          "e": 37.72,
+          "keys": [
+            "pair-4-right",
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.2,
+          "e": 40.89,
+          "keys": [
+            "pair-5-left",
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 41.37,
+          "e": 44.07,
+          "keys": [
+            "pair-5-right",
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 44.55,
+          "e": 47.25,
+          "keys": [
+            "pair-6-left",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 47.72,
+          "e": 50.42,
+          "keys": [
+            "pair-6-right",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 50.9,
+          "e": 53.6,
+          "keys": [
+            "pair-7-left",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 54.07,
+          "e": 56.77,
+          "keys": [
+            "pair-7-right",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 57.25,
+          "e": 59.95,
+          "keys": [
+            "pair-8-left",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 60.42,
+          "e": 63.12,
+          "keys": [
+            "pair-8-right",
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 63.6,
+          "e": 66.3,
+          "keys": [
+            "pair-9-left",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 66.78,
+          "e": 69.47,
+          "keys": [
+            "pair-9-right",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 69.95,
+          "e": 72.65,
+          "keys": [
+            "pair-10-left",
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 73.13,
+          "e": 75.83,
+          "keys": [
+            "pair-10-right",
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 76.3,
+          "e": 79.0,
+          "keys": [
+            "pair-11-left",
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 79.48,
+          "e": 82.18,
+          "keys": [
+            "pair-11-right",
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 82.65,
+          "e": 85.35,
+          "keys": [
+            "pair-12-left",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 85.83,
+          "e": 88.53,
+          "keys": [
+            "pair-12-right",
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 89.0,
+          "e": 91.7,
+          "keys": [
+            "pair-13-left",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 92.18,
+          "e": 94.88,
+          "keys": [
+            "pair-13-right",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 95.36,
+          "e": 98.05,
+          "keys": [
+            "pair-14-left",
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 98.53,
+          "e": 101.23,
+          "keys": [
+            "pair-14-right",
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 101.71,
+          "e": 104.41,
+          "keys": [
+            "pair-15-left",
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 104.88,
+          "e": 107.58,
+          "keys": [
+            "pair-15-right",
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 108.06,
+          "e": 110.76,
+          "keys": [
+            "pair-16-left",
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 111.23,
+          "e": 113.93,
+          "keys": [
+            "pair-16-right",
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 114.41,
+          "e": 117.11,
+          "keys": [
+            "pair-17-left",
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 117.58,
+          "e": 120.28,
+          "keys": [
+            "pair-17-right",
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 120.76,
+          "e": 123.46,
+          "keys": [
+            "pair-18-left",
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 123.94,
+          "e": 126.63,
+          "keys": [
+            "pair-18-right",
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.11,
+          "e": 129.81,
+          "keys": [
+            "pair-19-left",
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 130.29,
+          "e": 132.99,
+          "keys": [
+            "pair-19-right",
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 133.46,
+          "e": 136.16,
+          "keys": [
+            "pair-20-left",
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 136.64,
+          "e": 139.34,
+          "keys": [
+            "pair-20-right",
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 139.81,
+          "e": 142.51,
+          "keys": [
+            "pair-21-left",
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 142.99,
+          "e": 145.69,
+          "keys": [
+            "pair-21-right",
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 146.16,
+          "e": 148.86,
+          "keys": [
+            "pair-22-left",
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 149.34,
+          "e": 152.04,
+          "keys": [
+            "pair-22-right",
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 152.52,
+          "e": 155.21,
+          "keys": [
+            "pair-23-left",
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 155.69,
+          "e": 158.39,
+          "keys": [
+            "pair-23-right",
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 158.87,
+          "e": 161.57,
+          "keys": [
+            "pair-24-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 162.04,
+          "e": 164.74,
+          "keys": [
+            "pair-24-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 165.22,
+          "e": 167.92,
+          "keys": [
+            "pair-25-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 168.39,
+          "e": 171.09,
+          "keys": [
+            "pair-25-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 171.57,
+          "e": 174.27,
+          "keys": [
+            "pair-26-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 174.74,
+          "e": 177.44,
+          "keys": [
+            "pair-26-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 177.92,
+          "e": 180.62,
+          "keys": [
+            "pair-27-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 181.1,
+          "e": 183.79,
+          "keys": [
+            "pair-27-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 184.27,
+          "e": 186.97,
+          "keys": [
+            "pair-28-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 187.45,
+          "e": 190.15,
+          "keys": [
+            "pair-28-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 190.62,
+          "e": 193.32,
+          "keys": [
+            "pair-29-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 193.8,
+          "e": 196.5,
+          "keys": [
+            "pair-29-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 196.97,
+          "e": 199.67,
+          "keys": [
+            "pair-30-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 200.15,
+          "e": 202.85,
+          "keys": [
+            "pair-30-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 203.32,
+          "e": 206.02,
+          "keys": [
+            "pair-31-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 206.5,
+          "e": 209.2,
+          "keys": [
+            "pair-31-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 209.68,
+          "e": 212.37,
+          "keys": [
+            "pair-32-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 212.85,
+          "e": 215.55,
+          "keys": [
+            "pair-32-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 216.03,
+          "e": 218.73,
+          "keys": [
+            "pair-33-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 219.2,
+          "e": 221.9,
+          "keys": [
+            "pair-33-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 222.38,
+          "e": 225.08,
+          "keys": [
+            "pair-34-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 225.55,
+          "e": 228.25,
+          "keys": [
+            "pair-34-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 228.73,
+          "e": 231.43,
+          "keys": [
+            "pair-35-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 231.9,
+          "e": 234.6,
+          "keys": [
+            "pair-35-right"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m029-l2",
+      "title": "L vs. W Minimal Pair Sentences",
+      "pdfR2Key": "american-pronunciation/m029/pdf-02-part-two-l-vs-w-minimal-pair-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m029/02-part-two-l-vs-w-minimal-pair-sentences-power-point-audio.mp3",
+      "audioTitle": "PART TWO L VS W MINIMAL PAIR SENTENCES POWER POINT AUDIO",
+      "rules": [
+        "That leek soup smells quite weak compared to the onion soup"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [],
+      "practiceSentences": [
+        "Whoa, that plane flew low",
+        "Why must you lie?",
+        "That elastic band whipped my lip",
+        "Your wit and charm lit up the room",
+        "That is the best way to lay on a couch",
+        "Let the wet clothes dry",
+        "The boss always lurks around when I work",
+        "Where is your secret lair?",
+        "Never lick a candle wick",
+        "The light is so bright and white",
+        "I can’t wait for you when you’re late",
+        "I waited in line to buy the wine",
+        "My wife makes my life so much better",
+        "It took a toll on me when I stubbed my toe",
+        "There’s a mayo coupon in the mail",
+        "Go, team. Get that goal!"
+      ],
+      "rawPreview": "L vs. W Minimal Pair Sentences\nWhoa, that plane flew low\nWhy must you lie?\nThat elastic band whipped my lip\nYour wit and charm lit up the room\nThat is the best way to lay on a couch\nLet the wet clothes dry\nThat leek soup smells quite weak compared to the onion soup\nThe boss always lurks around when I work\nWhere is your secret lair?\nNever lick a candle wick\nThe light is so bright and white\nI can’t wait for you when you’re late\nI waited in line to buy the wine\nMy wife makes my life so much better\nIt took a toll on me when I stubbed my toe\nThere’s a mayo coupon in the mail\nGo, team. Get that goal!",
+      "audioSync": [
+        {
+          "t": 8.44,
+          "e": 16.27,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 17.65,
+          "e": 25.47,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 26.85,
+          "e": 34.68,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 36.06,
+          "e": 43.88,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 45.27,
+          "e": 53.09,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 54.47,
+          "e": 62.3,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 63.68,
+          "e": 71.5,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 72.88,
+          "e": 80.71,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 82.09,
+          "e": 89.92,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 91.3,
+          "e": 99.12,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 100.5,
+          "e": 108.33,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 109.71,
+          "e": 117.53,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 118.92,
+          "e": 126.74,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 128.12,
+          "e": 135.95,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 137.33,
+          "e": 145.15,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 146.53,
+          "e": 154.36,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

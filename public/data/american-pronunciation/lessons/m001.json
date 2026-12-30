@@ -1,1 +1,618 @@
-{"id":"m001","order":2,"folderName":"01-d vs th","title":"d vs th","phaseId":"phase-1","phaseLabel":"Phase 1 · Sound Map & Core Consonants","phaseLabelBn":"ধাপ ১ · ধ্বনি মানচিত্র ও মূল ব্যঞ্জনধ্বনি (TH, V/W, P/T/K, R/L)","banglaTip":"আমেরিকান ইংরেজিতে TH ধ্বনির জন্য জিহ্বার ডগা দুই দাঁতের মাঝখানে হালকা ছুঁয়ে বাতাস ছাড়ুন—বাংলা দ/ত বা ট/ড বলবেন না।","isFreeDemo":true,"videos":[{"id":"m001-v1","title":"d sound","r2Key":"american-pronunciation/m001/video-01-d-sound.mp4"}],"lessons":[{"id":"m001-l1","title":"D vs. “th” voiced Minimal Pairs","pdfR2Key":"american-pronunciation/m001/pdf-01-part-two-voiced-th-vs-d-minimal-pairs.pdf","audioR2Key":"american-pronunciation/m001/01-part-two-voiced-th-vs-d-minimal-pairs.mp3","audioTitle":"PART TWO VOICED TH VS D MINIMAL PAIRS","rules":["“th\" is often substituted with other sounds. The voiced \"th\" is generally replaced with /d/","See the list below. The term “minimal pair” refers to one change in sound that changes the entire","speech as well. As you say the second “th” version, put your tongue tip between your teeth, blow, and"],"minimalPairs":[{"left":"Dan","right":"than"},{"left":"day","right":"they"},{"left":"den","right":"then"},{"left":"D","right":"thee"},{"left":"D's","right":"these"},{"left":"dare","right":"there"},{"left":"dough","right":"though"},{"left":"die","right":"thy"},{"left":"dine","right":"thine"},{"left":"doe","right":"though"},{"left":"had","right":"hath"},{"left":"laid","right":"lathe"},{"left":"tide","right":"tithe"},{"left":"read","right":"wreathe"},{"left":"bade","right":"bathe"},{"left":"ride","right":"writhe"},{"left":"she'd","right":"sheathe"},{"left":"breed","right":"breathe"},{"left":"load","right":"loathe"},{"left":"sued","right":"soothe"},{"left":"udder","right":"other"},{"left":"bladder","right":"blather"},{"left":"header","right":"Heather"},{"left":"wordy","right":"worthy"}],"practiceWords":["Dan","than","day","they","den","then","D","thee","D's","these","dare","there","dough","though","die","thy","dine","thine","doe","had","hath","laid","lathe","tide","tithe","read","wreathe","bade","bathe","ride","writhe","she'd","sheathe","breed","breathe","load","loathe","sued","soothe","udder","other","bladder","blather","header","Heather","wordy","worthy"],"practiceSentences":["add your voice vibration."],"rawPreview":"D vs. “th” voiced Minimal Pairs\n“th\" is often substituted with other sounds. The voiced \"th\" is generally replaced with /d/\nSee the list below. The term “minimal pair” refers to one change in sound that changes the entire\nmeaning of a word. Take a look at these words and see if you make these substitutions in your regular\nspeech as well. As you say the second “th” version, put your tongue tip between your teeth, blow, and\nadd your voice vibration.\n/d/ “th” voiced\nDan than\nday they\nden then\nD thee\nD's these\ndare there\ndough though\ndie thy\ndine thine\ndoe though\nhad hath\nlaid lathe\ntide tithe\nread wreathe\nbade bathe\nride writhe\nshe'd sheathe\nbreed breathe\nload loathe\nsued soothe\nudder other"}],"extraAudio":[]}
+{
+  "id": "m001",
+  "order": 2,
+  "folderName": "01-d vs th",
+  "title": "d vs th",
+  "phaseId": "phase-1",
+  "phaseLabel": "Phase 1 · Sound Map & Core Consonants",
+  "phaseLabelBn": "ধাপ ১ · ধ্বনি মানচিত্র ও মূল ব্যঞ্জনধ্বনি (TH, V/W, P/T/K, R/L)",
+  "banglaTip": "আমেরিকান ইংরেজিতে TH ধ্বনির জন্য জিহ্বার ডগা দুই দাঁতের মাঝখানে হালকা ছুঁয়ে বাতাস ছাড়ুন—বাংলা দ/ত বা ট/ড বলবেন না।",
+  "isFreeDemo": true,
+  "videos": [
+    {
+      "id": "m001-v1",
+      "title": "d sound",
+      "r2Key": "american-pronunciation/m001/video-01-d-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m001-l1",
+      "title": "D vs. “th” voiced Minimal Pairs",
+      "pdfR2Key": "american-pronunciation/m001/pdf-01-part-two-voiced-th-vs-d-minimal-pairs.pdf",
+      "audioR2Key": "american-pronunciation/m001/01-part-two-voiced-th-vs-d-minimal-pairs.mp3",
+      "audioTitle": "PART TWO VOICED TH VS D MINIMAL PAIRS",
+      "rules": [
+        "“th\" is often substituted with other sounds. The voiced \"th\" is generally replaced with /d/",
+        "See the list below. The term “minimal pair” refers to one change in sound that changes the entire",
+        "speech as well. As you say the second “th” version, put your tongue tip between your teeth, blow, and"
+      ],
+      "minimalPairs": [
+        {
+          "left": "Dan",
+          "right": "than"
+        },
+        {
+          "left": "day",
+          "right": "they"
+        },
+        {
+          "left": "den",
+          "right": "then"
+        },
+        {
+          "left": "D",
+          "right": "thee"
+        },
+        {
+          "left": "D's",
+          "right": "these"
+        },
+        {
+          "left": "dare",
+          "right": "there"
+        },
+        {
+          "left": "dough",
+          "right": "though"
+        },
+        {
+          "left": "die",
+          "right": "thy"
+        },
+        {
+          "left": "dine",
+          "right": "thine"
+        },
+        {
+          "left": "doe",
+          "right": "though"
+        },
+        {
+          "left": "had",
+          "right": "hath"
+        },
+        {
+          "left": "laid",
+          "right": "lathe"
+        },
+        {
+          "left": "tide",
+          "right": "tithe"
+        },
+        {
+          "left": "read",
+          "right": "wreathe"
+        },
+        {
+          "left": "bade",
+          "right": "bathe"
+        },
+        {
+          "left": "ride",
+          "right": "writhe"
+        },
+        {
+          "left": "she'd",
+          "right": "sheathe"
+        },
+        {
+          "left": "breed",
+          "right": "breathe"
+        },
+        {
+          "left": "load",
+          "right": "loathe"
+        },
+        {
+          "left": "sued",
+          "right": "soothe"
+        },
+        {
+          "left": "udder",
+          "right": "other"
+        },
+        {
+          "left": "bladder",
+          "right": "blather"
+        },
+        {
+          "left": "header",
+          "right": "Heather"
+        },
+        {
+          "left": "wordy",
+          "right": "worthy"
+        }
+      ],
+      "practiceWords": [
+        "Dan",
+        "than",
+        "day",
+        "they",
+        "den",
+        "then",
+        "D",
+        "thee",
+        "D's",
+        "these",
+        "dare",
+        "there",
+        "dough",
+        "though",
+        "die",
+        "thy",
+        "dine",
+        "thine",
+        "doe",
+        "had",
+        "hath",
+        "laid",
+        "lathe",
+        "tide",
+        "tithe",
+        "read",
+        "wreathe",
+        "bade",
+        "bathe",
+        "ride",
+        "writhe",
+        "she'd",
+        "sheathe",
+        "breed",
+        "breathe",
+        "load",
+        "loathe",
+        "sued",
+        "soothe",
+        "udder",
+        "other",
+        "bladder",
+        "blather",
+        "header",
+        "Heather",
+        "wordy",
+        "worthy"
+      ],
+      "practiceSentences": [
+        "add your voice vibration."
+      ],
+      "rawPreview": "D vs. “th” voiced Minimal Pairs\n“th\" is often substituted with other sounds. The voiced \"th\" is generally replaced with /d/\nSee the list below. The term “minimal pair” refers to one change in sound that changes the entire\nmeaning of a word. Take a look at these words and see if you make these substitutions in your regular\nspeech as well. As you say the second “th” version, put your tongue tip between your teeth, blow, and\nadd your voice vibration.\n/d/ “th” voiced\nDan than\nday they\nden then\nD thee\nD's these\ndare there\ndough though\ndie thy\ndine thine\ndoe though\nhad hath\nlaid lathe\ntide tithe\nread wreathe\nbade bathe\nride writhe\nshe'd sheathe\nbreed breathe\nload loathe\nsued soothe\nudder other",
+      "audioSync": [
+        {
+          "t": 5.57,
+          "e": 6.4,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 8.15,
+          "e": 9.27,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 11.14,
+          "e": 11.86,
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 13.38,
+          "e": 14.22,
+          "keys": [
+            "pair-1-right",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 15.88,
+          "e": 16.64,
+          "keys": [
+            "pair-2-left",
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 18.28,
+          "e": 19.11,
+          "keys": [
+            "pair-2-right",
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 20.97,
+          "e": 21.62,
+          "keys": [
+            "pair-3-left",
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 23.39,
+          "e": 24.16,
+          "keys": [
+            "pair-3-right",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 25.97,
+          "e": 26.83,
+          "keys": [
+            "pair-4-left",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 28.27,
+          "e": 29.32,
+          "keys": [
+            "pair-4-right",
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 30.78,
+          "e": 31.56,
+          "keys": [
+            "pair-5-left",
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 33.11,
+          "e": 34.03,
+          "keys": [
+            "pair-5-right",
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.59,
+          "e": 36.27,
+          "keys": [
+            "pair-6-left",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 37.73,
+          "e": 38.59,
+          "keys": [
+            "pair-6-right",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 40.34,
+          "e": 41.26,
+          "keys": [
+            "pair-7-left",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.86,
+          "e": 43.89,
+          "keys": [
+            "pair-7-right",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 45.47,
+          "e": 46.26,
+          "keys": [
+            "pair-8-left",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 47.77,
+          "e": 48.62,
+          "keys": [
+            "pair-8-right",
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 50.3,
+          "e": 51.04,
+          "keys": [
+            "pair-9-left",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 52.89,
+          "e": 53.65,
+          "keys": [
+            "pair-9-right",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 55.54,
+          "e": 56.17,
+          "keys": [
+            "pair-10-left",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 58.24,
+          "e": 59.04,
+          "keys": [
+            "pair-10-right",
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 61.17,
+          "e": 61.78,
+          "keys": [
+            "pair-11-left",
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 63.48,
+          "e": 64.37,
+          "keys": [
+            "pair-11-right",
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 66.29,
+          "e": 66.97,
+          "keys": [
+            "pair-12-left",
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 68.79,
+          "e": 69.66,
+          "keys": [
+            "pair-12-right",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 71.51,
+          "e": 72.04,
+          "keys": [
+            "pair-13-left",
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 73.93,
+          "e": 74.8,
+          "keys": [
+            "pair-13-right",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 76.48,
+          "e": 77.18,
+          "keys": [
+            "pair-14-left",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 78.99,
+          "e": 79.87,
+          "keys": [
+            "pair-14-right",
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 81.62,
+          "e": 82.25,
+          "keys": [
+            "pair-15-left",
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 83.89,
+          "e": 84.7,
+          "keys": [
+            "pair-15-right",
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 86.43,
+          "e": 87.15,
+          "keys": [
+            "pair-16-left",
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 88.8,
+          "e": 89.75,
+          "keys": [
+            "pair-16-right",
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 91.36,
+          "e": 92.29,
+          "keys": [
+            "pair-17-left",
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 94.06,
+          "e": 95.15,
+          "keys": [
+            "pair-17-right",
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 97.07,
+          "e": 97.87,
+          "keys": [
+            "pair-18-left",
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 99.87,
+          "e": 100.9,
+          "keys": [
+            "pair-18-right",
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 102.93,
+          "e": 103.8,
+          "keys": [
+            "pair-19-left",
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 105.55,
+          "e": 106.79,
+          "keys": [
+            "pair-19-right",
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 108.69,
+          "e": 109.26,
+          "keys": [
+            "pair-20-left",
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 111.28,
+          "e": 112.09,
+          "keys": [
+            "pair-20-right",
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 113.67,
+          "e": 114.5,
+          "keys": [
+            "pair-21-left",
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 116.08,
+          "e": 117.2,
+          "keys": [
+            "pair-21-right",
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 118.77,
+          "e": 119.33,
+          "keys": [
+            "pair-22-left",
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 121.32,
+          "e": 122.01,
+          "keys": [
+            "pair-22-right",
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 123.69,
+          "e": 124.39,
+          "keys": [
+            "pair-23-left",
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 126.16,
+          "e": 127.03,
+          "keys": [
+            "pair-23-right",
+            "word-46"
+          ],
+          "tab": "practice"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

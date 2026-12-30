@@ -1,1 +1,188 @@
-{"id":"m026","order":27,"folderName":"26 RS WORDS","title":"RS WORDS","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m026-l1","title":"Multiple Rs","pdfR2Key":"american-pronunciation/m026/pdf-01-part-two-multiple-rs-words-and-sentences.pdf","audioR2Key":"american-pronunciation/m026/01-part-two-multiple-rs-words-and-sentences-power-point-audio.mp3","audioTitle":"PART TWO MULTIPLE RS WORDS AND SENTENCES POWER POINT AUDIO","rules":["railroad You should ride the railroads across the country","rooster The red rooster crows really loudly in the early morning","carpenter The carpenter raised the barn roof to make more room for the roosters","caterpillar The caterpillar rollercoaster was the fastest rollercoaster in the park"],"minimalPairs":[],"practiceWords":[],"practiceSentences":["gingerbread Gingerbread is very delicious","Robert Robert Redford is an actor","reporter Ron is a serious court reporter","roller Roller coasters terrify my friend","roar I want to hear that leopard roar","rover I have never driven a Range Rover","restaurant Red Robin is my favorite restaurant","rare That Beatles vinyl record is really rare","river The stream turned into a roaring river","writer I read a book by a best-selling writer","rider Ron is a Harley-Davidson motorcycle rider","grasshopper The green grasshopper hopped in the river","farmer The farmer’s market has the best produce","ranger The forest ranger was rendered unconscious","racer The NASCAR racer prefers high-speed races","rear I love to relax in the rear of the movie theatre","quarter My team won in the fourth quarter of the game"],"rawPreview":"Multiple Rs\ngingerbread Gingerbread is very delicious\nRobert Robert Redford is an actor\nreporter Ron is a serious court reporter\nroller Roller coasters terrify my friend\nroar I want to hear that leopard roar\nrover I have never driven a Range Rover\nrestaurant Red Robin is my favorite restaurant\nrare That Beatles vinyl record is really rare\nriver The stream turned into a roaring river\nwriter I read a book by a best-selling writer\nrider Ron is a Harley-Davidson motorcycle rider\ngrasshopper The green grasshopper hopped in the river\nfarmer The farmer’s market has the best produce\nranger The forest ranger was rendered unconscious\nracer The NASCAR racer prefers high-speed races\nrear I love to relax in the rear of the movie theatre\nquarter My team won in the fourth quarter of the game\nrailroad You should ride the railroads across the country\nrooster The red rooster crows really loudly in the early morning\ncarpenter The carpenter raised the barn roof to make more room for the roosters\ncaterpillar The caterpillar rollercoaster was the fastest rollercoaster in the park"}],"extraAudio":[]}
+{
+  "id": "m026",
+  "order": 27,
+  "folderName": "26 RS WORDS",
+  "title": "RS WORDS",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m026-l1",
+      "title": "Multiple Rs",
+      "pdfR2Key": "american-pronunciation/m026/pdf-01-part-two-multiple-rs-words-and-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m026/01-part-two-multiple-rs-words-and-sentences-power-point-audio.mp3",
+      "audioTitle": "PART TWO MULTIPLE RS WORDS AND SENTENCES POWER POINT AUDIO",
+      "rules": [
+        "railroad You should ride the railroads across the country",
+        "rooster The red rooster crows really loudly in the early morning",
+        "carpenter The carpenter raised the barn roof to make more room for the roosters",
+        "caterpillar The caterpillar rollercoaster was the fastest rollercoaster in the park"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [],
+      "practiceSentences": [
+        "gingerbread Gingerbread is very delicious",
+        "Robert Robert Redford is an actor",
+        "reporter Ron is a serious court reporter",
+        "roller Roller coasters terrify my friend",
+        "roar I want to hear that leopard roar",
+        "rover I have never driven a Range Rover",
+        "restaurant Red Robin is my favorite restaurant",
+        "rare That Beatles vinyl record is really rare",
+        "river The stream turned into a roaring river",
+        "writer I read a book by a best-selling writer",
+        "rider Ron is a Harley-Davidson motorcycle rider",
+        "grasshopper The green grasshopper hopped in the river",
+        "farmer The farmer’s market has the best produce",
+        "ranger The forest ranger was rendered unconscious",
+        "racer The NASCAR racer prefers high-speed races",
+        "rear I love to relax in the rear of the movie theatre",
+        "quarter My team won in the fourth quarter of the game"
+      ],
+      "rawPreview": "Multiple Rs\ngingerbread Gingerbread is very delicious\nRobert Robert Redford is an actor\nreporter Ron is a serious court reporter\nroller Roller coasters terrify my friend\nroar I want to hear that leopard roar\nrover I have never driven a Range Rover\nrestaurant Red Robin is my favorite restaurant\nrare That Beatles vinyl record is really rare\nriver The stream turned into a roaring river\nwriter I read a book by a best-selling writer\nrider Ron is a Harley-Davidson motorcycle rider\ngrasshopper The green grasshopper hopped in the river\nfarmer The farmer’s market has the best produce\nranger The forest ranger was rendered unconscious\nracer The NASCAR racer prefers high-speed races\nrear I love to relax in the rear of the movie theatre\nquarter My team won in the fourth quarter of the game\nrailroad You should ride the railroads across the country\nrooster The red rooster crows really loudly in the early morning\ncarpenter The carpenter raised the barn roof to make more room for the roosters\ncaterpillar The caterpillar rollercoaster was the fastest rollercoaster in the park",
+      "audioSync": [
+        {
+          "t": 10.91,
+          "e": 26.13,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 28.82,
+          "e": 44.04,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 46.73,
+          "e": 61.95,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 64.64,
+          "e": 79.86,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 82.55,
+          "e": 97.77,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 100.46,
+          "e": 115.68,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 118.37,
+          "e": 133.59,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 136.28,
+          "e": 151.5,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 154.19,
+          "e": 169.41,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 172.1,
+          "e": 187.32,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 190.01,
+          "e": 205.23,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 207.92,
+          "e": 223.14,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 225.83,
+          "e": 241.05,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 243.74,
+          "e": 258.96,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 261.65,
+          "e": 276.87,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 279.56,
+          "e": 294.78,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 297.47,
+          "e": 312.69,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

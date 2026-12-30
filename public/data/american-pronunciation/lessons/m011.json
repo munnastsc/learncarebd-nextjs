@@ -1,1 +1,934 @@
-{"id":"m011","order":12,"folderName":"11 N + vs + NG sounds","title":"N vs NG sounds","phaseId":"phase-1","phaseLabel":"Phase 1 · Sound Map & Core Consonants","phaseLabelBn":"ধাপ ১ · ধ্বনি মানচিত্র ও মূল ব্যঞ্জনধ্বনি (TH, V/W, P/T/K, R/L)","banglaTip":"ধাপে ধাপে রুলস, শব্দ ও বাক্যের সাথে অডিও শুনে আমেরিকান অ্যাকসেন্ট নিখুঁত করার প্র্যাকটিস মডিউল।","isFreeDemo":false,"videos":[{"id":"m011-v1","title":"N sound","r2Key":"american-pronunciation/m011/video-01-n-sound.mp4"},{"id":"m011-v2","title":"ng sound","r2Key":"american-pronunciation/m011/video-02-ng-sound.mp4"}],"lessons":[{"id":"m011-l1","title":"N vs. NG Minimal Pair Words","pdfR2Key":"american-pronunciation/m011/pdf-01-01b-part-two-n-vs-ng-minimal-pair-words.pdf","audioR2Key":"american-pronunciation/m011/01-01b-part-two-n-vs-ng-minimal-pair-words-power-point-audio.mp3","audioTitle":"01B PART TWO N vs NG MINIMAL PAIR WORDS POWER POINT AUDIO","rules":["Compare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you"],"minimalPairs":[{"left":"ban","right":"bang"},{"left":"bun","right":"bung"},{"left":"chin","right":"ching"},{"left":"clan","right":"clang"},{"left":"coffin","right":"coughing"},{"left":"din","right":"ding"},{"left":"Don","right":"dong"},{"left":"done","right":"dung"},{"left":"fan","right":"fang"},{"left":"garden","right":"guarding"},{"left":"gone","right":"gong"},{"left":"hun","right":"hung"},{"left":"kin","right":"king"},{"left":"lion","right":"lying"},{"left":"pan","right":"pang"},{"left":"pin","right":"ping"},{"left":"raisin","right":"raising"},{"left":"ran","right":"rang"},{"left":"run","right":"wrung"},{"left":"season","right":"seizing"},{"left":"sin","right":"sing"},{"left":"stun","right":"stung"},{"left":"sun","right":"sung"},{"left":"taken","right":"taking"},{"left":"tan","right":"tang"},{"left":"thin","right":"thing"},{"left":"tin","right":"ting"},{"left":"ton","right":"tongue"},{"left":"win","right":"wing"}],"practiceWords":["ban","bang","bun","bung","chin","ching","clan","clang","coffin","coughing","din","ding","Don","dong","done","dung","fan","fang","garden","guarding","go","in","going","gone","gong","hun","hung","kin","king","lion","lying","pan","pang","pin","ping","raisin","raising","ran","rang","run","wrung","season","seizing","sin","sing","stun","stung","sun"],"practiceSentences":["/k/ at the end. Be sure that you can hear the difference."],"rawPreview":"N vs. NG Minimal Pair Words\nCompare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you\nstruggle with adding the /k/ or hard/g/ in “ing” words, say the \"ng\" words with and without a hard /g/ or\n/k/ at the end. Be sure that you can hear the difference.\nban bang\nbun bung\nchin ching\nclan clang\ncoffin coughing\ndin ding\nDon dong\ndone dung\nfan fang\ngarden guarding\ngo in going\ngone gong\nhun hung\nkin king\nlion lying\npan pang\npin ping\nraisin raising\nran rang\nrun wrung\nseason seizing\nsin sing\nstun stung\nsun sung"},{"id":"m011-l2","title":"N vs. NG Minimal Pair Sentences","pdfR2Key":"american-pronunciation/m011/pdf-02-02c-part-two-n-vs-ng-minimal-pairs-sentences.pdf","audioR2Key":"american-pronunciation/m011/02-02c-part-two-n-vs-ng-minimal-pairs-sentences-power-point-audio.mp3","audioTitle":"02C PART TWO N VS NG MINIMAL PAIRS SENTENCES POWER POINT AUDIO","rules":["Compare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you","The worker was done shoveling the animal dung at the zoo","He decided to run after the bully wrung the rag in anger","The community decided to ban all noises and banging sounds after 7pm"],"minimalPairs":[],"practiceWords":[],"practiceSentences":["/k/ at the end. Be sure that you can hear the difference.","I was going to go in","It is not a sin to sing","She sang about the rising sun","The king takes care of his kin","The lion was lying in the pasture","The pans made a pang on the floor","I’m raising children who love raisins","She ran away as she rang the alarm","I will be seizing that seasoning","Have you hung the clothes to dry, hun?","The fang of the wolf hung near the fan","The gardener was guarding the garden","That is a really thin little thing","The tin can made a ting sound","She wags her tongue a ton!","The bird with the broken wing didn’t win","The gong was gone, and no one knew who had taken it","I was stunned when I learned that I had been stung"],"rawPreview":"N vs. NG Minimal Pair Sentences\nCompare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you\nstruggle with adding the /k/ or hard/g/ in “ing” words, say the \"ng\" words with and without a hard /g/ or\n/k/ at the end. Be sure that you can hear the difference.\nI was going to go in\nIt is not a sin to sing\nShe sang about the rising sun\nThe king takes care of his kin\nThe lion was lying in the pasture\nThe pans made a pang on the floor\nI’m raising children who love raisins\nShe ran away as she rang the alarm\nI will be seizing that seasoning\nHave you hung the clothes to dry, hun?\nThe fang of the wolf hung near the fan\nThe gardener was guarding the garden\nThat is a really thin little thing\nThe tin can made a ting sound\nShe wags her tongue a ton!\nThe bird with the broken wing didn’t win\nThe worker was done shoveling the animal dung at the zoo\nThe gong was gone, and no one knew who had taken it\nHe decided to run after the bully wrung the rag in anger\nThe community decided to ban all noises and banging sounds after 7pm\nI was stunned when I learned that I had been stung"}],"extraAudio":[]}
+{
+  "id": "m011",
+  "order": 12,
+  "folderName": "11 N + vs + NG sounds",
+  "title": "N vs NG sounds",
+  "phaseId": "phase-1",
+  "phaseLabel": "Phase 1 · Sound Map & Core Consonants",
+  "phaseLabelBn": "ধাপ ১ · ধ্বনি মানচিত্র ও মূল ব্যঞ্জনধ্বনি (TH, V/W, P/T/K, R/L)",
+  "banglaTip": "ধাপে ধাপে রুলস, শব্দ ও বাক্যের সাথে অডিও শুনে আমেরিকান অ্যাকসেন্ট নিখুঁত করার প্র্যাকটিস মডিউল।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m011-v1",
+      "title": "N sound",
+      "r2Key": "american-pronunciation/m011/video-01-n-sound.mp4"
+    },
+    {
+      "id": "m011-v2",
+      "title": "ng sound",
+      "r2Key": "american-pronunciation/m011/video-02-ng-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m011-l1",
+      "title": "N vs. NG Minimal Pair Words",
+      "pdfR2Key": "american-pronunciation/m011/pdf-01-01b-part-two-n-vs-ng-minimal-pair-words.pdf",
+      "audioR2Key": "american-pronunciation/m011/01-01b-part-two-n-vs-ng-minimal-pair-words-power-point-audio.mp3",
+      "audioTitle": "01B PART TWO N vs NG MINIMAL PAIR WORDS POWER POINT AUDIO",
+      "rules": [
+        "Compare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you"
+      ],
+      "minimalPairs": [
+        {
+          "left": "ban",
+          "right": "bang"
+        },
+        {
+          "left": "bun",
+          "right": "bung"
+        },
+        {
+          "left": "chin",
+          "right": "ching"
+        },
+        {
+          "left": "clan",
+          "right": "clang"
+        },
+        {
+          "left": "coffin",
+          "right": "coughing"
+        },
+        {
+          "left": "din",
+          "right": "ding"
+        },
+        {
+          "left": "Don",
+          "right": "dong"
+        },
+        {
+          "left": "done",
+          "right": "dung"
+        },
+        {
+          "left": "fan",
+          "right": "fang"
+        },
+        {
+          "left": "garden",
+          "right": "guarding"
+        },
+        {
+          "left": "gone",
+          "right": "gong"
+        },
+        {
+          "left": "hun",
+          "right": "hung"
+        },
+        {
+          "left": "kin",
+          "right": "king"
+        },
+        {
+          "left": "lion",
+          "right": "lying"
+        },
+        {
+          "left": "pan",
+          "right": "pang"
+        },
+        {
+          "left": "pin",
+          "right": "ping"
+        },
+        {
+          "left": "raisin",
+          "right": "raising"
+        },
+        {
+          "left": "ran",
+          "right": "rang"
+        },
+        {
+          "left": "run",
+          "right": "wrung"
+        },
+        {
+          "left": "season",
+          "right": "seizing"
+        },
+        {
+          "left": "sin",
+          "right": "sing"
+        },
+        {
+          "left": "stun",
+          "right": "stung"
+        },
+        {
+          "left": "sun",
+          "right": "sung"
+        },
+        {
+          "left": "taken",
+          "right": "taking"
+        },
+        {
+          "left": "tan",
+          "right": "tang"
+        },
+        {
+          "left": "thin",
+          "right": "thing"
+        },
+        {
+          "left": "tin",
+          "right": "ting"
+        },
+        {
+          "left": "ton",
+          "right": "tongue"
+        },
+        {
+          "left": "win",
+          "right": "wing"
+        }
+      ],
+      "practiceWords": [
+        "ban",
+        "bang",
+        "bun",
+        "bung",
+        "chin",
+        "ching",
+        "clan",
+        "clang",
+        "coffin",
+        "coughing",
+        "din",
+        "ding",
+        "Don",
+        "dong",
+        "done",
+        "dung",
+        "fan",
+        "fang",
+        "garden",
+        "guarding",
+        "go",
+        "in",
+        "going",
+        "gone",
+        "gong",
+        "hun",
+        "hung",
+        "kin",
+        "king",
+        "lion",
+        "lying",
+        "pan",
+        "pang",
+        "pin",
+        "ping",
+        "raisin",
+        "raising",
+        "ran",
+        "rang",
+        "run",
+        "wrung",
+        "season",
+        "seizing",
+        "sin",
+        "sing",
+        "stun",
+        "stung",
+        "sun"
+      ],
+      "practiceSentences": [
+        "/k/ at the end. Be sure that you can hear the difference."
+      ],
+      "rawPreview": "N vs. NG Minimal Pair Words\nCompare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you\nstruggle with adding the /k/ or hard/g/ in “ing” words, say the \"ng\" words with and without a hard /g/ or\n/k/ at the end. Be sure that you can hear the difference.\nban bang\nbun bung\nchin ching\nclan clang\ncoffin coughing\ndin ding\nDon dong\ndone dung\nfan fang\ngarden guarding\ngo in going\ngone gong\nhun hung\nkin king\nlion lying\npan pang\npin ping\nraisin raising\nran rang\nrun wrung\nseason seizing\nsin sing\nstun stung\nsun sung",
+      "audioSync": [
+        {
+          "t": 4.84,
+          "e": 6.74,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 8.78,
+          "e": 9.73,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 11.89,
+          "e": 12.87,
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 15.69,
+          "e": 16.56,
+          "keys": [
+            "pair-1-right",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 19.12,
+          "e": 20.04,
+          "keys": [
+            "pair-2-left",
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.95,
+          "e": 22.59,
+          "keys": [
+            "pair-2-right",
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 24.48,
+          "e": 25.36,
+          "keys": [
+            "pair-3-left",
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 27.41,
+          "e": 28.3,
+          "keys": [
+            "pair-3-right",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 29.96,
+          "e": 31.02,
+          "keys": [
+            "pair-4-left",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 33.24,
+          "e": 34.02,
+          "keys": [
+            "pair-4-right",
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 36.03,
+          "e": 37.0,
+          "keys": [
+            "pair-5-left",
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 39.44,
+          "e": 40.13,
+          "keys": [
+            "pair-5-right",
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.8,
+          "e": 43.64,
+          "keys": [
+            "pair-6-left",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 45.7,
+          "e": 46.58,
+          "keys": [
+            "pair-6-right",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.76,
+          "e": 49.67,
+          "keys": [
+            "pair-7-left",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 51.85,
+          "e": 52.68,
+          "keys": [
+            "pair-7-right",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 54.92,
+          "e": 55.82,
+          "keys": [
+            "pair-8-left",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 58.21,
+          "e": 59.12,
+          "keys": [
+            "pair-8-right",
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 61.71,
+          "e": 62.75,
+          "keys": [
+            "pair-9-left",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.07,
+          "e": 66.32,
+          "keys": [
+            "pair-9-right",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 68.49,
+          "e": 69.78,
+          "keys": [
+            "pair-10-left",
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 72.42,
+          "e": 73.61,
+          "keys": [
+            "pair-10-right",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 75.68,
+          "e": 76.82,
+          "keys": [
+            "pair-11-left",
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 78.79,
+          "e": 79.7,
+          "keys": [
+            "pair-11-right",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 81.62,
+          "e": 82.67,
+          "keys": [
+            "pair-12-left",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 85.13,
+          "e": 86.06,
+          "keys": [
+            "pair-12-right",
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 88.52,
+          "e": 89.57,
+          "keys": [
+            "pair-13-left",
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 92.29,
+          "e": 93.4,
+          "keys": [
+            "pair-13-right",
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 95.71,
+          "e": 96.67,
+          "keys": [
+            "pair-14-left",
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 99.12,
+          "e": 100.12,
+          "keys": [
+            "pair-14-right",
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 102.21,
+          "e": 103.36,
+          "keys": [
+            "pair-15-left",
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 106.42,
+          "e": 107.26,
+          "keys": [
+            "pair-15-right",
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.21,
+          "e": 110.03,
+          "keys": [
+            "pair-16-left",
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 112.26,
+          "e": 113.05,
+          "keys": [
+            "pair-16-right",
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.16,
+          "e": 116.16,
+          "keys": [
+            "pair-17-left",
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 118.34,
+          "e": 119.14,
+          "keys": [
+            "pair-17-right",
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 121.09,
+          "e": 122.33,
+          "keys": [
+            "pair-18-left",
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 124.73,
+          "e": 125.7,
+          "keys": [
+            "pair-18-right",
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.76,
+          "e": 128.77,
+          "keys": [
+            "pair-19-left",
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 131.26,
+          "e": 132.06,
+          "keys": [
+            "pair-19-right",
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 134.37,
+          "e": 135.34,
+          "keys": [
+            "pair-20-left",
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 137.82,
+          "e": 138.53,
+          "keys": [
+            "pair-20-right",
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 140.66,
+          "e": 141.7,
+          "keys": [
+            "pair-21-left",
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 144.17,
+          "e": 145.2,
+          "keys": [
+            "pair-21-right",
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 147.57,
+          "e": 148.55,
+          "keys": [
+            "pair-22-left",
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 151.01,
+          "e": 152.23,
+          "keys": [
+            "pair-22-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 154.86,
+          "e": 156.18,
+          "keys": [
+            "pair-23-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 158.54,
+          "e": 159.64,
+          "keys": [
+            "pair-23-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 161.85,
+          "e": 162.91,
+          "keys": [
+            "pair-24-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 165.24,
+          "e": 166.23,
+          "keys": [
+            "pair-24-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 168.45,
+          "e": 169.48,
+          "keys": [
+            "pair-25-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 172.34,
+          "e": 173.25,
+          "keys": [
+            "pair-25-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 175.97,
+          "e": 177.22,
+          "keys": [
+            "pair-26-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 179.91,
+          "e": 180.79,
+          "keys": [
+            "pair-26-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 182.98,
+          "e": 184.13,
+          "keys": [
+            "pair-27-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 186.94,
+          "e": 187.88,
+          "keys": [
+            "pair-27-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 190.27,
+          "e": 191.49,
+          "keys": [
+            "pair-28-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 194.13,
+          "e": 195.12,
+          "keys": [
+            "pair-28-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 197.44,
+          "e": 198.43,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 201.03,
+          "e": 202.05,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.48,
+          "e": 205.7,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m011-l2",
+      "title": "N vs. NG Minimal Pair Sentences",
+      "pdfR2Key": "american-pronunciation/m011/pdf-02-02c-part-two-n-vs-ng-minimal-pairs-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m011/02-02c-part-two-n-vs-ng-minimal-pairs-sentences-power-point-audio.mp3",
+      "audioTitle": "02C PART TWO N VS NG MINIMAL PAIRS SENTENCES POWER POINT AUDIO",
+      "rules": [
+        "Compare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you",
+        "The worker was done shoveling the animal dung at the zoo",
+        "He decided to run after the bully wrung the rag in anger",
+        "The community decided to ban all noises and banging sounds after 7pm"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [],
+      "practiceSentences": [
+        "/k/ at the end. Be sure that you can hear the difference.",
+        "I was going to go in",
+        "It is not a sin to sing",
+        "She sang about the rising sun",
+        "The king takes care of his kin",
+        "The lion was lying in the pasture",
+        "The pans made a pang on the floor",
+        "I’m raising children who love raisins",
+        "She ran away as she rang the alarm",
+        "I will be seizing that seasoning",
+        "Have you hung the clothes to dry, hun?",
+        "The fang of the wolf hung near the fan",
+        "The gardener was guarding the garden",
+        "That is a really thin little thing",
+        "The tin can made a ting sound",
+        "She wags her tongue a ton!",
+        "The bird with the broken wing didn’t win",
+        "The gong was gone, and no one knew who had taken it",
+        "I was stunned when I learned that I had been stung"
+      ],
+      "rawPreview": "N vs. NG Minimal Pair Sentences\nCompare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you\nstruggle with adding the /k/ or hard/g/ in “ing” words, say the \"ng\" words with and without a hard /g/ or\n/k/ at the end. Be sure that you can hear the difference.\nI was going to go in\nIt is not a sin to sing\nShe sang about the rising sun\nThe king takes care of his kin\nThe lion was lying in the pasture\nThe pans made a pang on the floor\nI’m raising children who love raisins\nShe ran away as she rang the alarm\nI will be seizing that seasoning\nHave you hung the clothes to dry, hun?\nThe fang of the wolf hung near the fan\nThe gardener was guarding the garden\nThat is a really thin little thing\nThe tin can made a ting sound\nShe wags her tongue a ton!\nThe bird with the broken wing didn’t win\nThe worker was done shoveling the animal dung at the zoo\nThe gong was gone, and no one knew who had taken it\nHe decided to run after the bully wrung the rag in anger\nThe community decided to ban all noises and banging sounds after 7pm\nI was stunned when I learned that I had been stung",
+      "audioSync": [
+        {
+          "t": 6.94,
+          "e": 15.72,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 17.27,
+          "e": 26.05,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 27.6,
+          "e": 36.38,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 37.93,
+          "e": 46.71,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 48.26,
+          "e": 57.04,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 58.59,
+          "e": 67.37,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 68.92,
+          "e": 77.7,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 79.25,
+          "e": 88.03,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 89.58,
+          "e": 98.36,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 99.91,
+          "e": 108.69,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 110.23,
+          "e": 119.01,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 120.56,
+          "e": 129.34,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 130.89,
+          "e": 139.67,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 141.22,
+          "e": 150.0,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 151.55,
+          "e": 160.33,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 161.88,
+          "e": 170.66,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 172.21,
+          "e": 180.99,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 182.54,
+          "e": 191.32,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 192.87,
+          "e": 201.65,
+          "keys": [
+            "sent-18"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

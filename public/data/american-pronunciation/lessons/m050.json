@@ -1,1 +1,126 @@
-{"id":"m050","order":51,"folderName":"50 TH + D  Phrases & Sentences","title":"TH D Phrases & Sentences","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"আমেরিকান ইংরেজিতে TH ধ্বনির জন্য জিহ্বার ডগা দুই দাঁতের মাঝখানে হালকা ছুঁয়ে বাতাস ছাড়ুন—বাংলা দ/ত বা ট/ড বলবেন না।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m050-l1","title":"TH + D Words & Sentences","pdfR2Key":"american-pronunciation/m050/pdf-01-part-two-voiced-th-d-words-and-sentences.pdf","audioR2Key":"american-pronunciation/m050/01-part-two-voiced-th-d-words-and-sentences.mp3","audioTitle":"PART TWO VOICED TH D WORDS AND SENTENCES","rules":["will slide from the “th” position with your tongue between your teeth, and then move inward to the /d/","I mouthed out the words to my friend in the library, but he didn’t understand","I sunbathed all day and got the worst sunburn of my life"],"minimalPairs":[],"practiceWords":["bathed","betrothed","breathed","clothed","loathed","mouthed","scathed","seethed","sheathed","sleuthed","smoothed","soothed","sunbathed","teethed","tithed","unbathed","unscathed","wreathed","writhed"],"practiceSentences":["position with your tongue on the alveolar ridge.","Even after the fight, I left unscathed","I breathed in the wonderful fresh spring air","She smoothed out the tablecloth to prepare for dinner","The calm music easily soothed the baby","He tithed to the church to help the poor","The worm wriggled and writhed in the mud","I have always loathed watching horror movies"],"rawPreview":"TH + D Words & Sentences\nTo pronounce these sounds together, we will avoid putting a pause or a break between the sounds. We\nwill slide from the “th” position with your tongue between your teeth, and then move inward to the /d/\nposition with your tongue on the alveolar ridge.\nWords:\nbathed\nbetrothed\nbreathed\nclothed\nloathed\nmouthed\nscathed\nseethed\nsheathed\nsleuthed\nsmoothed\nsoothed\nsunbathed\nteethed\ntithed\nunbathed\nunscathed\nwreathed\nwrithed\nSentences:\nEven after the fight, I left unscathed\nI breathed in the wonderful fresh spring air\nI mouthed out the words to my friend in the library, but he didn’t understand"}],"extraAudio":[]}
+{
+  "id": "m050",
+  "order": 51,
+  "folderName": "50 TH + D  Phrases & Sentences",
+  "title": "TH D Phrases & Sentences",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "আমেরিকান ইংরেজিতে TH ধ্বনির জন্য জিহ্বার ডগা দুই দাঁতের মাঝখানে হালকা ছুঁয়ে বাতাস ছাড়ুন—বাংলা দ/ত বা ট/ড বলবেন না।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m050-l1",
+      "title": "TH + D Words & Sentences",
+      "pdfR2Key": "american-pronunciation/m050/pdf-01-part-two-voiced-th-d-words-and-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m050/01-part-two-voiced-th-d-words-and-sentences.mp3",
+      "audioTitle": "PART TWO VOICED TH D WORDS AND SENTENCES",
+      "rules": [
+        "will slide from the “th” position with your tongue between your teeth, and then move inward to the /d/",
+        "I mouthed out the words to my friend in the library, but he didn’t understand",
+        "I sunbathed all day and got the worst sunburn of my life"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [
+        "bathed",
+        "betrothed",
+        "breathed",
+        "clothed",
+        "loathed",
+        "mouthed",
+        "scathed",
+        "seethed",
+        "sheathed",
+        "sleuthed",
+        "smoothed",
+        "soothed",
+        "sunbathed",
+        "teethed",
+        "tithed",
+        "unbathed",
+        "unscathed",
+        "wreathed",
+        "writhed"
+      ],
+      "practiceSentences": [
+        "position with your tongue on the alveolar ridge.",
+        "Even after the fight, I left unscathed",
+        "I breathed in the wonderful fresh spring air",
+        "She smoothed out the tablecloth to prepare for dinner",
+        "The calm music easily soothed the baby",
+        "He tithed to the church to help the poor",
+        "The worm wriggled and writhed in the mud",
+        "I have always loathed watching horror movies"
+      ],
+      "rawPreview": "TH + D Words & Sentences\nTo pronounce these sounds together, we will avoid putting a pause or a break between the sounds. We\nwill slide from the “th” position with your tongue between your teeth, and then move inward to the /d/\nposition with your tongue on the alveolar ridge.\nWords:\nbathed\nbetrothed\nbreathed\nclothed\nloathed\nmouthed\nscathed\nseethed\nsheathed\nsleuthed\nsmoothed\nsoothed\nsunbathed\nteethed\ntithed\nunbathed\nunscathed\nwreathed\nwrithed\nSentences:\nEven after the fight, I left unscathed\nI breathed in the wonderful fresh spring air\nI mouthed out the words to my friend in the library, but he didn’t understand",
+      "audioSync": [
+        {
+          "t": 3.69,
+          "e": 30.26,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 34.95,
+          "e": 61.52,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 66.21,
+          "e": 92.78,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 97.47,
+          "e": 124.04,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 128.72,
+          "e": 155.29,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 159.98,
+          "e": 186.55,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 191.24,
+          "e": 217.81,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 222.5,
+          "e": 249.07,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

@@ -1,1 +1,122 @@
-{"id":"m089","order":90,"folderName":"89 Dropped “A” in “ALLY” Words","title":"Dropped “A” in “ALLY” Words","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m089-l1","title":"Dropped “A” in “ALLY” Words","pdfR2Key":"american-pronunciation/m089/pdf-01-part-four-ally-dropped-a-words-and-sentences.pdf","audioR2Key":"american-pronunciation/m089/01-part-four-ally-dropped-a-words-and-sentences.mp3","audioTitle":"PART FOUR ALLY DROPPED A WORDS AND SENTENCES","rules":["She practically lost her mind when she saw the final episode of the season."],"minimalPairs":[],"practiceWords":[],"practiceSentences":["The “a” is dropped for all","alphabetically Pronounced “al fuh bed ick lee”","accidentally Pronounced “axe uh dent lee”","actually Pronounced “ak shuh lee”","basically Pronounced “bay sick lee”","generally Pronounced “Jen ruh lee”","practically Pronounced “Prac tick lee”","I accidentally told my friend the secret.","That’s basically all I can remember from that meeting.","I’m actually impressed with your reports lately."],"rawPreview":"Dropped “A” in “ALLY” Words\nThe “a” is dropped for all\nWords:\nalphabetically Pronounced “al fuh bed ick lee”\naccidentally Pronounced “axe uh dent lee”\nactually Pronounced “ak shuh lee”\nbasically Pronounced “bay sick lee”\ngenerally Pronounced “Jen ruh lee”\npractically Pronounced “Prac tick lee”\nSentences:\nI accidentally told my friend the secret.\nShe practically lost her mind when she saw the final episode of the season.\nThat’s basically all I can remember from that meeting.\nI’m actually impressed with your reports lately."}],"extraAudio":[]}
+{
+  "id": "m089",
+  "order": 90,
+  "folderName": "89 Dropped “A” in “ALLY” Words",
+  "title": "Dropped “A” in “ALLY” Words",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m089-l1",
+      "title": "Dropped “A” in “ALLY” Words",
+      "pdfR2Key": "american-pronunciation/m089/pdf-01-part-four-ally-dropped-a-words-and-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m089/01-part-four-ally-dropped-a-words-and-sentences.mp3",
+      "audioTitle": "PART FOUR ALLY DROPPED A WORDS AND SENTENCES",
+      "rules": [
+        "She practically lost her mind when she saw the final episode of the season."
+      ],
+      "minimalPairs": [],
+      "practiceWords": [],
+      "practiceSentences": [
+        "The “a” is dropped for all",
+        "alphabetically Pronounced “al fuh bed ick lee”",
+        "accidentally Pronounced “axe uh dent lee”",
+        "actually Pronounced “ak shuh lee”",
+        "basically Pronounced “bay sick lee”",
+        "generally Pronounced “Jen ruh lee”",
+        "practically Pronounced “Prac tick lee”",
+        "I accidentally told my friend the secret.",
+        "That’s basically all I can remember from that meeting.",
+        "I’m actually impressed with your reports lately."
+      ],
+      "rawPreview": "Dropped “A” in “ALLY” Words\nThe “a” is dropped for all\nWords:\nalphabetically Pronounced “al fuh bed ick lee”\naccidentally Pronounced “axe uh dent lee”\nactually Pronounced “ak shuh lee”\nbasically Pronounced “bay sick lee”\ngenerally Pronounced “Jen ruh lee”\npractically Pronounced “Prac tick lee”\nSentences:\nI accidentally told my friend the secret.\nShe practically lost her mind when she saw the final episode of the season.\nThat’s basically all I can remember from that meeting.\nI’m actually impressed with your reports lately.",
+      "audioSync": [
+        {
+          "t": 3.67,
+          "e": 42.55,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 49.41,
+          "e": 88.29,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 95.15,
+          "e": 134.03,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 140.89,
+          "e": 179.77,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 186.63,
+          "e": 225.5,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 232.36,
+          "e": 271.24,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 278.1,
+          "e": 316.98,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 323.84,
+          "e": 362.72,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 369.58,
+          "e": 408.46,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 415.32,
+          "e": 454.2,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

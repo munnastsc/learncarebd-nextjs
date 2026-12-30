@@ -1,1 +1,174 @@
-{"id":"m083","order":84,"folderName":"83 When “ch” is pronounced as “K","title":"When “ch” is pronounced as “K","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m083-l1","title":"When “ch” is pronounced as “K\"","pdfR2Key":"american-pronunciation/m083/pdf-01-part-four-when-ch-is-pronounced-k.pdf","audioR2Key":"american-pronunciation/m083/01-part-four-when-ch-is-pronounced-k.mp3","audioTitle":"PART FOUR WHEN CH IS PRONOUNCED K","rules":[],"minimalPairs":[],"practiceWords":["anchor","archaeology","architect","archive","chaos","character","charisma","Christmas","choir","chorus","choreograph","Christian","echo","chemical","ache","zucchini"],"practiceSentences":[],"rawPreview":"When “ch” is pronounced as “K\"\nanchor\narchaeology\narchitect\narchive\nchaos\ncharacter\ncharisma\nChristmas\nchoir\nchorus\nchoreograph\nChristian\necho\nchemical\nache\nzucchini"}],"extraAudio":[]}
+{
+  "id": "m083",
+  "order": 84,
+  "folderName": "83 When “ch” is pronounced as “K",
+  "title": "When “ch” is pronounced as “K",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m083-l1",
+      "title": "When “ch” is pronounced as “K\"",
+      "pdfR2Key": "american-pronunciation/m083/pdf-01-part-four-when-ch-is-pronounced-k.pdf",
+      "audioR2Key": "american-pronunciation/m083/01-part-four-when-ch-is-pronounced-k.mp3",
+      "audioTitle": "PART FOUR WHEN CH IS PRONOUNCED K",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "anchor",
+        "archaeology",
+        "architect",
+        "archive",
+        "chaos",
+        "character",
+        "charisma",
+        "Christmas",
+        "choir",
+        "chorus",
+        "choreograph",
+        "Christian",
+        "echo",
+        "chemical",
+        "ache",
+        "zucchini"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "When “ch” is pronounced as “K\"\nanchor\narchaeology\narchitect\narchive\nchaos\ncharacter\ncharisma\nChristmas\nchoir\nchorus\nchoreograph\nChristian\necho\nchemical\nache\nzucchini",
+      "audioSync": [
+        {
+          "t": 3.6,
+          "e": 7.38,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 8.05,
+          "e": 11.84,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 12.5,
+          "e": 16.29,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 16.96,
+          "e": 20.74,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.41,
+          "e": 25.19,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 25.86,
+          "e": 29.64,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 30.31,
+          "e": 34.1,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 34.76,
+          "e": 38.55,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 39.22,
+          "e": 43.0,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.67,
+          "e": 47.45,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.12,
+          "e": 51.9,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 52.57,
+          "e": 56.35,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 57.02,
+          "e": 60.81,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 61.47,
+          "e": 65.26,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.93,
+          "e": 69.71,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 70.38,
+          "e": 74.16,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

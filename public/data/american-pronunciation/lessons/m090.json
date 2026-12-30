@@ -1,1 +1,802 @@
-{"id":"m090","order":91,"folderName":"90 Syllabic L and AL Words","title":"Syllabic L and AL Words","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m090-l1","title":"Syllabic L and AL Words","pdfR2Key":"american-pronunciation/m090/pdf-01-part-four-syllabic-l-and-al-words-and-sentences.pdf","audioR2Key":"american-pronunciation/m090/01-part-four-syllabic-l-and-al-words-and-sentences.mp3","audioTitle":"PART FOUR SYLLABIC L AND AL WORDS AND SENTENCES","rules":["A syllabic consonant occurs when a consonant takes over and acts as the entire syllable itself; it takes","over the vowel before it. The most common form of this is when an “L” or “N” becomes syllabic in","unstressed syllables. The consonant does not sound any different than usual; it just allows you to delete","the vowel before it altogether. For example, “chemical” is pronounced “kem uh kL,” and the “a” is","She practically lost her mind when she saw the final episode of the season"],"minimalPairs":[],"practiceWords":["cattle","bottle","chemical","counseling","couple’s","double","isolated","journalism","little","models","penalty","personally","police","poodle","saddle","successfully","actual","aerial","animal","annual","bridal","brutal","burial","casual","cereal","choral","dental","dismal","facial","fatal","final","fiscal","floral","focal","formal","frugal","genial","global","herbal","legal","lethal","local","loyal","mammal","manual","medal","mental","moral"],"practiceSentences":["essentially dropped. The “L” takes on the syllable.","A sloth is a mammal","Does it have facial recognition?","I attended the annual global event","I had some dental work","I have a moral obligation","I try to be frugal","I’ll log into the portal today","It was a verbal agreement","It’ not normal to do that","It’s an actual original specimen","It’s vital to the company","She had a spinal cord injury","She went to the formal gala","They are the rival corporation","What’s the plural of goose?","What’s the serial number?","What’s your postal code?","Where is the local farmer’s market?","ALLY words: The “a” is dropped for all","Accidentally Pronounced “axe uh dent lee”","Actually Pronounced “ak shuh lee”","Basically Pronounced “bay sick lee”","Generally Pronounced “Jen ruh lee”","Practically Pronounced “Prac tick lee”","Alphabetically Pronounced “al fuh bed ick lee”","He casually entered the data","I accidentally told my friend the secret","I’ll explain it verbally to you","I’m actually impressed with your reports lately","Ideally you would come along","It was actually agreed on mutually","It was formally presented today","It’s a decision that was based on morally defined traits","It’s not normally done that way","That’s basically all I can remember from that meeting","The fruit was grown locally"],"rawPreview":"Syllabic L and AL Words\nA syllabic consonant occurs when a consonant takes over and acts as the entire syllable itself; it takes\nover the vowel before it. The most common form of this is when an “L” or “N” becomes syllabic in\nunstressed syllables. The consonant does not sound any different than usual; it just allows you to delete\nthe vowel before it altogether. For example, “chemical” is pronounced “kem uh kL,” and the “a” is\nessentially dropped. The “L” takes on the syllable.\nSyllabic “L”:\ncattle “caa-dl”\nbottle “bah-dl”\nchemical “kem-uh-kl”\ncounseling “cown-sling”\ncouple’s “cuh-plz”\ndouble “duh-bl”\nisolated “ice-layded”\njournalism “jern-lizm”\nlittle “lih-dl”\nmodels “mah-dlz”\npenalty “pen-lty”\npersonally “pers-n-lee”\npolice “plees”\npoodle “poo-dl”\nsaddle “saa-dl”\nsuccessfully “suck-sess-flee”\nAL Words:\nactual\naerial\nanimal\nannual"}],"extraAudio":[]}
+{
+  "id": "m090",
+  "order": 91,
+  "folderName": "90 Syllabic L and AL Words",
+  "title": "Syllabic L and AL Words",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m090-l1",
+      "title": "Syllabic L and AL Words",
+      "pdfR2Key": "american-pronunciation/m090/pdf-01-part-four-syllabic-l-and-al-words-and-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m090/01-part-four-syllabic-l-and-al-words-and-sentences.mp3",
+      "audioTitle": "PART FOUR SYLLABIC L AND AL WORDS AND SENTENCES",
+      "rules": [
+        "A syllabic consonant occurs when a consonant takes over and acts as the entire syllable itself; it takes",
+        "over the vowel before it. The most common form of this is when an “L” or “N” becomes syllabic in",
+        "unstressed syllables. The consonant does not sound any different than usual; it just allows you to delete",
+        "the vowel before it altogether. For example, “chemical” is pronounced “kem uh kL,” and the “a” is",
+        "She practically lost her mind when she saw the final episode of the season"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [
+        "cattle",
+        "bottle",
+        "chemical",
+        "counseling",
+        "couple’s",
+        "double",
+        "isolated",
+        "journalism",
+        "little",
+        "models",
+        "penalty",
+        "personally",
+        "police",
+        "poodle",
+        "saddle",
+        "successfully",
+        "actual",
+        "aerial",
+        "animal",
+        "annual",
+        "bridal",
+        "brutal",
+        "burial",
+        "casual",
+        "cereal",
+        "choral",
+        "dental",
+        "dismal",
+        "facial",
+        "fatal",
+        "final",
+        "fiscal",
+        "floral",
+        "focal",
+        "formal",
+        "frugal",
+        "genial",
+        "global",
+        "herbal",
+        "legal",
+        "lethal",
+        "local",
+        "loyal",
+        "mammal",
+        "manual",
+        "medal",
+        "mental",
+        "moral"
+      ],
+      "practiceSentences": [
+        "essentially dropped. The “L” takes on the syllable.",
+        "A sloth is a mammal",
+        "Does it have facial recognition?",
+        "I attended the annual global event",
+        "I had some dental work",
+        "I have a moral obligation",
+        "I try to be frugal",
+        "I’ll log into the portal today",
+        "It was a verbal agreement",
+        "It’ not normal to do that",
+        "It’s an actual original specimen",
+        "It’s vital to the company",
+        "She had a spinal cord injury",
+        "She went to the formal gala",
+        "They are the rival corporation",
+        "What’s the plural of goose?",
+        "What’s the serial number?",
+        "What’s your postal code?",
+        "Where is the local farmer’s market?",
+        "ALLY words: The “a” is dropped for all",
+        "Accidentally Pronounced “axe uh dent lee”",
+        "Actually Pronounced “ak shuh lee”",
+        "Basically Pronounced “bay sick lee”",
+        "Generally Pronounced “Jen ruh lee”",
+        "Practically Pronounced “Prac tick lee”",
+        "Alphabetically Pronounced “al fuh bed ick lee”",
+        "He casually entered the data",
+        "I accidentally told my friend the secret",
+        "I’ll explain it verbally to you",
+        "I’m actually impressed with your reports lately",
+        "Ideally you would come along",
+        "It was actually agreed on mutually",
+        "It was formally presented today",
+        "It’s a decision that was based on morally defined traits",
+        "It’s not normally done that way",
+        "That’s basically all I can remember from that meeting",
+        "The fruit was grown locally"
+      ],
+      "rawPreview": "Syllabic L and AL Words\nA syllabic consonant occurs when a consonant takes over and acts as the entire syllable itself; it takes\nover the vowel before it. The most common form of this is when an “L” or “N” becomes syllabic in\nunstressed syllables. The consonant does not sound any different than usual; it just allows you to delete\nthe vowel before it altogether. For example, “chemical” is pronounced “kem uh kL,” and the “a” is\nessentially dropped. The “L” takes on the syllable.\nSyllabic “L”:\ncattle “caa-dl”\nbottle “bah-dl”\nchemical “kem-uh-kl”\ncounseling “cown-sling”\ncouple’s “cuh-plz”\ndouble “duh-bl”\nisolated “ice-layded”\njournalism “jern-lizm”\nlittle “lih-dl”\nmodels “mah-dlz”\npenalty “pen-lty”\npersonally “pers-n-lee”\npolice “plees”\npoodle “poo-dl”\nsaddle “saa-dl”\nsuccessfully “suck-sess-flee”\nAL Words:\nactual\naerial\nanimal\nannual",
+      "audioSync": [
+        {
+          "t": 6.67,
+          "e": 11.79,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 12.69,
+          "e": 17.81,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 18.71,
+          "e": 23.83,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 24.73,
+          "e": 29.85,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 30.75,
+          "e": 35.87,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 36.77,
+          "e": 41.89,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.79,
+          "e": 47.91,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.81,
+          "e": 53.93,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 54.83,
+          "e": 59.95,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 60.85,
+          "e": 65.97,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 66.87,
+          "e": 71.99,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 72.9,
+          "e": 78.01,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 78.92,
+          "e": 84.03,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 84.94,
+          "e": 90.05,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 90.96,
+          "e": 96.07,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 96.98,
+          "e": 102.09,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 103.0,
+          "e": 108.11,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.02,
+          "e": 114.14,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.04,
+          "e": 120.16,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 121.06,
+          "e": 126.18,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.08,
+          "e": 132.2,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 133.1,
+          "e": 138.22,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 139.12,
+          "e": 144.24,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 145.14,
+          "e": 150.26,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 151.16,
+          "e": 156.28,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 157.18,
+          "e": 162.3,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 163.2,
+          "e": 168.32,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 169.22,
+          "e": 174.34,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 175.24,
+          "e": 180.36,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 181.26,
+          "e": 186.38,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 187.28,
+          "e": 192.4,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 193.3,
+          "e": 198.42,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 199.33,
+          "e": 204.44,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 205.35,
+          "e": 210.46,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 211.37,
+          "e": 216.48,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 217.39,
+          "e": 222.5,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 223.41,
+          "e": 228.52,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 229.43,
+          "e": 234.54,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 235.45,
+          "e": 240.57,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 241.47,
+          "e": 246.59,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 247.49,
+          "e": 252.61,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 253.51,
+          "e": 258.63,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 259.53,
+          "e": 264.65,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 265.55,
+          "e": 270.67,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 271.57,
+          "e": 276.69,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 277.59,
+          "e": 282.71,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 283.61,
+          "e": 288.73,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 289.63,
+          "e": 294.75,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 295.65,
+          "e": 300.77,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 301.67,
+          "e": 306.79,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 307.69,
+          "e": 312.81,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 313.71,
+          "e": 318.83,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 319.73,
+          "e": 324.85,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 325.75,
+          "e": 330.87,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 331.78,
+          "e": 336.89,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 337.8,
+          "e": 342.91,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 343.82,
+          "e": 348.93,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 349.84,
+          "e": 354.95,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 355.86,
+          "e": 360.97,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 361.88,
+          "e": 367.0,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 367.9,
+          "e": 373.02,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 373.92,
+          "e": 379.04,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 379.94,
+          "e": 385.06,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 385.96,
+          "e": 391.08,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 391.98,
+          "e": 397.1,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 398.0,
+          "e": 403.12,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 404.02,
+          "e": 409.14,
+          "keys": [
+            "sent-18"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 410.04,
+          "e": 415.16,
+          "keys": [
+            "sent-19"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 416.06,
+          "e": 421.18,
+          "keys": [
+            "sent-20"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 422.08,
+          "e": 427.2,
+          "keys": [
+            "sent-21"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 428.1,
+          "e": 433.22,
+          "keys": [
+            "sent-22"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 434.12,
+          "e": 439.24,
+          "keys": [
+            "sent-23"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 440.14,
+          "e": 445.26,
+          "keys": [
+            "sent-24"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 446.16,
+          "e": 451.28,
+          "keys": [
+            "sent-25"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 452.18,
+          "e": 457.3,
+          "keys": [
+            "sent-26"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 458.21,
+          "e": 463.32,
+          "keys": [
+            "sent-27"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 464.23,
+          "e": 469.34,
+          "keys": [
+            "sent-28"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 470.25,
+          "e": 475.36,
+          "keys": [
+            "sent-29"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 476.27,
+          "e": 481.38,
+          "keys": [
+            "sent-30"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 482.29,
+          "e": 487.4,
+          "keys": [
+            "sent-31"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 488.31,
+          "e": 493.43,
+          "keys": [
+            "sent-32"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 494.33,
+          "e": 499.45,
+          "keys": [
+            "sent-33"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 500.35,
+          "e": 505.47,
+          "keys": [
+            "sent-34"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 506.37,
+          "e": 511.49,
+          "keys": [
+            "sent-35"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 512.39,
+          "e": 517.51,
+          "keys": [
+            "sent-36"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

@@ -1,1 +1,69 @@
-{"id":"m095","order":96,"folderName":"95 New Information Stress","title":"New Information Stress","phaseId":"phase-4","phaseLabel":"Phase 4 · Stress, Linking, Reductions & Interview Mastery","phaseLabelBn":"ধাপ ৪ · Word Stress, Linking, Reductions, Intonation ও ইন্টারভিউ প্র্যাকটিস","banglaTip":"শব্দ ও বাক্যে কোথায় জোর (Stress) দেবেন আর কোথায় কণ্ঠস্বর ওপরে-নিচে নামাবেন—তা আমেরিকান নেটিভ সুরে শিখুন।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m095-l1","title":"New Information Stress","pdfR2Key":"american-pronunciation/m095/pdf-01-part-five-new-information-stress.pdf","audioR2Key":"american-pronunciation/m095/01-part-five-new-information-stress.mp3","audioTitle":"PART FIVE NEW INFORMATION STRESS","rules":["Generally, new information is going to have the greatest stress. When someone asks a Wh-question, the","content word that carries the meaning in the answer will hold the stressed syllable."],"minimalPairs":[],"practiceWords":[],"practiceSentences":["What’s your name? My name is Sarah.","Where are you from? I’m from Germany.","Where do you go to school? I go to Harvard.","What do you do? I’m a teacher."],"rawPreview":"New Information Stress\nGenerally, new information is going to have the greatest stress. When someone asks a Wh-question, the\ncontent word that carries the meaning in the answer will hold the stressed syllable.\nExamples:\nWhat’s your name? My name is Sarah.\nWhere are you from? I’m from Germany.\nWhere do you go to school? I go to Harvard.\nWhat do you do? I’m a teacher."}],"extraAudio":[]}
+{
+  "id": "m095",
+  "order": 96,
+  "folderName": "95 New Information Stress",
+  "title": "New Information Stress",
+  "phaseId": "phase-4",
+  "phaseLabel": "Phase 4 · Stress, Linking, Reductions & Interview Mastery",
+  "phaseLabelBn": "ধাপ ৪ · Word Stress, Linking, Reductions, Intonation ও ইন্টারভিউ প্র্যাকটিস",
+  "banglaTip": "শব্দ ও বাক্যে কোথায় জোর (Stress) দেবেন আর কোথায় কণ্ঠস্বর ওপরে-নিচে নামাবেন—তা আমেরিকান নেটিভ সুরে শিখুন।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m095-l1",
+      "title": "New Information Stress",
+      "pdfR2Key": "american-pronunciation/m095/pdf-01-part-five-new-information-stress.pdf",
+      "audioR2Key": "american-pronunciation/m095/01-part-five-new-information-stress.mp3",
+      "audioTitle": "PART FIVE NEW INFORMATION STRESS",
+      "rules": [
+        "Generally, new information is going to have the greatest stress. When someone asks a Wh-question, the",
+        "content word that carries the meaning in the answer will hold the stressed syllable."
+      ],
+      "minimalPairs": [],
+      "practiceWords": [],
+      "practiceSentences": [
+        "What’s your name? My name is Sarah.",
+        "Where are you from? I’m from Germany.",
+        "Where do you go to school? I go to Harvard.",
+        "What do you do? I’m a teacher."
+      ],
+      "rawPreview": "New Information Stress\nGenerally, new information is going to have the greatest stress. When someone asks a Wh-question, the\ncontent word that carries the meaning in the answer will hold the stressed syllable.\nExamples:\nWhat’s your name? My name is Sarah.\nWhere are you from? I’m from Germany.\nWhere do you go to school? I go to Harvard.\nWhat do you do? I’m a teacher.",
+      "audioSync": [
+        {
+          "t": 6.31,
+          "e": 17.2,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 19.13,
+          "e": 30.02,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 31.94,
+          "e": 42.84,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 44.76,
+          "e": 55.66,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

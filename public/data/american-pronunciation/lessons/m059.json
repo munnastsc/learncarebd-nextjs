@@ -1,1 +1,141 @@
-{"id":"m059","order":60,"folderName":"59 AH SOUNDS","title":"AH SOUNDS","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[{"id":"m059-v1","title":"ah a sound","r2Key":"american-pronunciation/m059/video-01-ah-a-sound.mp4"}],"lessons":[{"id":"m059-l1","title":"“AH” /a/ Spelling","pdfR2Key":"american-pronunciation/m059/pdf-01-part-three-ah-spelling.pdf","audioR2Key":"american-pronunciation/m059/01-part-three-ah-spelling.mp3","audioTitle":"PART THREE AH SPELLING","rules":["Over 80% of the time, we spell the /a/ “ah” sound with an \"o.\" Words like \"mop, hop, and rot\" will all","have the /a/ sound. Where it gets tricky is the other 20%. Unfortunately, in these scenarios, the only","thing left to do is memorize those \"outsider\" exception words. However, if you remember the basic","*Remember, if there is an “e” at the end of the word, the rule does not apply. E.g. “robe.”"],"minimalPairs":[],"practiceWords":["au","as","in","aw","oa","ou","ow"],"practiceSentences":["generality, you will fix most of your /a/ issues.","o Most common spelling as in “on, off, not”","al as in “calm, chalk, stalk, walk, talk, all, always”","a as in “want, father, wander”"],"rawPreview":"“AH” /a/ Spelling\nOver 80% of the time, we spell the /a/ “ah” sound with an \"o.\" Words like \"mop, hop, and rot\" will all\nhave the /a/ sound. Where it gets tricky is the other 20%. Unfortunately, in these scenarios, the only\nthing left to do is memorize those \"outsider\" exception words. However, if you remember the basic\ngenerality, you will fix most of your /a/ issues.\no Most common spelling as in “on, off, not”\nau as in “auto”\nal as in “calm, chalk, stalk, walk, talk, all, always”\na as in “want, father, wander”\naw as in “crawl”\nLess common spellings:\noa as in “broad”\nou as in “cough”\now as in “knowledge”\n*Remember, if there is an “e” at the end of the word, the rule does not apply. E.g. “robe.”\n*Words like “to” /tu/ and “so” /so/ and “no” are exceptions and will not be pronounced with the /a/\nsound."}],"extraAudio":[]}
+{
+  "id": "m059",
+  "order": 60,
+  "folderName": "59 AH SOUNDS",
+  "title": "AH SOUNDS",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m059-v1",
+      "title": "ah a sound",
+      "r2Key": "american-pronunciation/m059/video-01-ah-a-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m059-l1",
+      "title": "“AH” /a/ Spelling",
+      "pdfR2Key": "american-pronunciation/m059/pdf-01-part-three-ah-spelling.pdf",
+      "audioR2Key": "american-pronunciation/m059/01-part-three-ah-spelling.mp3",
+      "audioTitle": "PART THREE AH SPELLING",
+      "rules": [
+        "Over 80% of the time, we spell the /a/ “ah” sound with an \"o.\" Words like \"mop, hop, and rot\" will all",
+        "have the /a/ sound. Where it gets tricky is the other 20%. Unfortunately, in these scenarios, the only",
+        "thing left to do is memorize those \"outsider\" exception words. However, if you remember the basic",
+        "*Remember, if there is an “e” at the end of the word, the rule does not apply. E.g. “robe.”"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [
+        "au",
+        "as",
+        "in",
+        "aw",
+        "oa",
+        "ou",
+        "ow"
+      ],
+      "practiceSentences": [
+        "generality, you will fix most of your /a/ issues.",
+        "o Most common spelling as in “on, off, not”",
+        "al as in “calm, chalk, stalk, walk, talk, all, always”",
+        "a as in “want, father, wander”"
+      ],
+      "rawPreview": "“AH” /a/ Spelling\nOver 80% of the time, we spell the /a/ “ah” sound with an \"o.\" Words like \"mop, hop, and rot\" will all\nhave the /a/ sound. Where it gets tricky is the other 20%. Unfortunately, in these scenarios, the only\nthing left to do is memorize those \"outsider\" exception words. However, if you remember the basic\ngenerality, you will fix most of your /a/ issues.\no Most common spelling as in “on, off, not”\nau as in “auto”\nal as in “calm, chalk, stalk, walk, talk, all, always”\na as in “want, father, wander”\naw as in “crawl”\nLess common spellings:\noa as in “broad”\nou as in “cough”\now as in “knowledge”\n*Remember, if there is an “e” at the end of the word, the rule does not apply. E.g. “robe.”\n*Words like “to” /tu/ and “so” /so/ and “no” are exceptions and will not be pronounced with the /a/\nsound.",
+      "audioSync": [
+        {
+          "t": 3.34,
+          "e": 18.37,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.03,
+          "e": 36.06,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.71,
+          "e": 53.75,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 56.4,
+          "e": 71.44,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 74.09,
+          "e": 89.12,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 91.78,
+          "e": 106.81,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.46,
+          "e": 124.5,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.15,
+          "e": 142.19,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 144.84,
+          "e": 159.87,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 162.53,
+          "e": 177.56,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 180.21,
+          "e": 195.25,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

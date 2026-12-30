@@ -1,1 +1,277 @@
-{"id":"m051","order":52,"folderName":"51 “IH” Spelling","title":"“IH” Spelling","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[{"id":"m051-v1","title":"IHI sound","r2Key":"american-pronunciation/m051/video-01-ihi-sound.mp4"}],"lessons":[{"id":"m051-l1","title":"“IH” Spelling","pdfR2Key":"american-pronunciation/m051/pdf-01-part-three-ih-spelling.pdf","audioR2Key":"american-pronunciation/m051/01-part-three-ih-spelling.mp3","audioTitle":"PART THREE IH SPELLING","rules":[" “IH” is generally spelled with either an \"i\" or a \"y\"","ui build, guilty, biscuit, guitar, circuit, liquid, penguin","The “i” only sounds like /i/ or “eee” in three instances:","1. With a silent \"e\" at the end of the word in multisyllabic words:"],"minimalPairs":[{"left":"e","right":"pretty"},{"left":"o","right":"women"},{"left":"u","right":"busy"}],"practiceWords":["e","pretty","ei","forfeit","counterfeit","o","women","u","busy","elite","Police","tangerine","Stadium","Piano","radius","Hawaii","Spaghetti","Sushi","Helsinki"],"practiceSentences":["I (More than 93% of the time) bit kick in is","Y (around 3% of the time) system gym hymn polyp","Less Common Spelling: (less than 4% of the time)","2. At the end of syllables followed by another vowel:","3. At the end of foreign words:"],"rawPreview":"“IH” Spelling\n “IH” is generally spelled with either an \"i\" or a \"y\"\nI (More than 93% of the time) bit kick in is\nY (around 3% of the time) system gym hymn polyp\nLess Common Spelling: (less than 4% of the time)\ne pretty\nei forfeit, counterfeit\no women\nu busy\nui build, guilty, biscuit, guitar, circuit, liquid, penguin\nThe “i” only sounds like /i/ or “eee” in three instances:\n1. With a silent \"e\" at the end of the word in multisyllabic words:\n elite\n Police\n tangerine\n2. At the end of syllables followed by another vowel:\n Stadium\n Piano\n radius\n3. At the end of foreign words:\n Hawaii\n Spaghetti\n Sushi\n Helsinki"}],"extraAudio":[]}
+{
+  "id": "m051",
+  "order": 52,
+  "folderName": "51 “IH” Spelling",
+  "title": "“IH” Spelling",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m051-v1",
+      "title": "IHI sound",
+      "r2Key": "american-pronunciation/m051/video-01-ihi-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m051-l1",
+      "title": "“IH” Spelling",
+      "pdfR2Key": "american-pronunciation/m051/pdf-01-part-three-ih-spelling.pdf",
+      "audioR2Key": "american-pronunciation/m051/01-part-three-ih-spelling.mp3",
+      "audioTitle": "PART THREE IH SPELLING",
+      "rules": [
+        " “IH” is generally spelled with either an \"i\" or a \"y\"",
+        "ui build, guilty, biscuit, guitar, circuit, liquid, penguin",
+        "The “i” only sounds like /i/ or “eee” in three instances:",
+        "1. With a silent \"e\" at the end of the word in multisyllabic words:"
+      ],
+      "minimalPairs": [
+        {
+          "left": "e",
+          "right": "pretty"
+        },
+        {
+          "left": "o",
+          "right": "women"
+        },
+        {
+          "left": "u",
+          "right": "busy"
+        }
+      ],
+      "practiceWords": [
+        "e",
+        "pretty",
+        "ei",
+        "forfeit",
+        "counterfeit",
+        "o",
+        "women",
+        "u",
+        "busy",
+        "elite",
+        "Police",
+        "tangerine",
+        "Stadium",
+        "Piano",
+        "radius",
+        "Hawaii",
+        "Spaghetti",
+        "Sushi",
+        "Helsinki"
+      ],
+      "practiceSentences": [
+        "I (More than 93% of the time) bit kick in is",
+        "Y (around 3% of the time) system gym hymn polyp",
+        "Less Common Spelling: (less than 4% of the time)",
+        "2. At the end of syllables followed by another vowel:",
+        "3. At the end of foreign words:"
+      ],
+      "rawPreview": "“IH” Spelling\n “IH” is generally spelled with either an \"i\" or a \"y\"\nI (More than 93% of the time) bit kick in is\nY (around 3% of the time) system gym hymn polyp\nLess Common Spelling: (less than 4% of the time)\ne pretty\nei forfeit, counterfeit\no women\nu busy\nui build, guilty, biscuit, guitar, circuit, liquid, penguin\nThe “i” only sounds like /i/ or “eee” in three instances:\n1. With a silent \"e\" at the end of the word in multisyllabic words:\n elite\n Police\n tangerine\n2. At the end of syllables followed by another vowel:\n Stadium\n Piano\n radius\n3. At the end of foreign words:\n Hawaii\n Spaghetti\n Sushi\n Helsinki",
+      "audioSync": [
+        {
+          "t": 2.35,
+          "e": 9.3,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 10.52,
+          "e": 17.47,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 18.7,
+          "e": 25.64,
+          "keys": [
+            "pair-1-left",
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 26.87,
+          "e": 33.82,
+          "keys": [
+            "pair-1-right",
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.04,
+          "e": 41.99,
+          "keys": [
+            "pair-2-left",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.22,
+          "e": 50.16,
+          "keys": [
+            "pair-2-right",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 51.39,
+          "e": 58.34,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 59.56,
+          "e": 66.51,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 67.74,
+          "e": 74.68,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 75.91,
+          "e": 82.86,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 84.08,
+          "e": 91.03,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 92.26,
+          "e": 99.2,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 100.43,
+          "e": 107.38,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 108.6,
+          "e": 115.55,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 116.78,
+          "e": 123.72,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 124.95,
+          "e": 131.9,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 133.12,
+          "e": 140.07,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 141.3,
+          "e": 148.24,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 149.47,
+          "e": 156.42,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 157.64,
+          "e": 164.59,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 165.82,
+          "e": 172.76,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 173.99,
+          "e": 180.94,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 182.16,
+          "e": 189.11,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 190.34,
+          "e": 197.28,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

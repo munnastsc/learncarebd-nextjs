@@ -1,1 +1,1190 @@
-{"id":"m068","order":69,"folderName":"68 UPSILON SOUNDS","title":"UPSILON SOUNDS","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[{"id":"m068-v1","title":"oh ʊ sound","r2Key":"american-pronunciation/m068/video-01-oh-sound.mp4"}],"lessons":[{"id":"m068-l1","title":"“Upsilon” /ʊ/ Words","pdfR2Key":"american-pronunciation/m068/pdf-01-part-three-upsilon-words.pdf","audioR2Key":"american-pronunciation/m068/01-part-three-upsilon-words.mp3","audioTitle":"PART THREE UPSILON WORDS","rules":[],"minimalPairs":[],"practiceWords":["book","bosom","brook","bull","bullet","bush","butch","butcher","cook","cookie","could","crook","cushion","foot","full","good","hood","hoof","hook","look","neighborhood","pudding","pull","push","put","rook","shook","should","soot","stood","sugar","took","wolf","wolves","woman","wood","wool","would"],"practiceSentences":["Pronounce “uh” with protruded lips"],"rawPreview":"“Upsilon” /ʊ/ Words\nPronounce “uh” with protruded lips\nbook\nbosom\nbrook\nbull\nbullet\nbush\nbutch\nbutcher\ncook\ncookie\ncould\ncrook\ncushion\nfoot\nfull\ngood\nhood\nhoof\nhook\nlook\nneighborhood\npudding\npull\npush\nput\nrook"},{"id":"m068-l2","title":"“Upsilon” /ʊ/ Phrases","pdfR2Key":"american-pronunciation/m068/pdf-02-part-three-upsilon-phrases.pdf","audioR2Key":"american-pronunciation/m068/02-part-three-upsilon-phrases.mp3","audioTitle":"PART THREE UPSILON PHRASES","rules":[],"minimalPairs":[{"left":"good","right":"looking"},{"left":"wooden","right":"hook"},{"left":"sugar","right":"cookie"},{"left":"fully","right":"cooked"},{"left":"good","right":"book"},{"left":"sofa","right":"cushions"},{"left":"good","right":"job"},{"left":"look","right":"away"},{"left":"big","right":"bully"},{"left":"chocolate","right":"pudding"},{"left":"berry","right":"bushes"}],"practiceWords":["good","looking","wooden","hook","pull","the","wool","push","and","sugar","cookie","he","shook","his","foot","fully","cooked","took","look","book","it","couldn’t","be","so","she","shouldn’t","do","that","what","woman","sofa","cushions","job","visit","tomorrow","away","button","trigger","put","don’t","trust","crook","for","it’s","in","nook","finish","big"],"practiceSentences":["wouldn’t he have finished?","you stood on my foot","she took the wood away"],"rawPreview":"“Upsilon” /ʊ/ Phrases\ngood looking\nwooden hook\npull the wool\npush and pull\nsugar cookie\nhe shook his foot\nfully cooked\ntook a look\ngood book\nit couldn’t be so\nshe shouldn’t do that\nwouldn’t he have finished?\nyou stood on my foot\nwhat a woman\nsofa cushions\nshe took the wood away\ngood job\nbook a visit tomorrow\nlook away\npush the button\npull the trigger\nput it away\ndon’t trust the crook\nlook for it\nit’s in the nook\nfinish the book\nbig bully"},{"id":"m068-l3","title":"“Upsilon” /ʊ/ in Sentences","pdfR2Key":"american-pronunciation/m068/pdf-03-part-three-upsilon-sentences.pdf","audioR2Key":"american-pronunciation/m068/03-part-three-upsilon-sentences.mp3","audioTitle":"PART THREE UPSILON SENTENCES","rules":["I stood as I pushed and pulled the bush out of the ground","I shouldn’t have looked at his rook when we played chess","I looked at the full bag of wood, and then I shook it for bugs","How much wood would a woodchuck chuck if a woodchuck could chuck wood"],"minimalPairs":[],"practiceWords":["Look","at","the","butcher","That’s","my","favorite","cookbook"],"practiceSentences":["Brooke was a rookie at cooking","Pull the wool from the cushion","You shouldn’t look at the sun","I put your hoodie on the hook","You should read the good book","Those sugar cookies look good","Put the sugar in the sugar cookies","He’s a crook, but he’s good-looking","I would like to know if I should do it","He took a look at my chocolate pudding","The man put the book on his wooden desk","Put the wooden hook on the hood of my car","He shook the bottle near the Brooklyn Bridge","I’m putting the bushel of bush-berries here","Would you eat a bushel of fully cooked apples?","I would love to read my friend’s script if I could","He shook his hoof before he stomped on my foot","The bull stood near the brook to look at the water","Butch used to live in a good neighborhood in Brooklyn","She took the book away from the dirty wood stove"],"rawPreview":"“Upsilon” /ʊ/ in Sentences\nLook at the butcher\nBrooke was a rookie at cooking\nPull the wool from the cushion\nYou shouldn’t look at the sun\nThat’s my favorite cookbook\nI put your hoodie on the hook\nYou should read the good book\nThose sugar cookies look good\nPut the sugar in the sugar cookies\nHe’s a crook, but he’s good-looking\nI would like to know if I should do it\nHe took a look at my chocolate pudding\nThe man put the book on his wooden desk\nPut the wooden hook on the hood of my car\nHe shook the bottle near the Brooklyn Bridge\nI’m putting the bushel of bush-berries here\nWould you eat a bushel of fully cooked apples?\nI would love to read my friend’s script if I could\nHe shook his hoof before he stomped on my foot\nThe bull stood near the brook to look at the water\nButch used to live in a good neighborhood in Brooklyn\nI stood as I pushed and pulled the bush out of the ground\nI shouldn’t have looked at his rook when we played chess\nShe took the book away from the dirty wood stove\nI looked at the full bag of wood, and then I shook it for bugs\nHow much wood would a woodchuck chuck if a woodchuck could chuck wood"}],"extraAudio":[]}
+{
+  "id": "m068",
+  "order": 69,
+  "folderName": "68 UPSILON SOUNDS",
+  "title": "UPSILON SOUNDS",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m068-v1",
+      "title": "oh ʊ sound",
+      "r2Key": "american-pronunciation/m068/video-01-oh-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m068-l1",
+      "title": "“Upsilon” /ʊ/ Words",
+      "pdfR2Key": "american-pronunciation/m068/pdf-01-part-three-upsilon-words.pdf",
+      "audioR2Key": "american-pronunciation/m068/01-part-three-upsilon-words.mp3",
+      "audioTitle": "PART THREE UPSILON WORDS",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "book",
+        "bosom",
+        "brook",
+        "bull",
+        "bullet",
+        "bush",
+        "butch",
+        "butcher",
+        "cook",
+        "cookie",
+        "could",
+        "crook",
+        "cushion",
+        "foot",
+        "full",
+        "good",
+        "hood",
+        "hoof",
+        "hook",
+        "look",
+        "neighborhood",
+        "pudding",
+        "pull",
+        "push",
+        "put",
+        "rook",
+        "shook",
+        "should",
+        "soot",
+        "stood",
+        "sugar",
+        "took",
+        "wolf",
+        "wolves",
+        "woman",
+        "wood",
+        "wool",
+        "would"
+      ],
+      "practiceSentences": [
+        "Pronounce “uh” with protruded lips"
+      ],
+      "rawPreview": "“Upsilon” /ʊ/ Words\nPronounce “uh” with protruded lips\nbook\nbosom\nbrook\nbull\nbullet\nbush\nbutch\nbutcher\ncook\ncookie\ncould\ncrook\ncushion\nfoot\nfull\ngood\nhood\nhoof\nhook\nlook\nneighborhood\npudding\npull\npush\nput\nrook",
+      "audioSync": [
+        {
+          "t": 4.67,
+          "e": 7.08,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 7.51,
+          "e": 9.92,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 10.35,
+          "e": 12.76,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 13.19,
+          "e": 15.6,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 16.03,
+          "e": 18.45,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 18.87,
+          "e": 21.29,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.71,
+          "e": 24.13,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 24.55,
+          "e": 26.97,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 27.39,
+          "e": 29.81,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 30.23,
+          "e": 32.65,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 33.07,
+          "e": 35.49,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.91,
+          "e": 38.33,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.75,
+          "e": 41.17,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 41.59,
+          "e": 44.01,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 44.43,
+          "e": 46.85,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 47.27,
+          "e": 49.69,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 50.11,
+          "e": 52.53,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 52.95,
+          "e": 55.37,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 55.79,
+          "e": 58.21,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 58.63,
+          "e": 61.05,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 61.48,
+          "e": 63.89,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 64.32,
+          "e": 66.73,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 67.16,
+          "e": 69.57,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 70.0,
+          "e": 72.41,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 72.84,
+          "e": 75.25,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 75.68,
+          "e": 78.09,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 78.52,
+          "e": 80.93,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 81.36,
+          "e": 83.77,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 84.2,
+          "e": 86.61,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 87.04,
+          "e": 89.45,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 89.88,
+          "e": 92.29,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 92.72,
+          "e": 95.13,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 95.56,
+          "e": 97.97,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 98.4,
+          "e": 100.81,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 101.24,
+          "e": 103.65,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 104.08,
+          "e": 106.49,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 106.92,
+          "e": 109.33,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.76,
+          "e": 112.17,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 112.6,
+          "e": 115.01,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    },
+    {
+      "id": "m068-l2",
+      "title": "“Upsilon” /ʊ/ Phrases",
+      "pdfR2Key": "american-pronunciation/m068/pdf-02-part-three-upsilon-phrases.pdf",
+      "audioR2Key": "american-pronunciation/m068/02-part-three-upsilon-phrases.mp3",
+      "audioTitle": "PART THREE UPSILON PHRASES",
+      "rules": [],
+      "minimalPairs": [
+        {
+          "left": "good",
+          "right": "looking"
+        },
+        {
+          "left": "wooden",
+          "right": "hook"
+        },
+        {
+          "left": "sugar",
+          "right": "cookie"
+        },
+        {
+          "left": "fully",
+          "right": "cooked"
+        },
+        {
+          "left": "good",
+          "right": "book"
+        },
+        {
+          "left": "sofa",
+          "right": "cushions"
+        },
+        {
+          "left": "good",
+          "right": "job"
+        },
+        {
+          "left": "look",
+          "right": "away"
+        },
+        {
+          "left": "big",
+          "right": "bully"
+        },
+        {
+          "left": "chocolate",
+          "right": "pudding"
+        },
+        {
+          "left": "berry",
+          "right": "bushes"
+        }
+      ],
+      "practiceWords": [
+        "good",
+        "looking",
+        "wooden",
+        "hook",
+        "pull",
+        "the",
+        "wool",
+        "push",
+        "and",
+        "sugar",
+        "cookie",
+        "he",
+        "shook",
+        "his",
+        "foot",
+        "fully",
+        "cooked",
+        "took",
+        "look",
+        "book",
+        "it",
+        "couldn’t",
+        "be",
+        "so",
+        "she",
+        "shouldn’t",
+        "do",
+        "that",
+        "what",
+        "woman",
+        "sofa",
+        "cushions",
+        "job",
+        "visit",
+        "tomorrow",
+        "away",
+        "button",
+        "trigger",
+        "put",
+        "don’t",
+        "trust",
+        "crook",
+        "for",
+        "it’s",
+        "in",
+        "nook",
+        "finish",
+        "big"
+      ],
+      "practiceSentences": [
+        "wouldn’t he have finished?",
+        "you stood on my foot",
+        "she took the wood away"
+      ],
+      "rawPreview": "“Upsilon” /ʊ/ Phrases\ngood looking\nwooden hook\npull the wool\npush and pull\nsugar cookie\nhe shook his foot\nfully cooked\ntook a look\ngood book\nit couldn’t be so\nshe shouldn’t do that\nwouldn’t he have finished?\nyou stood on my foot\nwhat a woman\nsofa cushions\nshe took the wood away\ngood job\nbook a visit tomorrow\nlook away\npush the button\npull the trigger\nput it away\ndon’t trust the crook\nlook for it\nit’s in the nook\nfinish the book\nbig bully",
+      "audioSync": [
+        {
+          "t": 1.41,
+          "e": 3.88,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 4.32,
+          "e": 6.79,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 7.22,
+          "e": 9.69,
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 10.13,
+          "e": 12.6,
+          "keys": [
+            "pair-1-right",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 13.03,
+          "e": 15.51,
+          "keys": [
+            "pair-2-left",
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 15.94,
+          "e": 18.41,
+          "keys": [
+            "pair-2-right",
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 18.85,
+          "e": 21.32,
+          "keys": [
+            "pair-3-left",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.75,
+          "e": 24.22,
+          "keys": [
+            "pair-3-right",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 24.66,
+          "e": 27.13,
+          "keys": [
+            "pair-4-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 27.57,
+          "e": 30.04,
+          "keys": [
+            "pair-4-right",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 30.47,
+          "e": 32.94,
+          "keys": [
+            "pair-5-left",
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 33.38,
+          "e": 35.85,
+          "keys": [
+            "pair-5-right",
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 36.28,
+          "e": 38.75,
+          "keys": [
+            "pair-6-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 39.19,
+          "e": 41.66,
+          "keys": [
+            "pair-6-right",
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.1,
+          "e": 44.57,
+          "keys": [
+            "pair-7-left",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 45.0,
+          "e": 47.47,
+          "keys": [
+            "pair-7-right",
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 47.91,
+          "e": 50.38,
+          "keys": [
+            "pair-8-left",
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 50.82,
+          "e": 53.29,
+          "keys": [
+            "pair-8-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 53.72,
+          "e": 56.19,
+          "keys": [
+            "pair-9-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 56.63,
+          "e": 59.1,
+          "keys": [
+            "pair-9-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 59.53,
+          "e": 62.0,
+          "keys": [
+            "pair-10-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 62.44,
+          "e": 64.91,
+          "keys": [
+            "pair-10-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.35,
+          "e": 67.82,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 68.25,
+          "e": 70.72,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 71.16,
+          "e": 73.63,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 74.07,
+          "e": 76.54,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 76.97,
+          "e": 79.44,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 79.88,
+          "e": 82.35,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 82.78,
+          "e": 85.25,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 85.69,
+          "e": 88.16,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 88.6,
+          "e": 91.07,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 91.5,
+          "e": 93.97,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 94.41,
+          "e": 96.88,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 97.31,
+          "e": 99.79,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 100.22,
+          "e": 102.69,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 103.13,
+          "e": 105.6,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 106.03,
+          "e": 108.5,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 108.94,
+          "e": 111.41,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 111.85,
+          "e": 114.32,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 114.75,
+          "e": 117.22,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 117.66,
+          "e": 120.13,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 120.56,
+          "e": 123.03,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 123.47,
+          "e": 125.94,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 126.38,
+          "e": 128.85,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 129.28,
+          "e": 131.75,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 132.19,
+          "e": 134.66,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 135.1,
+          "e": 137.57,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 138.0,
+          "e": 140.47,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 140.91,
+          "e": 143.38,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 143.81,
+          "e": 146.28,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 146.72,
+          "e": 149.19,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 149.63,
+          "e": 152.1,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 152.53,
+          "e": 155.0,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 155.44,
+          "e": 157.91,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 158.35,
+          "e": 160.82,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 161.25,
+          "e": 163.72,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 164.16,
+          "e": 166.63,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 167.06,
+          "e": 169.53,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    },
+    {
+      "id": "m068-l3",
+      "title": "“Upsilon” /ʊ/ in Sentences",
+      "pdfR2Key": "american-pronunciation/m068/pdf-03-part-three-upsilon-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m068/03-part-three-upsilon-sentences.mp3",
+      "audioTitle": "PART THREE UPSILON SENTENCES",
+      "rules": [
+        "I stood as I pushed and pulled the bush out of the ground",
+        "I shouldn’t have looked at his rook when we played chess",
+        "I looked at the full bag of wood, and then I shook it for bugs",
+        "How much wood would a woodchuck chuck if a woodchuck could chuck wood"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [
+        "Look",
+        "at",
+        "the",
+        "butcher",
+        "That’s",
+        "my",
+        "favorite",
+        "cookbook"
+      ],
+      "practiceSentences": [
+        "Brooke was a rookie at cooking",
+        "Pull the wool from the cushion",
+        "You shouldn’t look at the sun",
+        "I put your hoodie on the hook",
+        "You should read the good book",
+        "Those sugar cookies look good",
+        "Put the sugar in the sugar cookies",
+        "He’s a crook, but he’s good-looking",
+        "I would like to know if I should do it",
+        "He took a look at my chocolate pudding",
+        "The man put the book on his wooden desk",
+        "Put the wooden hook on the hood of my car",
+        "He shook the bottle near the Brooklyn Bridge",
+        "I’m putting the bushel of bush-berries here",
+        "Would you eat a bushel of fully cooked apples?",
+        "I would love to read my friend’s script if I could",
+        "He shook his hoof before he stomped on my foot",
+        "The bull stood near the brook to look at the water",
+        "Butch used to live in a good neighborhood in Brooklyn",
+        "She took the book away from the dirty wood stove"
+      ],
+      "rawPreview": "“Upsilon” /ʊ/ in Sentences\nLook at the butcher\nBrooke was a rookie at cooking\nPull the wool from the cushion\nYou shouldn’t look at the sun\nThat’s my favorite cookbook\nI put your hoodie on the hook\nYou should read the good book\nThose sugar cookies look good\nPut the sugar in the sugar cookies\nHe’s a crook, but he’s good-looking\nI would like to know if I should do it\nHe took a look at my chocolate pudding\nThe man put the book on his wooden desk\nPut the wooden hook on the hood of my car\nHe shook the bottle near the Brooklyn Bridge\nI’m putting the bushel of bush-berries here\nWould you eat a bushel of fully cooked apples?\nI would love to read my friend’s script if I could\nHe shook his hoof before he stomped on my foot\nThe bull stood near the brook to look at the water\nButch used to live in a good neighborhood in Brooklyn\nI stood as I pushed and pulled the bush out of the ground\nI shouldn’t have looked at his rook when we played chess\nShe took the book away from the dirty wood stove\nI looked at the full bag of wood, and then I shook it for bugs\nHow much wood would a woodchuck chuck if a woodchuck could chuck wood",
+      "audioSync": [
+        {
+          "t": 5.41,
+          "e": 16.29,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 18.21,
+          "e": 29.09,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 31.01,
+          "e": 41.89,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 43.81,
+          "e": 54.69,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 56.61,
+          "e": 67.49,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 69.41,
+          "e": 80.29,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 82.21,
+          "e": 93.09,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 95.01,
+          "e": 105.89,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 107.81,
+          "e": 118.69,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 120.61,
+          "e": 131.49,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 133.41,
+          "e": 144.3,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 146.22,
+          "e": 157.1,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 159.02,
+          "e": 169.9,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 171.82,
+          "e": 182.7,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 184.62,
+          "e": 195.5,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 197.42,
+          "e": 208.3,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 210.22,
+          "e": 221.1,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 223.02,
+          "e": 233.9,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 235.82,
+          "e": 246.7,
+          "keys": [
+            "sent-18"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 248.62,
+          "e": 259.5,
+          "keys": [
+            "sent-19"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

@@ -1,1 +1,386 @@
-{"id":"m086","order":87,"folderName":"86 Dropped Vowels and Syllables","title":"Dropped Vowels and Syllables","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m086-l1","title":"Dropped Vowels and Syllables","pdfR2Key":"american-pronunciation/m086/pdf-01-part-four-dropped-vowels-and-syllables.pdf","audioR2Key":"american-pronunciation/m086/01-part-four-dropped-vowels-and-syllables.mp3","audioTitle":"PART FOUR DROPPED VOWELS AND SYLLABLES","rules":["Asian The word is just plain different Pronounced “ay zhun”","Christian The word is just plain different Pronounced “krish chin”","comfortable The word is just plain different Pronounced “cumf ter bull”","controversial The word is just plain different Pronounced “con truh ver shuhl”"],"minimalPairs":[],"practiceWords":[],"practiceSentences":["Australia The “i” is dropped Pronounced “aws trail yuh”","billion “ion” pronounced as “yun” Pronounced “bill yun”","business The “i” is dropped Pronounced “biz nuss”","diamond The “a” is dropped Pronounced “die mund”","diaper The “a” is dropped Pronounced “die per”","drawer The word is just plain different Pronounced “jrow er”","environment The “o” is dropped Pronounced “en vie ern ment”","evening The “e” is dropped Pronounced “eev ning”","eventually The “u” is dropped Pronounced “uh ven chuh lee”","favourite The “ou” is dropped Pronounced “fave ruht”","flood The “oo” is pronounced “uh” Pronounced “fluhd”","gardening The “e” is dropped Pronounced “gard ning”","genius The word is just plain different Pronounced “jean yus”","iron The “o” is dropped Pronounced “eye ern”","jewel The “e” is dropped Pronounced “jew ul”","mansion The word is just plain different Pronounced “man chin”","marriage The “i” is dropped Pronounced “mare udge”","million “ion” pronounced as “yun” Pronounced “mill yun”","miscellaneous The word is just plain different Pronounced “miss uh lay nee us”","module The word is just plain different Pronounced “mah jewl”","nausea The “e” is dropped Pronounced “naw zhuh”","ocean The word is just plain different Pronounced “oh shin”","official The word is just plain different Pronounced “uh fish uhl”","onion “ion” pronounced as “yun” Pronounced “uhn yun”","opinion “ion” pronounced as “yun” Pronounced “uh pin yun”","pneumonia The word is just plain different Pronounced “nuh moan yuh”","powerfully The “u” is dropped Pronounced “power flee”","restaurant The “au” is dropped Pronounced “rest ront”","sophomore The “o” is dropped Pronounced “sof more”","tuition The word is just plain different Pronounced “too wish un”","usually The word is just plain different Pronounced “uzh uh lee”","vegetable The “e” is dropped Pronounced “vej tuh bull”","Wednesday The /d/ is silent and “e is dropped Pronounced “wenz day”","Try practicing some of these strangely pronounced words in sentences.","We bought the vegetables in the evening for our restaurant business.","I love to wear diamonds and jewels to business meetings.","I never iron diapers.","We’re going out Wednesday evening.","I never feel comfortable eating vegetables at restaurants."],"rawPreview":"Dropped Vowels and Syllables\nAsian The word is just plain different Pronounced “ay zhun”\nAustralia The “i” is dropped Pronounced “aws trail yuh”\nbillion “ion” pronounced as “yun” Pronounced “bill yun”\nbusiness The “i” is dropped Pronounced “biz nuss”\nChristian The word is just plain different Pronounced “krish chin”\ncomfortable The word is just plain different Pronounced “cumf ter bull”\ncontroversial The word is just plain different Pronounced “con truh ver shuhl”\ndiamond The “a” is dropped Pronounced “die mund”\ndiaper The “a” is dropped Pronounced “die per”\ndrawer The word is just plain different Pronounced “jrow er”\nenvironment The “o” is dropped Pronounced “en vie ern ment”\nevening The “e” is dropped Pronounced “eev ning”\neventually The “u” is dropped Pronounced “uh ven chuh lee”\nfavourite The “ou” is dropped Pronounced “fave ruht”\nflood The “oo” is pronounced “uh” Pronounced “fluhd”\ngardening The “e” is dropped Pronounced “gard ning”\ngenius The word is just plain different Pronounced “jean yus”\niron The “o” is dropped Pronounced “eye ern”\njewel The “e” is dropped Pronounced “jew ul”\nmansion The word is just plain different Pronounced “man chin”\nmarriage The “i” is dropped Pronounced “mare udge”\nmillion “ion” pronounced as “yun” Pronounced “mill yun”\nmiscellaneous The word is just plain different Pronounced “miss uh lay nee us”\nmodule The word is just plain different Pronounced “mah jewl”\nnausea The “e” is dropped Pronounced “naw zhuh”\nocean The word is just plain different Pronounced “oh shin”\nofficial The word is just plain different Pronounced “uh fish uhl”"}],"extraAudio":[]}
+{
+  "id": "m086",
+  "order": 87,
+  "folderName": "86 Dropped Vowels and Syllables",
+  "title": "Dropped Vowels and Syllables",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m086-l1",
+      "title": "Dropped Vowels and Syllables",
+      "pdfR2Key": "american-pronunciation/m086/pdf-01-part-four-dropped-vowels-and-syllables.pdf",
+      "audioR2Key": "american-pronunciation/m086/01-part-four-dropped-vowels-and-syllables.mp3",
+      "audioTitle": "PART FOUR DROPPED VOWELS AND SYLLABLES",
+      "rules": [
+        "Asian The word is just plain different Pronounced “ay zhun”",
+        "Christian The word is just plain different Pronounced “krish chin”",
+        "comfortable The word is just plain different Pronounced “cumf ter bull”",
+        "controversial The word is just plain different Pronounced “con truh ver shuhl”"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [],
+      "practiceSentences": [
+        "Australia The “i” is dropped Pronounced “aws trail yuh”",
+        "billion “ion” pronounced as “yun” Pronounced “bill yun”",
+        "business The “i” is dropped Pronounced “biz nuss”",
+        "diamond The “a” is dropped Pronounced “die mund”",
+        "diaper The “a” is dropped Pronounced “die per”",
+        "drawer The word is just plain different Pronounced “jrow er”",
+        "environment The “o” is dropped Pronounced “en vie ern ment”",
+        "evening The “e” is dropped Pronounced “eev ning”",
+        "eventually The “u” is dropped Pronounced “uh ven chuh lee”",
+        "favourite The “ou” is dropped Pronounced “fave ruht”",
+        "flood The “oo” is pronounced “uh” Pronounced “fluhd”",
+        "gardening The “e” is dropped Pronounced “gard ning”",
+        "genius The word is just plain different Pronounced “jean yus”",
+        "iron The “o” is dropped Pronounced “eye ern”",
+        "jewel The “e” is dropped Pronounced “jew ul”",
+        "mansion The word is just plain different Pronounced “man chin”",
+        "marriage The “i” is dropped Pronounced “mare udge”",
+        "million “ion” pronounced as “yun” Pronounced “mill yun”",
+        "miscellaneous The word is just plain different Pronounced “miss uh lay nee us”",
+        "module The word is just plain different Pronounced “mah jewl”",
+        "nausea The “e” is dropped Pronounced “naw zhuh”",
+        "ocean The word is just plain different Pronounced “oh shin”",
+        "official The word is just plain different Pronounced “uh fish uhl”",
+        "onion “ion” pronounced as “yun” Pronounced “uhn yun”",
+        "opinion “ion” pronounced as “yun” Pronounced “uh pin yun”",
+        "pneumonia The word is just plain different Pronounced “nuh moan yuh”",
+        "powerfully The “u” is dropped Pronounced “power flee”",
+        "restaurant The “au” is dropped Pronounced “rest ront”",
+        "sophomore The “o” is dropped Pronounced “sof more”",
+        "tuition The word is just plain different Pronounced “too wish un”",
+        "usually The word is just plain different Pronounced “uzh uh lee”",
+        "vegetable The “e” is dropped Pronounced “vej tuh bull”",
+        "Wednesday The /d/ is silent and “e is dropped Pronounced “wenz day”",
+        "Try practicing some of these strangely pronounced words in sentences.",
+        "We bought the vegetables in the evening for our restaurant business.",
+        "I love to wear diamonds and jewels to business meetings.",
+        "I never iron diapers.",
+        "We’re going out Wednesday evening.",
+        "I never feel comfortable eating vegetables at restaurants."
+      ],
+      "rawPreview": "Dropped Vowels and Syllables\nAsian The word is just plain different Pronounced “ay zhun”\nAustralia The “i” is dropped Pronounced “aws trail yuh”\nbillion “ion” pronounced as “yun” Pronounced “bill yun”\nbusiness The “i” is dropped Pronounced “biz nuss”\nChristian The word is just plain different Pronounced “krish chin”\ncomfortable The word is just plain different Pronounced “cumf ter bull”\ncontroversial The word is just plain different Pronounced “con truh ver shuhl”\ndiamond The “a” is dropped Pronounced “die mund”\ndiaper The “a” is dropped Pronounced “die per”\ndrawer The word is just plain different Pronounced “jrow er”\nenvironment The “o” is dropped Pronounced “en vie ern ment”\nevening The “e” is dropped Pronounced “eev ning”\neventually The “u” is dropped Pronounced “uh ven chuh lee”\nfavourite The “ou” is dropped Pronounced “fave ruht”\nflood The “oo” is pronounced “uh” Pronounced “fluhd”\ngardening The “e” is dropped Pronounced “gard ning”\ngenius The word is just plain different Pronounced “jean yus”\niron The “o” is dropped Pronounced “eye ern”\njewel The “e” is dropped Pronounced “jew ul”\nmansion The word is just plain different Pronounced “man chin”\nmarriage The “i” is dropped Pronounced “mare udge”\nmillion “ion” pronounced as “yun” Pronounced “mill yun”\nmiscellaneous The word is just plain different Pronounced “miss uh lay nee us”\nmodule The word is just plain different Pronounced “mah jewl”\nnausea The “e” is dropped Pronounced “naw zhuh”\nocean The word is just plain different Pronounced “oh shin”\nofficial The word is just plain different Pronounced “uh fish uhl”",
+      "audioSync": [
+        {
+          "t": 3.12,
+          "e": 20.28,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 23.3,
+          "e": 40.46,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 43.49,
+          "e": 60.64,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 63.67,
+          "e": 80.83,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 83.85,
+          "e": 101.01,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 104.04,
+          "e": 121.19,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 124.22,
+          "e": 141.38,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 144.41,
+          "e": 161.56,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 164.59,
+          "e": 181.74,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 184.77,
+          "e": 201.93,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 204.96,
+          "e": 222.11,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 225.14,
+          "e": 242.3,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 245.32,
+          "e": 262.48,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 265.51,
+          "e": 282.66,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 285.69,
+          "e": 302.85,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 305.87,
+          "e": 323.03,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 326.06,
+          "e": 343.21,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 346.24,
+          "e": 363.4,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 366.42,
+          "e": 383.58,
+          "keys": [
+            "sent-18"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 386.61,
+          "e": 403.76,
+          "keys": [
+            "sent-19"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 406.79,
+          "e": 423.95,
+          "keys": [
+            "sent-20"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 426.98,
+          "e": 444.13,
+          "keys": [
+            "sent-21"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 447.16,
+          "e": 464.32,
+          "keys": [
+            "sent-22"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 467.34,
+          "e": 484.5,
+          "keys": [
+            "sent-23"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 487.53,
+          "e": 504.68,
+          "keys": [
+            "sent-24"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 507.71,
+          "e": 524.87,
+          "keys": [
+            "sent-25"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 527.89,
+          "e": 545.05,
+          "keys": [
+            "sent-26"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 548.08,
+          "e": 565.23,
+          "keys": [
+            "sent-27"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 568.26,
+          "e": 585.42,
+          "keys": [
+            "sent-28"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 588.44,
+          "e": 605.6,
+          "keys": [
+            "sent-29"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 608.63,
+          "e": 625.78,
+          "keys": [
+            "sent-30"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 628.81,
+          "e": 645.97,
+          "keys": [
+            "sent-31"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 648.99,
+          "e": 666.15,
+          "keys": [
+            "sent-32"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 669.18,
+          "e": 686.33,
+          "keys": [
+            "sent-33"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 689.36,
+          "e": 706.52,
+          "keys": [
+            "sent-34"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 709.55,
+          "e": 726.7,
+          "keys": [
+            "sent-35"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 729.73,
+          "e": 746.89,
+          "keys": [
+            "sent-36"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 749.91,
+          "e": 767.07,
+          "keys": [
+            "sent-37"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 770.1,
+          "e": 787.25,
+          "keys": [
+            "sent-38"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

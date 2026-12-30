@@ -1,1 +1,997 @@
-{"id":"m041","order":42,"folderName":"41 FINAL CONSONANT","title":"FINAL CONSONANT","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m041-l1","title":"Final Consonant Minimal Pairs","pdfR2Key":"american-pronunciation/m041/pdf-01-part-two-final-consonants-words-and-minimal-pairs.pdf","audioR2Key":"american-pronunciation/m041/01-part-two-final-consonants-words-and-minimal-pairs.mp3","audioTitle":"PART TWO FINAL CONSONANTS WORDS AND MINIMAL PAIRS","rules":[],"minimalPairs":[{"left":"beep","right":"bee"},{"left":"keep","right":"key"},{"left":"pipe","right":"pie"},{"left":"sheep","right":"she"},{"left":"peep","right":"pea"},{"left":"toot","right":"two"},{"left":"meet","right":"me"},{"left":"bite","right":"bye"},{"left":"late","right":"lay"},{"left":"boat","right":"bow"},{"left":"light","right":"lie"},{"left":"boot","right":"boo"},{"left":"shoot","right":"shoe"},{"left":"fort","right":"four"},{"left":"treat","right":"tree"},{"left":"date","right":"day"},{"left":"weed","right":"we"},{"left":"toad","right":"toe"},{"left":"tied","right":"tie"},{"left":"load","right":"low"},{"left":"road","right":"row"},{"left":"need","right":"knee"},{"left":"feed","right":"fee"},{"left":"seed","right":"see"},{"left":"week","right":"we"},{"left":"make","right":"may"},{"left":"bark","right":"bar"},{"left":"team","right":"tea"},{"left":"time","right":"tie"},{"left":"dime","right":"die"},{"left":"dome","right":"dough"},{"left":"mine","right":"my"},{"left":"plane","right":"play"},{"left":"moon","right":"moo"},{"left":"rain","right":"ray"},{"left":"noon","right":"new"}],"practiceWords":["beep","bee","keep","key","pipe","pie","sheep","she","peep","pea","toot","two","meet","me","bite","bye","late","lay","boat","bow","light","lie","boot","boo","shoot","shoe","fort","four","treat","tree","date","day","weed","we","toad","toe","tied","tie","load","low","road","row","need","knee","feed","fee","seed","see"],"practiceSentences":[],"rawPreview":"Final Consonant Minimal Pairs\nbeep bee\nkeep key\npipe pie\nsheep she\npeep pea\ntoot two\nmeet me\nbite bye\nlate lay\nboat bow\nlight lie\nboot boo\nshoot shoe\nfort four\ntreat tree\ndate day\nweed we\ntoad toe\ntied tie\nload low\nroad row\nneed knee\nfeed fee\nseed see\nweek we\nmake may\nbark bar"},{"id":"m041-l2","title":"Final Consonant Phrases","pdfR2Key":"american-pronunciation/m041/pdf-02-part-two-final-consonants-phrases.pdf","audioR2Key":"american-pronunciation/m041/02-part-two-final-consonants-phrases.mp3","audioTitle":"PART TWO FINAL CONSONANTS PHRASES","rules":[],"minimalPairs":[],"practiceWords":["the","Totally"],"practiceSentences":["Once/s/ in/n/ a blue moon/n/"],"rawPreview":"Final Consonant Phrases\nOnce/s/ in/n/ a blue moon/n/\nReading/η/ a book/k/\nAt/t/ the game/m/\nTotally delicious/s/ food/d/\nThe water/r/ dripped/t/\nHe’s/z/ one/n/ of/v/ them/m/"},{"id":"m041-l3","title":"Final Consonant Sentences","pdfR2Key":"american-pronunciation/m041/pdf-03-part-two-final-consonant-sentences.pdf","audioR2Key":"american-pronunciation/m041/03-part-two-final-consonant-sentences.mp3","audioTitle":"PART TWO FINAL CONSONANT SENTENCES","rules":[],"minimalPairs":[],"practiceWords":[],"practiceSentences":["Oak/k/ is/z/ strong/η/ and/d/ also gives/z/ shade/d/.","Cats/s/ and/d/ dogs/z/ each/tʃ/ hate/t/ the other/r/.","The pipe/p/ began/n/ to rust/t/ even/n/ though it/t/ was/z/ new.","Open/n/ the crate/t/ but/t/ don't/t/ break/k/ the glass/s/.","Add/d/ the sum/m/ of the product/t/ of/v/ these/z/ three.","Thieves/z/ who rob/b/ friends/z/ deserve/v/ jail/L/.","The ripe/p/ taste/t/ of/v/ cheese/z/ improves/z/ with/θ/ age/dʒ/.","Act/t/ on/n/ these/z/ orders/z/ with/θ/ great/t/ speed/d/.","The hog/g/ is/z/ under/r/ the high fence/s/.","Move/v/ the vat/t/ over/r/ the hot/t/ fire/r/."],"rawPreview":"Final Consonant Sentences\nOak/k/ is/z/ strong/η/ and/d/ also gives/z/ shade/d/.\nCats/s/ and/d/ dogs/z/ each/tʃ/ hate/t/ the other/r/.\nThe pipe/p/ began/n/ to rust/t/ even/n/ though it/t/ was/z/ new.\nOpen/n/ the crate/t/ but/t/ don't/t/ break/k/ the glass/s/.\nAdd/d/ the sum/m/ of the product/t/ of/v/ these/z/ three.\nThieves/z/ who rob/b/ friends/z/ deserve/v/ jail/L/.\nThe ripe/p/ taste/t/ of/v/ cheese/z/ improves/z/ with/θ/ age/dʒ/.\nAct/t/ on/n/ these/z/ orders/z/ with/θ/ great/t/ speed/d/.\nThe hog/g/ is/z/ under/r/ the high fence/s/.\nMove/v/ the vat/t/ over/r/ the hot/t/ fire/r/."}],"extraAudio":[]}
+{
+  "id": "m041",
+  "order": 42,
+  "folderName": "41 FINAL CONSONANT",
+  "title": "FINAL CONSONANT",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m041-l1",
+      "title": "Final Consonant Minimal Pairs",
+      "pdfR2Key": "american-pronunciation/m041/pdf-01-part-two-final-consonants-words-and-minimal-pairs.pdf",
+      "audioR2Key": "american-pronunciation/m041/01-part-two-final-consonants-words-and-minimal-pairs.mp3",
+      "audioTitle": "PART TWO FINAL CONSONANTS WORDS AND MINIMAL PAIRS",
+      "rules": [],
+      "minimalPairs": [
+        {
+          "left": "beep",
+          "right": "bee"
+        },
+        {
+          "left": "keep",
+          "right": "key"
+        },
+        {
+          "left": "pipe",
+          "right": "pie"
+        },
+        {
+          "left": "sheep",
+          "right": "she"
+        },
+        {
+          "left": "peep",
+          "right": "pea"
+        },
+        {
+          "left": "toot",
+          "right": "two"
+        },
+        {
+          "left": "meet",
+          "right": "me"
+        },
+        {
+          "left": "bite",
+          "right": "bye"
+        },
+        {
+          "left": "late",
+          "right": "lay"
+        },
+        {
+          "left": "boat",
+          "right": "bow"
+        },
+        {
+          "left": "light",
+          "right": "lie"
+        },
+        {
+          "left": "boot",
+          "right": "boo"
+        },
+        {
+          "left": "shoot",
+          "right": "shoe"
+        },
+        {
+          "left": "fort",
+          "right": "four"
+        },
+        {
+          "left": "treat",
+          "right": "tree"
+        },
+        {
+          "left": "date",
+          "right": "day"
+        },
+        {
+          "left": "weed",
+          "right": "we"
+        },
+        {
+          "left": "toad",
+          "right": "toe"
+        },
+        {
+          "left": "tied",
+          "right": "tie"
+        },
+        {
+          "left": "load",
+          "right": "low"
+        },
+        {
+          "left": "road",
+          "right": "row"
+        },
+        {
+          "left": "need",
+          "right": "knee"
+        },
+        {
+          "left": "feed",
+          "right": "fee"
+        },
+        {
+          "left": "seed",
+          "right": "see"
+        },
+        {
+          "left": "week",
+          "right": "we"
+        },
+        {
+          "left": "make",
+          "right": "may"
+        },
+        {
+          "left": "bark",
+          "right": "bar"
+        },
+        {
+          "left": "team",
+          "right": "tea"
+        },
+        {
+          "left": "time",
+          "right": "tie"
+        },
+        {
+          "left": "dime",
+          "right": "die"
+        },
+        {
+          "left": "dome",
+          "right": "dough"
+        },
+        {
+          "left": "mine",
+          "right": "my"
+        },
+        {
+          "left": "plane",
+          "right": "play"
+        },
+        {
+          "left": "moon",
+          "right": "moo"
+        },
+        {
+          "left": "rain",
+          "right": "ray"
+        },
+        {
+          "left": "noon",
+          "right": "new"
+        }
+      ],
+      "practiceWords": [
+        "beep",
+        "bee",
+        "keep",
+        "key",
+        "pipe",
+        "pie",
+        "sheep",
+        "she",
+        "peep",
+        "pea",
+        "toot",
+        "two",
+        "meet",
+        "me",
+        "bite",
+        "bye",
+        "late",
+        "lay",
+        "boat",
+        "bow",
+        "light",
+        "lie",
+        "boot",
+        "boo",
+        "shoot",
+        "shoe",
+        "fort",
+        "four",
+        "treat",
+        "tree",
+        "date",
+        "day",
+        "weed",
+        "we",
+        "toad",
+        "toe",
+        "tied",
+        "tie",
+        "load",
+        "low",
+        "road",
+        "row",
+        "need",
+        "knee",
+        "feed",
+        "fee",
+        "seed",
+        "see"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "Final Consonant Minimal Pairs\nbeep bee\nkeep key\npipe pie\nsheep she\npeep pea\ntoot two\nmeet me\nbite bye\nlate lay\nboat bow\nlight lie\nboot boo\nshoot shoe\nfort four\ntreat tree\ndate day\nweed we\ntoad toe\ntied tie\nload low\nroad row\nneed knee\nfeed fee\nseed see\nweek we\nmake may\nbark bar",
+      "audioSync": [
+        {
+          "t": 7.45,
+          "e": 11.18,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 11.84,
+          "e": 15.57,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 16.23,
+          "e": 19.96,
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 20.62,
+          "e": 24.35,
+          "keys": [
+            "pair-1-right",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 25.01,
+          "e": 28.74,
+          "keys": [
+            "pair-2-left",
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 29.4,
+          "e": 33.13,
+          "keys": [
+            "pair-2-right",
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 33.79,
+          "e": 37.52,
+          "keys": [
+            "pair-3-left",
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.18,
+          "e": 41.91,
+          "keys": [
+            "pair-3-right",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.56,
+          "e": 46.3,
+          "keys": [
+            "pair-4-left",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 46.95,
+          "e": 50.68,
+          "keys": [
+            "pair-4-right",
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 51.34,
+          "e": 55.07,
+          "keys": [
+            "pair-5-left",
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 55.73,
+          "e": 59.46,
+          "keys": [
+            "pair-5-right",
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 60.12,
+          "e": 63.85,
+          "keys": [
+            "pair-6-left",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 64.51,
+          "e": 68.24,
+          "keys": [
+            "pair-6-right",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 68.9,
+          "e": 72.63,
+          "keys": [
+            "pair-7-left",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 73.29,
+          "e": 77.02,
+          "keys": [
+            "pair-7-right",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 77.68,
+          "e": 81.41,
+          "keys": [
+            "pair-8-left",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 82.07,
+          "e": 85.8,
+          "keys": [
+            "pair-8-right",
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 86.46,
+          "e": 90.19,
+          "keys": [
+            "pair-9-left",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 90.85,
+          "e": 94.58,
+          "keys": [
+            "pair-9-right",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 95.24,
+          "e": 98.97,
+          "keys": [
+            "pair-10-left",
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 99.63,
+          "e": 103.36,
+          "keys": [
+            "pair-10-right",
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 104.01,
+          "e": 107.75,
+          "keys": [
+            "pair-11-left",
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 108.4,
+          "e": 112.13,
+          "keys": [
+            "pair-11-right",
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 112.79,
+          "e": 116.52,
+          "keys": [
+            "pair-12-left",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 117.18,
+          "e": 120.91,
+          "keys": [
+            "pair-12-right",
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 121.57,
+          "e": 125.3,
+          "keys": [
+            "pair-13-left",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 125.96,
+          "e": 129.69,
+          "keys": [
+            "pair-13-right",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 130.35,
+          "e": 134.08,
+          "keys": [
+            "pair-14-left",
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 134.74,
+          "e": 138.47,
+          "keys": [
+            "pair-14-right",
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 139.13,
+          "e": 142.86,
+          "keys": [
+            "pair-15-left",
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 143.52,
+          "e": 147.25,
+          "keys": [
+            "pair-15-right",
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 147.91,
+          "e": 151.64,
+          "keys": [
+            "pair-16-left",
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 152.3,
+          "e": 156.03,
+          "keys": [
+            "pair-16-right",
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 156.69,
+          "e": 160.42,
+          "keys": [
+            "pair-17-left",
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 161.08,
+          "e": 164.81,
+          "keys": [
+            "pair-17-right",
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 165.47,
+          "e": 169.2,
+          "keys": [
+            "pair-18-left",
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 169.85,
+          "e": 173.59,
+          "keys": [
+            "pair-18-right",
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 174.24,
+          "e": 177.97,
+          "keys": [
+            "pair-19-left",
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 178.63,
+          "e": 182.36,
+          "keys": [
+            "pair-19-right",
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 183.02,
+          "e": 186.75,
+          "keys": [
+            "pair-20-left",
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 187.41,
+          "e": 191.14,
+          "keys": [
+            "pair-20-right",
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 191.8,
+          "e": 195.53,
+          "keys": [
+            "pair-21-left",
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 196.19,
+          "e": 199.92,
+          "keys": [
+            "pair-21-right",
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 200.58,
+          "e": 204.31,
+          "keys": [
+            "pair-22-left",
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.97,
+          "e": 208.7,
+          "keys": [
+            "pair-22-right",
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 209.36,
+          "e": 213.09,
+          "keys": [
+            "pair-23-left",
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 213.75,
+          "e": 217.48,
+          "keys": [
+            "pair-23-right",
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 218.14,
+          "e": 221.87,
+          "keys": [
+            "pair-24-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 222.53,
+          "e": 226.26,
+          "keys": [
+            "pair-24-right",
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 226.92,
+          "e": 230.65,
+          "keys": [
+            "pair-25-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 231.3,
+          "e": 235.04,
+          "keys": [
+            "pair-25-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 235.69,
+          "e": 239.42,
+          "keys": [
+            "pair-26-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 240.08,
+          "e": 243.81,
+          "keys": [
+            "pair-26-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 244.47,
+          "e": 248.2,
+          "keys": [
+            "pair-27-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 248.86,
+          "e": 252.59,
+          "keys": [
+            "pair-27-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 253.25,
+          "e": 256.98,
+          "keys": [
+            "pair-28-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 257.64,
+          "e": 261.37,
+          "keys": [
+            "pair-28-right",
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 262.03,
+          "e": 265.76,
+          "keys": [
+            "pair-29-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 266.42,
+          "e": 270.15,
+          "keys": [
+            "pair-29-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 270.81,
+          "e": 274.54,
+          "keys": [
+            "pair-30-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 275.2,
+          "e": 278.93,
+          "keys": [
+            "pair-30-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 279.59,
+          "e": 283.32,
+          "keys": [
+            "pair-31-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 283.98,
+          "e": 287.71,
+          "keys": [
+            "pair-31-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 288.37,
+          "e": 292.1,
+          "keys": [
+            "pair-32-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 292.75,
+          "e": 296.49,
+          "keys": [
+            "pair-32-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 297.14,
+          "e": 300.88,
+          "keys": [
+            "pair-33-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 301.53,
+          "e": 305.26,
+          "keys": [
+            "pair-33-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 305.92,
+          "e": 309.65,
+          "keys": [
+            "pair-34-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 310.31,
+          "e": 314.04,
+          "keys": [
+            "pair-34-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 314.7,
+          "e": 318.43,
+          "keys": [
+            "pair-35-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 319.09,
+          "e": 322.82,
+          "keys": [
+            "pair-35-right"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m041-l2",
+      "title": "Final Consonant Phrases",
+      "pdfR2Key": "american-pronunciation/m041/pdf-02-part-two-final-consonants-phrases.pdf",
+      "audioR2Key": "american-pronunciation/m041/02-part-two-final-consonants-phrases.mp3",
+      "audioTitle": "PART TWO FINAL CONSONANTS PHRASES",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "the",
+        "Totally"
+      ],
+      "practiceSentences": [
+        "Once/s/ in/n/ a blue moon/n/"
+      ],
+      "rawPreview": "Final Consonant Phrases\nOnce/s/ in/n/ a blue moon/n/\nReading/η/ a book/k/\nAt/t/ the game/m/\nTotally delicious/s/ food/d/\nThe water/r/ dripped/t/\nHe’s/z/ one/n/ of/v/ them/m/",
+      "audioSync": [
+        {
+          "t": 6.74,
+          "e": 17.41,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 19.29,
+          "e": 29.96,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 31.84,
+          "e": 42.51,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    },
+    {
+      "id": "m041-l3",
+      "title": "Final Consonant Sentences",
+      "pdfR2Key": "american-pronunciation/m041/pdf-03-part-two-final-consonant-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m041/03-part-two-final-consonant-sentences.mp3",
+      "audioTitle": "PART TWO FINAL CONSONANT SENTENCES",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [],
+      "practiceSentences": [
+        "Oak/k/ is/z/ strong/η/ and/d/ also gives/z/ shade/d/.",
+        "Cats/s/ and/d/ dogs/z/ each/tʃ/ hate/t/ the other/r/.",
+        "The pipe/p/ began/n/ to rust/t/ even/n/ though it/t/ was/z/ new.",
+        "Open/n/ the crate/t/ but/t/ don't/t/ break/k/ the glass/s/.",
+        "Add/d/ the sum/m/ of the product/t/ of/v/ these/z/ three.",
+        "Thieves/z/ who rob/b/ friends/z/ deserve/v/ jail/L/.",
+        "The ripe/p/ taste/t/ of/v/ cheese/z/ improves/z/ with/θ/ age/dʒ/.",
+        "Act/t/ on/n/ these/z/ orders/z/ with/θ/ great/t/ speed/d/.",
+        "The hog/g/ is/z/ under/r/ the high fence/s/.",
+        "Move/v/ the vat/t/ over/r/ the hot/t/ fire/r/."
+      ],
+      "rawPreview": "Final Consonant Sentences\nOak/k/ is/z/ strong/η/ and/d/ also gives/z/ shade/d/.\nCats/s/ and/d/ dogs/z/ each/tʃ/ hate/t/ the other/r/.\nThe pipe/p/ began/n/ to rust/t/ even/n/ though it/t/ was/z/ new.\nOpen/n/ the crate/t/ but/t/ don't/t/ break/k/ the glass/s/.\nAdd/d/ the sum/m/ of the product/t/ of/v/ these/z/ three.\nThieves/z/ who rob/b/ friends/z/ deserve/v/ jail/L/.\nThe ripe/p/ taste/t/ of/v/ cheese/z/ improves/z/ with/θ/ age/dʒ/.\nAct/t/ on/n/ these/z/ orders/z/ with/θ/ great/t/ speed/d/.\nThe hog/g/ is/z/ under/r/ the high fence/s/.\nMove/v/ the vat/t/ over/r/ the hot/t/ fire/r/.",
+      "audioSync": [
+        {
+          "t": 9.18,
+          "e": 18.73,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 20.41,
+          "e": 29.96,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 31.64,
+          "e": 41.19,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 42.87,
+          "e": 52.42,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 54.1,
+          "e": 63.65,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 65.33,
+          "e": 74.88,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 76.56,
+          "e": 86.11,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 87.79,
+          "e": 97.34,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 99.02,
+          "e": 108.57,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 110.25,
+          "e": 119.8,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

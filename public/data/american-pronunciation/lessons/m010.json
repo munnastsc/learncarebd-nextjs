@@ -1,1 +1,272 @@
-{"id":"m010","order":11,"folderName":"10 ON Words","title":"ON Words","phaseId":"phase-1","phaseLabel":"Phase 1 · Sound Map & Core Consonants","phaseLabelBn":"ধাপ ১ · ধ্বনি মানচিত্র ও মূল ব্যঞ্জনধ্বনি (TH, V/W, P/T/K, R/L)","banglaTip":"ধাপে ধাপে রুলস, শব্দ ও বাক্যের সাথে অডিও শুনে আমেরিকান অ্যাকসেন্ট নিখুঁত করার প্র্যাকটিস মডিউল।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m010-l1","title":"“ON” Words","pdfR2Key":"american-pronunciation/m010/pdf-01-part-two-on-words.pdf","audioR2Key":"american-pronunciation/m010/01-part-two-on-words-power-point-audio.mp3","audioTitle":"PART TWO ON WORDS POWER POINT AUDIO","rules":[],"minimalPairs":[],"practiceWords":["nylon","on","argon","neuron","coupon","pylon","python","blonde","consult","honest","honor","ironic","online","onward","rayon","salon","tonic","wander","non"],"practiceSentences":[],"rawPreview":"“ON” Words\nnylon\non\nargon\nneuron\ncoupon\npylon\npython\nblonde\nconsult\nhonest\nhonor\nironic\nonline\nonward\nrayon\nsalon\ntonic\nwander\nnon"},{"id":"m010-l2","title":"“ON” Sentences","pdfR2Key":"american-pronunciation/m010/pdf-02-part-two-on-sentences.pdf","audioR2Key":"american-pronunciation/m010/02-part-two-on-sentences-power-point-audio.mp3","audioTitle":"PART TWO ON SENTENCES POWER POINT AUDIO","rules":["I’m honored to be considered the most honest of the bunch"],"minimalPairs":[],"practiceWords":[],"practiceSentences":["I bought a nylon pylon online","I decided to go blonde at the salon","The price is on the coupon","She served me tonic water","My favourite animal is the python","This shirt is made out of nylon and rayon"],"rawPreview":"“ON” Sentences\nI bought a nylon pylon online\nI decided to go blonde at the salon\nThe price is on the coupon\nI’m honored to be considered the most honest of the bunch\nShe served me tonic water\nMy favourite animal is the python\nThis shirt is made out of nylon and rayon"}],"extraAudio":[]}
+{
+  "id": "m010",
+  "order": 11,
+  "folderName": "10 ON Words",
+  "title": "ON Words",
+  "phaseId": "phase-1",
+  "phaseLabel": "Phase 1 · Sound Map & Core Consonants",
+  "phaseLabelBn": "ধাপ ১ · ধ্বনি মানচিত্র ও মূল ব্যঞ্জনধ্বনি (TH, V/W, P/T/K, R/L)",
+  "banglaTip": "ধাপে ধাপে রুলস, শব্দ ও বাক্যের সাথে অডিও শুনে আমেরিকান অ্যাকসেন্ট নিখুঁত করার প্র্যাকটিস মডিউল।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m010-l1",
+      "title": "“ON” Words",
+      "pdfR2Key": "american-pronunciation/m010/pdf-01-part-two-on-words.pdf",
+      "audioR2Key": "american-pronunciation/m010/01-part-two-on-words-power-point-audio.mp3",
+      "audioTitle": "PART TWO ON WORDS POWER POINT AUDIO",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "nylon",
+        "on",
+        "argon",
+        "neuron",
+        "coupon",
+        "pylon",
+        "python",
+        "blonde",
+        "consult",
+        "honest",
+        "honor",
+        "ironic",
+        "online",
+        "onward",
+        "rayon",
+        "salon",
+        "tonic",
+        "wander",
+        "non"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "“ON” Words\nnylon\non\nargon\nneuron\ncoupon\npylon\npython\nblonde\nconsult\nhonest\nhonor\nironic\nonline\nonward\nrayon\nsalon\ntonic\nwander\nnon",
+      "audioSync": [
+        {
+          "t": 5.48,
+          "e": 6.44,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 8.72,
+          "e": 9.46,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 11.4,
+          "e": 12.45,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 14.16,
+          "e": 15.19,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 17.18,
+          "e": 18.24,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 20.05,
+          "e": 21.22,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 23.14,
+          "e": 24.34,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 26.25,
+          "e": 27.31,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 29.47,
+          "e": 30.63,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 32.7,
+          "e": 33.76,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.89,
+          "e": 36.77,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.68,
+          "e": 39.92,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 41.9,
+          "e": 43.04,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 45.65,
+          "e": 46.5,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.91,
+          "e": 49.87,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 51.86,
+          "e": 52.85,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 54.42,
+          "e": 55.3,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 56.93,
+          "e": 57.9,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 60.1,
+          "e": 60.96,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m010-l2",
+      "title": "“ON” Sentences",
+      "pdfR2Key": "american-pronunciation/m010/pdf-02-part-two-on-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m010/02-part-two-on-sentences-power-point-audio.mp3",
+      "audioTitle": "PART TWO ON SENTENCES POWER POINT AUDIO",
+      "rules": [
+        "I’m honored to be considered the most honest of the bunch"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [],
+      "practiceSentences": [
+        "I bought a nylon pylon online",
+        "I decided to go blonde at the salon",
+        "The price is on the coupon",
+        "She served me tonic water",
+        "My favourite animal is the python",
+        "This shirt is made out of nylon and rayon"
+      ],
+      "rawPreview": "“ON” Sentences\nI bought a nylon pylon online\nI decided to go blonde at the salon\nThe price is on the coupon\nI’m honored to be considered the most honest of the bunch\nShe served me tonic water\nMy favourite animal is the python\nThis shirt is made out of nylon and rayon",
+      "audioSync": [
+        {
+          "t": 5.77,
+          "e": 14.46,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 15.99,
+          "e": 24.68,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 26.21,
+          "e": 34.9,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 36.44,
+          "e": 45.12,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 46.66,
+          "e": 55.35,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 56.88,
+          "e": 65.57,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

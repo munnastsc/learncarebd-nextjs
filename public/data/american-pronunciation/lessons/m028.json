@@ -1,1 +1,341 @@
-{"id":"m028","order":29,"folderName":"28 RW WORDS","title":"RW WORDS","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m028-l1","title":"R+W Combination","pdfR2Key":"american-pronunciation/m028/pdf-01-part-two-rw-combination-words-and-sentences.pdf","audioR2Key":"american-pronunciation/m028/01-part-two-rw-combination-words-and-sentences-power-point-audio.mp3","audioTitle":"PART TWO RW COMBINATION WORDS AND SENTENCES POWER POINT AUDIO","rules":["We need to hit the carwash today to get rid of the mud on our car","It’s important to speak clearly; otherwise, your meaning will be lost","I completed my report early so I wouldn’t get overwhelmed tomorrow"],"minimalPairs":[],"practiceWords":["afterward","airwaves","airway","carwash","dinnerware","doorway","earwax","earwig","fairway","forward","narwhal","otherwise","overwhelm","paperwork","silverware","stairway","stairwell","underway","underwear","underwent","waterway","waterworks","The","outcome","is"],"practiceSentences":["The Narwhal is a mighty mammal","Clear the doorway for the crowd","I’ll forward that email to you today","The stairwell was packed with boxes","I have a lot of paperwork to complete tonight","The silverware hasn’t been polished in years","I moved all of the dinnerware to the other cupboard","Every time I see an earwig, my skin crawls","Once one tear fell, the waterworks were sure to follow"],"rawPreview":"R+W Combination\nWords:\nafterward\nairwaves\nairway\ncarwash\ndinnerware\ndoorway\nearwax\nearwig\nfairway\nforward\nnarwhal\notherwise\noverwhelm\npaperwork\nsilverware\nstairway\nstairwell\nunderway\nunderwear\nunderwent\nwaterway\nwaterworks\nSentences:\nThe Narwhal is a mighty mammal\nWe need to hit the carwash today to get rid of the mud on our car\nClear the doorway for the crowd"}],"extraAudio":[]}
+{
+  "id": "m028",
+  "order": 29,
+  "folderName": "28 RW WORDS",
+  "title": "RW WORDS",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m028-l1",
+      "title": "R+W Combination",
+      "pdfR2Key": "american-pronunciation/m028/pdf-01-part-two-rw-combination-words-and-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m028/01-part-two-rw-combination-words-and-sentences-power-point-audio.mp3",
+      "audioTitle": "PART TWO RW COMBINATION WORDS AND SENTENCES POWER POINT AUDIO",
+      "rules": [
+        "We need to hit the carwash today to get rid of the mud on our car",
+        "It’s important to speak clearly; otherwise, your meaning will be lost",
+        "I completed my report early so I wouldn’t get overwhelmed tomorrow"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [
+        "afterward",
+        "airwaves",
+        "airway",
+        "carwash",
+        "dinnerware",
+        "doorway",
+        "earwax",
+        "earwig",
+        "fairway",
+        "forward",
+        "narwhal",
+        "otherwise",
+        "overwhelm",
+        "paperwork",
+        "silverware",
+        "stairway",
+        "stairwell",
+        "underway",
+        "underwear",
+        "underwent",
+        "waterway",
+        "waterworks",
+        "The",
+        "outcome",
+        "is"
+      ],
+      "practiceSentences": [
+        "The Narwhal is a mighty mammal",
+        "Clear the doorway for the crowd",
+        "I’ll forward that email to you today",
+        "The stairwell was packed with boxes",
+        "I have a lot of paperwork to complete tonight",
+        "The silverware hasn’t been polished in years",
+        "I moved all of the dinnerware to the other cupboard",
+        "Every time I see an earwig, my skin crawls",
+        "Once one tear fell, the waterworks were sure to follow"
+      ],
+      "rawPreview": "R+W Combination\nWords:\nafterward\nairwaves\nairway\ncarwash\ndinnerware\ndoorway\nearwax\nearwig\nfairway\nforward\nnarwhal\notherwise\noverwhelm\npaperwork\nsilverware\nstairway\nstairwell\nunderway\nunderwear\nunderwent\nwaterway\nwaterworks\nSentences:\nThe Narwhal is a mighty mammal\nWe need to hit the carwash today to get rid of the mud on our car\nClear the doorway for the crowd",
+      "audioSync": [
+        {
+          "t": 7.37,
+          "e": 12.85,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 13.81,
+          "e": 19.29,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 20.25,
+          "e": 25.73,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 26.7,
+          "e": 32.17,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 33.14,
+          "e": 38.62,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 39.58,
+          "e": 45.06,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 46.02,
+          "e": 51.5,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 52.47,
+          "e": 57.94,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 58.91,
+          "e": 64.38,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.35,
+          "e": 70.83,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 71.79,
+          "e": 77.27,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 78.24,
+          "e": 83.71,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 84.68,
+          "e": 90.15,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 91.12,
+          "e": 96.6,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 97.56,
+          "e": 103.04,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 104.01,
+          "e": 109.48,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 110.45,
+          "e": 115.92,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 116.89,
+          "e": 122.37,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 123.33,
+          "e": 128.81,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 129.77,
+          "e": 135.25,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 136.22,
+          "e": 141.69,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 142.66,
+          "e": 148.14,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 149.1,
+          "e": 154.58,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 155.54,
+          "e": 161.02,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 161.99,
+          "e": 167.46,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 168.43,
+          "e": 173.9,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 174.87,
+          "e": 180.35,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 181.31,
+          "e": 186.79,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 187.76,
+          "e": 193.23,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 194.2,
+          "e": 199.67,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 200.64,
+          "e": 206.12,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 207.08,
+          "e": 212.56,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 213.53,
+          "e": 219.0,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 219.97,
+          "e": 225.44,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

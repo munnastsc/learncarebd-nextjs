@@ -1,1 +1,270 @@
-{"id":"m044","order":45,"folderName":"44 S Blend Words","title":"S Blend Words","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।","isFreeDemo":false,"videos":[{"id":"m044-v1","title":"s sound","r2Key":"american-pronunciation/m044/video-01-s-sound.mp4"}],"lessons":[{"id":"m044-l1","title":"S Blend Words & Sentences","pdfR2Key":"american-pronunciation/m044/pdf-01-part-two-s-blends-words-and-sentences-review.pdf","audioR2Key":"american-pronunciation/m044/01-part-two-s-blends-words-and-sentences-review.mp3","audioTitle":"PART TWO S BLENDS WORDS AND SENTENCES REVIEW","rules":["I need to go to the spa after all the sports I did this week","I always wear my scarf when I walk to school in the winter","That skunk scared me so much that I fell and scraped my knee","I always smile when I smell the scent of smoke in the air"],"minimalPairs":[],"practiceWords":["spaghetti","speech","sports","spider","speed","spa","spill","spinach","sponge","ski","skip","skin","school","sky","skeleton","scare","scarf","skunk","snail","snow","sniff","snake","snack","snore","sneak","snip","snorkel","smile","smell","smoke","small","smart","smack","smog","smoothie","smear","stop","steel","start","storm","stem","stickers","steak","star","stick","Steve","was","very"],"practiceSentences":["I cleaned the spill with a sponge","I want to learn how to speak Spanish","The spaghetti sauce sprayed everywhere","My speech about spinach was spectacular","A skeleton has no skin","I skipped the ski trip this year","I got a scar on my leg after scoring that goal","I always sneeze when it snows","The snake moved so much faster than the snail","I sneaked up to my friend using a snorkel in the pool","I snipped some paper into the shape of a snowflake","I like to have a big snack after snowboarding all day","That ball is so small and smooth","I feel smart when I drink my green smoothies every morning","It's smart to keep your low-beams on in the smog when driving","I accidentally smeared some grease on my smock when cooking today","That’s a nice steel statue of a stegosaurus","He threw a stereo and a stool into the station wagon","I stopped at the bus station to watch the storm clouds","She stepped on sticks and strawberries as she passed me in the field"],"rawPreview":"S Blend Words & Sentences\nSP Words:\nspaghetti\nspeech\nsports\nspider\nspeed\nspa\nspill\nspinach\nsponge\nSP Sentences:\nI cleaned the spill with a sponge\nI want to learn how to speak Spanish\nThe spaghetti sauce sprayed everywhere\nMy speech about spinach was spectacular\nI need to go to the spa after all the sports I did this week\nSK Words:\nski\nskip\nskin\nschool\nsky\nskeleton\nscare\nscarf\nskunk\nSK Sentences:"}],"extraAudio":[]}
+{
+  "id": "m044",
+  "order": 45,
+  "folderName": "44 S Blend Words",
+  "title": "S Blend Words",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m044-v1",
+      "title": "s sound",
+      "r2Key": "american-pronunciation/m044/video-01-s-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m044-l1",
+      "title": "S Blend Words & Sentences",
+      "pdfR2Key": "american-pronunciation/m044/pdf-01-part-two-s-blends-words-and-sentences-review.pdf",
+      "audioR2Key": "american-pronunciation/m044/01-part-two-s-blends-words-and-sentences-review.mp3",
+      "audioTitle": "PART TWO S BLENDS WORDS AND SENTENCES REVIEW",
+      "rules": [
+        "I need to go to the spa after all the sports I did this week",
+        "I always wear my scarf when I walk to school in the winter",
+        "That skunk scared me so much that I fell and scraped my knee",
+        "I always smile when I smell the scent of smoke in the air"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [
+        "spaghetti",
+        "speech",
+        "sports",
+        "spider",
+        "speed",
+        "spa",
+        "spill",
+        "spinach",
+        "sponge",
+        "ski",
+        "skip",
+        "skin",
+        "school",
+        "sky",
+        "skeleton",
+        "scare",
+        "scarf",
+        "skunk",
+        "snail",
+        "snow",
+        "sniff",
+        "snake",
+        "snack",
+        "snore",
+        "sneak",
+        "snip",
+        "snorkel",
+        "smile",
+        "smell",
+        "smoke",
+        "small",
+        "smart",
+        "smack",
+        "smog",
+        "smoothie",
+        "smear",
+        "stop",
+        "steel",
+        "start",
+        "storm",
+        "stem",
+        "stickers",
+        "steak",
+        "star",
+        "stick",
+        "Steve",
+        "was",
+        "very"
+      ],
+      "practiceSentences": [
+        "I cleaned the spill with a sponge",
+        "I want to learn how to speak Spanish",
+        "The spaghetti sauce sprayed everywhere",
+        "My speech about spinach was spectacular",
+        "A skeleton has no skin",
+        "I skipped the ski trip this year",
+        "I got a scar on my leg after scoring that goal",
+        "I always sneeze when it snows",
+        "The snake moved so much faster than the snail",
+        "I sneaked up to my friend using a snorkel in the pool",
+        "I snipped some paper into the shape of a snowflake",
+        "I like to have a big snack after snowboarding all day",
+        "That ball is so small and smooth",
+        "I feel smart when I drink my green smoothies every morning",
+        "It's smart to keep your low-beams on in the smog when driving",
+        "I accidentally smeared some grease on my smock when cooking today",
+        "That’s a nice steel statue of a stegosaurus",
+        "He threw a stereo and a stool into the station wagon",
+        "I stopped at the bus station to watch the storm clouds",
+        "She stepped on sticks and strawberries as she passed me in the field"
+      ],
+      "rawPreview": "S Blend Words & Sentences\nSP Words:\nspaghetti\nspeech\nsports\nspider\nspeed\nspa\nspill\nspinach\nsponge\nSP Sentences:\nI cleaned the spill with a sponge\nI want to learn how to speak Spanish\nThe spaghetti sauce sprayed everywhere\nMy speech about spinach was spectacular\nI need to go to the spa after all the sports I did this week\nSK Words:\nski\nskip\nskin\nschool\nsky\nskeleton\nscare\nscarf\nskunk\nSK Sentences:",
+      "audioSync": [
+        {
+          "t": 8.3,
+          "e": 28.05,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 31.54,
+          "e": 51.3,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 54.78,
+          "e": 74.54,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 78.02,
+          "e": 97.78,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 101.26,
+          "e": 121.02,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 124.5,
+          "e": 144.26,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 147.75,
+          "e": 167.5,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 170.99,
+          "e": 190.74,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 194.23,
+          "e": 213.98,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 217.47,
+          "e": 237.22,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 240.71,
+          "e": 260.46,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 263.95,
+          "e": 283.71,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 287.19,
+          "e": 306.95,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 310.43,
+          "e": 330.19,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 333.67,
+          "e": 353.43,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 356.92,
+          "e": 376.67,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 380.16,
+          "e": 399.91,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 403.4,
+          "e": 423.15,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 426.64,
+          "e": 446.39,
+          "keys": [
+            "sent-18"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 449.88,
+          "e": 469.63,
+          "keys": [
+            "sent-19"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

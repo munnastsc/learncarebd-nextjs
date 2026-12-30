@@ -1,1 +1,650 @@
-{"id":"m081","order":82,"folderName":"81 Silent Letters","title":"Silent Letters","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m081-l1","title":"Silent Letters","pdfR2Key":"american-pronunciation/m081/pdf-01-part-four-silent-letters.pdf","audioR2Key":"american-pronunciation/m081/01-part-four-silent-letters.mp3","audioTitle":"PART FOUR SILENT LETTERS","rules":["Chestnut (only the first t is silent) mortgage Christmas","conscience “scie” is substituted pronounced “con-chinse”","jeopardy the “o” is silent pronounced as “e” “je-per-dy”"],"minimalPairs":[{"left":"often","right":"soften"}],"practiceWords":["bomb","climb","comb","crumb","debt","doubt","dumb","jamb","lamb","limb","numb","plumb","subtle","succumb","tomb","womb","thumb","abscess","ascent","conscience","conscious","crescent","descend","disciple","fascinate","fluorescent","incandescent","isosceles","luminescent","miscellaneous","muscle","obscene","resuscitate","scenario","scene","scent","science","scissors","handkerchief","handsome","Wednesday","align","assign","benign","Champaign","cologne","consign","design"],"practiceSentences":["H is silent after G and R in:","H is also usually silent after W:","BUT “H” IS pronounced in:","Silent T Words Ending With -STLE","Silent T Words Ending With -STEN","Silent T Words With -FT","French Words With a Silent T at the End","Other Words With Silent T: No rules for these crazy rogues!","aisle The “s” is silent pronounced “eye uhl”","asthma the “th” is silent pronounced “az-ma”","colonel “olo” is substituted pronounced “ker-nel”","indict the “c” is silent pronounced “in-dite”","island the “s” is silent pronounced “eye-land”","liaison the 2nd “i” is silent pronounced “lee-ay-zon”","pharaoh the “a” is silent pronounced “fair-roe”","queue the 2nd “ue” is silent pronounced “cue”","receipt the “p” is silent; pronounced “ruh-seet”","zucchini “cch” said as /k/ pronounced “zoo-key-knee”"],"rawPreview":"Silent Letters\nSilent B:\nbomb\nclimb\ncomb\ncrumb\ndebt\ndoubt\ndumb\njamb\nlamb\nlimb\nnumb\nplumb\nsubtle\nsuccumb\ntomb\nwomb\nthumb\nSilent C:\nabscess\nascent\nconscience\nconscious\ncrescent\ndescend\ndisciple\nfascinate"}],"extraAudio":[]}
+{
+  "id": "m081",
+  "order": 82,
+  "folderName": "81 Silent Letters",
+  "title": "Silent Letters",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m081-l1",
+      "title": "Silent Letters",
+      "pdfR2Key": "american-pronunciation/m081/pdf-01-part-four-silent-letters.pdf",
+      "audioR2Key": "american-pronunciation/m081/01-part-four-silent-letters.mp3",
+      "audioTitle": "PART FOUR SILENT LETTERS",
+      "rules": [
+        "Chestnut (only the first t is silent) mortgage Christmas",
+        "conscience “scie” is substituted pronounced “con-chinse”",
+        "jeopardy the “o” is silent pronounced as “e” “je-per-dy”"
+      ],
+      "minimalPairs": [
+        {
+          "left": "often",
+          "right": "soften"
+        }
+      ],
+      "practiceWords": [
+        "bomb",
+        "climb",
+        "comb",
+        "crumb",
+        "debt",
+        "doubt",
+        "dumb",
+        "jamb",
+        "lamb",
+        "limb",
+        "numb",
+        "plumb",
+        "subtle",
+        "succumb",
+        "tomb",
+        "womb",
+        "thumb",
+        "abscess",
+        "ascent",
+        "conscience",
+        "conscious",
+        "crescent",
+        "descend",
+        "disciple",
+        "fascinate",
+        "fluorescent",
+        "incandescent",
+        "isosceles",
+        "luminescent",
+        "miscellaneous",
+        "muscle",
+        "obscene",
+        "resuscitate",
+        "scenario",
+        "scene",
+        "scent",
+        "science",
+        "scissors",
+        "handkerchief",
+        "handsome",
+        "Wednesday",
+        "align",
+        "assign",
+        "benign",
+        "Champaign",
+        "cologne",
+        "consign",
+        "design"
+      ],
+      "practiceSentences": [
+        "H is silent after G and R in:",
+        "H is also usually silent after W:",
+        "BUT “H” IS pronounced in:",
+        "Silent T Words Ending With -STLE",
+        "Silent T Words Ending With -STEN",
+        "Silent T Words With -FT",
+        "French Words With a Silent T at the End",
+        "Other Words With Silent T: No rules for these crazy rogues!",
+        "aisle The “s” is silent pronounced “eye uhl”",
+        "asthma the “th” is silent pronounced “az-ma”",
+        "colonel “olo” is substituted pronounced “ker-nel”",
+        "indict the “c” is silent pronounced “in-dite”",
+        "island the “s” is silent pronounced “eye-land”",
+        "liaison the 2nd “i” is silent pronounced “lee-ay-zon”",
+        "pharaoh the “a” is silent pronounced “fair-roe”",
+        "queue the 2nd “ue” is silent pronounced “cue”",
+        "receipt the “p” is silent; pronounced “ruh-seet”",
+        "zucchini “cch” said as /k/ pronounced “zoo-key-knee”"
+      ],
+      "rawPreview": "Silent Letters\nSilent B:\nbomb\nclimb\ncomb\ncrumb\ndebt\ndoubt\ndumb\njamb\nlamb\nlimb\nnumb\nplumb\nsubtle\nsuccumb\ntomb\nwomb\nthumb\nSilent C:\nabscess\nascent\nconscience\nconscious\ncrescent\ndescend\ndisciple\nfascinate",
+      "audioSync": [
+        {
+          "t": 4.25,
+          "e": 22.59,
+          "keys": [
+            "pair-0-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 25.83,
+          "e": 44.16,
+          "keys": [
+            "pair-0-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 47.4,
+          "e": 65.74,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 68.98,
+          "e": 87.31,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 90.55,
+          "e": 108.89,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 112.13,
+          "e": 130.47,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 133.7,
+          "e": 152.04,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 155.28,
+          "e": 173.62,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 176.85,
+          "e": 195.19,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 198.43,
+          "e": 216.77,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 220.0,
+          "e": 238.34,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 241.58,
+          "e": 259.92,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 263.15,
+          "e": 281.49,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 284.73,
+          "e": 303.07,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 306.3,
+          "e": 324.64,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 327.88,
+          "e": 346.22,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 349.45,
+          "e": 367.79,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 371.03,
+          "e": 389.37,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 392.61,
+          "e": 410.94,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 414.18,
+          "e": 432.52,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 435.76,
+          "e": 454.09,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 457.33,
+          "e": 475.67,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 478.91,
+          "e": 497.25,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 500.48,
+          "e": 518.82,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 522.06,
+          "e": 540.4,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 543.63,
+          "e": 561.97,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 565.21,
+          "e": 583.55,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 586.78,
+          "e": 605.12,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 608.36,
+          "e": 626.7,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 629.93,
+          "e": 648.27,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 651.51,
+          "e": 669.85,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 673.08,
+          "e": 691.42,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 694.66,
+          "e": 713.0,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 716.23,
+          "e": 734.57,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 737.81,
+          "e": 756.15,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 759.39,
+          "e": 777.72,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 780.96,
+          "e": 799.3,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 802.54,
+          "e": 820.87,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 824.11,
+          "e": 842.45,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 845.69,
+          "e": 864.03,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 867.26,
+          "e": 885.6,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 888.84,
+          "e": 907.18,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 910.41,
+          "e": 928.75,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 931.99,
+          "e": 950.33,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 953.56,
+          "e": 971.9,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 975.14,
+          "e": 993.48,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 996.71,
+          "e": 1015.05,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 1018.29,
+          "e": 1036.63,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 1039.86,
+          "e": 1058.2,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 1061.44,
+          "e": 1079.78,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 1083.01,
+          "e": 1101.35,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1104.59,
+          "e": 1122.93,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1126.17,
+          "e": 1144.5,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1147.74,
+          "e": 1166.08,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1169.32,
+          "e": 1187.65,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1190.89,
+          "e": 1209.23,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1212.47,
+          "e": 1230.81,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1234.04,
+          "e": 1252.38,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1255.62,
+          "e": 1273.96,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1277.19,
+          "e": 1295.53,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1298.77,
+          "e": 1317.11,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1320.34,
+          "e": 1338.68,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1341.92,
+          "e": 1360.26,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1363.49,
+          "e": 1381.83,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1385.07,
+          "e": 1403.41,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1406.64,
+          "e": 1424.98,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1428.22,
+          "e": 1446.56,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 1449.79,
+          "e": 1468.13,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

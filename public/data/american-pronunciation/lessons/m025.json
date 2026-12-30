@@ -1,1 +1,1545 @@
-{"id":"m025","order":26,"folderName":"25 IRE SOUNDS","title":"IRE SOUNDS","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।","isFreeDemo":false,"videos":[{"id":"m025-v1","title":"ire air sound","r2Key":"american-pronunciation/m025/video-01-ire-air-sound.mp4"}],"lessons":[{"id":"m025-l1","title":"IRE Words","pdfR2Key":"american-pronunciation/m025/pdf-01-part-two-ire-words.pdf","audioR2Key":"american-pronunciation/m025/01-part-two-ire-words-power-point-audio.mp3","audioTitle":"PART TWO IRE WORDS POWER POINT AUDIO","rules":[],"minimalPairs":[],"practiceWords":["acquire","admire","aspire","attire","bonfire","briar","buyer","campfire","choir","choirs","desire","dire","dryer","empire","enquire","entire","esquire","expire","fire","firefly","fireman","gunfire","haywire","higher","inquire","inspire","Ireland","ironing","liar","pliers","require","retire","retired","rewire","sapphire","satire","sire","siren","spire","squire","tire","tired","umpire","vampire","wire","wired","wiretap"],"practiceSentences":[],"rawPreview":"IRE Words\nacquire\nadmire\naspire\nattire\nbonfire\nbriar\nbuyer\ncampfire\nchoir\nchoirs\ndesire\ndire\ndryer\nempire\nenquire\nentire\nesquire\nexpire\nfire\nfirefly\nfireman\ngunfire\nhaywire\nhigher\ninquire\ninspire\nIreland"},{"id":"m025-l2","title":"IRE Phrases","pdfR2Key":"american-pronunciation/m025/pdf-02-part-two-ire-phrases.pdf","audioR2Key":"american-pronunciation/m025/02-part-two-ire-phrases-power-point-audio.mp3","audioTitle":"PART TWO IRE PHRASES POWER POINT AUDIO","rules":[],"minimalPairs":[{"left":"admire","right":"her"},{"left":"admired","right":"friend"},{"left":"barb","right":"wire"},{"left":"beautiful","right":"attire"},{"left":"big","right":"liar"},{"left":"blind","right":"umpire"},{"left":"briar","right":"bush"},{"left":"buyer","right":"beware"},{"left":"campfire","right":"food"},{"left":"choir","right":"song"},{"left":"church","right":"choir"},{"left":"clothes","right":"dryer"},{"left":"dire","right":"situation"},{"left":"dryer","right":"sheets"},{"left":"entire","right":"meal"},{"left":"firefly","right":"lane"},{"left":"fireman","right":"courage"},{"left":"flat","right":"tire"},{"left":"going","right":"haywire"},{"left":"heard","right":"gunfire"},{"left":"higher","right":"shelf"},{"left":"home","right":"buyer"},{"left":"ironing","right":"board"},{"left":"metal","right":"pliers"},{"left":"new","right":"hire"},{"left":"retired","right":"salesman"},{"left":"roaring","right":"fire"},{"left":"sapphire","right":"jewel"},{"left":"sapphire","right":"ring"},{"left":"scary","right":"vampire"},{"left":"siren","right":"call"},{"left":"so","right":"tired"},{"left":"thirsty","right":"vampire"},{"left":"watchful","right":"umpire"},{"left":"wired","right":"brain"},{"left":"wonderful","right":"bonfire"}],"practiceWords":["acquire","the","design","admire","her","admired","friend","barb","wire","beautiful","attire","big","liar","blind","umpire","briar","bush","buy","buyer","beware","call","fireman","campfire","food","choir","song","church","clothes","dryer","desire","to","connect","dire","situation","sheets","empire","of","century","State","Building","enquire","about","it","entire","meal","expire","this","year"],"practiceSentences":["aspire to be a leader"],"rawPreview":"IRE Phrases\nacquire the design\nadmire her\nadmired friend\naspire to be a leader\nbarb wire\nbeautiful attire\nbig liar\nblind umpire\nbriar bush\nbuy a wire\nbuyer beware\ncall the fireman\ncampfire food\nchoir song\nchurch choir\nclothes dryer\ndesire to connect\ndire situation\ndryer sheets\nempire of the century\nEmpire State Building\nenquire about it\nentire meal\nexpire this year\nfirefly lane\nfireman courage\nflat tire"},{"id":"m025-l3","title":"IRE Sentences","pdfR2Key":"american-pronunciation/m025/pdf-03-part-two-ire-sentences.pdf","audioR2Key":"american-pronunciation/m025/03-part-two-ire-sentences-power-point-audio.mp3","audioTitle":"PART TWO IRE SENTENCES POWER POINT AUDIO","rules":["The choir performed in the Ireland folk music competition","She put the clothes into the dryer before she ironed them","She wants to hire a new worker because the old employee was a liar","They were tired after they posted a lost and found flyer to find their dog"],"minimalPairs":[],"practiceWords":["The","liar","retired"],"practiceSentences":["Cut the wire with pliers","The boy admired the umpire","Her entire jug of milk expired","He was tired after the campfire","The plane flew higher over Ireland","I’d like to inquire about the tragic fire","The fireman is tired of putting out fires","Never get too tired to inspire your students","The Empire State Building is higher than I thought","They got a first-time buyers discount on the pliers"],"rawPreview":"IRE Sentences\nThe liar retired\nCut the wire with pliers\nThe boy admired the umpire\nHer entire jug of milk expired\nHe was tired after the campfire\nThe plane flew higher over Ireland\nI’d like to inquire about the tragic fire\nThe fireman is tired of putting out fires\nNever get too tired to inspire your students\nThe Empire State Building is higher than I thought\nThey got a first-time buyers discount on the pliers\nThe choir performed in the Ireland folk music competition\nShe put the clothes into the dryer before she ironed them\nShe wants to hire a new worker because the old employee was a liar\nThey were tired after they posted a lost and found flyer to find their dog"}],"extraAudio":[]}
+{
+  "id": "m025",
+  "order": 26,
+  "folderName": "25 IRE SOUNDS",
+  "title": "IRE SOUNDS",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m025-v1",
+      "title": "ire air sound",
+      "r2Key": "american-pronunciation/m025/video-01-ire-air-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m025-l1",
+      "title": "IRE Words",
+      "pdfR2Key": "american-pronunciation/m025/pdf-01-part-two-ire-words.pdf",
+      "audioR2Key": "american-pronunciation/m025/01-part-two-ire-words-power-point-audio.mp3",
+      "audioTitle": "PART TWO IRE WORDS POWER POINT AUDIO",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "acquire",
+        "admire",
+        "aspire",
+        "attire",
+        "bonfire",
+        "briar",
+        "buyer",
+        "campfire",
+        "choir",
+        "choirs",
+        "desire",
+        "dire",
+        "dryer",
+        "empire",
+        "enquire",
+        "entire",
+        "esquire",
+        "expire",
+        "fire",
+        "firefly",
+        "fireman",
+        "gunfire",
+        "haywire",
+        "higher",
+        "inquire",
+        "inspire",
+        "Ireland",
+        "ironing",
+        "liar",
+        "pliers",
+        "require",
+        "retire",
+        "retired",
+        "rewire",
+        "sapphire",
+        "satire",
+        "sire",
+        "siren",
+        "spire",
+        "squire",
+        "tire",
+        "tired",
+        "umpire",
+        "vampire",
+        "wire",
+        "wired",
+        "wiretap"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "IRE Words\nacquire\nadmire\naspire\nattire\nbonfire\nbriar\nbuyer\ncampfire\nchoir\nchoirs\ndesire\ndire\ndryer\nempire\nenquire\nentire\nesquire\nexpire\nfire\nfirefly\nfireman\ngunfire\nhaywire\nhigher\ninquire\ninspire\nIreland",
+      "audioSync": [
+        {
+          "t": 4.06,
+          "e": 8.35,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 9.11,
+          "e": 13.4,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 14.16,
+          "e": 18.45,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 19.21,
+          "e": 23.5,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 24.26,
+          "e": 28.55,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 29.31,
+          "e": 33.6,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 34.35,
+          "e": 38.65,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 39.4,
+          "e": 43.7,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 44.45,
+          "e": 48.74,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 49.5,
+          "e": 53.79,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 54.55,
+          "e": 58.84,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 59.6,
+          "e": 63.89,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 64.65,
+          "e": 68.94,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 69.7,
+          "e": 73.99,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 74.75,
+          "e": 79.04,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 79.8,
+          "e": 84.09,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 84.85,
+          "e": 89.14,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 89.9,
+          "e": 94.19,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 94.94,
+          "e": 99.24,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 99.99,
+          "e": 104.29,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 105.04,
+          "e": 109.33,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 110.09,
+          "e": 114.38,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.14,
+          "e": 119.43,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 120.19,
+          "e": 124.48,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 125.24,
+          "e": 129.53,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 130.29,
+          "e": 134.58,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 135.34,
+          "e": 139.63,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 140.39,
+          "e": 144.68,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 145.44,
+          "e": 149.73,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 150.49,
+          "e": 154.78,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 155.53,
+          "e": 159.83,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 160.58,
+          "e": 164.88,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 165.63,
+          "e": 169.92,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 170.68,
+          "e": 174.97,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 175.73,
+          "e": 180.02,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 180.78,
+          "e": 185.07,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 185.83,
+          "e": 190.12,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 190.88,
+          "e": 195.17,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 195.93,
+          "e": 200.22,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 200.98,
+          "e": 205.27,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 206.03,
+          "e": 210.32,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 211.08,
+          "e": 215.37,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 216.12,
+          "e": 220.42,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 221.17,
+          "e": 225.47,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 226.22,
+          "e": 230.51,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 231.27,
+          "e": 235.56,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 236.32,
+          "e": 240.61,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m025-l2",
+      "title": "IRE Phrases",
+      "pdfR2Key": "american-pronunciation/m025/pdf-02-part-two-ire-phrases.pdf",
+      "audioR2Key": "american-pronunciation/m025/02-part-two-ire-phrases-power-point-audio.mp3",
+      "audioTitle": "PART TWO IRE PHRASES POWER POINT AUDIO",
+      "rules": [],
+      "minimalPairs": [
+        {
+          "left": "admire",
+          "right": "her"
+        },
+        {
+          "left": "admired",
+          "right": "friend"
+        },
+        {
+          "left": "barb",
+          "right": "wire"
+        },
+        {
+          "left": "beautiful",
+          "right": "attire"
+        },
+        {
+          "left": "big",
+          "right": "liar"
+        },
+        {
+          "left": "blind",
+          "right": "umpire"
+        },
+        {
+          "left": "briar",
+          "right": "bush"
+        },
+        {
+          "left": "buyer",
+          "right": "beware"
+        },
+        {
+          "left": "campfire",
+          "right": "food"
+        },
+        {
+          "left": "choir",
+          "right": "song"
+        },
+        {
+          "left": "church",
+          "right": "choir"
+        },
+        {
+          "left": "clothes",
+          "right": "dryer"
+        },
+        {
+          "left": "dire",
+          "right": "situation"
+        },
+        {
+          "left": "dryer",
+          "right": "sheets"
+        },
+        {
+          "left": "entire",
+          "right": "meal"
+        },
+        {
+          "left": "firefly",
+          "right": "lane"
+        },
+        {
+          "left": "fireman",
+          "right": "courage"
+        },
+        {
+          "left": "flat",
+          "right": "tire"
+        },
+        {
+          "left": "going",
+          "right": "haywire"
+        },
+        {
+          "left": "heard",
+          "right": "gunfire"
+        },
+        {
+          "left": "higher",
+          "right": "shelf"
+        },
+        {
+          "left": "home",
+          "right": "buyer"
+        },
+        {
+          "left": "ironing",
+          "right": "board"
+        },
+        {
+          "left": "metal",
+          "right": "pliers"
+        },
+        {
+          "left": "new",
+          "right": "hire"
+        },
+        {
+          "left": "retired",
+          "right": "salesman"
+        },
+        {
+          "left": "roaring",
+          "right": "fire"
+        },
+        {
+          "left": "sapphire",
+          "right": "jewel"
+        },
+        {
+          "left": "sapphire",
+          "right": "ring"
+        },
+        {
+          "left": "scary",
+          "right": "vampire"
+        },
+        {
+          "left": "siren",
+          "right": "call"
+        },
+        {
+          "left": "so",
+          "right": "tired"
+        },
+        {
+          "left": "thirsty",
+          "right": "vampire"
+        },
+        {
+          "left": "watchful",
+          "right": "umpire"
+        },
+        {
+          "left": "wired",
+          "right": "brain"
+        },
+        {
+          "left": "wonderful",
+          "right": "bonfire"
+        }
+      ],
+      "practiceWords": [
+        "acquire",
+        "the",
+        "design",
+        "admire",
+        "her",
+        "admired",
+        "friend",
+        "barb",
+        "wire",
+        "beautiful",
+        "attire",
+        "big",
+        "liar",
+        "blind",
+        "umpire",
+        "briar",
+        "bush",
+        "buy",
+        "buyer",
+        "beware",
+        "call",
+        "fireman",
+        "campfire",
+        "food",
+        "choir",
+        "song",
+        "church",
+        "clothes",
+        "dryer",
+        "desire",
+        "to",
+        "connect",
+        "dire",
+        "situation",
+        "sheets",
+        "empire",
+        "of",
+        "century",
+        "State",
+        "Building",
+        "enquire",
+        "about",
+        "it",
+        "entire",
+        "meal",
+        "expire",
+        "this",
+        "year"
+      ],
+      "practiceSentences": [
+        "aspire to be a leader"
+      ],
+      "rawPreview": "IRE Phrases\nacquire the design\nadmire her\nadmired friend\naspire to be a leader\nbarb wire\nbeautiful attire\nbig liar\nblind umpire\nbriar bush\nbuy a wire\nbuyer beware\ncall the fireman\ncampfire food\nchoir song\nchurch choir\nclothes dryer\ndesire to connect\ndire situation\ndryer sheets\nempire of the century\nEmpire State Building\nenquire about it\nentire meal\nexpire this year\nfirefly lane\nfireman courage\nflat tire",
+      "audioSync": [
+        {
+          "t": 2.38,
+          "e": 5.22,
+          "keys": [
+            "pair-0-left",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 5.72,
+          "e": 8.56,
+          "keys": [
+            "pair-0-right",
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 9.06,
+          "e": 11.9,
+          "keys": [
+            "pair-1-left",
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 12.4,
+          "e": 15.24,
+          "keys": [
+            "pair-1-right",
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 15.74,
+          "e": 18.58,
+          "keys": [
+            "pair-2-left",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 19.08,
+          "e": 21.92,
+          "keys": [
+            "pair-2-right",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 22.42,
+          "e": 25.25,
+          "keys": [
+            "pair-3-left",
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 25.76,
+          "e": 28.59,
+          "keys": [
+            "pair-3-right",
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 29.09,
+          "e": 31.93,
+          "keys": [
+            "pair-4-left",
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 32.43,
+          "e": 35.27,
+          "keys": [
+            "pair-4-right",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.77,
+          "e": 38.61,
+          "keys": [
+            "pair-5-left",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 39.11,
+          "e": 41.95,
+          "keys": [
+            "pair-5-right",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.45,
+          "e": 45.29,
+          "keys": [
+            "pair-6-left",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 45.79,
+          "e": 48.63,
+          "keys": [
+            "pair-6-right",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 49.13,
+          "e": 51.97,
+          "keys": [
+            "pair-7-left",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 52.47,
+          "e": 55.31,
+          "keys": [
+            "pair-7-right",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 55.81,
+          "e": 58.65,
+          "keys": [
+            "pair-8-left",
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 59.15,
+          "e": 61.99,
+          "keys": [
+            "pair-8-right",
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 62.49,
+          "e": 65.33,
+          "keys": [
+            "pair-9-left",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.83,
+          "e": 68.67,
+          "keys": [
+            "pair-9-right",
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 69.17,
+          "e": 72.01,
+          "keys": [
+            "pair-10-left",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 72.51,
+          "e": 75.34,
+          "keys": [
+            "pair-10-right",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 75.85,
+          "e": 78.68,
+          "keys": [
+            "pair-11-left",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 79.18,
+          "e": 82.02,
+          "keys": [
+            "pair-11-right",
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 82.52,
+          "e": 85.36,
+          "keys": [
+            "pair-12-left",
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 85.86,
+          "e": 88.7,
+          "keys": [
+            "pair-12-right",
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 89.2,
+          "e": 92.04,
+          "keys": [
+            "pair-13-left",
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 92.54,
+          "e": 95.38,
+          "keys": [
+            "pair-13-right",
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 95.88,
+          "e": 98.72,
+          "keys": [
+            "pair-14-left",
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 99.22,
+          "e": 102.06,
+          "keys": [
+            "pair-14-right",
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 102.56,
+          "e": 105.4,
+          "keys": [
+            "pair-15-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 105.9,
+          "e": 108.74,
+          "keys": [
+            "pair-15-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.24,
+          "e": 112.08,
+          "keys": [
+            "pair-16-left",
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 112.58,
+          "e": 115.42,
+          "keys": [
+            "pair-16-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.92,
+          "e": 118.76,
+          "keys": [
+            "pair-17-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 119.26,
+          "e": 122.1,
+          "keys": [
+            "pair-17-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 122.6,
+          "e": 125.43,
+          "keys": [
+            "pair-18-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 125.94,
+          "e": 128.77,
+          "keys": [
+            "pair-18-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 129.27,
+          "e": 132.11,
+          "keys": [
+            "pair-19-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 132.61,
+          "e": 135.45,
+          "keys": [
+            "pair-19-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 135.95,
+          "e": 138.79,
+          "keys": [
+            "pair-20-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 139.29,
+          "e": 142.13,
+          "keys": [
+            "pair-20-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 142.63,
+          "e": 145.47,
+          "keys": [
+            "pair-21-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 145.97,
+          "e": 148.81,
+          "keys": [
+            "pair-21-right",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 149.31,
+          "e": 152.15,
+          "keys": [
+            "pair-22-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 152.65,
+          "e": 155.49,
+          "keys": [
+            "pair-22-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 155.99,
+          "e": 158.83,
+          "keys": [
+            "pair-23-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 159.33,
+          "e": 162.17,
+          "keys": [
+            "pair-23-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 162.67,
+          "e": 165.51,
+          "keys": [
+            "pair-24-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 166.01,
+          "e": 168.85,
+          "keys": [
+            "pair-24-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 169.35,
+          "e": 172.19,
+          "keys": [
+            "pair-25-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 172.69,
+          "e": 175.52,
+          "keys": [
+            "pair-25-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 176.03,
+          "e": 178.86,
+          "keys": [
+            "pair-26-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 179.37,
+          "e": 182.2,
+          "keys": [
+            "pair-26-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 182.7,
+          "e": 185.54,
+          "keys": [
+            "pair-27-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 186.04,
+          "e": 188.88,
+          "keys": [
+            "pair-27-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 189.38,
+          "e": 192.22,
+          "keys": [
+            "pair-28-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 192.72,
+          "e": 195.56,
+          "keys": [
+            "pair-28-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 196.06,
+          "e": 198.9,
+          "keys": [
+            "pair-29-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 199.4,
+          "e": 202.24,
+          "keys": [
+            "pair-29-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 202.74,
+          "e": 205.58,
+          "keys": [
+            "pair-30-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 206.08,
+          "e": 208.92,
+          "keys": [
+            "pair-30-right",
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 209.42,
+          "e": 212.26,
+          "keys": [
+            "pair-31-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 212.76,
+          "e": 215.6,
+          "keys": [
+            "pair-31-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 216.1,
+          "e": 218.94,
+          "keys": [
+            "pair-32-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 219.44,
+          "e": 222.28,
+          "keys": [
+            "pair-32-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 222.78,
+          "e": 225.61,
+          "keys": [
+            "pair-33-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 226.12,
+          "e": 228.95,
+          "keys": [
+            "pair-33-right",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 229.46,
+          "e": 232.29,
+          "keys": [
+            "pair-34-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 232.79,
+          "e": 235.63,
+          "keys": [
+            "pair-34-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 236.13,
+          "e": 238.97,
+          "keys": [
+            "pair-35-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 239.47,
+          "e": 242.31,
+          "keys": [
+            "pair-35-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 242.81,
+          "e": 245.65,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 246.15,
+          "e": 248.99,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 249.49,
+          "e": 252.33,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 252.83,
+          "e": 255.67,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 256.17,
+          "e": 259.01,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 259.51,
+          "e": 262.35,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 262.85,
+          "e": 265.69,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 266.19,
+          "e": 269.03,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 269.53,
+          "e": 272.37,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 272.87,
+          "e": 275.71,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 276.21,
+          "e": 279.04,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 279.55,
+          "e": 282.38,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 282.88,
+          "e": 285.72,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 286.22,
+          "e": 289.06,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 289.56,
+          "e": 292.4,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 292.9,
+          "e": 295.74,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 296.24,
+          "e": 299.08,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 299.58,
+          "e": 302.42,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 302.92,
+          "e": 305.76,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    },
+    {
+      "id": "m025-l3",
+      "title": "IRE Sentences",
+      "pdfR2Key": "american-pronunciation/m025/pdf-03-part-two-ire-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m025/03-part-two-ire-sentences-power-point-audio.mp3",
+      "audioTitle": "PART TWO IRE SENTENCES POWER POINT AUDIO",
+      "rules": [
+        "The choir performed in the Ireland folk music competition",
+        "She put the clothes into the dryer before she ironed them",
+        "She wants to hire a new worker because the old employee was a liar",
+        "They were tired after they posted a lost and found flyer to find their dog"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [
+        "The",
+        "liar",
+        "retired"
+      ],
+      "practiceSentences": [
+        "Cut the wire with pliers",
+        "The boy admired the umpire",
+        "Her entire jug of milk expired",
+        "He was tired after the campfire",
+        "The plane flew higher over Ireland",
+        "I’d like to inquire about the tragic fire",
+        "The fireman is tired of putting out fires",
+        "Never get too tired to inspire your students",
+        "The Empire State Building is higher than I thought",
+        "They got a first-time buyers discount on the pliers"
+      ],
+      "rawPreview": "IRE Sentences\nThe liar retired\nCut the wire with pliers\nThe boy admired the umpire\nHer entire jug of milk expired\nHe was tired after the campfire\nThe plane flew higher over Ireland\nI’d like to inquire about the tragic fire\nThe fireman is tired of putting out fires\nNever get too tired to inspire your students\nThe Empire State Building is higher than I thought\nThey got a first-time buyers discount on the pliers\nThe choir performed in the Ireland folk music competition\nShe put the clothes into the dryer before she ironed them\nShe wants to hire a new worker because the old employee was a liar\nThey were tired after they posted a lost and found flyer to find their dog",
+      "audioSync": [
+        {
+          "t": 7.31,
+          "e": 19.06,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 21.14,
+          "e": 32.89,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 34.97,
+          "e": 46.72,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 48.79,
+          "e": 60.55,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 62.62,
+          "e": 74.38,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 76.45,
+          "e": 88.2,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 90.28,
+          "e": 102.03,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 104.11,
+          "e": 115.86,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 117.93,
+          "e": 129.69,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 131.76,
+          "e": 143.52,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

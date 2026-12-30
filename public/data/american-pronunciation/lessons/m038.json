@@ -1,1 +1,3775 @@
-{"id":"m038","order":39,"folderName":"38 Z SOUNDS","title":"Z SOUNDS","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।","isFreeDemo":false,"videos":[{"id":"m038-v1","title":"z sound","r2Key":"american-pronunciation/m038/video-01-z-sound.mp4"}],"lessons":[{"id":"m038-l1","title":"Z Initial Words","pdfR2Key":"american-pronunciation/m038/pdf-01-part-two-z-initial-words.pdf","audioR2Key":"american-pronunciation/m038/01-part-two-z-initial-words.mp3","audioTitle":"PART TWO Z INITIAL WORDS","rules":[],"minimalPairs":[{"left":"zip","right":"code"}],"practiceWords":["Zach","zag","zany","zap","zapped","zappy","zeal","zebra","zebu","zed","zenith","zephyr","zero","zest","zested","zesty","zig","zigged","zigzag","zilch","zinc","zing","zingy","zinnia","zip","code","zipped","zipper","zippy","zit","zodiac","zombie","zone","zoned","zoning","zonk","zoo","zoom","zoomed","zucchini","zygote"],"practiceSentences":[],"rawPreview":"Z Initial Words\nZach\nzag\nzany\nzap\nzapped\nzappy\nzeal\nzebra\nzebu\nzed\nzenith\nzephyr\nzero\nzest\nzested\nzesty\nzig\nzigged\nzigzag\nzilch\nzinc\nzing\nzingy\nzinnia\nzip\nzip code\nzipped"},{"id":"m038-l2","title":"Z Middle Words","pdfR2Key":"american-pronunciation/m038/pdf-02-part-two-z-middle-words.pdf","audioR2Key":"american-pronunciation/m038/02-part-two-z-middle-words.mp3","audioTitle":"PART TWO Z MIDDLE WORDS","rules":[],"minimalPairs":[],"practiceWords":["banzai","bazaar","blazer","blazon","blizzard","brazen","breezy","business","busy","buzzer","cheesecake","closet","crazy","daisy","dazzle","dessert","deserve","designated","designer","desert","dizzy","doozy","dozen","easy","eczema","enzyme","fizzle","frenzy","frizzy","frozen","fuzzy","gauzy","gazebo","geezer","gizmo","gonzo","guzzle","hazard","hazel","jazzy","kazoo","kwanza","laser","lazy","lizard","losing","mezzo","music"],"practiceSentences":[],"rawPreview":"Z Middle Words\nbanzai\nbazaar\nblazer\nblazon\nblizzard\nbrazen\nbreezy\nbusiness\nbusy\nbuzzer\ncheesecake\ncloset\ncrazy\ndaisy\ndazzle\ndessert\ndeserve\ndesignated\ndesigner\ndesert\ndizzy\ndoozy\ndozen\neasy\neczema\nenzyme\nfizzle"},{"id":"m038-l3","title":"Z End Words","pdfR2Key":"american-pronunciation/m038/pdf-03-part-two-z-end-words.pdf","audioR2Key":"american-pronunciation/m038/03-part-two-z-end-words.mp3","audioTitle":"PART TWO Z END WORDS","rules":[],"minimalPairs":[],"practiceWords":["abuse","advise","always","amuse","arise","arose","axes","bans","bases","because","blues","buzz","cabs","cause","cheese","chose","close","cries","dabs","days","does","dries","ease","eaves","elves","exercise","fizz","flies","fours","fries","fuse","gabs","goes","grams","has","hers","his","hives","hose","house","is","jazz","lens","lives","lose","muse","needs","news"],"practiceSentences":[],"rawPreview":"Z End Words\nabuse (verb)\nadvise (verb)\nalways\namuse\narise\narose\naxes\nbans\nbases\nbecause\nblues\nbuzz\ncabs\ncause\ncheese\nchose\nclose (verb)\ncries\ndabs\ndays\ndoes\ndries\nease\neaves\nelves\nexercise\nfizz"},{"id":"m038-l4","title":"Z Initial Phrases","pdfR2Key":"american-pronunciation/m038/pdf-04-part-two-z-initial-phrases.pdf","audioR2Key":"american-pronunciation/m038/04-part-two-z-initial-phrases.mp3","audioTitle":"PART TWO Z INITIAL PHRASES","rules":[],"minimalPairs":[{"left":"allowed","right":"zones"},{"left":"school","right":"zone"},{"left":"striped","right":"zebra"},{"left":"tiny","right":"zygote"},{"left":"zany","right":"friend"},{"left":"zesty","right":"seasoning"},{"left":"zig","right":"around"},{"left":"zigzag","right":"design"},{"left":"zippy","right":"car"},{"left":"zodiac","right":"sign"},{"left":"zombie","right":"apocalypse"},{"left":"zoned","right":"out"},{"left":"zoning","right":"bylaw"},{"left":"zoomed","right":"around"},{"left":"zucchini","right":"muffin"}],"practiceWords":["allowed","zones","do","it","with","zeal","he","got","zilch","he’s","zealot","has","four","zeds","school","zone","striped","zebra","the","compound","zinc","letter","zed","zinnia","smells","good","tiny","zygote","trip","to","zoo","Zach","did","zigzags","zany","friend","zap","bug","zapped","my","finger","zero","interest","in","zeroes","on","zest","for"],"practiceSentences":["what’s your zip code?"],"rawPreview":"Z Initial Phrases\nallowed zones\ndo it with zeal\nhe got zilch\nhe’s a zealot\nit has four zeds\nschool zone\nstriped zebra\nthe compound zinc\nthe letter zed\nthe zinnia smells good\ntiny zygote\ntrip to the zoo\nwhat’s your zip code?\nZach did zigzags\nzany friend\nzap the bug\nzapped my finger\nzero interest in\nzeroes in on\nzest for life\nzested the lemon\nzests in the recipe\nzesty seasoning\nzig around\nzigzag design\nzip the zipper\nzipped it up"},{"id":"m038-l5","title":"Z Middle Phrases","pdfR2Key":"american-pronunciation/m038/pdf-05-part-two-z-middle-phrases.pdf","audioR2Key":"american-pronunciation/m038/05-part-two-z-end-phrases.mp3","audioTitle":"PART TWO Z END PHRASES","rules":[],"minimalPairs":[{"left":"banzai","right":"tree"},{"left":"bazaar","right":"experience"},{"left":"benzyl","right":"alcohol"},{"left":"blazon","right":"disregard"},{"left":"blue","right":"blazer"},{"left":"brazen","right":"scolding"},{"left":"breezy","right":"day"},{"left":"business","right":"plan"},{"left":"busy","right":"day"},{"left":"buzzer","right":"sounded"},{"left":"Cheesecake","right":"Factory"},{"left":"crazy","right":"friend"},{"left":"daisy","right":"bouquet"},{"left":"designated","right":"driver"},{"left":"designer","right":"bag"},{"left":"dizzy","right":"ride"},{"left":"dozen","right":"eggs"},{"left":"eczema","right":"rash"},{"left":"feeling","right":"woozy"},{"left":"frizzy","right":"hair"},{"left":"frozen","right":"water"},{"left":"fuzzy","right":"bear"},{"left":"hazel","right":"eyes"},{"left":"high","right":"gazebo"},{"left":"hot","right":"dessert"},{"left":"jazzy","right":"band"},{"left":"laser","right":"focus"},{"left":"lazy","right":"days"},{"left":"more","right":"dessert"},{"left":"music","right":"lessons"},{"left":"muzzled","right":"dog"},{"left":"nuzzle","right":"in"},{"left":"old","right":"geezer"},{"left":"ozone","right":"layer"},{"left":"physical","right":"therapy"},{"left":"possess","right":"things"}],"practiceWords":["banzai","tree","bazaar","experience","benzyl","alcohol","biohazard","blazon","disregard","blizzard","of","the","century","blue","blazer","brazen","scolding","breezy","day","business","plan","busy","buzzer","sounded","Cheesecake","Factory","crazy","friend","daisy","bouquet","deserve","lot","designated","driver","designer","bag","dizzy","ride","dozen","eggs","easy","does","it","eczema","rash","feeling","woozy","frizzy"],"practiceSentences":["do it for the results"],"rawPreview":"Z Middle Phrases\nbanzai tree\nbazaar experience\nbenzyl alcohol\nbiohazard\nblazon disregard\nblizzard of the century\nblue blazer\nbrazen scolding\nbreezy day\nbusiness plan\nbusy day\nbuzzer sounded\nCheesecake Factory\ncrazy friend\ndaisy bouquet\ndeserve a lot\ndesignated driver\ndesigner bag\ndizzy ride\ndo it for the results\ndozen eggs\neasy does it\neczema rash\nfeeling woozy\nfrizzy hair\nfrozen water\nfuzzy bear"},{"id":"m038-l6","title":"Z Plurals","pdfR2Key":"american-pronunciation/m038/pdf-06-part-two-z-plurals.pdf","audioR2Key":"american-pronunciation/m038/06-part-two-z-plurals.mp3","audioTitle":"PART TWO Z PLURALS","rules":["If the sound just before the plural “s” is VOICELESS, the plural “s” will continue to be voiceless: It will","If the sound just before the plural \"s\" is VOICED, the plural \"s\" will continue to be voiced: We will","Now, this might sound confusing, and you might be asking why? We add a vowel // with the /z/because","it's a way to separate the /z/ from another sound that is too similar. We might lose the meaning of the"],"minimalPairs":[],"practiceWords":["Rule","grapes","bits","weeks","backs","briefs","baths","cribs","beds","pigs","bells","jars","straws","clams","fans","doves","delays","teethes","wishes","flashes","watches","witches","bridges","judges","slices","classes","blazes"],"practiceSentences":["Pronunciation of “s” pronounced as /s/","When? After VOICELESS sounds.","stay a /s/ (also VOICELESS).","So plural words that end in the voiceless sounds /p/, /t/, /k/, /f/, /θ/ would stay an /s/!","Pronunciation of “s” pronounced as /z/","When? After VOICED sounds.","pronounce the \"s\" as a voiced /z/.","(ALL ARE VOICED) turn into a /z/!","Pronunciation of “s” pronounced as /IZ/","When? After /s/ /z/ “sh” “ch” and “j” sounds.","plural if we don’t do this. So, we wouldn't say \"mass> massss\"; it would be \"masses\" or /mæsIz/."],"rawPreview":"Z Plurals\nPronunciation of “s” pronounced as /s/\nRule #1: /S/\nWhen? After VOICELESS sounds.\nIf the sound just before the plural “s” is VOICELESS, the plural “s” will continue to be voiceless: It will\nstay a /s/ (also VOICELESS).\nSo plural words that end in the voiceless sounds /p/, /t/, /k/, /f/, /θ/ would stay an /s/!\nExamples:\ngrapes /s/\nbits /s/\nweeks /s/\nbacks /s/\nbriefs /s/\nbaths /s/\nPronunciation of “s” pronounced as /z/\nWhen? After VOICED sounds.\nRule #2: /Z/\nIf the sound just before the plural \"s\" is VOICED, the plural \"s\" will continue to be voiced: We will\npronounce the \"s\" as a voiced /z/.\nSo words that end in the voiced sounds /b/, /d/, /g/, /L/, /r/, /w/, /m/, /n/, /v/, /y/,/ð/ and all vowels\n(ALL ARE VOICED) turn into a /z/!\nExamples:\ncribs /z/\nbeds /z/\npigs /z/\nbells /z/\njars /z/\nstraws /z/"},{"id":"m038-l7","title":"Z Initial Sentences","pdfR2Key":"american-pronunciation/m038/pdf-07-part-two-z-initial-sentences.pdf","audioR2Key":"american-pronunciation/m038/07-part-two-z-initial-sentences.mp3","audioTitle":"PART TWO Z INITIAL SENTENCES","rules":["I planted a zone of zinnia flowers in a zigzag formation"],"minimalPairs":[],"practiceWords":[],"practiceSentences":["Zach visited his favorite zebra at the zoo","There were zero zucchinis in Zoe’s garden"],"rawPreview":"Z Initial Sentences\nZach visited his favorite zebra at the zoo\nThere were zero zucchinis in Zoe’s garden\nI planted a zone of zinnia flowers in a zigzag formation"},{"id":"m038-l8","title":"Z Middle Sentences","pdfR2Key":"american-pronunciation/m038/pdf-08-part-two-z-middle-sentences.pdf","audioR2Key":"american-pronunciation/m038/08-part-two-z-middle-sentences.mp3","audioTitle":"PART TWO Z MIDDLE SENTENCES","rules":[],"minimalPairs":[],"practiceWords":[],"practiceSentences":["I raised a lazy lizard that is never busy","Daisy had cheesecake for dessert on Thursday","On Wednesday, my daughter played music all day","My cousin did puzzles and crafts with scissors"],"rawPreview":"Z Middle Sentences\nI raised a lazy lizard that is never busy\nDaisy had cheesecake for dessert on Thursday\nOn Wednesday, my daughter played music all day\nMy cousin did puzzles and crafts with scissors"},{"id":"m038-l9","title":"Z End Phrases & Sentences","pdfR2Key":"american-pronunciation/m038/pdf-09-part-two-z-end-phrases-and-sentences.pdf","audioR2Key":"american-pronunciation/m038/09-part-two-z-end-phrases-and-sentences.mp3","audioTitle":"PART TWO Z END PHRASES AND SENTENCES","rules":["Underlined “s’s” are pronounced as /z/, all other “s’s” will remain pronounced as /s/"],"minimalPairs":[{"left":"baked","right":"beans"},{"left":"worker","right":"bees"},{"left":"say","right":"cheese"},{"left":"fresh","right":"cookies"},{"left":"two","right":"dogs"},{"left":"exercise","right":"outside"},{"left":"babies’","right":"fingers"},{"left":"potted","right":"flowers"},{"left":"wear","right":"glasses"},{"left":"garden","right":"hose"},{"left":"car","right":"keys"},{"left":"grab","right":"knees"},{"left":"small","right":"nose"},{"left":"soft","right":"pillows"},{"left":"say","right":"please"},{"left":"three","right":"tacos"}],"practiceWords":["baked","beans","worker","bees","say","cheese","fresh","cookies","two","dogs","exercise","outside","babies’","fingers","potted","flowers","wear","glasses","garden","hose","car","keys","grab","knees","small","nose","soft","pillows","please","win","the","prize","going","to","sneeze","three","tacos","It","is","his","was","We","won","They","own","Allergies","made","him"],"practiceSentences":["The team won two prizes","It is polite to say please","He always forgets those pens of his","He is always with his friends","He is talking to the contractors and engineers","She is wise to make sales with her customers","He likes his cookies fresh","He ordered a plate of tacos","He’s always losing his car keys","His glasses helped him see","I have a couple of proposals that have deadlines","It is because she was happy","Melt the cheese so we can dip chips in it","Please clean up those cheese crumbs off the stairs","She is holding her knees","She is pointing to her nose","That is a big stack of pillows","The baby’s fingers were so tiny","The potted flowers were colorful","The worker bees make honeycombs","They decided to exercise outside","They served beans at the picnic","Those things are expected in this place","Use the hose to wash your car","Who knows if he was in his thirties or if he’s lying","My eyes were in a daze","I looked at the pies two times","We are big fans of oldies music","Please put the girls’ three bags in the closet","The computers in the offices were all replaced","She always practices after she finishes her exercises","She always places her tambourines in the same place"],"rawPreview":"Z End Phrases & Sentences\nPhrases:\nUnderlined “s’s” are pronounced as /z/, all other “s’s” will remain pronounced as /s/\nbaked beans\nworker bees\nsay cheese\nfresh cookies\ntwo dogs\nexercise outside\nbabies’ fingers\npotted flowers\nwear glasses\ngarden hose\ncar keys\ngrab knees\nsmall nose\nsoft pillows\nsay please\nwin the prize\ngoing to sneeze\nthree tacos\nSentences:\nIt is his\nIt was his\nWe won the prize\nThe team won two prizes\nThey own two dogs\nIt is polite to say please"}],"extraAudio":[]}
+{
+  "id": "m038",
+  "order": 39,
+  "folderName": "38 Z SOUNDS",
+  "title": "Z SOUNDS",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m038-v1",
+      "title": "z sound",
+      "r2Key": "american-pronunciation/m038/video-01-z-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m038-l1",
+      "title": "Z Initial Words",
+      "pdfR2Key": "american-pronunciation/m038/pdf-01-part-two-z-initial-words.pdf",
+      "audioR2Key": "american-pronunciation/m038/01-part-two-z-initial-words.mp3",
+      "audioTitle": "PART TWO Z INITIAL WORDS",
+      "rules": [],
+      "minimalPairs": [
+        {
+          "left": "zip",
+          "right": "code"
+        }
+      ],
+      "practiceWords": [
+        "Zach",
+        "zag",
+        "zany",
+        "zap",
+        "zapped",
+        "zappy",
+        "zeal",
+        "zebra",
+        "zebu",
+        "zed",
+        "zenith",
+        "zephyr",
+        "zero",
+        "zest",
+        "zested",
+        "zesty",
+        "zig",
+        "zigged",
+        "zigzag",
+        "zilch",
+        "zinc",
+        "zing",
+        "zingy",
+        "zinnia",
+        "zip",
+        "code",
+        "zipped",
+        "zipper",
+        "zippy",
+        "zit",
+        "zodiac",
+        "zombie",
+        "zone",
+        "zoned",
+        "zoning",
+        "zonk",
+        "zoo",
+        "zoom",
+        "zoomed",
+        "zucchini",
+        "zygote"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "Z Initial Words\nZach\nzag\nzany\nzap\nzapped\nzappy\nzeal\nzebra\nzebu\nzed\nzenith\nzephyr\nzero\nzest\nzested\nzesty\nzig\nzigged\nzigzag\nzilch\nzinc\nzing\nzingy\nzinnia\nzip\nzip code\nzipped",
+      "audioSync": [
+        {
+          "t": 7.15,
+          "e": 7.88,
+          "keys": [
+            "pair-0-left",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 9.87,
+          "e": 10.78,
+          "keys": [
+            "pair-0-right",
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 12.7,
+          "e": 13.5,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 15.56,
+          "e": 16.25,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 18.36,
+          "e": 19.28,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.45,
+          "e": 22.27,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 24.41,
+          "e": 25.22,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 27.57,
+          "e": 28.27,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 30.31,
+          "e": 31.24,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 33.26,
+          "e": 34.0,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 36.11,
+          "e": 36.86,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.96,
+          "e": 39.73,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 41.88,
+          "e": 42.83,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 44.82,
+          "e": 45.79,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.13,
+          "e": 49.22,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 51.64,
+          "e": 52.71,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 54.7,
+          "e": 55.54,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 57.8,
+          "e": 58.86,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 61.17,
+          "e": 62.57,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 64.7,
+          "e": 65.66,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 67.68,
+          "e": 68.45,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 70.68,
+          "e": 71.62,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 73.85,
+          "e": 74.65,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 77.1,
+          "e": 78.11,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 80.36,
+          "e": 80.99,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 83.31,
+          "e": 84.48,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 86.43,
+          "e": 87.34,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 89.65,
+          "e": 90.54,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 92.77,
+          "e": 93.65,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 95.93,
+          "e": 96.68,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 99.1,
+          "e": 100.09,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 102.23,
+          "e": 103.08,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 105.35,
+          "e": 106.3,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 108.66,
+          "e": 109.73,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 111.89,
+          "e": 112.96,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.07,
+          "e": 115.88,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 118.15,
+          "e": 118.97,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 121.22,
+          "e": 122.12,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 124.29,
+          "e": 125.4,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.74,
+          "e": 128.78,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 131.0,
+          "e": 132.06,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m038-l2",
+      "title": "Z Middle Words",
+      "pdfR2Key": "american-pronunciation/m038/pdf-02-part-two-z-middle-words.pdf",
+      "audioR2Key": "american-pronunciation/m038/02-part-two-z-middle-words.mp3",
+      "audioTitle": "PART TWO Z MIDDLE WORDS",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "banzai",
+        "bazaar",
+        "blazer",
+        "blazon",
+        "blizzard",
+        "brazen",
+        "breezy",
+        "business",
+        "busy",
+        "buzzer",
+        "cheesecake",
+        "closet",
+        "crazy",
+        "daisy",
+        "dazzle",
+        "dessert",
+        "deserve",
+        "designated",
+        "designer",
+        "desert",
+        "dizzy",
+        "doozy",
+        "dozen",
+        "easy",
+        "eczema",
+        "enzyme",
+        "fizzle",
+        "frenzy",
+        "frizzy",
+        "frozen",
+        "fuzzy",
+        "gauzy",
+        "gazebo",
+        "geezer",
+        "gizmo",
+        "gonzo",
+        "guzzle",
+        "hazard",
+        "hazel",
+        "jazzy",
+        "kazoo",
+        "kwanza",
+        "laser",
+        "lazy",
+        "lizard",
+        "losing",
+        "mezzo",
+        "music"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "Z Middle Words\nbanzai\nbazaar\nblazer\nblazon\nblizzard\nbrazen\nbreezy\nbusiness\nbusy\nbuzzer\ncheesecake\ncloset\ncrazy\ndaisy\ndazzle\ndessert\ndeserve\ndesignated\ndesigner\ndesert\ndizzy\ndoozy\ndozen\neasy\neczema\nenzyme\nfizzle",
+      "audioSync": [
+        {
+          "t": 7.57,
+          "e": 13.16,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 14.15,
+          "e": 19.74,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 20.73,
+          "e": 26.32,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 27.31,
+          "e": 32.9,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 33.89,
+          "e": 39.48,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 40.47,
+          "e": 46.06,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 47.05,
+          "e": 52.64,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 53.63,
+          "e": 59.22,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 60.21,
+          "e": 65.8,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 66.79,
+          "e": 72.38,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 73.37,
+          "e": 78.96,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 79.95,
+          "e": 85.54,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 86.53,
+          "e": 92.12,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 93.1,
+          "e": 98.7,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 99.68,
+          "e": 105.28,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 106.26,
+          "e": 111.86,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 112.84,
+          "e": 118.44,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 119.42,
+          "e": 125.02,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 126.0,
+          "e": 131.6,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 132.58,
+          "e": 138.17,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 139.16,
+          "e": 144.75,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 145.74,
+          "e": 151.33,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 152.32,
+          "e": 157.91,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 158.9,
+          "e": 164.49,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 165.48,
+          "e": 171.07,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 172.06,
+          "e": 177.65,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 178.64,
+          "e": 184.23,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 185.22,
+          "e": 190.81,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 191.8,
+          "e": 197.39,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 198.38,
+          "e": 203.97,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.96,
+          "e": 210.55,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 211.54,
+          "e": 217.13,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 218.12,
+          "e": 223.71,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 224.7,
+          "e": 230.29,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 231.28,
+          "e": 236.87,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 237.86,
+          "e": 243.45,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 244.44,
+          "e": 250.03,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 251.01,
+          "e": 256.61,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 257.59,
+          "e": 263.19,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 264.17,
+          "e": 269.77,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 270.75,
+          "e": 276.35,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 277.33,
+          "e": 282.93,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 283.91,
+          "e": 289.51,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 290.49,
+          "e": 296.08,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 297.07,
+          "e": 302.66,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 303.65,
+          "e": 309.24,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 310.23,
+          "e": 315.82,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 316.81,
+          "e": 322.4,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m038-l3",
+      "title": "Z End Words",
+      "pdfR2Key": "american-pronunciation/m038/pdf-03-part-two-z-end-words.pdf",
+      "audioR2Key": "american-pronunciation/m038/03-part-two-z-end-words.mp3",
+      "audioTitle": "PART TWO Z END WORDS",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "abuse",
+        "advise",
+        "always",
+        "amuse",
+        "arise",
+        "arose",
+        "axes",
+        "bans",
+        "bases",
+        "because",
+        "blues",
+        "buzz",
+        "cabs",
+        "cause",
+        "cheese",
+        "chose",
+        "close",
+        "cries",
+        "dabs",
+        "days",
+        "does",
+        "dries",
+        "ease",
+        "eaves",
+        "elves",
+        "exercise",
+        "fizz",
+        "flies",
+        "fours",
+        "fries",
+        "fuse",
+        "gabs",
+        "goes",
+        "grams",
+        "has",
+        "hers",
+        "his",
+        "hives",
+        "hose",
+        "house",
+        "is",
+        "jazz",
+        "lens",
+        "lives",
+        "lose",
+        "muse",
+        "needs",
+        "news"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "Z End Words\nabuse (verb)\nadvise (verb)\nalways\namuse\narise\narose\naxes\nbans\nbases\nbecause\nblues\nbuzz\ncabs\ncause\ncheese\nchose\nclose (verb)\ncries\ndabs\ndays\ndoes\ndries\nease\neaves\nelves\nexercise\nfizz",
+      "audioSync": [
+        {
+          "t": 7.51,
+          "e": 13.46,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 14.51,
+          "e": 20.46,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.51,
+          "e": 27.46,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 28.51,
+          "e": 34.46,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.51,
+          "e": 41.46,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.51,
+          "e": 48.46,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 49.51,
+          "e": 55.46,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 56.51,
+          "e": 62.46,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 63.51,
+          "e": 69.46,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 70.51,
+          "e": 76.46,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 77.51,
+          "e": 83.46,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 84.51,
+          "e": 90.46,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 91.51,
+          "e": 97.46,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 98.51,
+          "e": 104.46,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 105.51,
+          "e": 111.46,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 112.51,
+          "e": 118.46,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 119.51,
+          "e": 125.46,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 126.51,
+          "e": 132.46,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 133.51,
+          "e": 139.46,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 140.51,
+          "e": 146.46,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 147.51,
+          "e": 153.46,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 154.51,
+          "e": 160.46,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 161.51,
+          "e": 167.46,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 168.51,
+          "e": 174.46,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 175.5,
+          "e": 181.45,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 182.5,
+          "e": 188.45,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 189.5,
+          "e": 195.45,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 196.5,
+          "e": 202.45,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 203.5,
+          "e": 209.45,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 210.5,
+          "e": 216.45,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 217.5,
+          "e": 223.45,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 224.5,
+          "e": 230.45,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 231.5,
+          "e": 237.45,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 238.5,
+          "e": 244.45,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 245.5,
+          "e": 251.45,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 252.5,
+          "e": 258.45,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 259.5,
+          "e": 265.45,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 266.5,
+          "e": 272.45,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 273.5,
+          "e": 279.45,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 280.5,
+          "e": 286.45,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 287.5,
+          "e": 293.45,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 294.5,
+          "e": 300.45,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 301.5,
+          "e": 307.45,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 308.5,
+          "e": 314.45,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 315.5,
+          "e": 321.45,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 322.5,
+          "e": 328.45,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 329.5,
+          "e": 335.45,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 336.5,
+          "e": 342.45,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        }
+      ]
+    },
+    {
+      "id": "m038-l4",
+      "title": "Z Initial Phrases",
+      "pdfR2Key": "american-pronunciation/m038/pdf-04-part-two-z-initial-phrases.pdf",
+      "audioR2Key": "american-pronunciation/m038/04-part-two-z-initial-phrases.mp3",
+      "audioTitle": "PART TWO Z INITIAL PHRASES",
+      "rules": [],
+      "minimalPairs": [
+        {
+          "left": "allowed",
+          "right": "zones"
+        },
+        {
+          "left": "school",
+          "right": "zone"
+        },
+        {
+          "left": "striped",
+          "right": "zebra"
+        },
+        {
+          "left": "tiny",
+          "right": "zygote"
+        },
+        {
+          "left": "zany",
+          "right": "friend"
+        },
+        {
+          "left": "zesty",
+          "right": "seasoning"
+        },
+        {
+          "left": "zig",
+          "right": "around"
+        },
+        {
+          "left": "zigzag",
+          "right": "design"
+        },
+        {
+          "left": "zippy",
+          "right": "car"
+        },
+        {
+          "left": "zodiac",
+          "right": "sign"
+        },
+        {
+          "left": "zombie",
+          "right": "apocalypse"
+        },
+        {
+          "left": "zoned",
+          "right": "out"
+        },
+        {
+          "left": "zoning",
+          "right": "bylaw"
+        },
+        {
+          "left": "zoomed",
+          "right": "around"
+        },
+        {
+          "left": "zucchini",
+          "right": "muffin"
+        }
+      ],
+      "practiceWords": [
+        "allowed",
+        "zones",
+        "do",
+        "it",
+        "with",
+        "zeal",
+        "he",
+        "got",
+        "zilch",
+        "he’s",
+        "zealot",
+        "has",
+        "four",
+        "zeds",
+        "school",
+        "zone",
+        "striped",
+        "zebra",
+        "the",
+        "compound",
+        "zinc",
+        "letter",
+        "zed",
+        "zinnia",
+        "smells",
+        "good",
+        "tiny",
+        "zygote",
+        "trip",
+        "to",
+        "zoo",
+        "Zach",
+        "did",
+        "zigzags",
+        "zany",
+        "friend",
+        "zap",
+        "bug",
+        "zapped",
+        "my",
+        "finger",
+        "zero",
+        "interest",
+        "in",
+        "zeroes",
+        "on",
+        "zest",
+        "for"
+      ],
+      "practiceSentences": [
+        "what’s your zip code?"
+      ],
+      "rawPreview": "Z Initial Phrases\nallowed zones\ndo it with zeal\nhe got zilch\nhe’s a zealot\nit has four zeds\nschool zone\nstriped zebra\nthe compound zinc\nthe letter zed\nthe zinnia smells good\ntiny zygote\ntrip to the zoo\nwhat’s your zip code?\nZach did zigzags\nzany friend\nzap the bug\nzapped my finger\nzero interest in\nzeroes in on\nzest for life\nzested the lemon\nzests in the recipe\nzesty seasoning\nzig around\nzigzag design\nzip the zipper\nzipped it up",
+      "audioSync": [
+        {
+          "t": 3.94,
+          "e": 6.39,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 6.82,
+          "e": 9.27,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 9.7,
+          "e": 12.15,
+          "keys": [
+            "pair-1-left",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 12.58,
+          "e": 15.03,
+          "keys": [
+            "pair-1-right",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 15.46,
+          "e": 17.91,
+          "keys": [
+            "pair-2-left",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 18.34,
+          "e": 20.79,
+          "keys": [
+            "pair-2-right",
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.22,
+          "e": 23.67,
+          "keys": [
+            "pair-3-left",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 24.1,
+          "e": 26.55,
+          "keys": [
+            "pair-3-right",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 26.98,
+          "e": 29.43,
+          "keys": [
+            "pair-4-left",
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 29.86,
+          "e": 32.31,
+          "keys": [
+            "pair-4-right",
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 32.74,
+          "e": 35.19,
+          "keys": [
+            "pair-5-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.62,
+          "e": 38.07,
+          "keys": [
+            "pair-5-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.5,
+          "e": 40.95,
+          "keys": [
+            "pair-6-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 41.38,
+          "e": 43.83,
+          "keys": [
+            "pair-6-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 44.26,
+          "e": 46.71,
+          "keys": [
+            "pair-7-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 47.14,
+          "e": 49.59,
+          "keys": [
+            "pair-7-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 50.02,
+          "e": 52.47,
+          "keys": [
+            "pair-8-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 52.9,
+          "e": 55.35,
+          "keys": [
+            "pair-8-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 55.79,
+          "e": 58.23,
+          "keys": [
+            "pair-9-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 58.67,
+          "e": 61.11,
+          "keys": [
+            "pair-9-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 61.55,
+          "e": 63.99,
+          "keys": [
+            "pair-10-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 64.43,
+          "e": 66.87,
+          "keys": [
+            "pair-10-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 67.31,
+          "e": 69.75,
+          "keys": [
+            "pair-11-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 70.19,
+          "e": 72.63,
+          "keys": [
+            "pair-11-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 73.07,
+          "e": 75.52,
+          "keys": [
+            "pair-12-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 75.95,
+          "e": 78.4,
+          "keys": [
+            "pair-12-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 78.83,
+          "e": 81.28,
+          "keys": [
+            "pair-13-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 81.71,
+          "e": 84.16,
+          "keys": [
+            "pair-13-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 84.59,
+          "e": 87.04,
+          "keys": [
+            "pair-14-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 87.47,
+          "e": 89.92,
+          "keys": [
+            "pair-14-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 90.35,
+          "e": 92.8,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 93.23,
+          "e": 95.68,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 96.11,
+          "e": 98.56,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 98.99,
+          "e": 101.44,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 101.87,
+          "e": 104.32,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 104.75,
+          "e": 107.2,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 107.63,
+          "e": 110.08,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 110.51,
+          "e": 112.96,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 113.39,
+          "e": 115.84,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 116.27,
+          "e": 118.72,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 119.15,
+          "e": 121.6,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 122.03,
+          "e": 124.48,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 124.91,
+          "e": 127.36,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.79,
+          "e": 130.24,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 130.67,
+          "e": 133.12,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 133.55,
+          "e": 136.0,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 136.43,
+          "e": 138.88,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 139.31,
+          "e": 141.76,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 142.19,
+          "e": 144.64,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 145.07,
+          "e": 147.52,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 147.95,
+          "e": 150.4,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 150.83,
+          "e": 153.28,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 153.72,
+          "e": 156.16,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 156.6,
+          "e": 159.04,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 159.48,
+          "e": 161.92,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 162.36,
+          "e": 164.8,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 165.24,
+          "e": 167.68,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 168.12,
+          "e": 170.56,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 171.0,
+          "e": 173.45,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 173.88,
+          "e": 176.33,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 176.76,
+          "e": 179.21,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 179.64,
+          "e": 182.09,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 182.52,
+          "e": 184.97,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 185.4,
+          "e": 187.85,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 188.28,
+          "e": 190.73,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 191.16,
+          "e": 193.61,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 194.04,
+          "e": 196.49,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 196.92,
+          "e": 199.37,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 199.8,
+          "e": 202.25,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    },
+    {
+      "id": "m038-l5",
+      "title": "Z Middle Phrases",
+      "pdfR2Key": "american-pronunciation/m038/pdf-05-part-two-z-middle-phrases.pdf",
+      "audioR2Key": "american-pronunciation/m038/05-part-two-z-end-phrases.mp3",
+      "audioTitle": "PART TWO Z END PHRASES",
+      "rules": [],
+      "minimalPairs": [
+        {
+          "left": "banzai",
+          "right": "tree"
+        },
+        {
+          "left": "bazaar",
+          "right": "experience"
+        },
+        {
+          "left": "benzyl",
+          "right": "alcohol"
+        },
+        {
+          "left": "blazon",
+          "right": "disregard"
+        },
+        {
+          "left": "blue",
+          "right": "blazer"
+        },
+        {
+          "left": "brazen",
+          "right": "scolding"
+        },
+        {
+          "left": "breezy",
+          "right": "day"
+        },
+        {
+          "left": "business",
+          "right": "plan"
+        },
+        {
+          "left": "busy",
+          "right": "day"
+        },
+        {
+          "left": "buzzer",
+          "right": "sounded"
+        },
+        {
+          "left": "Cheesecake",
+          "right": "Factory"
+        },
+        {
+          "left": "crazy",
+          "right": "friend"
+        },
+        {
+          "left": "daisy",
+          "right": "bouquet"
+        },
+        {
+          "left": "designated",
+          "right": "driver"
+        },
+        {
+          "left": "designer",
+          "right": "bag"
+        },
+        {
+          "left": "dizzy",
+          "right": "ride"
+        },
+        {
+          "left": "dozen",
+          "right": "eggs"
+        },
+        {
+          "left": "eczema",
+          "right": "rash"
+        },
+        {
+          "left": "feeling",
+          "right": "woozy"
+        },
+        {
+          "left": "frizzy",
+          "right": "hair"
+        },
+        {
+          "left": "frozen",
+          "right": "water"
+        },
+        {
+          "left": "fuzzy",
+          "right": "bear"
+        },
+        {
+          "left": "hazel",
+          "right": "eyes"
+        },
+        {
+          "left": "high",
+          "right": "gazebo"
+        },
+        {
+          "left": "hot",
+          "right": "dessert"
+        },
+        {
+          "left": "jazzy",
+          "right": "band"
+        },
+        {
+          "left": "laser",
+          "right": "focus"
+        },
+        {
+          "left": "lazy",
+          "right": "days"
+        },
+        {
+          "left": "more",
+          "right": "dessert"
+        },
+        {
+          "left": "music",
+          "right": "lessons"
+        },
+        {
+          "left": "muzzled",
+          "right": "dog"
+        },
+        {
+          "left": "nuzzle",
+          "right": "in"
+        },
+        {
+          "left": "old",
+          "right": "geezer"
+        },
+        {
+          "left": "ozone",
+          "right": "layer"
+        },
+        {
+          "left": "physical",
+          "right": "therapy"
+        },
+        {
+          "left": "possess",
+          "right": "things"
+        }
+      ],
+      "practiceWords": [
+        "banzai",
+        "tree",
+        "bazaar",
+        "experience",
+        "benzyl",
+        "alcohol",
+        "biohazard",
+        "blazon",
+        "disregard",
+        "blizzard",
+        "of",
+        "the",
+        "century",
+        "blue",
+        "blazer",
+        "brazen",
+        "scolding",
+        "breezy",
+        "day",
+        "business",
+        "plan",
+        "busy",
+        "buzzer",
+        "sounded",
+        "Cheesecake",
+        "Factory",
+        "crazy",
+        "friend",
+        "daisy",
+        "bouquet",
+        "deserve",
+        "lot",
+        "designated",
+        "driver",
+        "designer",
+        "bag",
+        "dizzy",
+        "ride",
+        "dozen",
+        "eggs",
+        "easy",
+        "does",
+        "it",
+        "eczema",
+        "rash",
+        "feeling",
+        "woozy",
+        "frizzy"
+      ],
+      "practiceSentences": [
+        "do it for the results"
+      ],
+      "rawPreview": "Z Middle Phrases\nbanzai tree\nbazaar experience\nbenzyl alcohol\nbiohazard\nblazon disregard\nblizzard of the century\nblue blazer\nbrazen scolding\nbreezy day\nbusiness plan\nbusy day\nbuzzer sounded\nCheesecake Factory\ncrazy friend\ndaisy bouquet\ndeserve a lot\ndesignated driver\ndesigner bag\ndizzy ride\ndo it for the results\ndozen eggs\neasy does it\neczema rash\nfeeling woozy\nfrizzy hair\nfrozen water\nfuzzy bear",
+      "audioSync": [
+        {
+          "t": 2.52,
+          "e": 6.84,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 7.6,
+          "e": 11.92,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 12.69,
+          "e": 17.01,
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 17.77,
+          "e": 22.09,
+          "keys": [
+            "pair-1-right",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 22.85,
+          "e": 27.17,
+          "keys": [
+            "pair-2-left",
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 27.94,
+          "e": 32.26,
+          "keys": [
+            "pair-2-right",
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 33.02,
+          "e": 37.34,
+          "keys": [
+            "pair-3-left",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.1,
+          "e": 42.42,
+          "keys": [
+            "pair-3-right",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.19,
+          "e": 47.51,
+          "keys": [
+            "pair-4-left",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.27,
+          "e": 52.59,
+          "keys": [
+            "pair-4-right",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 53.35,
+          "e": 57.67,
+          "keys": [
+            "pair-5-left",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 58.44,
+          "e": 62.76,
+          "keys": [
+            "pair-5-right",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 63.52,
+          "e": 67.84,
+          "keys": [
+            "pair-6-left",
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 68.6,
+          "e": 72.92,
+          "keys": [
+            "pair-6-right",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 73.69,
+          "e": 78.01,
+          "keys": [
+            "pair-7-left",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 78.77,
+          "e": 83.09,
+          "keys": [
+            "pair-7-right",
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 83.85,
+          "e": 88.17,
+          "keys": [
+            "pair-8-left",
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 88.94,
+          "e": 93.26,
+          "keys": [
+            "pair-8-right",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 94.02,
+          "e": 98.34,
+          "keys": [
+            "pair-9-left",
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 99.1,
+          "e": 103.42,
+          "keys": [
+            "pair-9-right",
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 104.19,
+          "e": 108.51,
+          "keys": [
+            "pair-10-left",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.27,
+          "e": 113.59,
+          "keys": [
+            "pair-10-right",
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 114.35,
+          "e": 118.68,
+          "keys": [
+            "pair-11-left",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 119.44,
+          "e": 123.76,
+          "keys": [
+            "pair-11-right",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 124.52,
+          "e": 128.84,
+          "keys": [
+            "pair-12-left",
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 129.6,
+          "e": 133.93,
+          "keys": [
+            "pair-12-right",
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 134.69,
+          "e": 139.01,
+          "keys": [
+            "pair-13-left",
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 139.77,
+          "e": 144.09,
+          "keys": [
+            "pair-13-right",
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 144.85,
+          "e": 149.18,
+          "keys": [
+            "pair-14-left",
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 149.94,
+          "e": 154.26,
+          "keys": [
+            "pair-14-right",
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 155.02,
+          "e": 159.34,
+          "keys": [
+            "pair-15-left",
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 160.1,
+          "e": 164.43,
+          "keys": [
+            "pair-15-right",
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 165.19,
+          "e": 169.51,
+          "keys": [
+            "pair-16-left",
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 170.27,
+          "e": 174.59,
+          "keys": [
+            "pair-16-right",
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 175.35,
+          "e": 179.68,
+          "keys": [
+            "pair-17-left",
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 180.44,
+          "e": 184.76,
+          "keys": [
+            "pair-17-right",
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 185.52,
+          "e": 189.84,
+          "keys": [
+            "pair-18-left",
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 190.6,
+          "e": 194.93,
+          "keys": [
+            "pair-18-right",
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 195.69,
+          "e": 200.01,
+          "keys": [
+            "pair-19-left",
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 200.77,
+          "e": 205.09,
+          "keys": [
+            "pair-19-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 205.85,
+          "e": 210.18,
+          "keys": [
+            "pair-20-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 210.94,
+          "e": 215.26,
+          "keys": [
+            "pair-20-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 216.02,
+          "e": 220.34,
+          "keys": [
+            "pair-21-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 221.11,
+          "e": 225.43,
+          "keys": [
+            "pair-21-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 226.19,
+          "e": 230.51,
+          "keys": [
+            "pair-22-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 231.27,
+          "e": 235.59,
+          "keys": [
+            "pair-22-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 236.36,
+          "e": 240.68,
+          "keys": [
+            "pair-23-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 241.44,
+          "e": 245.76,
+          "keys": [
+            "pair-23-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 246.52,
+          "e": 250.84,
+          "keys": [
+            "pair-24-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 251.61,
+          "e": 255.93,
+          "keys": [
+            "pair-24-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 256.69,
+          "e": 261.01,
+          "keys": [
+            "pair-25-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 261.77,
+          "e": 266.09,
+          "keys": [
+            "pair-25-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 266.86,
+          "e": 271.18,
+          "keys": [
+            "pair-26-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 271.94,
+          "e": 276.26,
+          "keys": [
+            "pair-26-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 277.02,
+          "e": 281.34,
+          "keys": [
+            "pair-27-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 282.11,
+          "e": 286.43,
+          "keys": [
+            "pair-27-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 287.19,
+          "e": 291.51,
+          "keys": [
+            "pair-28-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 292.27,
+          "e": 296.59,
+          "keys": [
+            "pair-28-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 297.36,
+          "e": 301.68,
+          "keys": [
+            "pair-29-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 302.44,
+          "e": 306.76,
+          "keys": [
+            "pair-29-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 307.52,
+          "e": 311.84,
+          "keys": [
+            "pair-30-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 312.61,
+          "e": 316.93,
+          "keys": [
+            "pair-30-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 317.69,
+          "e": 322.01,
+          "keys": [
+            "pair-31-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 322.77,
+          "e": 327.09,
+          "keys": [
+            "pair-31-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 327.86,
+          "e": 332.18,
+          "keys": [
+            "pair-32-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 332.94,
+          "e": 337.26,
+          "keys": [
+            "pair-32-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 338.02,
+          "e": 342.34,
+          "keys": [
+            "pair-33-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 343.11,
+          "e": 347.43,
+          "keys": [
+            "pair-33-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 348.19,
+          "e": 352.51,
+          "keys": [
+            "pair-34-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 353.27,
+          "e": 357.59,
+          "keys": [
+            "pair-34-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 358.36,
+          "e": 362.68,
+          "keys": [
+            "pair-35-left"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 363.44,
+          "e": 367.76,
+          "keys": [
+            "pair-35-right"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 368.52,
+          "e": 372.84,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 373.61,
+          "e": 377.93,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 378.69,
+          "e": 383.01,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 383.77,
+          "e": 388.09,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 388.86,
+          "e": 393.18,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 393.94,
+          "e": 398.26,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 399.02,
+          "e": 403.34,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 404.11,
+          "e": 408.43,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 409.19,
+          "e": 413.51,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 414.27,
+          "e": 418.59,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 419.36,
+          "e": 423.68,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    },
+    {
+      "id": "m038-l6",
+      "title": "Z Plurals",
+      "pdfR2Key": "american-pronunciation/m038/pdf-06-part-two-z-plurals.pdf",
+      "audioR2Key": "american-pronunciation/m038/06-part-two-z-plurals.mp3",
+      "audioTitle": "PART TWO Z PLURALS",
+      "rules": [
+        "If the sound just before the plural “s” is VOICELESS, the plural “s” will continue to be voiceless: It will",
+        "If the sound just before the plural \"s\" is VOICED, the plural \"s\" will continue to be voiced: We will",
+        "Now, this might sound confusing, and you might be asking why? We add a vowel // with the /z/because",
+        "it's a way to separate the /z/ from another sound that is too similar. We might lose the meaning of the"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [
+        "Rule",
+        "grapes",
+        "bits",
+        "weeks",
+        "backs",
+        "briefs",
+        "baths",
+        "cribs",
+        "beds",
+        "pigs",
+        "bells",
+        "jars",
+        "straws",
+        "clams",
+        "fans",
+        "doves",
+        "delays",
+        "teethes",
+        "wishes",
+        "flashes",
+        "watches",
+        "witches",
+        "bridges",
+        "judges",
+        "slices",
+        "classes",
+        "blazes"
+      ],
+      "practiceSentences": [
+        "Pronunciation of “s” pronounced as /s/",
+        "When? After VOICELESS sounds.",
+        "stay a /s/ (also VOICELESS).",
+        "So plural words that end in the voiceless sounds /p/, /t/, /k/, /f/, /θ/ would stay an /s/!",
+        "Pronunciation of “s” pronounced as /z/",
+        "When? After VOICED sounds.",
+        "pronounce the \"s\" as a voiced /z/.",
+        "(ALL ARE VOICED) turn into a /z/!",
+        "Pronunciation of “s” pronounced as /IZ/",
+        "When? After /s/ /z/ “sh” “ch” and “j” sounds.",
+        "plural if we don’t do this. So, we wouldn't say \"mass> massss\"; it would be \"masses\" or /mæsIz/."
+      ],
+      "rawPreview": "Z Plurals\nPronunciation of “s” pronounced as /s/\nRule #1: /S/\nWhen? After VOICELESS sounds.\nIf the sound just before the plural “s” is VOICELESS, the plural “s” will continue to be voiceless: It will\nstay a /s/ (also VOICELESS).\nSo plural words that end in the voiceless sounds /p/, /t/, /k/, /f/, /θ/ would stay an /s/!\nExamples:\ngrapes /s/\nbits /s/\nweeks /s/\nbacks /s/\nbriefs /s/\nbaths /s/\nPronunciation of “s” pronounced as /z/\nWhen? After VOICED sounds.\nRule #2: /Z/\nIf the sound just before the plural \"s\" is VOICED, the plural \"s\" will continue to be voiced: We will\npronounce the \"s\" as a voiced /z/.\nSo words that end in the voiced sounds /b/, /d/, /g/, /L/, /r/, /w/, /m/, /n/, /v/, /y/,/ð/ and all vowels\n(ALL ARE VOICED) turn into a /z/!\nExamples:\ncribs /z/\nbeds /z/\npigs /z/\nbells /z/\njars /z/\nstraws /z/",
+      "audioSync": [
+        {
+          "t": 4.23,
+          "e": 12.33,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 13.76,
+          "e": 21.86,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 23.29,
+          "e": 31.39,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 32.82,
+          "e": 40.92,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.35,
+          "e": 50.45,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 51.88,
+          "e": 59.98,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 61.41,
+          "e": 69.51,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 70.94,
+          "e": 79.04,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 80.47,
+          "e": 88.58,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 90.0,
+          "e": 98.11,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 99.54,
+          "e": 107.64,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.07,
+          "e": 117.17,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 118.6,
+          "e": 126.7,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 128.13,
+          "e": 136.23,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 137.66,
+          "e": 145.76,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 147.19,
+          "e": 155.29,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 156.72,
+          "e": 164.82,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 166.25,
+          "e": 174.35,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 175.78,
+          "e": 183.88,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 185.31,
+          "e": 193.41,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 194.84,
+          "e": 202.94,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.37,
+          "e": 212.47,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 213.9,
+          "e": 222.0,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 223.43,
+          "e": 231.53,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 232.96,
+          "e": 241.06,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 242.49,
+          "e": 250.59,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 252.02,
+          "e": 260.12,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 261.55,
+          "e": 269.66,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 271.08,
+          "e": 279.19,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 280.62,
+          "e": 288.72,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 290.15,
+          "e": 298.25,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 299.68,
+          "e": 307.78,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 309.21,
+          "e": 317.31,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 318.74,
+          "e": 326.84,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 328.27,
+          "e": 336.37,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 337.8,
+          "e": 345.9,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 347.33,
+          "e": 355.43,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 356.86,
+          "e": 364.96,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    },
+    {
+      "id": "m038-l7",
+      "title": "Z Initial Sentences",
+      "pdfR2Key": "american-pronunciation/m038/pdf-07-part-two-z-initial-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m038/07-part-two-z-initial-sentences.mp3",
+      "audioTitle": "PART TWO Z INITIAL SENTENCES",
+      "rules": [
+        "I planted a zone of zinnia flowers in a zigzag formation"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [],
+      "practiceSentences": [
+        "Zach visited his favorite zebra at the zoo",
+        "There were zero zucchinis in Zoe’s garden"
+      ],
+      "rawPreview": "Z Initial Sentences\nZach visited his favorite zebra at the zoo\nThere were zero zucchinis in Zoe’s garden\nI planted a zone of zinnia flowers in a zigzag formation",
+      "audioSync": [
+        {
+          "t": 6.01,
+          "e": 17.24,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 19.23,
+          "e": 30.46,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    },
+    {
+      "id": "m038-l8",
+      "title": "Z Middle Sentences",
+      "pdfR2Key": "american-pronunciation/m038/pdf-08-part-two-z-middle-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m038/08-part-two-z-middle-sentences.mp3",
+      "audioTitle": "PART TWO Z MIDDLE SENTENCES",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [],
+      "practiceSentences": [
+        "I raised a lazy lizard that is never busy",
+        "Daisy had cheesecake for dessert on Thursday",
+        "On Wednesday, my daughter played music all day",
+        "My cousin did puzzles and crafts with scissors"
+      ],
+      "rawPreview": "Z Middle Sentences\nI raised a lazy lizard that is never busy\nDaisy had cheesecake for dessert on Thursday\nOn Wednesday, my daughter played music all day\nMy cousin did puzzles and crafts with scissors",
+      "audioSync": [
+        {
+          "t": 6.81,
+          "e": 15.15,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 16.62,
+          "e": 24.96,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 26.43,
+          "e": 34.78,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 36.25,
+          "e": 44.59,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    },
+    {
+      "id": "m038-l9",
+      "title": "Z End Phrases & Sentences",
+      "pdfR2Key": "american-pronunciation/m038/pdf-09-part-two-z-end-phrases-and-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m038/09-part-two-z-end-phrases-and-sentences.mp3",
+      "audioTitle": "PART TWO Z END PHRASES AND SENTENCES",
+      "rules": [
+        "Underlined “s’s” are pronounced as /z/, all other “s’s” will remain pronounced as /s/"
+      ],
+      "minimalPairs": [
+        {
+          "left": "baked",
+          "right": "beans"
+        },
+        {
+          "left": "worker",
+          "right": "bees"
+        },
+        {
+          "left": "say",
+          "right": "cheese"
+        },
+        {
+          "left": "fresh",
+          "right": "cookies"
+        },
+        {
+          "left": "two",
+          "right": "dogs"
+        },
+        {
+          "left": "exercise",
+          "right": "outside"
+        },
+        {
+          "left": "babies’",
+          "right": "fingers"
+        },
+        {
+          "left": "potted",
+          "right": "flowers"
+        },
+        {
+          "left": "wear",
+          "right": "glasses"
+        },
+        {
+          "left": "garden",
+          "right": "hose"
+        },
+        {
+          "left": "car",
+          "right": "keys"
+        },
+        {
+          "left": "grab",
+          "right": "knees"
+        },
+        {
+          "left": "small",
+          "right": "nose"
+        },
+        {
+          "left": "soft",
+          "right": "pillows"
+        },
+        {
+          "left": "say",
+          "right": "please"
+        },
+        {
+          "left": "three",
+          "right": "tacos"
+        }
+      ],
+      "practiceWords": [
+        "baked",
+        "beans",
+        "worker",
+        "bees",
+        "say",
+        "cheese",
+        "fresh",
+        "cookies",
+        "two",
+        "dogs",
+        "exercise",
+        "outside",
+        "babies’",
+        "fingers",
+        "potted",
+        "flowers",
+        "wear",
+        "glasses",
+        "garden",
+        "hose",
+        "car",
+        "keys",
+        "grab",
+        "knees",
+        "small",
+        "nose",
+        "soft",
+        "pillows",
+        "please",
+        "win",
+        "the",
+        "prize",
+        "going",
+        "to",
+        "sneeze",
+        "three",
+        "tacos",
+        "It",
+        "is",
+        "his",
+        "was",
+        "We",
+        "won",
+        "They",
+        "own",
+        "Allergies",
+        "made",
+        "him"
+      ],
+      "practiceSentences": [
+        "The team won two prizes",
+        "It is polite to say please",
+        "He always forgets those pens of his",
+        "He is always with his friends",
+        "He is talking to the contractors and engineers",
+        "She is wise to make sales with her customers",
+        "He likes his cookies fresh",
+        "He ordered a plate of tacos",
+        "He’s always losing his car keys",
+        "His glasses helped him see",
+        "I have a couple of proposals that have deadlines",
+        "It is because she was happy",
+        "Melt the cheese so we can dip chips in it",
+        "Please clean up those cheese crumbs off the stairs",
+        "She is holding her knees",
+        "She is pointing to her nose",
+        "That is a big stack of pillows",
+        "The baby’s fingers were so tiny",
+        "The potted flowers were colorful",
+        "The worker bees make honeycombs",
+        "They decided to exercise outside",
+        "They served beans at the picnic",
+        "Those things are expected in this place",
+        "Use the hose to wash your car",
+        "Who knows if he was in his thirties or if he’s lying",
+        "My eyes were in a daze",
+        "I looked at the pies two times",
+        "We are big fans of oldies music",
+        "Please put the girls’ three bags in the closet",
+        "The computers in the offices were all replaced",
+        "She always practices after she finishes her exercises",
+        "She always places her tambourines in the same place"
+      ],
+      "rawPreview": "Z End Phrases & Sentences\nPhrases:\nUnderlined “s’s” are pronounced as /z/, all other “s’s” will remain pronounced as /s/\nbaked beans\nworker bees\nsay cheese\nfresh cookies\ntwo dogs\nexercise outside\nbabies’ fingers\npotted flowers\nwear glasses\ngarden hose\ncar keys\ngrab knees\nsmall nose\nsoft pillows\nsay please\nwin the prize\ngoing to sneeze\nthree tacos\nSentences:\nIt is his\nIt was his\nWe won the prize\nThe team won two prizes\nThey own two dogs\nIt is polite to say please",
+      "audioSync": [
+        {
+          "t": 7.45,
+          "e": 18.28,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 20.19,
+          "e": 31.02,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 32.93,
+          "e": 43.77,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 45.68,
+          "e": 56.51,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 58.42,
+          "e": 69.25,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 71.16,
+          "e": 81.99,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 83.9,
+          "e": 94.73,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 96.65,
+          "e": 107.48,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 109.39,
+          "e": 120.22,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 122.13,
+          "e": 132.96,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 134.87,
+          "e": 145.7,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 147.61,
+          "e": 158.44,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 160.36,
+          "e": 171.19,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 173.1,
+          "e": 183.93,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 185.84,
+          "e": 196.67,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 198.58,
+          "e": 209.41,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 211.32,
+          "e": 222.16,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 224.07,
+          "e": 234.9,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 236.81,
+          "e": 247.64,
+          "keys": [
+            "sent-18"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 249.55,
+          "e": 260.38,
+          "keys": [
+            "sent-19"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 262.29,
+          "e": 273.12,
+          "keys": [
+            "sent-20"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 275.04,
+          "e": 285.87,
+          "keys": [
+            "sent-21"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 287.78,
+          "e": 298.61,
+          "keys": [
+            "sent-22"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 300.52,
+          "e": 311.35,
+          "keys": [
+            "sent-23"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 313.26,
+          "e": 324.09,
+          "keys": [
+            "sent-24"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 326.0,
+          "e": 336.84,
+          "keys": [
+            "sent-25"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 338.75,
+          "e": 349.58,
+          "keys": [
+            "sent-26"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 351.49,
+          "e": 362.32,
+          "keys": [
+            "sent-27"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 364.23,
+          "e": 375.06,
+          "keys": [
+            "sent-28"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 376.97,
+          "e": 387.8,
+          "keys": [
+            "sent-29"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 389.72,
+          "e": 400.55,
+          "keys": [
+            "sent-30"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 402.46,
+          "e": 413.29,
+          "keys": [
+            "sent-31"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

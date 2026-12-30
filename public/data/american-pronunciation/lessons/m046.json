@@ -1,1 +1,481 @@
-{"id":"m046","order":47,"folderName":"46 Final Consonant Blend Words","title":"Final Consonant Blend Words","phaseId":"phase-2","phaseLabel":"Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends","phaseLabelBn":"ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends","banglaTip":"R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m046-l1","title":"Final Consonant Blend Words","pdfR2Key":"american-pronunciation/m046/pdf-01-part-two-final-consonant-blend-words.pdf","audioR2Key":"american-pronunciation/m046/01-part-two-final-consonant-blend-words.mp3","audioTitle":"PART TWO FINAL CONSONANT BLEND WORDS","rules":[],"minimalPairs":[],"practiceWords":["best","fast","just","last","lost","must","past","rest","trust","ask","bask","desk","disk","dusk","husk","mask","risk","task","crisp","gasp","clasp","grasp","lisp","wasp","cusp","wisp","kept","attempt","except","slipped","swept","slept","ripped","accept","hoped","clapped","wiped","dropped","and","end","find","mend","lend","tend","stand","band","hand","different"],"practiceSentences":["will want to work on as they appear in consonant blends.","*Not “calf” and “half” as these “L’s” are silent."],"rawPreview":"Final Consonant Blend Words\nFocus on the sounds that you previously identified as being difficult for you. These are the sounds you\nwill want to work on as they appear in consonant blends.\n/st/-Final\nbest\nfast\njust\nlast\nlost\nmust\npast\nrest\ntrust\n/sk/-Final\nask\nbask\ndesk\ndisk\ndusk\nhusk\nmask\nrisk\ntask\n/sp/-Final\ncrisp\ngasp\nclasp\ngrasp"}],"extraAudio":[]}
+{
+  "id": "m046",
+  "order": 47,
+  "folderName": "46 Final Consonant Blend Words",
+  "title": "Final Consonant Blend Words",
+  "phaseId": "phase-2",
+  "phaseLabel": "Phase 2 · R-Colored Sounds, T-Flap & Consonant Blends",
+  "phaseLabelBn": "ধাপ ২ · R-সাউন্ড, T-Deletion, ED উচ্চারণ ও Consonant Blends",
+  "banglaTip": "R-সংযুক্ত Vowel ও দুই-তিনটি Consonant একসাথে সহজে উচ্চারণ করার বাস্তব অনুশীলন ও বাংলা গাইড।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m046-l1",
+      "title": "Final Consonant Blend Words",
+      "pdfR2Key": "american-pronunciation/m046/pdf-01-part-two-final-consonant-blend-words.pdf",
+      "audioR2Key": "american-pronunciation/m046/01-part-two-final-consonant-blend-words.mp3",
+      "audioTitle": "PART TWO FINAL CONSONANT BLEND WORDS",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "best",
+        "fast",
+        "just",
+        "last",
+        "lost",
+        "must",
+        "past",
+        "rest",
+        "trust",
+        "ask",
+        "bask",
+        "desk",
+        "disk",
+        "dusk",
+        "husk",
+        "mask",
+        "risk",
+        "task",
+        "crisp",
+        "gasp",
+        "clasp",
+        "grasp",
+        "lisp",
+        "wasp",
+        "cusp",
+        "wisp",
+        "kept",
+        "attempt",
+        "except",
+        "slipped",
+        "swept",
+        "slept",
+        "ripped",
+        "accept",
+        "hoped",
+        "clapped",
+        "wiped",
+        "dropped",
+        "and",
+        "end",
+        "find",
+        "mend",
+        "lend",
+        "tend",
+        "stand",
+        "band",
+        "hand",
+        "different"
+      ],
+      "practiceSentences": [
+        "will want to work on as they appear in consonant blends.",
+        "*Not “calf” and “half” as these “L’s” are silent."
+      ],
+      "rawPreview": "Final Consonant Blend Words\nFocus on the sounds that you previously identified as being difficult for you. These are the sounds you\nwill want to work on as they appear in consonant blends.\n/st/-Final\nbest\nfast\njust\nlast\nlost\nmust\npast\nrest\ntrust\n/sk/-Final\nask\nbask\ndesk\ndisk\ndusk\nhusk\nmask\nrisk\ntask\n/sp/-Final\ncrisp\ngasp\nclasp\ngrasp",
+      "audioSync": [
+        {
+          "t": 5.74,
+          "e": 19.53,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.96,
+          "e": 35.75,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.18,
+          "e": 51.97,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 54.4,
+          "e": 68.19,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 70.62,
+          "e": 84.41,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 86.84,
+          "e": 100.63,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 103.06,
+          "e": 116.85,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 119.28,
+          "e": 133.07,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 135.5,
+          "e": 149.29,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 151.72,
+          "e": 165.51,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 167.94,
+          "e": 181.73,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 184.16,
+          "e": 197.95,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 200.38,
+          "e": 214.17,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 216.61,
+          "e": 230.39,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 232.83,
+          "e": 246.61,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 249.05,
+          "e": 262.83,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 265.27,
+          "e": 279.05,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 281.49,
+          "e": 295.27,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 297.71,
+          "e": 311.49,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 313.93,
+          "e": 327.71,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 330.15,
+          "e": 343.94,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 346.37,
+          "e": 360.16,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 362.59,
+          "e": 376.38,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 378.81,
+          "e": 392.6,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 395.03,
+          "e": 408.82,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 411.25,
+          "e": 425.04,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 427.47,
+          "e": 441.26,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 443.69,
+          "e": 457.48,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 459.91,
+          "e": 473.7,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 476.13,
+          "e": 489.92,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 492.35,
+          "e": 506.14,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 508.57,
+          "e": 522.36,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 524.79,
+          "e": 538.58,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 541.01,
+          "e": 554.8,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 557.23,
+          "e": 571.02,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 573.45,
+          "e": 587.24,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 589.67,
+          "e": 603.46,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 605.89,
+          "e": 619.68,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 622.12,
+          "e": 635.9,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 638.34,
+          "e": 652.12,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 654.56,
+          "e": 668.34,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 670.78,
+          "e": 684.56,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 687.0,
+          "e": 700.78,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 703.22,
+          "e": 717.0,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 719.44,
+          "e": 733.22,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 735.66,
+          "e": 749.45,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 751.88,
+          "e": 765.67,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 768.1,
+          "e": 781.89,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 784.32,
+          "e": 798.11,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 800.54,
+          "e": 814.33,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

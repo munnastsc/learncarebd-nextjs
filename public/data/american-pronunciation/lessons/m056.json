@@ -1,1 +1,376 @@
-{"id":"m056","order":57,"folderName":"56 AA VS AH","title":"AA VS AH","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[{"id":"m056-v1","title":"aaae sound","r2Key":"american-pronunciation/m056/video-01-aaae-sound.mp4"},{"id":"m056-v2","title":"ah a sound","r2Key":"american-pronunciation/m056/video-02-ah-a-sound.mp4"}],"lessons":[{"id":"m056-l1","title":"“AA” /æ/ Vs. “AH” /a/ Minimal Pairs","pdfR2Key":"american-pronunciation/m056/pdf-01-part-three-aa-vs-ah-minimal-pairs.pdf","audioR2Key":"american-pronunciation/m056/01-part-three-aa-vs-ah-minimal-pairs.mp3","audioTitle":"PART THREE AA VS AH MINIMAL PAIRS","rules":["Typically, the /æ/ sound is substituted with the /a/ sound, so the word \"hat\" might be pronounced as","\"hot.\" To change this substitution, you will tense your lips in a more open smile and feel how the back of"],"minimalPairs":[{"left":"cap","right":"cop"},{"left":"fat","right":"fought"},{"left":"flap","right":"flop"},{"left":"hat","right":"hot"},{"left":"jack","right":"jock"},{"left":"lap","right":"lop"},{"left":"map","right":"mop"},{"left":"rack","right":"rock"},{"left":"ran","right":"Ron"},{"left":"rat","right":"rot"},{"left":"sack","right":"sock"},{"left":"sat","right":"sought"},{"left":"slap","right":"slop"}],"practiceWords":["vs","cap","cop","fat","fought","flap","flop","hat","hot","jack","jock","lap","lop","map","mop","rack","rock","ran","Ron","rat","rot","sack","sock","sat","sought","slap","slop"],"practiceSentences":["your throat should feel more open for the /æ/ than the /a/."],"rawPreview":"“AA” /æ/ Vs. “AH” /a/ Minimal Pairs\nTypically, the /æ/ sound is substituted with the /a/ sound, so the word \"hat\" might be pronounced as\n\"hot.\" To change this substitution, you will tense your lips in a more open smile and feel how the back of\nyour throat should feel more open for the /æ/ than the /a/.\n“AA” vs “AH”\ncap cop\nfat fought\nflap flop\nhat hot\njack jock\nlap lop\nmap mop\nrack rock\nran Ron\nrat rot\nsack sock\nsat sought\nslap slop"}],"extraAudio":[]}
+{
+  "id": "m056",
+  "order": 57,
+  "folderName": "56 AA VS AH",
+  "title": "AA VS AH",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m056-v1",
+      "title": "aaae sound",
+      "r2Key": "american-pronunciation/m056/video-01-aaae-sound.mp4"
+    },
+    {
+      "id": "m056-v2",
+      "title": "ah a sound",
+      "r2Key": "american-pronunciation/m056/video-02-ah-a-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m056-l1",
+      "title": "“AA” /æ/ Vs. “AH” /a/ Minimal Pairs",
+      "pdfR2Key": "american-pronunciation/m056/pdf-01-part-three-aa-vs-ah-minimal-pairs.pdf",
+      "audioR2Key": "american-pronunciation/m056/01-part-three-aa-vs-ah-minimal-pairs.mp3",
+      "audioTitle": "PART THREE AA VS AH MINIMAL PAIRS",
+      "rules": [
+        "Typically, the /æ/ sound is substituted with the /a/ sound, so the word \"hat\" might be pronounced as",
+        "\"hot.\" To change this substitution, you will tense your lips in a more open smile and feel how the back of"
+      ],
+      "minimalPairs": [
+        {
+          "left": "cap",
+          "right": "cop"
+        },
+        {
+          "left": "fat",
+          "right": "fought"
+        },
+        {
+          "left": "flap",
+          "right": "flop"
+        },
+        {
+          "left": "hat",
+          "right": "hot"
+        },
+        {
+          "left": "jack",
+          "right": "jock"
+        },
+        {
+          "left": "lap",
+          "right": "lop"
+        },
+        {
+          "left": "map",
+          "right": "mop"
+        },
+        {
+          "left": "rack",
+          "right": "rock"
+        },
+        {
+          "left": "ran",
+          "right": "Ron"
+        },
+        {
+          "left": "rat",
+          "right": "rot"
+        },
+        {
+          "left": "sack",
+          "right": "sock"
+        },
+        {
+          "left": "sat",
+          "right": "sought"
+        },
+        {
+          "left": "slap",
+          "right": "slop"
+        }
+      ],
+      "practiceWords": [
+        "vs",
+        "cap",
+        "cop",
+        "fat",
+        "fought",
+        "flap",
+        "flop",
+        "hat",
+        "hot",
+        "jack",
+        "jock",
+        "lap",
+        "lop",
+        "map",
+        "mop",
+        "rack",
+        "rock",
+        "ran",
+        "Ron",
+        "rat",
+        "rot",
+        "sack",
+        "sock",
+        "sat",
+        "sought",
+        "slap",
+        "slop"
+      ],
+      "practiceSentences": [
+        "your throat should feel more open for the /æ/ than the /a/."
+      ],
+      "rawPreview": "“AA” /æ/ Vs. “AH” /a/ Minimal Pairs\nTypically, the /æ/ sound is substituted with the /a/ sound, so the word \"hat\" might be pronounced as\n\"hot.\" To change this substitution, you will tense your lips in a more open smile and feel how the back of\nyour throat should feel more open for the /æ/ than the /a/.\n“AA” vs “AH”\ncap cop\nfat fought\nflap flop\nhat hot\njack jock\nlap lop\nmap mop\nrack rock\nran Ron\nrat rot\nsack sock\nsat sought\nslap slop",
+      "audioSync": [
+        {
+          "t": 1.8,
+          "e": 3.87,
+          "keys": [
+            "pair-0-left",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 4.24,
+          "e": 6.31,
+          "keys": [
+            "pair-0-right",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 6.68,
+          "e": 8.75,
+          "keys": [
+            "pair-1-left",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 9.11,
+          "e": 11.19,
+          "keys": [
+            "pair-1-right",
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 11.55,
+          "e": 13.62,
+          "keys": [
+            "pair-2-left",
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 13.99,
+          "e": 16.06,
+          "keys": [
+            "pair-2-right",
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 16.43,
+          "e": 18.5,
+          "keys": [
+            "pair-3-left",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 18.87,
+          "e": 20.94,
+          "keys": [
+            "pair-3-right",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 21.3,
+          "e": 23.38,
+          "keys": [
+            "pair-4-left",
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 23.74,
+          "e": 25.81,
+          "keys": [
+            "pair-4-right",
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 26.18,
+          "e": 28.25,
+          "keys": [
+            "pair-5-left",
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 28.62,
+          "e": 30.69,
+          "keys": [
+            "pair-5-right",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 31.05,
+          "e": 33.13,
+          "keys": [
+            "pair-6-left",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 33.49,
+          "e": 35.56,
+          "keys": [
+            "pair-6-right",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.93,
+          "e": 38.0,
+          "keys": [
+            "pair-7-left",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.37,
+          "e": 40.44,
+          "keys": [
+            "pair-7-right",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 40.81,
+          "e": 42.88,
+          "keys": [
+            "pair-8-left",
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.24,
+          "e": 45.32,
+          "keys": [
+            "pair-8-right",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 45.68,
+          "e": 47.75,
+          "keys": [
+            "pair-9-left",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.12,
+          "e": 50.19,
+          "keys": [
+            "pair-9-right",
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 50.56,
+          "e": 52.63,
+          "keys": [
+            "pair-10-left",
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 53.0,
+          "e": 55.07,
+          "keys": [
+            "pair-10-right",
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 55.43,
+          "e": 57.51,
+          "keys": [
+            "pair-11-left",
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 57.87,
+          "e": 59.94,
+          "keys": [
+            "pair-11-right",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 60.31,
+          "e": 62.38,
+          "keys": [
+            "pair-12-left",
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 62.75,
+          "e": 64.82,
+          "keys": [
+            "pair-12-right",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.18,
+          "e": 67.26,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 67.62,
+          "e": 69.69,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

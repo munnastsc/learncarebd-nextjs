@@ -56,6 +56,13 @@ interface CourseIndexData {
     modules: ModuleIndexItem[];
 }
 
+interface AudioSyncCue {
+    t: number;
+    e: number;
+    keys: string[];
+    tab: PracticeTab;
+}
+
 interface LessonItem {
     id: string;
     title: string;
@@ -67,6 +74,7 @@ interface LessonItem {
     practiceWords: string[];
     practiceSentences: string[];
     rawPreview: string;
+    audioSync?: AudioSyncCue[];
 }
 
 interface ModuleDetailData {
@@ -195,7 +203,11 @@ export default function AmericanPronunciationDashboardPage() {
     const [activeSpeakLabel, setActiveSpeakLabel] = useState('');
     const [audioProgress, setAudioProgress] = useState<{ cur: number; dur: number }>({ cur: 0, dur: 0 });
     const [autoWordShift, setAutoWordShift] = useState(true);
-    const [highlightedItemKey, setHighlightedItemKey] = useState<string | null>(null);
+    const [highlightedKeys, setHighlightedKeys] = useState<string[]>([]);
+    const setHighlightedItemKey = useCallback((k: string | null) => {
+        setHighlightedKeys(k ? [k] : []);
+    }, []);
+    const isKeyHighlighted = useCallback((k: string) => highlightedKeys.includes(k), [highlightedKeys]);
     const [mp3ErrorMsg, setMp3ErrorMsg] = useState('');
 
     const guidedTokenRef = useRef(0);
@@ -272,7 +284,7 @@ export default function AmericanPronunciationDashboardPage() {
         setAudioMode('none');
         setActiveSpeakLabel('');
         setAudioProgress({ cur: 0, dur: 0 });
-        setHighlightedItemKey(null);
+        setHighlightedKeys([]);
         setMp3ErrorMsg('');
     }, []);
 
@@ -368,14 +380,63 @@ export default function AmericanPronunciationDashboardPage() {
         return seq;
     }, []);
 
-    // Smooth auto-scroll whenever highlightedItemKey updates during playback
+    const syncStudioTime = useCallback(
+        (curSec: number, lesson: LessonItem | null) => {
+            const syncList = lesson?.audioSync;
+            if (!syncList || syncList.length === 0) return;
+            let active: AudioSyncCue | null = null;
+            for (let i = 0; i < syncList.length; i++) {
+                const cur = syncList[i];
+                const nextT = i + 1 < syncList.length ? syncList[i + 1].t : cur.e + 0.8;
+                const winEnd = Math.min(cur.e + 0.5, nextT - 0.03);
+                if (curSec >= cur.t - 0.08 && curSec < Math.max(cur.e, winEnd)) {
+                    active = cur;
+                    break;
+                }
+            }
+            if (!active) {
+                setHighlightedKeys((prev) => (prev.length === 0 ? prev : []));
+                return;
+            }
+            setHighlightedKeys((prev) =>
+                prev.length === active!.keys.length && prev.every((k, idx) => k === active!.keys[idx])
+                    ? prev
+                    : active!.keys
+            );
+            if (autoWordShift) {
+                setPracticeTab((prevTab) => (prevTab === active!.tab ? prevTab : active!.tab));
+            }
+        },
+        [autoWordShift]
+    );
+
+    // 60fps audio sync loop while Studio MP3 is actively playing
     useEffect(() => {
-        if (!highlightedItemKey || !autoWordShift) return;
-        const el = document.querySelector(`[data-auto-key="${highlightedItemKey}"]`);
-        if (el) {
-            el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }
-    }, [highlightedItemKey, autoWordShift]);
+        if (audioMode !== 'mp3' || audioState !== 'playing') return;
+        let rafId = 0;
+        const tick = () => {
+            const el = nativeAudioRef.current;
+            if (el && !el.paused) {
+                syncStudioTime(el.currentTime || 0, activeLesson);
+            }
+            rafId = window.requestAnimationFrame(tick);
+        };
+        rafId = window.requestAnimationFrame(tick);
+        return () => window.cancelAnimationFrame(rafId);
+    }, [audioMode, audioState, activeLesson, syncStudioTime]);
+
+    // Smooth auto-scroll whenever highlightedKeys updates during playback
+    const primaryHighlightKey = highlightedKeys[0] || null;
+    useEffect(() => {
+        if (!primaryHighlightKey || !autoWordShift) return;
+        const timer = window.setTimeout(() => {
+            const el = document.querySelector(`[data-auto-key="${primaryHighlightKey}"]`);
+            if (el) {
+                el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+        }, 30);
+        return () => window.clearTimeout(timer);
+    }, [primaryHighlightKey, autoWordShift]);
 
     const stepGuidedSequence = useCallback((token: number) => {
         if (token !== guidedTokenRef.current || guidedPausedRef.current) return;
@@ -482,8 +543,13 @@ export default function AmericanPronunciationDashboardPage() {
         playStandaloneAudio(mp3Url, lesson.audioTitle || lesson.title, rate);
     };
 
-    // Main Word-Synced Audio: guarantees audio voice matches highlighted word card 100%
+    // Main Word-Synced Audio: plays user's real studio MP3 synced to audioSync cues when available
     const playLessonAudio = (lesson: LessonItem, rate: 0.75 | 1.0) => {
+        const mp3Url = buildCdnUrl(lesson.audioR2Key);
+        if (mp3Url && lesson.audioSync && lesson.audioSync.length > 0) {
+            playStudioMp3(lesson, rate);
+            return;
+        }
         startGuidedReadAll(lesson, rate);
     };
 
@@ -1057,6 +1123,11 @@ export default function AmericanPronunciationDashboardPage() {
                                                 <span className="font-black text-emerald-900 flex items-center gap-1.5">
                                                     <Headphones size={14} className="text-emerald-700" />
                                                     স্টুডিও ফুল লেকচার অডিও (MP3 — {activeLesson.audioTitle || activeLesson.title})
+                                                    {activeLesson.audioSync && activeLesson.audioSync.length > 0 && (
+                                                        <span className="rounded-full bg-emerald-600 text-white px-2 py-0.5 text-[10px] font-black">
+                                                            ✓ Word-Synced
+                                                        </span>
+                                                    )}
                                                 </span>
                                                 <div className="flex items-center gap-1.5">
                                                     <button
@@ -1111,11 +1182,14 @@ export default function AmericanPronunciationDashboardPage() {
                                                 onTimeUpdate={() => {
                                                     const el = nativeAudioRef.current;
                                                     if (!el) return;
-                                                    setAudioProgress({ cur: el.currentTime || 0, dur: el.duration || 0 });
+                                                    const cur = el.currentTime || 0;
+                                                    setAudioProgress({ cur, dur: el.duration || 0 });
+                                                    syncStudioTime(cur, activeLesson);
                                                 }}
                                                 onEnded={() => {
                                                     setAudioState('idle');
                                                     setAudioMode('none');
+                                                    setHighlightedKeys([]);
                                                     setAudioProgress({ cur: 0, dur: 0 });
                                                 }}
                                                 onError={() => {
@@ -1194,7 +1268,7 @@ export default function AmericanPronunciationDashboardPage() {
                                                                             speakAmerican(pair.left, 0.85);
                                                                         }}
                                                                         className={`flex-1 rounded-xl border py-2 px-2.5 text-center text-sm font-black transition cursor-pointer ${
-                                                                            highlightedItemKey === lKey
+                                                                            isKeyHighlighted(lKey)
                                                                                 ? 'border-red-600 bg-red-600 text-white ring-2 ring-red-300 shadow-sm scale-[1.03]'
                                                                                 : 'bg-white hover:bg-sky-50 border-slate-200 text-slate-900'
                                                                         }`}
@@ -1210,7 +1284,7 @@ export default function AmericanPronunciationDashboardPage() {
                                                                             speakAmerican(pair.right, 0.85);
                                                                         }}
                                                                         className={`flex-1 rounded-xl border py-2 px-2.5 text-center text-sm font-black transition cursor-pointer ${
-                                                                            highlightedItemKey === rKey
+                                                                            isKeyHighlighted(rKey)
                                                                                 ? 'border-red-600 bg-red-600 text-white ring-2 ring-red-300 shadow-sm scale-[1.03]'
                                                                                 : 'bg-white hover:bg-amber-50 border-slate-200 text-red-700'
                                                                         }`}
@@ -1236,7 +1310,7 @@ export default function AmericanPronunciationDashboardPage() {
                                                     <div className="flex flex-wrap gap-2">
                                                         {activeLesson.practiceWords.map((w, wIdx) => {
                                                             const wKey = `word-${wIdx}`;
-                                                            const isHi = highlightedItemKey === wKey;
+                                                            const isHi = isKeyHighlighted(wKey);
                                                             return (
                                                                 <button
                                                                     key={`${w}-${wIdx}`}
@@ -1273,7 +1347,7 @@ export default function AmericanPronunciationDashboardPage() {
                                             ) : (
                                                 activeLesson.practiceSentences.map((sent, sIdx) => {
                                                     const sKey = `sent-${sIdx}`;
-                                                    const isHi = highlightedItemKey === sKey;
+                                                    const isHi = isKeyHighlighted(sKey);
                                                     return (
                                                         <div
                                                             key={sIdx}

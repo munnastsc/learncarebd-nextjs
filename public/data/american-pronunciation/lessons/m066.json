@@ -1,1 +1,446 @@
-{"id":"m066","order":67,"folderName":"66 Upsilon” ʊ Spelling","title":"Upsilon” ʊ Spelling","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[{"id":"m066-v1","title":"oh ʊ sound","r2Key":"american-pronunciation/m066/video-01-oh-sound.mp4"}],"lessons":[{"id":"m066-l1","title":"“Upsilon” /ʊ/ Spelling","pdfR2Key":"american-pronunciation/m066/pdf-01-part-three-upsilon-spelling.pdf","audioR2Key":"american-pronunciation/m066/01-part-three-upsilon-spelling.mp3","audioTitle":"PART THREE UPSILON SPELLING","rules":["There are various ways to spell the /ʊ/ sound, with an o, u, ou, or even oo. The double \"oo\" spelling","This is an exhaustive list, so try your best to memorize these. Memorizing the upsilon sound will prevent","*the words \"hoof\" and \"roof\" can be pronounced as /u/ or /ʊ/ as both are accepted"],"minimalPairs":[],"practiceWords":["bosom","wolf","wolves","woman","book","brook","cook","crook","foot","good","hood","hook","look","rook","shook","soot","stood","took","wood","wool","pronunciations","in","English","bull","bullet","bush","butch","butcher","cushion","full","pudding","pull","push","put","sugar","could","would","should"],"practiceSentences":["adds extra difficulty as there really is no way to differentiate whether we pronounce it as /u/ “oo” vs.","with the \"oo\" and pronounced as /ʊ/, so this will make your work a little easier.","you from getting confused with the other vowel pronunciations.","\"o\" pronounced as /ʊ/:","“oo\" pronounced as /ʊ/:","\"u\" pronounced as /ʊ/:","\"ou\" pronounced as /ʊ/:"],"rawPreview":"“Upsilon” /ʊ/ Spelling\nThere are various ways to spell the /ʊ/ sound, with an o, u, ou, or even oo. The double \"oo\" spelling\nadds extra difficulty as there really is no way to differentiate whether we pronounce it as /u/ “oo” vs.\n/ʊ/, so the speaker must memorize the words. Luckily, there are really only a handful of words spelled\nwith the \"oo\" and pronounced as /ʊ/, so this will make your work a little easier.\nThis is an exhaustive list, so try your best to memorize these. Memorizing the upsilon sound will prevent\nyou from getting confused with the other vowel pronunciations.\n\"o\" pronounced as /ʊ/:\nbosom\nwolf\nwolves\nwoman\n“oo\" pronounced as /ʊ/:\nbook\nbrook\ncook\ncrook\nfoot\ngood\nhood\nhook\nlook\nrook\nshook\nsoot\nstood\ntook\nwood"}],"extraAudio":[]}
+{
+  "id": "m066",
+  "order": 67,
+  "folderName": "66 Upsilon” ʊ Spelling",
+  "title": "Upsilon” ʊ Spelling",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m066-v1",
+      "title": "oh ʊ sound",
+      "r2Key": "american-pronunciation/m066/video-01-oh-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m066-l1",
+      "title": "“Upsilon” /ʊ/ Spelling",
+      "pdfR2Key": "american-pronunciation/m066/pdf-01-part-three-upsilon-spelling.pdf",
+      "audioR2Key": "american-pronunciation/m066/01-part-three-upsilon-spelling.mp3",
+      "audioTitle": "PART THREE UPSILON SPELLING",
+      "rules": [
+        "There are various ways to spell the /ʊ/ sound, with an o, u, ou, or even oo. The double \"oo\" spelling",
+        "This is an exhaustive list, so try your best to memorize these. Memorizing the upsilon sound will prevent",
+        "*the words \"hoof\" and \"roof\" can be pronounced as /u/ or /ʊ/ as both are accepted"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [
+        "bosom",
+        "wolf",
+        "wolves",
+        "woman",
+        "book",
+        "brook",
+        "cook",
+        "crook",
+        "foot",
+        "good",
+        "hood",
+        "hook",
+        "look",
+        "rook",
+        "shook",
+        "soot",
+        "stood",
+        "took",
+        "wood",
+        "wool",
+        "pronunciations",
+        "in",
+        "English",
+        "bull",
+        "bullet",
+        "bush",
+        "butch",
+        "butcher",
+        "cushion",
+        "full",
+        "pudding",
+        "pull",
+        "push",
+        "put",
+        "sugar",
+        "could",
+        "would",
+        "should"
+      ],
+      "practiceSentences": [
+        "adds extra difficulty as there really is no way to differentiate whether we pronounce it as /u/ “oo” vs.",
+        "with the \"oo\" and pronounced as /ʊ/, so this will make your work a little easier.",
+        "you from getting confused with the other vowel pronunciations.",
+        "\"o\" pronounced as /ʊ/:",
+        "“oo\" pronounced as /ʊ/:",
+        "\"u\" pronounced as /ʊ/:",
+        "\"ou\" pronounced as /ʊ/:"
+      ],
+      "rawPreview": "“Upsilon” /ʊ/ Spelling\nThere are various ways to spell the /ʊ/ sound, with an o, u, ou, or even oo. The double \"oo\" spelling\nadds extra difficulty as there really is no way to differentiate whether we pronounce it as /u/ “oo” vs.\n/ʊ/, so the speaker must memorize the words. Luckily, there are really only a handful of words spelled\nwith the \"oo\" and pronounced as /ʊ/, so this will make your work a little easier.\nThis is an exhaustive list, so try your best to memorize these. Memorizing the upsilon sound will prevent\nyou from getting confused with the other vowel pronunciations.\n\"o\" pronounced as /ʊ/:\nbosom\nwolf\nwolves\nwoman\n“oo\" pronounced as /ʊ/:\nbook\nbrook\ncook\ncrook\nfoot\ngood\nhood\nhook\nlook\nrook\nshook\nsoot\nstood\ntook\nwood",
+      "audioSync": [
+        {
+          "t": 3.2,
+          "e": 7.98,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 8.82,
+          "e": 13.59,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 14.44,
+          "e": 19.21,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 20.06,
+          "e": 24.83,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 25.67,
+          "e": 30.45,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 31.29,
+          "e": 36.07,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 36.91,
+          "e": 41.69,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.53,
+          "e": 47.31,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.15,
+          "e": 52.93,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 53.77,
+          "e": 58.54,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 59.39,
+          "e": 64.16,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.01,
+          "e": 69.78,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 70.62,
+          "e": 75.4,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 76.24,
+          "e": 81.02,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 81.86,
+          "e": 86.64,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 87.48,
+          "e": 92.26,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 93.1,
+          "e": 97.87,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 98.72,
+          "e": 103.49,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 104.34,
+          "e": 109.11,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.95,
+          "e": 114.73,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.57,
+          "e": 120.35,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 121.19,
+          "e": 125.97,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 126.81,
+          "e": 131.59,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 132.43,
+          "e": 137.21,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 138.05,
+          "e": 142.82,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 143.67,
+          "e": 148.44,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 149.29,
+          "e": 154.06,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 154.9,
+          "e": 159.68,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 160.52,
+          "e": 165.3,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 166.14,
+          "e": 170.92,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 171.76,
+          "e": 176.54,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 177.38,
+          "e": 182.15,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 183.0,
+          "e": 187.77,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 188.62,
+          "e": 193.39,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 194.23,
+          "e": 199.01,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 199.85,
+          "e": 204.63,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 205.47,
+          "e": 210.25,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 211.09,
+          "e": 215.87,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 216.71,
+          "e": 221.49,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 222.33,
+          "e": 227.1,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 227.95,
+          "e": 232.72,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 233.57,
+          "e": 238.34,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 239.18,
+          "e": 243.96,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 244.8,
+          "e": 249.58,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 250.42,
+          "e": 255.2,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

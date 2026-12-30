@@ -1,1 +1,220 @@
-{"id":"m088","order":89,"folderName":"88 Dropped “ER”","title":"Dropped “ER”","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[],"lessons":[{"id":"m088-l1","title":"Dropped “ER”","pdfR2Key":"american-pronunciation/m088/pdf-01-part-four-er-dropped-words-and-sentences.pdf","audioR2Key":"american-pronunciation/m088/01-part-four-er-dropped-words-and-sentences.mp3","audioTitle":"PART FOUR ER DROPPED WORDS AND SENTENCES","rules":[],"minimalPairs":[],"practiceWords":["average","Pronounced","beverage","camera","desperate","different","every","opera","several","aspirin"],"practiceSentences":["The “e” is dropped for all","generally Pronounced “jen ruh lee”","interesting Pronounced “in trus ting”","miserable Pronounced “miz ruh bull”","temperature Pronounced “tem pruh cher”","veterinarian Pronounced “vet ruh nair ee un”","Every camera is different.","I checked my temperature and took aspirin for the pain.","The veterinarian walked my miserable dog to me after he got his shots.","There are several beverages that I enjoy.","What is the average number of interesting facts you have memorized?"],"rawPreview":"Dropped “ER”\nThe “e” is dropped for all\nWords:\naverage Pronounced “av ridge”\nbeverage Pronounced “bev ridge”\ncamera Pronounced “caam ruh”\ndesperate Pronounced “des priht”\ndifferent Pronounced “diff rint”\nevery Pronounced “ev ree”\ngenerally Pronounced “jen ruh lee”\ninteresting Pronounced “in trus ting”\nmiserable Pronounced “miz ruh bull”\nopera Pronounced “ahp ruh”\nseveral Pronounced “sev rull”\ntemperature Pronounced “tem pruh cher”\nveterinarian Pronounced “vet ruh nair ee un”\naspirin Pronounced “ass prin”\nSentences:\nEvery camera is different.\nI checked my temperature and took aspirin for the pain.\nThe veterinarian walked my miserable dog to me after he got his shots.\nThere are several beverages that I enjoy.\nWhat is the average number of interesting facts you have memorized?"}],"extraAudio":[]}
+{
+  "id": "m088",
+  "order": 89,
+  "folderName": "88 Dropped “ER”",
+  "title": "Dropped “ER”",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [],
+  "lessons": [
+    {
+      "id": "m088-l1",
+      "title": "Dropped “ER”",
+      "pdfR2Key": "american-pronunciation/m088/pdf-01-part-four-er-dropped-words-and-sentences.pdf",
+      "audioR2Key": "american-pronunciation/m088/01-part-four-er-dropped-words-and-sentences.mp3",
+      "audioTitle": "PART FOUR ER DROPPED WORDS AND SENTENCES",
+      "rules": [],
+      "minimalPairs": [],
+      "practiceWords": [
+        "average",
+        "Pronounced",
+        "beverage",
+        "camera",
+        "desperate",
+        "different",
+        "every",
+        "opera",
+        "several",
+        "aspirin"
+      ],
+      "practiceSentences": [
+        "The “e” is dropped for all",
+        "generally Pronounced “jen ruh lee”",
+        "interesting Pronounced “in trus ting”",
+        "miserable Pronounced “miz ruh bull”",
+        "temperature Pronounced “tem pruh cher”",
+        "veterinarian Pronounced “vet ruh nair ee un”",
+        "Every camera is different.",
+        "I checked my temperature and took aspirin for the pain.",
+        "The veterinarian walked my miserable dog to me after he got his shots.",
+        "There are several beverages that I enjoy.",
+        "What is the average number of interesting facts you have memorized?"
+      ],
+      "rawPreview": "Dropped “ER”\nThe “e” is dropped for all\nWords:\naverage Pronounced “av ridge”\nbeverage Pronounced “bev ridge”\ncamera Pronounced “caam ruh”\ndesperate Pronounced “des priht”\ndifferent Pronounced “diff rint”\nevery Pronounced “ev ree”\ngenerally Pronounced “jen ruh lee”\ninteresting Pronounced “in trus ting”\nmiserable Pronounced “miz ruh bull”\nopera Pronounced “ahp ruh”\nseveral Pronounced “sev rull”\ntemperature Pronounced “tem pruh cher”\nveterinarian Pronounced “vet ruh nair ee un”\naspirin Pronounced “ass prin”\nSentences:\nEvery camera is different.\nI checked my temperature and took aspirin for the pain.\nThe veterinarian walked my miserable dog to me after he got his shots.\nThere are several beverages that I enjoy.\nWhat is the average number of interesting facts you have memorized?",
+      "audioSync": [
+        {
+          "t": 3.58,
+          "e": 15.18,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 17.22,
+          "e": 28.82,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 30.86,
+          "e": 42.46,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 44.51,
+          "e": 56.1,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 58.15,
+          "e": 69.75,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 71.79,
+          "e": 83.39,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 85.43,
+          "e": 97.03,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 99.08,
+          "e": 110.67,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 112.72,
+          "e": 124.32,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 126.36,
+          "e": 137.96,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 140.0,
+          "e": 151.6,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 153.65,
+          "e": 165.24,
+          "keys": [
+            "sent-1"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 167.29,
+          "e": 178.88,
+          "keys": [
+            "sent-2"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 180.93,
+          "e": 192.53,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 194.57,
+          "e": 206.17,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 208.22,
+          "e": 219.81,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 221.86,
+          "e": 233.45,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 235.5,
+          "e": 247.1,
+          "keys": [
+            "sent-7"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 249.14,
+          "e": 260.74,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 262.79,
+          "e": 274.38,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 276.43,
+          "e": 288.02,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}

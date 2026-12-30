@@ -1,1 +1,338 @@
-{"id":"m067","order":68,"folderName":"67 “Upsilon” ʊ Vs. “OO”","title":"“Upsilon” ʊ Vs. “OO”","phaseId":"phase-3","phaseLabel":"Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings","phaseLabelBn":"ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র","banglaTip":"আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।","isFreeDemo":false,"videos":[{"id":"m067-v1","title":"oh ʊ sound","r2Key":"american-pronunciation/m067/video-01-oh-sound.mp4"}],"lessons":[{"id":"m067-l1","title":"“Upsilon” /ʊ/ Vs. “OO”","pdfR2Key":"american-pronunciation/m067/pdf-01-part-three-upsilon-vs-oo-minimal-pairs.pdf","audioR2Key":"american-pronunciation/m067/01-part-three-upsilon-vs-oo-minimal-pairs.mp3","audioTitle":"PART THREE UPSILON VS OO MINIMAL PAIRS","rules":["As you pull your tongue up for the /u/ or \"oo” sound, you should notice your lips rounded tightly. When","you compare the /ʊ/ sound, you should feel how the middle of your tongue pulls down to the neutral","middle position, and your lips are more relaxed in a protruded position."],"minimalPairs":[{"left":"Minimal","right":"Pairs"},{"left":"look","right":"Luke"},{"left":"pull","right":"pool"},{"left":"full","right":"fool"},{"left":"should","right":"shooed"},{"left":"would","right":"wooed"},{"left":"stood","right":"stewed"},{"left":"soot","right":"suit"},{"left":"took","right":"toque"},{"left":"could","right":"cooed"},{"left":"cookie","right":"kooky"},{"left":"hood","right":"who’d"}],"practiceWords":["Minimal","Pairs","vs","look","Luke","pull","pool","full","fool","should","shooed","would","wooed","stood","stewed","soot","suit","took","toque","could","cooed","cookie","kooky","hood","who’d"],"practiceSentences":[],"rawPreview":"“Upsilon” /ʊ/ Vs. “OO”\nMinimal Pairs\nAs you pull your tongue up for the /u/ or \"oo” sound, you should notice your lips rounded tightly. When\nyou compare the /ʊ/ sound, you should feel how the middle of your tongue pulls down to the neutral\nmiddle position, and your lips are more relaxed in a protruded position.\n/ʊ/ vs /u/ “OO”\nlook Luke\npull pool\nfull fool\nshould shooed\nwould wooed\nstood stewed\nsoot suit\ntook toque\ncould cooed\ncookie kooky\nhood who’d"}],"extraAudio":[]}
+{
+  "id": "m067",
+  "order": 68,
+  "folderName": "67 “Upsilon” ʊ Vs. “OO”",
+  "title": "“Upsilon” ʊ Vs. “OO”",
+  "phaseId": "phase-3",
+  "phaseLabel": "Phase 3 · American Vowels, Diphthongs & Silent/Tricky Spellings",
+  "phaseLabelBn": "ধাপ ৩ · খাঁটি আমেরিকান Vowel, Schwa (/ə/), Silent Letters ও বানান সূত্র",
+  "banglaTip": "আমেরিকান Vowel-গুলোর সূক্ষ্ম দৈর্ঘ্য ও মুখের আকৃতি পার্থক্য (Minimal Pairs) হাতে-কলমে অনুশীলন করুন।",
+  "isFreeDemo": false,
+  "videos": [
+    {
+      "id": "m067-v1",
+      "title": "oh ʊ sound",
+      "r2Key": "american-pronunciation/m067/video-01-oh-sound.mp4"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "m067-l1",
+      "title": "“Upsilon” /ʊ/ Vs. “OO”",
+      "pdfR2Key": "american-pronunciation/m067/pdf-01-part-three-upsilon-vs-oo-minimal-pairs.pdf",
+      "audioR2Key": "american-pronunciation/m067/01-part-three-upsilon-vs-oo-minimal-pairs.mp3",
+      "audioTitle": "PART THREE UPSILON VS OO MINIMAL PAIRS",
+      "rules": [
+        "As you pull your tongue up for the /u/ or \"oo” sound, you should notice your lips rounded tightly. When",
+        "you compare the /ʊ/ sound, you should feel how the middle of your tongue pulls down to the neutral",
+        "middle position, and your lips are more relaxed in a protruded position."
+      ],
+      "minimalPairs": [
+        {
+          "left": "Minimal",
+          "right": "Pairs"
+        },
+        {
+          "left": "look",
+          "right": "Luke"
+        },
+        {
+          "left": "pull",
+          "right": "pool"
+        },
+        {
+          "left": "full",
+          "right": "fool"
+        },
+        {
+          "left": "should",
+          "right": "shooed"
+        },
+        {
+          "left": "would",
+          "right": "wooed"
+        },
+        {
+          "left": "stood",
+          "right": "stewed"
+        },
+        {
+          "left": "soot",
+          "right": "suit"
+        },
+        {
+          "left": "took",
+          "right": "toque"
+        },
+        {
+          "left": "could",
+          "right": "cooed"
+        },
+        {
+          "left": "cookie",
+          "right": "kooky"
+        },
+        {
+          "left": "hood",
+          "right": "who’d"
+        }
+      ],
+      "practiceWords": [
+        "Minimal",
+        "Pairs",
+        "vs",
+        "look",
+        "Luke",
+        "pull",
+        "pool",
+        "full",
+        "fool",
+        "should",
+        "shooed",
+        "would",
+        "wooed",
+        "stood",
+        "stewed",
+        "soot",
+        "suit",
+        "took",
+        "toque",
+        "could",
+        "cooed",
+        "cookie",
+        "kooky",
+        "hood",
+        "who’d"
+      ],
+      "practiceSentences": [],
+      "rawPreview": "“Upsilon” /ʊ/ Vs. “OO”\nMinimal Pairs\nAs you pull your tongue up for the /u/ or \"oo” sound, you should notice your lips rounded tightly. When\nyou compare the /ʊ/ sound, you should feel how the middle of your tongue pulls down to the neutral\nmiddle position, and your lips are more relaxed in a protruded position.\n/ʊ/ vs /u/ “OO”\nlook Luke\npull pool\nfull fool\nshould shooed\nwould wooed\nstood stewed\nsoot suit\ntook toque\ncould cooed\ncookie kooky\nhood who’d",
+      "audioSync": [
+        {
+          "t": 7.18,
+          "e": 10.94,
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 11.61,
+          "e": 15.37,
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 16.04,
+          "e": 19.8,
+          "keys": [
+            "pair-1-left",
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 20.46,
+          "e": 24.23,
+          "keys": [
+            "pair-1-right",
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 24.89,
+          "e": 28.65,
+          "keys": [
+            "pair-2-left",
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 29.32,
+          "e": 33.08,
+          "keys": [
+            "pair-2-right",
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 33.75,
+          "e": 37.51,
+          "keys": [
+            "pair-3-left",
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.17,
+          "e": 41.94,
+          "keys": [
+            "pair-3-right",
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.6,
+          "e": 46.36,
+          "keys": [
+            "pair-4-left",
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 47.03,
+          "e": 50.79,
+          "keys": [
+            "pair-4-right",
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 51.46,
+          "e": 55.22,
+          "keys": [
+            "pair-5-left",
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 55.88,
+          "e": 59.65,
+          "keys": [
+            "pair-5-right",
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 60.31,
+          "e": 64.07,
+          "keys": [
+            "pair-6-left",
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 64.74,
+          "e": 68.5,
+          "keys": [
+            "pair-6-right",
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 69.17,
+          "e": 72.93,
+          "keys": [
+            "pair-7-left",
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 73.59,
+          "e": 77.36,
+          "keys": [
+            "pair-7-right",
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 78.02,
+          "e": 81.79,
+          "keys": [
+            "pair-8-left",
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 82.45,
+          "e": 86.21,
+          "keys": [
+            "pair-8-right",
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 86.88,
+          "e": 90.64,
+          "keys": [
+            "pair-9-left",
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 91.3,
+          "e": 95.07,
+          "keys": [
+            "pair-9-right",
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 95.73,
+          "e": 99.5,
+          "keys": [
+            "pair-10-left",
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 100.16,
+          "e": 103.92,
+          "keys": [
+            "pair-10-right",
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 104.59,
+          "e": 108.35,
+          "keys": [
+            "pair-11-left",
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.01,
+          "e": 112.78,
+          "keys": [
+            "pair-11-right",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 113.44,
+          "e": 117.21,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        }
+      ]
+    }
+  ],
+  "extraAudio": []
+}
