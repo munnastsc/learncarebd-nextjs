@@ -345,7 +345,7 @@ function ServiceCard({ item }: { item: UnifiedServiceItem }) {
         >
             <div>
                 {item.image && (
-                    <div className="relative h-32 sm:h-36 w-full bg-slate-950 overflow-hidden border-b border-slate-100">
+                    <div className="relative h-28 sm:h-32 w-full bg-slate-950 overflow-hidden border-b border-slate-100">
                         <img
                             src={item.image}
                             alt={item.title}
