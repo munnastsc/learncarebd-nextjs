@@ -71,6 +71,7 @@ interface AccountMeResponse {
 }
 
 const ORDERED_SHOWCASE_IDS: ProductId[] = [
+    'accent_reading_bundle',
     'starter_combo',
     'phonics',
     'ipa_phonetics',
@@ -78,8 +79,10 @@ const ORDERED_SHOWCASE_IDS: ProductId[] = [
     'american_pronunciation',
     'oxford_3000',
     'spoken',
+    'spoken_3m',
     'grammar_pro',
     'ielts_spoken',
+    'ielts_spoken_3m',
     'unlimited_chat',
     'reading_pronunciation',
 ];
@@ -197,19 +200,23 @@ export default function StudentAccountPage() {
     const hasAnyPending =
         pendingPayments.length > 0 || pendingBookOrders.length > 0 || pendingAdmissions.length > 0;
 
+    const unlockedProductIds = ORDERED_SHOWCASE_IDS.filter((pid) => activeIds.has(pid));
+    const lockedProductIds = ORDERED_SHOWCASE_IDS.filter((pid) => !activeIds.has(pid));
+    const sortedProductIds = [...unlockedProductIds, ...lockedProductIds];
+
     return (
         <div className="min-h-screen bg-[#FAF9F6] text-slate-900 pb-20">
-            {/* Header */}
-            <div className="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white px-4 sm:px-6 py-7 border-b border-indigo-900/40">
+            {/* Header — Crimson & Deep Navy Brand */}
+            <div className="bg-gradient-to-r from-slate-950 via-[#220911] to-red-950 text-white px-4 sm:px-6 py-7 border-b border-red-900/40">
                 <div className="mx-auto max-w-6xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <div>
-                        <div className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/30 px-3 py-0.5 text-[10px] font-black uppercase tracking-wider text-emerald-300 mb-2">
-                            <UserCheck size={12} /> Logged In · Student Portal
+                        <div className="inline-flex items-center gap-1.5 rounded-full bg-red-600/25 border border-red-400/40 px-3 py-0.5 text-[10px] font-black uppercase tracking-wider text-red-200 mb-2">
+                            <UserCheck size={12} /> Logged In · Student Learning App
                         </div>
                         <h1 className="text-xl sm:text-3xl font-black tracking-tight">
                             স্বাগতম, {data.user.name || data.user.email.split('@')[0]}!
                         </h1>
-                        <p className="text-xs sm:text-sm text-indigo-200 mt-1">{data.user.email}</p>
+                        <p className="text-xs sm:text-sm text-red-200/80 mt-1">{data.user.email}</p>
                     </div>
                     <div className="flex flex-wrap items-center gap-2">
                         <button
@@ -217,18 +224,18 @@ export default function StudentAccountPage() {
                             onClick={loadAccount}
                             className="inline-flex items-center gap-1.5 rounded-xl bg-white/10 hover:bg-white/20 px-3.5 py-2 text-xs font-bold text-white cursor-pointer transition"
                         >
-                            <RefreshCw size={13} /> স্ট্যাটাস রিফ্রেশ
+                            <RefreshCw size={13} /> রিফ্রেশ
                         </button>
                         <Link
                             href="/dashboard/payment"
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 px-3.5 py-2 text-xs font-black text-slate-950 transition"
+                            className="inline-flex items-center gap-1.5 rounded-xl bg-red-600 hover:bg-red-500 px-3.5 py-2 text-xs font-black text-white shadow-md shadow-red-900/40 transition"
                         >
                             <CreditCard size={13} /> নতুন প্যাক কিনুন
                         </Link>
                         <button
                             type="button"
                             onClick={handleLogout}
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-rose-500/20 hover:bg-rose-500/30 border border-rose-400/30 px-3.5 py-2 text-xs font-bold text-rose-200 cursor-pointer transition"
+                            className="inline-flex items-center gap-1.5 rounded-xl bg-white/10 hover:bg-rose-600/40 border border-white/15 px-3.5 py-2 text-xs font-bold text-slate-200 cursor-pointer transition"
                         >
                             <LogOut size={13} /> Logout
                         </button>
@@ -237,6 +244,62 @@ export default function StudentAccountPage() {
             </div>
 
             <div className="mx-auto max-w-6xl px-4 sm:px-6 py-6 sm:py-8 space-y-8">
+                {/* Student Quick Start / Continue Learning Strip */}
+                <section className="rounded-3xl border-2 border-red-200 bg-white p-5 sm:p-6 shadow-xs space-y-4">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <span className="inline-block rounded-full bg-red-600 text-white px-2.5 py-0.5 text-[10px] font-black uppercase">
+                                {unlockedProductIds.length > 0 ? '⚡ দ্রুত শুরু করুন' : '🚀 ফ্রি দিয়ে শুরু করুন'}
+                            </span>
+                            <h2 className="text-base sm:text-xl font-black text-slate-900 mt-1">
+                                {unlockedProductIds.length > 0
+                                    ? `আপনার ${unlockedProductIds.length}টি আনলক করা কোর্স প্রস্তুত — ১ ক্লিকেই ক্লাসে যান`
+                                    : 'আপনার শেখার পথ বেছে নিন অথবা ফ্রি প্রিভিউ শুরু করুন'}
+                            </h2>
+                        </div>
+                        <Link
+                            href="/study-plan"
+                            className="rounded-xl border border-red-200 bg-red-50 hover:bg-red-100 text-red-700 px-3.5 py-2 text-xs font-black transition"
+                        >
+                            ৩০-দিনের Roadmap →
+                        </Link>
+                    </div>
+
+                    <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+                        {(unlockedProductIds.length > 0
+                            ? unlockedProductIds.slice(0, 4).map((pid) => ({
+                                  title: PRODUCT_CATALOG[pid].title,
+                                  sub: 'আনলকড · পড়তে ক্লিক করুন',
+                                  href: PRODUCT_CATALOG[pid].href,
+                                  active: true,
+                              }))
+                            : [
+                                  { title: 'Starter ৩-প্যাকেজ', sub: 'Phonics, 44 IPA ও Reading', href: '/starter', active: true },
+                                  { title: 'Rich Dad Poor Dad', sub: 'সম্পূর্ণ ফ্রি বই রিডিং', href: '/book-reading/rich-dad-poor-dad', active: true },
+                                  { title: 'ফ্রি Level Test', sub: 'নিজের ইংরেজি লেভেল জানুন', href: '/level-test', active: false },
+                                  { title: 'অল-প্যাকেজ মূল্য', sub: '৳১৪৯ থেকে লাইফটাইম', href: '/dashboard/payment', active: false },
+                              ]
+                        ).map((q) => (
+                            <Link
+                                key={q.title}
+                                href={q.href}
+                                className={`group rounded-2xl border p-3.5 transition flex flex-col justify-between gap-2 ${
+                                    q.active
+                                        ? 'border-red-300 bg-red-50/60 hover:bg-red-100/70'
+                                        : 'border-slate-200 bg-[#FAF9F6] hover:border-red-300'
+                                }`}
+                            >
+                                <div>
+                                    <p className="text-xs sm:text-sm font-black text-slate-900 group-hover:text-red-700 line-clamp-1">
+                                        {q.title}
+                                    </p>
+                                    <p className="text-[11px] font-medium text-slate-600 mt-0.5 line-clamp-1">{q.sub}</p>
+                                </div>
+                                <span className="text-[11px] font-black text-red-700">খুলুন →</span>
+                            </Link>
+                        ))}
+                    </div>
+                </section>
                 {/* Pending Notice Banner */}
                 {hasAnyPending && (
                     <section className="rounded-3xl border-2 border-amber-300 bg-amber-50/90 p-5 sm:p-6 space-y-4">
@@ -326,7 +389,7 @@ export default function StudentAccountPage() {
                     </div>
 
                     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                        {ORDERED_SHOWCASE_IDS.map((pid) => {
+                        {sortedProductIds.map((pid) => {
                             const meta = PRODUCT_CATALOG[pid];
                             const isUnlocked = activeIds.has(pid);
                             const isPending = !isUnlocked && pendingProductIds.has(pid);

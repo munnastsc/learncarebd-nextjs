@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { generateAiText, hasAnyAiKey } from '../../../../lib/aiClient';
+import { checkAndConsumeAiQuota } from '../../../../lib/aiQuota';
 import { findSpeakingTopicById } from '../../../../lib/speakingTopics';
 
 type BandBreakdown = {
@@ -123,6 +124,11 @@ export async function POST(request: Request) {
 
         if (!aiEnabled) {
             return NextResponse.json(buildFallbackEvaluation(transcript));
+        }
+
+        const quota = await checkAndConsumeAiQuota();
+        if (!quota.allowed) {
+            return NextResponse.json({ error: quota.messageBn, quotaLimitReached: true }, { status: 429 });
         }
 
         const evalPrompt = `You are an IELTS Speaking examiner. Return ONLY valid JSON, no markdown.

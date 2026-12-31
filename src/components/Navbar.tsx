@@ -15,13 +15,17 @@ interface NavbarProps {
 const NAV_LINKS = [
     { href: '/', label: 'হোম', icon: Home },
     { href: '/starter', label: 'Starter (৩ প্যাক)', match: '/starter', icon: BookOpen },
-    { href: '/dashboard/spoken-english', label: 'Spoken Hub', match: '/dashboard/spoken-english', icon: Mic },
-    { href: '/dashboard/grammar', label: 'Grammar', match: '/dashboard/grammar', icon: SpellCheck },
-    { href: '/book-reading', label: 'Book Reading', match: '/book-reading', icon: BookOpen },
-    { href: '/dashboard', label: 'IELTS Hub', exact: true, icon: GraduationCap },
-    { href: '/study-plan', label: 'Roadmap', match: '/study-plan', icon: Compass },
-    { href: '/courses', label: 'Course', match: '/courses', icon: Layers },
-    { href: '/books', label: 'বই সম্ভার', match: '/books', icon: Library },
+    { href: '/dashboard/spoken-english', label: 'Spoken ও Grammar', match: '/dashboard/spoken-english', icon: Mic },
+    { href: '/book-reading', label: 'বই পড়া (ফ্রি)', match: '/book-reading', icon: BookOpen },
+    { href: '/dashboard', label: 'IELTS AI', exact: true, icon: GraduationCap },
+    { href: '/dashboard/payment', label: 'প্যাকেজ ও মূল্য', match: '/dashboard/payment', icon: Layers },
+];
+
+const MOBILE_EXTRA_LINKS = [
+    { href: '/dashboard/grammar', label: 'Grammar হাব (৮৫ লেকচার + ১৪৫ বই)', icon: SpellCheck },
+    { href: '/courses', label: 'সকল প্রিমিয়াম কোর্স', icon: Layers },
+    { href: '/books', label: 'প্রিন্টেড বই সম্ভার', icon: Library },
+    { href: '/study-plan', label: '৩০-দিনের Roadmap', icon: Compass },
 ];
 
 export default function Navbar({ dark = false }: NavbarProps) {
@@ -69,7 +73,7 @@ export default function Navbar({ dark = false }: NavbarProps) {
                         />
                     </div>
                     <div className="hidden sm:block leading-tight">
-                        <p className={`text-xs font-black uppercase tracking-wider ${dark ? 'text-teal-400' : 'text-blue-800'}`}>
+                        <p className={`text-xs font-black uppercase tracking-wider ${dark ? 'text-red-400' : 'text-red-700'}`}>
                             LearnCare Academy
                         </p>
                         <p className={`text-[10px] font-medium ${dark ? 'text-slate-400' : 'text-slate-500'}`}>
@@ -78,7 +82,7 @@ export default function Navbar({ dark = false }: NavbarProps) {
                     </div>
                 </Link>
 
-                {/* Desktop Nav */}
+                {/* Desktop Nav (6 clear links) */}
                 <div className="hidden xl:flex items-center gap-1.5">
                     {NAV_LINKS.map((link) => {
                         const active = isActive(link);
@@ -89,11 +93,11 @@ export default function Navbar({ dark = false }: NavbarProps) {
                                 className={`px-3 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition ${
                                     active
                                         ? dark
-                                            ? 'bg-teal-500/20 text-teal-300 border border-teal-500/30'
-                                            : 'bg-indigo-50 text-indigo-700 border border-indigo-200'
+                                            ? 'bg-red-600 text-white shadow-sm shadow-red-900/40'
+                                            : 'bg-red-600 text-white shadow-sm shadow-red-600/20'
                                         : dark
                                             ? 'text-slate-300 hover:text-white hover:bg-slate-800'
-                                            : 'text-slate-600 hover:text-slate-900 hover:bg-slate-100'
+                                            : 'text-slate-700 hover:text-red-700 hover:bg-red-50'
                                 }`}
                             >
                                 {link.label}
@@ -106,7 +110,7 @@ export default function Navbar({ dark = false }: NavbarProps) {
                 <div className="flex items-center gap-2 flex-shrink-0">
                     <Link
                         href="/level-test"
-                        className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-rose-500 to-indigo-600 px-3.5 py-2 text-xs font-black text-white shadow-md shadow-indigo-500/20 hover:opacity-95 transition"
+                        className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-gradient-to-r from-red-600 to-rose-600 px-3.5 py-2 text-xs font-black text-white shadow-md shadow-red-600/25 hover:opacity-95 transition"
                     >
                         <Sparkles size={13} />
                         <span>ফ্রি Level Test</span>
@@ -158,12 +162,28 @@ export default function Navbar({ dark = false }: NavbarProps) {
                                     onClick={() => setMobileOpen(false)}
                                     className={`flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs font-bold transition ${
                                         active
-                                            ? dark
-                                                ? 'bg-teal-500/20 text-teal-300 border border-teal-500/30'
-                                                : 'bg-indigo-50 text-indigo-700 border border-indigo-200'
+                                            ? 'bg-red-600 text-white'
                                             : dark
                                                 ? 'bg-slate-900 text-slate-300 hover:bg-slate-800'
-                                                : 'bg-slate-50 text-slate-700 hover:bg-slate-100'
+                                                : 'bg-slate-50 text-slate-700 hover:bg-red-50 hover:text-red-700'
+                                    }`}
+                                >
+                                    <Icon size={15} />
+                                    <span>{link.label}</span>
+                                </Link>
+                            );
+                        })}
+                        {MOBILE_EXTRA_LINKS.map((link) => {
+                            const Icon = link.icon;
+                            return (
+                                <Link
+                                    key={link.href}
+                                    href={link.href}
+                                    onClick={() => setMobileOpen(false)}
+                                    className={`flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs font-bold transition ${
+                                        dark
+                                            ? 'bg-slate-900 text-slate-300 hover:bg-slate-800'
+                                            : 'bg-slate-50 text-slate-700 hover:bg-red-50 hover:text-red-700'
                                     }`}
                                 >
                                     <Icon size={15} />
@@ -174,7 +194,7 @@ export default function Navbar({ dark = false }: NavbarProps) {
                         <Link
                             href="/level-test"
                             onClick={() => setMobileOpen(false)}
-                            className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs font-black bg-gradient-to-r from-rose-500 to-indigo-600 text-white"
+                            className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl text-xs font-black bg-gradient-to-r from-red-600 to-rose-600 text-white"
                         >
                             <FileCheck2 size={15} />
                             <span>ফ্রি Level Test দিন</span>

@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { generateAiJson, hasAnyAiKey } from '../../../lib/aiClient';
+import { checkAndConsumeAiQuota } from '../../../lib/aiQuota';
 
 export const dynamic = 'force-dynamic';
 
@@ -10,6 +11,11 @@ export async function POST(request: Request) {
 
         if (!hasAnyAiKey()) {
             return NextResponse.json({ error: 'API not configured.' }, { status: 500 });
+        }
+
+        const quota = await checkAndConsumeAiQuota();
+        if (!quota.allowed) {
+            return NextResponse.json({ error: quota.messageBn, quotaLimitReached: true }, { status: 429 });
         }
 
         const prompt = `You are an English grammar teacher for IELTS students. Analyze this text and return ONLY valid JSON.

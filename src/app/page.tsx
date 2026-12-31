@@ -336,7 +336,7 @@ export default async function HomePage() {
       </section>
 
       {/* 4 MAIN INTERACTIVE PILLARS (EVERY HIGHLIGHTED BULLET IS DIRECTLY CLICKABLE) */}
-      <section id="services" className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 -mt-6 relative z-20 pb-10 scroll-mt-20">
+      <section id="services" className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 -mt-6 relative z-20 pb-8 scroll-mt-20">
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 sm:gap-5">
           {FOUR_PILLARS.map((pillar) => (
             <div
@@ -399,6 +399,102 @@ export default async function HomePage() {
               </div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* ONE-GLANCE POPULAR PACKAGES & PRICES STRIP (CRIMSON ACCENT) */}
+      <section className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 pb-8">
+        <div className="rounded-3xl border-2 border-red-200 bg-white p-4 sm:p-6 shadow-xs space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span className="inline-flex items-center gap-1 rounded-full bg-red-600 text-white px-3 py-0.5 text-[10px] font-black uppercase">
+                🔥 এক নজরে জনপ্রিয় প্যাকেজসমূহ
+              </span>
+              <h2 className="text-base sm:text-xl font-black text-slate-900 mt-1">
+                আপনার প্রয়োজন অনুযায়ী সঠিক প্যাকটি বেছে নিন (অটো আনলক)
+              </h2>
+            </div>
+            <Link
+              href="/dashboard/payment"
+              className="rounded-xl bg-red-600 hover:bg-red-700 text-white px-4 py-2 text-xs font-black transition inline-flex items-center gap-1.5"
+            >
+              সব প্যাকেজ ও ৩-মাস সেভার →
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            {[
+              {
+                badge: 'Lifetime · ৳১৪৮ ছাড়',
+                title: 'Starter ৩-ইন-১ কম্বো',
+                desc: 'Phonics ৪ বই + ৪৪ IPA + How to Read',
+                price: '৳৩৯৯',
+                old: '৳৫৪৭',
+                href: '/dashboard/payment?plan=starter_combo',
+                highlight: true,
+              },
+              {
+                badge: 'Lifetime · ৫ প্যাক',
+                title: 'Reading + Accent + ৩০০০',
+                desc: 'Starter + American 110 + Oxford 3000',
+                price: '৳৫৯৯',
+                old: '৳৯৯৫',
+                href: '/dashboard/payment?plan=accent_reading_bundle',
+                highlight: false,
+              },
+              {
+                badge: 'মাসিক / ৩-মাস সেভার',
+                title: 'Spoken + Grammar Pro',
+                desc: '১০০ ইউনিট + ৮৫ লেকচার + ১৪৫ বই',
+                price: '৳১৯৯/মাস',
+                old: '৳৩৯৯',
+                href: '/dashboard/payment?plan=spoken',
+                highlight: false,
+              },
+              {
+                badge: 'IELTS + Spoken + AI',
+                title: 'IELTS AI Complete',
+                desc: 'Cambridge 9–20 + Mock + AI Tutor',
+                price: '৳৪৯৯/মাস',
+                old: '৳৯৯৯',
+                href: '/dashboard/payment?plan=ielts_spoken',
+                highlight: false,
+              },
+            ].map((pkg) => (
+              <Link
+                key={pkg.title}
+                href={pkg.href}
+                className={`group rounded-2xl border-2 p-4 flex flex-col justify-between gap-3 transition ${
+                  pkg.highlight
+                    ? 'border-red-500 bg-red-50/60 hover:bg-red-50'
+                    : 'border-slate-200 bg-[#FAF9F6] hover:border-red-400 hover:bg-white'
+                }`}
+              >
+                <div>
+                  <span
+                    className={`inline-block rounded-full px-2.5 py-0.5 text-[10px] font-black ${
+                      pkg.highlight ? 'bg-red-600 text-white' : 'bg-red-100 text-red-800'
+                    }`}
+                  >
+                    {pkg.badge}
+                  </span>
+                  <h3 className="text-sm sm:text-base font-black text-slate-900 mt-1.5 group-hover:text-red-700">
+                    {pkg.title}
+                  </h3>
+                  <p className="text-[11px] font-medium text-slate-600 mt-0.5">{pkg.desc}</p>
+                </div>
+                <div className="flex items-center justify-between pt-2 border-t border-slate-200/80">
+                  <div className="flex items-baseline gap-1.5">
+                    <span className="text-lg font-black text-red-600">{pkg.price}</span>
+                    <span className="text-[11px] text-slate-400 line-through">{pkg.old}</span>
+                  </div>
+                  <span className="text-xs font-black text-red-700 group-hover:translate-x-0.5 transition">
+                    আনলক →
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 

@@ -83,6 +83,7 @@ export function isPhonicsPageAccessible(pageNumber: number, hasUnlockedSubscript
 export function getSubscriptionDurationDays(plan: string | null | undefined): number {
     if (
         plan === 'starter_combo' ||
+        plan === 'accent_reading_bundle' ||
         plan === 'phonics' ||
         plan === 'how_to_read' ||
         plan === 'oxford_3000' ||
@@ -91,6 +92,9 @@ export function getSubscriptionDurationDays(plan: string | null | undefined): nu
         plan === 'american_pronunciation'
     ) {
         return 3650; // 10 years (One-Time Lifetime access)
+    }
+    if (plan === 'spoken_3m' || plan === 'ielts_spoken_3m') {
+        return 90;
     }
     return 30;
 }

@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { generateAiJson, hasAnyAiKey } from '../../../../lib/aiClient';
+import { checkAndConsumeAiQuota } from '../../../../lib/aiQuota';
 
 type Body = {
     taskType?: 'task1' | 'task2';
@@ -69,6 +70,11 @@ export async function POST(request: Request) {
 
         if (!hasAnyAiKey()) {
             return NextResponse.json(fallbackEvaluation(taskType, prompt, response));
+        }
+
+        const quota = await checkAndConsumeAiQuota();
+        if (!quota.allowed) {
+            return NextResponse.json({ error: quota.messageBn, quotaLimitReached: true }, { status: 429 });
         }
 
         const userPrompt = `You are a strict IELTS Writing examiner. Return ONLY valid JSON, no markdown, no explanation.

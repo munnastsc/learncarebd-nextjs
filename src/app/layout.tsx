@@ -2,6 +2,7 @@ import './globals.css';
 import type { Metadata } from 'next';
 import ChatWidget from '../components/ChatWidget';
 import WhatsAppFloating from '../components/WhatsAppFloating';
+import MobileBottomNav from '../components/MobileBottomNav';
 
 export const metadata: Metadata = {
     metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || 'https://learncarebd.com'),
@@ -50,8 +51,9 @@ export default function RootLayout({
 }) {
     return (
         <html lang="bn" suppressHydrationWarning className="font-bangla">
-            <body suppressHydrationWarning className="antialiased bg-[#FAF9F6] text-slate-900 font-bangla selection:bg-emerald-500 selection:text-white">
+            <body suppressHydrationWarning className="antialiased bg-[#FAF9F6] text-slate-900 font-bangla selection:bg-red-600 selection:text-white pb-16 md:pb-0">
                 {children}
+                <MobileBottomNav />
                 <ChatWidget />
                 <WhatsAppFloating />
             </body>

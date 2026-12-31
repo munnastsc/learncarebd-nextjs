@@ -1,11 +1,14 @@
 export type ProductId =
     | 'starter_combo'
+    | 'accent_reading_bundle'
     | 'phonics'
     | 'how_to_read'
     | 'oxford_3000'
     | 'spoken'
+    | 'spoken_3m'
     | 'grammar_pro'
     | 'ielts_spoken'
+    | 'ielts_spoken_3m'
     | 'unlimited_chat'
     | 'reading_pronunciation'
     | 'ipa_phonetics'
@@ -34,6 +37,17 @@ export const PRODUCT_CATALOG: Record<ProductId, ProductMeta> = {
         href: '/starter',
         gradient: 'from-red-600 via-rose-600 to-indigo-700',
         descriptionBn: 'Phonics ৪ বই (৳১৯৯) + IPA 44 3D মাস্টার (৳১৯৯) + How to Read English (৳১৪৯) একসাথে মাত্র ৳৩৯৯!',
+    },
+    accent_reading_bundle: {
+        id: 'accent_reading_bundle',
+        title: 'Complete Reading + Accent + 3000 Bundle',
+        titleBn: 'অল-ইন-ওয়ান Reading, Accent ও ৩০০০ শব্দ (Lifetime)',
+        price: 599,
+        originalPrice: 995,
+        billingLabel: 'Lifetime',
+        href: '/starter',
+        gradient: 'from-red-600 via-rose-700 to-amber-600',
+        descriptionBn: 'Starter ৩-ইন-১ + American Pronunciation (১১০ মডিউল) + Oxford 3000 অ্যাপ — সব আজীবন আনলক!',
     },
     phonics: {
         id: 'phonics',
@@ -79,6 +93,17 @@ export const PRODUCT_CATALOG: Record<ProductId, ProductMeta> = {
         gradient: 'from-emerald-600 to-teal-600',
         descriptionBn: 'A1–C1 ১০০ ইউনিট, ৯/১২ Tense SVO, Oxford সংলাপ ও সব Grammar Lab।',
     },
+    spoken_3m: {
+        id: 'spoken_3m',
+        title: 'Spoken + Grammar 3-Month Saver',
+        titleBn: 'Spoken + Grammar ৩-মাস সেভার প্যাক (সকল ল্যাব)',
+        price: 499,
+        originalPrice: 597,
+        billingLabel: '3 Months',
+        href: '/dashboard/spoken-english',
+        gradient: 'from-red-600 to-emerald-700',
+        descriptionBn: '৯০ দিন মেয়াদে Spoken ১০০ ইউনিট + ৮৫ লেকচার Grammar + ১৪৫ ইউনিট বই + Oxford 3000!',
+    },
     grammar_pro: {
         id: 'grammar_pro',
         title: 'Grammar Mastery Edition',
@@ -100,6 +125,17 @@ export const PRODUCT_CATALOG: Record<ProductId, ProductMeta> = {
         href: '/dashboard',
         gradient: 'from-blue-600 to-violet-600',
         descriptionBn: 'Cambridge 9–20, Mock Tests, AI Tutor + সম্পূর্ণ Spoken, Grammar ও Phonics।',
+    },
+    ielts_spoken_3m: {
+        id: 'ielts_spoken_3m',
+        title: 'IELTS + Spoken 3-Month Pro',
+        titleBn: 'IELTS + Spoken ৩-মাস প্রো কম্বো (৳৩০০ সাশ্রয়)',
+        price: 1199,
+        originalPrice: 1497,
+        billingLabel: '3 Months',
+        href: '/dashboard',
+        gradient: 'from-red-600 via-indigo-700 to-violet-700',
+        descriptionBn: 'টানা ৯০ দিন IELTS AI, Cambridge 9–20, Mock Tests + Spoken, Grammar ও Starter সব প্যাক!',
     },
     unlimited_chat: {
         id: 'unlimited_chat',
@@ -160,11 +196,21 @@ export function expandProductAccess(ownedIds: Iterable<string>): Set<ProductId> 
             out.add('ipa_phonetics');
             out.add('how_to_read');
         }
-        if (id === 'spoken') {
+        if (id === 'accent_reading_bundle') {
+            out.add('starter_combo');
+            out.add('phonics');
+            out.add('ipa_phonetics');
+            out.add('how_to_read');
+            out.add('american_pronunciation');
+            out.add('oxford_3000');
+        }
+        if (id === 'spoken' || id === 'spoken_3m') {
+            out.add('spoken');
             out.add('grammar_pro');
             out.add('oxford_3000');
         }
-        if (id === 'ielts_spoken' || id === 'unlimited_chat') {
+        if (id === 'ielts_spoken' || id === 'ielts_spoken_3m' || id === 'unlimited_chat') {
+            out.add('ielts_spoken');
             out.add('starter_combo');
             out.add('spoken');
             out.add('grammar_pro');
@@ -173,6 +219,7 @@ export function expandProductAccess(ownedIds: Iterable<string>): Set<ProductId> 
             out.add('oxford_3000');
             out.add('ipa_phonetics');
             if (id === 'unlimited_chat') {
+                out.add('accent_reading_bundle');
                 out.add('american_pronunciation');
             }
         }

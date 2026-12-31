@@ -7,6 +7,7 @@ import { CheckCircle2, XCircle, AlertTriangle, ArrowRight, Home, RotateCcw } fro
 
 const PLAN_DESTINATIONS: Record<string, { label: string; href: string }> = {
     starter_combo: { label: 'Starter ৩-প্যাকেজ হাব খুলুন', href: '/starter' },
+    accent_reading_bundle: { label: 'সব Reading ও Accent কোর্স খুলুন', href: '/dashboard/account' },
     phonics: { label: 'Phonics Books পোর্টাল খুলুন', href: '/dashboard/spoken-english/phonics-books' },
     how_to_read: { label: 'How to Read English পোর্টাল খুলুন', href: '/dashboard/books/how-to-read-english' },
     oxford_3000: { label: 'Oxford 3000+ মাস্টার পোর্টাল খুলুন', href: '/3000-words' },
@@ -20,9 +21,11 @@ const PLAN_DESTINATIONS: Record<string, { label: string; href: string }> = {
         href: '/courses/reading-pronunciation',
     },
     spoken: { label: 'Spoken English Pro ড্যাশবোর্ড', href: '/dashboard/spoken-english' },
+    spoken_3m: { label: 'Spoken English Pro ড্যাশবোর্ড', href: '/dashboard/spoken-english' },
     grammar: { label: 'Grammar Mastery পোর্টাল', href: '/dashboard/grammar' },
-    ielts_spoken: { label: 'IELTS Speaking Lab খুলুন', href: '/dashboard/spoken-english' },
-    unlimited_chat: { label: 'AI Practice Coach খুলুন', href: '/dashboard' },
+    ielts_spoken: { label: 'IELTS + Spoken ওয়ার্কস্পেস খুলুন', href: '/dashboard' },
+    ielts_spoken_3m: { label: 'IELTS + Spoken ওয়ার্কস্পেস খুলুন', href: '/dashboard' },
+    unlimited_chat: { label: 'VIP IELTS ওয়ার্কস্পেস খুলুন', href: '/dashboard' },
 };
 
 function EpsResultContent() {

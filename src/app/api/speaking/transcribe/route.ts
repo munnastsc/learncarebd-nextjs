@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { generateAiText, hasAnyAiKey } from '../../../../lib/aiClient';
+import { checkAndConsumeAiQuota } from '../../../../lib/aiQuota';
 
 export const runtime = 'nodejs';
 
@@ -10,6 +11,11 @@ export async function POST(request: Request) {
 
         if (!hasAnyAiKey()) {
             return NextResponse.json({ error: 'AI API key is not configured.' }, { status: 500 });
+        }
+
+        const quota = await checkAndConsumeAiQuota();
+        if (!quota.allowed) {
+            return NextResponse.json({ error: quota.messageBn, quotaLimitReached: true }, { status: 429 });
         }
 
         if (!audioFile || !(audioFile instanceof File)) {

@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { readFile } from 'fs/promises';
 import path from 'path';
 import { generateAiText, hasAnyAiKey } from '../../../lib/aiClient';
+import { checkAndConsumeAiQuota } from '../../../lib/aiQuota';
 
 type ChatRequestBody = {
     message?: string;
@@ -456,16 +457,26 @@ export async function POST(request: Request) {
             kb = await lookupKB(ref.book, ref.test, ref.question, ref.module);
         }
 
-        // 2. Try Arena AI primary (or Gemini / OpenAI fallback)
+        // 2. Enforce per-user / per-IP daily quota & run Arena/DeepSeek/Groq/Gemini AI
+        const quota = await checkAndConsumeAiQuota();
+        if (!quota.allowed) {
+            return NextResponse.json({
+                text: `🔒 ${quota.messageBn}`,
+                source: 'quota_limit',
+                quota,
+            });
+        }
+
         if (hasAnyAiKey()) {
             const contextPrefix = body.context && body.context !== 'General' ? `[Context: ${body.context}]\n` : '';
             const kbBlock = kb ? buildKBContext(kb) + '\n\n' : '';
             const textPart = `${contextPrefix}${kbBlock}Student এর প্রশ্ন: ${message}`;
+            const recentHistory = Array.isArray(body.history) ? body.history.slice(-6) : [];
 
             try {
                 const res = await generateAiText({
                     systemPrompt: SYSTEM_PROMPT,
-                    messages: body.history || [],
+                    messages: recentHistory,
                     prompt: textPart,
                     image: body.image
                         ? {
@@ -473,11 +484,15 @@ export async function POST(request: Request) {
                               mimeType: body.imageType || 'image/jpeg',
                           }
                         : null,
-                    temperature: kb ? 0.3 : 0.7,
-                    maxTokens: 1500,
+                    temperature: kb ? 0.3 : 0.6,
+                    maxTokens: 750,
                     timeoutMs: 20000,
                 });
-                return NextResponse.json({ text: res.text, source: res.source });
+                return NextResponse.json({
+                    text: res.text,
+                    source: res.source,
+                    remainingToday: quota.remaining,
+                });
             } catch (err: unknown) {
                 const msg = err instanceof Error ? err.message : String(err);
                 if (msg.includes('429') || msg.includes('quota') || msg.includes('Too Many')) {

@@ -25,11 +25,16 @@ export interface AiTextResult {
 }
 
 const ARENA_BASE_URL = (process.env.ARENA_API_BASE_URL || 'https://api.arena.ai/v1').replace(/\/$/, '');
-const DEFAULT_ARENA_MODEL = process.env.ARENA_AI_MODEL || 'arena-auto';
+// Default to DeepSeek Flash on Arena (~$0.00016/call vs $0.01+ on random frontier routing)
+const DEFAULT_ARENA_MODEL = process.env.ARENA_AI_MODEL || 'deepseek-v4p1-flash-1214';
+const DEEPSEEK_BASE_URL = (process.env.DEEPSEEK_BASE_URL || 'https://api.deepseek.com/v1').replace(/\/$/, '');
+const GROQ_BASE_URL = (process.env.GROQ_BASE_URL || 'https://api.groq.com/openai/v1').replace(/\/$/, '');
 
 export function hasAnyAiKey(): boolean {
     return Boolean(
         process.env.ARENA_API_KEY?.trim() ||
+            process.env.DEEPSEEK_API_KEY?.trim() ||
+            process.env.GROQ_API_KEY?.trim() ||
             process.env.GEMINI_API_KEY?.trim() ||
             (process.env.OPENAI_API_KEY?.trim() &&
                 process.env.OPENAI_API_KEY !== 'sk-your-openai-api-key-here')
@@ -183,7 +188,6 @@ async function callGeminiFallback(params: {
     const MODELS = ['gemini-2.0-flash', 'gemini-2.5-flash'];
     let lastError: unknown = null;
 
-    // Gemini expects alternating user/model history prior to last user message
     const historyTurns = params.messages.slice(0, -1);
     const lastTurn = params.messages[params.messages.length - 1];
     const cleanHistory: Array<{ role: 'user' | 'model'; parts: Array<{ text: string }> }> = [];
@@ -247,7 +251,7 @@ async function callGeminiFallback(params: {
 }
 
 /**
- * Generates text using Arena AI first, then Gemini / OpenAI if configured as fallback.
+ * Generates text across Arena AI -> DeepSeek -> Groq -> Gemini -> OpenAI in cost-optimized order.
  */
 export async function generateAiText(params: AiGenerateParams): Promise<AiTextResult> {
     const messages = normalizeMessages(params.messages, params.prompt);
@@ -256,16 +260,16 @@ export async function generateAiText(params: AiGenerateParams): Promise<AiTextRe
     }
 
     const temperature = params.temperature ?? 0.4;
-    const maxTokens = params.maxTokens ?? 1500;
+    const maxTokens = params.maxTokens ?? 1000;
     const timeoutMs = params.timeoutMs ?? 25000;
-
+    const hasMedia = Boolean(params.image || params.audio);
     const errors: string[] = [];
 
+    // 1. Arena AI (low-cost DeepSeek Flash for text; Gemini Flash/Neon for media)
     const arenaKey = process.env.ARENA_API_KEY?.trim();
     if (arenaKey) {
         const candidateModel =
-            params.arenaModel ||
-            (params.image || params.audio ? 'gemini-4-neon' : DEFAULT_ARENA_MODEL);
+            params.arenaModel || (hasMedia ? 'gemini-3.8-flash' : DEFAULT_ARENA_MODEL);
         try {
             return await callOpenAiCompatible({
                 apiKey: arenaKey,
@@ -282,13 +286,12 @@ export async function generateAiText(params: AiGenerateParams): Promise<AiTextRe
             });
         } catch (err) {
             errors.push(`arena(${candidateModel}): ${err instanceof Error ? err.message : String(err)}`);
-            // Retry with fallback Arena router if explicit multimodal model failed on text-only/format
-            if (candidateModel !== DEFAULT_ARENA_MODEL && !params.audio) {
+            if (!params.audio && candidateModel !== 'arena-auto') {
                 try {
                     return await callOpenAiCompatible({
                         apiKey: arenaKey,
                         baseURL: ARENA_BASE_URL,
-                        model: DEFAULT_ARENA_MODEL,
+                        model: 'arena-auto',
                         systemPrompt: params.systemPrompt,
                         messages,
                         image: params.image,
@@ -298,12 +301,53 @@ export async function generateAiText(params: AiGenerateParams): Promise<AiTextRe
                         sourceLabel: 'arena',
                     });
                 } catch (err2) {
-                    errors.push(`arena(${DEFAULT_ARENA_MODEL}): ${err2 instanceof Error ? err2.message : String(err2)}`);
+                    errors.push(`arena(auto): ${err2 instanceof Error ? err2.message : String(err2)}`);
                 }
             }
         }
     }
 
+    // 2. DeepSeek Direct API (commercial ultra-low-cost primary after Arena expires)
+    const deepseekKey = process.env.DEEPSEEK_API_KEY?.trim();
+    if (deepseekKey && !hasMedia) {
+        try {
+            return await callOpenAiCompatible({
+                apiKey: deepseekKey,
+                baseURL: DEEPSEEK_BASE_URL,
+                model: process.env.DEEPSEEK_MODEL || 'deepseek-chat',
+                systemPrompt: params.systemPrompt,
+                messages,
+                temperature,
+                maxTokens,
+                timeoutMs,
+                sourceLabel: 'deepseek',
+            });
+        } catch (err) {
+            errors.push(`deepseek: ${err instanceof Error ? err.message : String(err)}`);
+        }
+    }
+
+    // 3. Groq Cloud (fast OpenAI-compatible text inference)
+    const groqKey = process.env.GROQ_API_KEY?.trim();
+    if (groqKey && !hasMedia) {
+        try {
+            return await callOpenAiCompatible({
+                apiKey: groqKey,
+                baseURL: GROQ_BASE_URL,
+                model: process.env.GROQ_MODEL || 'llama-3.3-70b-versatile',
+                systemPrompt: params.systemPrompt,
+                messages,
+                temperature,
+                maxTokens,
+                timeoutMs,
+                sourceLabel: 'groq',
+            });
+        } catch (err) {
+            errors.push(`groq: ${err instanceof Error ? err.message : String(err)}`);
+        }
+    }
+
+    // 4. Gemini API (handles images/audio natively + text fallback)
     const geminiKey = process.env.GEMINI_API_KEY?.trim();
     if (geminiKey) {
         try {
@@ -322,6 +366,7 @@ export async function generateAiText(params: AiGenerateParams): Promise<AiTextRe
         }
     }
 
+    // 5. OpenAI fallback
     const openaiKey = process.env.OPENAI_API_KEY?.trim();
     if (openaiKey && openaiKey !== 'sk-your-openai-api-key-here' && !params.audio) {
         try {
@@ -345,7 +390,7 @@ export async function generateAiText(params: AiGenerateParams): Promise<AiTextRe
 }
 
 /**
- * Generates structured JSON output via Arena AI (or fallback) with resilient fence stripping.
+ * Generates structured JSON output via Arena / DeepSeek / Groq / Gemini with fence stripping.
  */
 export async function generateAiJson<T>(params: AiGenerateParams): Promise<{ data: T; source: string }> {
     const res = await generateAiText(params);

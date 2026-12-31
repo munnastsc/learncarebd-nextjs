@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { generateAiText, hasAnyAiKey } from '../../../lib/aiClient';
+import { checkAndConsumeAiQuota } from '../../../lib/aiQuota';
 
 export const dynamic = 'force-dynamic';
 
@@ -69,6 +70,11 @@ export async function POST(req: NextRequest) {
             return NextResponse.json({ text: '⏳ AI API Key কনফিগার করা নেই।' }, { status: 500 });
         }
 
+        const quota = await checkAndConsumeAiQuota();
+        if (!quota.allowed) {
+            return NextResponse.json({ text: `🔒 ${quota.messageBn}`, type: 'reply', quotaLimitReached: true });
+        }
+
         let prompt = message;
         if (requestFeedback) {
             prompt += '\n\n[Please give me detailed feedback on my English in this conversation so far — grammar, vocabulary, fluency. Write feedback in Bangla.]';
@@ -76,9 +82,9 @@ export async function POST(req: NextRequest) {
 
         const res = await generateAiText({
             systemPrompt: EXAMINER_PROMPT,
-            messages: history,
+            messages: Array.isArray(history) ? history.slice(-8) : [],
             prompt,
-            temperature: 0.8,
+            temperature: 0.7,
             maxTokens: 350,
             timeoutMs: 20000,
         });

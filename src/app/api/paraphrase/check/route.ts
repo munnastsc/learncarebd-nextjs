@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { generateAiJson, hasAnyAiKey } from '../../../../lib/aiClient';
+import { checkAndConsumeAiQuota } from '../../../../lib/aiQuota';
 
 export const runtime = 'nodejs';
 
@@ -32,6 +33,11 @@ export async function POST(request: NextRequest) {
 
     if (!hasAnyAiKey()) {
         return NextResponse.json({ error: 'no_key' }, { status: 503 });
+    }
+
+    const quota = await checkAndConsumeAiQuota();
+    if (!quota.allowed) {
+        return NextResponse.json({ error: quota.messageBn, quotaLimitReached: true }, { status: 429 });
     }
 
     try {
