@@ -1,4 +1,5 @@
 export type ProductId =
+    | 'starter_combo'
     | 'phonics'
     | 'how_to_read'
     | 'oxford_3000'
@@ -23,6 +24,17 @@ export interface ProductMeta {
 }
 
 export const PRODUCT_CATALOG: Record<ProductId, ProductMeta> = {
+    starter_combo: {
+        id: 'starter_combo',
+        title: 'Starter 3-in-1 Combo Pack',
+        titleBn: 'Starter ৩-ইন-১ কম্বো (Phonics ৪ বই + IPA 44 + How to Read)',
+        price: 399,
+        originalPrice: 547,
+        billingLabel: 'Lifetime',
+        href: '/starter',
+        gradient: 'from-red-600 via-rose-600 to-indigo-700',
+        descriptionBn: 'Phonics ৪ বই (৳১৯৯) + IPA 44 3D মাস্টার (৳১৯৯) + How to Read English (৳১৪৯) একসাথে মাত্র ৳৩৯৯!',
+    },
     phonics: {
         id: 'phonics',
         title: 'Phonics 4-Books Digital Pack',
@@ -107,7 +119,7 @@ export const PRODUCT_CATALOG: Record<ProductId, ProductMeta> = {
         price: 1500,
         originalPrice: 3000,
         billingLabel: 'Full Course',
-        href: '/learn/foundations/sounds',
+        href: '/starter',
         gradient: 'from-emerald-600 to-indigo-700',
         descriptionBn: 'Phonics, Phonetics, ৪৪ IPA ও Standard Reading লাইভ কোর্স + পোর্টাল অ্যাক্সেস।',
     },
@@ -143,11 +155,17 @@ export function expandProductAccess(ownedIds: Iterable<string>): Set<ProductId> 
     for (const raw of ownedIds) {
         const id = raw as ProductId;
         if (id in PRODUCT_CATALOG) out.add(id);
+        if (id === 'starter_combo') {
+            out.add('phonics');
+            out.add('ipa_phonetics');
+            out.add('how_to_read');
+        }
         if (id === 'spoken') {
             out.add('grammar_pro');
             out.add('oxford_3000');
         }
         if (id === 'ielts_spoken' || id === 'unlimited_chat') {
+            out.add('starter_combo');
             out.add('spoken');
             out.add('grammar_pro');
             out.add('phonics');
@@ -159,6 +177,7 @@ export function expandProductAccess(ownedIds: Iterable<string>): Set<ProductId> 
             }
         }
         if (id === 'reading_pronunciation') {
+            out.add('starter_combo');
             out.add('phonics');
             out.add('how_to_read');
             out.add('ipa_phonetics');

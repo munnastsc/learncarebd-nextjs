@@ -50,10 +50,10 @@ const FOUR_PILLARS: PillarCardConfig[] = [
   {
     id: "starter",
     step: "STEP 1 · শূন্য থেকে",
-    title: "Reading & Phonics Starter",
-    tagline: "অক্ষরের ধ্বনি থেকে ইংরেজি রিডিং ও ব্রিটিশ IPA",
-    href: "/learn/foundations/sounds",
-    ctaText: "শূন্য থেকে শুরু করুন",
+    title: "Starter ৩-প্যাকেজ হাব",
+    tagline: "Phonics ৪ বই, ৪৪ IPA Phonetics ও How to Read English",
+    href: "/starter",
+    ctaText: "Starter ৩-প্যাকেজ দেখুন",
     topBar: "bg-red-600",
     border: "border-red-200/90 hover:border-red-400",
     iconBg: "bg-gradient-to-br from-red-600 to-rose-600",
@@ -62,10 +62,10 @@ const FOUR_PILLARS: PillarCardConfig[] = [
     ctaBtn: "bg-red-600 hover:bg-red-700 text-white",
     icon: "book",
     links: [
-      { label: "A–Z আসল ধ্বনি ও বানান", sub: "শুরু করার প্রথম ধাপ", href: "/learn/foundations/sounds" },
-      { label: "CVC শব্দ জোড়া লাগিয়ে পড়া", sub: "শব্দ ভাঙা ও রিডিং", href: "/learn/foundations/reading" },
-      { label: "৪৪ ব্রিটিশ IPA ও মুখের চিত্র", sub: "শুদ্ধ উচ্চারণ", href: "/learn/foundations/ipa" },
-      { label: "সহজ প্রথম ইংরেজি বাক্য", sub: "দৈনন্দিন বাক্য পাঠ", href: "/learn/foundations/sentences" },
+      { label: "Phonics ৪-বই ডিজিটাল প্যাক", sub: "২৭০ পৃষ্ঠা · ১,৩৫০+ Audio · ৳১৯৯", href: "/dashboard/spoken-english/phonics-books" },
+      { label: "Phonetics: ৪৪ ব্রিটিশ IPA মাস্টার", sub: "3D মুখ চিত্র, ৮৮০ শব্দ ও ৫ গেম · ৳১৯৯", href: "/dashboard/ipa-phonetics" },
+      { label: "How to Read English (২৪ অধ্যায়)", sub: "Reading কৌশল, UK/US ও ২০০ বাক্য · ৳১৪৯", href: "/dashboard/books/how-to-read-english" },
+      { label: "Starter ৩-ইন-১ কম্বো (১৪৮৳ ছাড়)", sub: "তিনটি প্যাকেজ একসাথে মাত্র ৳৩৯৯ Lifetime", href: "/starter" },
     ],
   },
   {
@@ -135,17 +135,17 @@ const FOUR_PILLARS: PillarCardConfig[] = [
 
 const QUICK_TOOLS_GROUPS = [
   {
-    groupTitle: "স্পোকেন ও শব্দ ভান্ডার (ক্লিক করেই খুলুন)",
+    groupTitle: "শুরু, উচ্চারণ ও শব্দ ভান্ডার (ক্লিক করেই খুলুন)",
     accent: "text-emerald-700 bg-emerald-50 border-emerald-200",
     highlightHover: "hover:border-emerald-500 hover:bg-emerald-50/50",
     items: [
+      { icon: "🔤", title: "Starter ৩-প্যাকেজ হাব", tag: "Phonics + IPA + Reading", href: "/starter" },
+      { icon: "🇺🇸", title: "American Pronunciation", tag: "১১০ মডিউল + MP3/Video", href: "/dashboard/american-pronunciation" },
       { icon: "📖", title: "Oxford 3000™ Audio App", tag: "৩০০০ শব্দ + IPA", href: "/3000-words" },
       { icon: "⚡", title: "৫০০ Verbs + ৩D POS ল্যাব", tag: "শব্দ চেনার জাদু", href: "/dashboard/spoken-english/pos-mastery" },
       { icon: "💡", title: "বাক্য গঠনের ২৪ সূত্র", tag: "দ্রুত বাক্য মেকার", href: "/dashboard/spoken-english/patterns" },
-      { icon: "🎙️", title: "১-মিনিট Solo Speech Jam", tag: "ভয়ে ছাড়া Speaking", href: "/dashboard/spoken-english/solo-speech" },
+      { icon: "🎙️", title: "১-মিনিট Solo Speech Jam", tag: "ভয় ছাড়া Speaking", href: "/dashboard/spoken-english/solo-speech" },
       { icon: "🎧", title: "Headway Dictation Audio", tag: "ব্রিটিশ শ্যাডোয়িং", href: "/dashboard/spoken-english/headway" },
-      { icon: "🚫", title: "বাঙালিদের ২৫+ কমন ভুল", tag: "তাৎক্ষণিক সংশোধন", href: "/dashboard/spoken-english/common-mistakes" },
-      { icon: "🤖", title: "AI Voice Conversation", tag: "সরাসরি ইংরেজি কথা", href: "/dashboard/ai-conversation" },
       { icon: "🧪", title: "সকল ৪৮+ Academy Labs", tag: "Tense, Modal, Dialogue", href: "/dashboard/spoken-english/academy-labs" },
     ],
   },
@@ -274,11 +274,11 @@ export default async function HomePage() {
             {/* Primary Student Quick CTAs */}
             <div className="pt-1 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
               <Link
-                href="/learn/foundations/sounds"
+                href="/starter"
                 className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-black shadow-lg shadow-red-950/50 transition active:scale-95"
               >
                 <BookOpen size={15} />
-                <span>শূন্য থেকে শুরু (Starter)</span>
+                <span>শূন্য থেকে শুরু (Starter ৩-প্যাকেজ)</span>
               </Link>
               <Link
                 href="/dashboard/grammar"

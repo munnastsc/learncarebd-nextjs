@@ -36,27 +36,27 @@ const ROADMAPS: Record<TrackKey, {
         badge: 'Beginner Friendly',
         weeks: [
             {
-                week: 'সপ্তাহ ১ (দিন ১–৭): বর্ণ ও ধ্বনি চেনা',
-                focus: 'A–Z ধ্বনি, বানানের ধরন এবং মুখের জড়তা দূর করা',
+                week: 'সপ্তাহ ১ (দিন ১–৭): Phonics ৪-বই — বর্ণ ও ধ্বনি চেনা',
+                focus: 'A–Z ৪২টি খাঁটি ধ্বনি, Short Vowels ও Live Blending',
                 tasks: [
-                    { id: 'st-1', day: 'দিন ১–৩', title: 'A–Z প্রতিটি অক্ষরের সঠিক ধ্বনি অনুশীলন', desc: 'A থেকে Z প্রতিটি অক্ষরের শব্দ ও বানান উদাহরণ শুনুন ও মুখে বলুন।', href: '/learn/foundations/sounds', cta: 'Sounds খুলুন' },
-                    { id: 'st-2', day: 'দিন ৪–৭', title: 'বানানের ধরন (Phonics Patterns) চেনা', desc: 'sh, ch, th, oa, ai ইত্যাদি বানান কীভাবে উচ্চারণ হয় তা Practice করুন।', href: '/learn/foundations/sounds', cta: 'Patterns দেখুন' },
+                    { id: 'st-1', day: 'দিন ১–৩', title: 'Phonics Level 1: A–Z খাঁটি ধ্বনি ও Blending', desc: '১,৩৫০+ আসল ব্রিটিশ অডিও শুনে প্রতিটি বর্ণ ও শব্দের প্রথম/শেষ ধ্বনি শিখুন (১০ পাতা ফ্রি)।', href: '/dashboard/spoken-english/phonics-books', cta: 'Phonics ৪-বই খুলুন' },
+                    { id: 'st-2', day: 'দিন ৪–৭', title: 'Phonics Level 2–3: Digraph ও Elkonin বানান অনুশীলন', desc: 'sh, ch, th, oa, ai ও Magic-E দিয়ে বড় শব্দ ভেঙে বানান করা শিখুন।', href: '/dashboard/spoken-english/phonics-books', cta: 'Blending ও Spelling' },
                 ]
             },
             {
-                week: 'সপ্তাহ ২ (দিন ৮–১৪): শব্দ জোড়া ও Reading কৌশল',
-                focus: 'তিন অক্ষরের শব্দ পড়া ও পড়ার ১০টি নিয়ম',
+                week: 'সপ্তাহ ২ (দিন ৮–১৪): ৪৪ ব্রিটিশ IPA ও মুখের চিত্র (Phonetics)',
+                focus: '৩D মুখ-জিহ্বা চিত্র, ৮৮০ শব্দ ও Phonetics গেম',
                 tasks: [
-                    { id: 'st-3', day: 'দিন ৮–১০', title: 'CVC শব্দ জোড়া লাগিয়ে পড়া', desc: 'cat, map, mat, tap ধরনের ছোট শব্দগুলো ধ্বনি জুড়ে পড়ুন ও চেকপয়েন্ট দিন।', href: '/learn/foundations', cta: 'CVC পাঠ খুলুন' },
-                    { id: 'st-4', day: 'দিন ১১–১৪', title: 'ইংরেজি পড়ার ১০টি মৌলিক নিয়ম', desc: 'Silent letters, শব্দের শেষাংশ ও বড় শব্দ ভেঙে পড়ার কৌশল শিখুন।', href: '/learn/foundations/reading', cta: 'Reading কৌশল' },
+                    { id: 'st-3', day: 'দিন ৮–১০', title: '৪৪টি ব্রিটিশ IPA ধ্বনি ও 3D আর্টিকুলেশন স্টুডিও', desc: 'ঠোঁট, দাঁত ও জিহ্বার সঠিক অবস্থান দেখে ও অডিও শুনে উচ্চারণ আয়ত্ত করুন।', href: '/dashboard/ipa-phonetics', cta: 'IPA 44 Studio খুলুন' },
+                    { id: 'st-4', day: 'দিন ১১–১৪', title: '44 IPA Classifier, ۵ গেম ও ৭৮ পাতার অডিও বই', desc: 'মজার গেম খেলে Vowel ও Consonant ধ্বনি পার্থক্য পরীক্ষা করুন।', href: '/dashboard/ipa-phonetics', cta: 'IPA গেম ও বই' },
                 ]
             },
             {
-                week: 'সপ্তাহ ৩ (দিন ১৫–২১): প্রথম বাক্য ও ৪৪টি IPA',
-                focus: 'দৈনন্দিন Sight Words ও ব্রিটিশ উচ্চারণ',
+                week: 'সপ্তাহ ৩ (দিন ১৫–২১): How to Read English (২৪ অধ্যায়)',
+                focus: 'বই পড়ার অলিখিত নিয়ম, UK/US তুলনা ও ২০০ বাক্য',
                 tasks: [
-                    { id: 'st-5', day: 'দিন ১৫–১৭', title: 'Sight Words ও ১২টি সহজ বাক্য পড়া', desc: 'ছোট ছোট দৈনন্দিন ইংরেজি বাক্য পড়া ও শুনে অনুশীলন করুন।', href: '/learn/foundations/sentences', cta: 'প্রথম বাক্য পাঠ' },
-                    { id: 'st-6', day: 'দিন ১৮–২১', title: '৪৪টি ব্রিটিশ IPA ধ্বনি ও মুখের চিত্র', desc: 'সঠিক ব্রিটিশ উচ্চারণের জন্য ৪৪টি IPA প্রতীক আয়ত্ত করুন।', href: '/learn/foundations/ipa', cta: 'IPA Lab খুলুন' },
+                    { id: 'st-5', day: 'দিন ১৫–১৭', title: 'Silent E, Bossy R, Schwa ও শব্দ পড়ার নিয়ম', desc: 'How to Read English বইয়ের অধ্যায়গুলোতে ক্লিক করে 🇬🇧 UK ও 🇺🇸 US অডিও শুনুন।', href: '/dashboard/books/how-to-read-english', cta: 'How to Read খুলুন' },
+                    { id: 'st-6', day: 'দিন ১৮–২১', title: 'Top 50 ভুল উচ্চারণ ও ২০০ মাস্টার বাক্য', desc: 'Starter ৩-ইন-১ প্যাকেজ দিয়ে ইংরেজি পড়া ঝরঝরে করে তুলুন।', href: '/starter', cta: 'Starter ৩-প্যাকেজ হাব' },
                 ]
             },
             {

@@ -71,9 +71,11 @@ interface AccountMeResponse {
 }
 
 const ORDERED_SHOWCASE_IDS: ProductId[] = [
-    'ipa_phonetics',
+    'starter_combo',
     'phonics',
+    'ipa_phonetics',
     'how_to_read',
+    'american_pronunciation',
     'oxford_3000',
     'spoken',
     'grammar_pro',

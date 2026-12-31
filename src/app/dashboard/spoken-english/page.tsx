@@ -628,20 +628,20 @@ export default function SpokenEnglishDashboard() {
                     {/* Phase 0 Reserved Banner (Phonics, Phonetics & Sounds untouched for trainer audio) */}
                     <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-3">
                         <div className="flex items-start gap-3">
-                            <span className="w-9 h-9 rounded-xl bg-amber-100 border border-amber-300 text-amber-800 flex items-center justify-center text-base shrink-0">
-                                🎙️
+                            <span className="w-9 h-9 rounded-xl bg-rose-100 border border-rose-300 text-rose-800 flex items-center justify-center text-base shrink-0">
+                                🔤
                             </span>
                             <div>
                                 <div className="flex items-center gap-2 flex-wrap">
-                                    <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-amber-200/80 text-amber-950">
-                                        Module 0 · Reserved
+                                    <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-rose-200/80 text-rose-950">
+                                        Step 1 · Starter ৩-প্যাকেজ
                                     </span>
                                     <h3 className="text-xs sm:text-sm font-black text-slate-900">
-                                        Phonics, ৪৪টি IPA Phonetics ও অক্ষরের সাউন্ড (অপরিবর্তিত)
+                                        Phonics ৪ বই, ৪৪ IPA Phonetics ও How to Read English
                                     </h3>
                                 </div>
                                 <p className="text-[11px] text-slate-700 mt-0.5">
-                                    Trainer-এর আসল Audio রেকর্ডিংয়ের জন্য রিজার্ভ রাখা হয়েছে। Course 1 (Unit 1) থেকে মূল Course শুরু করুন।
+                                    অক্ষর, ধ্বনি ও ইংরেজি পড়া দুর্বল হলে আগে এই ৩টি স্টার্টার প্যাকেজ দেখে তারপর Unit 1 শুরু করুন।
                                 </p>
                             </div>
                         </div>
@@ -650,13 +650,25 @@ export default function SpokenEnglishDashboard() {
                                 href="/dashboard/spoken-english/phonics-books"
                                 className="px-3.5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold transition shrink-0"
                             >
-                                📚 Phonics ৪ Books (১০ পাতা ফ্রি · ৳১৯৯) →
+                                📚 Phonics ৪ বই →
                             </Link>
                             <Link
-                                href="/learn/foundations/sounds"
-                                className="px-3 py-2 rounded-xl bg-white border border-amber-300 text-amber-900 text-xs font-extrabold hover:bg-amber-100 transition shrink-0"
+                                href="/dashboard/ipa-phonetics"
+                                className="px-3 py-2 rounded-xl bg-white border border-red-300 text-red-800 text-xs font-extrabold hover:bg-red-50 transition shrink-0"
                             >
-                                Foundation Preview →
+                                🎙️ 44 IPA Master →
+                            </Link>
+                            <Link
+                                href="/dashboard/books/how-to-read-english"
+                                className="px-3 py-2 rounded-xl bg-white border border-indigo-300 text-indigo-800 text-xs font-extrabold hover:bg-indigo-50 transition shrink-0"
+                            >
+                                📖 How to Read →
+                            </Link>
+                            <Link
+                                href="/starter"
+                                className="px-3 py-2 rounded-xl bg-slate-900 text-white text-xs font-extrabold hover:bg-slate-800 transition shrink-0"
+                            >
+                                Starter হাব →
                             </Link>
                         </div>
                     </div>

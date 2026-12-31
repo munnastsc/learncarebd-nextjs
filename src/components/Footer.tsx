@@ -8,7 +8,7 @@ export default async function Footer() {
         {
             title: 'শেখার ধাপসমূহ (Learning Tracks)',
             links: [
-                { label: 'ধাপ ১: শূন্য থেকে Reading ও IPA (Starter)', url: '/learn/foundations/sounds' },
+                { label: 'ধাপ ১: Starter ৩-প্যাকেজ (Phonics, IPA, Reading)', url: '/starter' },
                 { label: 'ধাপ ২: Spoken English Hub', url: '/dashboard/spoken-english' },
                 { label: 'ধাপ ৩: ৪৮টি মাস্টার Labs', url: '/dashboard/spoken-english/academy-labs' },
                 { label: 'বই পড়া ও Chunking (ফ্রি: Rich Dad Poor Dad)', url: '/book-reading' },

@@ -82,6 +82,7 @@ export function isPhonicsPageAccessible(pageNumber: number, hasUnlockedSubscript
 
 export function getSubscriptionDurationDays(plan: string | null | undefined): number {
     if (
+        plan === 'starter_combo' ||
         plan === 'phonics' ||
         plan === 'how_to_read' ||
         plan === 'oxford_3000' ||

@@ -6,13 +6,14 @@ import { useSearchParams } from 'next/navigation';
 import { CheckCircle2, XCircle, AlertTriangle, ArrowRight, Home, RotateCcw } from 'lucide-react';
 
 const PLAN_DESTINATIONS: Record<string, { label: string; href: string }> = {
-    phonics: { label: 'Phonics Books পোর্টাল খুলুন', href: '/dashboard/phonics-books' },
-    how_to_read: { label: 'How to Read English পোর্টাল খুলুন', href: '/dashboard/how-to-read' },
+    starter_combo: { label: 'Starter ৩-প্যাকেজ হাব খুলুন', href: '/starter' },
+    phonics: { label: 'Phonics Books পোর্টাল খুলুন', href: '/dashboard/spoken-english/phonics-books' },
+    how_to_read: { label: 'How to Read English পোর্টাল খুলুন', href: '/dashboard/books/how-to-read-english' },
     oxford_3000: { label: 'Oxford 3000+ মাস্টার পোর্টাল খুলুন', href: '/3000-words' },
-    ipa_phonetics: { label: 'IPA Phonetics Master খুলুন', href: '/courses/ipa-phonetics-master' },
+    ipa_phonetics: { label: 'IPA Phonetics Master খুলুন', href: '/dashboard/ipa-phonetics' },
     american_pronunciation: {
-        label: 'American Pronunciation কোর্স খুলুন',
-        href: '/courses/american-pronunciation-practice',
+        label: 'American Pronunciation স্টুডিও খুলুন',
+        href: '/dashboard/american-pronunciation',
     },
     reading_pronunciation: {
         label: 'Reading & Pronunciation কোর্স পোর্টাল',

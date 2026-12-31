@@ -14,7 +14,7 @@ interface NavbarProps {
 
 const NAV_LINKS = [
     { href: '/', label: 'হোম', icon: Home },
-    { href: '/learn/foundations/sounds', label: 'Starter · Phonics', match: '/learn/foundations', icon: BookOpen },
+    { href: '/starter', label: 'Starter (৩ প্যাক)', match: '/starter', icon: BookOpen },
     { href: '/dashboard/spoken-english', label: 'Spoken Hub', match: '/dashboard/spoken-english', icon: Mic },
     { href: '/dashboard/grammar', label: 'Grammar', match: '/dashboard/grammar', icon: SpellCheck },
     { href: '/book-reading', label: 'Book Reading', match: '/book-reading', icon: BookOpen },

@@ -136,10 +136,10 @@ export default function LevelTestForm() {
                     cta: 'Spoken Hub শুরু করুন'
                 }
                 : {
-                    title: 'Starter Reading & Phonics ট্র্যাক',
-                    desc: 'শুরুটা শক্ত করতে প্রথমে A–Z ধ্বনি, CVC শব্দ গঠন এবং ৪৪টি IPA উচ্চারণ অনুশীলন করুন।',
-                    href: '/learn/foundations/sounds',
-                    cta: 'Starter Foundations শুরু করুন'
+                    title: 'Starter ৩-প্যাকেজ: Phonics, IPA ও Reading ট্র্যাক',
+                    desc: 'শুরুটা শক্ত করতে প্রথমে Phonics ৪-বই, ৪৪টি ব্রিটিশ IPA ও How to Read English প্যাকেজ দিয়ে অনুশীলন শুরু করুন।',
+                    href: '/starter',
+                    cta: 'Starter ৩-প্যাকেজ খুলুন'
                 };
 
         return (

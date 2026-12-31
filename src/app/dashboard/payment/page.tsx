@@ -7,6 +7,25 @@ import { CheckCircle2, Lock, Mic, BookOpen, Bot, Radio, MessageSquare, ChevronLe
 import { Suspense } from 'react';
 
 const PLANS = {
+    starter_combo: {
+        id: 'starter_combo',
+        name: 'Starter 3-in-1 Combo Pack',
+        price: 399,
+        original: 547,
+        periodLabel: '/একবার (Lifetime)',
+        color: 'from-red-600 via-rose-600 to-indigo-700',
+        borderColor: 'border-amber-400',
+        bgColor: 'bg-amber-50',
+        badgeColor: 'bg-amber-100 text-amber-900',
+        badge: '⭐ ৩-ইন-১ কম্বো · ৳১৪৮ সাশ্রয়',
+        features: [
+            { icon: BookOpen, text: 'Phonics ৪-বই ডিজিটাল প্যাক (২৭০ পাতা + ১,৩৫০+ Audio)' },
+            { icon: Mic, text: 'IPA 44 Sounds & Phonetics মাস্টার (3D চিত্র + ৫ গেম + ৭৮ পাতা)' },
+            { icon: Layers, text: 'How to Read English (২৪ অধ্যায় + UK/US Audio + ২০০ বাক্য)' },
+            { icon: Sparkles, text: 'একবার ৳৩৯৯ পেমেন্টেই এই ৩টি প্যাকেজ আজীবন (Lifetime) আনলক!' },
+        ],
+        notIncluded: ['Spoken Pro ১০০ Modules', 'IELTS AI Tutor'],
+    },
     phonics: {
         id: 'phonics',
         name: 'Phonics 4-Books Combo',
@@ -169,6 +188,7 @@ function PaymentContent() {
 
     const getInitialPlan = (): PlanId => {
         const key = planParam || required;
+        if (key === 'starter_combo') return 'starter_combo';
         if (key === 'phonics') return 'phonics';
         if (key === 'how_to_read') return 'how_to_read';
         if (key === 'oxford_3000') return 'oxford_3000';

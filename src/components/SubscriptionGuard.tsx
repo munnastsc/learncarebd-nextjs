@@ -74,7 +74,7 @@ export default function SubscriptionGuard({
                         <Link href="/" className="shrink-0 whitespace-nowrap px-2 sm:px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-slate-700 transition">
                             হোম
                         </Link>
-                        <Link href="/learn/foundations/sounds" className="shrink-0 whitespace-nowrap px-2 sm:px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-indigo-50 text-indigo-700 transition">
+                        <Link href="/starter" className="shrink-0 whitespace-nowrap px-2 sm:px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-indigo-50 text-indigo-700 transition">
                             Starter
                         </Link>
                         <Link href="/dashboard/spoken-english" className="shrink-0 whitespace-nowrap px-2 sm:px-2.5 py-1 rounded-lg bg-white border border-slate-200 hover:bg-teal-50 text-teal-700 transition">
