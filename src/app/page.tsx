@@ -1,4 +1,3 @@
-import { prisma } from "../lib/prisma";
 import { getHomepageSettings } from "../lib/homepageSettings";
 import { resolveCourseImage } from "../lib/homepageTypes";
 import { getDynamicPageContent } from "../lib/dynamicPages";
@@ -177,12 +176,6 @@ export default async function HomePage() {
   const settings = await getHomepageSettings();
   const faqData = await getDynamicPageContent("FAQ_SETTINGS");
   const faqs = faqData?.faqs || [];
-  let menuLinks: Awaited<ReturnType<typeof prisma.menuLink.findMany>> = [];
-  try {
-    menuLinks = await prisma.menuLink.findMany({ orderBy: { order: "asc" } });
-  } catch {
-    menuLinks = [];
-  }
 
   const noticeText =
     settings.noticeText ||
@@ -230,102 +223,78 @@ export default async function HomePage() {
       {/* Unified Site Navbar */}
       <Navbar />
 
-      {/* Custom Dynamic Menu Links Strip */}
-      {menuLinks.length > 0 && (
-        <div className="bg-white border-b border-slate-200 px-3 sm:px-4 py-2.5">
-          <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-xs font-bold text-slate-800">
-            {menuLinks.map((link) => (
-              <a
-                key={link.id}
-                href={link.url}
-                className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-red-50 active:bg-red-100 text-slate-800 hover:text-red-700 border border-slate-200/80 hover:border-red-200 transition touch-manipulation"
-              >
-                {link.label}
-              </a>
-            ))}
-          </div>
-        </div>
-      )}
-
       {/* PRO HERO SECTION — DEEP NAVY + CRIMSON RED IDENTITY */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-[#0f172a] to-[#230b14] text-white pt-8 sm:pt-12 pb-12 sm:pb-16">
-        <div className="absolute -top-24 -right-24 w-96 h-96 bg-red-600/20 rounded-full blur-[130px] pointer-events-none" />
-        <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-indigo-500/20 rounded-full blur-[130px] pointer-events-none" />
+      <section className="relative overflow-hidden bg-gradient-to-br from-slate-950 via-[#1a0810] to-[#2d0a16] text-white pt-6 sm:pt-9 pb-10 sm:pb-12">
+        <div className="absolute -top-24 -right-24 w-96 h-96 bg-red-600/25 rounded-full blur-[130px] pointer-events-none" />
+        <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-rose-600/15 rounded-full blur-[130px] pointer-events-none" />
 
-        <div className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 relative z-10 space-y-7 sm:space-y-9">
+        <div className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 relative z-10 space-y-5 sm:space-y-6">
           {/* Compact Pro Hero Headline + Action Row */}
-          <div className="text-center max-w-4xl mx-auto space-y-4">
-            <div className="inline-flex items-center gap-2 rounded-full border border-red-400/35 bg-red-500/15 px-3.5 py-1 text-[11px] font-black text-red-200 shadow-xs">
+          <div className="text-center max-w-4xl mx-auto space-y-3.5">
+            <div className="inline-flex items-center gap-2 rounded-full border border-red-400/40 bg-red-600/20 px-3.5 py-1 text-[11px] font-black text-red-100 shadow-xs">
               <Crown size={13} className="text-amber-300" />
               <span>{settings.hero?.badge || "LearnCare Academy · Starter · Spoken · Grammar · IELTS"}</span>
             </div>
 
-            <h1 className="text-2xl sm:text-5xl font-black tracking-tight leading-[1.2]">
+            <h1 className="text-2xl sm:text-4xl lg:text-[42px] font-black tracking-tight leading-[1.22]">
               {settings.hero?.title || "শূন্য থেকে ইংরেজি পড়া, বলা ও"}{" "}
-              <span className="bg-gradient-to-r from-red-400 via-amber-300 to-emerald-300 bg-clip-text text-transparent">
+              <span className="whitespace-nowrap bg-gradient-to-r from-red-400 via-amber-300 to-rose-300 bg-clip-text text-transparent">
                 {settings.hero?.highlightText || "IELTS Band 7.5+"}
               </span>
             </h1>
 
-            <p className="text-xs sm:text-base text-slate-300 font-medium max-w-2xl mx-auto leading-relaxed">
-              ক্লিক করুন আর সরাসরি শিখুন — প্রতিটি কার্ডের ভেতরের যেকোনো টপিকে ট্যাপ করলেই সাথে সাথে সেই ক্লাস বা টেস্ট খুলে যাবে।
+            <p className="text-xs sm:text-sm text-slate-300 font-medium max-w-2xl mx-auto leading-relaxed">
+              অক্ষর ও Phonics থেকে শুরু করে Spoken, Grammar ও IELTS — নিজের ধাপ বেছে নিয়ে সরাসরি শেখা ও প্র্যাকটিস শুরু করুন।
             </p>
 
-            {/* Primary Student Quick CTAs */}
-            <div className="pt-1 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+            {/* Primary 1-Row Quick CTAs (No duplicates, no orphan wrap) */}
+            <div className="pt-1 grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-center gap-2.5">
               <Link
                 href="/starter"
-                className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-black shadow-lg shadow-red-950/50 transition active:scale-95"
+                className="inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white px-4 sm:px-5 py-2.5 text-xs sm:text-sm font-black shadow-lg shadow-red-950/50 transition active:scale-95"
               >
                 <BookOpen size={15} />
-                <span>শূন্য থেকে শুরু (Starter ৩-প্যাকেজ)</span>
+                <span>শূন্য থেকে (Starter)</span>
               </Link>
               <Link
-                href="/dashboard/grammar"
-                className="inline-flex items-center gap-2 rounded-2xl bg-white text-slate-950 hover:bg-amber-50 px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-black shadow-lg transition active:scale-95"
+                href="/dashboard/spoken-english"
+                className="inline-flex items-center justify-center gap-2 rounded-2xl bg-white text-slate-950 hover:bg-red-50 px-4 sm:px-5 py-2.5 text-xs sm:text-sm font-black shadow-lg transition active:scale-95"
               >
-                <SpellCheck size={15} className="text-red-600" />
-                <span>সব Grammar হাব</span>
+                <Mic size={15} className="text-red-600" />
+                <span>Spoken ও Grammar</span>
               </Link>
               <Link
-                href="/dashboard/account"
-                className="inline-flex items-center gap-2 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-black shadow-lg transition active:scale-95"
+                href="/book-reading/rich-dad-poor-dad"
+                className="inline-flex items-center justify-center gap-2 rounded-2xl border border-white/25 bg-white/10 hover:bg-white/20 text-white px-4 sm:px-5 py-2.5 text-xs sm:text-sm font-black transition active:scale-95"
               >
-                <Crown size={15} />
-                <span>আমার অ্যাকাউন্ট</span>
-              </Link>
-              <Link
-                href="/level-test"
-                className="inline-flex items-center gap-2 rounded-2xl border border-white/25 bg-white/10 hover:bg-white/20 text-white px-4 py-2.5 sm:py-3 text-xs sm:text-sm font-black transition"
-              >
-                <Sparkles size={15} className="text-amber-300" />
-                <span>ফ্রি Level Test</span>
+                <Library size={15} className="text-amber-300" />
+                <span>ফ্রি বই পড়া</span>
               </Link>
               <Link
                 href="/dashboard/payment"
-                className="inline-flex items-center gap-1.5 rounded-2xl border border-amber-400/40 bg-amber-400/15 hover:bg-amber-400/25 text-amber-200 px-4 py-2.5 sm:py-3 text-xs sm:text-sm font-black transition"
+                className="inline-flex items-center justify-center gap-1.5 rounded-2xl border border-red-400/50 bg-red-600/25 hover:bg-red-600/40 text-red-100 px-4 sm:px-5 py-2.5 text-xs sm:text-sm font-black transition active:scale-95"
               >
-                <Compass size={15} />
+                <Compass size={15} className="text-amber-300" />
                 <span>প্যাকেজ ও মূল্য</span>
               </Link>
             </div>
           </div>
 
-          {/* 4 Pro Metrics Strip (2x2 on phone, 4 cols on desktop) */}
+          {/* 4 Balanced Metrics Covering Every Track */}
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3 max-w-5xl mx-auto">
             {[
-              { val: "১০০ + ৪৮", lbl: "Spoken ইউনিট ও ল্যাব", href: "/dashboard/spoken-english" },
-              { val: "৮৫ + ১৪৫", lbl: "Grammar লেকচার ও বই", href: "/dashboard/grammar" },
-              { val: "১,১০০+", lbl: "Grammar কুইজ ও পরীক্ষা", href: "/dashboard/grammar-practice" },
-              { val: "১২ + ১০", lbl: "Cambridge ও Mock Tests", href: "/dashboard" },
+              { val: "৩টি প্যাক", lbl: "Phonics, IPA ও How to Read", href: "/starter" },
+              { val: "১০০ + ৪৮", lbl: "Spoken ইউনিট ও প্র্যাকটিস ল্যাব", href: "/dashboard/spoken-english" },
+              { val: "৮৫ + ১৪৫", lbl: "Grammar লেকচার ও ১,১০০+ Quiz", href: "/dashboard/grammar" },
+              { val: "১২ + ১০", lbl: "Cambridge IELTS ও Mock Tests", href: "/dashboard" },
             ].map((stat) => (
               <Link
                 key={stat.lbl}
                 href={stat.href}
-                className="group rounded-2xl border border-white/15 bg-white/5 hover:bg-white/10 hover:border-red-400/50 px-3.5 py-3 flex items-center justify-between gap-2 backdrop-blur-xs transition"
+                className="group rounded-2xl border border-red-400/20 bg-white/5 hover:bg-red-600/15 hover:border-red-400/60 px-3.5 py-2.5 flex items-center justify-between gap-2 backdrop-blur-xs transition"
               >
                 <div className="min-w-0">
-                  <p className="text-lg sm:text-2xl font-black text-amber-300 leading-none">{stat.val}</p>
+                  <p className="text-base sm:text-xl font-black text-amber-300 leading-none">{stat.val}</p>
                   <p className="text-[11px] sm:text-xs font-bold text-slate-200 mt-1 truncate">{stat.lbl}</p>
                 </div>
                 <ArrowUpRight size={15} className="text-red-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition shrink-0" />
