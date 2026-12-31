@@ -20,6 +20,10 @@ const PLAN_DESTINATIONS: Record<string, { label: string; href: string }> = {
         label: 'Reading & Pronunciation কোর্স পোর্টাল',
         href: '/courses/reading-pronunciation',
     },
+    kids_english: {
+        label: 'Kids English ও Phonics ৪-বই পোর্টাল খুলুন',
+        href: '/dashboard/spoken-english/phonics-books',
+    },
     spoken: { label: 'Spoken English Pro ড্যাশবোর্ড', href: '/dashboard/spoken-english' },
     spoken_3m: { label: 'Spoken English Pro ড্যাশবোর্ড', href: '/dashboard/spoken-english' },
     grammar: { label: 'Grammar Mastery পোর্টাল', href: '/dashboard/grammar' },

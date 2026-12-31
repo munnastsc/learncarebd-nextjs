@@ -88,6 +88,7 @@ export function getSubscriptionDurationDays(plan: string | null | undefined): nu
         plan === 'how_to_read' ||
         plan === 'oxford_3000' ||
         plan === 'reading_pronunciation' ||
+        plan === 'kids_english' ||
         plan === 'ipa_phonetics' ||
         plan === 'american_pronunciation'
     ) {

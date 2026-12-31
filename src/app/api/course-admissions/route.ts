@@ -104,7 +104,10 @@ export async function POST(req: Request) {
             name: studentName,
         });
 
-        const admissionCode = `LC-RP-${Date.now().toString().slice(-6)}`;
+        const isKids = courseSlug === 'kids-english';
+        const resolvedFee = isKids ? 5000 : 1500;
+        const resolvedRegularFee = isKids ? 8000 : 3000;
+        const admissionCode = `${isKids ? 'LC-KD' : 'LC-RP'}-${Date.now().toString().slice(-6)}`;
         const payload: Omit<CourseAdmissionPayload, 'id'> = {
             admissionCode,
             studentName,
@@ -113,8 +116,8 @@ export async function POST(req: Request) {
             profession,
             courseTitle,
             courseSlug,
-            regularFee: 3000,
-            fee: 1500,
+            regularFee: resolvedRegularFee,
+            fee: resolvedFee,
             paymentMethod,
             senderNumber,
             txId: paymentMethod === 'later' ? 'Pay Later (Seat Reserved)' : txIdRaw,
@@ -127,7 +130,7 @@ export async function POST(req: Request) {
                 title: `${studentName} — ${courseTitle}`,
                 content: JSON.stringify(payload),
                 type: ADMISSION_TYPE,
-                price: 1500,
+                price: resolvedFee,
                 category: admissionCode,
                 link: `/courses/${courseSlug}`,
             },
@@ -174,9 +177,11 @@ export async function PATCH(req: Request) {
         });
 
         if (status === 'CONFIRMED' && parsed.email) {
+            const productId =
+                parsed.courseSlug === 'kids-english' ? 'kids_english' : 'reading_pronunciation';
             await grantEntitlement({
                 email: String(parsed.email),
-                productId: 'reading_pronunciation',
+                productId,
                 source: 'course_admission',
                 note: `Admission ${parsed.admissionCode || ''}`,
             });

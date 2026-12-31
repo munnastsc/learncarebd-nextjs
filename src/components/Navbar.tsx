@@ -141,8 +141,9 @@ const NAV_GROUPS: NavGroup[] = [
         icon: Layers,
         items: [
             { href: '/dashboard/payment', label: 'সকল প্যাকেজ ও মূল্য (৩-ট্যাব)', sub: 'Lifetime, ৩-মাস সেভার ও মাসিক প্ল্যান', badge: '৳১৪৯+' },
-            { href: '/services', label: 'Our Services (সব কিছু এক পাতায়)', sub: 'সব কোর্স, বই, ল্যাব ও AI অ্যাপ ডিরেক্টরি', badge: 'নতুন' },
-            { href: '/courses', label: 'সকল লাইভ ও প্রিমিয়াম কোর্স', sub: 'মেন্টরশিপ, বুটক্যাম্প ও লাইভ ব্যাচ' },
+            { href: '/services', label: 'Our Services (সব পেইড সার্ভিস)', sub: 'সব কোর্স, বই ও ডিজিটাল প্যাক এক পাতায়', badge: 'Pro' },
+            { href: '/courses/kids-english', label: 'Kids English Course (৫–১৩ বছর)', sub: 'Phonics, Reading, Spoken + ৪ বই ফ্রি', badge: '৳৫,০০০' },
+            { href: '/courses', label: 'সকল লাইভ ও প্রিমিয়াম কোর্স', sub: 'One-to-One মেন্টরশিপ, বুটক্যাম্প ও লাইভ ব্যাচ' },
             { href: '/courses/reading-pronunciation', label: 'Reading & Pronunciation Live', sub: '২১ জানুয়ারি নতুন ব্যাচ (৫০% ছাড়)', badge: '৳১,৫০০' },
             { href: '/courses/american-pronunciation-practice', label: 'American Pronunciation কোর্স', sub: '১১০ মডিউল + ৩৭৪ PDF + ৩ মডিউল ফ্রি', badge: '৳২৯৯' },
             { href: '/courses/ipa-phonetics-master', label: 'IPA 44 Phonetics Master কোর্স', sub: '৪৪ IPA + 3D Studio + ৭৮ পাতার বই', badge: '৳১৯৯' },

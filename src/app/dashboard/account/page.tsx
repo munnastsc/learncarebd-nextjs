@@ -85,6 +85,7 @@ const ORDERED_SHOWCASE_IDS: ProductId[] = [
     'ielts_spoken_3m',
     'unlimited_chat',
     'reading_pronunciation',
+    'kids_english',
 ];
 
 export default function StudentAccountPage() {

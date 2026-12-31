@@ -70,23 +70,58 @@ export default async function CoursesPage() {
             <main className="mx-auto max-w-7xl px-3.5 sm:px-6 py-8 sm:py-12 flex-1 w-full space-y-12">
                 {/* Highlighted Course Banners */}
                 <section className="space-y-6">
-                    <div className="grid lg:grid-cols-2 gap-5">
+                    <div className="grid lg:grid-cols-3 gap-5">
                         <Link
-                            href="/courses/reading-pronunciation"
-                            className="group rounded-3xl border-2 border-red-300 hover:border-red-600 bg-white overflow-hidden shadow-md hover:shadow-xl transition flex flex-col sm:flex-row"
+                            href="/courses/kids-english"
+                            className="group rounded-3xl border-2 border-red-300 hover:border-red-600 bg-white overflow-hidden shadow-md hover:shadow-xl transition flex flex-col justify-between"
                         >
-                            <div className="relative sm:w-56 md:w-64 aspect-video sm:aspect-auto shrink-0 overflow-hidden bg-slate-900">
-                                <img
-                                    src="/images/reading-pronunciation-cover.jpg"
-                                    alt="English Reading & Pronunciation Live Course"
-                                    className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
-                                />
-                                <span className="absolute top-2.5 left-2.5 rounded-full bg-red-600 px-2.5 py-0.5 text-[10px] font-black text-white shadow">
-                                    🔥 ২১ জানু. নতুন ব্যাচ · ৫০% ছাড়
+                            <div>
+                                <div className="relative aspect-video w-full overflow-hidden bg-slate-900">
+                                    <img
+                                        src="/images/kids-english-cover.jpg"
+                                        alt="Kids English Course"
+                                        className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                                    />
+                                    <span className="absolute top-2.5 left-2.5 rounded-full bg-red-600 px-2.5 py-0.5 text-[10px] font-black text-white shadow">
+                                        🎨 নতুন · ৫–১৩ বছর
+                                    </span>
+                                </div>
+                                <div className="p-4 sm:p-5 space-y-2">
+                                    <span className="inline-block rounded-full bg-red-100 text-red-800 px-2.5 py-0.5 text-[10px] font-black uppercase">
+                                        Phonics + Reading + Spoken
+                                    </span>
+                                    <h2 className="text-lg sm:text-xl font-black text-slate-950 group-hover:text-red-700 leading-snug border-l-4 border-red-600 pl-3 bg-gradient-to-r from-red-50 to-transparent py-1 rounded-r-lg transition">
+                                        Kids English Course
+                                    </h2>
+                                </div>
+                            </div>
+                            <div className="px-4 sm:px-5 pb-4 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2">
+                                <div className="flex items-baseline gap-2">
+                                    <span className="text-2xl font-black text-red-600">৳৫,০০০</span>
+                                    <span className="line-through text-xs font-bold text-slate-400">৳৮,০০০</span>
+                                </div>
+                                <span className="inline-flex items-center gap-1.5 rounded-xl bg-red-600 group-hover:bg-red-700 text-white font-black px-4 py-2 text-xs shadow-sm transition">
+                                    ভর্তি ও বিস্তারিত <ArrowRight size={13} />
                                 </span>
                             </div>
-                            <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
-                                <div className="space-y-2">
+                        </Link>
+
+                        <Link
+                            href="/courses/reading-pronunciation"
+                            className="group rounded-3xl border-2 border-red-300 hover:border-red-600 bg-white overflow-hidden shadow-md hover:shadow-xl transition flex flex-col justify-between"
+                        >
+                            <div>
+                                <div className="relative aspect-video w-full overflow-hidden bg-slate-900">
+                                    <img
+                                        src="/images/reading-pronunciation-cover.jpg"
+                                        alt="English Reading & Pronunciation Live Course"
+                                        className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                                    />
+                                    <span className="absolute top-2.5 left-2.5 rounded-full bg-red-600 px-2.5 py-0.5 text-[10px] font-black text-white shadow">
+                                        🔥 ২১ জানু. নতুন ব্যাচ · ৫০% ছাড়
+                                    </span>
+                                </div>
+                                <div className="p-4 sm:p-5 space-y-2">
                                     <span className="inline-block rounded-full bg-red-100 text-red-800 px-2.5 py-0.5 text-[10px] font-black uppercase">
                                         Live Batch · Phonics + 44 IPA
                                     </span>
@@ -94,34 +129,34 @@ export default async function CoursesPage() {
                                         English Reading &amp; Pronunciation Live Course
                                     </h2>
                                 </div>
-                                <div className="flex items-center justify-between gap-2 pt-2.5 border-t border-slate-100">
-                                    <div className="flex items-baseline gap-2">
-                                        <span className="text-2xl font-black text-red-600">৳১,৫০০</span>
-                                        <span className="line-through text-xs font-bold text-slate-400">৳৩,০০০</span>
-                                    </div>
-                                    <span className="inline-flex items-center gap-1.5 rounded-xl bg-red-600 group-hover:bg-red-700 text-white font-black px-4 py-2 text-xs shadow-sm transition">
-                                        ভর্তি ও বিস্তারিত <ArrowRight size={13} />
-                                    </span>
+                            </div>
+                            <div className="px-4 sm:px-5 pb-4 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2">
+                                <div className="flex items-baseline gap-2">
+                                    <span className="text-2xl font-black text-red-600">৳১,৫০০</span>
+                                    <span className="line-through text-xs font-bold text-slate-400">৳৩,০০০</span>
                                 </div>
+                                <span className="inline-flex items-center gap-1.5 rounded-xl bg-red-600 group-hover:bg-red-700 text-white font-black px-4 py-2 text-xs shadow-sm transition">
+                                    ভর্তি ও বিস্তারিত <ArrowRight size={13} />
+                                </span>
                             </div>
                         </Link>
 
                         <Link
                             href="/courses/american-pronunciation-practice"
-                            className="group rounded-3xl border-2 border-red-300 hover:border-red-600 bg-white overflow-hidden shadow-md hover:shadow-xl transition flex flex-col sm:flex-row"
+                            className="group rounded-3xl border-2 border-red-300 hover:border-red-600 bg-white overflow-hidden shadow-md hover:shadow-xl transition flex flex-col justify-between"
                         >
-                            <div className="relative sm:w-56 md:w-64 aspect-video sm:aspect-auto shrink-0 overflow-hidden bg-slate-900">
-                                <img
-                                    src="/images/american-pronunciation-cover.jpg"
-                                    alt="American Pronunciation Practice Mastery"
-                                    className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
-                                />
-                                <span className="absolute top-2.5 left-2.5 rounded-full bg-amber-400 px-2.5 py-0.5 text-[10px] font-black text-slate-950 shadow">
-                                    🇺🇸 ১১০ মডিউল · ৩ মডিউল ফ্রি
-                                </span>
-                            </div>
-                            <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
-                                <div className="space-y-2">
+                            <div>
+                                <div className="relative aspect-video w-full overflow-hidden bg-slate-900">
+                                    <img
+                                        src="/images/american-pronunciation-cover.jpg"
+                                        alt="American Pronunciation Practice Mastery"
+                                        className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                                    />
+                                    <span className="absolute top-2.5 left-2.5 rounded-full bg-amber-400 px-2.5 py-0.5 text-[10px] font-black text-slate-950 shadow">
+                                        🇺🇸 ১১০ মডিউল · ৩ মডিউল ফ্রি
+                                    </span>
+                                </div>
+                                <div className="p-4 sm:p-5 space-y-2">
                                     <span className="inline-block rounded-full bg-red-100 text-red-800 px-2.5 py-0.5 text-[10px] font-black uppercase">
                                         Audio + Video + AI Voice Check
                                     </span>
@@ -129,21 +164,21 @@ export default async function CoursesPage() {
                                         American Pronunciation Practice Mastery
                                     </h2>
                                 </div>
-                                <div className="flex items-center justify-between gap-2 pt-2.5 border-t border-slate-100">
-                                    <div className="flex items-baseline gap-2">
-                                        <span className="text-2xl font-black text-red-600">৳২৯৯</span>
-                                        <span className="line-through text-xs font-bold text-slate-400">৳১,২০০</span>
-                                    </div>
-                                    <span className="inline-flex items-center gap-1.5 rounded-xl bg-red-600 group-hover:bg-red-700 text-white font-black px-4 py-2 text-xs shadow-sm transition">
-                                        ফ্রি ডেমো ও ভর্তি <ArrowRight size={13} />
-                                    </span>
+                            </div>
+                            <div className="px-4 sm:px-5 pb-4 pt-2.5 border-t border-slate-100 flex items-center justify-between gap-2">
+                                <div className="flex items-baseline gap-2">
+                                    <span className="text-2xl font-black text-red-600">৳২৯৯</span>
+                                    <span className="line-through text-xs font-bold text-slate-400">৳১,২০০</span>
                                 </div>
+                                <span className="inline-flex items-center gap-1.5 rounded-xl bg-red-600 group-hover:bg-red-700 text-white font-black px-4 py-2 text-xs shadow-sm transition">
+                                    ফ্রি ডেমো ও ভর্তি <ArrowRight size={13} />
+                                </span>
                             </div>
                         </Link>
 
                         <Link
                             href="/courses/ipa-phonetics-master"
-                            className="group rounded-3xl border border-red-200 hover:border-red-500 bg-white overflow-hidden shadow-sm hover:shadow-lg transition flex flex-col sm:flex-row lg:col-span-2"
+                            className="group rounded-3xl border border-red-200 hover:border-red-500 bg-white overflow-hidden shadow-sm hover:shadow-lg transition flex flex-col sm:flex-row lg:col-span-3"
                         >
                             <div className="relative sm:w-56 md:w-64 aspect-video sm:aspect-auto shrink-0 overflow-hidden bg-slate-950 flex items-center justify-center p-2">
                                 <img

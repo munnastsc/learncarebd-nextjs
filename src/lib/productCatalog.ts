@@ -11,6 +11,7 @@ export type ProductId =
     | 'ielts_spoken_3m'
     | 'unlimited_chat'
     | 'reading_pronunciation'
+    | 'kids_english'
     | 'ipa_phonetics'
     | 'american_pronunciation';
 
@@ -159,6 +160,17 @@ export const PRODUCT_CATALOG: Record<ProductId, ProductMeta> = {
         gradient: 'from-emerald-600 to-indigo-700',
         descriptionBn: 'Phonics, Phonetics, ৪৪ IPA ও Standard Reading লাইভ কোর্স + পোর্টাল অ্যাক্সেস।',
     },
+    kids_english: {
+        id: 'kids_english',
+        title: 'Kids English Course (Phonics, Reading & Spoken)',
+        titleBn: 'Kids English Course (শিশুদের সম্পূর্ণ ইংরেজি কোর্স)',
+        price: 5000,
+        originalPrice: 8000,
+        billingLabel: 'Full Course',
+        href: '/courses/kids-english',
+        gradient: 'from-red-600 via-rose-500 to-amber-500',
+        descriptionBn: 'শিশুদের জন্য Phonics ৪-বই, রিডিং, মজার স্পোকেন, অডিও গেমস ও Basic Grammar সম্পূর্ণ কোর্স।',
+    },
     ipa_phonetics: {
         id: 'ipa_phonetics',
         title: 'IPA 44 Sounds & Phonetics Master',
@@ -223,7 +235,7 @@ export function expandProductAccess(ownedIds: Iterable<string>): Set<ProductId> 
                 out.add('american_pronunciation');
             }
         }
-        if (id === 'reading_pronunciation') {
+        if (id === 'reading_pronunciation' || id === 'kids_english') {
             out.add('starter_combo');
             out.add('phonics');
             out.add('how_to_read');
