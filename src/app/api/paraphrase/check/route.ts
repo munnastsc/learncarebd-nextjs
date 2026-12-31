@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import OpenAI from 'openai';
+import { generateAiJson, hasAnyAiKey } from '../../../../lib/aiClient';
 
 export const runtime = 'nodejs';
 
@@ -30,26 +30,18 @@ export async function POST(request: NextRequest) {
         return NextResponse.json({ error: 'original and attempt required' }, { status: 400 });
     }
 
-    const apiKey = process.env.OPENAI_API_KEY;
-    if (!apiKey || apiKey === 'sk-your-openai-api-key-here') {
+    if (!hasAnyAiKey()) {
         return NextResponse.json({ error: 'no_key' }, { status: 503 });
     }
 
     try {
-        const openai = new OpenAI({ apiKey });
-        const response = await openai.chat.completions.create({
-            model: 'gpt-4o-mini',
-            messages: [
-                { role: 'system', content: SYSTEM },
-                { role: 'user', content: `Original: "${original}"\n\nStudent's paraphrase: "${attempt}"` },
-            ],
+        const { data } = await generateAiJson<Record<string, unknown>>({
+            systemPrompt: SYSTEM,
+            prompt: `Original: "${original}"\n\nStudent's paraphrase: "${attempt}"`,
             temperature: 0.3,
-            max_tokens: 300,
+            maxTokens: 400,
         });
-
-        const text = response.choices[0]?.message?.content || '';
-        const json = JSON.parse(text);
-        return NextResponse.json(json);
+        return NextResponse.json(data);
     } catch {
         return NextResponse.json({ error: 'evaluation_failed' }, { status: 500 });
     }

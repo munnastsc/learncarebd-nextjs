@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
-import { GoogleGenerativeAI } from '@google/generative-ai';
 import { readFile, writeFile } from 'fs/promises';
 import path from 'path';
+import { generateAiJson, hasAnyAiKey } from '../../../lib/aiClient';
 
 interface WordContext {
     situation: string;
@@ -54,9 +54,8 @@ export async function GET(request: Request) {
             return NextResponse.json(cache[cacheKey]);
         }
 
-        // 2. Call Gemini to generate context
-        const apiKey = process.env.GEMINI_API_KEY;
-        if (!apiKey) {
+        // 2. Call Arena AI / Gemini to generate context
+        if (!hasAnyAiKey()) {
             return NextResponse.json({
                 situation: 'Used in general communication.',
                 situation_meaning: 'সাধারণ কথোপকথনে ব্যবহৃত হয়।',
@@ -64,16 +63,6 @@ export async function GET(request: Request) {
                 story_meaning: `আমাদের '${word}' শব্দটি সঠিকভাবে কীভাবে ব্যবহার করতে হয় তা বোঝা দরকার।`
             });
         }
-
-        const genAI = new GoogleGenerativeAI(apiKey);
-        // Using gemini-2.0-flash as primary model for speed and efficiency
-        const model = genAI.getGenerativeModel({
-            model: 'gemini-2.0-flash',
-            generationConfig: {
-                responseMimeType: 'application/json',
-                temperature: 0.2
-            }
-        });
 
         const prompt = `You are a helpful language teacher. 
 Generate a "situation" (explaining when/where this word is used in English) and a "short story" (1-2 simple sentences applying the word, highlighting its context) for:
@@ -89,10 +78,11 @@ Return ONLY a JSON object with this exact structure:
   "story_meaning": "Bengali translation of the short story."
 }`;
 
-        const result = await model.generateContent(prompt);
-        const text = result.response.text().trim();
-        
-        const parsed = JSON.parse(text) as WordContext;
+        const { data: parsed } = await generateAiJson<WordContext>({
+            prompt,
+            temperature: 0.2,
+            maxTokens: 500,
+        });
 
         // 3. Save to cache
         cache[cacheKey] = parsed;

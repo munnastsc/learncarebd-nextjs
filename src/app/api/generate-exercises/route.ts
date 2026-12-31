@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { GoogleGenerativeAI } from '@google/generative-ai';
+import { generateAiJson, hasAnyAiKey } from '../../../lib/aiClient';
 
 interface GeneratedExercise {
     type: 'mcq' | 'gap' | 'translation';
@@ -19,19 +19,9 @@ export async function POST(request: Request) {
             return NextResponse.json({ error: 'ruleTitle is required.' }, { status: 400 });
         }
 
-        const apiKey = process.env.GEMINI_API_KEY;
-        if (!apiKey) {
-            return NextResponse.json({ error: 'Gemini API key is not configured.' }, { status: 500 });
+        if (!hasAnyAiKey()) {
+            return NextResponse.json({ error: 'AI API key is not configured.' }, { status: 500 });
         }
-
-        const genAI = new GoogleGenerativeAI(apiKey);
-        const model = genAI.getGenerativeModel({
-            model: 'gemini-2.0-flash',
-            generationConfig: {
-                responseMimeType: 'application/json',
-                temperature: 0.3
-            }
-        });
 
         const prompt = `You are a professional English language coach designing exercises based on the famous book 'English Grammar in Use' by Raymond Murphy.
 Generate exactly ${count} highly engaging grammar practice exercises for English learners studying this rule:
@@ -50,31 +40,33 @@ Return ONLY a JSON array of objects with this exact structure:
     "type": "mcq",
     "question": "MCQ Question text here...",
     "options": ["Option A", "Option B", "Option C", "Option D"],
-    "answer": 1, // 0-based index of correct option
+    "answer": 1,
     "explanation": "Detailed explanation in Bengali showing why it is correct."
   },
   {
     "type": "gap",
     "question": "Sathi ___ (have/has) written an essay.",
     "options": ["have", "has", "is having", "having"],
-    "answer": 1, // 0-based index of correct option
+    "answer": 1,
     "explanation": "Detailed explanation in Bengali..."
   },
   {
     "type": "translation",
     "question": "সাঁথি প্রতিদিন সকালে চা পান করে।",
     "correctText": "Sathi drinks tea every morning",
-    "options": ["Sathi", "drinks", "tea", "every", "morning", "coffee", "night"], // Include all correct words + 2-3 distractor words
-    "answer": 0, // placeholder
+    "options": ["Sathi", "drinks", "tea", "every", "morning", "coffee", "night"],
+    "answer": 0,
     "explanation": "Detailed step-by-step translation explanation in Bengali..."
   }
 ]
 
 Make sure all questions are natural, helpful for IELTS prep, and have grammatically accurate correct answers and very clear Bengali explanations.`;
 
-        const result = await model.generateContent(prompt);
-        const text = result.response.text().trim();
-        const parsed = JSON.parse(text) as GeneratedExercise[];
+        const { data: parsed } = await generateAiJson<GeneratedExercise[]>({
+            prompt,
+            temperature: 0.3,
+            maxTokens: 1500,
+        });
 
         return NextResponse.json(parsed);
 

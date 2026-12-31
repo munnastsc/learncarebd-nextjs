@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { GoogleGenerativeAI } from '@google/generative-ai';
+import { generateAiText, hasAnyAiKey } from '../../../../lib/aiClient';
 import { findSpeakingTopicById } from '../../../../lib/speakingTopics';
 
 type BandBreakdown = {
@@ -95,23 +95,23 @@ export async function POST(request: Request) {
             return NextResponse.json({ error: 'Invalid topic.' }, { status: 400 });
         }
 
-        const apiKey = process.env.GEMINI_API_KEY;
+        const aiEnabled = hasAnyAiKey();
         let transcript = manualTranscript;
 
-        // Transcribe audio via Gemini multimodal
-        if (!transcript && audioFile instanceof File && apiKey) {
+        // Transcribe audio via Arena AI / Gemini multimodal
+        if (!transcript && audioFile instanceof File && aiEnabled) {
             try {
                 const audioBytes = await audioFile.arrayBuffer();
                 const base64Audio = Buffer.from(audioBytes).toString('base64');
                 const mimeType = (audioFile.type || 'audio/webm') as string;
 
-                const genAI = new GoogleGenerativeAI(apiKey);
-                const model = genAI.getGenerativeModel({ model: 'gemini-2.0-flash' });
-                const result = await model.generateContent([
-                    { inlineData: { mimeType, data: base64Audio } },
-                    { text: 'Transcribe exactly what is spoken in this audio. Return only the transcription text, nothing else.' },
-                ]);
-                transcript = result.response.text().trim();
+                const tr = await generateAiText({
+                    prompt: 'Transcribe exactly what is spoken in this audio. Return only the transcription text, nothing else.',
+                    audio: { data: base64Audio, mimeType },
+                    temperature: 0,
+                    maxTokens: 600,
+                });
+                transcript = tr.text.trim();
             } catch {
                 return NextResponse.json({ error: 'Audio transcription failed.' }, { status: 500 });
             }
@@ -121,7 +121,7 @@ export async function POST(request: Request) {
             return NextResponse.json({ error: 'Provide audio or transcript.' }, { status: 400 });
         }
 
-        if (!apiKey) {
+        if (!aiEnabled) {
             return NextResponse.json(buildFallbackEvaluation(transcript));
         }
 
@@ -151,24 +151,18 @@ Required JSON shape:
   "modelResponse": "Band 8 style sample answer in English (120-170 words)"
 }`;
 
-        const MODELS = ['gemini-2.0-flash', 'gemini-2.5-flash'];
-        for (const modelName of MODELS) {
-            try {
-                const genAI = new GoogleGenerativeAI(apiKey);
-                const model = genAI.getGenerativeModel({
-                    model: modelName,
-                    generationConfig: { temperature: 0.3, maxOutputTokens: 1200 },
-                });
-                const result = await model.generateContent(evalPrompt);
-                const raw = result.response.text();
-                const parsed = parseAiJson(raw);
-                if (!parsed) continue;
-                return NextResponse.json({ transcript, ...parsed });
-            } catch (e: unknown) {
-                const msg = String(e instanceof Error ? e.message : e || '').toLowerCase();
-                if (msg.includes('429') || msg.includes('quota') || msg.includes('limit')) continue;
-                break;
+        try {
+            const res = await generateAiText({
+                prompt: evalPrompt,
+                temperature: 0.3,
+                maxTokens: 1200,
+            });
+            const parsed = parseAiJson(res.text);
+            if (parsed) {
+                return NextResponse.json({ transcript, ...parsed, source: res.source });
             }
+        } catch {
+            // Fall back cleanly below
         }
 
         return NextResponse.json(buildFallbackEvaluation(transcript));

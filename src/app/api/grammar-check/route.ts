@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { GoogleGenerativeAI } from '@google/generative-ai';
+import { generateAiJson, hasAnyAiKey } from '../../../lib/aiClient';
 
 export const dynamic = 'force-dynamic';
 
@@ -8,8 +8,9 @@ export async function POST(request: Request) {
         const { text } = await request.json();
         if (!text?.trim()) return NextResponse.json({ error: 'No text.' }, { status: 400 });
 
-        const apiKey = process.env.GEMINI_API_KEY;
-        if (!apiKey) return NextResponse.json({ error: 'API not configured.' }, { status: 500 });
+        if (!hasAnyAiKey()) {
+            return NextResponse.json({ error: 'API not configured.' }, { status: 500 });
+        }
 
         const prompt = `You are an English grammar teacher for IELTS students. Analyze this text and return ONLY valid JSON.
 
@@ -32,27 +33,16 @@ Return this exact JSON shape:
 
 If no errors found, return errors as empty array and corrected same as input.`;
 
-        const MODELS = ['gemini-2.0-flash', 'gemini-2.5-flash'];
-        for (const modelName of MODELS) {
-            try {
-                const genAI = new GoogleGenerativeAI(apiKey);
-                const model = genAI.getGenerativeModel({
-                    model: modelName,
-                    generationConfig: { temperature: 0.2, maxOutputTokens: 1500 },
-                });
-                const result = await model.generateContent(prompt);
-                const raw = result.response.text().trim()
-                    .replace(/^```json\s*/i, '').replace(/^```\s*/i, '').replace(/```$/i, '').trim();
-                const parsed = JSON.parse(raw);
-                return NextResponse.json({ ...parsed, source: modelName });
-            } catch (e: unknown) {
-                const msg = e instanceof Error ? e.message : '';
-                if (msg.includes('429') || msg.includes('quota')) continue;
-                if (msg.includes('JSON')) continue;
-                break;
-            }
+        try {
+            const { data, source } = await generateAiJson<Record<string, unknown>>({
+                prompt,
+                temperature: 0.2,
+                maxTokens: 1500,
+            });
+            return NextResponse.json({ ...data, source });
+        } catch {
+            return NextResponse.json({ error: 'Could not analyze. Try again.' }, { status: 500 });
         }
-        return NextResponse.json({ error: 'Could not analyze. Try again.' }, { status: 500 });
     } catch {
         return NextResponse.json({ error: 'Invalid request.' }, { status: 400 });
     }

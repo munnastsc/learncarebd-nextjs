@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { GoogleGenerativeAI } from '@google/generative-ai';
+import { generateAiJson, hasAnyAiKey } from '../../../../lib/aiClient';
 
 type Body = {
     taskType?: 'task1' | 'task2';
@@ -67,8 +67,7 @@ export async function POST(request: Request) {
             return NextResponse.json({ error: 'prompt and response are required.' }, { status: 400 });
         }
 
-        const apiKey = process.env.GEMINI_API_KEY;
-        if (!apiKey) {
+        if (!hasAnyAiKey()) {
             return NextResponse.json(fallbackEvaluation(taskType, prompt, response));
         }
 
@@ -97,51 +96,34 @@ Required JSON shape:
 
 strengths, mistakes, improvementPlan — write in Bangla. improvedSample — write in English.`;
 
-        const MODELS = ['gemini-2.0-flash', 'gemini-2.5-flash'];
-        for (const modelName of MODELS) {
-            try {
-                const genAI = new GoogleGenerativeAI(apiKey);
-                const model = genAI.getGenerativeModel({
-                    model: modelName,
-                    generationConfig: { temperature: 0.2, maxOutputTokens: 1500 },
-                });
-                // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                const parts: any[] = imageData
-                    ? [{ inlineData: { mimeType: imageMime, data: imageData } }, { text: userPrompt }]
-                    : [{ text: userPrompt }];
-                const result = await model.generateContent(parts);
-                const raw = result.response.text().trim()
-                    .replace(/^```json\s*/i, '').replace(/^```\s*/i, '').replace(/```$/i, '').trim();
-
-                // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                let parsed: any = null;
-                try { parsed = JSON.parse(raw); } catch { continue; }
-
-                return NextResponse.json({
-                    taskType,
-                    prompt,
-                    wordCount: Number(parsed?.wordCount) || response.split(/\s+/).length,
-                    estimatedBand: safeBand(parsed?.estimatedBand, 6),
-                    criteria: {
-                        taskResponse: safeBand(parsed?.criteria?.taskResponse, 6),
-                        coherenceAndCohesion: safeBand(parsed?.criteria?.coherenceAndCohesion, 6),
-                        lexicalResource: safeBand(parsed?.criteria?.lexicalResource, 6),
-                        grammaticalRangeAndAccuracy: safeBand(parsed?.criteria?.grammaticalRangeAndAccuracy, 6),
-                    },
-                    strengths: Array.isArray(parsed?.strengths) ? parsed.strengths.slice(0, 6) : [],
-                    mistakes: Array.isArray(parsed?.mistakes) ? parsed.mistakes.slice(0, 6) : [],
-                    improvementPlan: Array.isArray(parsed?.improvementPlan) ? parsed.improvementPlan.slice(0, 6) : [],
-                    improvedSample: typeof parsed?.improvedSample === 'string' ? parsed.improvedSample : '',
-                    source: modelName,
-                });
-            } catch (e: unknown) {
-                const msg = e instanceof Error ? e.message : '';
-                if (msg.includes('429') || msg.includes('quota')) continue;
-                break;
-            }
+        try {
+            // eslint-disable-next-line @typescript-eslint/no-explicit-any
+            const { data: parsed, source } = await generateAiJson<any>({
+                prompt: userPrompt,
+                image: imageData ? { data: imageData, mimeType: imageMime } : null,
+                temperature: 0.2,
+                maxTokens: 1500,
+            });
+            return NextResponse.json({
+                taskType,
+                prompt,
+                wordCount: Number(parsed?.wordCount) || response.split(/\s+/).length,
+                estimatedBand: safeBand(parsed?.estimatedBand, 6),
+                criteria: {
+                    taskResponse: safeBand(parsed?.criteria?.taskResponse, 6),
+                    coherenceAndCohesion: safeBand(parsed?.criteria?.coherenceAndCohesion, 6),
+                    lexicalResource: safeBand(parsed?.criteria?.lexicalResource, 6),
+                    grammaticalRangeAndAccuracy: safeBand(parsed?.criteria?.grammaticalRangeAndAccuracy, 6),
+                },
+                strengths: Array.isArray(parsed?.strengths) ? parsed.strengths.slice(0, 6) : [],
+                mistakes: Array.isArray(parsed?.mistakes) ? parsed.mistakes.slice(0, 6) : [],
+                improvementPlan: Array.isArray(parsed?.improvementPlan) ? parsed.improvementPlan.slice(0, 6) : [],
+                improvedSample: typeof parsed?.improvedSample === 'string' ? parsed.improvedSample : '',
+                source,
+            });
+        } catch {
+            return NextResponse.json(fallbackEvaluation(taskType, prompt, response));
         }
-
-        return NextResponse.json(fallbackEvaluation(taskType, prompt, response));
     } catch {
         return NextResponse.json({ error: 'Invalid request payload.' }, { status: 400 });
     }

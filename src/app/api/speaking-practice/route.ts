@@ -1,9 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { GoogleGenerativeAI } from '@google/generative-ai';
+import { generateAiText, hasAnyAiKey } from '../../../lib/aiClient';
 
 export const dynamic = 'force-dynamic';
-
-const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY!);
 
 const EXAMINER_PROMPT = `তুমি একজন IELTS Speaking examiner এবং Spoken English coach।
 তোমার কাজ: student-এর সাথে কথা বলা এবং তাদের English improve করতে সাহায্য করা।
@@ -57,11 +55,6 @@ export async function POST(req: NextRequest) {
             requestFeedback?: boolean;
         } = body;
 
-        const model = genAI.getGenerativeModel({
-            model: 'gemini-2.0-flash',
-            systemInstruction: EXAMINER_PROMPT,
-        });
-
         // Start of conversation — return intro
         if (!message && topic) {
             const intro = TOPIC_INTROS[topic] || "Hello! Let's have a conversation in English. How are you today?";
@@ -72,22 +65,8 @@ export async function POST(req: NextRequest) {
             return NextResponse.json({ error: 'No message' }, { status: 400 });
         }
 
-        // Gemini requires history to start with 'user' and alternate user/model
-        // Drop leading model messages and ensure proper alternation
-        let validHistory = [...history];
-        while (validHistory.length > 0 && validHistory[0].role !== 'user') {
-            validHistory.shift();
-        }
-        // Ensure alternation: drop consecutive same-role entries
-        const cleanHistory: typeof validHistory = [];
-        for (const turn of validHistory) {
-            if (cleanHistory.length === 0 || cleanHistory[cleanHistory.length - 1].role !== turn.role) {
-                cleanHistory.push(turn);
-            }
-        }
-        // Must end with model turn (user message is sent separately)
-        if (cleanHistory.length > 0 && cleanHistory[cleanHistory.length - 1].role === 'user') {
-            cleanHistory.pop();
+        if (!hasAnyAiKey()) {
+            return NextResponse.json({ text: '⏳ AI API Key কনফিগার করা নেই।' }, { status: 500 });
         }
 
         let prompt = message;
@@ -95,27 +74,16 @@ export async function POST(req: NextRequest) {
             prompt += '\n\n[Please give me detailed feedback on my English in this conversation so far — grammar, vocabulary, fluency. Write feedback in Bangla.]';
         }
 
-        const MODELS = ['gemini-2.0-flash', 'gemini-2.5-flash'];
-        let text = '';
-        for (const modelName of MODELS) {
-            try {
-                const m = genAI.getGenerativeModel({ model: modelName, systemInstruction: EXAMINER_PROMPT });
-                const chat = m.startChat({
-                    history: cleanHistory,
-                    generationConfig: { temperature: 0.8, maxOutputTokens: 300 },
-                });
-                const result = await chat.sendMessage(prompt);
-                text = result.response.text();
-                break;
-            } catch (e: unknown) {
-                const msg = e instanceof Error ? e.message : '';
-                if (msg.includes('429') || msg.includes('quota') || msg.includes('503')) continue;
-                throw e;
-            }
-        }
+        const res = await generateAiText({
+            systemPrompt: EXAMINER_PROMPT,
+            messages: history,
+            prompt,
+            temperature: 0.8,
+            maxTokens: 350,
+            timeoutMs: 20000,
+        });
 
-        if (!text) return NextResponse.json({ text: "⏳ একটু বেশি request হয়েছে। ৩০ সেকেন্ড পর আবার try করো!", type: 'reply' });
-        return NextResponse.json({ text, type: requestFeedback ? 'feedback' : 'reply' });
+        return NextResponse.json({ text: res.text, type: requestFeedback ? 'feedback' : 'reply', source: res.source });
     } catch (err) {
         console.error('speaking-practice error:', err);
         return NextResponse.json({ text: "⏳ API limit হয়েছে। নতুন API key লাগাও অথবা কিছুক্ষণ পর try করো।" }, { status: 500 });

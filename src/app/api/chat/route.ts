@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
-import { GoogleGenerativeAI } from '@google/generative-ai';
 import { readFile } from 'fs/promises';
 import path from 'path';
+import { generateAiText, hasAnyAiKey } from '../../../lib/aiClient';
 
 type ChatRequestBody = {
     message?: string;
@@ -456,51 +456,39 @@ export async function POST(request: Request) {
             kb = await lookupKB(ref.book, ref.test, ref.question, ref.module);
         }
 
-        // 2. Try Gemini (primary: 2.5-flash, fallback: 2.0-flash)
-        const apiKey = process.env.GEMINI_API_KEY;
-        if (apiKey) {
+        // 2. Try Arena AI primary (or Gemini / OpenAI fallback)
+        if (hasAnyAiKey()) {
             const contextPrefix = body.context && body.context !== 'General' ? `[Context: ${body.context}]\n` : '';
             const kbBlock = kb ? buildKBContext(kb) + '\n\n' : '';
             const textPart = `${contextPrefix}${kbBlock}Student এর প্রশ্ন: ${message}`;
 
-            const msgParts: Array<{ text: string } | { inlineData: { mimeType: string; data: string } }> = [];
-            if (body.image) {
-                const mimeType = body.imageType || 'image/jpeg';
-                const base64Data = body.image.replace(/^data:[^;]+;base64,/, '');
-                msgParts.push({ inlineData: { mimeType, data: base64Data } });
-            }
-            msgParts.push({ text: textPart });
-
-            const genConfig = { temperature: kb ? 0.3 : 0.7, topK: 40, topP: 0.95, maxOutputTokens: 1500 };
-            const MODELS = ['gemini-2.0-flash', 'gemini-2.5-flash'];
-
-            for (const modelName of MODELS) {
-                try {
-                    const genAI = new GoogleGenerativeAI(apiKey);
-                    const model = genAI.getGenerativeModel({ model: modelName, systemInstruction: SYSTEM_PROMPT });
-                    const chat = model.startChat({ history: body.history || [], generationConfig: genConfig });
-
-                    // 10-second timeout per model attempt
-                    const timeoutPromise = new Promise<never>((_, reject) =>
-                        setTimeout(() => reject(new Error('TIMEOUT')), 10000)
-                    );
-                    const result = await Promise.race([chat.sendMessage(msgParts), timeoutPromise]);
-                    const text = (result as Awaited<ReturnType<typeof chat.sendMessage>>).response.text();
-                    return NextResponse.json({ text, source: modelName });
-
-                } catch (err: unknown) {
-                    const msg = err instanceof Error ? err.message : String(err);
-                    if (msg.includes('429') || msg.includes('quota') || msg.includes('Too Many')) {
-                        return NextResponse.json({
-                            text: '⏳ একটু বেশি request হয়েছে। ৩০ সেকেন্ড পর আবার try করো!',
-                            source: 'rate_limit',
-                        });
-                    }
-                    // 503 / timeout / fetch failed → try next model
-                    console.error(`${modelName} error:`, msg.slice(0, 100));
+            try {
+                const res = await generateAiText({
+                    systemPrompt: SYSTEM_PROMPT,
+                    messages: body.history || [],
+                    prompt: textPart,
+                    image: body.image
+                        ? {
+                              data: body.image.replace(/^data:[^;]+;base64,/, ''),
+                              mimeType: body.imageType || 'image/jpeg',
+                          }
+                        : null,
+                    temperature: kb ? 0.3 : 0.7,
+                    maxTokens: 1500,
+                    timeoutMs: 20000,
+                });
+                return NextResponse.json({ text: res.text, source: res.source });
+            } catch (err: unknown) {
+                const msg = err instanceof Error ? err.message : String(err);
+                if (msg.includes('429') || msg.includes('quota') || msg.includes('Too Many')) {
+                    return NextResponse.json({
+                        text: '⏳ একটু বেশি request হয়েছে। ৩০ সেকেন্ড পর আবার try করো!',
+                        source: 'rate_limit',
+                    });
                 }
+                console.error('chat AI error:', msg.slice(0, 120));
             }
-            // All models failed — fall through to KB/generic fallback
+            // Fall through to KB/generic fallback
         }
 
         // 3. Gemini unavailable — use KB data directly (always shows real answer)
