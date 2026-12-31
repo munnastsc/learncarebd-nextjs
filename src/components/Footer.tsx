@@ -19,6 +19,7 @@ export default async function Footer() {
         {
             title: 'গুরুত্বপূর্ণ Link (Resources)',
             links: [
+                { label: 'Our Services (সব কোর্স, বই ও অ্যাপ এক পাতায়)', url: '/services' },
                 { label: 'ফ্রি Level Test', url: '/level-test' },
                 { label: '১০০ নম্বরের Live Exam', url: '/dashboard/spoken-english/online-test' },
                 { label: 'সকল প্রিমিয়াম Course', url: '/courses' },

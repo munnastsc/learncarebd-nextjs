@@ -668,6 +668,37 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* ONE-GLANCE OUR SERVICES BANNER (ALL COURSES, BOOKS & APPS IN 1 PAGE) */}
+      <section className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 pb-10">
+        <div className="rounded-3xl bg-gradient-to-r from-slate-950 via-[#220911] to-red-900 text-white p-5 sm:p-7 shadow-lg border border-red-800/50 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-5">
+          <div className="space-y-1.5 max-w-3xl">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-red-600 px-3 py-0.5 text-[10px] font-black uppercase tracking-wider text-white">
+              🌟 Our Services · এক পাতায় সম্পূর্ণ LearnCare Academy
+            </span>
+            <h2 className="text-lg sm:text-2xl font-black leading-snug">
+              আমাদের সব কোর্স, বই, ল্যাব ও AI অ্যাপ একসাথে দেখুন
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+              Phonics, IPA 44, How to Read, American Pronunciation, Spoken 100 Units, Grammar, Oxford 3000 Android App, প্রিন্টেড বই ও IELTS AI — সবকিছুর বিস্তারিত ও মূল্য এক পেজে!
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2.5 shrink-0">
+            <Link
+              href="/services"
+              className="inline-flex items-center gap-2 rounded-2xl bg-white hover:bg-amber-50 text-red-700 font-black px-5 py-3 text-xs sm:text-sm shadow-md transition"
+            >
+              Our Services দেখুন <ArrowRight size={15} />
+            </Link>
+            <Link
+              href="/dashboard/payment"
+              className="inline-flex items-center gap-2 rounded-2xl bg-red-600 hover:bg-red-500 text-white font-black px-4 py-3 text-xs sm:text-sm border border-red-400/40 transition"
+            >
+              সব প্যাকেজ ও মূল্য
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* FLAGSHIP COURSES SECTION */}
       <section id="premium-courses" className="py-10 sm:py-16 bg-white border-y border-slate-200">
         <div className="mx-auto max-w-7xl px-3.5 sm:px-6 lg:px-8 space-y-7">
