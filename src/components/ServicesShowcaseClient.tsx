@@ -337,74 +337,74 @@ const BUILTIN_COURSE_IDS = new Set([
 function ServiceCard({ item }: { item: UnifiedServiceItem }) {
     return (
         <article
-            className={`rounded-3xl border-2 bg-white shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col justify-between ${
+            className={`rounded-2xl border-2 bg-white shadow-2xs hover:shadow-lg transition overflow-hidden flex flex-col justify-between ${
                 item.highlight
-                    ? 'border-red-400 ring-1 ring-red-200'
+                    ? 'border-red-400 ring-1 ring-red-100'
                     : 'border-slate-200 hover:border-red-400'
             }`}
         >
             <div>
                 {item.image && (
-                    <div className="relative aspect-video w-full bg-slate-950 overflow-hidden border-b border-slate-100">
+                    <div className="relative h-32 sm:h-36 w-full bg-slate-950 overflow-hidden border-b border-slate-100">
                         <img
                             src={item.image}
                             alt={item.title}
                             className="w-full h-full object-cover"
                         />
                         {item.badge && (
-                            <span className="absolute top-2.5 left-2.5 rounded-full bg-red-600 text-white px-2.5 py-0.5 text-[10px] font-black shadow">
+                            <span className="absolute top-2 left-2 rounded-full bg-red-600 text-white px-2 py-0.5 text-[9px] font-black shadow">
                                 {item.badge}
                             </span>
                         )}
                     </div>
                 )}
 
-                <div className="p-5 space-y-3">
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                        <span className="rounded-full bg-red-50 border border-red-200 text-red-700 px-2.5 py-0.5 text-[10px] font-black uppercase">
+                <div className="p-3.5 space-y-2">
+                    <div className="flex flex-wrap items-center justify-between gap-1.5">
+                        <span className="rounded-full bg-red-50 border border-red-200 text-red-700 px-2 py-0.5 text-[9px] font-black uppercase">
                             {item.categoryLabel}
                         </span>
                         {!item.image && item.badge && (
-                            <span className="rounded-full bg-amber-100 text-amber-900 px-2.5 py-0.5 text-[10px] font-black">
+                            <span className="rounded-full bg-amber-100 text-amber-900 px-2 py-0.5 text-[9px] font-black">
                                 {item.badge}
                             </span>
                         )}
                     </div>
 
-                    <h3 className="text-base sm:text-lg font-black text-slate-950 leading-snug border-l-4 border-red-600 pl-3 bg-gradient-to-r from-red-50/70 to-transparent py-1 rounded-r-lg">
+                    <h3 className="text-sm sm:text-[15px] font-black text-slate-950 leading-snug border-l-4 border-red-600 pl-2.5 bg-gradient-to-r from-red-50/70 to-transparent py-0.5 rounded-r-md line-clamp-2">
                         {item.title}
                     </h3>
 
-                    <ul className="space-y-1.5 pt-1">
-                        {item.bullets.map((b, i) => (
-                            <li key={i} className="flex items-start gap-2 text-xs font-medium text-slate-700">
-                                <CheckCircle2 size={14} className="text-emerald-600 shrink-0 mt-0.5" />
-                                <span>{b}</span>
+                    <ul className="space-y-1 pt-0.5">
+                        {item.bullets.slice(0, 2).map((b, i) => (
+                            <li key={i} className="flex items-start gap-1.5 text-[11px] font-medium text-slate-600 leading-snug">
+                                <CheckCircle2 size={12} className="text-emerald-600 shrink-0 mt-0.5" />
+                                <span className="line-clamp-2">{b}</span>
                             </li>
                         ))}
                     </ul>
                 </div>
             </div>
 
-            <div className="px-5 pb-5 pt-3 border-t border-slate-100 space-y-3">
+            <div className="px-3.5 pb-3.5 pt-2.5 border-t border-slate-100 space-y-2">
                 <div className="flex items-baseline justify-between gap-2">
-                    <span className="text-lg sm:text-xl font-black text-red-600">
+                    <span className="text-base sm:text-lg font-black text-red-600">
                         {item.priceLabel}
                     </span>
                     {item.originalPrice && (
-                        <span className="text-xs font-bold text-slate-400 line-through">
+                        <span className="text-[11px] font-bold text-slate-400 line-through">
                             {item.originalPrice}
                         </span>
                     )}
                 </div>
 
-                <div className={item.buyHref ? 'grid grid-cols-2 gap-2' : ''}>
+                <div className={item.buyHref ? 'grid grid-cols-2 gap-1.5' : ''}>
                     <Link
                         href={item.openHref}
-                        className={`inline-flex items-center justify-center gap-1 rounded-xl py-2.5 px-3 text-xs font-black transition ${
+                        className={`inline-flex items-center justify-center gap-1 rounded-xl py-2 px-2.5 text-[11px] font-black transition ${
                             item.buyHref
                                 ? 'border border-slate-300 bg-[#FAF9F6] hover:bg-slate-100 text-slate-800'
-                                : 'w-full bg-red-600 hover:bg-red-700 text-white shadow-sm'
+                                : 'w-full bg-red-600 hover:bg-red-700 text-white shadow-xs'
                         }`}
                     >
                         <span>{item.openLabel}</span>
@@ -413,7 +413,7 @@ function ServiceCard({ item }: { item: UnifiedServiceItem }) {
                     {item.buyHref && item.buyLabel && (
                         <Link
                             href={item.buyHref}
-                            className="inline-flex items-center justify-center gap-1 rounded-xl bg-red-600 hover:bg-red-700 text-white py-2.5 px-3 text-xs font-black shadow-sm transition"
+                            className="inline-flex items-center justify-center gap-1 rounded-xl bg-red-600 hover:bg-red-700 text-white py-2 px-2.5 text-[11px] font-black shadow-xs transition"
                         >
                             <span>{item.buyLabel}</span>
                         </Link>
@@ -699,7 +699,7 @@ export default function ServicesShowcaseClient({
                             </div>
                             <span className="text-xs font-black text-red-700">{courseItems.length}টি কোর্স</span>
                         </div>
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
                             {courseItems.map((item) => (
                                 <ServiceCard key={item.id} item={item} />
                             ))}
@@ -725,7 +725,7 @@ export default function ServicesShowcaseClient({
                                 <Layers size={13} /> সব প্যাকেজ তুলনা দেখুন →
                             </Link>
                         </div>
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
                             {digitalItems.map((item) => (
                                 <ServiceCard key={item.id} item={item} />
                             ))}
@@ -751,7 +751,7 @@ export default function ServicesShowcaseClient({
                                 বই Store খুলুন →
                             </Link>
                         </div>
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
                             {bookItems.map((item) => (
                                 <ServiceCard key={item.id} item={item} />
                             ))}
