@@ -697,52 +697,80 @@ export default async function HomePage() {
             </div>
           </div>
 
-          {/* Live Batch Crimson Highlight Banner */}
-          <div className="grid lg:grid-cols-2 gap-4">
+          {/* 2 Featured Courses — Crimson Highlight + Realistic Faceless Cover Photos */}
+          <div className="grid lg:grid-cols-2 gap-5">
             <Link
               href="/courses/reading-pronunciation"
-              className="group rounded-3xl bg-gradient-to-r from-slate-950 via-[#2a0a14] to-red-950 text-white p-5 sm:p-6 shadow-lg border border-red-800/40 flex flex-col justify-between gap-4 hover:brightness-110 transition"
+              className="group rounded-3xl border-2 border-red-300 hover:border-red-600 bg-[#FAF9F6] overflow-hidden shadow-md hover:shadow-xl transition flex flex-col sm:flex-row"
             >
-              <div>
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-red-600 px-3 py-1 text-[10px] sm:text-xs font-black text-white uppercase tracking-wider mb-2">
-                  🔥 ২১ জানুয়ারি ২০২৭ নতুন ব্যাচ · ৫০% ছাড়
+              <div className="relative sm:w-56 md:w-64 aspect-video sm:aspect-auto shrink-0 overflow-hidden bg-slate-900">
+                <img
+                  src="/images/reading-pronunciation-cover.jpg"
+                  alt="English Reading & Pronunciation Full Course"
+                  className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                />
+                <span className="absolute top-2.5 left-2.5 rounded-full bg-red-600 px-2.5 py-0.5 text-[10px] font-black text-white shadow">
+                  🔥 ২১ জানু. নতুন ব্যাচ · ৫০% ছাড়
                 </span>
-                <h3 className="text-lg sm:text-xl font-black leading-snug">
-                  English Reading &amp; Pronunciation Full Course
-                </h3>
-                <p className="text-xs sm:text-sm text-slate-200 mt-1">
-                  ফি <span className="line-through text-slate-400">৳৩,০০০</span> → এখন মাত্র{" "}
-                  <strong className="text-amber-300 text-base">৳১,৫০০ টাকা</strong> — ক্লিক করে সরাসরি ভর্তি ও পেমেন্ট করুন।
-                </p>
               </div>
-              <span className="self-start inline-flex items-center gap-2 rounded-2xl bg-white text-red-700 font-black px-5 py-2.5 text-xs shadow-md">
-                ভর্তি ও বিস্তারিত <ArrowRight size={14} />
-              </span>
+              <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
+                <div className="space-y-2">
+                  <span className="inline-block rounded-full bg-red-100 text-red-800 px-2.5 py-0.5 text-[10px] font-black uppercase">
+                    Live Batch · Phonics + 44 IPA
+                  </span>
+                  <h3 className="text-lg sm:text-xl font-black text-slate-950 group-hover:text-red-700 leading-snug border-l-4 border-red-600 pl-3 bg-gradient-to-r from-red-50 to-transparent py-1 rounded-r-lg transition">
+                    English Reading &amp; Pronunciation Full Course
+                  </h3>
+                </div>
+                <div className="flex items-center justify-between gap-2 pt-2.5 border-t border-slate-200/80">
+                  <div className="flex items-baseline gap-2">
+                    <span className="text-2xl font-black text-red-600">৳১,৫০০</span>
+                    <span className="line-through text-xs font-bold text-slate-400">৳৩,০০০</span>
+                  </div>
+                  <span className="inline-flex items-center gap-1.5 rounded-xl bg-red-600 group-hover:bg-red-700 text-white font-black px-4 py-2 text-xs shadow-sm transition">
+                    ভর্তি ও বিস্তারিত <ArrowRight size={13} />
+                  </span>
+                </div>
+              </div>
             </Link>
 
             <Link
               href="/courses/american-pronunciation-practice"
-              className="group rounded-3xl bg-gradient-to-r from-[#0f172a] via-[#1e1b4b] to-[#7f1d1d] text-white p-5 sm:p-6 shadow-lg border border-indigo-700/40 flex flex-col justify-between gap-4 hover:brightness-110 transition"
+              className="group rounded-3xl border-2 border-red-300 hover:border-red-600 bg-[#FAF9F6] overflow-hidden shadow-md hover:shadow-xl transition flex flex-col sm:flex-row"
             >
-              <div>
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-400 px-3 py-1 text-[10px] sm:text-xs font-black text-slate-950 uppercase tracking-wider mb-2">
-                  🇺🇸 নতুন · ১১০ মডিউল + ৩৭৪ লেসন + AI Voice Check
+              <div className="relative sm:w-56 md:w-64 aspect-video sm:aspect-auto shrink-0 overflow-hidden bg-slate-900">
+                <img
+                  src="/images/american-pronunciation-cover.jpg"
+                  alt="American Pronunciation Practice Mastery"
+                  className="w-full h-full object-cover group-hover:scale-105 transition duration-300"
+                />
+                <span className="absolute top-2.5 left-2.5 rounded-full bg-amber-400 px-2.5 py-0.5 text-[10px] font-black text-slate-950 shadow">
+                  🇺🇸 ১১০ মডিউল · ৩ মডিউল ফ্রি
                 </span>
-                <h3 className="text-lg sm:text-xl font-black leading-snug">
-                  American Pronunciation Practice Mastery
-                </h3>
-                <p className="text-xs sm:text-sm text-slate-200 mt-1">
-                  TH, V/W, R/L, Flap-T, Schwa ও Linking — মাত্র{" "}
-                  <strong className="text-amber-300 text-base">৳২৯৯ (Lifetime)</strong> · প্রথম ৩টি মডিউল ফ্রি!
-                </p>
               </div>
-              <span className="self-start inline-flex items-center gap-2 rounded-2xl bg-white text-red-700 font-black px-5 py-2.5 text-xs shadow-md">
-                ফ্রি ডেমো ও ভর্তি <ArrowRight size={14} />
-              </span>
+              <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3">
+                <div className="space-y-2">
+                  <span className="inline-block rounded-full bg-red-100 text-red-800 px-2.5 py-0.5 text-[10px] font-black uppercase">
+                    Audio + Video + AI Voice Check
+                  </span>
+                  <h3 className="text-lg sm:text-xl font-black text-slate-950 group-hover:text-red-700 leading-snug border-l-4 border-red-600 pl-3 bg-gradient-to-r from-red-50 to-transparent py-1 rounded-r-lg transition">
+                    American Pronunciation Practice Mastery
+                  </h3>
+                </div>
+                <div className="flex items-center justify-between gap-2 pt-2.5 border-t border-slate-200/80">
+                  <div className="flex items-baseline gap-2">
+                    <span className="text-2xl font-black text-red-600">৳২৯৯</span>
+                    <span className="line-through text-xs font-bold text-slate-400">৳১,২০০</span>
+                  </div>
+                  <span className="inline-flex items-center gap-1.5 rounded-xl bg-red-600 group-hover:bg-red-700 text-white font-black px-4 py-2 text-xs shadow-sm transition">
+                    ফ্রি ডেমো ও ভর্তি <ArrowRight size={13} />
+                  </span>
+                </div>
+              </div>
             </Link>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {(settings.coursesSection?.items || []).map((course, idx) => {
               const imgSrc = resolveCourseImage(course.id, course.image);
 
@@ -750,13 +778,13 @@ export default async function HomePage() {
                 <Link
                   key={course.id || idx}
                   href={course.url || "/courses"}
-                  className="group bg-[#FAF9F6] border border-slate-200 hover:border-red-400 rounded-3xl p-3.5 shadow-xs hover:shadow-lg transition flex flex-col justify-between gap-3"
+                  className="group bg-[#FAF9F6] border-2 border-slate-200 hover:border-red-500 rounded-3xl p-4 shadow-xs hover:shadow-xl transition flex flex-col justify-between gap-4"
                 >
-                  <div className="space-y-3">
-                    <div className="relative h-36 sm:h-40 w-full rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80">
+                  <div className="space-y-3.5">
+                    <div className="relative aspect-video w-full rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80">
                       {idx === 0 && (
-                        <div className="absolute top-2 left-2 bg-red-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase z-10 shadow">
-                          Best Value
+                        <div className="absolute top-2.5 left-2.5 bg-red-600 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase z-10 shadow">
+                          🔥 Best Value
                         </div>
                       )}
                       <img
@@ -766,24 +794,21 @@ export default async function HomePage() {
                       />
                     </div>
 
-                    <div className="px-1 space-y-1.5">
-                      <h3 className="text-sm sm:text-base font-black text-slate-900 group-hover:text-red-700 leading-snug underline decoration-transparent group-hover:decoration-red-600 transition">
+                    <div className="px-0.5">
+                      <h3 className="text-lg sm:text-xl font-black text-slate-950 group-hover:text-red-700 leading-snug border-l-4 border-red-600 pl-3 bg-gradient-to-r from-red-50/80 to-transparent py-1.5 rounded-r-xl transition">
                         {course.title}
                       </h3>
-                      <p className="text-xs text-slate-600 leading-relaxed line-clamp-2">
-                        {course.subtitle}
-                      </p>
                     </div>
                   </div>
 
-                  <div className="px-1 flex items-center justify-between gap-3 pt-2.5 border-t border-slate-200/80">
+                  <div className="px-0.5 flex items-center justify-between gap-3 pt-3 border-t border-slate-200/80">
                     <div className="flex items-baseline gap-2">
-                      <span className="text-xl sm:text-2xl font-black text-red-600">৳{course.price}</span>
+                      <span className="text-2xl font-black text-red-600">৳{course.price}</span>
                       {course.originalPrice && (
-                        <span className="line-through text-xs text-slate-400">৳{course.originalPrice}</span>
+                        <span className="line-through text-xs font-bold text-slate-400">৳{course.originalPrice}</span>
                       )}
                     </div>
-                    <span className="inline-flex items-center gap-1.5 bg-slate-900 group-hover:bg-red-600 text-white px-3.5 py-2 rounded-xl text-xs font-black transition">
+                    <span className="inline-flex items-center gap-1.5 bg-slate-900 group-hover:bg-red-600 text-white px-4 py-2.5 rounded-xl text-xs font-black transition">
                       কোর্স দেখুন <ArrowRight size={13} />
                     </span>
                   </div>
