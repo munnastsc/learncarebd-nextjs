@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -7,14 +7,14 @@
   --color-brand-dark: #3730a3;
   --color-accent: #f97316;
   --color-accent-hover: #ea580c;
-  --font-sans: 'Plus Jakarta Sans', 'Noto Sans Bengali', 'Hind Siliguri', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Inter', 'Hind Siliguri', 'Noto Sans Bengali', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
 :root {
   --foreground-rgb: 15, 23, 42;
   --background-start-rgb: 250, 249, 246;
   --background-end-rgb: 241, 245, 249;
-  --font-app: 'Plus Jakarta Sans', 'Noto Sans Bengali', 'Hind Siliguri', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-app: 'Inter', 'Hind Siliguri', 'Noto Sans Bengali', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
 * {
@@ -78,13 +78,13 @@ img, video, svg, iframe {
 .spoken-pro-theme h1,
 .spoken-pro-theme h2,
 .spoken-pro-theme h3 {
-  letter-spacing: -0.012em;
-  line-height: 1.38;
+  letter-spacing: -0.015em;
+  line-height: 1.4;
 }
 
 .spoken-pro-theme p,
 .spoken-pro-theme li {
-  line-height: 1.68;
+  line-height: 1.75;
 }
 
 .no-scrollbar {

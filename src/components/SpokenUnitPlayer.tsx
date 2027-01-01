@@ -653,377 +653,449 @@ export default function SpokenUnitPlayer({
 
                 {/* STEP 2: FULL INTERACTIVE LECTURE SHEET */}
                 {step === 'concept' && (
-                    <div className="space-y-4">
-                        <div className="bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-2xs space-y-4">
-                            <div className="flex flex-wrap items-center justify-between gap-2">
-                                <span className="inline-flex items-center gap-1 text-[11px] font-bold text-rose-600 uppercase tracking-wide">
-                                    <BookOpen size={12} /> ধাপ ২ / ৬ · Lecture Sheet
+                    <div className="space-y-5">
+                        {/* Sheet Header + Golden Formula + Core Usage */}
+                        <div className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-7 shadow-2xs space-y-5">
+                            <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
+                                <span className="inline-flex items-center gap-1.5 text-xs font-bold text-rose-600 uppercase tracking-wide">
+                                    <BookOpen size={14} /> ধাপ ২ / ৬ · Lecture Sheet
                                 </span>
                                 <button
                                     type="button"
                                     onClick={handlePrintLectureSheet}
-                                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-xs font-semibold text-slate-700 cursor-pointer"
+                                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-slate-100 text-xs font-semibold text-slate-700 cursor-pointer transition"
                                 >
                                     <Printer size={13} /> Print / PDF
                                 </button>
                             </div>
 
-                            <h2 className="text-lg sm:text-xl font-bold text-slate-900">{unit.grammarGuide.titleBn}</h2>
+                            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 leading-snug">
+                                {unit.grammarGuide.titleBn}
+                            </h2>
 
-                            <div className="rounded-2xl bg-slate-900 text-white p-4 font-bold text-xs sm:text-sm tracking-wide leading-relaxed">
-                                <span className="text-[10px] uppercase tracking-widest text-teal-300 block mb-1">Golden Formula</span>
-                                {unit.grammarGuide.formula}
+                            <div className="rounded-xl bg-slate-900 text-white px-5 py-4 border border-slate-800 space-y-1.5">
+                                <span className="text-[11px] font-bold uppercase tracking-widest text-rose-400 block">
+                                    Golden Formula
+                                </span>
+                                <p className="text-sm sm:text-base font-semibold text-white leading-relaxed">
+                                    {unit.grammarGuide.formula}
+                                </p>
                             </div>
 
-                            <p className="text-sm text-slate-700 leading-relaxed font-medium">
-                                {ls?.overviewBn || unit.grammarGuide.bnExplanation}
-                            </p>
+                            {/* Split pipe-delimited notes into crisp breathable paragraphs */}
+                            <div className="space-y-2 text-[15px] text-slate-700 font-normal leading-[1.8]">
+                                {(ls?.overviewBn || unit.grammarGuide.bnExplanation)
+                                    .split('|')
+                                    .map((part) => part.trim())
+                                    .filter(Boolean)
+                                    .map((part, pIdx) => (
+                                        <p key={pIdx}>{part}</p>
+                                    ))}
+                            </div>
 
                             {ls?.whenToUseBn && (
-                                <div className="rounded-2xl bg-indigo-50/70 border border-indigo-200 p-4">
-                                    <span className="text-[11px] font-black text-indigo-800 block mb-1">🎯 কখন ও কোথায় ব্যবহার করবেন</span>
-                                    <p className="text-xs sm:text-sm font-semibold text-slate-800">{ls.whenToUseBn}</p>
+                                <div className="rounded-xl bg-slate-50 border border-slate-200 border-l-4 border-l-red-600 px-4 py-3.5 space-y-1">
+                                    <span className="text-xs font-bold text-slate-900 block">
+                                        কখন ও কোথায় ব্যবহার করবেন
+                                    </span>
+                                    <p className="text-sm font-normal text-slate-700 leading-relaxed">{ls.whenToUseBn}</p>
                                 </div>
                             )}
+                        </div>
 
-                            {/* Sub-Rules 3D Visual Cards */}
-                            {ls?.subRules && ls.subRules.length > 0 && (
-                                <div className="space-y-2.5 pt-1">
-                                    <h3 className="text-sm sm:text-base font-black text-slate-900">
-                                        🧊 এই Module-এর ৪টি মূল নিয়ম (চোখে আঙুল দিয়ে বিশ্লেষণ)
+                        {/* Sub-Rules Clean Editorial Cards */}
+                        {ls?.subRules && ls.subRules.length > 0 && (
+                            <section className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-7 shadow-2xs space-y-4">
+                                <div className="border-b border-slate-100 pb-3">
+                                    <h3 className="text-base sm:text-lg font-bold text-slate-900">
+                                        এই Module-এর ৪টি মূল নিয়ম
                                     </h3>
-                                    <div className="grid sm:grid-cols-2 gap-3">
-                                        {ls.subRules.map((sr, sIdx) => (
-                                            <div
-                                                key={sIdx}
-                                                className="rounded-2xl border-2 border-slate-200 bg-white p-4 space-y-2"
-                                                style={{ boxShadow: '0 6px 0 -2px rgba(79,70,229,0.08)' }}
-                                            >
-                                                <div className="flex items-center justify-between gap-2">
-                                                    <h4 className="text-xs sm:text-sm font-black text-slate-900">{sr.title}</h4>
-                                                    <span className="px-2.5 py-0.5 rounded-full bg-indigo-600 text-white text-[10px] font-black shrink-0">
+                                </div>
+                                <div className="grid sm:grid-cols-2 gap-3.5">
+                                    {ls.subRules.map((sr, sIdx) => (
+                                        <div
+                                            key={sIdx}
+                                            className="rounded-xl border border-slate-200 bg-white p-4 flex flex-col justify-between gap-3"
+                                        >
+                                            <div className="space-y-2">
+                                                <div className="flex items-start justify-between gap-2">
+                                                    <h4 className="text-sm sm:text-[15px] font-bold text-slate-900 leading-snug">{sr.title}</h4>
+                                                    <span className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 text-[11px] font-semibold shrink-0">
                                                         {sr.badge}
                                                     </span>
                                                 </div>
-                                                <p className="text-xs sm:text-sm font-semibold text-slate-700 leading-relaxed">{sr.ruleBn}</p>
-                                                <div className="rounded-xl bg-[#FAF9F6] border border-slate-200 p-2.5 flex items-center justify-between gap-2">
-                                                    <div className="min-w-0">
-                                                        <p className="text-xs sm:text-sm font-black text-slate-900">{sr.exampleEn}</p>
-                                                        <p className="text-xs font-semibold text-emerald-800">{sr.exampleBn}</p>
-                                                    </div>
-                                                    <button
-                                                        type="button"
-                                                        onClick={() => playAudio(sr.exampleEn)}
-                                                        className="w-8 h-8 rounded-full bg-indigo-50 text-indigo-700 flex items-center justify-center shrink-0 cursor-pointer"
-                                                    >
-                                                        <Volume2 size={14} />
-                                                    </button>
-                                                </div>
+                                                <p className="text-xs sm:text-sm font-normal text-slate-600 leading-relaxed">{sr.ruleBn}</p>
                                             </div>
-                                        ))}
-                                    </div>
-                                </div>
-                            )}
-
-                            {/* Tips, Suffix/Slot Clues & Exceptions */}
-                            {ls?.tipsAndTricks && ls.tipsAndTricks.length > 0 && (
-                                <div className="rounded-2xl bg-amber-50/70 border border-amber-200 p-4 space-y-2">
-                                    <h3 className="text-sm font-black text-amber-950">💡 চেনার Tips, Formula Trick ও ব্যতিক্রম সতর্কতা</h3>
-                                    <ul className="space-y-1.5">
-                                        {ls.tipsAndTricks.map((tip, tIdx) => (
-                                            <li key={tIdx} className="text-xs sm:text-sm font-bold text-slate-800 leading-relaxed">
-                                                {tip}
-                                            </li>
-                                        ))}
-                                    </ul>
-                                </div>
-                            )}
-
-                            {/* Bangla Thinking vs Natural English Contrast */}
-                            {ls?.bnVsEnContrast && ls.bnVsEnContrast.length > 0 && (
-                                <div className="space-y-2 pt-1">
-                                    <h3 className="text-sm font-black text-slate-900">🇧🇩 বাংলা ভাবনা ↔ 🌍 স্মার্ট Native ইংরেজি</h3>
-                                    <div className="grid sm:grid-cols-2 gap-2.5">
-                                        {ls.bnVsEnContrast.map((c, cIdx) => (
-                                            <div key={cIdx} className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-3.5 space-y-1.5">
-                                                <p className="text-xs font-bold text-slate-600">{c.thinkBn}</p>
-                                                <div className="flex items-center justify-between gap-2">
-                                                    <p className="text-sm font-black text-emerald-800">✅ {c.naturalEn}</p>
-                                                    <button
-                                                        type="button"
-                                                        onClick={() => playAudio(c.naturalEn)}
-                                                        className="w-7 h-7 rounded-full bg-white border border-slate-200 text-indigo-700 flex items-center justify-center shrink-0 cursor-pointer"
-                                                    >
-                                                        <Volume2 size={13} />
-                                                    </button>
-                                                </div>
-                                                <p className="text-xs font-semibold text-slate-700">{c.whyBn}</p>
-                                            </div>
-                                        ))}
-                                    </div>
-                                </div>
-                            )}
-
-                            {/* 4-Way Matrix */}
-                            {ls?.patterns4Way && ls.patterns4Way.length > 0 && (
-                                <div className="space-y-2.5 pt-1">
-                                    <h3 className="text-sm font-black text-slate-900">🔄 ৪-ধরনের রূপান্তর (Affirmative · Negative · Question · WH)</h3>
-                                    <div className="grid sm:grid-cols-2 gap-2.5">
-                                        {ls.patterns4Way.map((row, rIdx) => (
-                                            <div key={rIdx} className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-3.5 space-y-1.5">
-                                                <div className="flex items-center justify-between gap-2">
-                                                    <span className="text-[11px] font-black text-indigo-700">{row.form}</span>
-                                                    <button
-                                                        type="button"
-                                                        onClick={() => playAudio(row.en)}
-                                                        className="w-7 h-7 rounded-full bg-white border border-slate-200 text-indigo-700 flex items-center justify-center cursor-pointer"
-                                                    >
-                                                        <Volume2 size={13} />
-                                                    </button>
-                                                </div>
-                                                <p className="text-[11px] font-mono bg-white border border-slate-200 rounded-lg px-2 py-1 text-slate-600">{row.formula}</p>
-                                                <p className="text-sm font-extrabold text-slate-900">{row.en}</p>
-                                                <p className="text-xs text-emerald-800 font-semibold">{row.bn}</p>
-                                            </div>
-                                        ))}
-                                    </div>
-                                </div>
-                            )}
-
-                            {/* 12 Real Situational Examples */}
-                            {ls?.examples && ls.examples.length > 0 && (
-                                <div className="space-y-2.5 pt-1">
-                                    <h3 className="text-sm font-black text-slate-900">💬 বাস্তব জীবনের ১২টি উদাহরণ (Audio সহ)</h3>
-                                    <div className="grid sm:grid-cols-2 gap-2">
-                                        {ls.examples.map((ex, eIdx) => (
-                                            <div key={eIdx} className="rounded-xl border border-slate-200 bg-white p-3 flex items-start justify-between gap-2">
+                                            <div className="rounded-lg bg-slate-50 border border-slate-200/80 p-3 flex items-center justify-between gap-2">
                                                 <div className="min-w-0">
-                                                    <span className="text-[10px] font-black text-indigo-600 block">{eIdx + 1}. {ex.situationBn}</span>
-                                                    <p className="text-xs sm:text-sm font-bold text-slate-900 mt-0.5">{ex.en}</p>
-                                                    <p className="text-[11px] font-medium text-slate-600 mt-0.5">{ex.bn}</p>
+                                                    <p className="text-sm font-semibold text-slate-900">{sr.exampleEn}</p>
+                                                    <p className="text-xs font-normal text-slate-600 mt-0.5">{sr.exampleBn}</p>
                                                 </div>
                                                 <button
                                                     type="button"
-                                                    onClick={() => playAudio(ex.en)}
-                                                    className="w-8 h-8 rounded-full bg-indigo-50 text-indigo-700 flex items-center justify-center shrink-0 cursor-pointer"
+                                                    onClick={() => playAudio(sr.exampleEn)}
+                                                    className="w-8 h-8 rounded-full bg-white border border-slate-200 text-slate-700 hover:bg-slate-900 hover:text-white flex items-center justify-center shrink-0 cursor-pointer transition"
+                                                    title="শুনুন"
                                                 >
                                                     <Volume2 size={14} />
                                                 </button>
                                             </div>
-                                        ))}
-                                    </div>
+                                        </div>
+                                    ))}
                                 </div>
-                            )}
+                            </section>
+                        )}
 
-                            {/* Common Mistakes Detox */}
-                            <div className="space-y-2 pt-1">
-                                <h3 className="text-sm font-black text-rose-800 flex items-center gap-1.5">
-                                    <AlertTriangle size={15} /> বাঙালির কমন ভুল ও সঠিক সমাধান
+                        {/* 4-Way Matrix Table (Affirmative, Negative, Question, WH) */}
+                        {ls?.patterns4Way && ls.patterns4Way.length > 0 && (
+                            <section className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-7 shadow-2xs space-y-4">
+                                <div className="border-b border-slate-100 pb-3">
+                                    <h3 className="text-base sm:text-lg font-bold text-slate-900">
+                                        ৪-ধরনের বাক্য রূপান্তর
+                                    </h3>
+                                </div>
+                                <div className="overflow-x-auto rounded-xl border border-slate-200">
+                                    <table className="w-full text-left border-collapse">
+                                        <thead>
+                                            <tr className="bg-slate-50 border-b border-slate-200 text-[11px] font-bold uppercase tracking-wide text-slate-500">
+                                                <th className="py-2.5 px-3.5">ধরন</th>
+                                                <th className="py-2.5 px-3.5">গঠন (Formula)</th>
+                                                <th className="py-2.5 px-3.5">উদাহরণ ও বাংলা অর্থ</th>
+                                                <th className="py-2.5 px-3 w-12 text-center">Audio</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody className="divide-y divide-slate-100 text-sm">
+                                            {ls.patterns4Way.map((row, rIdx) => (
+                                                <tr key={rIdx} className="hover:bg-slate-50/70 transition">
+                                                    <td className="py-3 px-3.5 font-bold text-slate-900 whitespace-nowrap align-top">
+                                                        {row.form}
+                                                    </td>
+                                                    <td className="py-3 px-3.5 align-top">
+                                                        <code className="text-xs font-mono bg-slate-100 text-slate-700 px-2 py-0.5 rounded">
+                                                            {row.formula}
+                                                        </code>
+                                                    </td>
+                                                    <td className="py-3 px-3.5 align-top">
+                                                        <p className="font-semibold text-slate-900">{row.en}</p>
+                                                        <p className="text-xs font-normal text-slate-600 mt-0.5">{row.bn}</p>
+                                                    </td>
+                                                    <td className="py-3 px-3 text-center align-top">
+                                                        <button
+                                                            type="button"
+                                                            onClick={() => playAudio(row.en)}
+                                                            className="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-900 text-slate-700 hover:text-white inline-flex items-center justify-center cursor-pointer transition"
+                                                            title="শুনুন"
+                                                        >
+                                                            <Volume2 size={14} />
+                                                        </button>
+                                                    </td>
+                                                </tr>
+                                            ))}
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </section>
+                        )}
+
+                        {/* Tips & Bangla vs Natural English Contrast */}
+                        {((ls?.tipsAndTricks && ls.tipsAndTricks.length > 0) || (ls?.bnVsEnContrast && ls.bnVsEnContrast.length > 0)) && (
+                            <section className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-7 shadow-2xs space-y-5">
+                                {ls?.tipsAndTricks && ls.tipsAndTricks.length > 0 && (
+                                    <div className="space-y-2.5">
+                                        <h3 className="text-base sm:text-lg font-bold text-slate-900">
+                                            মনে রাখার সহজ Tips ও সতর্কতা
+                                        </h3>
+                                        <ul className="space-y-2 rounded-xl bg-slate-50 border border-slate-200 p-4">
+                                            {ls.tipsAndTricks.map((tip, tIdx) => (
+                                                <li key={tIdx} className="text-sm font-normal text-slate-700 leading-relaxed flex items-start gap-2">
+                                                    <span className="text-rose-600 font-bold mt-0.5">•</span>
+                                                    <span>{tip}</span>
+                                                </li>
+                                            ))}
+                                        </ul>
+                                    </div>
+                                )}
+
+                                {ls?.bnVsEnContrast && ls.bnVsEnContrast.length > 0 && (
+                                    <div className="space-y-3 pt-2 border-t border-slate-100">
+                                        <h3 className="text-base sm:text-lg font-bold text-slate-900">
+                                            বাংলা ভাবনা ↔ স্বাভাবিক ইংরেজি
+                                        </h3>
+                                        <div className="grid sm:grid-cols-2 gap-3">
+                                            {ls.bnVsEnContrast.map((c, cIdx) => (
+                                                <div key={cIdx} className="rounded-xl border border-slate-200 bg-white p-3.5 space-y-1.5">
+                                                    <p className="text-xs font-medium text-slate-500">{c.thinkBn}</p>
+                                                    <div className="flex items-center justify-between gap-2">
+                                                        <p className="text-sm font-bold text-slate-900">✓ {c.naturalEn}</p>
+                                                        <button
+                                                            type="button"
+                                                            onClick={() => playAudio(c.naturalEn)}
+                                                            className="w-7 h-7 rounded-full bg-slate-100 hover:bg-slate-900 text-slate-700 hover:text-white flex items-center justify-center shrink-0 cursor-pointer transition"
+                                                        >
+                                                            <Volume2 size={13} />
+                                                        </button>
+                                                    </div>
+                                                    <p className="text-xs font-normal text-slate-600">{c.whyBn}</p>
+                                                </div>
+                                            ))}
+                                        </div>
+                                    </div>
+                                )}
+                            </section>
+                        )}
+
+                        {/* 12 Real Situational Examples - Clean Oxford List */}
+                        {ls?.examples && ls.examples.length > 0 && (
+                            <section className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-7 shadow-2xs space-y-4">
+                                <div className="border-b border-slate-100 pb-3 flex items-center justify-between">
+                                    <h3 className="text-base sm:text-lg font-bold text-slate-900">
+                                        বাস্তব জীবনের ১২টি উদাহরণ
+                                    </h3>
+                                    <span className="text-xs font-semibold text-slate-500">Audio সহ</span>
+                                </div>
+                                <div className="grid sm:grid-cols-2 gap-x-6 divide-y sm:divide-y-0 divide-slate-100">
+                                    {ls.examples.map((ex, eIdx) => (
+                                        <div key={eIdx} className="py-3 border-b border-slate-100 flex items-start justify-between gap-3">
+                                            <div className="min-w-0">
+                                                <span className="text-[11px] font-semibold text-slate-400 block">
+                                                    {eIdx + 1}. {ex.situationBn}
+                                                </span>
+                                                <p className="text-sm font-semibold text-slate-900 mt-0.5">{ex.en}</p>
+                                                <p className="text-xs font-normal text-slate-600 mt-0.5">{ex.bn}</p>
+                                            </div>
+                                            <button
+                                                type="button"
+                                                onClick={() => playAudio(ex.en)}
+                                                className="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-900 text-slate-700 hover:text-white flex items-center justify-center shrink-0 cursor-pointer transition mt-1"
+                                                title="শুনুন"
+                                            >
+                                                <Volume2 size={14} />
+                                            </button>
+                                        </div>
+                                    ))}
+                                </div>
+                            </section>
+                        )}
+
+                        {/* Common Mistakes & Real-World Impact */}
+                        <section className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-7 shadow-2xs space-y-5">
+                            <div className="space-y-3">
+                                <h3 className="text-base sm:text-lg font-bold text-slate-900 flex items-center gap-2">
+                                    <AlertTriangle size={16} className="text-rose-600" /> সাধারণ ভুল ও সঠিক সমাধান
                                 </h3>
-                                <div className="space-y-2">
+                                <div className="divide-y divide-slate-100 rounded-xl border border-slate-200 overflow-hidden">
                                     {(ls?.mistakes && ls.mistakes.length > 0
                                         ? ls.mistakes
                                         : [{ wrongEn: 'Word-for-word Bengali order', correctEn: unit.tileBuilders[0]?.targetEn || '', whyBn: unit.grammarGuide.commonMistakeBn }]
                                     ).map((m, mi) => (
-                                        <div key={mi} className="rounded-2xl bg-rose-50/70 border border-rose-200 p-3.5 space-y-1 text-xs sm:text-sm">
-                                            <p className="font-bold text-rose-800">❌ {m.wrongEn}</p>
-                                            <p className="font-extrabold text-emerald-800">✅ {m.correctEn}</p>
-                                            <p className="text-xs text-slate-700 font-medium">{m.whyBn}</p>
+                                        <div key={mi} className="p-4 bg-white space-y-1 text-sm">
+                                            <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
+                                                <span className="font-medium text-rose-700 line-through">✗ {m.wrongEn}</span>
+                                                <span className="font-semibold text-emerald-700">✓ {m.correctEn}</span>
+                                            </div>
+                                            <p className="text-xs font-normal text-slate-600">{m.whyBn}</p>
                                         </div>
                                     ))}
                                 </div>
                             </div>
 
-                            {/* Related Academy Labs & Visual Books */}
                             {ls?.realWorldUse && (
-                                <div className="space-y-2.5 pt-2 border-t border-slate-100">
-                                    <h3 className="text-sm sm:text-base font-black text-slate-900">
-                                        🎯 Spoken English, School/Exam ও IELTS-এ কীভাবে কাজে লাগে
+                                <div className="space-y-3 pt-3 border-t border-slate-100">
+                                    <h3 className="text-base sm:text-lg font-bold text-slate-900">
+                                        Spoken · Exam · IELTS প্রয়োগ
                                     </h3>
-                                    <div className="grid md:grid-cols-3 gap-2.5">
-                                        <div className="rounded-2xl bg-emerald-50/80 border border-emerald-200 p-3.5 space-y-1">
-                                            <span className="text-xs font-black text-emerald-800 block">🗣️ Spoken English</span>
-                                            <p className="text-xs sm:text-sm font-semibold text-slate-800 leading-relaxed">{ls.realWorldUse.spokenBn}</p>
+                                    <div className="grid md:grid-cols-3 gap-3">
+                                        <div className="rounded-xl bg-slate-50 border border-slate-200 p-3.5 space-y-1">
+                                            <span className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
+                                                <span className="w-2 h-2 rounded-full bg-emerald-500" /> Spoken English
+                                            </span>
+                                            <p className="text-xs sm:text-sm font-normal text-slate-700 leading-relaxed">{ls.realWorldUse.spokenBn}</p>
                                         </div>
-                                        <div className="rounded-2xl bg-blue-50/80 border border-blue-200 p-3.5 space-y-1">
-                                            <span className="text-xs font-black text-blue-800 block">🏫 School / SSC / HSC / Job</span>
-                                            <p className="text-xs sm:text-sm font-semibold text-slate-800 leading-relaxed">{ls.realWorldUse.schoolExamBn}</p>
+                                        <div className="rounded-xl bg-slate-50 border border-slate-200 p-3.5 space-y-1">
+                                            <span className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
+                                                <span className="w-2 h-2 rounded-full bg-slate-700" /> School / SSC / Job
+                                            </span>
+                                            <p className="text-xs sm:text-sm font-normal text-slate-700 leading-relaxed">{ls.realWorldUse.schoolExamBn}</p>
                                         </div>
-                                        <div className="rounded-2xl bg-purple-50/80 border border-purple-200 p-3.5 space-y-1">
-                                            <span className="text-xs font-black text-purple-800 block">🎓 IELTS Band 7.5+</span>
-                                            <p className="text-xs sm:text-sm font-semibold text-slate-800 leading-relaxed">{ls.realWorldUse.ieltsBn}</p>
+                                        <div className="rounded-xl bg-slate-50 border border-slate-200 p-3.5 space-y-1">
+                                            <span className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
+                                                <span className="w-2 h-2 rounded-full bg-red-600" /> IELTS Band 7.5+
+                                            </span>
+                                            <p className="text-xs sm:text-sm font-normal text-slate-700 leading-relaxed">{ls.realWorldUse.ieltsBn}</p>
                                         </div>
                                     </div>
                                 </div>
                             )}
+                        </section>
 
-                            {/* Color-Coded Sentence Word X-Ray Dissection */}
-                            {ls?.wordXRay && ls.wordXRay.length > 0 && (
-                                <div className="space-y-3 pt-2 border-t border-slate-100">
-                                    <div className="flex flex-wrap items-center justify-between gap-2">
-                                        <h3 className="text-sm sm:text-base font-black text-slate-900">
-                                            👆 চোখে আঙুল দিয়ে Word ও Sentence X-Ray (যেকোনো Word-এ ক্লিক করুন)
-                                        </h3>
-                                        <Link
-                                            href="/dashboard/spoken-english/pos-mastery"
-                                            className="text-xs font-black text-indigo-700 hover:underline"
-                                        >
-                                            🧊 3D POS Full Guide →
-                                        </Link>
-                                    </div>
+                        {/* Interactive Sentence X-Ray & Word Mark + Related Labs */}
+                        {((ls?.wordXRay && ls.wordXRay.length > 0) || (ls?.wordMarkDrills && ls.wordMarkDrills.length > 0) || (ls?.relatedLabs && ls.relatedLabs.length > 0)) && (
+                            <section className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-7 shadow-2xs space-y-6">
+                                {ls?.wordXRay && ls.wordXRay.length > 0 && (
                                     <div className="space-y-3">
-                                        {ls.wordXRay.map((xray, xi) => (
-                                            <div key={xi} className="rounded-2xl border border-slate-200 bg-[#FAF9F6] p-3.5 space-y-2.5">
-                                                <div className="flex flex-wrap gap-1.5">
-                                                    {xray.tokens.map((tok, ti) => {
-                                                        const st = POS_STYLES[(tok.pos as PosTagKey)] || POS_STYLES.noun;
+                                        <div className="flex flex-wrap items-center justify-between gap-2">
+                                            <h3 className="text-base sm:text-lg font-bold text-slate-900">
+                                                Sentence X-Ray (শব্দে ট্যাপ করুন)
+                                            </h3>
+                                            <Link
+                                                href="/dashboard/spoken-english/pos-mastery"
+                                                className="text-xs font-semibold text-slate-600 hover:text-slate-900 hover:underline"
+                                            >
+                                                3D POS Full Guide ↗
+                                            </Link>
+                                        </div>
+                                        <div className="space-y-3">
+                                            {ls.wordXRay.map((xray, xi) => (
+                                                <div key={xi} className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-2.5">
+                                                    <div className="flex flex-wrap gap-1.5">
+                                                        {xray.tokens.map((tok, ti) => {
+                                                            const st = POS_STYLES[(tok.pos as PosTagKey)] || POS_STYLES.noun;
+                                                            return (
+                                                                <button
+                                                                    key={ti}
+                                                                    type="button"
+                                                                    onClick={() => {
+                                                                        setXrayPicked({ sentIdx: xi, word: tok.word, pos: st.label, roleBn: tok.roleBn });
+                                                                        playAudio(tok.word);
+                                                                    }}
+                                                                    className={`rounded-lg border px-2.5 py-1 text-left transition cursor-pointer active:scale-95 ${st.bg} ${st.border}`}
+                                                                >
+                                                                    <span className={`block text-[10px] font-bold uppercase ${st.text}`}>{st.label}</span>
+                                                                    <span className="block text-sm font-semibold text-slate-900">{tok.word}</span>
+                                                                </button>
+                                                            );
+                                                        })}
+                                                    </div>
+                                                    <div className="flex items-center justify-between gap-2 text-xs font-normal text-slate-600">
+                                                        <span>{xray.bn}</span>
+                                                        <button
+                                                            type="button"
+                                                            onClick={() => playAudio(xray.en)}
+                                                            className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-slate-800 font-semibold cursor-pointer shrink-0 hover:bg-slate-900 hover:text-white transition"
+                                                        >
+                                                            🔊 শুনুন
+                                                        </button>
+                                                    </div>
+                                                    {xrayPicked?.sentIdx === xi && (
+                                                        <p className="rounded-lg bg-white border border-slate-200 px-3 py-2 text-xs sm:text-sm font-medium text-slate-800">
+                                                            “{xrayPicked.word}” → <strong className="text-slate-900">{xrayPicked.pos}</strong> ({xrayPicked.roleBn})
+                                                        </p>
+                                                    )}
+                                                </div>
+                                            ))}
+                                        </div>
+                                    </div>
+                                )}
+
+                                {ls?.wordMarkDrills && ls.wordMarkDrills.length > 0 && (() => {
+                                    const wm = ls.wordMarkDrills[unitMarkIdx % ls.wordMarkDrills.length];
+                                    const targetSet = new Set(wm.correctIndices);
+                                    const isExact = unitMarkChecked && unitMarkPicked.length === targetSet.size && unitMarkPicked.every(i => targetSet.has(i));
+                                    return (
+                                        <div className="space-y-3 pt-4 border-t border-slate-100">
+                                            <div className="flex flex-wrap items-center justify-between gap-2">
+                                                <h3 className="text-base sm:text-lg font-bold text-slate-900">
+                                                    Word-Mark Exercise ({(unitMarkIdx % ls.wordMarkDrills.length) + 1}/{ls.wordMarkDrills.length})
+                                                </h3>
+                                                <span className="text-xs font-semibold text-slate-500">
+                                                    সঠিক Word Click করুন
+                                                </span>
+                                            </div>
+                                            <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-3">
+                                                <p className="text-sm font-semibold text-slate-900">{wm.promptBn}</p>
+                                                <div className="flex flex-wrap gap-2">
+                                                    {wm.words.map((w, wi) => {
+                                                        const picked = unitMarkPicked.includes(wi);
+                                                        const isRight = targetSet.has(wi);
+                                                        let cls = 'bg-white border-slate-200 text-slate-900 hover:border-slate-400';
+                                                        if (!unitMarkChecked && picked) cls = 'bg-slate-900 border-slate-900 text-white';
+                                                        else if (unitMarkChecked && isRight) cls = 'bg-emerald-600 border-emerald-700 text-white';
+                                                        else if (unitMarkChecked && picked && !isRight) cls = 'bg-rose-600 border-rose-700 text-white';
                                                         return (
                                                             <button
-                                                                key={ti}
+                                                                key={wi}
                                                                 type="button"
+                                                                disabled={unitMarkChecked}
                                                                 onClick={() => {
-                                                                    setXrayPicked({ sentIdx: xi, word: tok.word, pos: st.label, roleBn: tok.roleBn });
-                                                                    playAudio(tok.word);
+                                                                    if (wm.correctIndices.length === 1) {
+                                                                        setUnitMarkPicked([wi]);
+                                                                        setUnitMarkChecked(true);
+                                                                        if (wm.correctIndices.includes(wi)) playAudio(wm.words.join(' '));
+                                                                    } else {
+                                                                        setUnitMarkPicked(p => p.includes(wi) ? p.filter(x => x !== wi) : [...p, wi]);
+                                                                    }
                                                                 }}
-                                                                className={`rounded-xl border-2 px-2.5 py-1.5 text-left transition cursor-pointer active:scale-95 ${st.bg} ${st.border}`}
+                                                                className={`px-3.5 py-2 rounded-xl border text-sm font-semibold cursor-pointer transition ${cls}`}
                                                             >
-                                                                <span className={`block text-[10px] font-black uppercase ${st.text}`}>{st.label}</span>
-                                                                <span className="block text-sm font-black text-slate-900">{tok.word}</span>
+                                                                {w}
                                                             </button>
                                                         );
                                                     })}
                                                 </div>
-                                                <div className="flex items-center justify-between gap-2 text-xs font-bold text-slate-600">
-                                                    <span>বাংলা: {xray.bn}</span>
+                                                {wm.correctIndices.length > 1 && !unitMarkChecked && (
                                                     <button
                                                         type="button"
-                                                        onClick={() => playAudio(xray.en)}
-                                                        className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 text-indigo-700 font-black cursor-pointer shrink-0"
+                                                        disabled={unitMarkPicked.length === 0}
+                                                        onClick={() => { setUnitMarkChecked(true); playAudio(wm.words.join(' ')); }}
+                                                        className="px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold disabled:opacity-40 cursor-pointer"
                                                     >
-                                                        🔊 শুনুন
+                                                        ✓ যাচাই করুন
                                                     </button>
-                                                </div>
-                                                {xrayPicked?.sentIdx === xi && (
-                                                    <p className="rounded-xl bg-white border border-indigo-200 px-3 py-2 text-xs sm:text-sm font-bold text-indigo-950">
-                                                        🔍 “{xrayPicked.word}” → <span className="text-indigo-700 font-black">{xrayPicked.pos}</span> ({xrayPicked.roleBn})
-                                                    </p>
+                                                )}
+                                                {unitMarkChecked && (
+                                                    <div className={`rounded-xl p-3 text-xs sm:text-sm font-medium border flex flex-wrap items-center justify-between gap-2 ${
+                                                        isExact ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-amber-50 border-amber-200 text-amber-900'
+                                                    }`}>
+                                                        <span>{isExact ? '✓ সঠিক!' : 'উত্তর:'} {wm.explanationBn}</span>
+                                                        <button
+                                                            type="button"
+                                                            onClick={() => {
+                                                                setUnitMarkPicked([]);
+                                                                setUnitMarkChecked(false);
+                                                                setUnitMarkIdx(i => (i + 1) % (ls.wordMarkDrills?.length || 1));
+                                                            }}
+                                                            className="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-semibold cursor-pointer shrink-0"
+                                                        >
+                                                            পরের Sentence →
+                                                        </button>
+                                                    </div>
                                                 )}
                                             </div>
-                                        ))}
-                                    </div>
-                                </div>
-                            )}
-
-                            {/* Interactive Word-Marking Mini Exercise inside Lecture Sheet */}
-                            {ls?.wordMarkDrills && ls.wordMarkDrills.length > 0 && (() => {
-                                const wm = ls.wordMarkDrills[unitMarkIdx % ls.wordMarkDrills.length];
-                                const targetSet = new Set(wm.correctIndices);
-                                const isExact = unitMarkChecked && unitMarkPicked.length === targetSet.size && unitMarkPicked.every(i => targetSet.has(i));
-                                return (
-                                    <div className="space-y-3 pt-2 border-t border-slate-100">
-                                        <div className="flex flex-wrap items-center justify-between gap-2">
-                                            <h3 className="text-sm sm:text-base font-black text-slate-900">
-                                                🖱️ হাতেকলমে Word-Mark Exercise ({(unitMarkIdx % ls.wordMarkDrills.length) + 1}/{ls.wordMarkDrills.length})
-                                            </h3>
-                                            <span className="rounded-full bg-amber-50 border border-amber-200 px-2.5 py-0.5 text-xs font-black text-amber-800">
-                                                সঠিক Word-টি Click করুন
-                                            </span>
                                         </div>
-                                        <div className="rounded-2xl border-2 border-indigo-200 bg-indigo-50/40 p-4 space-y-3">
-                                            <p className="text-xs sm:text-sm font-black text-slate-900">{wm.promptBn}</p>
-                                            <div className="flex flex-wrap gap-2">
-                                                {wm.words.map((w, wi) => {
-                                                    const picked = unitMarkPicked.includes(wi);
-                                                    const isRight = targetSet.has(wi);
-                                                    let cls = 'bg-white border-slate-300 text-slate-900 hover:border-indigo-500';
-                                                    if (!unitMarkChecked && picked) cls = 'bg-indigo-600 border-indigo-700 text-white';
-                                                    else if (unitMarkChecked && isRight) cls = 'bg-emerald-600 border-emerald-700 text-white ring-2 ring-emerald-200';
-                                                    else if (unitMarkChecked && picked && !isRight) cls = 'bg-rose-600 border-rose-700 text-white';
-                                                    return (
-                                                        <button
-                                                            key={wi}
-                                                            type="button"
-                                                            disabled={unitMarkChecked}
-                                                            onClick={() => {
-                                                                if (wm.correctIndices.length === 1) {
-                                                                    setUnitMarkPicked([wi]);
-                                                                    setUnitMarkChecked(true);
-                                                                    if (wm.correctIndices.includes(wi)) playAudio(wm.words.join(' '));
-                                                                } else {
-                                                                    setUnitMarkPicked(p => p.includes(wi) ? p.filter(x => x !== wi) : [...p, wi]);
-                                                                }
-                                                            }}
-                                                            className={`px-3.5 py-2 rounded-xl border-2 text-sm font-black cursor-pointer transition ${cls}`}
-                                                        >
-                                                            {w}
-                                                        </button>
-                                                    );
-                                                })}
-                                            </div>
-                                            {wm.correctIndices.length > 1 && !unitMarkChecked && (
-                                                <button
-                                                    type="button"
-                                                    disabled={unitMarkPicked.length === 0}
-                                                    onClick={() => { setUnitMarkChecked(true); playAudio(wm.words.join(' ')); }}
-                                                    className="px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-black disabled:opacity-40 cursor-pointer"
+                                    );
+                                })()}
+
+                                {ls?.relatedLabs && ls.relatedLabs.length > 0 && (
+                                    <div className="pt-3 border-t border-slate-100 space-y-2">
+                                        <span className="text-xs font-bold text-slate-600 block">সম্পর্কিত Visual Sheet ও Labs</span>
+                                        <div className="flex flex-wrap gap-2">
+                                            {ls.relatedLabs.map((rl, ri) => (
+                                                <Link
+                                                    key={ri}
+                                                    href={rl.href}
+                                                    className="inline-flex items-center gap-1 rounded-lg bg-slate-50 hover:bg-slate-100 border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-800 transition"
                                                 >
-                                                    ✓ Mark যাচাই করুন
-                                                </button>
-                                            )}
-                                            {unitMarkChecked && (
-                                                <div className={`rounded-xl p-3 text-xs sm:text-sm font-bold border flex flex-wrap items-center justify-between gap-2 ${
-                                                    isExact ? 'bg-emerald-50 border-emerald-300 text-emerald-950' : 'bg-amber-50 border-amber-300 text-amber-950'
-                                                }`}>
-                                                    <span>{isExact ? '✅ একদম সঠিক!' : '💡 সবুজ Word-টি আসল উত্তর:'} {wm.explanationBn}</span>
-                                                    <button
-                                                        type="button"
-                                                        onClick={() => {
-                                                            setUnitMarkPicked([]);
-                                                            setUnitMarkChecked(false);
-                                                            setUnitMarkIdx(i => (i + 1) % (ls.wordMarkDrills?.length || 1));
-                                                        }}
-                                                        className="px-3 py-1.5 rounded-lg bg-slate-900 text-white text-xs font-black cursor-pointer shrink-0"
-                                                    >
-                                                        পরের Sentence →
-                                                    </button>
-                                                </div>
-                                            )}
+                                                    {rl.label} <ArrowUpRight size={13} />
+                                                </Link>
+                                            ))}
                                         </div>
                                     </div>
-                                );
-                            })()}
-
-                            {/* Related Academy Labs & Visual Books */}
-                            {ls?.relatedLabs && ls.relatedLabs.length > 0 && (
-                                <div className="pt-2 border-t border-slate-100 space-y-2">
-                                    <span className="text-xs font-black text-slate-700 block">🔗 সম্পর্কিত Visual Sheet ও Practice Labs:</span>
-                                    <div className="flex flex-wrap gap-2">
-                                        {ls.relatedLabs.map((rl, ri) => (
-                                            <Link
-                                                key={ri}
-                                                href={rl.href}
-                                                className="inline-flex items-center gap-1 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 px-3 py-2 text-xs font-black text-indigo-800 transition"
-                                            >
-                                                {rl.label} <ArrowUpRight size={13} />
-                                            </Link>
-                                        ))}
-                                    </div>
-                                </div>
-                            )}
-                        </div>
+                                )}
+                            </section>
+                        )}
 
                         <div className="flex items-center justify-between gap-2">
                             <button
                                 type="button"
                                 onClick={() => setStep('vocab')}
-                                className="px-4 py-3 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-extrabold cursor-pointer"
+                                className="px-4 py-2.5 rounded-xl border border-slate-200 bg-white text-slate-700 text-xs font-semibold cursor-pointer hover:bg-slate-50 transition"
                             >
                                 ← শব্দে ফিরুন
                             </button>
                             <button
                                 type="button"
                                 onClick={() => setStep('tiles')}
-                                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-red-600 hover:bg-red-700 text-white font-black text-sm shadow-md shadow-red-600/20 active:scale-95 transition cursor-pointer"
+                                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-sm shadow-xs active:scale-95 transition cursor-pointer"
                             >
                                 বাক্য সাজানো শুরু করুন ({unit.tileBuilders.length}টি) <ArrowRight size={16} />
                             </button>
