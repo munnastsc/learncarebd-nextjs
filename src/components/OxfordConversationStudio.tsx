@@ -220,7 +220,7 @@ export default function OxfordConversationStudio({
         return (
             <div className="mx-auto max-w-4xl px-4 pt-6 space-y-5">
                 {/* Top Header */}
-                <div className="bg-white rounded-3xl border border-red-200 border-l-4 border-l-red-600 p-4 sm:p-6 shadow-sm space-y-4">
+                <div className="bg-white rounded-2xl border border-slate-200/90 p-4 sm:p-6 shadow-2xs space-y-4">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                         <button
                             type="button"
@@ -228,25 +228,25 @@ export default function OxfordConversationStudio({
                                 stopAllPlayback();
                                 setActiveConv(null);
                             }}
-                            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-black cursor-pointer"
+                            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold cursor-pointer"
                         >
                             <ArrowLeft size={14} /> সব Oxford Dialogue
                         </button>
-                        <span className="px-3 py-1 rounded-full bg-red-600 text-white text-[11px] font-black shadow-2xs">
+                        <span className="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-[11px] font-bold">
                             {activeConv.level} · {activeConv.oxfordUnitRef}
                         </span>
                     </div>
 
-                    <div className="border-l-4 border-red-600 pl-3">
-                        <h2 className="text-xl sm:text-2xl font-black text-slate-950">{activeConv.titleBn}</h2>
-                        <p className="text-xs sm:text-sm text-slate-700 font-semibold mt-1">{activeConv.situationBn}</p>
+                    <div>
+                        <h2 className="text-xl sm:text-2xl font-bold text-slate-900">{activeConv.titleBn}</h2>
+                        <p className="text-xs sm:text-sm text-slate-600 mt-1">{activeConv.situationBn}</p>
                     </div>
 
                     <div className="flex flex-wrap items-center gap-2.5 pt-1">
                         <button
                             type="button"
                             onClick={() => handlePlayFullDialogue(activeConv)}
-                            className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-black text-white shadow-sm cursor-pointer transition ${
+                            className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-white shadow-2xs cursor-pointer transition ${
                                 isPlayingFull ? 'bg-slate-900 hover:bg-slate-800' : 'bg-red-600 hover:bg-red-700'
                             }`}
                         >
@@ -503,23 +503,23 @@ export default function OxfordConversationStudio({
     return (
         <div className="mx-auto max-w-5xl px-4 pt-6 space-y-5">
             {/* Oxford Header Banner */}
-            <div className="bg-gradient-to-br from-slate-950 via-red-950/90 to-slate-900 rounded-3xl p-5 sm:p-6 text-white shadow-lg border border-red-900/50 flex flex-wrap items-center justify-between gap-4">
+            <div className="bg-slate-900 rounded-2xl p-5 sm:p-6 text-white shadow-sm border border-slate-800 flex flex-wrap items-center justify-between gap-4">
                 <div>
-                    <span className="inline-flex items-center gap-1 rounded-full bg-red-600 border border-red-400/50 px-3 py-0.5 text-[11px] font-black text-white">
-                        🎓 OXFORD CONVERSATIONS · বাংলা ব্যাখ্যাসহ
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/15 px-3 py-0.5 text-[11px] font-bold text-slate-200">
+                        <span className="w-1.5 h-1.5 rounded-full bg-red-500" /> OXFORD CONVERSATIONS
                     </span>
-                    <h2 className="text-xl sm:text-2xl font-black mt-2 border-l-4 border-red-500 pl-3">
-                        Oxford বাস্তব সংলাপ ও <span className="text-red-400">লাইন-বাই-লাইন বাংলা বিশ্লেষণ</span>
+                    <h2 className="text-xl sm:text-2xl font-bold mt-2">
+                        Oxford বাস্তব সংলাপ ও লাইন-বাই-লাইন বাংলা বিশ্লেষণ
                     </h2>
-                    <p className="text-xs sm:text-sm text-slate-200 mt-1.5 max-w-2xl">
-                        প্রতিটি সংলাপের সাথে ব্রিটিশ Audio, বাংলা অর্থ, <strong>“কেন এভাবে বলল?”</strong> নোট, Roleplay Mic Practice এবং ব্যবহার Quiz রয়েছে।
+                    <p className="text-xs sm:text-sm text-slate-300 mt-1 max-w-2xl">
+                        প্রতিটি সংলাপের সাথে ব্রিটিশ Audio, বাংলা অর্থ, নোট ও Roleplay Mic Practice।
                     </p>
                 </div>
                 <Link
                     href="/dashboard/spoken-english/headway"
-                    className="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 border border-red-400/50 text-white text-xs font-black shrink-0 shadow-sm"
+                    className="px-4 py-2.5 rounded-xl bg-white text-slate-900 hover:bg-slate-100 text-xs font-bold shrink-0"
                 >
-                    🎧 Headway 4B Audio Lab ↗
+                    🎧 Headway Audio Lab ↗
                 </Link>
             </div>
 

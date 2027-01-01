@@ -286,21 +286,21 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
     return (
         <div className="mx-auto max-w-5xl px-4 pt-6 space-y-5">
             {/* Hero Header */}
-            <div className="bg-gradient-to-br from-slate-950 via-red-950/90 to-slate-900 rounded-3xl p-5 sm:p-6 text-white shadow-lg border border-red-900/50 flex flex-wrap items-center justify-between gap-4">
+            <div className="bg-slate-900 rounded-2xl p-5 sm:p-6 text-white shadow-sm border border-slate-800 flex flex-wrap items-center justify-between gap-4">
                 <div>
-                    <span className="inline-flex items-center gap-1 rounded-full bg-red-600 border border-red-400/50 px-3 py-0.5 text-[11px] font-black text-white">
-                        ⚡ ৫০০ ছোট বাক্য + ২৫০ বাস্তব স্ক্রিপ্ট (৭৫০ বাক্য ভান্ডার)
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/15 px-3 py-0.5 text-[11px] font-bold text-slate-200">
+                        <span className="w-1.5 h-1.5 rounded-full bg-red-500" /> ৭৫০ ছোট বাক্য ও Roleplay
                     </span>
-                    <h2 className="text-xl sm:text-2xl font-black mt-2 border-l-4 border-red-500 pl-3">
-                        মুখের জড়তা কাটানোর <span className="text-red-400">৭৫০টি ছোট ইংরেজি বাক্য</span> ও Roleplay স্প্রিন্ট
+                    <h2 className="text-xl sm:text-2xl font-bold mt-2">
+                        মুখের জড়তা কাটানোর ৭৫০টি ছোট ইংরেজি বাক্য
                     </h2>
-                    <p className="text-xs sm:text-sm text-slate-200 mt-1.5 max-w-2xl">
-                        প্রতিটি বাক্য <strong>ধীরে ভেঙে উচ্চারণ (🐢)</strong> এবং <strong>স্বাভাবিক গতি (🐇)</strong> দুইভাবেই শুনে সাথে সাথে মুখে বলে Practice করুন।
+                    <p className="text-xs sm:text-sm text-slate-300 mt-1 max-w-2xl">
+                        প্রতিটি বাক্য ধীরে ভেঙে উচ্চারণ (🐢) এবং স্বাভাবিক গতি (🐇) দুইভাবেই শুনে সাথে সাথে মুখে বলে Practice করুন।
                     </p>
                 </div>
-                <div className="rounded-2xl bg-white/10 border border-red-400/30 px-4 py-2.5 text-center shrink-0">
-                    <p className="text-xl font-black text-red-300">{practicedIds.length} / 750</p>
-                    <p className="text-[10px] font-bold text-slate-200">বাক্য Practice সম্পন্ন</p>
+                <div className="rounded-xl bg-white/10 border border-white/15 px-4 py-2.5 text-center shrink-0">
+                    <p className="text-lg font-bold text-white">{practicedIds.length} / 750</p>
+                    <p className="text-[10px] font-medium text-slate-300">Practice সম্পন্ন</p>
                 </div>
             </div>
 
@@ -309,29 +309,29 @@ export default function Fluency500Studio({ isTrial, onEarnXp }: Fluency500Studio
                 <button
                     type="button"
                     onClick={() => { stopAudio(); setPackKind('short500'); setPartFilter(1); setSprintIdx(0); setQuizIdx(0); }}
-                    className={`rounded-2xl border p-4 text-left transition cursor-pointer ${
+                    className={`rounded-xl border p-4 text-left transition cursor-pointer ${
                         packKind === 'short500'
-                            ? 'bg-red-600 text-white border-red-700 shadow-md shadow-red-600/20'
-                            : 'bg-white text-slate-800 border-slate-200 hover:border-red-300'
+                            ? 'bg-slate-900 text-white border-slate-900 border-l-4 border-l-red-500 shadow-xs'
+                            : 'bg-white text-slate-800 border-slate-200 hover:bg-slate-50'
                     }`}
                 >
-                    <p className="text-sm sm:text-base font-black">⚡ ৫০০টি ২–৪ শব্দের অতি-সহজ বাক্য</p>
-                    <p className={`text-xs mt-0.5 ${packKind === 'short500' ? 'text-red-100' : 'text-slate-500'}`}>
-                        রিয়েল Studio Audio · ধীরে ভেঙে বলা (“I... agree.”) + স্বাভাবিক (“I agree.”) · ১–১০০ ফ্রি!
+                    <p className="text-sm sm:text-base font-bold">⚡ ৫০০টি ২–৪ শব্দের অতি-সহজ বাক্য</p>
+                    <p className={`text-xs mt-0.5 ${packKind === 'short500' ? 'text-slate-300' : 'text-slate-500'}`}>
+                        ধীরে ভেঙে (“I... agree.”) + স্বাভাবিক (“I agree.”) · ১–১০০ ফ্রি
                     </p>
                 </button>
                 <button
                     type="button"
                     onClick={() => { stopAudio(); setPackKind('scripts250'); setPartFilter(1); setSprintIdx(0); setQuizIdx(0); }}
-                    className={`rounded-2xl border p-4 text-left transition cursor-pointer ${
+                    className={`rounded-xl border p-4 text-left transition cursor-pointer ${
                         packKind === 'scripts250'
-                            ? 'bg-red-600 text-white border-red-700 shadow-md shadow-red-600/20'
-                            : 'bg-white text-slate-800 border-slate-200 hover:border-red-300'
+                            ? 'bg-slate-900 text-white border-slate-900 border-l-4 border-l-red-500 shadow-xs'
+                            : 'bg-white text-slate-800 border-slate-200 hover:bg-slate-50'
                     }`}
                 >
-                    <p className="text-sm sm:text-base font-black">🎯 ২৫০টি বাস্তব পরিস্থিতি বাক্য (৫ পর্ব)</p>
-                    <p className={`text-xs mt-0.5 ${packKind === 'scripts250' ? 'text-red-100' : 'text-slate-500'}`}>
-                        অফিস, ফোন কল, কেনাকাটা-রেস্তোরাঁ, ভ্রমণ-এয়ারপোর্ট ও বন্ধুদের আড্ডা
+                    <p className="text-sm sm:text-base font-bold">🎯 ২৫০টি বাস্তব পরিস্থিতি বাক্য (৫ পর্ব)</p>
+                    <p className={`text-xs mt-0.5 ${packKind === 'scripts250' ? 'text-slate-300' : 'text-slate-500'}`}>
+                        অফিস, ফোন কল, কেনাকাটা-রেস্তোরাঁ ও বন্ধুদের আড্ডা
                     </p>
                 </button>
             </div>

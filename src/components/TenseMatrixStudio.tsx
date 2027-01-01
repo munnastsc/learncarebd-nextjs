@@ -191,24 +191,24 @@ export default function TenseMatrixStudio({ onEarnXp }: TenseMatrixStudioProps) 
     return (
         <div className="mx-auto max-w-5xl px-3 sm:px-4 pt-5 space-y-5 overflow-x-hidden">
             {/* Hero Concept Banner */}
-            <div className="bg-gradient-to-br from-slate-950 via-red-950/90 to-slate-900 rounded-3xl p-5 sm:p-6 text-white shadow-lg border border-red-900/50 space-y-3">
+            <div className="bg-slate-900 rounded-2xl p-5 sm:p-6 text-white shadow-sm border border-slate-800 space-y-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-1 rounded-full bg-red-600 border border-red-400/50 px-3 py-0.5 text-[11px] font-black text-white shadow-xs">
-                        ⭐ স্যারের স্পেশাল মেথড · 1-Verb × {showAll12 ? '12' : '9'} Tenses + SVO Verb Slot
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/15 px-3 py-0.5 text-[11px] font-bold text-slate-200">
+                        <span className="w-1.5 h-1.5 rounded-full bg-red-500" /> স্যারের স্পেশাল মেথড · 1-Verb × {showAll12 ? '12' : '9'} Tenses
                     </span>
                     <button
                         type="button"
                         onClick={() => setShowAll12(v => !v)}
-                        className="px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 text-xs font-black transition cursor-pointer"
+                        className="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-xs font-bold transition cursor-pointer"
                     >
                         {showAll12 ? '✓ সব ১২টি Tense চালু (৯টি দেখুন)' : '+ বাকি ৩টি সহ সব ১২ Tense দেখুন'}
                     </button>
                 </div>
-                <h2 className="text-xl sm:text-2xl font-black leading-snug border-l-4 border-red-500 pl-3">
-                    একটি মাত্র Verb দিয়ে <span className="text-red-400">{showAll12 ? '১২টি' : '৯টি'} Tense</span> + S + [Verb] + O অর্থ অনুভব করুন!
+                <h2 className="text-xl sm:text-2xl font-bold leading-snug">
+                    একটি মাত্র Verb দিয়ে {showAll12 ? '১২টি' : '৯টি'} Tense + S + [Verb] + O অর্থ অনুভব করুন
                 </h2>
-                <p className="text-xs sm:text-sm text-slate-200 leading-relaxed max-w-3xl">
-                    ভালো করে লক্ষ্য করুন: <strong className="text-emerald-300">Subject (কর্তা)</strong> এবং <strong className="text-amber-300">Object (কর্ম)</strong> একদম একই থাকে — <strong className="text-red-300 underline decoration-red-400">শুধুমাত্র মাঝের Verb-এর জায়গাটি বদলালেই</strong> পুরো Tense এবং বাংলা অর্থ (<em className="text-teal-200">করি → করছি → করেছি → করলাম → করছিলাম → করব</em>) বদলে যায়!
+                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl">
+                    ভালো করে লক্ষ্য করুন: <strong className="text-emerald-300">Subject (কর্তা)</strong> এবং <strong className="text-amber-300">Object (কর্ম)</strong> একদম একই থাকে — <strong className="text-white underline">শুধুমাত্র মাঝের Verb-এর জায়গাটি বদলালেই</strong> পুরো Tense এবং বাংলা অর্থ (<em className="text-slate-200">করি → করছি → করেছি → করলাম → করছিলাম → করব</em>) বদলে যায়!
                 </p>
 
                 {/* Studio Mode Switcher */}

@@ -555,31 +555,28 @@ export default function SpokenEnglishDashboard() {
             {activeView === 'path' && (
                 <div id="curriculum-path" className="mx-auto max-w-6xl px-4 pt-6 space-y-5">
                     {/* Specialization Progress + Digital/Hardcopy Certificate Banner */}
-                    <div className="rounded-3xl border border-red-200 border-l-4 border-l-red-600 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-4">
+                    <div className="rounded-2xl border border-slate-200/90 bg-white p-5 sm:p-6 shadow-2xs flex flex-col gap-4">
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                             <div className="flex items-start gap-3.5 min-w-0 flex-1">
-                                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-red-600 to-rose-700 text-white flex items-center justify-center shrink-0 shadow-sm">
-                                    <Award size={24} />
+                                <div className="w-11 h-11 rounded-xl bg-slate-900 text-white flex items-center justify-center shrink-0">
+                                    <Award size={22} />
                                 </div>
                                 <div className="min-w-0 flex-1">
-                                    <div className="flex items-center gap-2 flex-wrap">
-                                        <span className="px-3 py-0.5 rounded-full bg-red-600 text-white text-[11px] font-black uppercase shadow-2xs">
-                                            Complete Course Path · ৫টি লেভেল (A1–C1)
+                                    <div className="flex items-center gap-2.5 flex-wrap">
+                                        <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[11px] font-bold">
+                                            Spoken English Specialization · A1–C1
                                         </span>
-                                        <span className="text-xs sm:text-sm font-black text-red-700">
-                                            অগ্রগতি: {cefrStats.ALL.completed}/{cefrStats.ALL.total} Modules ({cefrStats.ALL.pct}%)
+                                        <span className="text-xs font-bold text-slate-600">
+                                            {cefrStats.ALL.completed}/{cefrStats.ALL.total} Modules ({cefrStats.ALL.pct}%)
                                         </span>
                                     </div>
-                                    <h2 className="text-lg sm:text-2xl font-black text-slate-950 mt-2 leading-snug border-l-4 border-red-600 pl-3">
-                                        শূন্য থেকে স্পোকেন <span className="text-red-600">(A1 → C1)</span> + Verified Certificate
+                                    <h2 className="text-lg sm:text-xl font-bold text-slate-900 mt-1.5 leading-snug">
+                                        Complete Spoken English Path &amp; Certificate
                                     </h2>
-                                    <p className="text-xs font-bold text-slate-600 mt-1 pl-4">
-                                        👉 কীভাবে শিখবেন: ১) বাম থেকে কোর্স লেভেল বেছে নিন → ২) নিচের যেকোনো Module-এ Click করে ৬ ধাপে শিখুন
-                                    </p>
-                                    <div className="w-full max-w-xl h-2.5 rounded-full bg-slate-100 overflow-hidden mt-2.5">
+                                    <div className="w-full max-w-lg h-2 rounded-full bg-slate-100 overflow-hidden mt-2.5">
                                         <div
-                                            className="h-full bg-gradient-to-r from-red-600 via-rose-500 to-emerald-500 rounded-full transition-all"
-                                            style={{ width: `${cefrStats.ALL.pct}%` }}
+                                            className="h-full bg-red-600 rounded-full transition-all"
+                                            style={{ width: `${Math.max(cefrStats.ALL.pct, 2)}%` }}
                                         />
                                     </div>
                                 </div>
@@ -587,117 +584,117 @@ export default function SpokenEnglishDashboard() {
 
                             <Link
                                 href="/dashboard/certificate"
-                                className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:brightness-105 text-slate-950 text-xs sm:text-sm font-black shadow-xs inline-flex items-center justify-center gap-1.5 transition shrink-0 self-start sm:self-center"
+                                className="px-4 py-2 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-800 text-xs font-bold inline-flex items-center justify-center gap-1.5 transition shrink-0 self-start sm:self-center"
                             >
                                 🏆 Certificate ↗
                             </Link>
                         </div>
 
-                        <div className="flex flex-wrap items-center gap-2.5 pt-3 border-t border-slate-100">
+                        <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-slate-100">
                             <Link
                                 href="/dashboard/spoken-english/pos-mastery"
-                                className="px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-900 text-xs font-black inline-flex items-center gap-1.5 transition"
+                                className="px-3 py-1.5 rounded-lg bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold inline-flex items-center gap-1.5 transition"
                             >
-                                🧊 3D Parts of Speech & Word-Mark ↗
+                                🧊 3D Parts of Speech ↗
                             </Link>
                             <Link
                                 href="/dashboard/spoken-english/preposition-sheets"
-                                className="px-3.5 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-900 text-xs font-black inline-flex items-center gap-1.5 transition"
+                                className="px-3 py-1.5 rounded-lg bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold inline-flex items-center gap-1.5 transition"
                             >
                                 🖼️ Preposition ১০০ Sheet ↗
                             </Link>
                             <Link
                                 href="/dashboard/spoken-english/expressions-100"
-                                className="px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 border border-rose-200 text-rose-900 text-xs font-black inline-flex items-center gap-1.5 transition"
+                                className="px-3 py-1.5 rounded-lg bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold inline-flex items-center gap-1.5 transition"
                             >
                                 🔥 ১০০ Native Expression ↗
                             </Link>
                             <Link
                                 href="/dashboard/grammar-practice"
-                                className="px-3.5 py-2 rounded-xl bg-violet-50 hover:bg-violet-100 border border-violet-200 text-violet-900 text-xs font-black inline-flex items-center gap-1.5 transition"
+                                className="px-3 py-1.5 rounded-lg bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold inline-flex items-center gap-1.5 transition"
                             >
-                                🎯 ১,০০০ Grammar Test &amp; Quiz ↗
+                                🎯 ১,০০০ Grammar Quiz ↗
                             </Link>
                             <button
                                 type="button"
                                 onClick={() => setActiveView('fluency')}
-                                className="px-3.5 py-2 rounded-xl bg-teal-50 hover:bg-teal-100 border border-teal-200 text-teal-900 text-xs font-black cursor-pointer transition"
+                                className="px-3 py-1.5 rounded-lg bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold cursor-pointer transition"
                             >
                                 ⚡ ৫০০ সহজ বাক্য
                             </button>
                         </div>
                     </div>
 
-                    {/* Phase 0 Reserved Banner (Phonics, Phonetics & Sounds untouched for trainer audio) */}
-                    <div className="rounded-2xl border-2 border-red-200 border-l-4 border-l-red-600 bg-white p-3.5 sm:p-4 shadow-2xs flex flex-wrap items-center justify-between gap-3">
-                        <div className="flex items-start gap-3">
-                            <span className="w-10 h-10 rounded-xl bg-red-600 text-white flex items-center justify-center text-base shrink-0 shadow-xs">
+                    {/* Phase 0 Starter Bar */}
+                    <div className="rounded-2xl border border-slate-200/90 bg-white px-4 py-3.5 shadow-2xs flex flex-wrap items-center justify-between gap-3">
+                        <div className="flex items-center gap-3 min-w-0">
+                            <span className="w-9 h-9 rounded-xl bg-rose-50 border border-rose-200 text-rose-600 flex items-center justify-center text-sm shrink-0">
                                 🔤
                             </span>
-                            <div>
+                            <div className="min-w-0">
                                 <div className="flex items-center gap-2 flex-wrap">
-                                    <span className="text-[11px] font-black uppercase px-2.5 py-0.5 rounded-full bg-red-600 text-white">
-                                        STEP 1 · আগে ভিত্তি গড়ুন
+                                    <span className="text-[11px] font-bold text-rose-600 uppercase tracking-wide">
+                                        Step 1 · ভিত্তি
                                     </span>
-                                    <h3 className="text-sm sm:text-base font-black text-slate-950">
-                                        Phonics ৪ বই, <span className="text-red-600">৪৪ IPA Phonetics</span> ও How to Read English
+                                    <h3 className="text-sm font-bold text-slate-900 truncate">
+                                        Phonics ৪ বই, ৪৪ IPA Phonetics ও How to Read
                                     </h3>
                                 </div>
-                                <p className="text-xs font-semibold text-slate-600 mt-1">
-                                    অক্ষর, ধ্বনি ও ইংরেজি রিডিং পড়ায় দুর্বলতা থাকলে আগে এই ৩টি স্টার্টার প্যাকেজ দেখে তারপর Unit 1 শুরু করুন।
+                                <p className="text-xs text-slate-500 mt-0.5">
+                                    রিডিং ও ধ্বনিতে দুর্বলতা থাকলে আগে এখান থেকে শুরু করুন।
                                 </p>
                             </div>
                         </div>
                         <div className="flex flex-wrap items-center gap-2">
                             <Link
                                 href="/dashboard/spoken-english/phonics-books"
-                                className="px-3.5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-extrabold transition shrink-0"
+                                className="px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition shrink-0"
                             >
-                                📚 Phonics ৪ বই →
+                                Phonics ৪ বই →
                             </Link>
                             <Link
                                 href="/dashboard/ipa-phonetics"
-                                className="px-3 py-2 rounded-xl bg-white border border-red-300 text-red-800 text-xs font-extrabold hover:bg-red-50 transition shrink-0"
+                                className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700 text-xs font-semibold hover:bg-slate-50 transition shrink-0"
                             >
-                                🎙️ 44 IPA Master →
+                                44 IPA →
                             </Link>
                             <Link
                                 href="/dashboard/books/how-to-read-english"
-                                className="px-3 py-2 rounded-xl bg-white border border-indigo-300 text-indigo-800 text-xs font-extrabold hover:bg-indigo-50 transition shrink-0"
+                                className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-700 text-xs font-semibold hover:bg-slate-50 transition shrink-0"
                             >
-                                📖 How to Read →
+                                How to Read →
                             </Link>
                             <Link
                                 href="/starter"
-                                className="px-3 py-2 rounded-xl bg-slate-900 text-white text-xs font-extrabold hover:bg-slate-800 transition shrink-0"
+                                className="px-3 py-1.5 rounded-lg bg-slate-100 text-slate-800 text-xs font-semibold hover:bg-slate-200 transition shrink-0"
                             >
-                                Starter হাব →
+                                Starter →
                             </Link>
                         </div>
                     </div>
 
                     {/* Coursera Two-Pane Layout: Left Sticky Course Track Outline + Right Active Course Modules */}
-                    <div className="grid grid-cols-1 lg:grid-cols-[290px_minmax(0,1fr)] gap-5 items-start">
+                    <div className="grid grid-cols-1 lg:grid-cols-[270px_minmax(0,1fr)] gap-5 items-start">
                         {/* Left Course Navigation Rail */}
-                        <aside className="w-full min-w-0 bg-white rounded-3xl border border-red-200 p-3.5 shadow-sm lg:sticky lg:top-20 space-y-2.5">
-                            <div className="flex items-center justify-between px-1 pb-2 border-b border-red-100">
-                                <span className="text-xs font-black uppercase tracking-wider text-red-700 border-l-4 border-red-600 pl-2">
-                                    Course লেভেল (A1–C1)
+                        <aside className="w-full min-w-0 bg-white rounded-2xl border border-slate-200/90 p-3 shadow-2xs lg:sticky lg:top-20 space-y-2">
+                            <div className="flex items-center justify-between px-1.5 pb-2 border-b border-slate-100">
+                                <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                                    Course Outline
                                 </span>
                                 <button
                                     type="button"
                                     onClick={() => setSelectedCefr('ALL')}
-                                    className={`text-[11px] font-black cursor-pointer px-2 py-0.5 rounded-full transition ${
+                                    className={`text-[11px] font-bold cursor-pointer px-2 py-0.5 rounded-md transition ${
                                         selectedCefr === 'ALL'
-                                            ? 'bg-red-600 text-white'
-                                            : 'text-red-700 bg-red-50 hover:bg-red-100'
+                                            ? 'bg-slate-900 text-white'
+                                            : 'text-slate-600 hover:bg-slate-100'
                                     }`}
                                 >
-                                    সব ১০০টি দেখুন
+                                    সব ১০০
                                 </button>
                             </div>
 
-                            <div className="flex lg:flex-col overflow-x-auto lg:overflow-visible no-scrollbar gap-2 pb-1 lg:pb-0">
+                            <div className="flex lg:flex-col overflow-x-auto lg:overflow-visible no-scrollbar gap-1.5 pb-1 lg:pb-0">
                                 {CEFR_LEVELS.map((lvl, idx) => {
                                     const st = cefrStats[lvl.id];
                                     const active = selectedCefr === lvl.id;
@@ -706,24 +703,24 @@ export default function SpokenEnglishDashboard() {
                                             key={lvl.id}
                                             type="button"
                                             onClick={() => setSelectedCefr(lvl.id)}
-                                            className={`shrink-0 lg:w-full text-left rounded-2xl border p-3 transition cursor-pointer ${
+                                            className={`shrink-0 lg:w-full text-left rounded-xl border p-2.5 transition cursor-pointer ${
                                                 active
-                                                    ? 'bg-red-600 text-white border-red-700 shadow-md shadow-red-600/20'
-                                                    : 'bg-[#FAF9F6] text-slate-800 border-slate-200 hover:border-red-300 hover:bg-red-50/30'
+                                                    ? 'bg-slate-900 text-white border-slate-900 border-l-4 border-l-red-500 shadow-xs'
+                                                    : 'bg-white text-slate-700 border-slate-200/80 hover:bg-slate-50'
                                             }`}
                                         >
                                             <div className="flex items-center justify-between gap-2">
-                                                <span className={`text-[11px] font-black ${active ? 'text-amber-200' : 'text-red-700'}`}>
+                                                <span className={`text-[10px] font-bold tracking-wide ${active ? 'text-rose-300' : 'text-slate-500'}`}>
                                                     COURSE {idx + 1} · {lvl.id}
                                                 </span>
-                                                <span className={`text-[10px] font-black ${active ? 'text-white' : 'text-slate-600'}`}>
-                                                    {st.completed}/{st.total} ({st.pct}%)
+                                                <span className={`text-[10px] font-semibold ${active ? 'text-slate-300' : 'text-slate-500'}`}>
+                                                    {st.completed}/{st.total}
                                                 </span>
                                             </div>
-                                            <p className="text-xs font-black mt-0.5 leading-snug line-clamp-1">{lvl.titleBn}</p>
-                                            <div className={`w-full h-1.5 rounded-full mt-2 overflow-hidden ${active ? 'bg-white/25' : 'bg-slate-200'}`}>
+                                            <p className="text-xs font-bold mt-0.5 leading-snug line-clamp-1">{lvl.titleBn}</p>
+                                            <div className={`w-full h-1 rounded-full mt-2 overflow-hidden ${active ? 'bg-white/20' : 'bg-slate-100'}`}>
                                                 <div
-                                                    className={`h-full rounded-full ${active ? 'bg-white' : 'bg-red-600'}`}
+                                                    className={`h-full rounded-full ${active ? 'bg-red-500' : 'bg-slate-400'}`}
                                                     style={{ width: `${st.pct}%` }}
                                                 />
                                             </div>
@@ -733,13 +730,13 @@ export default function SpokenEnglishDashboard() {
 
                                 <Link
                                     href="/dashboard/certificate"
-                                    className="shrink-0 lg:w-full rounded-2xl border border-amber-300 bg-amber-50 hover:bg-amber-100 p-3 flex items-center justify-between gap-2 transition"
+                                    className="shrink-0 lg:w-full rounded-xl border border-slate-200/90 bg-slate-50 hover:bg-slate-100 p-2.5 flex items-center justify-between gap-2 transition"
                                 >
                                     <div>
-                                        <span className="text-[10px] font-black text-amber-800 block">FINAL MILESTONE</span>
-                                        <p className="text-xs font-black text-slate-900">🏆 Certificate ও Hardcopy</p>
+                                        <span className="text-[10px] font-bold text-slate-500 block">COMPLETION</span>
+                                        <p className="text-xs font-bold text-slate-900">🏆 Certificate</p>
                                     </div>
-                                    <ArrowUpRight size={15} className="text-amber-700 shrink-0" />
+                                    <ArrowUpRight size={14} className="text-slate-500 shrink-0" />
                                 </Link>
                             </div>
                         </aside>
@@ -750,122 +747,117 @@ export default function SpokenEnglishDashboard() {
                                 const unitsInLevel = filteredUnits.filter(u => u.level === lvlMeta.id);
                                 const stat = cefrStats[lvlMeta.id];
                                 return (
-                                    <section key={lvlMeta.id} className="space-y-3">
-                                        <div className="rounded-3xl border border-red-200 border-l-4 border-l-red-600 bg-white p-4 sm:p-5 shadow-sm flex flex-wrap items-center justify-between gap-4">
+                                    <section key={lvlMeta.id} className="rounded-2xl border border-slate-200/90 bg-white shadow-2xs overflow-hidden">
+                                        {/* Clean Coursera Section Header */}
+                                        <div className="px-5 py-4 sm:px-6 sm:py-5 border-b border-slate-100 flex flex-wrap items-center justify-between gap-4 bg-white">
                                             <div className="min-w-0 flex-1">
-                                                <span className="inline-flex items-center px-3 py-0.5 rounded-full bg-red-600 text-white text-[11px] font-black shadow-2xs">
+                                                <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-rose-600 uppercase tracking-wide">
+                                                    <span className="w-1.5 h-1.5 rounded-full bg-red-600" />
                                                     {lvlMeta.badge}
                                                 </span>
-                                                <h2 className="text-xl sm:text-2xl font-black text-slate-950 mt-2 leading-snug">
+                                                <h2 className="text-lg sm:text-xl font-bold text-slate-900 mt-1 leading-snug">
                                                     {lvlMeta.titleBn}
                                                 </h2>
-                                                <p className="text-xs sm:text-sm font-semibold text-slate-600 mt-1">{lvlMeta.subtitleBn}</p>
                                             </div>
-                                            <div className="min-w-[175px] rounded-2xl bg-rose-50/70 border border-red-200 p-3">
-                                                <div className="flex items-center justify-between gap-3 text-xs font-black text-slate-800 mb-1.5">
-                                                    <span>Course অগ্রগতি</span>
-                                                    <span className="text-red-700">{stat.completed}/{stat.total} ({stat.pct}%)</span>
+                                            <div className="min-w-[160px]">
+                                                <div className="flex items-center justify-between gap-3 text-xs font-semibold text-slate-600 mb-1.5">
+                                                    <span>অগ্রগতি</span>
+                                                    <span className="text-slate-900 font-bold">{stat.completed}/{stat.total} ({stat.pct}%)</span>
                                                 </div>
-                                                <div className="w-full h-2.5 rounded-full bg-white border border-red-100 overflow-hidden">
+                                                <div className="w-full h-1.5 rounded-full bg-slate-100 overflow-hidden">
                                                     <div
-                                                        className="h-full bg-gradient-to-r from-red-600 to-rose-500 rounded-full transition-all"
+                                                        className="h-full bg-red-600 rounded-full transition-all"
                                                         style={{ width: `${stat.pct}%` }}
                                                     />
                                                 </div>
                                             </div>
                                         </div>
 
-                                        {/* Coursera-Style Module Syllabus List */}
-                                        <div className="space-y-2.5">
+                                        {/* Clean Grouped Syllabus Rows (Zero Clutter) */}
+                                        <div className="divide-y divide-slate-100">
                                             {unitsInLevel.map((unit) => {
                                                 const isDone = completedUnits.includes(unit.id);
                                                 const unlocked = isUnitAccessible(unit, isSpokenTrial);
+                                                const isRecommended = nextRecommendedUnit?.id === unit.id;
                                                 const masteryCount = Math.min(100, (unitMasteryMap[unit.id] || []).length);
                                                 return (
                                                     <div
                                                         key={unit.id}
-                                                        className={`rounded-2xl border border-l-4 p-4 transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 ${
-                                                            isDone
-                                                                ? 'bg-emerald-50/40 border-emerald-200 border-l-emerald-600 shadow-2xs'
+                                                        className={`px-4 py-3.5 sm:px-6 sm:py-4 transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 ${
+                                                            isRecommended
+                                                                ? 'bg-rose-50/30 border-l-4 border-l-red-600'
                                                                 : unlocked
-                                                                    ? 'bg-white border-slate-200 border-l-red-600 hover:border-red-300 shadow-2xs'
-                                                                    : 'bg-slate-50/90 border-slate-200 border-l-slate-400'
+                                                                    ? 'bg-white hover:bg-slate-50/70'
+                                                                    : 'bg-slate-50/50'
                                                         }`}
                                                     >
-                                                        <div className="flex items-start gap-3 min-w-0">
-                                                            <div className={`w-10 h-10 rounded-2xl flex items-center justify-center text-xs font-black shrink-0 ${
+                                                        <div className="flex items-center gap-3.5 min-w-0">
+                                                            <div className={`w-9 h-9 rounded-full flex items-center justify-center text-xs font-bold shrink-0 ${
                                                                 isDone
-                                                                    ? 'bg-emerald-600 text-white'
-                                                                    : unlocked
+                                                                    ? 'bg-emerald-100 text-emerald-700'
+                                                                    : isRecommended
                                                                         ? 'bg-red-600 text-white shadow-xs'
-                                                                        : 'bg-slate-200 text-slate-600'
+                                                                        : unlocked
+                                                                            ? 'bg-slate-100 text-slate-700'
+                                                                            : 'bg-slate-100 text-slate-400'
                                                             }`}>
-                                                                {isDone ? <CheckCircle2 size={18} /> : unit.unitNumber}
+                                                                {isDone ? <CheckCircle2 size={17} /> : unit.unitNumber}
                                                             </div>
                                                             <div className="min-w-0">
-                                                                <div className="flex items-center gap-2 flex-wrap">
-                                                                    <span className="text-[11px] font-black uppercase px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200">
-                                                                        Module {unit.unitNumber} · {unit.trackBadge}
-                                                                    </span>
+                                                                <div className="flex items-center gap-2 flex-wrap text-[11px] font-semibold text-slate-500">
+                                                                    <span>Module {unit.unitNumber} · {unit.trackBadge}</span>
                                                                     {!unlocked ? (
-                                                                        <span className="inline-flex items-center gap-1 text-[10px] font-black text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full">
-                                                                            <Lock size={10} /> Pro
+                                                                        <span className="inline-flex items-center gap-1 text-amber-700 font-bold">
+                                                                            · <Lock size={10} /> Pro
                                                                         </span>
-                                                                    ) : !isDone ? (
-                                                                        <span className="text-[10px] font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">
-                                                                            {unit.isFreePreview ? '✓ ফ্রি Preview' : 'Unlocked'}
-                                                                        </span>
+                                                                    ) : unit.isFreePreview && !isDone ? (
+                                                                        <span className="text-emerald-700 font-bold">· ফ্রি</span>
                                                                     ) : null}
+                                                                    {masteryCount > 0 && (
+                                                                        <span className="text-emerald-700 font-bold">· Mastery {masteryCount}%</span>
+                                                                    )}
                                                                 </div>
-                                                                <h3 className="text-base sm:text-lg font-black text-slate-950 mt-1 leading-snug">
+                                                                <h3 className="text-[15px] sm:text-base font-bold text-slate-900 mt-0.5 leading-snug">
                                                                     {unit.titleBn}
                                                                 </h3>
-                                                                <p className="text-xs font-medium text-slate-600 mt-0.5 leading-relaxed">
-                                                                    {unit.subtitleBn}
-                                                                </p>
-                                                                <div className="flex flex-wrap gap-1.5 mt-2 text-[10px] font-bold text-slate-600">
-                                                                    <span className="px-2 py-0.5 rounded-md bg-red-50 border border-red-200 text-red-800">📘 Lecture Sheet</span>
-                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">📖 ২০ শব্দ</span>
-                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">🧩 ২৫ বাক্য+Typing</span>
-                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">📝 ৪০ Quiz</span>
-                                                                    <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">🎤 ১৫ Speaking</span>
-                                                                    <span className={`px-2 py-0.5 rounded-md border ${masteryCount > 0 ? 'bg-emerald-50 border-emerald-200 text-emerald-800' : 'bg-white border-slate-200 text-slate-500'}`}>
-                                                                        ✓ Mastery {masteryCount}/100
-                                                                    </span>
+                                                                <div className="flex items-center gap-3 mt-1 text-[11px] font-medium text-slate-500">
+                                                                    <span>৬ ধাপ (Lecture Sheet, শব্দ, বাক্য, Quiz ও Speaking)</span>
+                                                                    <Link
+                                                                        href={unit.deepLabHref}
+                                                                        title={unit.deepLabLabel}
+                                                                        className="text-slate-600 hover:text-red-600 font-semibold whitespace-nowrap transition"
+                                                                    >
+                                                                        Lab ↗
+                                                                    </Link>
                                                                 </div>
                                                             </div>
                                                         </div>
 
-                                                        <div className="flex flex-wrap sm:flex-col items-stretch sm:items-end gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100 w-full sm:w-auto">
+                                                        <div className="flex items-center justify-end gap-2 shrink-0 pl-12 sm:pl-0">
                                                             <button
                                                                 type="button"
                                                                 onClick={() => openUnit(unit)}
-                                                                className={`flex-1 sm:w-44 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-black transition cursor-pointer active:scale-95 ${
+                                                                className={`w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold transition cursor-pointer active:scale-95 ${
                                                                     unlocked
                                                                         ? isDone
-                                                                            ? 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-xs'
-                                                                            : 'bg-red-600 hover:bg-red-700 text-white shadow-sm shadow-red-600/20'
-                                                                        : 'bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300'
+                                                                            ? 'bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200'
+                                                                            : isRecommended
+                                                                                ? 'bg-red-600 hover:bg-red-700 text-white shadow-xs'
+                                                                                : 'bg-slate-900 hover:bg-slate-800 text-white'
+                                                                        : 'bg-slate-100 hover:bg-amber-50 text-slate-700 hover:text-amber-900 border border-slate-200'
                                                                 }`}
                                                             >
                                                                 {unlocked ? (
                                                                     <>
-                                                                        <Play size={13} fill="currentColor" />
-                                                                        {isDone ? 'Review করুন' : 'শুরু করুন (৬ ধাপ)'}
+                                                                        <Play size={12} fill="currentColor" />
+                                                                        {isDone ? 'Review' : 'শুরু করুন'}
                                                                     </>
                                                                 ) : (
                                                                     <>
-                                                                        <Lock size={13} /> Subscription-এ খুলুন
+                                                                        <Lock size={12} /> Unlock
                                                                     </>
                                                                 )}
                                                             </button>
-                                                            <Link
-                                                                href={unit.deepLabHref}
-                                                                title={unit.deepLabLabel}
-                                                                className="px-3 py-2 rounded-xl border border-red-200 bg-rose-50/40 hover:bg-red-50 text-red-700 text-[11px] font-black text-center shrink-0 transition"
-                                                            >
-                                                                সম্পূরক Lab ↗
-                                                            </Link>
                                                         </div>
                                                     </div>
                                                 );
@@ -922,13 +914,13 @@ export default function SpokenEnglishDashboard() {
                     <div className="bg-white rounded-3xl border border-slate-200 p-5 sm:p-7 shadow-sm space-y-5">
                         <div className="flex flex-wrap items-center justify-between gap-3">
                             <div>
-                                <span className="bg-red-600 text-white text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full">
+                                <span className="text-[11px] font-bold uppercase tracking-wider text-rose-600">
                                     DAILY CHALLENGE
                                 </span>
-                                <h2 className="text-xl font-black text-slate-950 mt-2 border-l-4 border-red-600 pl-3">
-                                    আজকের <span className="text-red-600">Daily Speaking Mission</span>
+                                <h2 className="text-xl font-bold text-slate-900 mt-0.5">
+                                    আজকের Daily Speaking Mission
                                 </h2>
-                                <p className="text-xs text-slate-600 mt-1 pl-4">প্রতিটি Mission শেষ করলে +২৫ XP ও Daily Streak বজায় থাকবে</p>
+                                <p className="text-xs text-slate-500 mt-0.5">প্রতিটি Mission শেষ করলে +২৫ XP ও Daily Streak বজায় থাকবে</p>
                             </div>
                             <span className="text-sm font-black text-teal-700">{completedMissionCount}/{dailyMissions.length} সম্পন্ন</span>
                         </div>
@@ -1002,10 +994,10 @@ export default function SpokenEnglishDashboard() {
                         if (items.length === 0) return null;
                         return (
                             <section key={grp.group} className="space-y-3">
-                                <h2 className="text-lg sm:text-xl font-black text-slate-950 border-l-4 border-red-600 pl-3 flex items-center gap-2">
+                                <h2 className="text-base sm:text-lg font-bold text-slate-900 flex items-center gap-2 px-1">
                                     <span>{grp.group}</span>
-                                    <span className="text-[11px] font-black px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200">
-                                        {items.length} Lab
+                                    <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
+                                        {items.length}
                                     </span>
                                 </h2>
                                 <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
