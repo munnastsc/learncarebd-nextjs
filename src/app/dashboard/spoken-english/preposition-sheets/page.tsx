@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     ArrowLeft,
     BookOpen,
@@ -133,12 +134,12 @@ export default function PrepositionSheetsPage() {
             <header className="sticky top-0 z-30 bg-[#FAF9F6]/95 backdrop-blur-md border-b border-slate-200 px-3 sm:px-6 py-3">
                 <div className="mx-auto max-w-6xl flex flex-wrap items-center justify-between gap-2.5">
                     <div className="flex items-center gap-2.5 min-w-0">
-                        <Link
-                            href="/dashboard/spoken-english"
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-white border border-slate-200 px-3 py-2 text-xs font-extrabold text-slate-700 hover:bg-slate-50 shrink-0"
+                        <SmartBackLink
+                            fallbackHref="/dashboard/spoken-english"
+                            className="inline-flex items-center gap-1.5 rounded-xl bg-white border border-slate-200 px-3 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50 shrink-0"
                         >
-                            <ArrowLeft size={15} /> Spoken Hub
-                        </Link>
+                            <ArrowLeft size={15} /> ফিরে যান
+                        </SmartBackLink>
                         <div className="min-w-0">
                             <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 border border-indigo-200 px-2 py-0.5 text-[10px] font-black text-indigo-700">
                                 <Sparkles size={10} /> Visual A4 Series · 100 Sheets

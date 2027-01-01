@@ -85,12 +85,43 @@ export default function SpokenEnglishDashboard() {
         } catch { /* ignore */ }
 
         try {
-            const tab = new URLSearchParams(window.location.search).get('tab');
+            const params = new URLSearchParams(window.location.search);
+            const tab = params.get('tab');
             if (tab === 'fluency' || tab === 'tense' || tab === 'oxford' || tab === 'grammar' || tab === 'practice' || tab === 'missions' || tab === 'labs') {
                 setActiveView(tab);
             }
+            const unitNum = Number(params.get('unit'));
+            if (unitNum > 0) {
+                const found = SPOKEN_CURRICULUM_UNITS.find(u => u.unitNumber === unitNum);
+                if (found && isUnitAccessible(found, isTrial || plan === 'phonics')) {
+                    setActiveUnit(found);
+                }
+            }
         } catch { /* ignore */ }
-    }, []);
+
+        const onPopState = () => {
+            try {
+                const params = new URLSearchParams(window.location.search);
+                const tab = params.get('tab');
+                const validTab: HubView =
+                    tab === 'fluency' || tab === 'tense' || tab === 'oxford' || tab === 'grammar' || tab === 'practice' || tab === 'missions' || tab === 'labs'
+                        ? tab
+                        : 'path';
+                setActiveView(validTab);
+
+                const unitNum = Number(params.get('unit'));
+                if (unitNum > 0) {
+                    const found = SPOKEN_CURRICULUM_UNITS.find(u => u.unitNumber === unitNum);
+                    setActiveUnit(found && isUnitAccessible(found, isTrial || plan === 'phonics') ? found : null);
+                } else {
+                    setActiveUnit(null);
+                }
+            } catch { /* ignore */ }
+        };
+
+        window.addEventListener('popstate', onPopState);
+        return () => window.removeEventListener('popstate', onPopState);
+    }, [isTrial, plan]);
 
     const cefrStats = useMemo(() => getCefrStats(SPOKEN_CURRICULUM_UNITS, completedUnits), [completedUnits]);
     const curriculumTotals = useMemo(() => getCurriculumTotals(SPOKEN_CURRICULUM_UNITS), []);
@@ -361,12 +392,37 @@ export default function SpokenEnglishDashboard() {
 
     const isSpokenTrial = isTrial || plan === 'phonics';
 
+    const selectView = (nextView: HubView) => {
+        setActiveView(nextView);
+        setActiveUnit(null);
+        try {
+            const url = new URL(window.location.href);
+            if (nextView === 'path') {
+                url.searchParams.delete('tab');
+            } else {
+                url.searchParams.set('tab', nextView);
+            }
+            url.searchParams.delete('unit');
+            const nextHref = url.pathname + url.search;
+            if (nextHref !== window.location.pathname + window.location.search) {
+                window.history.pushState({ view: nextView }, '', nextHref);
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        } catch { /* ignore */ }
+    };
+
     const openUnit = (unit: SpokenCurriculumUnit) => {
         if (!isUnitAccessible(unit, isSpokenTrial)) {
             setUpgradePromptUnit(unit);
             return;
         }
         setActiveUnit(unit);
+        try {
+            const url = new URL(window.location.href);
+            url.searchParams.set('unit', String(unit.unitNumber));
+            window.history.pushState({ unit: unit.unitNumber }, '', url.pathname + url.search);
+            window.scrollTo({ top: 0 });
+        } catch { /* ignore */ }
     };
 
     if (activeUnit) {
@@ -376,8 +432,15 @@ export default function SpokenEnglishDashboard() {
                 alreadyCompleted={completedUnits.includes(activeUnit.id)}
                 onComplete={handleUnitComplete}
                 onClose={() => {
-                    setActiveUnit(null);
                     refreshMasteryMap();
+                    try {
+                        const url = new URL(window.location.href);
+                        if (url.searchParams.has('unit')) {
+                            window.history.back();
+                            return;
+                        }
+                    } catch { /* ignore */ }
+                    setActiveUnit(null);
                 }}
             />
         );
@@ -472,75 +535,75 @@ export default function SpokenEnglishDashboard() {
 
             {/* Unified Navigation Switcher Bar */}
             <div className="mx-auto max-w-6xl px-3 sm:px-4 -mt-4 relative z-20">
-                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-md flex overflow-x-auto no-scrollbar lg:grid lg:grid-cols-8 gap-1.5">
+                <div className="bg-white rounded-2xl border border-slate-200 p-1.5 shadow-sm flex overflow-x-auto no-scrollbar lg:grid lg:grid-cols-8 gap-1">
                     <button
                         type="button"
-                        onClick={() => setActiveView('path')}
-                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
-                            activeView === 'path' ? 'bg-red-600 text-white shadow-sm shadow-red-600/25' : 'text-slate-600 hover:bg-red-50 hover:text-red-700'
+                        onClick={() => selectView('path')}
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                            activeView === 'path' ? 'bg-red-600 text-white shadow-2xs' : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
                         }`}
                     >
                         🎓 {curriculumTotals.units} Modules
                     </button>
                     <button
                         type="button"
-                        onClick={() => setActiveView('fluency')}
-                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
-                            activeView === 'fluency' ? 'bg-teal-700 text-white shadow-xs' : 'text-slate-700 hover:bg-teal-50'
+                        onClick={() => selectView('fluency')}
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                            activeView === 'fluency' ? 'bg-slate-900 text-white shadow-2xs' : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
                         }`}
                     >
                         ⚡ ৫০০+২৫০ বাক্য
                     </button>
                     <button
                         type="button"
-                        onClick={() => setActiveView('tense')}
-                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
-                            activeView === 'tense' ? 'bg-amber-500 text-slate-950 shadow-xs' : 'text-slate-700 hover:bg-amber-50'
+                        onClick={() => selectView('tense')}
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                            activeView === 'tense' ? 'bg-slate-900 text-white shadow-2xs' : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
                         }`}
                     >
                         ⭐ ৯/১২ Tense SVO
                     </button>
                     <button
                         type="button"
-                        onClick={() => setActiveView('oxford')}
-                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
-                            activeView === 'oxford' ? 'bg-blue-600 text-white shadow-xs' : 'text-slate-600 hover:bg-blue-50'
+                        onClick={() => selectView('oxford')}
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                            activeView === 'oxford' ? 'bg-slate-900 text-white shadow-2xs' : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
                         }`}
                     >
                         📘 Oxford ৬-বই
                     </button>
                     <button
                         type="button"
-                        onClick={() => setActiveView('grammar')}
-                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
-                            activeView === 'grammar' ? 'bg-indigo-700 text-white shadow-xs' : 'text-slate-700 hover:bg-indigo-50'
+                        onClick={() => selectView('grammar')}
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                            activeView === 'grammar' ? 'bg-slate-900 text-white shadow-2xs' : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
                         }`}
                     >
                         📖 Grammar
                     </button>
                     <button
                         type="button"
-                        onClick={() => setActiveView('practice')}
-                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
-                            activeView === 'practice' ? 'bg-emerald-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
+                        onClick={() => selectView('practice')}
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                            activeView === 'practice' ? 'bg-slate-900 text-white shadow-2xs' : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
                         }`}
                     >
                         🔥 ৭-Mode Practice
                     </button>
                     <button
                         type="button"
-                        onClick={() => setActiveView('missions')}
-                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
-                            activeView === 'missions' ? 'bg-cyan-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
+                        onClick={() => selectView('missions')}
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                            activeView === 'missions' ? 'bg-slate-900 text-white shadow-2xs' : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
                         }`}
                     >
                         📅 Mission ({completedMissionCount}/{dailyMissions.length})
                     </button>
                     <button
                         type="button"
-                        onClick={() => setActiveView('labs')}
-                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
-                            activeView === 'labs' ? 'bg-indigo-600 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
+                        onClick={() => selectView('labs')}
+                        className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                            activeView === 'labs' ? 'bg-slate-900 text-white shadow-2xs' : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
                         }`}
                     >
                         🧪 ৪৮+ Lab
@@ -614,7 +677,7 @@ export default function SpokenEnglishDashboard() {
                             </Link>
                             <button
                                 type="button"
-                                onClick={() => setActiveView('fluency')}
+                                onClick={() => selectView('fluency')}
                                 className="px-3 py-1.5 rounded-lg bg-slate-50 hover:bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold cursor-pointer transition"
                             >
                                 ⚡ ৫০০ সহজ বাক্য
@@ -950,8 +1013,8 @@ export default function SpokenEnglishDashboard() {
                                         {m.opensPath ? (
                                             <button
                                                 type="button"
-                                                onClick={() => setActiveView('path')}
-                                                className="px-3 py-1.5 rounded-xl bg-teal-600 text-white text-[11px] font-black shrink-0 cursor-pointer"
+                                                onClick={() => selectView('path')}
+                                                className="px-3 py-1.5 rounded-xl bg-slate-900 text-white text-[11px] font-bold shrink-0 cursor-pointer"
                                             >
                                                 {m.actionText} →
                                             </button>
@@ -1077,8 +1140,8 @@ export default function SpokenEnglishDashboard() {
                 <div className="max-w-md mx-auto grid grid-cols-5 gap-1">
                     <button
                         type="button"
-                        onClick={() => setActiveView('path')}
-                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-extrabold cursor-pointer ${
+                        onClick={() => selectView('path')}
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold cursor-pointer ${
                             activeView === 'path' ? 'bg-red-600 text-white shadow-xs' : 'text-slate-600'
                         }`}
                     >
@@ -1087,9 +1150,9 @@ export default function SpokenEnglishDashboard() {
                     </button>
                     <button
                         type="button"
-                        onClick={() => setActiveView('fluency')}
-                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-extrabold cursor-pointer ${
-                            activeView === 'fluency' ? 'bg-teal-700 text-white' : 'text-slate-500'
+                        onClick={() => selectView('fluency')}
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold cursor-pointer ${
+                            activeView === 'fluency' ? 'bg-slate-900 text-white' : 'text-slate-500'
                         }`}
                     >
                         <span className="text-base leading-none mb-0.5">⚡</span>
@@ -1097,9 +1160,9 @@ export default function SpokenEnglishDashboard() {
                     </button>
                     <button
                         type="button"
-                        onClick={() => setActiveView('tense')}
-                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-extrabold cursor-pointer ${
-                            activeView === 'tense' ? 'bg-amber-500 text-slate-950' : 'text-slate-500'
+                        onClick={() => selectView('tense')}
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold cursor-pointer ${
+                            activeView === 'tense' ? 'bg-slate-900 text-white' : 'text-slate-500'
                         }`}
                     >
                         <span className="text-base leading-none mb-0.5">⭐</span>
@@ -1107,9 +1170,9 @@ export default function SpokenEnglishDashboard() {
                     </button>
                     <button
                         type="button"
-                        onClick={() => setActiveView('oxford')}
-                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-extrabold cursor-pointer ${
-                            activeView === 'oxford' ? 'bg-blue-600 text-white' : 'text-slate-500'
+                        onClick={() => selectView('oxford')}
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold cursor-pointer ${
+                            activeView === 'oxford' ? 'bg-slate-900 text-white' : 'text-slate-500'
                         }`}
                     >
                         <span className="text-base leading-none mb-0.5">🇬🇧</span>
@@ -1117,9 +1180,9 @@ export default function SpokenEnglishDashboard() {
                     </button>
                     <button
                         type="button"
-                        onClick={() => setActiveView('practice')}
-                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-extrabold cursor-pointer ${
-                            activeView === 'practice' ? 'bg-emerald-600 text-white' : 'text-slate-500'
+                        onClick={() => selectView('practice')}
+                        className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold cursor-pointer ${
+                            activeView === 'practice' ? 'bg-slate-900 text-white' : 'text-slate-500'
                         }`}
                     >
                         <span className="text-base leading-none mb-0.5">🔥</span>

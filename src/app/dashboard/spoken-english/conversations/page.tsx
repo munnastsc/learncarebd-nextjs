@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef, useMemo } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     ArrowLeft, Volume2, Mic, CheckCircle2, RotateCcw,
     BookOpen, Layers, Lightbulb, Play, Pause, Flame, Trophy,
@@ -220,13 +221,13 @@ export default function SituationalConversationsPage() {
 
                 {/* Top Navigation & Status */}
                 <div className="flex items-center justify-between">
-                    <Link
-                        href="/dashboard/spoken-english"
+                    <SmartBackLink
+                        fallbackHref="/dashboard/spoken-english"
                         className="inline-flex items-center gap-2 text-xs font-semibold text-slate-600 hover:text-slate-900 transition"
                     >
                         <ArrowLeft size={16} />
-                        <span>স্পোকেন Hub-এ ফিরুন</span>
-                    </Link>
+                        <span>ফিরে যান</span>
+                    </SmartBackLink>
 
                     <div className="flex items-center gap-2.5">
                         <div className="flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1 rounded-full text-xs font-bold text-slate-700 shadow-2xs">

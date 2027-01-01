@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     ArrowLeft, Zap, Sparkles, BookOpen, CheckCircle2,
     Trophy, Volume2, RotateCcw, Lightbulb, Check, X,
@@ -1376,13 +1377,13 @@ export default function CausativeVerbsPage() {
             <header className="bg-[#FAF9F6] text-slate-900 border-b border-slate-200 px-4 py-3">
                 <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
                     <div className="flex items-center gap-3">
-                        <Link
-                            href="/dashboard/spoken-english"
+                        <SmartBackLink
+                            fallbackHref="/dashboard/spoken-english?tab=grammar"
                             className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 text-xs font-bold text-slate-700 hover:text-slate-900 transition shadow-2xs"
                         >
                             <ArrowLeft size={16} />
-                            <span>স্পোকেন হাব</span>
-                        </Link>
+                            <span>ফিরে যান</span>
+                        </SmartBackLink>
                         <div>
                             <span className="text-[10px] font-black uppercase tracking-wider text-cyan-800 bg-cyan-50 px-2 py-0.5 rounded border border-cyan-200">
                                 অল-ইন-ওয়ান স্পোকেন Lab

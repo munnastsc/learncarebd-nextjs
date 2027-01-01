@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef, useMemo } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     ArrowLeft, Volume2, ChevronLeft, ChevronRight, Check, X,
     RefreshCw, Play, Trash2, Heart, BookOpen, GraduationCap, Sparkles, Lock
@@ -304,9 +305,9 @@ export default function SpokenVocabPage() {
             {/* Header Banner */}
             <div className="bg-slate-900 px-4 sm:px-6 py-6 sm:py-8 text-white border-b border-slate-800">
                 <div className="mx-auto max-w-5xl">
-                    <Link href="/dashboard/spoken-english" className="inline-flex items-center gap-1.5 text-xs text-slate-300 hover:text-white mb-3 font-semibold">
-                        <ArrowLeft size={14} /> Spoken Hub-এ ফিরুন
-                    </Link>
+                    <SmartBackLink fallbackHref="/dashboard/spoken-english" className="inline-flex items-center gap-1.5 text-xs text-slate-300 hover:text-white mb-3 font-semibold">
+                        <ArrowLeft size={14} /> ফিরে যান
+                    </SmartBackLink>
                     <h1 className="text-2xl sm:text-3xl font-bold leading-tight">
                         Vocabulary &amp; Parts of Speech (3,600+ Words)
                     </h1>

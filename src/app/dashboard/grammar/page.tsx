@@ -3,6 +3,7 @@
 import { Suspense, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
+import SmartBackLink from '../../../components/SmartBackLink';
 import Navbar from '../../../components/Navbar';
 import { useSubscription } from '../../../components/SubscriptionGuard';
 import GrammarQuickPanel, { GrammarResourceCard } from '../../../components/GrammarQuickPanel';
@@ -173,20 +174,19 @@ function GrammarDashboardContent() {
             <Navbar dark />
 
             {/* Flagship Organized Hero + Clickable Highlight Grid */}
-            <section className="bg-gradient-to-br from-slate-950 via-indigo-950 to-blue-950 text-white px-4 sm:px-8 pt-6 pb-10 relative overflow-hidden">
-                <div className="absolute top-0 right-0 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl pointer-events-none" />
-                <div className="mx-auto max-w-6xl relative z-10 space-y-5">
+            <section className="bg-slate-900 text-white px-4 sm:px-8 pt-6 pb-9 border-b border-slate-800">
+                <div className="mx-auto max-w-6xl space-y-5">
                     <div className="flex flex-wrap items-center justify-between gap-2.5">
                         <div className="flex items-center gap-2 text-xs">
-                            <Link href="/" className="inline-flex items-center gap-1 text-indigo-300 hover:text-white font-bold">
-                                <ArrowLeft size={14} /> হোম
-                            </Link>
+                            <SmartBackLink fallbackHref="/dashboard/spoken-english?tab=grammar" className="inline-flex items-center gap-1 text-slate-300 hover:text-white font-semibold">
+                                <ArrowLeft size={14} /> ফিরে যান
+                            </SmartBackLink>
                             <span className="text-slate-600">·</span>
-                            <Link href="/dashboard/spoken-english?tab=grammar" className="text-teal-300 hover:underline font-bold">
+                            <Link href="/dashboard/spoken-english?tab=grammar" className="text-slate-300 hover:text-white font-semibold">
                                 Spoken Grammar
                             </Link>
                             <span className="text-slate-600">·</span>
-                            <Link href="/dashboard?tab=grammar" className="text-sky-300 hover:underline font-bold">
+                            <Link href="/dashboard?tab=grammar" className="text-slate-300 hover:text-white font-semibold">
                                 IELTS Grammar
                             </Link>
                         </div>

@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect, useMemo } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     ArrowLeft, Mic, MicOff, Play, Pause, RotateCcw, Volume2,
     CheckCircle2, Sparkles, Trophy, Lightbulb, Clock, CheckSquare,
@@ -382,14 +383,14 @@ export default function SoloSpeechPage() {
     return (
         <div className="min-h-screen bg-[#f8fafc] text-slate-800 pb-24">
             {/* Header */}
-            <div className="bg-gradient-to-br from-indigo-950 via-slate-900 to-teal-950 px-5 py-8 text-white shadow-md">
+            <div className="bg-slate-900 px-5 py-7 text-white border-b border-slate-800">
                 <div className="mx-auto max-w-5xl">
-                    <Link
-                        href="/dashboard/spoken-english"
-                        className="inline-flex items-center gap-1.5 text-xs text-indigo-300 hover:text-white transition font-bold mb-4"
+                    <SmartBackLink
+                        fallbackHref="/dashboard/spoken-english"
+                        className="inline-flex items-center gap-1.5 text-xs text-slate-300 hover:text-white transition font-semibold mb-3"
                     >
-                        <ArrowLeft size={15} /> Back to Spoken Hub
-                    </Link>
+                        <ArrowLeft size={15} /> ফিরে যান
+                    </SmartBackLink>
 
                     <div className="flex flex-wrap items-center justify-between gap-4">
                         <div>

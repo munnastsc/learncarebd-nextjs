@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     ArrowLeft, Layers, Sparkles, BookOpen, CheckCircle2,
     Maximize, Minimize, ExternalLink, HelpCircle, Trophy,
@@ -74,12 +75,13 @@ export default function PassiveVoicePage() {
             <header className="border-b border-slate-200 bg-[#FAF9F6] px-4 sm:px-5 py-3 text-slate-900">
                 <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-3 sm:gap-4">
                     <div className="flex items-center gap-3">
-                        <Link
-                            href="/dashboard/spoken-english"
+                        <SmartBackLink
+                            fallbackHref="/dashboard/spoken-english?tab=grammar"
                             className="p-1.5 rounded-lg bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 hover:text-slate-900 transition shadow-2xs"
+                            title="ফিরে যান"
                         >
                             <ArrowLeft size={18} />
-                        </Link>
+                        </SmartBackLink>
                         <div>
                             <div className="flex items-center gap-2">
                                 <span className="text-[10px] font-black uppercase tracking-wider text-teal-800 bg-teal-50 px-2 py-0.5 rounded border border-teal-200">

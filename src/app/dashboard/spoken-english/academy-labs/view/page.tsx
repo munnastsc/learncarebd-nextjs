@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef, useMemo, Suspense } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
+import SmartBackLink from '../../../../../components/SmartBackLink';
 import {
     ArrowLeft, ExternalLink, Download, CheckCircle2, Maximize, Minimize,
     ChevronDown, Flame, Trophy, Share2, Sparkles, BookOpen, Layers
@@ -100,13 +101,13 @@ function LabViewerContent() {
             <header className="h-12 sm:h-14 flex-shrink-0 bg-[#FAF9F6] border-b border-slate-200 px-3 sm:px-5 flex items-center justify-between gap-2 sm:gap-3 text-slate-900 z-30">
                 {/* Left: Back & Title */}
                 <div className="flex items-center gap-2 sm:gap-3 min-w-0">
-                    <Link
-                        href="/dashboard/spoken-english/academy-labs"
+                    <SmartBackLink
+                        fallbackHref="/dashboard/spoken-english/academy-labs"
                         className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:text-slate-900 hover:border-slate-300 transition flex-shrink-0 shadow-2xs"
                     >
                         <ArrowLeft size={14} />
-                        <span className="hidden sm:inline">সকল Lab</span>
-                    </Link>
+                        <span className="hidden sm:inline">ফিরে যান</span>
+                    </SmartBackLink>
 
                     <div className="min-w-0">
                         <div className="flex items-center gap-1.5 sm:gap-2">

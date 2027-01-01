@@ -2,6 +2,7 @@
 
 import { useState, useMemo } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../components/SmartBackLink';
 import { ArrowLeft, CheckCircle2, XCircle, RotateCcw, Trophy, Lock } from 'lucide-react';
 import { useSubscription } from '../../../components/SubscriptionGuard';
 
@@ -137,9 +138,9 @@ export default function GrammarPracticePage() {
     return (
         <div className="min-h-screen bg-slate-50 px-4 sm:px-5 py-6 sm:py-8 overflow-x-hidden">
             <div className="mx-auto max-w-3xl">
-                <Link href="/dashboard" className="inline-flex items-center gap-1 text-sm text-slate-500 hover:text-slate-700 mb-5">
-                    <ArrowLeft size={16} /> Back
-                </Link>
+                <SmartBackLink fallbackHref="/dashboard/spoken-english?tab=grammar" className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-slate-900 mb-5">
+                    <ArrowLeft size={15} /> ফিরে যান
+                </SmartBackLink>
                 <div className="flex flex-wrap items-end justify-between gap-3 mb-6">
                     <div>
                         <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-violet-700">Grammar Practice · {QUESTIONS.length} Questions</p>

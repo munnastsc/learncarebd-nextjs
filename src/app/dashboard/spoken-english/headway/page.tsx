@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect, useCallback } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     Play, Pause, RotateCcw, ChevronLeft, ChevronRight,
     Volume2, Info, ArrowLeft, Mic, MicOff, Flame, Trophy,
@@ -331,9 +332,9 @@ export default function SpokenEnglishPage() {
             <div className="border-b border-slate-200 bg-white px-5 py-4 shadow-2xs">
                 <div className="mx-auto flex max-w-5xl items-center justify-between flex-wrap gap-3">
                     <div className="flex items-center gap-3">
-                        <Link href="/dashboard/spoken-english" className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900 transition">
+                        <SmartBackLink fallbackHref="/dashboard/spoken-english" className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900 transition" title="ফিরে যান">
                             <ArrowLeft size={18} />
-                        </Link>
+                        </SmartBackLink>
                         <div>
                             <h1 className="text-lg font-bold text-slate-900">Headway Audio Lab</h1>
                             <p className="text-[11px] text-slate-500">New Headway · Dictation, Shadowing &amp; Vocab</p>

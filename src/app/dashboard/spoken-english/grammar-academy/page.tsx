@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useMemo, useRef } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import { useSubscription } from '../../../../components/SubscriptionGuard';
 import {
     ArrowLeft, Check, CheckCircle2, XCircle, ChevronRight, GraduationCap,
@@ -498,12 +499,12 @@ export default function GrammarAcademyPage() {
     return (
         <div className="min-h-screen bg-[#f8fafc] flex flex-col font-sans">
             {/* Header Banner */}
-            <div className="bg-gradient-to-r from-slate-900 via-slate-800 to-indigo-950 px-4 sm:px-6 py-5 sm:py-6 text-white border-b border-indigo-500/10 shadow-md">
+            <div className="bg-slate-900 px-4 sm:px-6 py-5 sm:py-6 text-white border-b border-slate-800">
                 <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-4">
                     <div>
-                        <Link href="/dashboard/spoken-english" className="inline-flex items-center gap-1.5 text-xs text-indigo-300 hover:underline mb-2 font-semibold">
-                            <ArrowLeft size={14} /> Back to Spoken Hub
-                        </Link>
+                        <SmartBackLink fallbackHref="/dashboard/spoken-english?tab=grammar" className="inline-flex items-center gap-1.5 text-xs text-slate-300 hover:text-white mb-2 font-semibold">
+                            <ArrowLeft size={14} /> ফিরে যান
+                        </SmartBackLink>
                         <div className="flex items-center gap-2">
                             <span className="flex items-center gap-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-2.5 py-0.5 text-[9px] font-black uppercase tracking-widest text-indigo-300">
                                 <Sparkles size={8} /> LEARNCAREBD AI GRAMMAR ACADEMY

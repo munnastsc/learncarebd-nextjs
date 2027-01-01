@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef, useMemo } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     ArrowLeft, Mic, Square, Sparkles, CheckCircle2, AlertTriangle,
     Volume2, Flame, Trophy, Award, Zap, RefreshCw, BookOpen,
@@ -474,12 +475,12 @@ export default function PronunciationPage() {
 
                 {/* Back Link & Header Stats */}
                 <div className="flex items-center justify-between mb-6">
-                    <Link
-                        href="/dashboard/spoken-english"
-                        className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-500 hover:text-slate-800 transition"
+                    <SmartBackLink
+                        fallbackHref="/dashboard/spoken-english"
+                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-slate-900 transition"
                     >
-                        <ArrowLeft size={14} /> Back to Spoken Hub
-                    </Link>
+                        <ArrowLeft size={14} /> ফিরে যান
+                    </SmartBackLink>
 
                     <div className="flex items-center gap-3">
                         {/* Mastered Counter */}

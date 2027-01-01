@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     ArrowLeft,
     BookOpen,
@@ -523,13 +524,13 @@ export default function PhonicsBooksPage() {
                     {/* Row 1: Back + Title + Unlock Status */}
                     <div className="flex items-center justify-between gap-2">
                         <div className="flex items-center gap-2 min-w-0">
-                            <Link
-                                href="/dashboard/spoken-english"
-                                className="inline-flex items-center gap-1 rounded-xl bg-[#FAF9F6] border border-slate-200 px-2.5 py-1.5 text-xs font-extrabold text-slate-700 hover:bg-slate-100 shrink-0 transition"
+                            <SmartBackLink
+                                fallbackHref="/dashboard/spoken-english"
+                                className="inline-flex items-center gap-1 rounded-xl bg-[#FAF9F6] border border-slate-200 px-2.5 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-100 shrink-0 transition"
                             >
                                 <ArrowLeft size={14} />
-                                <span className="hidden sm:inline">Spoken Hub</span>
-                            </Link>
+                                <span className="hidden sm:inline">ফিরে যান</span>
+                            </SmartBackLink>
                             <Link
                                 href="/courses/reading-pronunciation"
                                 className="hidden md:inline-flex items-center gap-1 rounded-xl bg-rose-50 border border-rose-200 px-2.5 py-1.5 text-xs font-extrabold text-rose-700 hover:bg-rose-100 shrink-0 transition"

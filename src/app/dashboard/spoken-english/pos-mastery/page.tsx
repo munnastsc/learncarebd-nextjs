@@ -2,6 +2,7 @@
 
 import { useState, useMemo } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     ArrowLeft,
     ArrowUpRight,
@@ -132,12 +133,12 @@ export default function PosMasteryPage() {
             <header className="sticky top-0 z-30 bg-[#FAF9F6]/95 backdrop-blur-md border-b border-slate-200 px-4 sm:px-6 py-3">
                 <div className="mx-auto max-w-6xl flex flex-wrap items-center justify-between gap-3">
                     <div className="flex items-center gap-3 min-w-0">
-                        <Link
-                            href="/dashboard/spoken-english"
-                            className="inline-flex items-center gap-1.5 rounded-xl bg-white border border-slate-200 px-3 py-2 text-xs font-extrabold text-slate-700 hover:bg-slate-50 shrink-0"
+                        <SmartBackLink
+                            fallbackHref="/dashboard/spoken-english"
+                            className="inline-flex items-center gap-1.5 rounded-xl bg-white border border-slate-200 px-3 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50 shrink-0"
                         >
-                            <ArrowLeft size={15} /> Spoken Hub
-                        </Link>
+                            <ArrowLeft size={15} /> ফিরে যান
+                        </SmartBackLink>
                         <div className="min-w-0">
                             <span className="text-[11px] font-bold text-rose-600 uppercase tracking-wide">
                                 3D Visual POS Academy

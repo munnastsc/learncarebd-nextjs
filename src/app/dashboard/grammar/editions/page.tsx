@@ -3,6 +3,7 @@
 import { Suspense, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     ArrowLeft,
     BookMarked,
@@ -89,13 +90,13 @@ function GrammarEditionsContent() {
         >
             <header className="flex-shrink-0 border-b border-slate-200 bg-[#FAF9F6] px-2.5 sm:px-5 py-2 flex flex-wrap items-center justify-between gap-2 z-30">
                 <div className="flex items-center gap-2 min-w-0">
-                    <Link
-                        href="/dashboard/grammar"
-                        className="inline-flex items-center gap-1 rounded-xl bg-white border border-slate-200 px-2.5 py-1.5 text-xs font-extrabold text-slate-700 hover:bg-slate-100 shrink-0 shadow-2xs"
+                    <SmartBackLink
+                        fallbackHref="/dashboard/grammar"
+                        className="inline-flex items-center gap-1 rounded-xl bg-white border border-slate-200 px-2.5 py-1.5 text-xs font-bold text-slate-700 hover:bg-slate-100 shrink-0 shadow-2xs"
                     >
                         <ArrowLeft size={14} />
-                        <span className="hidden sm:inline">Grammar</span>
-                    </Link>
+                        <span className="hidden sm:inline">ফিরে যান</span>
+                    </SmartBackLink>
 
                     <div className="inline-flex items-center rounded-xl bg-slate-100 p-1 gap-1 overflow-x-auto max-w-full">
                         <button

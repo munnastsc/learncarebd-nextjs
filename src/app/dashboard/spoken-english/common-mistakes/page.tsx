@@ -2,6 +2,7 @@
 
 import { useState, useMemo, useRef, useEffect } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     ArrowLeft, Volume2, Search, CheckCircle2, XCircle, AlertCircle,
     Sparkles, HelpCircle, Trophy, RefreshCw, Bookmark, Share2, Lightbulb
@@ -451,14 +452,14 @@ export default function CommonMistakesPage() {
     return (
         <div className="min-h-screen bg-[#f8fafc] text-slate-800 pb-20">
             {/* Top Navigation Banner */}
-            <div className="bg-gradient-to-br from-rose-950 via-slate-900 to-indigo-950 px-5 py-8 text-white shadow-md">
+            <div className="bg-slate-900 px-5 py-7 text-white border-b border-slate-800">
                 <div className="mx-auto max-w-5xl">
-                    <Link
-                        href="/dashboard/spoken-english"
-                        className="inline-flex items-center gap-1.5 text-xs text-rose-300 hover:text-white transition font-bold mb-4"
+                    <SmartBackLink
+                        fallbackHref="/dashboard/spoken-english?tab=grammar"
+                        className="inline-flex items-center gap-1.5 text-xs text-slate-300 hover:text-white transition font-semibold mb-3"
                     >
-                        <ArrowLeft size={15} /> Back to Spoken Hub
-                    </Link>
+                        <ArrowLeft size={15} /> ফিরে যান
+                    </SmartBackLink>
 
                     <div className="flex flex-wrap items-center justify-between gap-4">
                         <div>

@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef, useMemo } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     ArrowLeft, Volume2, Mic, CheckCircle2, RotateCcw,
     BookOpen, Layers, Lightbulb, Play, Pause, Flame, Trophy,
@@ -287,13 +288,13 @@ export default function SpokenLessonsPage() {
 
                 {/* Top Nav & Breadcrumbs */}
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                    <Link
-                        href="/dashboard/spoken-english"
-                        className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-600 hover:text-indigo-600 transition"
+                    <SmartBackLink
+                        fallbackHref="/dashboard/spoken-english"
+                        className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-slate-900 transition"
                     >
                         <ArrowLeft size={16} />
-                        <span>স্পোকেন হাবে ফিরুন</span>
-                    </Link>
+                        <span>ফিরে যান</span>
+                    </SmartBackLink>
 
                     <div className="flex flex-wrap items-center gap-2">
                         <div className="flex items-center gap-1.5 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full text-xs font-black text-amber-700 shadow-2xs">

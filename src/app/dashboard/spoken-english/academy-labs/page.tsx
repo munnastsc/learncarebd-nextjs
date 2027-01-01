@@ -2,6 +2,7 @@
 
 import { useState, useMemo, useEffect, Suspense } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import { useSearchParams } from 'next/navigation';
 import {
     ArrowLeft, Search, Zap, MessageSquare, Clock, ShieldCheck,
@@ -176,13 +177,13 @@ function AcademyLabsPortalContent() {
             <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/95 backdrop-blur-md px-4 sm:px-6 py-3">
                 <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-3">
                     <div className="flex items-center gap-3 min-w-0">
-                        <Link
-                            href="/dashboard/spoken-english"
+                        <SmartBackLink
+                            fallbackHref="/dashboard/spoken-english"
                             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-100 transition shrink-0"
                         >
                             <ArrowLeft size={14} />
-                            <span>স্পোকেন হাব</span>
-                        </Link>
+                            <span>ফিরে যান</span>
+                        </SmartBackLink>
                         <div className="h-5 w-px bg-slate-200 hidden sm:block" />
                         <div className="min-w-0">
                             <p className="text-[11px] font-bold uppercase tracking-wider text-rose-600 flex items-center gap-1.5">

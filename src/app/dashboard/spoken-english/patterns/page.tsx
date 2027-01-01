@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
+import SmartBackLink from '../../../../components/SmartBackLink';
 import {
     ArrowLeft, Volume2, Sparkles, Mic, CheckCircle2, RotateCcw,
     BookOpen, Layers, Lightbulb, Play, Copy, Check
@@ -375,11 +376,11 @@ export default function SpokenPatternsPage() {
     return (
         <div className="min-h-screen bg-[#f8fafc] pb-20 font-sans">
             {/* Header */}
-            <div className="bg-gradient-to-br from-slate-900 via-teal-950 to-indigo-950 text-white px-6 py-10 lg:px-12">
+            <div className="bg-slate-900 text-white px-6 py-8 lg:px-12 border-b border-slate-800">
                 <div className="max-w-6xl mx-auto">
-                    <Link href="/dashboard/spoken-english" className="inline-flex items-center gap-1.5 text-xs text-teal-300 hover:underline mb-4 font-semibold">
-                        <ArrowLeft size={14} /> Back to Spoken Hub
-                    </Link>
+                    <SmartBackLink fallbackHref="/dashboard/spoken-english?tab=grammar" className="inline-flex items-center gap-1.5 text-xs text-slate-300 hover:text-white mb-3 font-semibold">
+                        <ArrowLeft size={14} /> ফিরে যান
+                    </SmartBackLink>
                     <div className="flex flex-wrap items-center justify-between gap-4">
                         <div>
                             <span className="flex items-center gap-1.5 rounded-full border border-teal-500/30 bg-teal-500/10 px-3 py-1 text-[10px] font-black uppercase tracking-widest text-teal-300 mb-2 w-fit">
