@@ -6,8 +6,7 @@ import { Home, BookOpen, Mic, UserCheck } from 'lucide-react';
 
 const HIDDEN_PREFIXES = [
     '/ai-26',
-    '/dashboard/spoken-english/phonics-books',
-    '/dashboard/spoken-english/academy-labs/view',
+    '/dashboard/spoken-english',
     '/dashboard/reading/',
     '/dashboard/listening/',
     '/dashboard/mock/',

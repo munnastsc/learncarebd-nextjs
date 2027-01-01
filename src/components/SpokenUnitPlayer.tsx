@@ -425,10 +425,10 @@ export default function SpokenUnitPlayer({
                         </button>
 
                         <div className="text-center min-w-0">
-                            <span className="text-[10px] font-black uppercase tracking-wider text-indigo-600 block truncate">
+                            <span className="inline-flex items-center px-2.5 py-0.5 rounded-full bg-red-600 text-white text-[10px] font-black uppercase tracking-wider truncate max-w-full">
                                 {unit.level} · Unit {unit.unitNumber} · {totalPracticesCount}টি Practice {isLoadingExpanded ? '⏳' : '✨'}
                             </span>
-                            <p className="text-xs sm:text-sm font-extrabold text-slate-900 truncate">
+                            <p className="text-xs sm:text-sm font-black text-slate-950 truncate mt-0.5">
                                 {step === 'done' ? '🎉 Unit সম্পন্ন!' : unit.titleBn}
                             </p>
                         </div>
@@ -475,8 +475,8 @@ export default function SpokenUnitPlayer({
                                     onClick={() => setStep(s)}
                                     className={`shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-black border transition cursor-pointer ${
                                         active
-                                            ? 'bg-indigo-600 border-indigo-600 text-white shadow-2xs'
-                                            : 'bg-[#FAF9F6] border-slate-200 text-slate-600 hover:border-indigo-300'
+                                            ? 'bg-red-600 border-red-600 text-white shadow-sm shadow-red-600/20'
+                                            : 'bg-[#FAF9F6] border-slate-200 text-slate-700 hover:border-red-300 hover:text-red-700'
                                     }`}
                                 >
                                     {STEP_LABELS[s]} {countHint}
@@ -487,7 +487,7 @@ export default function SpokenUnitPlayer({
 
                     <div className="w-full h-1.5 rounded-full bg-slate-200 overflow-hidden">
                         <div
-                            className="h-full bg-gradient-to-r from-emerald-500 via-teal-500 to-indigo-600 rounded-full transition-all duration-300"
+                            className="h-full bg-gradient-to-r from-red-600 via-rose-500 to-emerald-500 rounded-full transition-all duration-300"
                             style={{ width: `${progressPct}%` }}
                         />
                     </div>
@@ -498,14 +498,16 @@ export default function SpokenUnitPlayer({
                 {/* STEP 1: WORDS, POS & SELF-TEST FLASHCARDS (SETS OF 10) */}
                 {step === 'vocab' && (
                     <div className="space-y-4">
-                        <div className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-2xs space-y-3">
+                        <div className="bg-white rounded-2xl border border-red-200 border-l-4 border-l-red-600 p-4 sm:p-5 shadow-2xs space-y-3">
                             <div className="flex flex-wrap items-center justify-between gap-3">
-                                <div>
-                                    <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 border border-indigo-200 px-2.5 py-0.5 text-[10px] font-black text-indigo-700 mb-1.5">
+                                <div className="min-w-0">
+                                    <span className="inline-flex items-center gap-1 rounded-full bg-red-600 px-2.5 py-0.5 text-[10px] font-black text-white mb-1.5 shadow-2xs">
                                         ধাপ ১ / ৬ · শব্দ ভান্ডার ({unit.vocab.length} শব্দ) ও POS
                                     </span>
-                                    <h2 className="text-lg sm:text-xl font-black text-slate-900">{unit.titleBn}</h2>
-                                    <p className="text-xs text-slate-600 mt-0.5">{unit.subtitleBn}</p>
+                                    <h2 className="text-lg sm:text-xl font-black text-slate-950 border-l-4 border-red-600 pl-3">{unit.titleBn}</h2>
+                                    <p className="text-xs font-semibold text-slate-600 mt-1 pl-4">
+                                        👉 {unit.subtitleBn} — প্রতিটি শব্দের <strong className="text-red-700">Audio ও POS</strong> পড়ে পরের ধাপে যান।
+                                    </p>
                                 </div>
                                 <button
                                     type="button"
@@ -641,7 +643,7 @@ export default function SpokenUnitPlayer({
                             <button
                                 type="button"
                                 onClick={() => setStep('concept')}
-                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-black text-sm shadow-md hover:from-indigo-700 hover:to-violet-700 active:scale-95 transition cursor-pointer"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-red-600 hover:bg-red-700 text-white font-black text-sm shadow-md shadow-red-600/20 active:scale-95 transition cursor-pointer"
                             >
                                 পরবর্তী ধাপ: পূর্ণাঙ্গ Lecture Sheet <ArrowRight size={16} />
                             </button>
@@ -652,21 +654,21 @@ export default function SpokenUnitPlayer({
                 {/* STEP 2: FULL INTERACTIVE LECTURE SHEET */}
                 {step === 'concept' && (
                     <div className="space-y-4">
-                        <div className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-2xs space-y-4">
+                        <div className="bg-white rounded-2xl border border-red-200 border-l-4 border-l-red-600 p-5 sm:p-6 shadow-2xs space-y-4">
                             <div className="flex flex-wrap items-center justify-between gap-2">
-                                <span className="inline-flex items-center gap-1 rounded-full bg-teal-50 border border-teal-200 px-2.5 py-0.5 text-[10px] font-black text-teal-800">
+                                <span className="inline-flex items-center gap-1 rounded-full bg-red-600 px-2.5 py-0.5 text-[10px] font-black text-white shadow-2xs">
                                     <BookOpen size={11} /> ধাপ ২ / ৬ · পূর্ণাঙ্গ Interactive Lecture Sheet
                                 </span>
                                 <button
                                     type="button"
                                     onClick={handlePrintLectureSheet}
-                                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 bg-[#FAF9F6] hover:bg-slate-100 text-xs font-black text-slate-700 cursor-pointer"
+                                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-red-200 bg-rose-50 hover:bg-red-100 text-xs font-black text-red-800 cursor-pointer"
                                 >
                                     <Printer size={13} /> Sheet Print / PDF
                                 </button>
                             </div>
 
-                            <h2 className="text-xl font-black text-slate-900">{unit.grammarGuide.titleBn}</h2>
+                            <h2 className="text-xl sm:text-2xl font-black text-slate-950 border-l-4 border-red-600 pl-3">{unit.grammarGuide.titleBn}</h2>
 
                             <div className="rounded-2xl bg-slate-900 text-white p-4 font-bold text-xs sm:text-sm tracking-wide leading-relaxed">
                                 <span className="text-[10px] uppercase tracking-widest text-teal-300 block mb-1">Golden Formula</span>
@@ -1021,7 +1023,7 @@ export default function SpokenUnitPlayer({
                             <button
                                 type="button"
                                 onClick={() => setStep('tiles')}
-                                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-black text-sm shadow-md active:scale-95 transition cursor-pointer"
+                                className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-red-600 hover:bg-red-700 text-white font-black text-sm shadow-md shadow-red-600/20 active:scale-95 transition cursor-pointer"
                             >
                                 বাক্য সাজানো শুরু করুন ({unit.tileBuilders.length}টি) <ArrowRight size={16} />
                             </button>
@@ -1032,9 +1034,9 @@ export default function SpokenUnitPlayer({
                 {/* STEP 3: DUOLINGO WORD-TILE SENTENCE BUILDER (SETS OF 10) */}
                 {step === 'tiles' && currentTile && (
                     <div className="space-y-4">
-                        <div className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-2xs space-y-4">
+                        <div className="bg-white rounded-2xl border border-red-200 border-l-4 border-l-red-600 p-5 sm:p-6 shadow-2xs space-y-4">
                             <div className="flex flex-wrap items-center justify-between gap-2">
-                                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 text-[10px] font-black text-emerald-800">
+                                <span className="inline-flex items-center gap-1 rounded-full bg-red-600 px-2.5 py-0.5 text-[10px] font-black text-white shadow-2xs">
                                     ধাপ ৩ / ৬ · বাক্য সাজানো ({tileIdx + 1}/{unit.tileBuilders.length})
                                 </span>
                                 <div className="flex flex-wrap items-center gap-1.5">
@@ -1066,9 +1068,9 @@ export default function SpokenUnitPlayer({
                                 </div>
                             </div>
 
-                            <div>
-                                <p className="text-xs font-bold text-slate-500 mb-1">নিচের বাংলা বাক্যটি ইংরেজিতে সাজান:</p>
-                                <h2 className="text-lg sm:text-xl font-black text-slate-900">“{currentTile.promptBn}”</h2>
+                            <div className="border-l-4 border-red-600 pl-3">
+                                <p className="text-xs font-black text-red-700 mb-1">নিচের বাংলা বাক্যটি ইংরেজিতে সাজান:</p>
+                                <h2 className="text-lg sm:text-xl font-black text-slate-950">“{currentTile.promptBn}”</h2>
                                 {showTileHint && (
                                     <p className="mt-2 text-xs font-bold text-amber-800 bg-amber-50 border border-amber-200 rounded-xl px-3 py-1.5">
                                         💡 {currentTile.hintBn}
@@ -1172,7 +1174,7 @@ export default function SpokenUnitPlayer({
                                         type="button"
                                         disabled={selectedTokenIndices.length === 0}
                                         onClick={handleCheckTiles}
-                                        className="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-40 text-white text-xs sm:text-sm font-black shadow-sm cursor-pointer active:scale-95"
+                                        className="px-6 py-3 rounded-xl bg-red-600 hover:bg-red-700 disabled:opacity-40 text-white text-xs sm:text-sm font-black shadow-sm cursor-pointer active:scale-95"
                                     >
                                         ✓ যাচাই করুন
                                     </button>
@@ -1219,9 +1221,9 @@ export default function SpokenUnitPlayer({
                                 </div>
                             </div>
 
-                            <div>
-                                <p className="text-xs font-bold text-slate-500 mb-1">বাংলা দেখে নিজে ইংরেজি বাক্যটি টাইপ করুন:</p>
-                                <h2 className="text-lg sm:text-xl font-black text-slate-900">“{currentTypeDrill.promptBn}”</h2>
+                            <div className="border-l-4 border-red-600 pl-3">
+                                <p className="text-xs font-black text-red-700 mb-1">ধাপ ৪ / ৬ · বাংলা দেখে নিজে ইংরেজি বাক্যটি টাইপ করুন:</p>
+                                <h2 className="text-lg sm:text-xl font-black text-slate-950">“{currentTypeDrill.promptBn}”</h2>
                                 <p className="text-[11px] font-semibold text-slate-500 mt-1">Tips: {currentTypeDrill.hintBn}</p>
                             </div>
 
@@ -1342,19 +1344,19 @@ export default function SpokenUnitPlayer({
                             </div>
 
                             <div className="flex items-center justify-between gap-2">
-                                <span className="text-xs font-extrabold text-indigo-700">
+                                <span className="text-xs font-black px-2.5 py-0.5 rounded-full bg-red-600 text-white">
                                     {currentQuiz.direction === 'bn-to-en'
-                                        ? '🇧🇩 বাংলা → ইংরেজি অনুবাদ'
+                                        ? 'ধাপ ৫ · 🇧🇩 বাংলা → ইংরেজি অনুবাদ'
                                         : currentQuiz.direction === 'en-to-bn'
-                                            ? '🇬🇧 ইংরেজি → বাংলা অর্থ'
+                                            ? 'ধাপ ৫ · 🇬🇧 ইংরেজি → বাংলা অর্থ'
                                             : currentQuiz.direction === 'fix-mistake'
-                                                ? '🛠️ ভুল সংশোধন (Error Detox)'
-                                                : '✍️ সঠিক Grammar/শব্দ নির্বাচন'}
+                                                ? 'ধাপ ৫ · 🛠️ ভুল সংশোধন (Error Detox)'
+                                                : 'ধাপ ৫ · ✍️ সঠিক Grammar/শব্দ নির্বাচন'}
                                 </span>
                                 <span className="text-xs font-black text-emerald-700">সঠিক: {quizCorrectCount}</span>
                             </div>
 
-                            <h2 className="text-lg sm:text-xl font-black text-slate-900 leading-snug">{currentQuiz.prompt}</h2>
+                            <h2 className="text-lg sm:text-xl font-black text-slate-950 leading-snug border-l-4 border-red-600 pl-3">{currentQuiz.prompt}</h2>
 
                             <div className="grid gap-2.5">
                                 {currentQuiz.options.map((opt, oi) => {
@@ -1416,9 +1418,9 @@ export default function SpokenUnitPlayer({
                 {/* STEP 6: ELSA-STYLE SPEAK & PRONOUNCE (15 ITEMS IN 2 SETS) */}
                 {step === 'speaking' && currentSpeak && (
                     <div className="space-y-4">
-                        <div className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-2xs space-y-4">
+                        <div className="bg-white rounded-2xl border border-red-200 border-l-4 border-l-red-600 p-5 sm:p-6 shadow-2xs space-y-4">
                             <div className="flex flex-wrap items-center justify-between gap-2">
-                                <span className="inline-flex items-center gap-1 rounded-full bg-rose-50 border border-rose-200 px-2.5 py-0.5 text-[10px] font-black text-rose-700">
+                                <span className="inline-flex items-center gap-1 rounded-full bg-red-600 px-2.5 py-0.5 text-[10px] font-black text-white shadow-2xs">
                                     ধাপ ৬ / ৬ · ELSA Speaking Test ({speakIdx + 1}/{unit.speakingDrills.length})
                                 </span>
                                 <div className="flex flex-wrap items-center gap-1.5">
@@ -1461,13 +1463,15 @@ export default function SpokenUnitPlayer({
                                 </div>
                             )}
 
-                            <div className="rounded-2xl bg-gradient-to-br from-indigo-50 to-white border-2 border-indigo-200 p-4 space-y-2">
+                            <div className="rounded-2xl bg-gradient-to-br from-rose-50 to-white border-2 border-red-200 p-4 space-y-2">
                                 <div className="flex items-center justify-between gap-2">
-                                    <span className="text-[10px] font-black uppercase text-indigo-700">এবার আপনার পালা (মুখে বলুন):</span>
+                                    <span className="text-[11px] font-black uppercase text-red-700 border-l-4 border-red-600 pl-2">
+                                        এবার আপনার পালা (Mic চেপে ইংরেজিতে বলুন):
+                                    </span>
                                     <button
                                         type="button"
                                         onClick={() => playAudio(currentSpeak.targetEn)}
-                                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-[11px] font-bold cursor-pointer active:scale-95"
+                                        className="inline-flex items-center gap-1 px-3 py-1 rounded-lg bg-red-600 hover:bg-red-700 text-white text-[11px] font-bold cursor-pointer active:scale-95"
                                     >
                                         <Volume2 size={12} /> মডেল শুনুন
                                     </button>

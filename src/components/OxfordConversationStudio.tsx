@@ -220,7 +220,7 @@ export default function OxfordConversationStudio({
         return (
             <div className="mx-auto max-w-4xl px-4 pt-6 space-y-5">
                 {/* Top Header */}
-                <div className="bg-white rounded-3xl border border-slate-200 p-4 sm:p-6 shadow-sm space-y-4">
+                <div className="bg-white rounded-3xl border border-red-200 border-l-4 border-l-red-600 p-4 sm:p-6 shadow-sm space-y-4">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                         <button
                             type="button"
@@ -232,14 +232,14 @@ export default function OxfordConversationStudio({
                         >
                             <ArrowLeft size={14} /> সব Oxford Dialogue
                         </button>
-                        <span className="px-3 py-1 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-800 text-[11px] font-black">
+                        <span className="px-3 py-1 rounded-full bg-red-600 text-white text-[11px] font-black shadow-2xs">
                             {activeConv.level} · {activeConv.oxfordUnitRef}
                         </span>
                     </div>
 
-                    <div>
-                        <h2 className="text-xl sm:text-2xl font-black text-slate-900">{activeConv.titleBn}</h2>
-                        <p className="text-xs sm:text-sm text-slate-600 mt-1">{activeConv.situationBn}</p>
+                    <div className="border-l-4 border-red-600 pl-3">
+                        <h2 className="text-xl sm:text-2xl font-black text-slate-950">{activeConv.titleBn}</h2>
+                        <p className="text-xs sm:text-sm text-slate-700 font-semibold mt-1">{activeConv.situationBn}</p>
                     </div>
 
                     <div className="flex flex-wrap items-center gap-2.5 pt-1">
@@ -247,7 +247,7 @@ export default function OxfordConversationStudio({
                             type="button"
                             onClick={() => handlePlayFullDialogue(activeConv)}
                             className={`inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-black text-white shadow-sm cursor-pointer transition ${
-                                isPlayingFull ? 'bg-rose-600 hover:bg-rose-700' : 'bg-indigo-600 hover:bg-indigo-700'
+                                isPlayingFull ? 'bg-slate-900 hover:bg-slate-800' : 'bg-red-600 hover:bg-red-700'
                             }`}
                         >
                             {isPlayingFull ? <Square size={14} fill="currentColor" /> : <Play size={14} fill="currentColor" />}
@@ -503,21 +503,21 @@ export default function OxfordConversationStudio({
     return (
         <div className="mx-auto max-w-5xl px-4 pt-6 space-y-5">
             {/* Oxford Header Banner */}
-            <div className="bg-gradient-to-br from-slate-950 via-blue-950 to-indigo-950 rounded-3xl p-5 sm:p-6 text-white shadow-lg flex flex-wrap items-center justify-between gap-4">
+            <div className="bg-gradient-to-br from-slate-950 via-red-950/90 to-slate-900 rounded-3xl p-5 sm:p-6 text-white shadow-lg border border-red-900/50 flex flex-wrap items-center justify-between gap-4">
                 <div>
-                    <span className="inline-flex items-center gap-1 rounded-full bg-sky-400/20 border border-sky-300/40 px-3 py-0.5 text-[10px] font-black text-sky-200">
+                    <span className="inline-flex items-center gap-1 rounded-full bg-red-600 border border-red-400/50 px-3 py-0.5 text-[11px] font-black text-white">
                         🎓 OXFORD CONVERSATIONS · বাংলা ব্যাখ্যাসহ
                     </span>
-                    <h2 className="text-xl sm:text-2xl font-black mt-1.5">
-                        Oxford বাস্তব সংলাপ ও লাইন-বাই-লাইন বাংলা বিশ্লেষণ
+                    <h2 className="text-xl sm:text-2xl font-black mt-2 border-l-4 border-red-500 pl-3">
+                        Oxford বাস্তব সংলাপ ও <span className="text-red-400">লাইন-বাই-লাইন বাংলা বিশ্লেষণ</span>
                     </h2>
-                    <p className="text-xs sm:text-sm text-slate-300 mt-1 max-w-2xl">
+                    <p className="text-xs sm:text-sm text-slate-200 mt-1.5 max-w-2xl">
                         প্রতিটি সংলাপের সাথে ব্রিটিশ Audio, বাংলা অর্থ, <strong>“কেন এভাবে বলল?”</strong> নোট, Roleplay Mic Practice এবং ব্যবহার Quiz রয়েছে।
                     </p>
                 </div>
                 <Link
                     href="/dashboard/spoken-english/headway"
-                    className="px-4 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/20 text-xs font-black shrink-0"
+                    className="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-700 border border-red-400/50 text-white text-xs font-black shrink-0 shadow-sm"
                 >
                     🎧 Headway 4B Audio Lab ↗
                 </Link>

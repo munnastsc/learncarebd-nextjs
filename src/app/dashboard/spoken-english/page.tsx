@@ -439,7 +439,7 @@ export default function SpokenEnglishDashboard() {
                         <button
                             type="button"
                             onClick={() => openUnit(nextRecommendedUnit)}
-                            className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 font-black text-xs sm:text-sm shadow-lg shadow-emerald-950/40 cursor-pointer active:scale-95 transition shrink-0"
+                            className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-red-600 hover:bg-red-700 text-white font-black text-xs sm:text-sm shadow-lg shadow-red-950/50 border border-red-400/40 cursor-pointer active:scale-95 transition shrink-0"
                         >
                             <Play size={16} fill="currentColor" />
                             পড়া চালিয়ে যান: Unit {nextRecommendedUnit.unitNumber}
@@ -480,7 +480,7 @@ export default function SpokenEnglishDashboard() {
                         type="button"
                         onClick={() => setActiveView('path')}
                         className={`shrink-0 lg:shrink py-2 sm:py-2.5 px-3 lg:px-2 rounded-xl text-xs font-black whitespace-nowrap transition cursor-pointer ${
-                            activeView === 'path' ? 'bg-slate-900 text-white shadow-xs' : 'text-slate-600 hover:bg-slate-50'
+                            activeView === 'path' ? 'bg-red-600 text-white shadow-sm shadow-red-600/25' : 'text-slate-600 hover:bg-red-50 hover:text-red-700'
                         }`}
                     >
                         🎓 {curriculumTotals.units} Modules
@@ -555,27 +555,30 @@ export default function SpokenEnglishDashboard() {
             {activeView === 'path' && (
                 <div id="curriculum-path" className="mx-auto max-w-6xl px-4 pt-6 space-y-5">
                     {/* Specialization Progress + Digital/Hardcopy Certificate Banner */}
-                    <div className="rounded-3xl border border-indigo-200 bg-white p-5 sm:p-6 shadow-2xs flex flex-col gap-4">
+                    <div className="rounded-3xl border border-red-200 border-l-4 border-l-red-600 bg-white p-5 sm:p-6 shadow-sm flex flex-col gap-4">
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                             <div className="flex items-start gap-3.5 min-w-0 flex-1">
-                                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-indigo-600 to-blue-700 text-white flex items-center justify-center shrink-0 shadow-sm">
+                                <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-red-600 to-rose-700 text-white flex items-center justify-center shrink-0 shadow-sm">
                                     <Award size={24} />
                                 </div>
                                 <div className="min-w-0 flex-1">
                                     <div className="flex items-center gap-2 flex-wrap">
-                                        <span className="px-3 py-0.5 rounded-full bg-indigo-50 border border-indigo-200 text-indigo-800 text-xs font-black uppercase">
-                                            Professional Spoken Specialization · 5 Courses
+                                        <span className="px-3 py-0.5 rounded-full bg-red-600 text-white text-[11px] font-black uppercase shadow-2xs">
+                                            Complete Course Path · ৫টি লেভেল (A1–C1)
                                         </span>
-                                        <span className="text-xs sm:text-sm font-black text-emerald-700">
-                                            {cefrStats.ALL.completed}/{cefrStats.ALL.total} Modules ({cefrStats.ALL.pct}%)
+                                        <span className="text-xs sm:text-sm font-black text-red-700">
+                                            অগ্রগতি: {cefrStats.ALL.completed}/{cefrStats.ALL.total} Modules ({cefrStats.ALL.pct}%)
                                         </span>
                                     </div>
-                                    <h2 className="text-base sm:text-xl font-black text-slate-900 mt-1.5 leading-snug">
-                                        Complete Spoken English Course (A1 → C1) + Verified Certificate
+                                    <h2 className="text-lg sm:text-2xl font-black text-slate-950 mt-2 leading-snug border-l-4 border-red-600 pl-3">
+                                        শূন্য থেকে স্পোকেন <span className="text-red-600">(A1 → C1)</span> + Verified Certificate
                                     </h2>
+                                    <p className="text-xs font-bold text-slate-600 mt-1 pl-4">
+                                        👉 কীভাবে শিখবেন: ১) বাম থেকে কোর্স লেভেল বেছে নিন → ২) নিচের যেকোনো Module-এ Click করে ৬ ধাপে শিখুন
+                                    </p>
                                     <div className="w-full max-w-xl h-2.5 rounded-full bg-slate-100 overflow-hidden mt-2.5">
                                         <div
-                                            className="h-full bg-gradient-to-r from-indigo-600 via-blue-600 to-emerald-500 rounded-full transition-all"
+                                            className="h-full bg-gradient-to-r from-red-600 via-rose-500 to-emerald-500 rounded-full transition-all"
                                             style={{ width: `${cefrStats.ALL.pct}%` }}
                                         />
                                     </div>
@@ -626,22 +629,22 @@ export default function SpokenEnglishDashboard() {
                     </div>
 
                     {/* Phase 0 Reserved Banner (Phonics, Phonetics & Sounds untouched for trainer audio) */}
-                    <div className="rounded-2xl border border-amber-200 bg-amber-50/70 p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-3">
+                    <div className="rounded-2xl border-2 border-red-200 border-l-4 border-l-red-600 bg-white p-3.5 sm:p-4 shadow-2xs flex flex-wrap items-center justify-between gap-3">
                         <div className="flex items-start gap-3">
-                            <span className="w-9 h-9 rounded-xl bg-rose-100 border border-rose-300 text-rose-800 flex items-center justify-center text-base shrink-0">
+                            <span className="w-10 h-10 rounded-xl bg-red-600 text-white flex items-center justify-center text-base shrink-0 shadow-xs">
                                 🔤
                             </span>
                             <div>
                                 <div className="flex items-center gap-2 flex-wrap">
-                                    <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-rose-200/80 text-rose-950">
-                                        Step 1 · Starter ৩-প্যাকেজ
+                                    <span className="text-[11px] font-black uppercase px-2.5 py-0.5 rounded-full bg-red-600 text-white">
+                                        STEP 1 · আগে ভিত্তি গড়ুন
                                     </span>
-                                    <h3 className="text-xs sm:text-sm font-black text-slate-900">
-                                        Phonics ৪ বই, ৪৪ IPA Phonetics ও How to Read English
+                                    <h3 className="text-sm sm:text-base font-black text-slate-950">
+                                        Phonics ৪ বই, <span className="text-red-600">৪৪ IPA Phonetics</span> ও How to Read English
                                     </h3>
                                 </div>
-                                <p className="text-[11px] text-slate-700 mt-0.5">
-                                    অক্ষর, ধ্বনি ও ইংরেজি পড়া দুর্বল হলে আগে এই ৩টি স্টার্টার প্যাকেজ দেখে তারপর Unit 1 শুরু করুন।
+                                <p className="text-xs font-semibold text-slate-600 mt-1">
+                                    অক্ষর, ধ্বনি ও ইংরেজি রিডিং পড়ায় দুর্বলতা থাকলে আগে এই ৩টি স্টার্টার প্যাকেজ দেখে তারপর Unit 1 শুরু করুন।
                                 </p>
                             </div>
                         </div>
@@ -676,19 +679,21 @@ export default function SpokenEnglishDashboard() {
                     {/* Coursera Two-Pane Layout: Left Sticky Course Track Outline + Right Active Course Modules */}
                     <div className="grid grid-cols-1 lg:grid-cols-[290px_minmax(0,1fr)] gap-5 items-start">
                         {/* Left Course Navigation Rail */}
-                        <aside className="w-full min-w-0 bg-white rounded-3xl border border-slate-200 p-3.5 shadow-2xs lg:sticky lg:top-20 space-y-2">
-                            <div className="flex items-center justify-between px-1 pb-1 border-b border-slate-100">
-                                <span className="text-[11px] font-black uppercase tracking-wider text-slate-500">
-                                    Course Outline (A1–C1)
+                        <aside className="w-full min-w-0 bg-white rounded-3xl border border-red-200 p-3.5 shadow-sm lg:sticky lg:top-20 space-y-2.5">
+                            <div className="flex items-center justify-between px-1 pb-2 border-b border-red-100">
+                                <span className="text-xs font-black uppercase tracking-wider text-red-700 border-l-4 border-red-600 pl-2">
+                                    Course লেভেল (A1–C1)
                                 </span>
                                 <button
                                     type="button"
                                     onClick={() => setSelectedCefr('ALL')}
-                                    className={`text-[11px] font-black cursor-pointer ${
-                                        selectedCefr === 'ALL' ? 'text-indigo-700 underline' : 'text-slate-500 hover:text-indigo-600'
+                                    className={`text-[11px] font-black cursor-pointer px-2 py-0.5 rounded-full transition ${
+                                        selectedCefr === 'ALL'
+                                            ? 'bg-red-600 text-white'
+                                            : 'text-red-700 bg-red-50 hover:bg-red-100'
                                     }`}
                                 >
-                                    সব ১০০ দেখুন
+                                    সব ১০০টি দেখুন
                                 </button>
                             </div>
 
@@ -703,22 +708,22 @@ export default function SpokenEnglishDashboard() {
                                             onClick={() => setSelectedCefr(lvl.id)}
                                             className={`shrink-0 lg:w-full text-left rounded-2xl border p-3 transition cursor-pointer ${
                                                 active
-                                                    ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
-                                                    : 'bg-[#FAF9F6] text-slate-800 border-slate-200 hover:border-indigo-300'
+                                                    ? 'bg-red-600 text-white border-red-700 shadow-md shadow-red-600/20'
+                                                    : 'bg-[#FAF9F6] text-slate-800 border-slate-200 hover:border-red-300 hover:bg-red-50/30'
                                             }`}
                                         >
                                             <div className="flex items-center justify-between gap-2">
-                                                <span className={`text-[10px] font-black ${active ? 'text-emerald-300' : 'text-indigo-700'}`}>
+                                                <span className={`text-[11px] font-black ${active ? 'text-amber-200' : 'text-red-700'}`}>
                                                     COURSE {idx + 1} · {lvl.id}
                                                 </span>
-                                                <span className={`text-[10px] font-black ${active ? 'text-amber-300' : 'text-slate-500'}`}>
+                                                <span className={`text-[10px] font-black ${active ? 'text-white' : 'text-slate-600'}`}>
                                                     {st.completed}/{st.total} ({st.pct}%)
                                                 </span>
                                             </div>
                                             <p className="text-xs font-black mt-0.5 leading-snug line-clamp-1">{lvl.titleBn}</p>
-                                            <div className={`w-full h-1.5 rounded-full mt-2 overflow-hidden ${active ? 'bg-white/20' : 'bg-slate-200'}`}>
+                                            <div className={`w-full h-1.5 rounded-full mt-2 overflow-hidden ${active ? 'bg-white/25' : 'bg-slate-200'}`}>
                                                 <div
-                                                    className={`h-full rounded-full ${active ? 'bg-emerald-400' : 'bg-indigo-600'}`}
+                                                    className={`h-full rounded-full ${active ? 'bg-white' : 'bg-red-600'}`}
                                                     style={{ width: `${st.pct}%` }}
                                                 />
                                             </div>
@@ -746,20 +751,24 @@ export default function SpokenEnglishDashboard() {
                                 const stat = cefrStats[lvlMeta.id];
                                 return (
                                     <section key={lvlMeta.id} className="space-y-3">
-                                        <div className={`rounded-3xl border ${lvlMeta.border} bg-white p-4 sm:p-5 shadow-2xs flex flex-wrap items-center justify-between gap-3`}>
-                                            <div>
-                                                <span className={`text-xs font-black ${lvlMeta.accentText}`}>{lvlMeta.badge}</span>
-                                                <h2 className="text-lg sm:text-xl font-black text-slate-900 mt-0.5">{lvlMeta.titleBn}</h2>
-                                                <p className="text-xs text-slate-600 mt-0.5">{lvlMeta.subtitleBn}</p>
+                                        <div className="rounded-3xl border border-red-200 border-l-4 border-l-red-600 bg-white p-4 sm:p-5 shadow-sm flex flex-wrap items-center justify-between gap-4">
+                                            <div className="min-w-0 flex-1">
+                                                <span className="inline-flex items-center px-3 py-0.5 rounded-full bg-red-600 text-white text-[11px] font-black shadow-2xs">
+                                                    {lvlMeta.badge}
+                                                </span>
+                                                <h2 className="text-xl sm:text-2xl font-black text-slate-950 mt-2 leading-snug">
+                                                    {lvlMeta.titleBn}
+                                                </h2>
+                                                <p className="text-xs sm:text-sm font-semibold text-slate-600 mt-1">{lvlMeta.subtitleBn}</p>
                                             </div>
-                                            <div className="min-w-[140px]">
-                                                <div className="flex justify-between text-[11px] font-extrabold text-slate-600 mb-1">
+                                            <div className="min-w-[175px] rounded-2xl bg-rose-50/70 border border-red-200 p-3">
+                                                <div className="flex items-center justify-between gap-3 text-xs font-black text-slate-800 mb-1.5">
                                                     <span>Course অগ্রগতি</span>
-                                                    <span>{stat.completed}/{stat.total} ({stat.pct}%)</span>
+                                                    <span className="text-red-700">{stat.completed}/{stat.total} ({stat.pct}%)</span>
                                                 </div>
-                                                <div className="w-full h-2 rounded-full bg-slate-100 overflow-hidden">
+                                                <div className="w-full h-2.5 rounded-full bg-white border border-red-100 overflow-hidden">
                                                     <div
-                                                        className={`h-full bg-gradient-to-r ${lvlMeta.accentBg} rounded-full transition-all`}
+                                                        className="h-full bg-gradient-to-r from-red-600 to-rose-500 rounded-full transition-all"
                                                         style={{ width: `${stat.pct}%` }}
                                                     />
                                                 </div>
@@ -775,12 +784,12 @@ export default function SpokenEnglishDashboard() {
                                                 return (
                                                     <div
                                                         key={unit.id}
-                                                        className={`rounded-2xl border p-4 transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 ${
+                                                        className={`rounded-2xl border border-l-4 p-4 transition flex flex-col sm:flex-row sm:items-center justify-between gap-3 ${
                                                             isDone
-                                                                ? 'bg-emerald-50/40 border-emerald-200 shadow-2xs'
+                                                                ? 'bg-emerald-50/40 border-emerald-200 border-l-emerald-600 shadow-2xs'
                                                                 : unlocked
-                                                                    ? 'bg-white border-slate-200 hover:border-indigo-300 shadow-2xs'
-                                                                    : 'bg-slate-50/80 border-slate-200/80'
+                                                                    ? 'bg-white border-slate-200 border-l-red-600 hover:border-red-300 shadow-2xs'
+                                                                    : 'bg-slate-50/90 border-slate-200 border-l-slate-400'
                                                         }`}
                                                     >
                                                         <div className="flex items-start gap-3 min-w-0">
@@ -788,34 +797,34 @@ export default function SpokenEnglishDashboard() {
                                                                 isDone
                                                                     ? 'bg-emerald-600 text-white'
                                                                     : unlocked
-                                                                        ? 'bg-indigo-50 border border-indigo-200 text-indigo-800'
-                                                                        : 'bg-slate-200 text-slate-500'
+                                                                        ? 'bg-red-600 text-white shadow-xs'
+                                                                        : 'bg-slate-200 text-slate-600'
                                                             }`}>
                                                                 {isDone ? <CheckCircle2 size={18} /> : unit.unitNumber}
                                                             </div>
                                                             <div className="min-w-0">
                                                                 <div className="flex items-center gap-2 flex-wrap">
-                                                                    <span className="text-[10px] font-black uppercase text-indigo-600">
+                                                                    <span className="text-[11px] font-black uppercase px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200">
                                                                         Module {unit.unitNumber} · {unit.trackBadge}
                                                                     </span>
                                                                     {!unlocked ? (
-                                                                        <span className="inline-flex items-center gap-1 text-[10px] font-black text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full">
+                                                                        <span className="inline-flex items-center gap-1 text-[10px] font-black text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full">
                                                                             <Lock size={10} /> Pro
                                                                         </span>
                                                                     ) : !isDone ? (
                                                                         <span className="text-[10px] font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">
-                                                                            {unit.isFreePreview ? 'ফ্রি Preview' : 'Unlocked'}
+                                                                            {unit.isFreePreview ? '✓ ফ্রি Preview' : 'Unlocked'}
                                                                         </span>
                                                                     ) : null}
                                                                 </div>
-                                                                <h3 className="text-sm sm:text-base font-black text-slate-900 mt-0.5 leading-snug">
+                                                                <h3 className="text-base sm:text-lg font-black text-slate-950 mt-1 leading-snug">
                                                                     {unit.titleBn}
                                                                 </h3>
-                                                                <p className="text-xs text-slate-600 mt-0.5 leading-relaxed">
+                                                                <p className="text-xs font-medium text-slate-600 mt-0.5 leading-relaxed">
                                                                     {unit.subtitleBn}
                                                                 </p>
-                                                                <div className="flex flex-wrap gap-1.5 mt-2 text-[10px] font-bold text-slate-500">
-                                                                    <span className="px-2 py-0.5 rounded-md bg-indigo-50 border border-indigo-200 text-indigo-800">📘 Lecture Sheet</span>
+                                                                <div className="flex flex-wrap gap-1.5 mt-2 text-[10px] font-bold text-slate-600">
+                                                                    <span className="px-2 py-0.5 rounded-md bg-red-50 border border-red-200 text-red-800">📘 Lecture Sheet</span>
                                                                     <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">📖 ২০ শব্দ</span>
                                                                     <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">🧩 ২৫ বাক্য+Typing</span>
                                                                     <span className="px-2 py-0.5 rounded-md bg-[#FAF9F6] border border-slate-200">📝 ৪০ Quiz</span>
@@ -831,12 +840,12 @@ export default function SpokenEnglishDashboard() {
                                                             <button
                                                                 type="button"
                                                                 onClick={() => openUnit(unit)}
-                                                                className={`flex-1 sm:w-40 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-black transition cursor-pointer active:scale-95 ${
+                                                                className={`flex-1 sm:w-44 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs font-black transition cursor-pointer active:scale-95 ${
                                                                     unlocked
                                                                         ? isDone
-                                                                            ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
-                                                                            : 'bg-slate-900 hover:bg-indigo-600 text-white'
-                                                                        : 'bg-amber-100 hover:bg-amber-200 text-amber-900'
+                                                                            ? 'bg-emerald-600 hover:bg-emerald-700 text-white shadow-xs'
+                                                                            : 'bg-red-600 hover:bg-red-700 text-white shadow-sm shadow-red-600/20'
+                                                                        : 'bg-amber-100 hover:bg-amber-200 text-amber-950 border border-amber-300'
                                                                 }`}
                                                             >
                                                                 {unlocked ? (
@@ -853,7 +862,7 @@ export default function SpokenEnglishDashboard() {
                                                             <Link
                                                                 href={unit.deepLabHref}
                                                                 title={unit.deepLabLabel}
-                                                                className="px-3 py-2 rounded-xl border border-slate-200 bg-[#FAF9F6] hover:bg-indigo-50 text-indigo-700 text-[11px] font-black text-center shrink-0"
+                                                                className="px-3 py-2 rounded-xl border border-red-200 bg-rose-50/40 hover:bg-red-50 text-red-700 text-[11px] font-black text-center shrink-0 transition"
                                                             >
                                                                 সম্পূরক Lab ↗
                                                             </Link>
@@ -913,11 +922,13 @@ export default function SpokenEnglishDashboard() {
                     <div className="bg-white rounded-3xl border border-slate-200 p-5 sm:p-7 shadow-sm space-y-5">
                         <div className="flex flex-wrap items-center justify-between gap-3">
                             <div>
-                                <span className="bg-teal-100 text-teal-800 text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full">
+                                <span className="bg-red-600 text-white text-[10px] font-black uppercase px-2.5 py-0.5 rounded-full">
                                     DAILY CHALLENGE
                                 </span>
-                                <h2 className="text-xl font-black text-slate-900 mt-1">আজকের Daily Speaking Mission</h2>
-                                <p className="text-xs text-slate-500">প্রতিটি Mission শেষ করলে +২৫ XP ও Daily Streak বজায় থাকবে</p>
+                                <h2 className="text-xl font-black text-slate-950 mt-2 border-l-4 border-red-600 pl-3">
+                                    আজকের <span className="text-red-600">Daily Speaking Mission</span>
+                                </h2>
+                                <p className="text-xs text-slate-600 mt-1 pl-4">প্রতিটি Mission শেষ করলে +২৫ XP ও Daily Streak বজায় থাকবে</p>
                             </div>
                             <span className="text-sm font-black text-teal-700">{completedMissionCount}/{dailyMissions.length} সম্পন্ন</span>
                         </div>
@@ -991,7 +1002,12 @@ export default function SpokenEnglishDashboard() {
                         if (items.length === 0) return null;
                         return (
                             <section key={grp.group} className="space-y-3">
-                                <h2 className="text-base sm:text-lg font-black text-slate-900 px-1">{grp.group}</h2>
+                                <h2 className="text-lg sm:text-xl font-black text-slate-950 border-l-4 border-red-600 pl-3 flex items-center gap-2">
+                                    <span>{grp.group}</span>
+                                    <span className="text-[11px] font-black px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-200">
+                                        {items.length} Lab
+                                    </span>
+                                </h2>
                                 <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
                                     {items.map((item) => (
                                         <Link
@@ -1074,7 +1090,7 @@ export default function SpokenEnglishDashboard() {
                         type="button"
                         onClick={() => setActiveView('path')}
                         className={`flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-extrabold cursor-pointer ${
-                            activeView === 'path' ? 'bg-slate-900 text-white' : 'text-slate-500'
+                            activeView === 'path' ? 'bg-red-600 text-white shadow-xs' : 'text-slate-600'
                         }`}
                     >
                         <span className="text-base leading-none mb-0.5">🎓</span>

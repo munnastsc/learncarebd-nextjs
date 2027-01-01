@@ -326,13 +326,15 @@ export default function SpokenPracticeArena({
     return (
         <div className="mx-auto max-w-5xl px-4 pt-6 space-y-5">
             {/* Arena Summary Banner */}
-            <div className="bg-gradient-to-br from-indigo-950 via-slate-900 to-teal-950 rounded-3xl p-5 sm:p-6 text-white shadow-lg flex flex-wrap items-center justify-between gap-4">
+            <div className="bg-gradient-to-br from-slate-950 via-red-950/90 to-slate-900 rounded-3xl p-5 sm:p-6 text-white shadow-lg border border-red-900/50 flex flex-wrap items-center justify-between gap-4">
                 <div>
-                    <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 px-2.5 py-0.5 text-[10px] font-black text-emerald-300">
+                    <span className="inline-flex items-center gap-1 rounded-full bg-red-600 border border-red-400/50 px-3 py-0.5 text-[11px] font-black text-white">
                         ⚡ UNLIMITED PRACTICE STUDIO
                     </span>
-                    <h2 className="text-xl sm:text-2xl font-black mt-1.5">Mega Practice এরিনা (৭টি মজার গেম ও Live Mode)</h2>
-                    <p className="text-xs text-slate-300 mt-1">
+                    <h2 className="text-xl sm:text-2xl font-black mt-2 border-l-4 border-red-500 pl-3">
+                        Mega Practice <span className="text-red-400">এরিনা</span> (৭টি মজার গেম ও Live Mode)
+                    </h2>
+                    <p className="text-xs sm:text-sm text-slate-200 mt-1.5">
                         মোট ভান্ডার: {fullPool.tiles.length}টি বাক্য সাজানো · {fullPool.quizzes.length}টি Quiz · {fullPool.vocab.length}টি শব্দ Card · {fullPool.speaking.length}টি Speaking + Dictation + ১২ Tense ফ্লিপ
                     </p>
                 </div>
