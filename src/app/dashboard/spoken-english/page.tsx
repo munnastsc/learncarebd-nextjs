@@ -388,19 +388,18 @@ export default function SpokenEnglishDashboard() {
             <Navbar dark />
 
             {/* Hero Academy Header */}
-            <div className="bg-gradient-to-br from-slate-950 via-indigo-950 to-teal-950 px-3 sm:px-8 py-6 sm:py-10 text-white relative overflow-hidden">
-                <div className="absolute top-0 right-0 w-80 h-80 bg-teal-500/10 rounded-full blur-3xl pointer-events-none" />
+            <div className="bg-slate-900 px-3 sm:px-8 py-6 sm:py-9 text-white relative overflow-hidden border-b border-slate-800">
                 <div className="mx-auto max-w-5xl relative z-10 space-y-5">
                     <div className="flex flex-wrap items-center justify-between gap-3">
                         <div className="flex items-center gap-2 flex-wrap">
-                            <Link href="/" className="inline-flex items-center gap-1 text-xs text-teal-300 hover:underline font-bold">
+                            <Link href="/" className="inline-flex items-center gap-1 text-xs text-slate-300 hover:text-white font-semibold">
                                 <ArrowLeft size={14} /> হোম
                             </Link>
-                            <span className="text-slate-500">·</span>
-                            <span className={`rounded-full px-3 py-0.5 text-[10px] font-black uppercase tracking-wider border ${
+                            <span className="text-slate-600">·</span>
+                            <span className={`rounded-full px-3 py-0.5 text-[11px] font-semibold border ${
                                 isTrial
-                                    ? 'bg-amber-500/15 border-amber-400/40 text-amber-300'
-                                    : 'bg-emerald-500/20 border-emerald-400/40 text-emerald-300'
+                                    ? 'bg-white/10 border-white/15 text-slate-200'
+                                    : 'bg-emerald-500/15 border-emerald-400/30 text-emerald-300'
                             }`}>
                                 {isTrial ? 'Free Preview (A1 Units 1–2)' : `✓ Active Pro (${plan || 'Spoken A1–C1'})`}
                             </span>
@@ -409,14 +408,14 @@ export default function SpokenEnglishDashboard() {
                             {isTrial && (
                                 <Link
                                     href="/dashboard/payment?plan=spoken"
-                                    className="px-3.5 py-1.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 text-xs font-black shadow-md hover:brightness-105 transition"
+                                    className="px-3.5 py-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold shadow-xs transition"
                                 >
                                     🔓 সম্পূর্ণ A1–C1 Unlock (৳১৯৯)
                                 </Link>
                             )}
                             <Link
                                 href="/dashboard"
-                                className="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-bold transition"
+                                className="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-semibold transition"
                             >
                                 IELTS Hub ↗
                             </Link>
@@ -425,23 +424,21 @@ export default function SpokenEnglishDashboard() {
 
                     <div className="flex flex-col md:flex-row md:items-end justify-between gap-5">
                         <div>
-                            <h1 className="text-2xl sm:text-4xl font-black leading-tight">
+                            <h1 className="text-2xl sm:text-3xl font-bold leading-tight text-white">
                                 LearnCare Spoken Academy{' '}
-                                <span className="bg-gradient-to-r from-emerald-400 via-teal-300 to-amber-300 bg-clip-text text-transparent">
-                                    (A1 → C1)
-                                </span>
+                                <span className="text-rose-400">(A1 → C1)</span>
                             </h1>
-                            <p className="mt-2 text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed">
-                                {curriculumTotals.units}টি সম্পূর্ণ Module · ১০০টি পূর্ণাঙ্গ Lecture Sheet · ১০,০০০+ Interactive Practice (প্রতি Module-এ ২০ শব্দ + ১ Lecture Sheet + ২৫ বাক্য/Typing + ৪০ Quiz + ১৫ Speaking), সাথে Preposition ১০০ Visual Sheet ও ১০০ Native Expression।
+                            <p className="mt-2 text-xs sm:text-sm text-slate-300 max-w-xl leading-relaxed">
+                                {curriculumTotals.units}টি গাইডেড Module, ১০০টি Lecture Sheet ও ১০,০০০+ Interactive Practice।
                             </p>
                         </div>
 
                         <button
                             type="button"
                             onClick={() => openUnit(nextRecommendedUnit)}
-                            className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-red-600 hover:bg-red-700 text-white font-black text-xs sm:text-sm shadow-lg shadow-red-950/50 border border-red-400/40 cursor-pointer active:scale-95 transition shrink-0"
+                            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold text-xs sm:text-sm shadow-sm cursor-pointer active:scale-95 transition shrink-0"
                         >
-                            <Play size={16} fill="currentColor" />
+                            <Play size={15} fill="currentColor" />
                             পড়া চালিয়ে যান: Unit {nextRecommendedUnit.unitNumber}
                         </button>
                     </div>

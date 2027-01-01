@@ -69,6 +69,24 @@ img, video, svg, iframe {
   display: none;
 }
 
+/* Clean editorial typography & surface polish for all Spoken Academy pages */
+.spoken-pro-theme .font-black,
+.spoken-pro-theme .font-extrabold {
+  font-weight: 700;
+}
+
+.spoken-pro-theme h1,
+.spoken-pro-theme h2,
+.spoken-pro-theme h3 {
+  letter-spacing: -0.012em;
+  line-height: 1.38;
+}
+
+.spoken-pro-theme p,
+.spoken-pro-theme li {
+  line-height: 1.68;
+}
+
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;

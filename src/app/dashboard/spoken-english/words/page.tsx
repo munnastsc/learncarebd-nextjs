@@ -300,33 +300,29 @@ export default function SpokenVocabPage() {
     };
 
     return (
-        <div className="min-h-screen bg-[#f8fafc]">
+        <div className="min-h-screen bg-[#FAF9F6]">
             {/* Header Banner */}
-            <div className="bg-gradient-to-br from-slate-900 via-teal-950 to-indigo-950 px-4 sm:px-6 py-6 sm:py-8 text-white relative">
+            <div className="bg-slate-900 px-4 sm:px-6 py-6 sm:py-8 text-white border-b border-slate-800">
                 <div className="mx-auto max-w-5xl">
-                    <Link href="/dashboard/spoken-english" className="inline-flex items-center gap-1.5 text-xs text-teal-300 hover:underline mb-4 font-semibold">
-                        <ArrowLeft size={14} /> Back to Spoken Hub
+                    <Link href="/dashboard/spoken-english" className="inline-flex items-center gap-1.5 text-xs text-slate-300 hover:text-white mb-3 font-semibold">
+                        <ArrowLeft size={14} /> Spoken Hub-এ ফিরুন
                     </Link>
-                    <span className="flex items-center gap-1.5 rounded-full border border-teal-500/30 bg-teal-500/10 px-3 py-1 text-[10px] font-black uppercase tracking-widest text-teal-300 mb-3 w-fit">
-                        <Sparkles size={10} />
-                        WORD & FLUENCY BUILDER
-                    </span>
-                    <h1 className="text-2xl font-black lg:text-4xl leading-tight">
-                        Vocabulary & Parts of Speech
+                    <h1 className="text-2xl sm:text-3xl font-bold leading-tight">
+                        Vocabulary &amp; Parts of Speech (3,600+ Words)
                     </h1>
-                    <p className="mt-2 text-xs text-slate-300 max-w-xl leading-relaxed">
-                        Learn phrasal verbs, prepositions, conjunctions, and important words with real Oxford pronunciation sound and interactive practice tests.
+                    <p className="mt-1.5 text-xs sm:text-sm text-slate-300 max-w-xl leading-relaxed">
+                        Phrasal Verbs, Verbs (V1–V5), Nouns, Adjectives ও Prepositions — ব্রিটিশ অডিও ও কুইজসহ।
                     </p>
                 </div>
             </div>
 
             {/* Main Area */}
-            <div className="mx-auto max-w-5xl px-4 sm:px-6 py-6 sm:py-8">
-                {/* 3D Parts of Speech Visual Guide Banner */}
-                <div className="mb-6 rounded-3xl bg-gradient-to-r from-indigo-900 via-violet-900 to-slate-900 text-white p-4 sm:p-5 shadow-md flex flex-wrap items-center justify-between gap-3">
-                    <div className="space-y-1 max-w-2xl">
-                        <span className="inline-block rounded-full bg-amber-400/20 border border-amber-300/40 px-2.5 py-0.5 text-xs font-black text-amber-200">
-                            🧊 নতুন: 3D Visual POS Academy + Word Mark Lab
+            <div className="mx-auto max-w-5xl px-4 sm:px-6 py-6 space-y-5">
+                {/* Clean Inline POS Academy Bar */}
+                <div className="rounded-2xl bg-white border border-slate-200 p-4 shadow-2xs flex flex-wrap items-center justify-between gap-3">
+                    <div className="space-y-0.5 max-w-2xl">
+                        <span className="text-[11px] font-bold text-rose-600 uppercase tracking-wide">
+                            🧊 3D Visual POS Academy + Word Mark Lab
                         </span>
                         <h2 className="text-base sm:text-lg font-black">
                             Word ও Sentence দেখেই Parts of Speech চিনুন + হাতেকলমে Word Mark করে Practice করুন!

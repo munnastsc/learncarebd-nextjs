@@ -323,20 +323,20 @@ export default function SpokenEnglishPage() {
     const overallPct = totalTracks ? Math.round((completedTracks / totalTracks) * 100) : 0;
 
     return (
-        <div className="min-h-screen bg-gradient-to-br from-slate-50 to-teal-50/30">
+        <div className="min-h-screen bg-[#FAF9F6]">
             <audio ref={recordedAudioRef} />
             <audio ref={vocabAudioRef} onEnded={() => setPlayingVocab(null)} />
 
             {/* Header */}
-            <div className="border-b border-slate-200 bg-white px-5 py-4 shadow-sm">
+            <div className="border-b border-slate-200 bg-white px-5 py-4 shadow-2xs">
                 <div className="mx-auto flex max-w-5xl items-center justify-between flex-wrap gap-3">
                     <div className="flex items-center gap-3">
-                        <Link href="/dashboard/spoken-english" className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-600 transition">
+                        <Link href="/dashboard/spoken-english" className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-900 transition">
                             <ArrowLeft size={18} />
                         </Link>
                         <div>
-                            <h1 className="text-lg font-black text-slate-900">Spoken English Practice</h1>
-                            <p className="text-[11px] text-slate-500">New Headway Beginner · Dictation, Shadowing & Vocab</p>
+                            <h1 className="text-lg font-bold text-slate-900">Headway Audio Lab</h1>
+                            <p className="text-[11px] text-slate-500">New Headway · Dictation, Shadowing &amp; Vocab</p>
                         </div>
                     </div>
                     <div className="flex items-center gap-1.5 flex-wrap">
@@ -348,7 +348,7 @@ export default function SpokenEnglishPage() {
                             ['vocab', '📖 Vocab'],
                         ] as [Mode, string][]).map(([m, label]) => (
                             <button key={m} onClick={() => setMode(m)}
-                                className={`rounded-lg px-3 py-1.5 text-xs font-bold transition ${mode === m ? 'bg-teal-600 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}`}>
+                                className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${mode === m ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}`}>
                                 {label}
                             </button>
                         ))}

@@ -139,11 +139,11 @@ export default function PosMasteryPage() {
                             <ArrowLeft size={15} /> Spoken Hub
                         </Link>
                         <div className="min-w-0">
-                            <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 border border-indigo-200 px-2.5 py-0.5 text-xs font-black text-indigo-700">
-                                <Sparkles size={12} /> 3D Visual Parts of Speech Academy
+                            <span className="text-[11px] font-bold text-rose-600 uppercase tracking-wide">
+                                3D Visual POS Academy
                             </span>
-                            <h1 className="text-base sm:text-xl font-black text-slate-900 truncate">
-                                Parts of Speech — Word ও Sentence দেখে চেনার আধুনিক ও 3D গাইড
+                            <h1 className="text-base sm:text-lg font-bold text-slate-900 truncate">
+                                Parts of Speech — Word ও Sentence দেখে চেনার গাইড
                             </h1>
                         </div>
                     </div>
@@ -171,44 +171,36 @@ export default function PosMasteryPage() {
             </header>
 
             <main className="mx-auto max-w-6xl px-3 sm:px-6 pt-5 space-y-5 overflow-x-hidden">
-                {/* 3D Isometric Hero Showcase */}
-                <section className="rounded-3xl bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-900 text-white p-5 sm:p-7 shadow-xl grid lg:grid-cols-[1.1fr_0.9fr] gap-6 items-center">
+                {/* Clean Editorial Hero Showcase */}
+                <section className="rounded-2xl bg-slate-900 border border-slate-800 text-white p-5 sm:p-7 shadow-sm grid lg:grid-cols-[1.1fr_0.9fr] gap-6 items-center">
                     <div className="space-y-4">
                         <div className="flex flex-wrap gap-2">
-                            <span className="rounded-full bg-emerald-500/20 border border-emerald-400/40 px-3 py-1 text-xs font-black text-emerald-300">
-                                🗣️ Spoken English Fluency
-                            </span>
-                            <span className="rounded-full bg-sky-500/20 border border-sky-400/40 px-3 py-1 text-xs font-black text-sky-300">
-                                🏫 School / SSC / HSC / Job
-                            </span>
-                            <span className="rounded-full bg-amber-500/20 border border-amber-400/40 px-3 py-1 text-xs font-black text-amber-300">
-                                🎓 IELTS Band 7.5 – 8.5+
+                            <span className="rounded-full bg-white/10 border border-white/15 px-3 py-0.5 text-xs font-semibold text-slate-200">
+                                Spoken Fluency · SSC/HSC · IELTS 7.5+
                             </span>
                         </div>
 
-                        <h2 className="text-2xl sm:text-3xl font-black leading-tight">
-                            মুখস্থ নয় — চোখে দেখে ও Sentence-এর জায়গা বুঝেই চিনে নিন সব ৮টি Parts of Speech!
+                        <h2 className="text-2xl sm:text-3xl font-bold leading-snug">
+                            মুখস্থ নয় — দেখে ও Sentence Slot বুঝে চিনুন ৮টি Parts of Speech
                         </h2>
-                        <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                            দুটি সহজ আধুনিক পদ্ধতিতে যেকোনো অজানা Word-এর POS ধরুন:
-                            <strong className="text-white"> (১) Word-এর শেষের Suffix X-Ray দেখে</strong> এবং{' '}
-                            <strong className="text-white">(২) Sentence-এর কোন Slot-এ বসেছে তা দেখে</strong> — সাথে সাথে Click করে Word Mark করার লাইভ অনুশীলন!
+                        <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                            Suffix X-Ray এবং Sentence-এর জায়গা দেখে যেকোনো Word-এর POS ধরার সহজ পদ্ধতি ও লাইভ Word Mark অনুশীলন।
                         </p>
 
                         <div className="flex flex-wrap gap-2.5 pt-1">
                             <button
                                 type="button"
                                 onClick={() => setTab('mark-practice')}
-                                className="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-400 text-slate-950 font-black px-5 py-3 text-sm shadow-lg cursor-pointer hover:brightness-105 transition"
+                                className="inline-flex items-center gap-2 rounded-xl bg-red-600 hover:bg-red-700 text-white font-bold px-5 py-2.5 text-xs sm:text-sm shadow-xs cursor-pointer transition"
                             >
-                                <MousePointerClick size={17} /> Word Mark Exercise শুরু করুন ({WORD_MARK_DRILLS.length}টি)
+                                <MousePointerClick size={16} /> Word Mark Exercise ({WORD_MARK_DRILLS.length}টি)
                             </button>
                             <button
                                 type="button"
                                 onClick={() => setTab('sentence-method')}
-                                className="inline-flex items-center gap-2 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-black px-4 py-3 text-sm cursor-pointer transition"
+                                className="inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white font-semibold px-4 py-2.5 text-xs sm:text-sm cursor-pointer transition"
                             >
-                                <Eye size={16} /> Sentence X-Ray দেখুন
+                                <Eye size={15} /> Sentence X-Ray দেখুন
                             </button>
                         </div>
                     </div>
@@ -260,16 +252,11 @@ export default function PosMasteryPage() {
                                         key={p.key}
                                         type="button"
                                         onClick={() => setSelectedPillarKey(p.key)}
-                                        className={`group relative text-left rounded-3xl p-4 sm:p-5 transition-all duration-200 cursor-pointer border-2 ${
+                                        className={`group relative text-left rounded-2xl p-4 sm:p-5 transition cursor-pointer border ${
                                             selected
-                                                ? 'border-slate-900 bg-white -translate-y-1 shadow-xl'
-                                                : 'border-slate-200 bg-white hover:-translate-y-1 hover:shadow-lg'
+                                                ? 'border-slate-900 bg-white ring-1 ring-slate-900 shadow-sm'
+                                                : 'border-slate-200 bg-white hover:border-slate-300 hover:shadow-xs'
                                         }`}
-                                        style={{
-                                            boxShadow: selected
-                                                ? '0 14px 0 -4px rgba(15,23,42,0.12), 0 20px 30px -10px rgba(79,70,229,0.22)'
-                                                : '0 8px 0 -4px rgba(15,23,42,0.06)',
-                                        }}
                                     >
                                         <div className="flex items-center justify-between gap-2 mb-3">
                                             <div

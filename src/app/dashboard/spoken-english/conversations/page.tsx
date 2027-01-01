@@ -215,43 +215,43 @@ export default function SituationalConversationsPage() {
     const briefing = currentConv.briefing;
 
     return (
-        <div className="min-h-screen bg-gradient-to-b from-slate-50 via-teal-50/15 to-white py-8 px-4 sm:px-6 lg:px-8">
+        <div className="min-h-screen bg-[#FAF9F6] py-6 sm:py-8 px-4 sm:px-6 lg:px-8">
             <div className="max-w-7xl mx-auto space-y-6">
 
                 {/* Top Navigation & Status */}
                 <div className="flex items-center justify-between">
                     <Link
                         href="/dashboard/spoken-english"
-                        className="inline-flex items-center gap-2 text-xs font-bold text-slate-600 hover:text-teal-600 transition"
+                        className="inline-flex items-center gap-2 text-xs font-semibold text-slate-600 hover:text-slate-900 transition"
                     >
                         <ArrowLeft size={16} />
-                        <span>স্পোকেন English Dashboard-এ ফিরুন</span>
+                        <span>স্পোকেন Hub-এ ফিরুন</span>
                     </Link>
 
-                    <div className="flex items-center gap-3">
-                        <div className="flex items-center gap-1.5 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full text-xs font-black text-amber-700 shadow-xs">
-                            <Flame size={14} className="text-orange-500 fill-orange-500" />
+                    <div className="flex items-center gap-2.5">
+                        <div className="flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1 rounded-full text-xs font-bold text-slate-700 shadow-2xs">
+                            <Flame size={14} className="text-orange-500" />
                             <span>{xp} XP</span>
                         </div>
-                        <div className="flex items-center gap-1.5 bg-teal-50 border border-teal-200 px-3 py-1 rounded-full text-xs font-black text-teal-700 shadow-xs">
-                            <Trophy size={14} className="text-teal-600" />
-                            <span>{completedConvIds.length} / {SITUATIONAL_CONVERSATIONS.length} Complete</span>
+                        <div className="flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1 rounded-full text-xs font-bold text-slate-700 shadow-2xs">
+                            <Trophy size={14} className="text-emerald-600" />
+                            <span>{completedConvIds.length} / {SITUATIONAL_CONVERSATIONS.length}</span>
                         </div>
                     </div>
                 </div>
 
                 {/* Hero Header */}
-                <div className="rounded-3xl bg-gradient-to-br from-slate-900 via-teal-950 to-slate-900 p-6 sm:p-8 text-white shadow-xl relative overflow-hidden border border-teal-500/20">
-                    <div className="absolute right-0 top-0 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl pointer-events-none" />
+                <div className="rounded-2xl bg-slate-900 p-6 sm:p-8 text-white shadow-sm relative overflow-hidden border border-slate-800">
                     <div className="relative z-10 max-w-3xl">
-                        <span className="inline-flex items-center gap-1.5 rounded-full border border-teal-400/30 bg-teal-500/20 px-3.5 py-1 text-[11px] font-black uppercase tracking-wider text-teal-300 mb-3">
-                            <Sparkles size={12} /> 100% FREE · {SITUATIONAL_CONVERSATIONS.length} REAL-LIFE SITUATIONAL CONVERSATIONS
+                        <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3 py-0.5 text-[11px] font-bold text-slate-200 mb-3">
+                            <span className="w-1.5 h-1.5 rounded-full bg-red-500" />
+                            {SITUATIONAL_CONVERSATIONS.length} REAL-LIFE SITUATIONS · FREE
                         </span>
-                        <h1 className="text-2xl sm:text-4xl font-black tracking-tight leading-tight">
-                            Real-Life Conversation Lab: <span className="text-teal-400">{SITUATIONAL_CONVERSATIONS.length}টি বাস্তব পরিস্থিতি ও Live Dialogue</span>
+                        <h1 className="text-2xl sm:text-3xl font-bold leading-snug">
+                            Real-Life Conversation Lab
                         </h1>
                         <p className="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
-                            কফি শপ, হোটেল, রেস্তোরাঁ, ডাক্তারখানা, এয়ারপোর্ট, জব Interview, ব্যাংক, কেনাকাটা ও বন্ধুত্ব—প্রতিটি পরিস্থিতির দৃশ্যপট ব্যাখ্যা, চরিত্র ভূমিকা, চ্যাট বাবল Dialogue, উচ্চারণ ও Native ফ্রেজ।
+                            কফি শপ, হোটেল, ডাক্তারখানা, এয়ারপোর্ট, ইন্টারভিউ ও দৈনন্দিন কথোপকথনের লাইভ Dialogue ও Mic প্র্যাকটিস।
                         </p>
                     </div>
 

@@ -173,20 +173,20 @@ function AcademyLabsPortalContent() {
     return (
         <div className="min-h-screen bg-[#FAF9F6] font-sans pb-24 text-slate-900">
             {/* Top Sticky Header */}
-            <header className="sticky top-0 z-30 border-b border-red-100 bg-[#FAF9F6]/95 backdrop-blur-md px-4 sm:px-6 py-3">
+            <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/95 backdrop-blur-md px-4 sm:px-6 py-3">
                 <div className="mx-auto max-w-7xl flex flex-wrap items-center justify-between gap-3">
                     <div className="flex items-center gap-3 min-w-0">
                         <Link
                             href="/dashboard/spoken-english"
-                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:text-red-700 hover:border-red-300 transition shadow-2xs flex-shrink-0"
+                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-100 transition shrink-0"
                         >
                             <ArrowLeft size={14} />
                             <span>স্পোকেন হাব</span>
                         </Link>
-                        <div className="h-5 w-px bg-red-200/70 hidden sm:block" />
+                        <div className="h-5 w-px bg-slate-200 hidden sm:block" />
                         <div className="min-w-0">
-                            <p className="text-[11px] font-black uppercase tracking-wider text-red-600 flex items-center gap-1.5">
-                                <span className="inline-block w-2 h-2 rounded-full bg-red-600 animate-pulse" />
+                            <p className="text-[11px] font-bold uppercase tracking-wider text-rose-600 flex items-center gap-1.5">
+                                <span className="inline-block w-1.5 h-1.5 rounded-full bg-red-600" />
                                 <span>LearnCare Academy</span>
                             </p>
                             <h1 className="text-sm sm:text-base font-black text-slate-900 truncate">

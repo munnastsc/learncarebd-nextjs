@@ -235,39 +235,39 @@ export default function GrammarQuickPanel({
             {/* Context Hero Banner (used inside Spoken & IELTS Tabs) */}
             {!hideHero && context !== 'all' && (
                 <div
-                    className={`rounded-3xl p-5 sm:p-7 text-white shadow-md flex flex-col md:flex-row md:items-center justify-between gap-5 ${
+                    className={`rounded-2xl p-5 sm:p-7 text-white shadow-sm border border-slate-800 flex flex-col md:flex-row md:items-center justify-between gap-5 ${
                         isIelts
-                            ? 'bg-gradient-to-br from-slate-900 via-indigo-950 to-blue-900'
-                            : 'bg-gradient-to-br from-slate-900 via-teal-950 to-indigo-950'
+                            ? 'bg-slate-900'
+                            : 'bg-slate-900'
                     }`}
                 >
                     <div className="space-y-2 max-w-2xl">
-                        <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/20 px-3 py-0.5 text-[10px] font-black uppercase tracking-wider text-amber-300">
-                            <SpellCheck size={12} />
+                        <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/15 px-3 py-0.5 text-[11px] font-bold text-slate-200">
+                            <span className="w-1.5 h-1.5 rounded-full bg-red-500" />
                             {isIelts ? 'IELTS Band 7+ Grammar Engine' : 'Spoken English Grammar Engine'}
                         </span>
-                        <h2 className="text-xl sm:text-2xl font-black leading-snug">
+                        <h2 className="text-xl sm:text-2xl font-bold leading-snug">
                             {isIelts
                                 ? 'IELTS Writing ও Speaking-এর জন্য ধাপে ধাপে Grammar হাব'
                                 : 'মুখে ইংরেজি বলার জন্য ধাপে ধাপে সহজ Grammar ও বাক্য হাব'}
                         </h2>
-                        <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                        <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
                             {isIelts
-                                ? 'নিচের যেকোনো হাইলাইট করা শিরোনামে ক্লিক করলেই সরাসরি ওই অধ্যায়, বই, কুইজ বা AI Grammar Checker খুলবে।'
-                                : 'ধাপ ১ থেকে ধাপ ৪ অনুযায়ী সাজানো — যেকোনো হাইলাইট করা শিরোনামে ক্লিক করে সহজে প্র্যাকটিস শুরু করুন।'}
+                                ? 'নিচের যেকোনো অধ্যায়, বই, কুইজ বা AI Grammar Checker ক্লিক করে অনুশীলন শুরু করুন।'
+                                : 'ধাপ ১ থেকে ধাপ ৪ অনুযায়ী সাজানো — যেকোনো অধ্যায়ে ক্লিক করে সহজে প্র্যাকটিস শুরু করুন।'}
                         </p>
                     </div>
 
                     <div className="flex flex-wrap gap-2.5 shrink-0">
                         <Link
                             href="/dashboard/grammar"
-                            className="inline-flex items-center gap-2 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 px-4 py-3 text-xs font-black shadow-lg transition"
+                            className="inline-flex items-center gap-2 rounded-xl bg-red-600 hover:bg-red-700 text-white px-4 py-2.5 text-xs font-bold shadow-xs transition"
                         >
-                            <Sparkles size={15} /> সম্পূর্ণ Grammar Hub ↗
+                            <Sparkles size={14} /> সম্পূর্ণ Grammar Hub ↗
                         </Link>
                         <Link
                             href="/dashboard/grammar?tab=ai"
-                            className="inline-flex items-center gap-2 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 text-white px-4 py-3 text-xs font-black transition"
+                            className="inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-white px-4 py-2.5 text-xs font-bold transition"
                         >
                             ✨ AI Grammar Checker
                         </Link>

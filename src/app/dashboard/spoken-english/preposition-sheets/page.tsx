@@ -179,10 +179,10 @@ export default function PrepositionSheetsPage() {
                     <button
                         type="button"
                         onClick={() => setActiveChapter(0)}
-                        className={`shrink-0 px-3 py-2 rounded-xl text-xs font-black border transition cursor-pointer ${
+                        className={`shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
                             activeChapter === 0
-                                ? 'bg-indigo-600 border-indigo-600 text-white shadow-xs'
-                                : 'bg-white border-slate-200 text-slate-700 hover:border-indigo-300'
+                                ? 'bg-slate-900 border-slate-900 text-white shadow-2xs'
+                                : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'
                         }`}
                     >
                         সব অধ্যায় (০১–১০০)
@@ -197,13 +197,13 @@ export default function PrepositionSheetsPage() {
                                     setActiveSheet(ch.start);
                                 }
                             }}
-                            className={`shrink-0 px-3 py-2 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                            className={`shrink-0 px-3 py-1.5 rounded-xl text-xs font-semibold border transition cursor-pointer ${
                                 activeChapter === ch.id
-                                    ? 'bg-indigo-600 border-indigo-600 text-white shadow-xs'
-                                    : 'bg-white border-slate-200 text-slate-700 hover:border-indigo-300'
+                                    ? 'bg-slate-900 border-slate-900 text-white shadow-2xs'
+                                    : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'
                             }`}
                         >
-                            {ch.titleBn} ({ch.subtitle})
+                            {ch.titleBn}
                         </button>
                     ))}
                 </div>

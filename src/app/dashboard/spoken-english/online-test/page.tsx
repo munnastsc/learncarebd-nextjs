@@ -260,31 +260,27 @@ export default function OnlineTestPage() {
 
             {/* STAGE 1: INTRO SCREEN */}
             {stage === 'intro' && (
-                <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-12 space-y-8">
-                    <div className="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white rounded-3xl p-8 sm:p-12 border-2 border-indigo-500/30 shadow-2xl relative overflow-hidden">
-                        <div className="absolute top-0 right-0 w-80 h-80 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none" />
-
-                        <div className="relative z-10 space-y-6">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-10 space-y-6">
+                    <div className="bg-slate-900 text-white rounded-2xl p-6 sm:p-10 border border-slate-800 shadow-sm relative overflow-hidden">
+                        <div className="relative z-10 space-y-5">
                             <div className="flex flex-wrap items-center gap-2">
-                                <span className="bg-amber-400/20 text-amber-300 border border-amber-400/30 px-3 py-1 rounded-full text-xs font-bold">
+                                <span className="bg-white/10 text-slate-200 border border-white/15 px-3 py-0.5 rounded-full text-xs font-semibold">
                                     ⏱️ ৩০ মিনিট সময়সীমা
                                 </span>
-                                <span className="bg-emerald-400/20 text-emerald-300 border border-emerald-400/30 px-3 py-1 rounded-full text-xs font-bold">
-                                    🎯 মোট ১০০টি সংক্ষিপ্ত প্রশ্ন
+                                <span className="bg-white/10 text-slate-200 border border-white/15 px-3 py-0.5 rounded-full text-xs font-semibold">
+                                    🎯 ১০০টি প্রশ্ন
                                 </span>
-                                <span className="bg-cyan-400/20 text-cyan-300 border border-cyan-400/30 px-3 py-1 rounded-full text-xs font-bold">
-                                    🤖 এআই মূল্যায়ন ও দুর্বলতা বিশ্লেষণ
+                                <span className="bg-white/10 text-slate-200 border border-white/15 px-3 py-0.5 rounded-full text-xs font-semibold">
+                                    🤖 AI মূল্যায়ন
                                 </span>
                             </div>
 
-                            <h2 className="text-3xl sm:text-4xl font-black text-white leading-tight">
-                                ১০০ মার্কসের আল্টিমেট স্পোকেন English Test
+                            <h2 className="text-2xl sm:text-3xl font-bold text-white leading-snug">
+                                ১০০ মার্কসের স্পোকেন English Test
                             </h2>
 
-                            <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                                এই পরীক্ষায় <strong>৯টি Tense</strong> (Present, Past, Future: Simple, Continuous, Perfect) এবং 
-                                <strong> Had better ও Would rather বাদ দিয়ে বাকি সকল গুরুত্বপূর্ণ Modal Verbs</strong>-এর বাস্তব প্রয়োগ পরীক্ষা করা হবে।
-                                বাক্যগুলো বাস্তব জীবনের মতো সংক্ষিপ্ত ও সাবলীল।
+                            <p className="text-slate-300 text-xs sm:text-sm leading-relaxed max-w-2xl">
+                                এই পরীক্ষায় ৯টি Tense ও গুরুত্বপূর্ণ Modal Verbs-এর বাস্তব প্রয়োগ যাচাই করা হবে।
                             </p>
 
                             {/* Features Grid */}
