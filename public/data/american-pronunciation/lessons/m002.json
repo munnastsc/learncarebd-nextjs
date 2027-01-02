@@ -22,8 +22,12 @@
       "pdfR2Key": "american-pronunciation/m002/pdf-01-part-two-voiced-th-initial-words.pdf",
       "audioR2Key": "american-pronunciation/m002/01-part-two-voiced-th-initial-words.mp3",
       "audioTitle": "PART TWO VOICED TH INITIAL WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
       "rules": [
-        "Below is a list of all of the voiced \"th\" words. Memorize this list because"
+        "Below is a list of all of the voiced \"th\" words. Memorize this list because all other \"th\" words will be voiceless."
+      ],
+      "rulesBn": [
+        "Voiceless ধ্বনিতে গলার ভোকাল কর্ড কাঁপবে না—শুধু মুখ দিয়ে বাতাস বের হবে। Voiced ধ্বনিতে গলায় হাত দিলে স্পষ্ট কম্পন (Vibration) অনুভব করবেন। এই তালিকার শব্দগুলো মনে রাখুন—কারণ প্রাত্যহিক কথাবার্তায় এগুলোই সবচেয়ে বেশি ব্যবহৃত হয়।"
       ],
       "minimalPairs": [],
       "practiceWords": [
@@ -34,6 +38,7 @@
         "them",
         "themselves",
         "then",
+        "there",
         "therefore",
         "therein",
         "these",
@@ -48,14 +53,12 @@
         "though",
         "thy"
       ],
-      "practiceSentences": [
-        "all other \"th\" words will be voiceless."
-      ],
-      "rawPreview": "Voiced “Th” Initial Words\nBelow is a list of all of the voiced \"th\" words. Memorize this list because\nall other \"th\" words will be voiceless.\nthan\nthat\nthe\nthee\nthem\nthemselves\nthen\nthere/their\ntherefore\ntherein\nthese\nthey\nthey’d\nthey’ll\nthey’re\nthey’ve\nthis\nthose\nthou\nthough\nthy",
+      "practiceSentences": [],
+      "rawPreview": "Voiced “Th” Initial Words\nBelow is a list of all of the voiced \"th\" words. Memorize this list because all other \"th\" words will be voiceless.\nthan\nthat\nthe\nthee\nthem\nthemselves\nthen\nthere/their\ntherefore\ntherein\nthese\nthey\nthey’d\nthey’ll\nthey’re\nthey’ve\nthis\nthose\nthou\nthough\nthy",
       "audioSync": [
         {
-          "t": 4.64,
-          "e": 5.58,
+          "t": 4.97,
+          "e": 5.78,
           "keys": [
             "word-0"
           ],
@@ -94,8 +97,8 @@
           "tab": "practice"
         },
         {
-          "t": 21.32,
-          "e": 22.64,
+          "t": 21.83,
+          "e": 23.14,
           "keys": [
             "word-5"
           ],
@@ -110,18 +113,26 @@
           "tab": "practice"
         },
         {
-          "t": 32.73,
-          "e": 33.78,
+          "t": 29.29,
+          "e": 30.07,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 35.87,
-          "e": 36.85,
+          "t": 32.73,
+          "e": 33.78,
           "keys": [
             "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 36.43,
+          "e": 37.41,
+          "keys": [
+            "word-9"
           ],
           "tab": "practice"
         },
@@ -129,89 +140,265 @@
           "t": 40.06,
           "e": 40.96,
           "keys": [
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 42.91,
-          "e": 43.83,
-          "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 46.64,
-          "e": 47.78,
+          "t": 43.45,
+          "e": 44.16,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 49.83,
-          "e": 51.27,
+          "t": 47.03,
+          "e": 47.85,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 53.25,
-          "e": 54.63,
+          "t": 50.45,
+          "e": 51.42,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 56.88,
-          "e": 58.16,
+          "t": 53.84,
+          "e": 54.93,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 63.91,
-          "e": 64.58,
+          "t": 57.27,
+          "e": 58.26,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 64.61,
-          "e": 65.11,
+          "t": 60.82,
+          "e": 61.36,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 66.84,
-          "e": 68.08,
+          "t": 64.26,
+          "e": 65.18,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 71.55,
-          "e": 72.13,
+          "t": 67.69,
+          "e": 68.53,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 72.16,
-          "e": 73.32,
+          "t": 71.55,
+          "e": 72.46,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
+        },
+        {
+          "t": 76.09,
+          "e": 76.9,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.82,
+          "e": 2.06,
+          "text": "beginning of words,",
+          "kind": "intro"
+        },
+        {
+          "t": 2.74,
+          "e": 3.5,
+          "text": "voiced.",
+          "kind": "intro"
+        },
+        {
+          "t": 4.64,
+          "e": 5.58,
+          "text": "than",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 7.72,
+          "e": 8.26,
+          "text": "that",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 11.21,
+          "e": 11.61,
+          "text": "the",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 14.67,
+          "e": 15.13,
+          "text": "thee",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 17.76,
+          "e": 18.98,
+          "text": "them",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 21.32,
+          "e": 22.64,
+          "text": "themselves",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 26.12,
+          "e": 26.2,
+          "text": "then,",
+          "kind": "coach"
+        },
+        {
+          "t": 29.16,
+          "e": 29.64,
+          "text": "there",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 33.44,
+          "e": 33.44,
+          "text": "Therefore,",
+          "kind": "coach"
+        },
+        {
+          "t": 35.87,
+          "e": 36.85,
+          "text": "therein",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 40.37,
+          "e": 40.37,
+          "text": "these,",
+          "kind": "coach"
+        },
+        {
+          "t": 42.91,
+          "e": 43.83,
+          "text": "they",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 46.64,
+          "e": 47.78,
+          "text": "they’d",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 49.83,
+          "e": 51.27,
+          "text": "they’ll",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 53.25,
+          "e": 54.63,
+          "text": "they’re",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 56.88,
+          "e": 58.16,
+          "text": "they’ve",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 63.91,
+          "e": 65.11,
+          "text": "those",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 66.84,
+          "e": 68.08,
+          "text": "thou",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 71.28,
+          "e": 73.32,
+          "text": "though",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
         }
       ]
     },
@@ -221,8 +408,12 @@
       "pdfR2Key": "american-pronunciation/m002/pdf-02-part-two-voiced-th-middle-words.pdf",
       "audioR2Key": "american-pronunciation/m002/02-part-two-voiced-th-middle-words.mp3",
       "audioTitle": "PART TWO VOICED TH MIDDLE WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের মাঝখানে (Middle Position) জিহ্বা ও ঠোঁটের নিয়ন্ত্রণ রেখে উচ্চারণ। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
       "rules": [
-        "Below is a list of all of the voiced \"th\" words. Memorize this list because"
+        "Below is a list of all of the voiced \"th\" words. Memorize this list because all other \"th\" words will be voiceless."
+      ],
+      "rulesBn": [
+        "Voiceless ধ্বনিতে গলার ভোকাল কর্ড কাঁপবে না—শুধু মুখ দিয়ে বাতাস বের হবে। Voiced ধ্বনিতে গলায় হাত দিলে স্পষ্ট কম্পন (Vibration) অনুভব করবেন। এই তালিকার শব্দগুলো মনে রাখুন—কারণ প্রাত্যহিক কথাবার্তায় এগুলোই সবচেয়ে বেশি ব্যবহৃত হয়।"
       ],
       "minimalPairs": [],
       "practiceWords": [
@@ -248,10 +439,8 @@
         "weatherman",
         "worthy"
       ],
-      "practiceSentences": [
-        "all other \"th\" words will be voiceless."
-      ],
-      "rawPreview": "Voiced “Th” Middle Words\nBelow is a list of all of the voiced \"th\" words. Memorize this list because\nall other \"th\" words will be voiceless.\nanother\nbathing\nbrother\nclothing\neither\nfather\nfeather\ngather\nleather\nmother\nother\nrather\nsmoothest\nsmoothie\nsoothing\ntether\ntetherball\ntogether\nweather\nweatherman\nworthy",
+      "practiceSentences": [],
+      "rawPreview": "Voiced “Th” Middle Words\nBelow is a list of all of the voiced \"th\" words. Memorize this list because all other \"th\" words will be voiceless.\nanother\nbathing\nbrother\nclothing\neither\nfather\nfeather\ngather\nleather\nmother\nother\nrather\nsmoothest\nsmoothie\nsoothing\ntether\ntetherball\ntogether\nweather\nweatherman\nworthy",
       "audioSync": [
         {
           "t": 7.05,
@@ -421,6 +610,191 @@
           ],
           "tab": "practice"
         }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.32,
+          "e": 5.32,
+          "text": "TH voice middle of words",
+          "kind": "intro"
+        },
+        {
+          "t": 6.68,
+          "e": 7.38,
+          "text": "another",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 10.36,
+          "e": 11.08,
+          "text": "bathing",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 13.6,
+          "e": 14.3,
+          "text": "brother",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 17.25,
+          "e": 18.15,
+          "text": "clothing",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 20.56,
+          "e": 21.46,
+          "text": "either",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 24.36,
+          "e": 25.06,
+          "text": "father",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 27.89,
+          "e": 28.59,
+          "text": "feather",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 31.19,
+          "e": 31.89,
+          "text": "gather",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 35.0,
+          "e": 36.12,
+          "text": "leather",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 38.6,
+          "e": 39.4,
+          "text": "mother",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 42.12,
+          "e": 42.82,
+          "text": "other",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 45.81,
+          "e": 46.53,
+          "text": "rather",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 48.36,
+          "e": 50.64,
+          "text": "smoothest",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 54.36,
+          "e": 55.46,
+          "text": "smoothie",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 59.05,
+          "e": 59.99,
+          "text": "soothing",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 63.64,
+          "e": 64.14,
+          "text": "tether",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 67.66,
+          "e": 68.02,
+          "text": "tetherball",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 70.84,
+          "e": 71.22,
+          "text": "together",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 75.16,
+          "e": 75.16,
+          "text": "weather,",
+          "kind": "coach"
+        },
+        {
+          "t": 78.14,
+          "e": 80.58,
+          "text": "weatherman",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        }
       ]
     },
     {
@@ -429,8 +803,12 @@
       "pdfR2Key": "american-pronunciation/m002/pdf-03-part-two-voiced-th-end-words.pdf",
       "audioR2Key": "american-pronunciation/m002/03-part-two-voiced-th-end-words.mp3",
       "audioTitle": "PART TWO VOICED TH END WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
       "rules": [
-        "Below is a list of all of the voiced \"th\" words. Memorize this list because"
+        "Below is a list of all of the voiced \"th\" words. Memorize this list because all other \"th\" words will be voiceless."
+      ],
+      "rulesBn": [
+        "Voiceless ধ্বনিতে গলার ভোকাল কর্ড কাঁপবে না—শুধু মুখ দিয়ে বাতাস বের হবে। Voiced ধ্বনিতে গলায় হাত দিলে স্পষ্ট কম্পন (Vibration) অনুভব করবেন। এই তালিকার শব্দগুলো মনে রাখুন—কারণ প্রাত্যহিক কথাবার্তায় এগুলোই সবচেয়ে বেশি ব্যবহৃত হয়।"
       ],
       "minimalPairs": [],
       "practiceWords": [
@@ -444,10 +822,8 @@
         "tithe",
         "loathe"
       ],
-      "practiceSentences": [
-        "all other \"th\" words will be voiceless."
-      ],
-      "rawPreview": "Voiced “Th” End Words\nBelow is a list of all of the voiced \"th\" words. Memorize this list because\nall other \"th\" words will be voiceless.\nbreathe\nsmooth\nbathe\nteethe\nlathe\nseethe\nscathe\ntithe\nloathe",
+      "practiceSentences": [],
+      "rawPreview": "Voiced “Th” End Words\nBelow is a list of all of the voiced \"th\" words. Memorize this list because all other \"th\" words will be voiceless.\nbreathe\nsmooth\nbathe\nteethe\nlathe\nseethe\nscathe\ntithe\nloathe",
       "audioSync": [
         {
           "t": 7.57,
@@ -521,6 +897,77 @@
           ],
           "tab": "practice"
         }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.7,
+          "e": 5.02,
+          "text": "Voiced TH at the end of words.",
+          "kind": "intro"
+        },
+        {
+          "t": 7.48,
+          "e": 8.4,
+          "text": "breathe",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 14.7,
+          "e": 14.9,
+          "text": "bathe",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 18.3,
+          "e": 18.5,
+          "text": "teethe",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 21.81,
+          "e": 22.17,
+          "text": "lathe",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 25.63,
+          "e": 25.77,
+          "text": "seethe",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 29.08,
+          "e": 29.54,
+          "text": "scathe",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 32.38,
+          "e": 33.24,
+          "text": "loathe",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        }
       ]
     },
     {
@@ -529,316 +976,274 @@
       "pdfR2Key": "american-pronunciation/m002/pdf-04-part-two-voiced-th-initial-phrases.pdf",
       "audioR2Key": "american-pronunciation/m002/04-part-two-voiced-th-initial-phrases.mp3",
       "audioTitle": "PART TWO VOICED TH INITIAL PHRASES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "By",
-          "right": "themselves"
-        },
-        {
-          "left": "Then",
-          "right": "you"
-        },
-        {
-          "left": "That",
-          "right": "was"
-        },
-        {
-          "left": "Their",
-          "right": "house"
-        },
-        {
-          "left": "Them",
-          "right": "again"
-        },
-        {
-          "left": "Then",
-          "right": "again"
-        },
-        {
-          "left": "These",
-          "right": "things"
-        },
-        {
-          "left": "They",
-          "right": "did"
-        },
-        {
-          "left": "Those",
-          "right": "things"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "By",
-        "themselves",
-        "Then",
-        "you",
-        "That",
-        "was",
-        "The",
-        "beginning",
-        "end",
-        "Their",
-        "house",
-        "Them",
-        "again",
-        "Therefore",
-        "will",
-        "These",
-        "things",
-        "They",
-        "did",
-        "This",
-        "is",
-        "it",
-        "Those",
-        "Though",
-        "agree"
+        "By themselves",
+        "Then you",
+        "That was",
+        "The beginning",
+        "The end",
+        "Their house",
+        "Them again",
+        "Then again",
+        "Therefore I will",
+        "These things",
+        "They did",
+        "This is it",
+        "Those things",
+        "Though I agree"
       ],
       "practiceSentences": [],
       "rawPreview": "Voiced “Th” Initial Phrases\nBy themselves\nThen you\nThat was\nThe beginning\nThe end\nTheir house\nThem again\nThen again\nTherefore I will\nThese things\nThey did\nThis is it\nThose things\nThough I agree",
       "audioSync": [
         {
           "t": 9.03,
-          "e": 9.27,
+          "e": 10.74,
           "keys": [
-            "pair-0-left",
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 9.3,
-          "e": 9.76,
+          "t": 14.9,
+          "e": 16.12,
           "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 14.9,
-          "e": 15.23,
+          "t": 20.17,
+          "e": 21.59,
           "keys": [
-            "pair-1-left",
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 15.26,
-          "e": 15.71,
+          "t": 25.75,
+          "e": 26.78,
           "keys": [
-            "pair-1-right",
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 20.17,
-          "e": 20.43,
+          "t": 30.31,
+          "e": 31.24,
           "keys": [
-            "pair-2-left",
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 20.46,
-          "e": 20.96,
+          "t": 34.78,
+          "e": 36.07,
           "keys": [
-            "pair-2-right",
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 34.78,
-          "e": 35.05,
-          "keys": [
-            "pair-3-left",
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 35.08,
-          "e": 35.53,
-          "keys": [
-            "pair-3-right",
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
           "t": 39.02,
-          "e": 39.25,
-          "keys": [
-            "pair-4-left",
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 39.28,
-          "e": 39.76,
-          "keys": [
-            "pair-4-right",
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 43.22,
-          "e": 43.49,
-          "keys": [
-            "pair-5-left",
-            "word-2"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 43.52,
-          "e": 44.02,
-          "keys": [
-            "pair-5-right",
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 51.47,
-          "e": 51.83,
-          "keys": [
-            "pair-6-left",
-            "word-15"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 51.86,
-          "e": 52.66,
-          "keys": [
-            "pair-6-right",
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 56.11,
-          "e": 56.35,
-          "keys": [
-            "pair-7-left",
-            "word-17"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 56.38,
-          "e": 56.83,
-          "keys": [
-            "pair-7-right",
-            "word-18"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 57.08,
-          "e": 57.43,
-          "keys": [
-            "pair-8-left",
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 57.44,
-          "e": 57.79,
-          "keys": [
-            "pair-8-right",
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 57.81,
-          "e": 58.16,
+          "e": 40.18,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 58.17,
-          "e": 58.52,
+          "t": 43.22,
+          "e": 44.48,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 58.53,
-          "e": 58.88,
+          "t": 47.12,
+          "e": 48.66,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 58.89,
-          "e": 59.24,
+          "t": 51.47,
+          "e": 53.2,
           "keys": [
-            "word-13"
+            "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 59.26,
-          "e": 59.61,
+          "t": 56.11,
+          "e": 57.05,
           "keys": [
-            "word-14"
+            "word-10"
           ],
           "tab": "practice"
         },
         {
           "t": 59.87,
-          "e": 60.15,
+          "e": 61.16,
           "keys": [
-            "word-19"
+            "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 60.18,
-          "e": 60.47,
+          "t": 64.03,
+          "e": 65.68,
           "keys": [
-            "word-20"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 60.5,
-          "e": 61.0,
-          "keys": [
-            "word-21"
+            "word-12"
           ],
           "tab": "practice"
         },
         {
           "t": 68.74,
-          "e": 69.25,
+          "e": 70.08,
           "keys": [
-            "word-23"
+            "word-13"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.42,
+          "e": 5.84,
+          "text": "Voiced TH phrases at the beginning words.",
+          "kind": "intro"
         },
         {
-          "t": 69.28,
-          "e": 69.74,
+          "t": 8.76,
+          "e": 9.76,
+          "text": "By themselves",
+          "kind": "target",
           "keys": [
-            "word-24"
-          ],
-          "tab": "practice"
+            "word-0"
+          ]
+        },
+        {
+          "t": 15.22,
+          "e": 15.7,
+          "text": "Then you",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 19.88,
+          "e": 20.96,
+          "text": "That was",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 25.47,
+          "e": 26.27,
+          "text": "The beginning",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 30.16,
+          "e": 30.92,
+          "text": "The end",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 35.08,
+          "e": 35.52,
+          "text": "Their house",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 39.14,
+          "e": 39.76,
+          "text": "Them again",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 42.96,
+          "e": 44.02,
+          "text": "Then again",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 46.8,
+          "e": 48.3,
+          "text": "Therefore I will",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 51.6,
+          "e": 52.66,
+          "text": "These things",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 55.82,
+          "e": 56.68,
+          "text": "They did",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 59.86,
+          "e": 61.0,
+          "text": "This is it",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 63.46,
+          "e": 65.04,
+          "text": "Those things",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 68.52,
+          "e": 69.74,
+          "text": "Though I agree",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
         }
       ]
     },
@@ -848,499 +1253,376 @@
       "pdfR2Key": "american-pronunciation/m002/pdf-05-part-two-voiced-th-middle-phrases.pdf",
       "audioR2Key": "american-pronunciation/m002/05-part-two-voiced-th-middle-phrases.mp3",
       "audioTitle": "PART TWO VOICED TH MIDDLE PHRASES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের মাঝখানে (Middle Position) জিহ্বা ও ঠোঁটের নিয়ন্ত্রণ রেখে উচ্চারণ। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "Another",
-          "right": "building"
-        },
-        {
-          "left": "Bathing",
-          "right": "suit"
-        },
-        {
-          "left": "Big",
-          "right": "brother"
-        },
-        {
-          "left": "Either",
-          "right": "way"
-        },
-        {
-          "left": "Fruit",
-          "right": "smoothie"
-        },
-        {
-          "left": "Gather",
-          "right": "here"
-        },
-        {
-          "left": "Leather",
-          "right": "belt"
-        },
-        {
-          "left": "Light",
-          "right": "feather"
-        },
-        {
-          "left": "Mother",
-          "right": "dearest"
-        },
-        {
-          "left": "My",
-          "right": "father"
-        },
-        {
-          "left": "New",
-          "right": "clothing"
-        },
-        {
-          "left": "Rather",
-          "right": "old"
-        },
-        {
-          "left": "Smoothest",
-          "right": "shave"
-        },
-        {
-          "left": "Soothing",
-          "right": "bath"
-        },
-        {
-          "left": "Tether",
-          "right": "ball"
-        },
-        {
-          "left": "Weather",
-          "right": "station"
-        },
-        {
-          "left": "Weatherman",
-          "right": "said"
-        },
-        {
-          "left": "Worthy",
-          "right": "opponent"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "Another",
-        "building",
-        "Bathing",
-        "suit",
-        "Big",
-        "brother",
-        "Either",
-        "way",
-        "Fruit",
-        "smoothie",
-        "Gather",
-        "here",
-        "Leather",
-        "belt",
-        "Light",
-        "feather",
-        "Mother",
-        "dearest",
-        "My",
-        "father",
-        "New",
-        "clothing",
-        "Other",
-        "than",
-        "that",
-        "Rather",
-        "old",
-        "Smoothest",
-        "shave",
-        "Soothing",
-        "bath",
-        "Tether",
-        "ball",
-        "Together",
-        "we",
-        "stand",
-        "Weather",
-        "station",
-        "Weatherman",
-        "said",
-        "Worthy",
-        "opponent"
+        "Another building",
+        "Bathing suit",
+        "Big brother",
+        "Either way",
+        "Fruit smoothie",
+        "Gather here",
+        "Leather belt",
+        "Light feather",
+        "Mother dearest",
+        "My father",
+        "New clothing",
+        "Other than that",
+        "Rather old",
+        "Smoothest shave",
+        "Soothing bath",
+        "Tether ball",
+        "Together we stand",
+        "Weather station",
+        "Weatherman said",
+        "Worthy opponent"
       ],
       "practiceSentences": [],
       "rawPreview": "Voiced “Th” Middle Phrases\nAnother building\nBathing suit\nBig brother\nEither way\nFruit smoothie\nGather here\nLeather belt\nLight feather\nMother dearest\nMy father\nNew clothing\nOther than that\nRather old\nSmoothest shave\nSoothing bath\nTether ball\nTogether we stand\nWeather station\nWeatherman said\nWorthy opponent",
       "audioSync": [
         {
           "t": 8.59,
-          "e": 9.13,
+          "e": 10.19,
           "keys": [
-            "pair-0-left",
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 9.16,
-          "e": 9.86,
+          "t": 13.0,
+          "e": 14.7,
           "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 12.69,
-          "e": 13.64,
+          "t": 17.64,
+          "e": 19.16,
           "keys": [
-            "pair-1-left",
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 13.67,
-          "e": 14.49,
+          "t": 22.3,
+          "e": 23.34,
           "keys": [
-            "pair-1-right",
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 17.64,
-          "e": 17.87,
+          "t": 23.82,
+          "e": 27.32,
           "keys": [
-            "pair-2-left",
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 17.9,
-          "e": 18.5,
+          "t": 31.49,
+          "e": 32.79,
           "keys": [
-            "pair-2-right",
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 22.3,
-          "e": 22.66,
+          "t": 35.84,
+          "e": 37.06,
           "keys": [
-            "pair-3-left",
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 22.69,
-          "e": 23.66,
+          "t": 39.39,
+          "e": 40.63,
           "keys": [
-            "pair-3-right",
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 23.82,
-          "e": 24.27,
+          "t": 43.34,
+          "e": 44.95,
           "keys": [
-            "pair-4-left",
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 27.05,
-          "e": 28.32,
+          "t": 44.98,
+          "e": 48.48,
           "keys": [
-            "pair-4-right",
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 31.49,
-          "e": 31.77,
+          "t": 51.74,
+          "e": 53.0,
           "keys": [
-            "pair-5-left",
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 31.8,
-          "e": 32.46,
+          "t": 55.97,
+          "e": 57.53,
           "keys": [
-            "pair-5-right",
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 35.84,
-          "e": 36.06,
+          "t": 60.98,
+          "e": 64.38,
           "keys": [
-            "pair-6-left",
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 36.09,
-          "e": 36.63,
+          "t": 65.68,
+          "e": 67.37,
           "keys": [
-            "pair-6-right",
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 39.39,
-          "e": 40.02,
+          "t": 70.19,
+          "e": 73.6,
           "keys": [
-            "pair-7-left",
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 40.05,
-          "e": 40.63,
+          "t": 73.85,
+          "e": 74.2,
           "keys": [
-            "pair-7-right",
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 43.34,
-          "e": 44.33,
+          "t": 74.34,
+          "e": 78.48,
           "keys": [
-            "pair-8-left",
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 44.36,
-          "e": 44.95,
+          "t": 83.05,
+          "e": 84.5,
           "keys": [
-            "pair-8-right",
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 44.98,
-          "e": 46.14,
+          "t": 87.31,
+          "e": 88.74,
           "keys": [
-            "pair-9-left",
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 48.29,
-          "e": 49.44,
+          "t": 91.35,
+          "e": 93.05,
           "keys": [
-            "pair-9-right",
             "word-19"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.64,
+          "e": 6.58,
+          "text": "Voiced TH in the middle of words in phrases.",
+          "kind": "intro"
+        },
+        {
+          "t": 8.72,
+          "e": 9.86,
+          "text": "Another building",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 12.69,
+          "e": 14.49,
+          "text": "Bathing suit",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 17.36,
+          "e": 18.5,
+          "text": "Big brother",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 22.3,
+          "e": 24.08,
+          "text": "Either way",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 27.24,
+          "e": 28.3,
+          "text": "Fruit smoothie",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 31.32,
+          "e": 32.46,
+          "text": "Gather here",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 35.67,
+          "e": 36.63,
+          "text": "Leather belt",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 39.39,
+          "e": 40.63,
+          "text": "Light feather",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 43.34,
+          "e": 46.14,
+          "text": "Mother dearest",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 48.51,
+          "e": 49.07,
+          "text": "father,",
+          "kind": "coach"
         },
         {
           "t": 51.74,
-          "e": 52.49,
-          "keys": [
-            "pair-10-left",
-            "word-20"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 52.52,
           "e": 53.0,
+          "text": "New clothing",
+          "kind": "target",
           "keys": [
-            "pair-10-right",
-            "word-21"
-          ],
-          "tab": "practice"
+            "word-10"
+          ]
         },
         {
-          "t": 60.98,
-          "e": 61.27,
+          "t": 55.97,
+          "e": 57.53,
+          "text": "Other than that",
+          "kind": "target",
           "keys": [
-            "pair-11-left",
-            "word-25"
-          ],
-          "tab": "practice"
+            "word-11"
+          ]
         },
         {
-          "t": 61.3,
+          "t": 60.88,
           "e": 62.04,
+          "text": "Rather old",
+          "kind": "target",
           "keys": [
-            "pair-11-right",
-            "word-26"
-          ],
-          "tab": "practice"
+            "word-12"
+          ]
         },
         {
-          "t": 65.68,
-          "e": 66.28,
-          "keys": [
-            "pair-12-left",
-            "word-27"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 66.31,
+          "t": 65.83,
           "e": 66.87,
+          "text": "Smoothest shave",
+          "kind": "target",
           "keys": [
-            "pair-12-right",
-            "word-28"
-          ],
-          "tab": "practice"
+            "word-13"
+          ]
         },
         {
-          "t": 70.19,
-          "e": 70.51,
-          "keys": [
-            "pair-13-left",
-            "word-29"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 70.54,
+          "t": 70.1,
           "e": 71.0,
+          "text": "Soothing bath",
+          "kind": "target",
           "keys": [
-            "pair-13-right",
-            "word-30"
-          ],
-          "tab": "practice"
+            "word-14"
+          ]
         },
         {
-          "t": 74.34,
+          "t": 74.46,
           "e": 76.46,
+          "text": "Together we stand",
+          "kind": "target",
           "keys": [
-            "pair-14-left",
-            "word-31"
-          ],
-          "tab": "practice"
+            "word-16"
+          ]
         },
         {
-          "t": 78.62,
-          "e": 80.27,
-          "keys": [
-            "pair-14-right",
-            "word-32"
-          ],
-          "tab": "practice"
+          "t": 78.92,
+          "e": 79.88,
+          "text": "we stand.",
+          "kind": "coach"
         },
         {
-          "t": 83.05,
-          "e": 83.32,
-          "keys": [
-            "pair-15-left",
-            "word-36"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 83.35,
+          "t": 82.85,
           "e": 83.87,
+          "text": "Weather station",
+          "kind": "target",
           "keys": [
-            "pair-15-right",
-            "word-37"
-          ],
-          "tab": "practice"
+            "word-17"
+          ]
         },
         {
-          "t": 87.31,
-          "e": 87.88,
+          "t": 87.19,
+          "e": 88.35,
+          "text": "Weatherman said",
+          "kind": "target",
           "keys": [
-            "pair-16-left",
-            "word-38"
-          ],
-          "tab": "practice"
+            "word-18"
+          ]
         },
         {
-          "t": 87.91,
-          "e": 88.36,
-          "keys": [
-            "pair-16-right",
-            "word-39"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 91.35,
-          "e": 91.8,
-          "keys": [
-            "pair-17-left",
-            "word-40"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 91.83,
+          "t": 91.37,
           "e": 92.51,
+          "text": "Worthy opponent",
+          "kind": "target",
           "keys": [
-            "pair-17-right",
-            "word-41"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 92.76,
-          "e": 92.91,
-          "keys": [
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 92.81,
-          "e": 92.96,
-          "keys": [
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 92.86,
-          "e": 93.01,
-          "keys": [
-            "word-24"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 92.91,
-          "e": 93.06,
-          "keys": [
-            "word-33"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 92.95,
-          "e": 93.1,
-          "keys": [
-            "word-34"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 93.0,
-          "e": 93.35,
-          "keys": [
-            "word-35"
-          ],
-          "tab": "practice"
+            "word-19"
+          ]
         }
       ]
     },
@@ -1350,160 +1632,130 @@
       "pdfR2Key": "american-pronunciation/m002/pdf-06-part-two-voiced-th-end-phrases.pdf",
       "audioR2Key": "american-pronunciation/m002/06-part-two-voiced-th-end-phrases.mp3",
       "audioTitle": "PART TWO VOICED TH END PHRASES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "Bathe",
-          "right": "today"
-        },
-        {
-          "left": "Breathe",
-          "right": "easy"
-        },
-        {
-          "left": "New",
-          "right": "lathe"
-        },
-        {
-          "left": "Smooth",
-          "right": "shave"
-        },
-        {
-          "left": "Large",
-          "right": "tithe"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "Bathe",
-        "today",
-        "Breathe",
-        "easy",
-        "Loathe",
-        "that",
-        "idea",
-        "New",
-        "lathe",
-        "Smooth",
-        "shave",
-        "Large",
-        "tithe"
+        "Bathe today",
+        "Breathe easy",
+        "Loathe that idea",
+        "New lathe",
+        "Smooth shave",
+        "Large tithe"
       ],
       "practiceSentences": [],
       "rawPreview": "Voiced “Th” End Phrases\nBathe today\nBreathe easy\nLoathe that idea\nNew lathe\nSmooth shave\nLarge tithe",
       "audioSync": [
         {
-          "t": 1.97,
-          "e": 4.7,
+          "t": 6.45,
+          "e": 7.74,
           "keys": [
-            "pair-0-left",
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 6.45,
-          "e": 7.74,
+          "t": 11.38,
+          "e": 12.94,
           "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 11.38,
-          "e": 11.75,
+          "t": 16.24,
+          "e": 18.19,
           "keys": [
-            "pair-1-left",
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 11.78,
-          "e": 12.62,
+          "t": 21.74,
+          "e": 23.17,
           "keys": [
-            "pair-1-right",
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 21.74,
-          "e": 22.03,
-          "keys": [
-            "pair-2-left",
-            "word-7"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 22.06,
-          "e": 23.06,
-          "keys": [
-            "pair-2-right",
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
           "t": 27.18,
-          "e": 27.54,
-          "keys": [
-            "pair-3-left",
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 27.57,
-          "e": 28.57,
-          "keys": [
-            "pair-3-right",
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 32.91,
-          "e": 33.17,
-          "keys": [
-            "pair-4-left",
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 33.2,
-          "e": 34.1,
-          "keys": [
-            "pair-4-right",
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 34.35,
-          "e": 34.5,
+          "e": 29.14,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 34.46,
-          "e": 34.61,
+          "t": 32.91,
+          "e": 34.69,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.65,
+          "e": 4.29,
+          "text": "Th at the ends of words in phrases.",
+          "kind": "intro"
         },
         {
-          "t": 34.58,
-          "e": 34.93,
+          "t": 5.97,
+          "e": 7.45,
+          "text": "Bathe today",
+          "kind": "target",
           "keys": [
-            "word-6"
-          ],
-          "tab": "practice"
+            "word-0"
+          ]
+        },
+        {
+          "t": 11.18,
+          "e": 12.62,
+          "text": "Breathe easy",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 16.06,
+          "e": 17.8,
+          "text": "Loathe that idea",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 21.56,
+          "e": 23.06,
+          "text": "New lathe",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 27.51,
+          "e": 28.57,
+          "text": "Smooth shave",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 33.04,
+          "e": 34.1,
+          "text": "Large tithe",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
         }
       ]
     },
@@ -1513,18 +1765,11 @@
       "pdfR2Key": "american-pronunciation/m002/pdf-07-part-two-voiced-th-initial-sentences.pdf",
       "audioR2Key": "american-pronunciation/m002/07-part-two-voiced-th-initial-sentences.mp3",
       "audioTitle": "PART TWO VOICED TH INITIAL SENTENCES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
-      "practiceWords": [
-        "They",
-        "went",
-        "by",
-        "themselves",
-        "Therein",
-        "lies",
-        "the",
-        "question"
-      ],
+      "practiceWords": [],
       "practiceSentences": [
         "That tree is so beautiful",
         "The paper is on the desk",
@@ -1536,7 +1781,9 @@
         "Then they went with their friends to the party",
         "These cups are bigger than the ones over there",
         "The children have their homework in their backpacks",
+        "They went by themselves",
         "Therefore, we will challenge this bill",
+        "Therein lies the question",
         "They’d be crazy to go into that place without a defense",
         "They’ll want to find a ride there",
         "They’re likely to survive the whole ordeal",
@@ -1579,31 +1826,31 @@
         },
         {
           "t": 33.98,
-          "e": 42.5,
+          "e": 34.44,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 47.2,
-          "e": 48.74,
+          "t": 41.15,
+          "e": 46.0,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 48.77,
-          "e": 57.58,
+          "t": 47.2,
+          "e": 55.07,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 64.93,
-          "e": 67.28,
+          "t": 55.96,
+          "e": 63.06,
           "keys": [
             "sent-7"
           ],
@@ -1611,17 +1858,25 @@
         },
         {
           "t": 67.31,
-          "e": 78.29,
+          "e": 73.68,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 78.32,
-          "e": 90.22,
+          "t": 88.86,
+          "e": 91.77,
           "keys": [
             "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 101.05,
+          "e": 102.9,
+          "keys": [
+            "sent-10"
           ],
           "tab": "sentences"
         },
@@ -1629,15 +1884,23 @@
           "t": 108.07,
           "e": 110.57,
           "keys": [
-            "sent-10"
+            "sent-11"
           ],
           "tab": "sentences"
         },
         {
           "t": 116.38,
-          "e": 126.04,
+          "e": 117.12,
           "keys": [
-            "sent-11"
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 117.15,
+          "e": 124.85,
+          "keys": [
+            "sent-13"
           ],
           "tab": "sentences"
         },
@@ -1645,15 +1908,15 @@
           "t": 136.54,
           "e": 137.85,
           "keys": [
-            "sent-12"
+            "sent-14"
           ],
           "tab": "sentences"
         },
         {
           "t": 137.88,
-          "e": 146.53,
+          "e": 142.78,
           "keys": [
-            "sent-13"
+            "sent-15"
           ],
           "tab": "sentences"
         },
@@ -1661,7 +1924,7 @@
           "t": 153.8,
           "e": 155.4,
           "keys": [
-            "sent-14"
+            "sent-16"
           ],
           "tab": "sentences"
         },
@@ -1669,9 +1932,179 @@
           "t": 161.76,
           "e": 164.14,
           "keys": [
-            "sent-15"
+            "sent-17"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.7,
+          "e": 3.84,
+          "text": "Voiced TH,",
+          "kind": "intro"
+        },
+        {
+          "t": 4.62,
+          "e": 5.54,
+          "text": "beginning of sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 8.87,
+          "e": 11.05,
+          "text": "That tree is so beautiful",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 15.91,
+          "e": 18.17,
+          "text": "The paper is on the desk",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 24.52,
+          "e": 26.5,
+          "text": "This is the book I needed",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 32.6,
+          "e": 34.44,
+          "text": "Their offices are over there",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 41.1,
+          "e": 42.82,
+          "text": "Those dogs love running in the park",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 46.99,
+          "e": 49.17,
+          "text": "They have been in the sun all day long",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 55.92,
+          "e": 58.2,
+          "text": "Then they went with their friends to the party",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 64.88,
+          "e": 69.08,
+          "text": "These cups are bigger than the ones over there",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 77.02,
+          "e": 79.66,
+          "text": "caps are bigger than the ones over there.",
+          "kind": "coach"
+        },
+        {
+          "t": 89.04,
+          "e": 91.4,
+          "text": "The children have their homework in their backpacks",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 100.93,
+          "e": 102.25,
+          "text": "They went by themselves",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 107.77,
+          "e": 110.31,
+          "text": "Therefore, we will challenge this bill",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 116.37,
+          "e": 118.05,
+          "text": "They’d be crazy to go into that place without a defense",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 123.4,
+          "e": 126.64,
+          "text": "They’d be crazy to go into that place without a defense",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 136.6,
+          "e": 138.26,
+          "text": "They’ll want to find a ride there",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 144.63,
+          "e": 146.81,
+          "text": "They're likely to survive the whole ordeal.",
+          "kind": "coach"
+        },
+        {
+          "t": 153.77,
+          "e": 155.07,
+          "text": "They’ve got a lot of confidence",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 161.76,
+          "e": 164.14,
+          "text": "I believe so, though I could be wrong",
+          "kind": "target",
+          "keys": [
+            "sent-17"
+          ]
         }
       ]
     },
@@ -1681,15 +2114,13 @@
       "pdfR2Key": "american-pronunciation/m002/pdf-08-part-two-voiced-th-middle-sentences.pdf",
       "audioR2Key": "american-pronunciation/m002/08-part-two-voiced-th-middle-sentences.mp3",
       "audioTitle": "PART TWO VOICED TH MIDDLE SENTENCES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের মাঝখানে (Middle Position) জিহ্বা ও ঠোঁটের নিয়ন্ত্রণ রেখে উচ্চারণ। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
-      "practiceWords": [
-        "My",
-        "mother",
-        "called",
-        "today"
-      ],
+      "practiceWords": [],
       "practiceSentences": [
+        "My mother called today",
         "That bird lost its feather",
         "I’d love another piece of cake",
         "That was a fantastic smoothie",
@@ -1716,10 +2147,18 @@
       "rawPreview": "Voiced “Th” Middle Sentences\nMy mother called today\nThat bird lost its feather\nI’d love another piece of cake\nThat was a fantastic smoothie\nThe weather is wonderful today\nYour father is visiting next week\nI have never played tetherball before\nTell your brother to come in for dinner\nWe worked on the project together for six months\nThey were bathing in the creek\nMy brother is my best friend\nWe went shopping for clothing\nEither way you look at it, there is a decision to make\nWhy don’t you gather some sticks for the fire?\nMy belt is made of leather\nWhere is the other glove?\nI’d rather be at home than at this work conference\nThat is the smoothest shave I’ve ever had\nWhat an amazing strawberry smoothie\nThat sauna was really soothing\nYou’ll need to tether that rope to a tree\nThe weatherman was right again\nAre you worthy of this honor?",
       "audioSync": [
         {
+          "t": 10.45,
+          "e": 11.85,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
           "t": 17.39,
           "e": 19.22,
           "keys": [
-            "sent-0"
+            "sent-1"
           ],
           "tab": "sentences"
         },
@@ -1727,7 +2166,7 @@
           "t": 24.77,
           "e": 26.85,
           "keys": [
-            "sent-1"
+            "sent-2"
           ],
           "tab": "sentences"
         },
@@ -1735,7 +2174,7 @@
           "t": 32.69,
           "e": 35.01,
           "keys": [
-            "sent-2"
+            "sent-3"
           ],
           "tab": "sentences"
         },
@@ -1743,15 +2182,15 @@
           "t": 40.68,
           "e": 42.6,
           "keys": [
-            "sent-3"
+            "sent-4"
           ],
           "tab": "sentences"
         },
         {
           "t": 48.24,
-          "e": 50.3,
+          "e": 52.34,
           "keys": [
-            "sent-4"
+            "sent-5"
           ],
           "tab": "sentences"
         },
@@ -1759,7 +2198,7 @@
           "t": 56.89,
           "e": 58.96,
           "keys": [
-            "sent-5"
+            "sent-6"
           ],
           "tab": "sentences"
         },
@@ -1767,7 +2206,7 @@
           "t": 65.64,
           "e": 67.53,
           "keys": [
-            "sent-6"
+            "sent-7"
           ],
           "tab": "sentences"
         },
@@ -1775,15 +2214,15 @@
           "t": 74.08,
           "e": 77.51,
           "keys": [
-            "sent-7"
+            "sent-8"
           ],
           "tab": "sentences"
         },
         {
           "t": 85.21,
-          "e": 87.64,
+          "e": 89.34,
           "keys": [
-            "sent-8"
+            "sent-9"
           ],
           "tab": "sentences"
         },
@@ -1791,7 +2230,7 @@
           "t": 94.01,
           "e": 96.13,
           "keys": [
-            "sent-9"
+            "sent-10"
           ],
           "tab": "sentences"
         },
@@ -1799,7 +2238,7 @@
           "t": 102.75,
           "e": 104.54,
           "keys": [
-            "sent-10"
+            "sent-11"
           ],
           "tab": "sentences"
         },
@@ -1807,7 +2246,7 @@
           "t": 110.21,
           "e": 113.42,
           "keys": [
-            "sent-11"
+            "sent-12"
           ],
           "tab": "sentences"
         },
@@ -1815,7 +2254,7 @@
           "t": 120.23,
           "e": 123.15,
           "keys": [
-            "sent-12"
+            "sent-13"
           ],
           "tab": "sentences"
         },
@@ -1823,31 +2262,31 @@
           "t": 130.11,
           "e": 131.45,
           "keys": [
-            "sent-13"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 131.48,
-          "e": 140.01,
-          "keys": [
             "sent-14"
           ],
           "tab": "sentences"
         },
         {
-          "t": 140.67,
-          "e": 148.49,
+          "t": 131.48,
+          "e": 134.98,
           "keys": [
             "sent-15"
           ],
           "tab": "sentences"
         },
         {
-          "t": 148.52,
-          "e": 158.78,
+          "t": 138.25,
+          "e": 147.67,
           "keys": [
             "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 147.8,
+          "e": 153.4,
+          "keys": [
+            "sent-17"
           ],
           "tab": "sentences"
         },
@@ -1855,7 +2294,7 @@
           "t": 167.41,
           "e": 169.79,
           "keys": [
-            "sent-17"
+            "sent-18"
           ],
           "tab": "sentences"
         },
@@ -1863,7 +2302,7 @@
           "t": 176.61,
           "e": 178.99,
           "keys": [
-            "sent-18"
+            "sent-19"
           ],
           "tab": "sentences"
         },
@@ -1871,7 +2310,7 @@
           "t": 186.24,
           "e": 188.9,
           "keys": [
-            "sent-19"
+            "sent-20"
           ],
           "tab": "sentences"
         },
@@ -1879,7 +2318,7 @@
           "t": 195.68,
           "e": 197.54,
           "keys": [
-            "sent-20"
+            "sent-21"
           ],
           "tab": "sentences"
         },
@@ -1887,9 +2326,230 @@
           "t": 203.81,
           "e": 205.62,
           "keys": [
-            "sent-21"
+            "sent-22"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 5.07,
+          "e": 7.33,
+          "text": "Voice TH middle of sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 10.28,
+          "e": 11.7,
+          "text": "My mother called today",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 17.32,
+          "e": 18.76,
+          "text": "That bird lost its feather",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 24.77,
+          "e": 26.85,
+          "text": "I’d love another piece of cake",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 32.59,
+          "e": 35.01,
+          "text": "That was a fantastic smoothie",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 40.56,
+          "e": 42.46,
+          "text": "The weather is wonderful today",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 48.14,
+          "e": 50.1,
+          "text": "Your father is visiting next week",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 56.7,
+          "e": 58.72,
+          "text": "I have never played tetherball before",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 65.7,
+          "e": 67.3,
+          "text": "Tell your brother to come in for dinner",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 73.94,
+          "e": 77.0,
+          "text": "We worked on the project together for six months",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 85.14,
+          "e": 87.2,
+          "text": "They were bathing in the creek",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 93.92,
+          "e": 95.88,
+          "text": "My brother is my best friend",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 102.59,
+          "e": 104.09,
+          "text": "We went shopping for clothing",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 110.04,
+          "e": 113.16,
+          "text": "Either way you look at it, there is a decision to make",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 119.94,
+          "e": 122.78,
+          "text": "Why don’t you gather some sticks for the fire?",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 130.06,
+          "e": 132.76,
+          "text": "My belt is made of leather",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 138.71,
+          "e": 140.01,
+          "text": "I’d rather be at home than at this work conference",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 140.67,
+          "e": 140.95,
+          "text": "I’d rather be at home than at this work conference",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 147.0,
+          "e": 149.72,
+          "text": "That is the smoothest shave I’ve ever had",
+          "kind": "target",
+          "keys": [
+            "sent-17"
+          ]
+        },
+        {
+          "t": 156.94,
+          "e": 159.62,
+          "text": "That's the smoothest shave I've ever had.",
+          "kind": "coach"
+        },
+        {
+          "t": 167.2,
+          "e": 169.64,
+          "text": "What an amazing strawberry smoothie",
+          "kind": "target",
+          "keys": [
+            "sent-18"
+          ]
+        },
+        {
+          "t": 176.6,
+          "e": 178.52,
+          "text": "That sauna was really soothing",
+          "kind": "target",
+          "keys": [
+            "sent-19"
+          ]
+        },
+        {
+          "t": 186.19,
+          "e": 188.61,
+          "text": "You’ll need to tether that rope to a tree",
+          "kind": "target",
+          "keys": [
+            "sent-20"
+          ]
+        },
+        {
+          "t": 195.66,
+          "e": 197.24,
+          "text": "The weatherman was right again",
+          "kind": "target",
+          "keys": [
+            "sent-21"
+          ]
+        },
+        {
+          "t": 203.66,
+          "e": 205.34,
+          "text": "Are you worthy of this honor?",
+          "kind": "target",
+          "keys": [
+            "sent-22"
+          ]
         }
       ]
     },
@@ -1899,19 +2559,16 @@
       "pdfR2Key": "american-pronunciation/m002/pdf-09-part-two-voiced-th-end-sentences.pdf",
       "audioR2Key": "american-pronunciation/m002/09-part-two-voiced-th-end-sentences.mp3",
       "audioTitle": "PART TWO VOICED TH END SENTENCES",
-      "rules": [
-        "I bought this soother so the baby could use it to teethe"
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
-      "practiceWords": [
-        "Don’t",
-        "forget",
-        "to",
-        "breathe"
-      ],
+      "practiceWords": [],
       "practiceSentences": [
+        "Don’t forget to breathe",
         "He sanded it down really smooth",
         "I bathed the dog in the bath today",
+        "I bought this soother so the baby could use it to teethe",
         "Have you ever used a lathe before?",
         "He will seethe when he’s seen what you’ve done",
         "I loathe being bit by mosquitos"
@@ -1919,10 +2576,18 @@
       "rawPreview": "Voiced “Th” End Sentences\nDon’t forget to breathe\nHe sanded it down really smooth\nI bathed the dog in the bath today\nI bought this soother so the baby could use it to teethe\nHave you ever used a lathe before?\nHe will seethe when he’s seen what you’ve done\nI loathe being bit by mosquitos",
       "audioSync": [
         {
+          "t": 8.52,
+          "e": 10.35,
+          "keys": [
+            "sent-0"
+          ],
+          "tab": "sentences"
+        },
+        {
           "t": 17.03,
           "e": 19.04,
           "keys": [
-            "sent-0"
+            "sent-1"
           ],
           "tab": "sentences"
         },
@@ -1930,15 +2595,23 @@
           "t": 25.16,
           "e": 27.96,
           "keys": [
-            "sent-1"
+            "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 47.85,
-          "e": 50.01,
+          "t": 34.47,
+          "e": 37.21,
           "keys": [
-            "sent-2"
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 37.24,
+          "e": 42.14,
+          "keys": [
+            "sent-4"
           ],
           "tab": "sentences"
         },
@@ -1946,7 +2619,7 @@
           "t": 59.21,
           "e": 61.94,
           "keys": [
-            "sent-3"
+            "sent-5"
           ],
           "tab": "sentences"
         },
@@ -1954,9 +2627,86 @@
           "t": 69.65,
           "e": 72.24,
           "keys": [
-            "sent-4"
+            "sent-6"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 4.18,
+          "e": 6.54,
+          "text": "Voice to T -H ending sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 8.28,
+          "e": 9.86,
+          "text": "Don’t forget to breathe",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 16.91,
+          "e": 18.51,
+          "text": "He sanded it down really smooth",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 25.2,
+          "e": 27.64,
+          "text": "I bathed the dog in the bath today",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 34.32,
+          "e": 37.24,
+          "text": "I bought this soother so the baby could use it to teethe",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 37.24,
+          "e": 37.92,
+          "text": "Have you ever used a lathe before?",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 47.73,
+          "e": 49.57,
+          "text": "Have you ever used his lathe before?",
+          "kind": "coach"
+        },
+        {
+          "t": 59.12,
+          "e": 61.94,
+          "text": "He will seethe when he’s seen what you’ve done",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 69.42,
+          "e": 71.54,
+          "text": "I loathe being bit by mosquitos",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
         }
       ]
     },
@@ -1966,12 +2716,12 @@
       "pdfR2Key": "american-pronunciation/m002/pdf-10-part-two-voiced-th-to-d-words.pdf",
       "audioR2Key": "american-pronunciation/m002/10-part-two-voiced-th-to-d-words.mp3",
       "audioTitle": "PART TWO VOICED TH TO D WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
       "rules": [
-        "This combination of consonants is often tricky, so it’s a good idea to",
-        "practice. To pronounce these sounds together, we will avoid putting a",
-        "pause or a break between the sounds. We will slide from the “th”",
-        "position with your tongue between your teeth, then move to the /d/",
-        "position with your tongue on the alveolar ridge. There is no vowel or"
+        "This combination of consonants is often tricky, so it’s a good idea to practice. To pronounce these sounds together, we will avoid putting a pause or a break between the sounds. We will slide from the “th” position with your tongue between your teeth, then move to the /d/ position with your tongue on the alveolar ridge. There is no vowel or “eh” sound between these two consonants."
+      ],
+      "rulesBn": [
+        "জিহ্বার ডগা ওপরের ও নিচের সামনের দাঁতের মাঝখানে হালকা ছুঁয়ে বাতাস বের হতে দিন। ঠোঁট ও দাঁতের সঠিক অবস্থান লক্ষ্য করে আয়নায় দেখে বা ভিডিও অনুসরণ করে প্র্যাকটিস করুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [
@@ -1995,14 +2745,12 @@
         "wreathed",
         "writhed"
       ],
-      "practiceSentences": [
-        "“eh” sound between these two consonants."
-      ],
-      "rawPreview": "Voiced “Th” to D Words\nThis combination of consonants is often tricky, so it’s a good idea to\npractice. To pronounce these sounds together, we will avoid putting a\npause or a break between the sounds. We will slide from the “th”\nposition with your tongue between your teeth, then move to the /d/\nposition with your tongue on the alveolar ridge. There is no vowel or\n“eh” sound between these two consonants.\nbathed\nbetrothed\nbreathed\nclothed\nloathed\nmouthed\nscathed\nseethed\nsheathed\nsleuthed\nsmoothed\nsoothed\nsunbathed\nteethed\ntithed\nunbathed\nunscathed\nwreathed\nwrithed",
+      "practiceSentences": [],
+      "rawPreview": "Voiced “Th” to D Words\nThis combination of consonants is often tricky, so it’s a good idea to practice. To pronounce these sounds together, we will avoid putting a pause or a break between the sounds. We will slide from the “th” position with your tongue between your teeth, then move to the /d/ position with your tongue on the alveolar ridge. There is no vowel or “eh” sound between these two consonants.\nbathed\nbetrothed\nbreathed\nclothed\nloathed\nmouthed\nscathed\nseethed\nsheathed\nsleuthed\nsmoothed\nsoothed\nsunbathed\nteethed\ntithed\nunbathed\nunscathed\nwreathed\nwrithed",
       "audioSync": [
         {
-          "t": 1.72,
-          "e": 3.26,
+          "t": 2.44,
+          "e": 3.62,
           "keys": [
             "word-0"
           ],
@@ -2145,12 +2893,188 @@
           "tab": "practice"
         },
         {
-          "t": 73.26,
-          "e": 74.34,
+          "t": 73.57,
+          "e": 74.84,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.24,
+          "e": 0.9,
+          "text": "Word,",
+          "kind": "intro"
+        },
+        {
+          "t": 1.72,
+          "e": 3.26,
+          "text": "bathed",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 5.73,
+          "e": 7.13,
+          "text": "betrothed",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 10.06,
+          "e": 10.48,
+          "text": "breathed",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 13.73,
+          "e": 14.25,
+          "text": "clothed",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 18.09,
+          "e": 19.25,
+          "text": "loathed",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 22.1,
+          "e": 23.4,
+          "text": "mouthed",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 26.31,
+          "e": 27.27,
+          "text": "scathed",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 31.76,
+          "e": 31.76,
+          "text": "seed,",
+          "kind": "coach"
+        },
+        {
+          "t": 34.29,
+          "e": 35.53,
+          "text": "sheathed",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 38.53,
+          "e": 39.41,
+          "text": "sleuthed",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 41.61,
+          "e": 43.25,
+          "text": "smoothed",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 45.78,
+          "e": 46.26,
+          "text": "soothed",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 49.8,
+          "e": 50.74,
+          "text": "sunbathed",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 53.93,
+          "e": 54.23,
+          "text": "teethed",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 58.14,
+          "e": 58.28,
+          "text": "tithed",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 61.17,
+          "e": 62.43,
+          "text": "unbathed",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 65.27,
+          "e": 66.99,
+          "text": "unscathed",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 69.29,
+          "e": 70.61,
+          "text": "wreathed",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 73.26,
+          "e": 74.34,
+          "text": "writhed",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
         }
       ]
     },
@@ -2160,11 +3084,12 @@
       "pdfR2Key": "american-pronunciation/m002/pdf-11-part-two-voiced-th-to-d-sentences.pdf",
       "audioR2Key": "american-pronunciation/m002/11-part-two-voiced-th-to-d-sentences.mp3",
       "audioTitle": "PART TWO VOICED TH TO D SENTENCES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: পূর্ণ বাক্যের ভেতর এই ধ্বনিটি ব্যবহার করে স্বাভাবিক গতি ও সুরে কথা বলা। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
       "rules": [
-        "To pronounce these sounds together, we will avoid putting a pause or a",
-        "break between the sounds. We will slide from the “th” position with",
-        "your tongue between your teeth, then move to the /d/ position with",
-        "your tongue on the alveolar ridge. There is no vowel or “eh” sound"
+        "To pronounce these sounds together, we will avoid putting a pause or a break between the sounds. We will slide from the “th” position with your tongue between your teeth, then move to the /d/ position with your tongue on the alveolar ridge. There is no vowel or “eh” sound"
+      ],
+      "rulesBn": [
+        "জিহ্বার ডগা ওপরের ও নিচের সামনের দাঁতের মাঝখানে হালকা ছুঁয়ে বাতাস বের হতে দিন। ঠোঁট ও দাঁতের সঠিক অবস্থান লক্ষ্য করে আয়নায় দেখে বা ভিডিও অনুসরণ করে প্র্যাকটিস করুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [],
@@ -2180,27 +3105,27 @@
         "The worm wriggled and writhed in the mud",
         "I have always loathed watching horror movies"
       ],
-      "rawPreview": "Voiced “Th” to D Sentences\nTo pronounce these sounds together, we will avoid putting a pause or a\nbreak between the sounds. We will slide from the “th” position with\nyour tongue between your teeth, then move to the /d/ position with\nyour tongue on the alveolar ridge. There is no vowel or “eh” sound\nbetween these two consonants.\nEven after the fight, I left unscathed\nI breathed in the wonderful fresh spring air\nI mouthed out the words to my friend in the library\nShe smoothed out the tablecloth to prepare for dinner\nThe calm music easily soothed the baby\nI sunbathed all day and got the worst sunburn of my life\nHe tithed to the church to help the poor\nThe worm wriggled and writhed in the mud\nI have always loathed watching horror movies",
+      "rawPreview": "Voiced “Th” to D Sentences\nTo pronounce these sounds together, we will avoid putting a pause or a break between the sounds. We will slide from the “th” position with your tongue between your teeth, then move to the /d/ position with your tongue on the alveolar ridge. There is no vowel or “eh” sound\nbetween these two consonants.\nEven after the fight, I left unscathed\nI breathed in the wonderful fresh spring air\nI mouthed out the words to my friend in the library\nShe smoothed out the tablecloth to prepare for dinner\nThe calm music easily soothed the baby\nI sunbathed all day and got the worst sunburn of my life\nHe tithed to the church to help the poor\nThe worm wriggled and writhed in the mud\nI have always loathed watching horror movies",
       "audioSync": [
         {
           "t": 5.06,
-          "e": 5.21,
+          "e": 6.27,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 5.1,
-          "e": 6.03,
+          "t": 6.75,
+          "e": 9.0,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 6.75,
-          "e": 16.34,
+          "t": 14.42,
+          "e": 17.69,
           "keys": [
             "sent-2"
           ],
@@ -2232,35 +3157,130 @@
         },
         {
           "t": 57.98,
-          "e": 61.5,
+          "e": 59.86,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 61.53,
-          "e": 73.41,
+          "t": 59.89,
+          "e": 66.19,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 73.44,
-          "e": 83.76,
+          "t": 73.2,
+          "e": 79.04,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 91.19,
-          "e": 94.36,
+          "t": 81.66,
+          "e": 84.41,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.9,
+          "e": 2.6,
+          "text": "Sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 4.63,
+          "e": 8.47,
+          "text": "Even after the fight, I left unscathed",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 13.88,
+          "e": 17.56,
+          "text": "I breathed in the wonderful fresh spring air",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 26.04,
+          "e": 29.12,
+          "text": "I mouthed out the words to my friend in the library",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 37.77,
+          "e": 41.53,
+          "text": "She smoothed out the tablecloth to prepare for dinner",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 46.99,
+          "e": 50.07,
+          "text": "The calm music easily soothed the baby",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 57.73,
+          "e": 61.27,
+          "text": "I sunbathed all day and got the worst sunburn of my life",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 61.27,
+          "e": 62.57,
+          "text": "He tithed to the church to help the poor",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 70.82,
+          "e": 73.86,
+          "text": "The worm wriggled and writhed in the mud",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 81.58,
+          "e": 84.14,
+          "text": "I have always loathed watching horror movies",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 91.27,
+          "e": 94.01,
+          "text": "I've always loathed watching horror movies.",
+          "kind": "coach"
         }
       ]
     }

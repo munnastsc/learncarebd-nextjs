@@ -16,18 +16,30 @@
       "pdfR2Key": "american-pronunciation/m081/pdf-01-part-four-silent-letters.pdf",
       "audioR2Key": "american-pronunciation/m081/01-part-four-silent-letters.mp3",
       "audioTitle": "PART FOUR SILENT LETTERS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "Chestnut (only the first t is silent) mortgage Christmas",
-        "conscience “scie” is substituted pronounced “con-chinse”",
-        "jeopardy the “o” is silent pronounced as “e” “je-per-dy”"
+        "H is silent after G and R in:",
+        "H is also usually silent after W:",
+        "BUT “H” IS pronounced in:",
+        "Silent T Words Ending With -STLE apostle bustle castle gristle hustle nestle rustle thistle whistle wrestle",
+        "Silent T Words Ending With -STEN christen glisten listen chasten fasten hasten moisten Silent T Words With -FT often soften",
+        "French Words With a Silent T at the End ballet buffet fillet depot chalet gourmet rapport ricochet",
+        "Other Words With Silent T: No rules for these crazy rogues!",
+        "jeopardy the “o” is silent pronounced as “e” “je-per-dy” liaison the 2nd “i” is silent pronounced “lee-ay-zon” pharaoh the “a” is silent pronounced “fair-roe” queue the 2nd “ue” is silent pronounced “cue” receipt the “p” is silent; pronounced “ruh-seet” zucchini “cch” said as /k/ pronounced “zoo-key-knee”"
       ],
-      "minimalPairs": [
-        {
-          "left": "often",
-          "right": "soften"
-        }
+      "rulesBn": [
+        "Silent Letters নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "Silent Letters নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "Silent Letters নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "Silent Letters নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "Silent Letters নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "Silent Letters নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "Silent Letters নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "শব্দের শুরুতে P, T, K বলার সময় মুখ থেকে হালকা বাতাসের ধাক্কা (Puff of air) ছাড়ুন।"
       ],
+      "minimalPairs": [],
       "practiceWords": [
+        "Silent",
         "bomb",
         "climb",
         "comb",
@@ -75,573 +87,2642 @@
         "Champaign",
         "cologne",
         "consign",
-        "design"
+        "design",
+        "feign",
+        "foreign",
+        "gnash",
+        "gnat",
+        "gnaw",
+        "gnome",
+        "high",
+        "light",
+        "reign",
+        "resign",
+        "honor",
+        "hour",
+        "honest",
+        "heir",
+        "homage",
+        "vehicle",
+        "vehement",
+        "ghastly",
+        "gherkin",
+        "ghetto",
+        "ghost",
+        "rhinoceros",
+        "rhubarb"
       ],
-      "practiceSentences": [
-        "H is silent after G and R in:",
-        "H is also usually silent after W:",
-        "BUT “H” IS pronounced in:",
-        "Silent T Words Ending With -STLE",
-        "Silent T Words Ending With -STEN",
-        "Silent T Words With -FT",
-        "French Words With a Silent T at the End",
-        "Other Words With Silent T: No rules for these crazy rogues!",
-        "aisle The “s” is silent pronounced “eye uhl”",
-        "asthma the “th” is silent pronounced “az-ma”",
-        "colonel “olo” is substituted pronounced “ker-nel”",
-        "indict the “c” is silent pronounced “in-dite”",
-        "island the “s” is silent pronounced “eye-land”",
-        "liaison the 2nd “i” is silent pronounced “lee-ay-zon”",
-        "pharaoh the “a” is silent pronounced “fair-roe”",
-        "queue the 2nd “ue” is silent pronounced “cue”",
-        "receipt the “p” is silent; pronounced “ruh-seet”",
-        "zucchini “cch” said as /k/ pronounced “zoo-key-knee”"
-      ],
-      "rawPreview": "Silent Letters\nSilent B:\nbomb\nclimb\ncomb\ncrumb\ndebt\ndoubt\ndumb\njamb\nlamb\nlimb\nnumb\nplumb\nsubtle\nsuccumb\ntomb\nwomb\nthumb\nSilent C:\nabscess\nascent\nconscience\nconscious\ncrescent\ndescend\ndisciple\nfascinate",
+      "practiceSentences": [],
+      "rawPreview": "Silent Letters\nSilent B:\nbomb\nclimb\ncomb\ncrumb\ndebt\ndoubt\ndumb\njamb\nlamb\nlimb\nnumb\nplumb\nsubtle\nsuccumb\ntomb\nwomb\nthumb\nSilent C:\nabscess\nascent\nconscience\nconscious\ncrescent\ndescend\ndisciple\nfascinate\nfluorescent\nincandescent\nisosceles\nluminescent",
       "audioSync": [
         {
-          "t": 4.25,
-          "e": 22.59,
-          "keys": [
-            "pair-0-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 25.83,
-          "e": 44.16,
-          "keys": [
-            "pair-0-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 47.4,
-          "e": 65.74,
+          "t": 8.09,
+          "e": 9.94,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 68.98,
-          "e": 87.31,
+          "t": 24.22,
+          "e": 25.36,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 90.55,
-          "e": 108.89,
+          "t": 28.24,
+          "e": 29.52,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 112.13,
-          "e": 130.47,
+          "t": 32.31,
+          "e": 33.25,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 133.7,
-          "e": 152.04,
+          "t": 35.73,
+          "e": 36.67,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 155.28,
-          "e": 173.62,
+          "t": 39.2,
+          "e": 40.11,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 176.85,
-          "e": 195.19,
+          "t": 42.52,
+          "e": 43.57,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 198.43,
-          "e": 216.77,
+          "t": 46.43,
+          "e": 47.46,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 220.0,
-          "e": 238.34,
+          "t": 49.99,
+          "e": 51.23,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 241.58,
-          "e": 259.92,
+          "t": 55.81,
+          "e": 57.23,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 263.15,
-          "e": 281.49,
+          "t": 60.01,
+          "e": 61.17,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 284.73,
-          "e": 303.07,
+          "t": 67.57,
+          "e": 68.8,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 306.3,
-          "e": 324.64,
+          "t": 69.36,
+          "e": 69.81,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 327.88,
-          "e": 346.22,
+          "t": 73.85,
+          "e": 74.67,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 349.45,
-          "e": 367.79,
+          "t": 77.33,
+          "e": 78.29,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 371.03,
-          "e": 389.37,
+          "t": 80.8,
+          "e": 81.71,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 392.61,
-          "e": 410.94,
+          "t": 84.05,
+          "e": 85.09,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 414.18,
-          "e": 432.52,
+          "t": 87.29,
+          "e": 88.48,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 435.76,
-          "e": 454.09,
+          "t": 88.73,
+          "e": 90.23,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 457.33,
-          "e": 475.67,
+          "t": 91.61,
+          "e": 92.58,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 478.91,
-          "e": 497.25,
+          "t": 110.81,
+          "e": 111.87,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 500.48,
-          "e": 518.82,
+          "t": 117.97,
+          "e": 118.87,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 522.06,
-          "e": 540.4,
+          "t": 119.01,
+          "e": 119.46,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 543.63,
-          "e": 561.97,
+          "t": 121.47,
+          "e": 122.61,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 565.21,
-          "e": 583.55,
+          "t": 125.3,
+          "e": 126.44,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 586.78,
-          "e": 605.12,
+          "t": 129.09,
+          "e": 130.11,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 608.36,
-          "e": 626.7,
+          "t": 132.47,
+          "e": 133.56,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 629.93,
-          "e": 648.27,
+          "t": 136.01,
+          "e": 137.42,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
         },
         {
-          "t": 651.51,
-          "e": 669.85,
+          "t": 140.37,
+          "e": 141.94,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 673.08,
-          "e": 691.42,
+          "t": 144.61,
+          "e": 146.02,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 694.66,
-          "e": 713.0,
+          "t": 148.6,
+          "e": 149.96,
           "keys": [
             "word-30"
           ],
           "tab": "practice"
         },
         {
-          "t": 716.23,
-          "e": 734.57,
+          "t": 152.58,
+          "e": 153.7,
           "keys": [
             "word-31"
           ],
           "tab": "practice"
         },
         {
-          "t": 737.81,
-          "e": 756.15,
+          "t": 156.27,
+          "e": 157.33,
           "keys": [
             "word-32"
           ],
           "tab": "practice"
         },
         {
-          "t": 759.39,
-          "e": 777.72,
+          "t": 160.49,
+          "e": 161.8,
           "keys": [
             "word-33"
           ],
           "tab": "practice"
         },
         {
-          "t": 780.96,
-          "e": 799.3,
+          "t": 164.99,
+          "e": 166.08,
           "keys": [
             "word-34"
           ],
           "tab": "practice"
         },
         {
-          "t": 802.54,
-          "e": 820.87,
+          "t": 171.34,
+          "e": 173.79,
           "keys": [
             "word-35"
           ],
           "tab": "practice"
         },
         {
-          "t": 824.11,
-          "e": 842.45,
+          "t": 177.09,
+          "e": 177.86,
           "keys": [
             "word-36"
           ],
           "tab": "practice"
         },
         {
-          "t": 845.69,
-          "e": 864.03,
+          "t": 184.41,
+          "e": 185.41,
           "keys": [
             "word-37"
           ],
           "tab": "practice"
         },
         {
-          "t": 867.26,
-          "e": 885.6,
+          "t": 188.02,
+          "e": 189.12,
           "keys": [
             "word-38"
           ],
           "tab": "practice"
         },
         {
-          "t": 888.84,
-          "e": 907.18,
+          "t": 208.54,
+          "e": 209.57,
           "keys": [
             "word-39"
           ],
           "tab": "practice"
         },
         {
-          "t": 910.41,
-          "e": 928.75,
+          "t": 211.01,
+          "e": 213.53,
           "keys": [
             "word-40"
           ],
           "tab": "practice"
         },
         {
-          "t": 931.99,
-          "e": 950.33,
+          "t": 224.35,
+          "e": 225.29,
           "keys": [
             "word-41"
           ],
           "tab": "practice"
         },
         {
-          "t": 953.56,
-          "e": 971.9,
+          "t": 253.45,
+          "e": 254.53,
           "keys": [
             "word-42"
           ],
           "tab": "practice"
         },
         {
-          "t": 975.14,
-          "e": 993.48,
+          "t": 257.03,
+          "e": 258.45,
           "keys": [
             "word-43"
           ],
           "tab": "practice"
         },
         {
-          "t": 996.71,
-          "e": 1015.05,
+          "t": 260.63,
+          "e": 262.05,
           "keys": [
             "word-44"
           ],
           "tab": "practice"
         },
         {
-          "t": 1018.29,
-          "e": 1036.63,
+          "t": 263.97,
+          "e": 265.59,
           "keys": [
             "word-45"
           ],
           "tab": "practice"
         },
         {
-          "t": 1039.86,
-          "e": 1058.2,
+          "t": 268.6,
+          "e": 269.87,
           "keys": [
             "word-46"
           ],
           "tab": "practice"
         },
         {
-          "t": 1061.44,
-          "e": 1079.78,
+          "t": 272.47,
+          "e": 273.64,
           "keys": [
             "word-47"
           ],
           "tab": "practice"
         },
         {
-          "t": 1083.01,
-          "e": 1101.35,
+          "t": 275.87,
+          "e": 277.0,
           "keys": [
-            "sent-0"
+            "word-48"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1104.59,
-          "e": 1122.93,
+          "t": 279.75,
+          "e": 280.61,
           "keys": [
-            "sent-1"
+            "word-49"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1126.17,
-          "e": 1144.5,
+          "t": 283.86,
+          "e": 284.78,
           "keys": [
-            "sent-2"
+            "word-50"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1147.74,
-          "e": 1166.08,
+          "t": 287.68,
+          "e": 288.95,
           "keys": [
-            "sent-3"
+            "word-51"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1169.32,
-          "e": 1187.65,
+          "t": 292.17,
+          "e": 293.09,
           "keys": [
-            "sent-4"
+            "word-52"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1190.89,
-          "e": 1209.23,
+          "t": 296.66,
+          "e": 298.41,
           "keys": [
-            "sent-5"
+            "word-53"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1212.47,
-          "e": 1230.81,
+          "t": 300.91,
+          "e": 302.04,
           "keys": [
-            "sent-6"
+            "word-54"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1234.04,
-          "e": 1252.38,
+          "t": 309.14,
+          "e": 309.76,
           "keys": [
-            "sent-7"
+            "word-55"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1255.62,
-          "e": 1273.96,
+          "t": 311.02,
+          "e": 313.12,
           "keys": [
-            "sent-8"
+            "word-56"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1277.19,
-          "e": 1295.53,
+          "t": 315.97,
+          "e": 317.81,
           "keys": [
-            "sent-9"
+            "word-57"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1298.77,
-          "e": 1317.11,
+          "t": 325.39,
+          "e": 326.76,
           "keys": [
-            "sent-10"
+            "word-58"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1320.34,
-          "e": 1338.68,
+          "t": 333.3,
+          "e": 334.54,
           "keys": [
-            "sent-11"
+            "word-59"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1341.92,
-          "e": 1360.26,
+          "t": 336.78,
+          "e": 338.42,
           "keys": [
-            "sent-12"
+            "word-60"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1363.49,
-          "e": 1381.83,
+          "t": 343.44,
+          "e": 344.21,
           "keys": [
-            "sent-13"
+            "word-61"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1385.07,
-          "e": 1403.41,
+          "t": 345.64,
+          "e": 347.36,
           "keys": [
-            "sent-14"
+            "word-62"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1406.64,
-          "e": 1424.98,
+          "t": 356.43,
+          "e": 357.52,
           "keys": [
-            "sent-15"
+            "word-63"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1428.22,
-          "e": 1446.56,
+          "t": 363.88,
+          "e": 364.88,
           "keys": [
-            "sent-16"
+            "word-64"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 1449.79,
-          "e": 1468.13,
+          "t": 371.97,
+          "e": 374.25,
           "keys": [
-            "sent-17"
+            "word-65"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 379.78,
+          "e": 381.73,
+          "keys": [
+            "word-66"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 383.83,
+          "e": 385.52,
+          "keys": [
+            "word-67"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 387.84,
+          "e": 388.85,
+          "keys": [
+            "word-68"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 391.7,
+          "e": 393.14,
+          "keys": [
+            "word-69"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 396.31,
+          "e": 398.0,
+          "keys": [
+            "word-70"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 400.36,
+          "e": 401.78,
+          "keys": [
+            "word-71"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.42,
+          "e": 3.1,
+          "text": "Silent letters",
+          "kind": "intro"
+        },
+        {
+          "t": 4.14,
+          "e": 10.0,
+          "text": "Here are the most common words categorized by the silent sound",
+          "kind": "coach",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 11.6,
+          "e": 13.84,
+          "text": "Silent B words",
+          "kind": "coach"
+        },
+        {
+          "t": 16.02,
+          "e": 20.62,
+          "text": "for each of these words There is a B that we",
+          "kind": "coach"
+        },
+        {
+          "t": 20.62,
+          "e": 21.96,
+          "text": "do not pronounce",
+          "kind": "coach"
+        },
+        {
+          "t": 23.96,
+          "e": 25.36,
+          "text": "bomb",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 28.62,
+          "e": 29.52,
+          "text": "climb",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 38.87,
+          "e": 40.11,
+          "text": "debt",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 42.38,
+          "e": 43.46,
+          "text": "doubt",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 46.24,
+          "e": 47.46,
+          "text": "dumb",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 49.99,
+          "e": 51.23,
+          "text": "jamb",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 52.27,
+          "e": 54.43,
+          "text": "as in a door jam",
+          "kind": "coach"
+        },
+        {
+          "t": 55.81,
+          "e": 57.23,
+          "text": "lamb",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 60.31,
+          "e": 61.17,
+          "text": "limb",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 67.56,
+          "e": 67.78,
+          "text": "numb",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 69.36,
+          "e": 69.36,
+          "text": "plumb.",
+          "kind": "coach"
+        },
+        {
+          "t": 70.36,
+          "e": 71.82,
+          "text": "As in plumbing,",
+          "kind": "coach"
+        },
+        {
+          "t": 74.26,
+          "e": 74.58,
+          "text": "subtle",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 77.51,
+          "e": 78.25,
+          "text": "succumb",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 88.48,
+          "e": 88.48,
+          "text": "thumb,",
+          "kind": "coach"
+        },
+        {
+          "t": 92.58,
+          "e": 93.9,
+          "text": "silent sea words.",
+          "kind": "coach"
+        },
+        {
+          "t": 96.23,
+          "e": 99.45,
+          "text": "Each of these words have a sea that we do not",
+          "kind": "coach"
+        },
+        {
+          "t": 99.45,
+          "e": 100.17,
+          "text": "pronounce.",
+          "kind": "coach"
+        },
+        {
+          "t": 103.3,
+          "e": 105.08,
+          "text": "Ansez,",
+          "kind": "coach"
+        },
+        {
+          "t": 107.21,
+          "e": 108.29,
+          "text": "a saint,",
+          "kind": "coach"
+        },
+        {
+          "t": 110.97,
+          "e": 111.73,
+          "text": "conscience",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 118.03,
+          "e": 118.11,
+          "text": "conscious,",
+          "kind": "coach"
+        },
+        {
+          "t": 119.01,
+          "e": 119.01,
+          "text": "present,",
+          "kind": "coach"
+        },
+        {
+          "t": 122.61,
+          "e": 122.61,
+          "text": "descend,",
+          "kind": "coach"
+        },
+        {
+          "t": 126.44,
+          "e": 126.44,
+          "text": "disciple,",
+          "kind": "coach"
+        },
+        {
+          "t": 130.05,
+          "e": 130.05,
+          "text": "assassinate,",
+          "kind": "coach"
+        },
+        {
+          "t": 133.56,
+          "e": 133.56,
+          "text": "fluorescent,",
+          "kind": "coach"
+        },
+        {
+          "t": 136.42,
+          "e": 137.4,
+          "text": "incandescent",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 140.72,
+          "e": 141.94,
+          "text": "isosceles",
+          "kind": "target",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 144.74,
+          "e": 146.02,
+          "text": "luminescent",
+          "kind": "target",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 148.87,
+          "e": 149.89,
+          "text": "miscellaneous",
+          "kind": "target",
+          "keys": [
+            "word-30"
+          ]
+        },
+        {
+          "t": 153.7,
+          "e": 153.7,
+          "text": "muscle,",
+          "kind": "coach"
+        },
+        {
+          "t": 156.58,
+          "e": 157.28,
+          "text": "obscene",
+          "kind": "target",
+          "keys": [
+            "word-32"
+          ]
+        },
+        {
+          "t": 161.12,
+          "e": 161.8,
+          "text": "resuscitate",
+          "kind": "target",
+          "keys": [
+            "word-33"
+          ]
+        },
+        {
+          "t": 165.4,
+          "e": 167.02,
+          "text": "scenario",
+          "kind": "target",
+          "keys": [
+            "word-34"
+          ]
+        },
+        {
+          "t": 171.6,
+          "e": 174.42,
+          "text": "in a scene in a movie,",
+          "kind": "coach",
+          "keys": [
+            "word-35"
+          ]
+        },
+        {
+          "t": 177.36,
+          "e": 177.86,
+          "text": "scent",
+          "kind": "target",
+          "keys": [
+            "word-36"
+          ]
+        },
+        {
+          "t": 179.3,
+          "e": 181.06,
+          "text": "as in a smell,",
+          "kind": "coach"
+        },
+        {
+          "t": 184.72,
+          "e": 185.36,
+          "text": "science",
+          "kind": "target",
+          "keys": [
+            "word-37"
+          ]
+        },
+        {
+          "t": 188.48,
+          "e": 189.0,
+          "text": "scissors",
+          "kind": "target",
+          "keys": [
+            "word-38"
+          ]
+        },
+        {
+          "t": 191.4,
+          "e": 195.46,
+          "text": "As you may notice, many of the seas silent in these",
+          "kind": "coach"
+        },
+        {
+          "t": 195.46,
+          "e": 200.08,
+          "text": "words are right after an S, so it's an SC situation",
+          "kind": "coach"
+        },
+        {
+          "t": 200.08,
+          "e": 202.5,
+          "text": "the sea is not pronounced.",
+          "kind": "coach"
+        },
+        {
+          "t": 205.3,
+          "e": 206.5,
+          "text": "Silent D words,",
+          "kind": "coach"
+        },
+        {
+          "t": 208.91,
+          "e": 209.57,
+          "text": "handkerchief",
+          "kind": "target",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 211.13,
+          "e": 213.55,
+          "text": "handsome",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 216.7,
+          "e": 217.22,
+          "text": "and some",
+          "kind": "coach"
+        },
+        {
+          "t": 218.42,
+          "e": 222.62,
+          "text": "Rather than hand some, hand some,",
+          "kind": "coach"
+        },
+        {
+          "t": 225.11,
+          "e": 225.11,
+          "text": "Wednesday.",
+          "kind": "coach"
+        },
+        {
+          "t": 227.88,
+          "e": 231.84,
+          "text": "The D is silent. It will not be pronounced wedness day.",
+          "kind": "coach"
+        },
+        {
+          "t": 232.1,
+          "e": 234.68,
+          "text": "But rather Wednesday,",
+          "kind": "coach"
+        },
+        {
+          "t": 238.27,
+          "e": 239.87,
+          "text": "silent G words.",
+          "kind": "coach"
+        },
+        {
+          "t": 241.39,
+          "e": 243.47,
+          "text": "And many of these G words,",
+          "kind": "coach"
+        },
+        {
+          "t": 244.45,
+          "e": 247.29,
+          "text": "there is an N right the side. So it's a G",
+          "kind": "coach"
+        },
+        {
+          "t": 247.29,
+          "e": 252.33,
+          "text": "N combination. So in these cases the G is silent.",
+          "kind": "coach"
+        },
+        {
+          "t": 253.91,
+          "e": 254.53,
+          "text": "align",
+          "kind": "target",
+          "keys": [
+            "word-42"
+          ]
+        },
+        {
+          "t": 256.23,
+          "e": 258.45,
+          "text": "assign",
+          "kind": "target",
+          "keys": [
+            "word-43"
+          ]
+        },
+        {
+          "t": 260.11,
+          "e": 262.05,
+          "text": "benign",
+          "kind": "target",
+          "keys": [
+            "word-44"
+          ]
+        },
+        {
+          "t": 263.97,
+          "e": 265.59,
+          "text": "Champaign",
+          "kind": "target",
+          "keys": [
+            "word-45"
+          ]
+        },
+        {
+          "t": 268.65,
+          "e": 269.87,
+          "text": "cologne",
+          "kind": "target",
+          "keys": [
+            "word-46"
+          ]
+        },
+        {
+          "t": 272.27,
+          "e": 273.49,
+          "text": "consign",
+          "kind": "target",
+          "keys": [
+            "word-47"
+          ]
+        },
+        {
+          "t": 275.74,
+          "e": 276.94,
+          "text": "design",
+          "kind": "target",
+          "keys": [
+            "word-48"
+          ]
+        },
+        {
+          "t": 279.18,
+          "e": 280.26,
+          "text": "feign",
+          "kind": "target",
+          "keys": [
+            "word-49"
+          ]
+        },
+        {
+          "t": 283.88,
+          "e": 284.78,
+          "text": "foreign",
+          "kind": "target",
+          "keys": [
+            "word-50"
+          ]
+        },
+        {
+          "t": 287.43,
+          "e": 288.95,
+          "text": "gnash",
+          "kind": "target",
+          "keys": [
+            "word-51"
+          ]
+        },
+        {
+          "t": 296.47,
+          "e": 298.41,
+          "text": "gnaw",
+          "kind": "target",
+          "keys": [
+            "word-53"
+          ]
+        },
+        {
+          "t": 301.1,
+          "e": 302.04,
+          "text": "gnome",
+          "kind": "target",
+          "keys": [
+            "word-54"
+          ]
+        },
+        {
+          "t": 307.52,
+          "e": 313.12,
+          "text": "As in something is very high in the sky Light",
+          "kind": "coach",
+          "keys": [
+            "word-56"
+          ]
+        },
+        {
+          "t": 315.97,
+          "e": 322.99,
+          "text": "rain as in royalty raining over.",
+          "kind": "coach",
+          "keys": [
+            "word-57"
+          ]
+        },
+        {
+          "t": 325.9,
+          "e": 326.76,
+          "text": "resign",
+          "kind": "target",
+          "keys": [
+            "word-58"
+          ]
+        },
+        {
+          "t": 330.19,
+          "e": 331.41,
+          "text": "Silent H words",
+          "kind": "coach"
+        },
+        {
+          "t": 333.3,
+          "e": 334.54,
+          "text": "honor",
+          "kind": "target",
+          "keys": [
+            "word-59"
+          ]
+        },
+        {
+          "t": 336.78,
+          "e": 342.7,
+          "text": "our as in H O U R in the time.",
+          "kind": "coach",
+          "keys": [
+            "word-60"
+          ]
+        },
+        {
+          "t": 344.1,
+          "e": 344.1,
+          "text": "Honest",
+          "kind": "coach"
+        },
+        {
+          "t": 345.64,
+          "e": 354.2,
+          "text": "air. spelled H E I R meaning related to someone's",
+          "kind": "coach",
+          "keys": [
+            "word-62"
+          ]
+        },
+        {
+          "t": 356.08,
+          "e": 357.52,
+          "text": "homage",
+          "kind": "target",
+          "keys": [
+            "word-63"
+          ]
+        },
+        {
+          "t": 359.88,
+          "e": 360.82,
+          "text": "or homage,",
+          "kind": "coach"
+        },
+        {
+          "t": 364.8,
+          "e": 364.8,
+          "text": "vehicle,",
+          "kind": "coach"
+        },
+        {
+          "t": 372.79,
+          "e": 377.39,
+          "text": "H is also silent when it's after a G or after",
+          "kind": "coach",
+          "keys": [
+            "word-65"
+          ]
+        },
+        {
+          "t": 377.39,
+          "e": 381.73,
+          "text": "ghastly",
+          "kind": "target",
+          "keys": [
+            "word-66"
+          ]
+        },
+        {
+          "t": 384.1,
+          "e": 385.52,
+          "text": "gherkin",
+          "kind": "target",
+          "keys": [
+            "word-67"
+          ]
+        },
+        {
+          "t": 388.82,
+          "e": 388.82,
+          "text": "ghetto,",
+          "kind": "coach"
+        },
+        {
+          "t": 391.7,
+          "e": 393.14,
+          "text": "ghost",
+          "kind": "target",
+          "keys": [
+            "word-69"
+          ]
+        },
+        {
+          "t": 396.5,
+          "e": 398.0,
+          "text": "rhinoceros",
+          "kind": "target",
+          "keys": [
+            "word-70"
+          ]
+        },
+        {
+          "t": 400.72,
+          "e": 401.78,
+          "text": "rhubarb",
+          "kind": "target",
+          "keys": [
+            "word-71"
+          ]
+        },
+        {
+          "t": 404.77,
+          "e": 405.37,
+          "text": "rhin,",
+          "kind": "coach"
+        },
+        {
+          "t": 408.1,
+          "e": 410.08,
+          "text": "and rhythm.",
+          "kind": "coach"
+        },
+        {
+          "t": 412.8,
+          "e": 417.3,
+          "text": "H is also usually silent after W. So very common words",
+          "kind": "coach"
+        },
+        {
+          "t": 417.3,
+          "e": 418.8,
+          "text": "like what?",
+          "kind": "coach"
+        },
+        {
+          "t": 421.28,
+          "e": 421.56,
+          "text": "Wheel,",
+          "kind": "coach"
+        },
+        {
+          "t": 424.74,
+          "e": 425.24,
+          "text": "when,",
+          "kind": "coach"
+        },
+        {
+          "t": 428.32,
+          "e": 429.14,
+          "text": "where,",
+          "kind": "coach"
+        },
+        {
+          "t": 432.61,
+          "e": 432.61,
+          "text": "while,",
+          "kind": "coach"
+        },
+        {
+          "t": 435.76,
+          "e": 435.76,
+          "text": "whisper,",
+          "kind": "coach"
+        },
+        {
+          "t": 438.47,
+          "e": 439.01,
+          "text": "light,",
+          "kind": "coach"
+        },
+        {
+          "t": 440.6,
+          "e": 442.46,
+          "text": "and why?",
+          "kind": "coach"
+        },
+        {
+          "t": 443.77,
+          "e": 445.99,
+          "text": "The H is our all silent.",
+          "kind": "coach"
+        },
+        {
+          "t": 447.61,
+          "e": 453.05,
+          "text": "But the H is pronounced in WHO.",
+          "kind": "coach"
+        },
+        {
+          "t": 458.44,
+          "e": 459.68,
+          "text": "K -word.",
+          "kind": "coach"
+        },
+        {
+          "t": 462.94,
+          "e": 463.34,
+          "text": "Nap.",
+          "kind": "coach"
+        },
+        {
+          "t": 466.7,
+          "e": 467.2,
+          "text": "Name.",
+          "kind": "coach"
+        },
+        {
+          "t": 470.43,
+          "e": 471.03,
+          "text": "Need.",
+          "kind": "coach"
+        },
+        {
+          "t": 472.49,
+          "e": 476.87,
+          "text": "Spelt. K -N -E -A -D. To need dough.",
+          "kind": "coach"
+        },
+        {
+          "t": 478.35,
+          "e": 479.03,
+          "text": "K",
+          "kind": "coach"
+        },
+        {
+          "t": 481.18,
+          "e": 482.94,
+          "text": "-N -E -N -E -N -L.",
+          "kind": "coach"
+        },
+        {
+          "t": 485.8,
+          "e": 486.4,
+          "text": "N -L. N -L.",
+          "kind": "coach"
+        },
+        {
+          "t": 489.68,
+          "e": 495.7,
+          "text": "N -L. spell K -N -E -W. As in I knew",
+          "kind": "coach"
+        },
+        {
+          "t": 495.7,
+          "e": 497.22,
+          "text": "about that.",
+          "kind": "coach"
+        },
+        {
+          "t": 499.8,
+          "e": 499.8,
+          "text": "Knickers.",
+          "kind": "coach"
+        },
+        {
+          "t": 502.53,
+          "e": 503.31,
+          "text": "Knickknack.",
+          "kind": "coach"
+        },
+        {
+          "t": 506.48,
+          "e": 507.02,
+          "text": "Knife.",
+          "kind": "coach"
+        },
+        {
+          "t": 510.89,
+          "e": 510.89,
+          "text": "Night.",
+          "kind": "coach"
+        },
+        {
+          "t": 512.39,
+          "e": 517.99,
+          "text": "As in K -N -I -G -H -T. A knight who",
+          "kind": "coach"
+        },
+        {
+          "t": 517.99,
+          "e": 518.69,
+          "text": "fights",
+          "kind": "coach"
+        },
+        {
+          "t": 520.45,
+          "e": 521.65,
+          "text": "Knip,",
+          "kind": "coach"
+        },
+        {
+          "t": 524.81,
+          "e": 525.61,
+          "text": "Knob,",
+          "kind": "coach"
+        },
+        {
+          "t": 528.66,
+          "e": 529.68,
+          "text": "Knop,",
+          "kind": "coach"
+        },
+        {
+          "t": 531.78,
+          "e": 538.08,
+          "text": "Knop, Spelt, K -N -O -T, A knot in a rope.",
+          "kind": "coach"
+        },
+        {
+          "t": 540.23,
+          "e": 540.73,
+          "text": "No.",
+          "kind": "coach"
+        },
+        {
+          "t": 542.96,
+          "e": 548.02,
+          "text": "Spelt, K -N -O -W. As in I know that",
+          "kind": "coach"
+        },
+        {
+          "t": 550.14,
+          "e": 551.38,
+          "text": "knowledge",
+          "kind": "coach"
+        },
+        {
+          "t": 553.33,
+          "e": 555.49,
+          "text": "knowledgeable",
+          "kind": "coach"
+        },
+        {
+          "t": 557.06,
+          "e": 558.88,
+          "text": "knuckle,",
+          "kind": "coach"
+        },
+        {
+          "t": 562.02,
+          "e": 563.36,
+          "text": "went outward,",
+          "kind": "coach"
+        },
+        {
+          "t": 567.08,
+          "e": 567.08,
+          "text": "um,",
+          "kind": "coach"
+        },
+        {
+          "t": 569.9,
+          "e": 571.16,
+          "text": "bomb,",
+          "kind": "coach"
+        },
+        {
+          "t": 572.98,
+          "e": 575.64,
+          "text": "felt BALM,",
+          "kind": "coach"
+        },
+        {
+          "t": 576.36,
+          "e": 577.24,
+          "text": "lit bomb,",
+          "kind": "coach"
+        },
+        {
+          "t": 580.46,
+          "e": 580.96,
+          "text": "bok,",
+          "kind": "coach"
+        },
+        {
+          "t": 582.97,
+          "e": 587.81,
+          "text": "felt BALK. As in, don't block at that.",
+          "kind": "coach"
+        },
+        {
+          "t": 604.73,
+          "e": 609.99,
+          "text": "Spelt C -O -L -O -N -E -L.",
+          "kind": "coach"
+        },
+        {
+          "t": 612.16,
+          "e": 613.6,
+          "text": "And this has to do with military.",
+          "kind": "coach"
+        },
+        {
+          "t": 614.44,
+          "e": 616.74,
+          "text": "And notice it sounds nothing like itself.",
+          "kind": "coach"
+        },
+        {
+          "t": 622.62,
+          "e": 623.68,
+          "text": "And bomb.",
+          "kind": "coach"
+        },
+        {
+          "t": 626.81,
+          "e": 627.45,
+          "text": "Soak.",
+          "kind": "coach"
+        },
+        {
+          "t": 638.24,
+          "e": 639.32,
+          "text": "Norsoak.",
+          "kind": "coach"
+        },
+        {
+          "t": 645.5,
+          "e": 646.08,
+          "text": "Some.",
+          "kind": "coach"
+        },
+        {
+          "t": 648.52,
+          "e": 654.9,
+          "text": "This is spelled PSALM. As in Psalms and the Bible.",
+          "kind": "coach"
+        },
+        {
+          "t": 656.98,
+          "e": 657.66,
+          "text": "Quam,",
+          "kind": "coach"
+        },
+        {
+          "t": 660.58,
+          "e": 661.24,
+          "text": "salmon,",
+          "kind": "coach"
+        },
+        {
+          "t": 664.35,
+          "e": 664.99,
+          "text": "should,",
+          "kind": "coach"
+        },
+        {
+          "t": 669.35,
+          "e": 669.35,
+          "text": "stock.",
+          "kind": "coach"
+        },
+        {
+          "t": 670.41,
+          "e": 672.99,
+          "text": "Stelt S -T -A -L -K.",
+          "kind": "coach"
+        },
+        {
+          "t": 673.77,
+          "e": 675.53,
+          "text": "A stock of corn.",
+          "kind": "coach"
+        },
+        {
+          "t": 679.14,
+          "e": 680.06,
+          "text": "Stalkum,",
+          "kind": "coach"
+        },
+        {
+          "t": 686.69,
+          "e": 687.27,
+          "text": "walk,",
+          "kind": "coach"
+        },
+        {
+          "t": 690.31,
+          "e": 691.03,
+          "text": "wood.",
+          "kind": "coach"
+        },
+        {
+          "t": 691.97,
+          "e": 696.97,
+          "text": "Stelt W -O -U -L -D. I would,",
+          "kind": "coach"
+        },
+        {
+          "t": 699.6,
+          "e": 700.18,
+          "text": "yoke,",
+          "kind": "coach"
+        },
+        {
+          "t": 703.47,
+          "e": 711.53,
+          "text": "silent M. The one word with a silent M is mnemonics.",
+          "kind": "coach"
+        },
+        {
+          "t": 712.97,
+          "e": 720.73,
+          "text": "This is spelled mn -e -m -o -n -i -c -f.",
+          "kind": "coach"
+        },
+        {
+          "t": 723.8,
+          "e": 725.82,
+          "text": "Silent N.",
+          "kind": "coach"
+        },
+        {
+          "t": 729.17,
+          "e": 729.17,
+          "text": "Autumn.",
+          "kind": "coach"
+        },
+        {
+          "t": 732.84,
+          "e": 732.84,
+          "text": "Column.",
+          "kind": "coach"
+        },
+        {
+          "t": 736.33,
+          "e": 737.09,
+          "text": "Condem.",
+          "kind": "coach"
+        },
+        {
+          "t": 739.98,
+          "e": 740.72,
+          "text": "Him.",
+          "kind": "coach"
+        },
+        {
+          "t": 742.44,
+          "e": 748.24,
+          "text": "Spelt. H -Y -M -N. As in. Singing a hymn.",
+          "kind": "coach"
+        },
+        {
+          "t": 750.1,
+          "e": 750.96,
+          "text": "Salem.",
+          "kind": "coach"
+        },
+        {
+          "t": 753.48,
+          "e": 754.28,
+          "text": "Dam.",
+          "kind": "coach"
+        },
+        {
+          "t": 757.7,
+          "e": 758.7,
+          "text": "And P -word.",
+          "kind": "coach"
+        },
+        {
+          "t": 762.9,
+          "e": 762.9,
+          "text": "Court.",
+          "kind": "coach"
+        },
+        {
+          "t": 764.0,
+          "e": 766.72,
+          "text": "Spelt. C -O -R -P -S.",
+          "kind": "coach"
+        },
+        {
+          "t": 768.88,
+          "e": 770.06,
+          "text": "Related to the army.",
+          "kind": "coach"
+        },
+        {
+          "t": 772.21,
+          "e": 776.97,
+          "text": "koo spelt co -up",
+          "kind": "coach"
+        },
+        {
+          "t": 778.21,
+          "e": 780.27,
+          "text": "it's a koo",
+          "kind": "coach"
+        },
+        {
+          "t": 783.24,
+          "e": 784.08,
+          "text": "covered",
+          "kind": "coach"
+        },
+        {
+          "t": 787.52,
+          "e": 788.32,
+          "text": "pneumonia",
+          "kind": "coach"
+        },
+        {
+          "t": 792.46,
+          "e": 793.5,
+          "text": "nomenic",
+          "kind": "coach"
+        },
+        {
+          "t": 797.6,
+          "e": 802.54,
+          "text": "spelt p as a lm again a book in the Bible",
+          "kind": "coach"
+        },
+        {
+          "t": 802.54,
+          "e": 804.42,
+          "text": "the book of thong",
+          "kind": "coach"
+        },
+        {
+          "t": 807.08,
+          "e": 807.94,
+          "text": "pseudonym",
+          "kind": "coach"
+        },
+        {
+          "t": 811.46,
+          "e": 812.3,
+          "text": "psoriasis",
+          "kind": "coach"
+        },
+        {
+          "t": 815.12,
+          "e": 816.28,
+          "text": "psyche",
+          "kind": "coach"
+        },
+        {
+          "t": 819.4,
+          "e": 820.42,
+          "text": "psychedelic",
+          "kind": "coach"
+        },
+        {
+          "t": 823.72,
+          "e": 825.32,
+          "text": "psychiatrist,",
+          "kind": "coach"
+        },
+        {
+          "t": 828.76,
+          "e": 829.66,
+          "text": "psychiatry,",
+          "kind": "coach"
+        },
+        {
+          "t": 833.77,
+          "e": 833.77,
+          "text": "psychic,",
+          "kind": "coach"
+        },
+        {
+          "t": 837.7,
+          "e": 837.7,
+          "text": "psycho,",
+          "kind": "coach"
+        },
+        {
+          "t": 841.92,
+          "e": 841.92,
+          "text": "psychologist,",
+          "kind": "coach"
+        },
+        {
+          "t": 845.49,
+          "e": 845.49,
+          "text": "psychology,",
+          "kind": "coach"
+        },
+        {
+          "t": 849.14,
+          "e": 849.64,
+          "text": "psychotic,",
+          "kind": "coach"
+        },
+        {
+          "t": 854.19,
+          "e": 854.19,
+          "text": "psychosis,",
+          "kind": "coach"
+        },
+        {
+          "t": 857.42,
+          "e": 859.08,
+          "text": "Teradactyl,",
+          "kind": "coach"
+        },
+        {
+          "t": 861.87,
+          "e": 862.79,
+          "text": "ptosis,",
+          "kind": "coach"
+        },
+        {
+          "t": 866.98,
+          "e": 866.98,
+          "text": "raspberry,",
+          "kind": "coach"
+        },
+        {
+          "t": 870.26,
+          "e": 870.68,
+          "text": "receipt,",
+          "kind": "coach"
+        },
+        {
+          "t": 874.74,
+          "e": 875.44,
+          "text": "silent T.",
+          "kind": "coach"
+        },
+        {
+          "t": 878.01,
+          "e": 882.77,
+          "text": "Next are silent T words that end with S -T -L",
+          "kind": "coach"
+        },
+        {
+          "t": 882.77,
+          "e": 883.47,
+          "text": "-E.",
+          "kind": "coach"
+        },
+        {
+          "t": 886.34,
+          "e": 886.78,
+          "text": "Apostle,",
+          "kind": "coach"
+        },
+        {
+          "t": 889.96,
+          "e": 890.8,
+          "text": "Bussle,",
+          "kind": "coach"
+        },
+        {
+          "t": 894.54,
+          "e": 894.54,
+          "text": "Castle,",
+          "kind": "coach"
+        },
+        {
+          "t": 897.04,
+          "e": 897.78,
+          "text": "Gristle,",
+          "kind": "coach"
+        },
+        {
+          "t": 900.88,
+          "e": 901.66,
+          "text": "Hussle,",
+          "kind": "coach"
+        },
+        {
+          "t": 904.46,
+          "e": 905.02,
+          "text": "Nessel,",
+          "kind": "coach"
+        },
+        {
+          "t": 908.07,
+          "e": 908.65,
+          "text": "Russell,",
+          "kind": "coach"
+        },
+        {
+          "t": 910.99,
+          "e": 913.37,
+          "text": "Sessol,",
+          "kind": "coach"
+        },
+        {
+          "t": 915.16,
+          "e": 916.3,
+          "text": "Whistle,",
+          "kind": "coach"
+        },
+        {
+          "t": 918.7,
+          "e": 919.92,
+          "text": "Ressol.",
+          "kind": "coach"
+        },
+        {
+          "t": 922.84,
+          "e": 928.68,
+          "text": "Next are silent keywords that are ending with FTEN.",
+          "kind": "coach"
+        },
+        {
+          "t": 930.91,
+          "e": 932.03,
+          "text": "Chrisin,",
+          "kind": "coach"
+        },
+        {
+          "t": 934.72,
+          "e": 936.54,
+          "text": "Glissen,",
+          "kind": "coach"
+        },
+        {
+          "t": 938.88,
+          "e": 940.58,
+          "text": "Lissen,",
+          "kind": "coach"
+        },
+        {
+          "t": 943.12,
+          "e": 944.14,
+          "text": "Chason,",
+          "kind": "coach"
+        },
+        {
+          "t": 951.45,
+          "e": 952.09,
+          "text": "Thason,",
+          "kind": "coach"
+        },
+        {
+          "t": 955.66,
+          "e": 956.36,
+          "text": "Moison.",
+          "kind": "coach"
+        },
+        {
+          "t": 961.95,
+          "e": 968.87,
+          "text": "Next are silent keywords with FTE. Now, these words can be",
+          "kind": "coach"
+        },
+        {
+          "t": 968.87,
+          "e": 972.67,
+          "text": "pronounced with the tea, but often, often, art.",
+          "kind": "coach"
+        },
+        {
+          "t": 973.41,
+          "e": 977.07,
+          "text": "The first word is often, or often.",
+          "kind": "coach"
+        },
+        {
+          "t": 978.19,
+          "e": 982.61,
+          "text": "Both are acceptable and quite commonly used in English in both",
+          "kind": "coach"
+        },
+        {
+          "t": 982.61,
+          "e": 983.45,
+          "text": "ways.",
+          "kind": "coach"
+        },
+        {
+          "t": 984.73,
+          "e": 986.13,
+          "text": "And soften,",
+          "kind": "coach"
+        },
+        {
+          "t": 987.95,
+          "e": 990.23,
+          "text": "soften versus soften.",
+          "kind": "coach"
+        },
+        {
+          "t": 991.51,
+          "e": 992.95,
+          "text": "Again, both are acceptable.",
+          "kind": "coach"
+        },
+        {
+          "t": 994.48,
+          "e": 999.48,
+          "text": "French words was a silent tea at the end.",
+          "kind": "coach"
+        },
+        {
+          "t": 1004.18,
+          "e": 1004.94,
+          "text": "ballet",
+          "kind": "coach"
+        },
+        {
+          "t": 1011.15,
+          "e": 1011.91,
+          "text": "filet",
+          "kind": "coach"
+        },
+        {
+          "t": 1017.46,
+          "e": 1019.08,
+          "text": "shallay gourmet",
+          "kind": "coach"
+        },
+        {
+          "t": 1021.97,
+          "e": 1022.73,
+          "text": "rapport",
+          "kind": "coach"
+        },
+        {
+          "t": 1025.1,
+          "e": 1026.52,
+          "text": "ricochet",
+          "kind": "coach"
+        },
+        {
+          "t": 1028.98,
+          "e": 1032.54,
+          "text": "and here are some other words with silent tees but really",
+          "kind": "coach"
+        },
+        {
+          "t": 1032.54,
+          "e": 1037.96,
+          "text": "are no rules for these crazy robes so the word chestnut",
+          "kind": "coach"
+        },
+        {
+          "t": 1037.96,
+          "e": 1041.8,
+          "text": "The middle T is not pronounced.",
+          "kind": "coach"
+        },
+        {
+          "t": 1044.12,
+          "e": 1049.48,
+          "text": "It is spelled CHESTNUT.",
+          "kind": "coach"
+        },
+        {
+          "t": 1053.02,
+          "e": 1063.78,
+          "text": "Mortgage spelled MORTGAGE. And Christmas.",
+          "kind": "coach"
+        },
+        {
+          "t": 1064.64,
+          "e": 1065.34,
+          "text": "Stulled.",
+          "kind": "coach"
+        },
+        {
+          "t": 1066.14,
+          "e": 1070.18,
+          "text": "C -H -R -I -S -T. M -A -S.",
+          "kind": "coach"
+        },
+        {
+          "t": 1072.98,
+          "e": 1074.66,
+          "text": "Point U words.",
+          "kind": "coach"
+        },
+        {
+          "t": 1078.02,
+          "e": 1078.62,
+          "text": "Bagot.",
+          "kind": "coach"
+        },
+        {
+          "t": 1082.44,
+          "e": 1083.1,
+          "text": "Biscuit.",
+          "kind": "coach"
+        },
+        {
+          "t": 1090.22,
+          "e": 1090.66,
+          "text": "Build.",
+          "kind": "coach"
+        },
+        {
+          "t": 1098.2,
+          "e": 1098.52,
+          "text": "Circuit.",
+          "kind": "coach"
+        },
+        {
+          "t": 1102.23,
+          "e": 1103.39,
+          "text": "Polyg.",
+          "kind": "coach"
+        },
+        {
+          "t": 1106.43,
+          "e": 1107.21,
+          "text": "Disguise.",
+          "kind": "coach"
+        },
+        {
+          "t": 1110.36,
+          "e": 1111.1,
+          "text": "Satig.",
+          "kind": "coach"
+        },
+        {
+          "t": 1114.32,
+          "e": 1114.92,
+          "text": "Gas.",
+          "kind": "coach"
+        },
+        {
+          "t": 1118.23,
+          "e": 1118.93,
+          "text": "Guest.",
+          "kind": "coach"
+        },
+        {
+          "t": 1122.46,
+          "e": 1123.2,
+          "text": "Gast. Guide.",
+          "kind": "coach"
+        },
+        {
+          "t": 1125.89,
+          "e": 1127.47,
+          "text": "Gild,",
+          "kind": "coach"
+        },
+        {
+          "t": 1131.31,
+          "e": 1132.09,
+          "text": "Gile,",
+          "kind": "coach"
+        },
+        {
+          "t": 1135.47,
+          "e": 1136.85,
+          "text": "Guilla Teen.",
+          "kind": "coach"
+        },
+        {
+          "t": 1138.25,
+          "e": 1142.31,
+          "text": "And this word, the L, is also silent. It's spelled G",
+          "kind": "coach"
+        },
+        {
+          "t": 1142.31,
+          "e": 1147.75,
+          "text": "-U -I -L -O -T -I -N -E.",
+          "kind": "coach"
+        },
+        {
+          "t": 1151.3,
+          "e": 1151.46,
+          "text": "Gilt,",
+          "kind": "coach"
+        },
+        {
+          "t": 1154.8,
+          "e": 1155.82,
+          "text": "Giltie,",
+          "kind": "coach"
+        },
+        {
+          "t": 1158.91,
+          "e": 1159.67,
+          "text": "Gise,",
+          "kind": "coach"
+        },
+        {
+          "t": 1163.1,
+          "e": 1163.54,
+          "text": "Guitar,",
+          "kind": "coach"
+        },
+        {
+          "t": 1166.9,
+          "e": 1168.74,
+          "text": "Intrigue,",
+          "kind": "coach"
+        },
+        {
+          "t": 1171.18,
+          "e": 1171.78,
+          "text": "League,",
+          "kind": "coach"
+        },
+        {
+          "t": 1173.99,
+          "e": 1176.53,
+          "text": "prologue,",
+          "kind": "coach"
+        },
+        {
+          "t": 1178.6,
+          "e": 1179.46,
+          "text": "rogue,",
+          "kind": "coach"
+        },
+        {
+          "t": 1182.4,
+          "e": 1182.4,
+          "text": "silhouette,",
+          "kind": "coach"
+        },
+        {
+          "t": 1186.46,
+          "e": 1187.8,
+          "text": "silent W words.",
+          "kind": "coach"
+        },
+        {
+          "t": 1189.34,
+          "e": 1190.4,
+          "text": "A rye,",
+          "kind": "coach"
+        },
+        {
+          "t": 1193.24,
+          "e": 1194.32,
+          "text": "a right,",
+          "kind": "coach"
+        },
+        {
+          "t": 1196.37,
+          "e": 1196.91,
+          "text": "sword,",
+          "kind": "coach"
+        },
+        {
+          "t": 1200.15,
+          "e": 1200.77,
+          "text": "wrangle,",
+          "kind": "coach"
+        },
+        {
+          "t": 1205.21,
+          "e": 1212.05,
+          "text": "spelled W -R -A -P. As in wrap the present.",
+          "kind": "coach"
+        },
+        {
+          "t": 1213.52,
+          "e": 1214.96,
+          "text": "wrapper,",
+          "kind": "coach"
+        },
+        {
+          "t": 1218.45,
+          "e": 1219.25,
+          "text": "rasp,",
+          "kind": "coach"
+        },
+        {
+          "t": 1224.72,
+          "e": 1231.12,
+          "text": "spelled, W -R -E -A -K, as in wreak havoc on",
+          "kind": "coach"
+        },
+        {
+          "t": 1232.82,
+          "e": 1234.5,
+          "text": "it. Reas,",
+          "kind": "coach"
+        },
+        {
+          "t": 1249.5,
+          "e": 1249.92,
+          "text": "rasp,",
+          "kind": "coach"
+        },
+        {
+          "t": 1253.16,
+          "e": 1253.6,
+          "text": "rasp,",
+          "kind": "coach"
+        },
+        {
+          "t": 1256.41,
+          "e": 1257.27,
+          "text": "riggle,",
+          "kind": "coach"
+        },
+        {
+          "t": 1263.46,
+          "e": 1268.84,
+          "text": "spelt, W -R -I -N -G, as in ring out the",
+          "kind": "coach"
+        },
+        {
+          "t": 1268.84,
+          "e": 1269.42,
+          "text": "cloth.",
+          "kind": "coach"
+        },
+        {
+          "t": 1270.95,
+          "e": 1272.23,
+          "text": "wrinkle,",
+          "kind": "coach"
+        },
+        {
+          "t": 1275.25,
+          "e": 1275.79,
+          "text": "wrist,",
+          "kind": "coach"
+        },
+        {
+          "t": 1279.44,
+          "e": 1279.44,
+          "text": "right,",
+          "kind": "coach"
+        },
+        {
+          "t": 1282.73,
+          "e": 1286.43,
+          "text": "spelled W R I T E as in I will write",
+          "kind": "coach"
+        },
+        {
+          "t": 1286.43,
+          "e": 1288.03,
+          "text": "it down.",
+          "kind": "coach"
+        },
+        {
+          "t": 1290.16,
+          "e": 1291.24,
+          "text": "Rive,",
+          "kind": "coach"
+        },
+        {
+          "t": 1294.37,
+          "e": 1294.37,
+          "text": "wrong,",
+          "kind": "coach"
+        },
+        {
+          "t": 1300.32,
+          "e": 1301.26,
+          "text": "wrote, rocked,",
+          "kind": "coach"
+        },
+        {
+          "t": 1311.89,
+          "e": 1313.09,
+          "text": "other silent letters,",
+          "kind": "coach"
+        },
+        {
+          "t": 1316.13,
+          "e": 1317.07,
+          "text": "I L,",
+          "kind": "coach"
+        },
+        {
+          "t": 1318.27,
+          "e": 1324.59,
+          "text": "A I S L E. The S is silent.",
+          "kind": "coach"
+        },
+        {
+          "t": 1327.81,
+          "e": 1328.85,
+          "text": "Anzma.",
+          "kind": "coach"
+        },
+        {
+          "t": 1329.73,
+          "e": 1333.95,
+          "text": "Spelt A -S -T -H -M -A.",
+          "kind": "coach"
+        },
+        {
+          "t": 1336.04,
+          "e": 1337.44,
+          "text": "The T -H is silent.",
+          "kind": "coach"
+        },
+        {
+          "t": 1343.91,
+          "e": 1348.51,
+          "text": "Spelt C -O -L -O -N -E -L.",
+          "kind": "coach"
+        },
+        {
+          "t": 1349.43,
+          "e": 1350.93,
+          "text": "It sounds nothing like it's felt.",
+          "kind": "coach"
+        },
+        {
+          "t": 1353.39,
+          "e": 1354.53,
+          "text": "Conchants",
+          "kind": "coach"
+        },
+        {
+          "t": 1357.19,
+          "e": 1363.97,
+          "text": "spelled C -O -N -S -C -I -E -N -C -E.",
+          "kind": "coach"
+        },
+        {
+          "t": 1367.32,
+          "e": 1368.0,
+          "text": "In DITE,",
+          "kind": "coach"
+        },
+        {
+          "t": 1370.4,
+          "e": 1373.32,
+          "text": "I -N -B -I -C -T.",
+          "kind": "coach"
+        },
+        {
+          "t": 1374.26,
+          "e": 1375.76,
+          "text": "The C is silent.",
+          "kind": "coach"
+        },
+        {
+          "t": 1379.83,
+          "e": 1386.87,
+          "text": "Island spelled I -S -L -A -N -D. The S is",
+          "kind": "coach"
+        },
+        {
+          "t": 1386.87,
+          "e": 1387.39,
+          "text": "silent.",
+          "kind": "coach"
+        },
+        {
+          "t": 1391.46,
+          "e": 1392.5,
+          "text": "Jeopardy.",
+          "kind": "coach"
+        },
+        {
+          "t": 1393.74,
+          "e": 1400.7,
+          "text": "spelled J -E -O -P -A -R -D -Y. The O",
+          "kind": "coach"
+        },
+        {
+          "t": 1400.7,
+          "e": 1401.82,
+          "text": "is silent.",
+          "kind": "coach"
+        },
+        {
+          "t": 1405.24,
+          "e": 1406.42,
+          "text": "Lie -Zon.",
+          "kind": "coach"
+        },
+        {
+          "t": 1407.96,
+          "e": 1412.98,
+          "text": "spelled L -I -A -I -S -O -N. The second I",
+          "kind": "coach"
+        },
+        {
+          "t": 1412.98,
+          "e": 1413.84,
+          "text": "is silent.",
+          "kind": "coach"
+        },
+        {
+          "t": 1415.48,
+          "e": 1423.72,
+          "text": "Pharaoh spelled P -H -A -R -A -O -H.",
+          "kind": "coach"
+        },
+        {
+          "t": 1424.58,
+          "e": 1428.36,
+          "text": "The P -H is pronounced as an F and the A",
+          "kind": "coach"
+        },
+        {
+          "t": 1428.36,
+          "e": 1429.18,
+          "text": "is silent.",
+          "kind": "coach"
+        },
+        {
+          "t": 1431.5,
+          "e": 1432.36,
+          "text": "Q",
+          "kind": "coach"
+        },
+        {
+          "t": 1433.77,
+          "e": 1438.09,
+          "text": "spelled Q -U -E -E -U -E.",
+          "kind": "coach"
+        },
+        {
+          "t": 1439.17,
+          "e": 1441.39,
+          "text": "The second U -E is silent.",
+          "kind": "coach"
+        },
+        {
+          "t": 1444.46,
+          "e": 1445.46,
+          "text": "receipt.",
+          "kind": "coach"
+        },
+        {
+          "t": 1447.54,
+          "e": 1451.46,
+          "text": "Stelb REC EIPT.",
+          "kind": "coach"
+        },
+        {
+          "t": 1452.58,
+          "e": 1453.7,
+          "text": "The P is silent.",
+          "kind": "coach"
+        },
+        {
+          "t": 1457.7,
+          "e": 1458.42,
+          "text": "Zucchini.",
+          "kind": "coach"
+        },
+        {
+          "t": 1460.79,
+          "e": 1466.29,
+          "text": "Stelb Zu -C -C -H -I -N -I.",
+          "kind": "coach"
+        },
+        {
+          "t": 1467.41,
+          "e": 1471.37,
+          "text": "The C -C -H is pronounced as a...or K sound.",
+          "kind": "coach"
         }
       ]
     }

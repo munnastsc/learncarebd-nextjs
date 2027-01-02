@@ -22,11 +22,16 @@
       "pdfR2Key": "american-pronunciation/m006/pdf-01-part-two-p-initial-words.pdf",
       "audioR2Key": "american-pronunciation/m006/01-part-two-p-initial-words-power-point-audio.mp3",
       "audioTitle": "PART TWO P INITIAL WORDS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
         "Get those tissues out! Take some time to focus on adding a puff of air or “h” after each /p/ sound.",
-        "Watch as the tissue flies up to indicate that you have added aspiration to the sound. If you don’t see the",
-        "tissue move, try to purposefully add the ‘h” sound after the consonant and see if that helps. If you don’t",
+        "Watch as the tissue flies up to indicate that you have added aspiration to the sound. If you don’t see the tissue move, try to purposefully add the ‘h” sound after the consonant and see if that helps. If you don’t",
         "have a tissue, use your hand to feel the hot air hit your palm after the sound."
+      ],
+      "rulesBn": [
+        "শব্দের শুরুতে P, T, K বলার সময় মুখ থেকে হালকা বাতাসের ধাক্কা (Puff of air) ছাড়ুন।",
+        "শব্দের শুরুতে P, T, K বলার সময় মুখ থেকে হালকা বাতাসের ধাক্কা (Puff of air) ছাড়ুন।",
+        "শব্দের শুরুতে P, T, K বলার সময় মুখ থেকে হালকা বাতাসের ধাক্কা (Puff of air) ছাড়ুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [
@@ -50,151 +55,267 @@
         "pot"
       ],
       "practiceSentences": [],
-      "rawPreview": "P Initial Words\nGet those tissues out! Take some time to focus on adding a puff of air or “h” after each /p/ sound.\nWatch as the tissue flies up to indicate that you have added aspiration to the sound. If you don’t see the\ntissue move, try to purposefully add the ‘h” sound after the consonant and see if that helps. If you don’t\nhave a tissue, use your hand to feel the hot air hit your palm after the sound.\npackage\npainful\npainted\npancake\npaper\nparade\nparent\nparking\nparrot\npassing\npassword\npeanut\npencil\nput\npeople\npizza\npocket\npot",
+      "rawPreview": "P Initial Words\nGet those tissues out! Take some time to focus on adding a puff of air or “h” after each /p/ sound.\nWatch as the tissue flies up to indicate that you have added aspiration to the sound. If you don’t see the tissue move, try to purposefully add the ‘h” sound after the consonant and see if that helps. If you don’t\nhave a tissue, use your hand to feel the hot air hit your palm after the sound.\npackage\npainful\npainted\npancake\npaper\nparade\nparent\nparking\nparrot\npassing\npassword\npeanut\npencil\nput\npeople\npizza\npocket\npot",
       "audioSync": [
         {
-          "t": 2.57,
-          "e": 4.98,
+          "t": 6.69,
+          "e": 7.55,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 5.4,
-          "e": 7.81,
+          "t": 9.47,
+          "e": 10.38,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 8.24,
-          "e": 10.64,
+          "t": 12.11,
+          "e": 12.95,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 11.07,
-          "e": 13.48,
+          "t": 14.61,
+          "e": 15.52,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 13.9,
-          "e": 16.31,
+          "t": 17.25,
+          "e": 17.98,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 16.74,
-          "e": 19.14,
+          "t": 19.71,
+          "e": 20.44,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 19.57,
-          "e": 21.98,
+          "t": 22.4,
+          "e": 23.15,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 22.4,
-          "e": 24.81,
+          "t": 25.02,
+          "e": 25.71,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 25.24,
-          "e": 27.64,
+          "t": 28.08,
+          "e": 28.95,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 28.07,
-          "e": 30.48,
+          "t": 30.71,
+          "e": 31.46,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 30.9,
-          "e": 33.31,
+          "t": 33.37,
+          "e": 34.28,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 33.74,
-          "e": 36.15,
+          "t": 36.29,
+          "e": 36.73,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 36.57,
-          "e": 38.98,
+          "t": 38.94,
+          "e": 39.58,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 39.4,
-          "e": 41.81,
+          "t": 41.74,
+          "e": 42.39,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 42.24,
-          "e": 44.64,
+          "t": 44.51,
+          "e": 45.12,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 45.07,
-          "e": 47.48,
+          "t": 47.29,
+          "e": 47.97,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 47.9,
-          "e": 50.31,
+          "t": 50.19,
+          "e": 50.73,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 50.74,
-          "e": 53.15,
+          "t": 53.12,
+          "e": 53.57,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.69,
+          "e": 3.63,
+          "text": "P words at the beginning",
+          "kind": "intro"
+        },
+        {
+          "t": 6.54,
+          "e": 7.52,
+          "text": "package",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 8.86,
+          "e": 10.16,
+          "text": "painful",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 11.8,
+          "e": 13.2,
+          "text": "painted",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 15.68,
+          "e": 18.3,
+          "text": "paper",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 19.58,
+          "e": 20.6,
+          "text": "parade",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 24.73,
+          "e": 25.81,
+          "text": "parking",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 33.46,
+          "e": 34.52,
+          "text": "password",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 35.9,
+          "e": 36.8,
+          "text": "peanut",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 38.46,
+          "e": 39.58,
+          "text": "pencil",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 44.06,
+          "e": 45.3,
+          "text": "people",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 46.9,
+          "e": 47.92,
+          "text": "pizza",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 49.74,
+          "e": 50.7,
+          "text": "pocket",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
         }
       ]
     },
@@ -204,29 +325,24 @@
       "pdfR2Key": "american-pronunciation/m006/pdf-02-part-two-p-end-words.pdf",
       "audioR2Key": "american-pronunciation/m006/02-part-two-p-end-words-power-point-audio.mp3",
       "audioTitle": "PART TWO P END WORDS POWER POINT AUDIO",
-      "rules": [],
-      "minimalPairs": [
-        {
-          "left": "bus",
-          "right": "stop"
-        },
-        {
-          "left": "flip",
-          "right": "flop"
-        }
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [
+        "Take some time to focus on releasing air after each /p/ sound."
       ],
+      "rulesBn": [
+        "শব্দের শুরুতে P, T, K বলার সময় মুখ থেকে হালকা বাতাসের ধাক্কা (Puff of air) ছাড়ুন।"
+      ],
+      "minimalPairs": [],
       "practiceWords": [
         "asleep",
         "backup",
-        "bus",
-        "stop",
+        "bus stop",
         "chip",
         "cup",
         "doorstop",
         "drop",
         "escape",
-        "flip",
-        "flop",
+        "flip flop",
         "ketchup",
         "makeup",
         "mop",
@@ -240,206 +356,292 @@
         "top",
         "up"
       ],
-      "practiceSentences": [
-        "Take some time to focus on releasing air after each /p/ sound."
-      ],
+      "practiceSentences": [],
       "rawPreview": "P End Words\nTake some time to focus on releasing air after each /p/ sound.\nasleep\nbackup\nbus stop\nchip\ncup\ndoorstop\ndrop\nescape\nflip flop\nketchup\nmakeup\nmop\nmousetrap\nrope\nroundup\nshortstop\nsoap\nsoup\ntip\ntop\nup",
       "audioSync": [
         {
-          "t": 1.82,
-          "e": 3.88,
-          "keys": [
-            "pair-0-left",
-            "word-2"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 4.25,
-          "e": 6.31,
-          "keys": [
-            "pair-0-right",
-            "word-3"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 6.67,
-          "e": 8.74,
-          "keys": [
-            "pair-1-left",
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 9.1,
-          "e": 11.16,
-          "keys": [
-            "pair-1-right",
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 11.53,
-          "e": 13.59,
+          "t": 5.63,
+          "e": 6.44,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 13.95,
-          "e": 16.02,
+          "t": 8.5,
+          "e": 9.18,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 16.38,
-          "e": 18.44,
+          "t": 11.49,
+          "e": 12.31,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 14.09,
+          "e": 14.74,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 16.83,
+          "e": 17.4,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 18.81,
-          "e": 20.87,
+          "t": 19.44,
+          "e": 20.41,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 21.23,
-          "e": 23.3,
+          "t": 22.02,
+          "e": 22.73,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 23.66,
-          "e": 25.72,
+          "t": 24.57,
+          "e": 25.35,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 26.09,
-          "e": 28.15,
+          "t": 27.32,
+          "e": 28.4,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 28.51,
-          "e": 30.58,
+          "t": 30.16,
+          "e": 30.79,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 32.56,
+          "e": 33.34,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.11,
+          "e": 35.67,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 30.94,
-          "e": 33.0,
+          "t": 37.5,
+          "e": 38.42,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 33.37,
-          "e": 35.43,
+          "t": 40.17,
+          "e": 40.72,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 35.79,
-          "e": 37.86,
+          "t": 42.77,
+          "e": 43.71,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 38.22,
-          "e": 40.28,
+          "t": 45.47,
+          "e": 46.42,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 40.65,
-          "e": 42.71,
+          "t": 48.14,
+          "e": 48.86,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 43.07,
-          "e": 45.14,
+          "t": 50.81,
+          "e": 51.49,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 45.5,
-          "e": 47.56,
+          "t": 53.73,
+          "e": 54.27,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 47.93,
-          "e": 49.99,
+          "t": 56.63,
+          "e": 57.28,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 50.35,
-          "e": 52.42,
+          "t": 59.53,
+          "e": 60.06,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.52,
+          "e": 4.1,
+          "text": "P words at the end",
+          "kind": "intro"
         },
         {
-          "t": 52.78,
-          "e": 54.84,
+          "t": 5.51,
+          "e": 6.37,
+          "text": "asleep",
+          "kind": "target",
           "keys": [
-            "word-21"
-          ],
-          "tab": "practice"
+            "word-0"
+          ]
         },
         {
-          "t": 55.21,
-          "e": 57.27,
+          "t": 18.98,
+          "e": 20.68,
+          "text": "doorstop",
+          "kind": "target",
           "keys": [
-            "word-22"
-          ],
-          "tab": "practice"
+            "word-5"
+          ]
         },
         {
-          "t": 57.63,
-          "e": 59.7,
+          "t": 21.78,
+          "e": 22.72,
+          "text": "drop",
+          "kind": "target",
           "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
+            "word-6"
+          ]
+        },
+        {
+          "t": 24.32,
+          "e": 25.34,
+          "text": "escape",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 27.0,
+          "e": 28.78,
+          "text": "flip flop",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 30.22,
+          "e": 31.22,
+          "text": "ketchup",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 32.36,
+          "e": 33.34,
+          "text": "makeup",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 34.68,
+          "e": 35.7,
+          "text": "mop",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 37.32,
+          "e": 40.76,
+          "text": "mousetrap",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 42.27,
+          "e": 44.25,
+          "text": "roundup",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 45.62,
+          "e": 46.88,
+          "text": "shortstop",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 48.23,
+          "e": 48.73,
+          "text": "soap",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
         }
       ]
     },
@@ -449,329 +651,259 @@
       "pdfR2Key": "american-pronunciation/m006/pdf-03-part-two-p-initial-phrases.pdf",
       "audioR2Key": "american-pronunciation/m006/03-part-two-p-initial-phrases-power-point-audio.mp3",
       "audioTitle": "PART TWO P INITIAL PHRASES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "pink",
-          "right": "paint"
-        },
-        {
-          "left": "pancake",
-          "right": "pan"
-        },
-        {
-          "left": "pointy",
-          "right": "pear"
-        },
-        {
-          "left": "pizza",
-          "right": "pie"
-        },
-        {
-          "left": "Porky",
-          "right": "Pig"
-        },
-        {
-          "left": "pocket",
-          "right": "patch"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "pink",
-        "paint",
-        "pancake",
-        "pan",
-        "pair",
-        "of",
-        "pants",
-        "play",
-        "at",
-        "the",
-        "park",
-        "pack",
-        "peaches",
-        "pot",
-        "peanuts",
-        "pointy",
-        "pear",
-        "pen",
-        "and",
-        "pencil",
-        "pour",
-        "pennies",
-        "pizza",
-        "pie",
-        "Porky",
-        "Pig",
-        "pocket",
-        "patch",
-        "pop",
-        "popcorn"
+        "Release the air after each /p/ sound",
+        "pink paint",
+        "pancake pan",
+        "pair of pants",
+        "play at the park",
+        "pack of peaches",
+        "pot of peanuts",
+        "pointy pear",
+        "pen and pencil",
+        "pour the pennies",
+        "pizza pie",
+        "Porky Pig",
+        "pocket patch",
+        "pop the popcorn"
       ],
-      "practiceSentences": [
-        "Release the air after each /p/ sound"
-      ],
+      "practiceSentences": [],
       "rawPreview": "P Initial Phrases\nRelease the air after each /p/ sound\npink paint\npancake pan\npair of pants\nplay at the park\npack of peaches\npot of peanuts\npointy pear\npen and pencil\npour the pennies\npizza pie\nPorky Pig\npocket patch\npop the popcorn",
       "audioSync": [
         {
-          "t": 2.52,
-          "e": 3.96,
+          "t": 4.29,
+          "e": 5.6,
           "keys": [
-            "pair-0-left",
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 4.21,
-          "e": 5.65,
+          "t": 7.67,
+          "e": 8.81,
           "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 5.9,
-          "e": 7.34,
+          "t": 11.85,
+          "e": 13.43,
           "keys": [
-            "pair-1-left",
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 7.59,
-          "e": 9.03,
+          "t": 16.18,
+          "e": 17.44,
           "keys": [
-            "pair-1-right",
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 9.28,
-          "e": 10.72,
-          "keys": [
-            "pair-2-left",
-            "word-15"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 10.97,
-          "e": 12.41,
-          "keys": [
-            "pair-2-right",
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 12.66,
-          "e": 14.1,
-          "keys": [
-            "pair-3-left",
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 14.35,
-          "e": 15.79,
-          "keys": [
-            "pair-3-right",
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 16.04,
-          "e": 17.48,
-          "keys": [
-            "pair-4-left",
-            "word-24"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 17.73,
-          "e": 19.17,
-          "keys": [
-            "pair-4-right",
-            "word-25"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 19.42,
-          "e": 20.86,
-          "keys": [
-            "pair-5-left",
-            "word-26"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 21.11,
-          "e": 22.55,
-          "keys": [
-            "pair-5-right",
-            "word-27"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 22.8,
-          "e": 24.24,
+          "t": 20.47,
+          "e": 21.24,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 24.49,
-          "e": 25.93,
+          "t": 21.27,
+          "e": 24.77,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 26.18,
-          "e": 27.62,
+          "t": 24.86,
+          "e": 28.36,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 27.87,
-          "e": 29.31,
+          "t": 32.11,
+          "e": 33.69,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 29.56,
-          "e": 31.0,
+          "t": 35.91,
+          "e": 37.51,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 31.25,
-          "e": 32.69,
+          "t": 39.39,
+          "e": 43.25,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 32.94,
-          "e": 34.38,
+          "t": 43.5,
+          "e": 45.0,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 34.63,
-          "e": 36.07,
+          "t": 46.24,
+          "e": 49.55,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 36.32,
-          "e": 37.76,
+          "t": 49.86,
+          "e": 50.85,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 38.01,
-          "e": 39.45,
+          "t": 53.51,
+          "e": 54.91,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.22,
+          "e": 5.88,
+          "text": "Release the air after each /p/ sound",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
         },
         {
-          "t": 39.7,
-          "e": 41.14,
+          "t": 7.23,
+          "e": 8.87,
+          "text": "pink paint",
+          "kind": "target",
           "keys": [
-            "word-14"
-          ],
-          "tab": "practice"
+            "word-1"
+          ]
         },
         {
-          "t": 41.39,
-          "e": 42.83,
+          "t": 11.91,
+          "e": 13.41,
+          "text": "pancake pan",
+          "kind": "target",
           "keys": [
-            "word-17"
-          ],
-          "tab": "practice"
+            "word-2"
+          ]
         },
         {
-          "t": 43.08,
-          "e": 44.52,
+          "t": 16.0,
+          "e": 17.44,
+          "text": "pair of pants",
+          "kind": "target",
           "keys": [
-            "word-18"
-          ],
-          "tab": "practice"
+            "word-3"
+          ]
         },
         {
-          "t": 44.77,
-          "e": 46.21,
+          "t": 20.77,
+          "e": 21.65,
+          "text": "play at the park",
+          "kind": "target",
           "keys": [
-            "word-19"
-          ],
-          "tab": "practice"
+            "word-4"
+          ]
         },
         {
-          "t": 46.46,
-          "e": 47.9,
+          "t": 24.34,
+          "e": 25.78,
+          "text": "pot of peanuts",
+          "kind": "target",
           "keys": [
-            "word-20"
-          ],
-          "tab": "practice"
+            "word-6"
+          ]
         },
         {
-          "t": 48.15,
-          "e": 49.59,
+          "t": 27.98,
+          "e": 29.68,
+          "text": "pot of peanuts",
+          "kind": "target",
           "keys": [
-            "word-21"
-          ],
-          "tab": "practice"
+            "word-6"
+          ]
         },
         {
-          "t": 49.84,
-          "e": 51.28,
+          "t": 31.89,
+          "e": 33.69,
+          "text": "pointy pear",
+          "kind": "target",
           "keys": [
-            "word-28"
-          ],
-          "tab": "practice"
+            "word-7"
+          ]
         },
         {
-          "t": 51.53,
-          "e": 52.97,
+          "t": 35.71,
+          "e": 37.51,
+          "text": "pen and pencil",
+          "kind": "target",
           "keys": [
-            "word-29"
-          ],
-          "tab": "practice"
+            "word-8"
+          ]
         },
         {
-          "t": 53.22,
-          "e": 54.66,
+          "t": 39.75,
+          "e": 40.51,
+          "text": "pour the pennies",
+          "kind": "target",
           "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
+            "word-9"
+          ]
+        },
+        {
+          "t": 42.72,
+          "e": 44.36,
+          "text": "pizza pie",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 46.05,
+          "e": 47.39,
+          "text": "Porky Pig",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 53.98,
+          "e": 54.98,
+          "text": "pop the popcorn",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
         }
       ]
     },
@@ -781,398 +913,319 @@
       "pdfR2Key": "american-pronunciation/m006/pdf-04-part-two-p-end-phrases.pdf",
       "audioR2Key": "american-pronunciation/m006/04-part-two-p-end-phrases-power-point-audio.mp3",
       "audioTitle": "PART TWO P END PHRASES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "coffee",
-          "right": "cup"
-        },
-        {
-          "left": "dirty",
-          "right": "mop"
-        },
-        {
-          "left": "metal",
-          "right": "pipe"
-        },
-        {
-          "left": "hand",
-          "right": "soap"
-        },
-        {
-          "left": "sweep",
-          "right": "up"
-        },
-        {
-          "left": "maple",
-          "right": "syrup"
-        },
-        {
-          "left": "sticky",
-          "right": "tape"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "coffee",
-        "cup",
-        "loop",
-        "and",
-        "hoop",
-        "wipe",
-        "the",
-        "lamp",
-        "dirty",
-        "mop",
-        "metal",
-        "pipe",
-        "can",
-        "of",
-        "pop",
-        "up",
-        "rope",
-        "top",
-        "ship",
-        "shop",
-        "for",
-        "stamp",
-        "hand",
-        "soap",
-        "chip",
-        "in",
-        "my",
-        "soup",
-        "hop",
-        "stop",
-        "sweep",
-        "maple",
-        "syrup",
-        "sticky",
-        "tape",
-        "drop",
-        "trap"
+        "Release the air after each /p/ sound",
+        "coffee cup",
+        "loop and hoop",
+        "wipe the lamp",
+        "dirty mop",
+        "metal pipe",
+        "can of pop",
+        "up the rope",
+        "top of the ship",
+        "shop for a stamp",
+        "hand soap",
+        "chip in my soup",
+        "hop and stop",
+        "sweep up",
+        "maple syrup",
+        "sticky tape",
+        "drop the trap"
       ],
-      "practiceSentences": [
-        "Release the air after each /p/ sound"
-      ],
+      "practiceSentences": [],
       "rawPreview": "P End Phrases\nRelease the air after each /p/ sound\ncoffee cup\nloop and hoop\nwipe the lamp\ndirty mop\nmetal pipe\ncan of pop\nup the rope\ntop of the ship\nshop for a stamp\nhand soap\nchip in my soup\nhop and stop\nsweep up\nmaple syrup\nsticky tape\ndrop the trap",
       "audioSync": [
         {
-          "t": 2.87,
-          "e": 4.36,
+          "t": 7.41,
+          "e": 7.56,
           "keys": [
-            "pair-0-left",
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 4.63,
-          "e": 6.12,
+          "t": 7.45,
+          "e": 8.54,
           "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 6.38,
-          "e": 7.88,
-          "keys": [
-            "pair-1-left",
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 8.14,
-          "e": 9.63,
-          "keys": [
-            "pair-1-right",
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 9.9,
-          "e": 11.39,
-          "keys": [
-            "pair-2-left",
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 11.65,
-          "e": 13.15,
-          "keys": [
-            "pair-2-right",
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 13.41,
-          "e": 14.9,
-          "keys": [
-            "pair-3-left",
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 15.17,
-          "e": 16.66,
-          "keys": [
-            "pair-3-right",
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 16.92,
-          "e": 18.42,
-          "keys": [
-            "pair-4-left",
-            "word-30"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 18.68,
-          "e": 20.17,
-          "keys": [
-            "pair-4-right",
-            "word-15"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 20.44,
-          "e": 21.93,
-          "keys": [
-            "pair-5-left",
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 22.19,
-          "e": 23.69,
-          "keys": [
-            "pair-5-right",
-            "word-32"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 23.95,
-          "e": 25.44,
-          "keys": [
-            "pair-6-left",
-            "word-33"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 25.71,
-          "e": 27.2,
-          "keys": [
-            "pair-6-right",
-            "word-34"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 27.46,
-          "e": 28.96,
+          "t": 10.91,
+          "e": 12.64,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 29.22,
-          "e": 30.71,
+          "t": 14.75,
+          "e": 16.33,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 30.98,
-          "e": 32.47,
+          "t": 19.04,
+          "e": 20.11,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 32.73,
-          "e": 34.22,
+          "t": 23.0,
+          "e": 26.6,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 34.49,
-          "e": 35.98,
+          "t": 26.91,
+          "e": 28.09,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 36.24,
-          "e": 37.74,
+          "t": 30.73,
+          "e": 32.02,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 38.0,
-          "e": 39.49,
+          "t": 34.87,
+          "e": 35.75,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.78,
+          "e": 39.28,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.04,
+          "e": 44.18,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 46.67,
+          "e": 48.56,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 50.69,
+          "e": 52.17,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 39.76,
-          "e": 41.25,
+          "t": 54.81,
+          "e": 56.14,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 41.51,
-          "e": 43.01,
+          "t": 58.87,
+          "e": 62.2,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 43.27,
-          "e": 44.76,
+          "t": 63.62,
+          "e": 64.65,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 68.48,
+          "e": 69.62,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.58,
+          "e": 5.38,
+          "text": "P at the ends of words in phrases",
+          "kind": "intro"
         },
         {
-          "t": 45.03,
-          "e": 46.52,
+          "t": 6.98,
+          "e": 8.54,
+          "text": "coffee cup",
+          "kind": "target",
           "keys": [
-            "word-17"
-          ],
-          "tab": "practice"
+            "word-1"
+          ]
         },
         {
-          "t": 46.78,
-          "e": 48.28,
+          "t": 10.68,
+          "e": 12.64,
+          "text": "loop and hoop",
+          "kind": "target",
           "keys": [
-            "word-18"
-          ],
-          "tab": "practice"
+            "word-2"
+          ]
         },
         {
-          "t": 48.54,
-          "e": 50.03,
+          "t": 14.59,
+          "e": 16.33,
+          "text": "wipe the lamp",
+          "kind": "target",
           "keys": [
-            "word-19"
-          ],
-          "tab": "practice"
+            "word-3"
+          ]
         },
         {
-          "t": 50.3,
-          "e": 51.79,
+          "t": 18.89,
+          "e": 20.11,
+          "text": "dirty mop",
+          "kind": "target",
           "keys": [
-            "word-20"
-          ],
-          "tab": "practice"
+            "word-4"
+          ]
         },
         {
-          "t": 52.05,
-          "e": 53.55,
+          "t": 23.1,
+          "e": 24.24,
+          "text": "metal pipe",
+          "kind": "target",
           "keys": [
-            "word-21"
-          ],
-          "tab": "practice"
+            "word-5"
+          ]
         },
         {
-          "t": 53.81,
-          "e": 55.3,
+          "t": 27.31,
+          "e": 28.33,
+          "text": "can of pop",
+          "kind": "target",
           "keys": [
-            "word-24"
-          ],
-          "tab": "practice"
+            "word-6"
+          ]
         },
         {
-          "t": 55.57,
-          "e": 57.06,
+          "t": 30.82,
+          "e": 32.02,
+          "text": "up the rope",
+          "kind": "target",
           "keys": [
-            "word-25"
-          ],
-          "tab": "practice"
+            "word-7"
+          ]
         },
         {
-          "t": 57.32,
-          "e": 58.82,
+          "t": 35.0,
+          "e": 36.3,
+          "text": "top of the ship",
+          "kind": "target",
           "keys": [
-            "word-26"
-          ],
-          "tab": "practice"
+            "word-8"
+          ]
         },
         {
-          "t": 59.08,
-          "e": 60.57,
+          "t": 38.51,
+          "e": 40.83,
+          "text": "shop for a stamp",
+          "kind": "target",
           "keys": [
-            "word-27"
-          ],
-          "tab": "practice"
+            "word-9"
+          ]
         },
         {
-          "t": 60.84,
-          "e": 62.33,
+          "t": 43.1,
+          "e": 44.18,
+          "text": "hand soap",
+          "kind": "target",
           "keys": [
-            "word-28"
-          ],
-          "tab": "practice"
+            "word-10"
+          ]
         },
         {
-          "t": 62.59,
-          "e": 64.09,
+          "t": 46.48,
+          "e": 48.56,
+          "text": "chip in my soup",
+          "kind": "target",
           "keys": [
-            "word-29"
-          ],
-          "tab": "practice"
+            "word-11"
+          ]
         },
         {
-          "t": 64.35,
-          "e": 65.84,
+          "t": 50.77,
+          "e": 52.17,
+          "text": "hop and stop",
+          "kind": "target",
           "keys": [
-            "word-35"
-          ],
-          "tab": "practice"
+            "word-12"
+          ]
         },
         {
-          "t": 66.11,
-          "e": 67.6,
+          "t": 54.96,
+          "e": 56.14,
+          "text": "sweep up",
+          "kind": "target",
           "keys": [
-            "word-36"
-          ],
-          "tab": "practice"
+            "word-13"
+          ]
         },
         {
-          "t": 67.86,
-          "e": 69.36,
+          "t": 58.7,
+          "e": 60.14,
+          "text": "maple syrup",
+          "kind": "target",
           "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
+            "word-14"
+          ]
+        },
+        {
+          "t": 63.62,
+          "e": 64.86,
+          "text": "sticky tape",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 68.19,
+          "e": 69.61,
+          "text": "drop the trap",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
         }
       ]
     },
@@ -1182,7 +1235,9 @@
       "pdfR2Key": "american-pronunciation/m006/pdf-05-part-two-p-initial-sentences.pdf",
       "audioR2Key": "american-pronunciation/m006/05-part-two-p-initial-sentences-power-point-audio.mp3",
       "audioTitle": "PART TWO P INITIAL SENTENCES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [],
       "practiceSentences": [
@@ -1203,99 +1258,203 @@
       "audioSync": [
         {
           "t": 8.16,
-          "e": 13.48,
+          "e": 9.66,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 14.42,
-          "e": 19.73,
+          "t": 13.19,
+          "e": 14.69,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 20.67,
-          "e": 25.99,
+          "t": 18.22,
+          "e": 19.72,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 26.93,
-          "e": 32.25,
+          "t": 23.25,
+          "e": 24.75,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 33.19,
-          "e": 38.5,
+          "t": 28.53,
+          "e": 30.54,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 39.44,
-          "e": 44.76,
+          "t": 35.76,
+          "e": 40.82,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 45.7,
-          "e": 51.02,
+          "t": 42.93,
+          "e": 44.7,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 51.96,
-          "e": 57.27,
+          "t": 49.19,
+          "e": 51.09,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 58.21,
-          "e": 63.53,
+          "t": 51.12,
+          "e": 56.02,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 64.47,
-          "e": 69.79,
+          "t": 66.26,
+          "e": 68.42,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 70.73,
-          "e": 76.04,
+          "t": 73.64,
+          "e": 75.62,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 76.98,
-          "e": 82.3,
+          "t": 75.65,
+          "e": 81.25,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.64,
+          "e": 5.8,
+          "text": "P sentences at the beginning of words.",
+          "kind": "intro"
+        },
+        {
+          "t": 8.37,
+          "e": 9.77,
+          "text": "Release the air after each /p/ sound",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 14.39,
+          "e": 16.41,
+          "text": "I bought a pack of peaches",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 21.53,
+          "e": 23.65,
+          "text": "I’ll wear this pair of pants today",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 28.58,
+          "e": 30.54,
+          "text": "She plays at the park once a week",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 35.92,
+          "e": 38.02,
+          "text": "She ate the whole pot of peanuts",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 43.16,
+          "e": 44.7,
+          "text": "Pour the pennies on the ground",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 49.44,
+          "e": 52.26,
+          "text": "Porky Pig was lying in the pig pen",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 58.07,
+          "e": 60.37,
+          "text": "Popcorn in the popcorn pot.",
+          "kind": "coach"
+        },
+        {
+          "t": 66.26,
+          "e": 68.42,
+          "text": "You’ll need a pen or a pencil to write with",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 73.51,
+          "e": 76.39,
+          "text": "The pancake looks really good on the pan",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 81.02,
+          "e": 83.42,
+          "text": "There are many pink paints to choose from",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
         }
       ]
     },
@@ -1305,22 +1464,15 @@
       "pdfR2Key": "american-pronunciation/m006/pdf-06-part-two-p-end-sentences.pdf",
       "audioR2Key": "american-pronunciation/m006/06-part-two-p-end-sentences-power-point-audio.mp3",
       "audioTitle": "PART TWO P END SENTENCES POWER POINT AUDIO",
-      "rules": [
-        "I sewed a loop in the material and a hoop for the button"
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
-      "practiceWords": [
-        "Climb",
-        "up",
-        "the",
-        "rope",
-        "Don’t",
-        "hop",
-        "please",
-        "stop"
-      ],
+      "practiceWords": [],
       "practiceSentences": [
         "Release the air after each /p/ sound",
+        "Climb up the rope",
+        "Don’t hop, please stop",
         "I dropped a chip in my soup",
         "I have to sweep up the mess",
         "You can’t fix a pipe with tape",
@@ -1329,89 +1481,233 @@
         "The captain stood at the top of the ship",
         "I need to go to the shop to buy a stamp",
         "The wolf decided to creep up to the sheep",
-        "I have to mop up the mess from the trap that I dropped"
+        "I have to mop up the mess from the trap that I dropped",
+        "I sewed a loop in the material and a hoop for the button"
       ],
       "rawPreview": "P End Sentences\nRelease the air after each /p/ sound\nClimb up the rope\nDon’t hop, please stop\nI dropped a chip in my soup\nI have to sweep up the mess\nYou can’t fix a pipe with tape\nI cleaned the syrup up with soap\nYou should wipe the lamp\nThe captain stood at the top of the ship\nI need to go to the shop to buy a stamp\nThe wolf decided to creep up to the sheep\nI have to mop up the mess from the trap that I dropped\nI sewed a loop in the material and a hoop for the button",
       "audioSync": [
         {
           "t": 11.64,
-          "e": 18.99,
+          "e": 13.14,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 20.29,
-          "e": 27.64,
+          "t": 15.49,
+          "e": 16.99,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 28.94,
-          "e": 36.29,
+          "t": 19.35,
+          "e": 20.85,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 37.59,
-          "e": 44.94,
+          "t": 23.45,
+          "e": 28.5,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 46.24,
-          "e": 53.59,
+          "t": 30.84,
+          "e": 32.86,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 54.88,
-          "e": 62.24,
+          "t": 37.4,
+          "e": 42.35,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 63.53,
-          "e": 70.89,
+          "t": 45.51,
+          "e": 47.78,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 72.18,
-          "e": 79.53,
+          "t": 52.96,
+          "e": 54.42,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 80.83,
-          "e": 88.18,
+          "t": 59.1,
+          "e": 61.86,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 89.48,
-          "e": 96.83,
+          "t": 67.35,
+          "e": 70.42,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 75.8,
+          "e": 79.58,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 79.83,
+          "e": 81.33,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 84.48,
+          "e": 96.68,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 5.97,
+          "e": 8.91,
+          "text": "P in sentences at the end of words.",
+          "kind": "intro"
+        },
+        {
+          "t": 12.38,
+          "e": 13.08,
+          "text": "Release the air after each /p/ sound",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 17.7,
+          "e": 18.8,
+          "text": "Please stop.",
+          "kind": "coach"
+        },
+        {
+          "t": 23.6,
+          "e": 25.54,
+          "text": "I dropped a chip in my soup",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 31.22,
+          "e": 32.88,
+          "text": "I have to sweep up the mess",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 37.45,
+          "e": 39.95,
+          "text": "You can’t fix a pipe with tape",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 45.88,
+          "e": 47.76,
+          "text": "I cleaned the syrup up with soap",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 53.05,
+          "e": 54.39,
+          "text": "You should wipe the lamp",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 59.18,
+          "e": 61.86,
+          "text": "The captain stood at the top of the ship",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 67.3,
+          "e": 70.42,
+          "text": "I need to go to the shop to buy a stamp",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 75.84,
+          "e": 79.58,
+          "text": "The wolf decided to creep up to the sheep",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 85.28,
+          "e": 88.28,
+          "text": "I sewed a loop in the material and a hoop for the button",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 93.78,
+          "e": 97.6,
+          "text": "I sewed a loop in the material and a hoop for the button",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 97.6,
+          "e": 98.06,
+          "text": "the button.",
+          "kind": "coach"
         }
       ]
     }

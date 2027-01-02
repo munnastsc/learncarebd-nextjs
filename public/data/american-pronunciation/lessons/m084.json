@@ -16,7 +16,9 @@
       "pdfR2Key": "american-pronunciation/m084/pdf-01-part-four-when-th-is-pronounced-t.pdf",
       "audioR2Key": "american-pronunciation/m084/01-part-four-when-th-is-pronounced-t.mp3",
       "audioTitle": "PART FOUR WHEN TH IS PRONOUNCED T",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
         "Thomas",
@@ -32,68 +34,163 @@
       "rawPreview": "When “th” is pronounced as “T\"\nThomas\nThompson\nThames\nThai\nThyme\nThailand\nTheresa\nEsther",
       "audioSync": [
         {
-          "t": 5.08,
-          "e": 10.16,
+          "t": 18.03,
+          "e": 18.87,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 11.05,
-          "e": 16.13,
+          "t": 21.92,
+          "e": 23.12,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 17.03,
-          "e": 22.11,
+          "t": 26.08,
+          "e": 27.12,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 23.0,
-          "e": 28.08,
+          "t": 34.06,
+          "e": 35.64,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 28.98,
-          "e": 34.05,
+          "t": 37.75,
+          "e": 38.58,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 34.95,
-          "e": 40.03,
+          "t": 45.16,
+          "e": 46.1,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 40.92,
-          "e": 46.0,
+          "t": 48.48,
+          "e": 49.36,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 46.9,
-          "e": 51.97,
+          "t": 51.88,
+          "e": 52.87,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.84,
+          "e": 6.94,
+          "text": "When TH is pronounced as T or T.",
+          "kind": "intro"
+        },
+        {
+          "t": 7.78,
+          "e": 10.82,
+          "text": "Below is a list of words spelled with a TH,",
+          "kind": "intro"
+        },
+        {
+          "t": 11.54,
+          "e": 15.64,
+          "text": "but pronounced as the plosive stop sound T or",
+          "kind": "intro"
+        },
+        {
+          "t": 17.69,
+          "e": 18.87,
+          "text": "Thomas",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 23.12,
+          "e": 23.12,
+          "text": "Thompson,",
+          "kind": "coach"
+        },
+        {
+          "t": 26.42,
+          "e": 27.12,
+          "text": "Thames",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 32.08,
+          "e": 35.64,
+          "text": "as in Tifood, TH AI.",
+          "kind": "coach",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 37.6,
+          "e": 38.58,
+          "text": "Thyme",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 39.64,
+          "e": 43.52,
+          "text": "As in an herb. T -H -Y -M -E.",
+          "kind": "coach"
+        },
+        {
+          "t": 45.49,
+          "e": 46.05,
+          "text": "Thailand",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 48.75,
+          "e": 49.15,
+          "text": "Theresa",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 52.14,
+          "e": 52.46,
+          "text": "Esther",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
         }
       ]
     }

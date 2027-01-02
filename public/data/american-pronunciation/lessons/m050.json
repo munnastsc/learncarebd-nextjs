@@ -16,13 +16,16 @@
       "pdfR2Key": "american-pronunciation/m050/pdf-01-part-two-voiced-th-d-words-and-sentences.pdf",
       "audioR2Key": "american-pronunciation/m050/01-part-two-voiced-th-d-words-and-sentences.mp3",
       "audioTitle": "PART TWO VOICED TH D WORDS AND SENTENCES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: পূর্ণ বাক্যের ভেতর এই ধ্বনিটি ব্যবহার করে স্বাভাবিক গতি ও সুরে কথা বলা। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
       "rules": [
-        "will slide from the “th” position with your tongue between your teeth, and then move inward to the /d/",
-        "I mouthed out the words to my friend in the library, but he didn’t understand",
-        "I sunbathed all day and got the worst sunburn of my life"
+        "will slide from the “th” position with your tongue between your teeth, and then move inward to the /d/"
+      ],
+      "rulesBn": [
+        "জিহ্বার ডগা ওপরের ও নিচের সামনের দাঁতের মাঝখানে হালকা ছুঁয়ে বাতাস বের হতে দিন। ঠোঁট ও দাঁতের সঠিক অবস্থান লক্ষ্য করে আয়নায় দেখে বা ভিডিও অনুসরণ করে প্র্যাকটিস করুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [
+        "Words:",
         "bathed",
         "betrothed",
         "breathed",
@@ -41,83 +44,599 @@
         "unbathed",
         "unscathed",
         "wreathed",
-        "writhed"
+        "writhed",
+        "Sentences:"
       ],
       "practiceSentences": [
+        "To pronounce these sounds together, we will avoid putting a pause or a break between the sounds. We",
         "position with your tongue on the alveolar ridge.",
         "Even after the fight, I left unscathed",
         "I breathed in the wonderful fresh spring air",
+        "I mouthed out the words to my friend in the library, but he didn’t understand",
         "She smoothed out the tablecloth to prepare for dinner",
         "The calm music easily soothed the baby",
+        "I sunbathed all day and got the worst sunburn of my life",
         "He tithed to the church to help the poor",
         "The worm wriggled and writhed in the mud",
         "I have always loathed watching horror movies"
       ],
-      "rawPreview": "TH + D Words & Sentences\nTo pronounce these sounds together, we will avoid putting a pause or a break between the sounds. We\nwill slide from the “th” position with your tongue between your teeth, and then move inward to the /d/\nposition with your tongue on the alveolar ridge.\nWords:\nbathed\nbetrothed\nbreathed\nclothed\nloathed\nmouthed\nscathed\nseethed\nsheathed\nsleuthed\nsmoothed\nsoothed\nsunbathed\nteethed\ntithed\nunbathed\nunscathed\nwreathed\nwrithed\nSentences:\nEven after the fight, I left unscathed\nI breathed in the wonderful fresh spring air\nI mouthed out the words to my friend in the library, but he didn’t understand",
+      "rawPreview": "TH + D Words & Sentences\nTo pronounce these sounds together, we will avoid putting a pause or a break between the sounds. We\nwill slide from the “th” position with your tongue between your teeth, and then move inward to the /d/\nposition with your tongue on the alveolar ridge.\nWords:\nbathed\nbetrothed\nbreathed\nclothed\nloathed\nmouthed\nscathed\nseethed\nsheathed\nsleuthed\nsmoothed\nsoothed\nsunbathed\nteethed\ntithed\nunbathed\nunscathed\nwreathed\nwrithed\nSentences:\nEven after the fight, I left unscathed\nI breathed in the wonderful fresh spring air\nI mouthed out the words to my friend in the library, but he didn’t understand\nShe smoothed out the tablecloth to prepare for dinner\nThe calm music easily soothed the baby\nI sunbathed all day and got the worst sunburn of my life\nHe tithed to the church to help the poor",
       "audioSync": [
         {
-          "t": 3.69,
-          "e": 30.26,
+          "t": 5.65,
+          "e": 6.15,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 44.3,
+          "e": 45.28,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.89,
+          "e": 49.84,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 49.87,
+          "e": 51.61,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 54.86,
+          "e": 56.3,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 59.57,
+          "e": 61.09,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 64.89,
+          "e": 66.18,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 69.77,
+          "e": 71.58,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 74.96,
+          "e": 76.22,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 79.76,
+          "e": 81.94,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 84.63,
+          "e": 85.94,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 95.03,
+          "e": 95.35,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 95.38,
+          "e": 96.96,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 99.43,
+          "e": 101.63,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 104.65,
+          "e": 105.78,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.62,
+          "e": 110.82,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 114.55,
+          "e": 115.81,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 119.66,
+          "e": 121.11,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 124.38,
+          "e": 125.96,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 129.83,
+          "e": 131.59,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 135.31,
+          "e": 137.9,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 138.15,
+          "e": 139.21,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 34.95,
-          "e": 61.52,
+          "t": 139.62,
+          "e": 140.68,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 66.21,
-          "e": 92.78,
+          "t": 141.34,
+          "e": 143.15,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 97.47,
-          "e": 124.04,
+          "t": 143.63,
+          "e": 145.82,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 128.72,
-          "e": 155.29,
+          "t": 152.92,
+          "e": 163.65,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 159.98,
-          "e": 186.55,
+          "t": 165.52,
+          "e": 176.04,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 191.24,
-          "e": 217.81,
+          "t": 196.04,
+          "e": 200.42,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 222.5,
-          "e": 249.07,
+          "t": 208.81,
+          "e": 212.21,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 212.24,
+          "e": 218.54,
+          "keys": [
+            "sent-8"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 227.42,
+          "e": 233.51,
+          "keys": [
+            "sent-9"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 250.21,
+          "e": 253.76,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.21,
+          "e": 3.13,
+          "text": "To pronounce these sounds together,",
+          "kind": "intro"
+        },
+        {
+          "t": 3.83,
+          "e": 7.89,
+          "text": "we will avoid putting a pause or a break between the",
+          "kind": "coach",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 7.89,
+          "e": 8.29,
+          "text": "sound.",
+          "kind": "coach"
+        },
+        {
+          "t": 10.07,
+          "e": 14.01,
+          "text": "We will slide from the TH position with your tongue between",
+          "kind": "coach"
+        },
+        {
+          "t": 14.01,
+          "e": 14.79,
+          "text": "your teeth.",
+          "kind": "coach"
+        },
+        {
+          "t": 15.53,
+          "e": 20.23,
+          "text": "Then move inward to the D position with your tongue on",
+          "kind": "coach"
+        },
+        {
+          "t": 20.23,
+          "e": 25.29,
+          "text": "the alveolar ridge. Tung out to end... M .D.",
+          "kind": "coach"
+        },
+        {
+          "t": 26.67,
+          "e": 30.49,
+          "text": "M .D. Feel it slide, and we're not going to put",
+          "kind": "coach"
+        },
+        {
+          "t": 30.49,
+          "e": 31.27,
+          "text": "a pause.",
+          "kind": "coach"
+        },
+        {
+          "t": 35.48,
+          "e": 37.18,
+          "text": "T .H. D .W.",
+          "kind": "coach"
+        },
+        {
+          "t": 44.3,
+          "e": 45.28,
+          "text": "bathed",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 48.89,
+          "e": 51.61,
+          "text": "breathed",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 55.06,
+          "e": 56.3,
+          "text": "clothed",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 59.98,
+          "e": 60.94,
+          "text": "loathed",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 65.21,
+          "e": 66.13,
+          "text": "mouthed",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 71.09,
+          "e": 71.58,
+          "text": "scathed",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 75.2,
+          "e": 75.9,
+          "text": "seethed",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 80.54,
+          "e": 81.94,
+          "text": "sheathed",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 84.84,
+          "e": 85.9,
+          "text": "sleuthed",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 94.8,
+          "e": 96.96,
+          "text": "soothed",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 99.73,
+          "e": 101.63,
+          "text": "sunbathed",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 105.12,
+          "e": 105.64,
+          "text": "teethed",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 110.04,
+          "e": 110.7,
+          "text": "tithed",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 114.89,
+          "e": 115.75,
+          "text": "unbathed",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 120.35,
+          "e": 120.95,
+          "text": "unscathed",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 124.38,
+          "e": 127.32,
+          "text": "wreathed",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 130.71,
+          "e": 131.59,
+          "text": "writhed",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 135.14,
+          "e": 137.9,
+          "text": "TH plus D in sentences.",
+          "kind": "coach",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 141.43,
+          "e": 145.53,
+          "text": "I breathed in the wonderful fresh spring air",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 153.15,
+          "e": 157.39,
+          "text": "I mouthed out the words to my friend in the library, but he didn’t understand",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 165.98,
+          "e": 169.3,
+          "text": "She smoothed out the tablecloth to prepare for dinner",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 169.48,
+          "e": 171.08,
+          "text": "She smoothed out the tablecloth to prepare for dinner",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 182.97,
+          "e": 187.05,
+          "text": "She smoothed out the tablecloth to prepare for dinner,",
+          "kind": "coach"
+        },
+        {
+          "t": 196.28,
+          "e": 200.42,
+          "text": "The calm music easily soothed the baby",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 209.36,
+          "e": 214.42,
+          "text": "I sunbathed all day and got the worst sunburn of my life",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 214.42,
+          "e": 214.96,
+          "text": "He tithed to the church to help the poor",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 224.91,
+          "e": 228.67,
+          "text": "The worm wriggled and writhed in the mud",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 237.4,
+          "e": 241.0,
+          "text": "The worm wriggled and rived in the mud.",
+          "kind": "coach"
+        },
+        {
+          "t": 250.16,
+          "e": 253.44,
+          "text": "I have always loathed watching horror movies",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
         }
       ]
     }

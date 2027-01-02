@@ -22,10 +22,12 @@
       "pdfR2Key": "american-pronunciation/m013/pdf-01-part-two-syllabic-n.pdf",
       "audioR2Key": "american-pronunciation/m013/01-part-two-syllabic-n-power-point-audio.mp3",
       "audioTitle": "PART TWO SYLLABIC N POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "The /n/ can be pronounced as an entire syllable, deleting the vowel altogether. A syllabic /n/ can occur",
-        "when the /n/ is in an unstressed syllable. Notice how the vowels before each /n/ in the words below are",
-        "deleted altogether. This knowledge will help you avoid over-pronouncing vowels that get dropped in the"
+        "The /n/ can be pronounced as an entire syllable, deleting the vowel altogether. A syllabic /n/ can occur when the /n/ is in an unstressed syllable. Notice how the vowels before each /n/ in the words below are deleted altogether. This knowledge will help you avoid over-pronouncing vowels that get dropped in the connected speech of native English speakers."
+      ],
+      "rulesBn": [
+        "গুরুত্বপূর্ণ শব্দাংশে (Stressed Syllable) কণ্ঠস্বর একটু উঁচু, স্পষ্ট ও দীর্ঘ করুন। শব্দগুলো আলাদা আলাদা না থামিয়ে এক শব্দের শেষ ধ্বনির সাথে পরের শব্দের শুরু জুড়ে বলুন। আনস্ট্রেসড অংশগুলো দ্রুত ও হালকা করে বলুন যাতে মূল শব্দের ছন্দ ঠিক থাকে।"
       ],
       "minimalPairs": [],
       "practiceWords": [
@@ -41,142 +43,236 @@
         "student",
         "absence",
         "listen",
-        "written"
+        "efficiency",
+        "written",
+        "medicine"
       ],
-      "practiceSentences": [
-        "connected speech of native English speakers.",
-        "efficiency > “uh fish n see”",
-        "medicine > “meh duh sn”"
-      ],
-      "rawPreview": "Syllabic N\nThe /n/ can be pronounced as an entire syllable, deleting the vowel altogether. A syllabic /n/ can occur\nwhen the /n/ is in an unstressed syllable. Notice how the vowels before each /n/ in the words below are\ndeleted altogether. This knowledge will help you avoid over-pronouncing vowels that get dropped in the\nconnected speech of native English speakers.\nOften > “ahh fn”\nPerson > “per sn”\nhuman > “hyoo mn”\ncommon > “cah mmn”\nhappen > “haa ppn”\ntaken > “tay kn”\nsuddenly > “sudn lee”\ngarden > “gar dn”\nregion > “ree jn”\nstudent > “stoo dnt”\nabsence > “ab snse”\nlisten > “lih sn”\nefficiency > “uh fish n see”\nwritten > “wri tn”\nmedicine > “meh duh sn”",
+      "practiceSentences": [],
+      "rawPreview": "Syllabic N\nThe /n/ can be pronounced as an entire syllable, deleting the vowel altogether. A syllabic /n/ can occur when the /n/ is in an unstressed syllable. Notice how the vowels before each /n/ in the words below are deleted altogether. This knowledge will help you avoid over-pronouncing vowels that get dropped in the connected speech of native English speakers.\nOften > “ahh fn”\nPerson > “per sn”\nhuman > “hyoo mn”\ncommon > “cah mmn”\nhappen > “haa ppn”\ntaken > “tay kn”\nsuddenly > “sudn lee”\ngarden > “gar dn”\nregion > “ree jn”\nstudent > “stoo dnt”\nabsence > “ab snse”\nlisten > “lih sn”\nefficiency > “uh fish n see”\nwritten > “wri tn”\nmedicine > “meh duh sn”",
       "audioSync": [
         {
           "t": 5.76,
-          "e": 10.88,
+          "e": 6.96,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 11.78,
-          "e": 16.89,
+          "t": 11.84,
+          "e": 13.66,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 17.8,
-          "e": 22.91,
+          "t": 21.01,
+          "e": 23.07,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 23.82,
-          "e": 28.93,
+          "t": 25.12,
+          "e": 26.63,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 29.84,
-          "e": 34.95,
+          "t": 32.07,
+          "e": 43.83,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 35.85,
-          "e": 40.97,
+          "t": 47.49,
+          "e": 48.33,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 41.87,
-          "e": 46.99,
+          "t": 48.36,
+          "e": 49.24,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 47.89,
-          "e": 53.01,
+          "t": 50.8,
+          "e": 52.9,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 53.91,
-          "e": 59.03,
+          "t": 89.8,
+          "e": 90.25,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 59.93,
-          "e": 65.04,
+          "t": 90.5,
+          "e": 90.82,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 65.95,
-          "e": 71.06,
+          "t": 90.85,
+          "e": 91.2,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 71.97,
-          "e": 77.08,
+          "t": 91.46,
+          "e": 93.18,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 77.98,
-          "e": 83.1,
+          "t": 93.43,
+          "e": 93.93,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 84.0,
-          "e": 89.12,
+          "t": 94.38,
+          "e": 96.06,
           "keys": [
-            "sent-0"
+            "word-13"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 90.02,
-          "e": 95.14,
+          "t": 98.16,
+          "e": 99.3,
           "keys": [
-            "sent-1"
+            "word-14"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.66,
+          "e": 3.0,
+          "text": "Practice these words",
+          "kind": "intro"
         },
         {
-          "t": 96.04,
-          "e": 101.16,
+          "t": 5.52,
+          "e": 9.96,
+          "text": "Often",
+          "kind": "target",
           "keys": [
-            "sent-2"
-          ],
-          "tab": "sentences"
+            "word-0"
+          ]
+        },
+        {
+          "t": 11.56,
+          "e": 15.96,
+          "text": "Person",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 18.33,
+          "e": 23.07,
+          "text": "human",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 25.09,
+          "e": 28.21,
+          "text": "common",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 32.91,
+          "e": 43.83,
+          "text": "happen",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 46.46,
+          "e": 49.24,
+          "text": "suddenly",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 50.8,
+          "e": 55.42,
+          "text": "garden",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 57.79,
+          "e": 60.85,
+          "text": "region rather",
+          "kind": "coach"
+        },
+        {
+          "t": 68.21,
+          "e": 87.75,
+          "text": "than",
+          "kind": "coach"
+        },
+        {
+          "t": 89.8,
+          "e": 89.8,
+          "text": "region",
+          "kind": "coach"
+        },
+        {
+          "t": 91.46,
+          "e": 96.06,
+          "text": "listen",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 99.3,
+          "e": 102.0,
+          "text": "Medicine rather than medicine.",
+          "kind": "coach"
         }
       ]
     }

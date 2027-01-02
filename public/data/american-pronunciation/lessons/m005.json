@@ -22,157 +22,136 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-01-part-two-v-initial-phrases.pdf",
       "audioR2Key": "american-pronunciation/m005/01-part-two-v-initial-phrases-power-point-audio.mp3",
       "audioTitle": "PART TWO V INITIAL PHRASES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "vain",
-          "right": "vampire"
-        },
-        {
-          "left": "vapid",
-          "right": "vapor"
-        },
-        {
-          "left": "valuable",
-          "right": "vacuum"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "vain",
-        "vampire",
-        "vapid",
-        "vapor",
-        "very",
-        "big",
-        "vase",
-        "variety",
-        "of",
-        "vegetables",
-        "warm",
-        "vacation",
-        "valuable",
-        "vacuum"
+        "vain vampire",
+        "vapid vapor",
+        "very big vase",
+        "variety of vegetables",
+        "very warm vacation",
+        "valuable vacuum"
       ],
       "practiceSentences": [],
       "rawPreview": "V Initial Phrases\nvain vampire\nvapid vapor\nvery big vase\nvariety of vegetables\nvery warm vacation\nvaluable vacuum",
       "audioSync": [
         {
           "t": 7.06,
-          "e": 7.57,
+          "e": 8.64,
           "keys": [
-            "pair-0-left",
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 7.6,
-          "e": 8.14,
+          "t": 11.94,
+          "e": 13.32,
           "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 11.94,
-          "e": 12.5,
+          "t": 16.49,
+          "e": 18.28,
           "keys": [
-            "pair-1-left",
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 12.53,
-          "e": 13.05,
+          "t": 21.91,
+          "e": 24.22,
           "keys": [
-            "pair-1-right",
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 13.3,
-          "e": 14.24,
-          "keys": [
-            "pair-2-left",
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 14.61,
-          "e": 15.55,
-          "keys": [
-            "pair-2-right",
-            "word-13"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 16.17,
-          "e": 16.88,
+          "t": 27.08,
+          "e": 28.84,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 16.91,
-          "e": 17.32,
+          "t": 32.71,
+          "e": 34.37,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.98,
+          "e": 2.18,
+          "text": "V phrases,",
+          "kind": "intro"
         },
         {
-          "t": 17.35,
+          "t": 3.76,
+          "e": 4.62,
+          "text": "the beginning of words.",
+          "kind": "intro"
+        },
+        {
+          "t": 6.86,
+          "e": 8.14,
+          "text": "vain vampire",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 12.29,
+          "e": 13.05,
+          "text": "vapid vapor",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 16.17,
           "e": 17.93,
+          "text": "very big vase",
+          "kind": "target",
           "keys": [
-            "word-6"
-          ],
-          "tab": "practice"
+            "word-2"
+          ]
         },
         {
-          "t": 21.91,
-          "e": 22.21,
-          "keys": [
-            "word-7"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 22.24,
-          "e": 22.69,
-          "keys": [
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 22.72,
+          "t": 21.8,
           "e": 23.72,
+          "text": "variety of vegetables",
+          "kind": "target",
           "keys": [
-            "word-9"
-          ],
-          "tab": "practice"
+            "word-3"
+          ]
         },
         {
-          "t": 27.08,
-          "e": 27.78,
-          "keys": [
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 27.81,
+          "t": 26.95,
           "e": 28.33,
+          "text": "very warm vacation",
+          "kind": "target",
           "keys": [
-            "word-11"
-          ],
-          "tab": "practice"
+            "word-4"
+          ]
+        },
+        {
+          "t": 32.94,
+          "e": 34.1,
+          "text": "valuable vacuum",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
         }
       ]
     },
@@ -182,10 +161,12 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-02-part-two-v-vs-w-minimal-pair-words.pdf",
       "audioR2Key": "american-pronunciation/m005/02-part-two-v-vs-w-minimal-pair-words-power-point-audio.mp3",
       "audioTitle": "PART TWO V vs W MINIMAL PAIR WORDS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: প্রায় একরকম শুনতে পাওয়া 15 জোড়া শব্দের (Minimal Pairs) সূক্ষ্ম ধ্বনি পার্থক্য। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
       "rules": [
-        "/w/ and /v/ are oftentimes confused. The /w/ is produced when the lips are in a rounded position,",
-        "compare the difference in pronunciation between these sounds in the words below. Look in the mirror",
-        "to see how the shape of your lips for /w/ is round and how your upper teeth should be visible for the /v/"
+        "/w/ and /v/ are oftentimes confused. The /w/ is produced when the lips are in a rounded position, similar to “oooo.\" The /v/, on the other hand, includes biting the lower lip. Both are voiced. Try to compare the difference in pronunciation between these sounds in the words below. Look in the mirror to see how the shape of your lips for /w/ is round and how your upper teeth should be visible for the /v/ sound."
+      ],
+      "rulesBn": [
+        "Voiced ধ্বনিতে গলায় হাত দিলে স্পষ্ট কম্পন (Vibration) অনুভব করবেন। ঠোঁট ও দাঁতের সঠিক অবস্থান লক্ষ্য করে আয়নায় দেখে বা ভিডিও অনুসরণ করে প্র্যাকটিস করুন।"
       ],
       "minimalPairs": [
         {
@@ -275,6 +256,7 @@
         "vile",
         "while",
         "vine",
+        "wine",
         "volley",
         "Wally",
         "vow",
@@ -283,7 +265,7 @@
         "wheeze"
       ],
       "practiceSentences": [],
-      "rawPreview": "V vs. W Minimal Pair Words\n/w/ and /v/ are oftentimes confused. The /w/ is produced when the lips are in a rounded position,\nsimilar to “oooo.\" The /v/, on the other hand, includes biting the lower lip. Both are voiced. Try to\ncompare the difference in pronunciation between these sounds in the words below. Look in the mirror\nto see how the shape of your lips for /w/ is round and how your upper teeth should be visible for the /v/\nsound.\nV we\nvary wary\nveil whale\nvein wane\nvent went\nverse worse\nversed worst\nvest west\nvet wet\nVicks wicks\nvie why\nvile while\nvine wine/whine\nvolley Wally\nvow wow\nV's wheeze",
+      "rawPreview": "V vs. W Minimal Pair Words\n/w/ and /v/ are oftentimes confused. The /w/ is produced when the lips are in a rounded position, similar to “oooo.\" The /v/, on the other hand, includes biting the lower lip. Both are voiced. Try to compare the difference in pronunciation between these sounds in the words below. Look in the mirror to see how the shape of your lips for /w/ is round and how your upper teeth should be visible for the /v/ sound.\nV we\nvary wary\nveil whale\nvein wane\nvent went\nverse worse\nversed worst\nvest west\nvet wet\nVicks wicks\nvie why\nvile while\nvine wine/whine\nvolley Wally\nvow wow\nV's wheeze",
       "audioSync": [
         {
           "t": 5.09,
@@ -305,7 +287,7 @@
         },
         {
           "t": 10.88,
-          "e": 12.01,
+          "e": 11.72,
           "keys": [
             "pair-1-left",
             "word-2"
@@ -313,8 +295,8 @@
           "tab": "practice"
         },
         {
-          "t": 12.04,
-          "e": 14.4,
+          "t": 13.44,
+          "e": 14.09,
           "keys": [
             "pair-1-right",
             "word-3"
@@ -322,8 +304,8 @@
           "tab": "practice"
         },
         {
-          "t": 15.34,
-          "e": 16.6,
+          "t": 15.87,
+          "e": 16.66,
           "keys": [
             "pair-2-left",
             "word-4"
@@ -331,8 +313,8 @@
           "tab": "practice"
         },
         {
-          "t": 18.26,
-          "e": 19.92,
+          "t": 19.07,
+          "e": 19.78,
           "keys": [
             "pair-2-right",
             "word-5"
@@ -341,7 +323,7 @@
         },
         {
           "t": 21.34,
-          "e": 22.54,
+          "e": 22.16,
           "keys": [
             "pair-3-left",
             "word-6"
@@ -350,7 +332,7 @@
         },
         {
           "t": 23.56,
-          "e": 24.82,
+          "e": 24.42,
           "keys": [
             "pair-3-right",
             "word-7"
@@ -358,8 +340,8 @@
           "tab": "practice"
         },
         {
-          "t": 25.52,
-          "e": 26.53,
+          "t": 25.86,
+          "e": 26.62,
           "keys": [
             "pair-4-left",
             "word-8"
@@ -367,8 +349,8 @@
           "tab": "practice"
         },
         {
-          "t": 26.56,
-          "e": 28.83,
+          "t": 28.39,
+          "e": 29.15,
           "keys": [
             "pair-4-right",
             "word-9"
@@ -376,8 +358,8 @@
           "tab": "practice"
         },
         {
-          "t": 28.86,
-          "e": 30.84,
+          "t": 30.58,
+          "e": 31.51,
           "keys": [
             "pair-5-left",
             "word-10"
@@ -385,8 +367,8 @@
           "tab": "practice"
         },
         {
-          "t": 31.72,
-          "e": 33.22,
+          "t": 32.86,
+          "e": 33.55,
           "keys": [
             "pair-5-right",
             "word-11"
@@ -394,8 +376,8 @@
           "tab": "practice"
         },
         {
-          "t": 34.18,
-          "e": 36.0,
+          "t": 35.16,
+          "e": 36.09,
           "keys": [
             "pair-6-left",
             "word-12"
@@ -403,8 +385,8 @@
           "tab": "practice"
         },
         {
-          "t": 36.7,
-          "e": 37.82,
+          "t": 37.43,
+          "e": 38.39,
           "keys": [
             "pair-6-right",
             "word-13"
@@ -412,8 +394,8 @@
           "tab": "practice"
         },
         {
-          "t": 39.2,
-          "e": 40.1,
+          "t": 39.71,
+          "e": 40.61,
           "keys": [
             "pair-7-left",
             "word-14"
@@ -421,8 +403,8 @@
           "tab": "practice"
         },
         {
-          "t": 41.32,
-          "e": 42.36,
+          "t": 42.1,
+          "e": 42.91,
           "keys": [
             "pair-7-right",
             "word-15"
@@ -430,8 +412,8 @@
           "tab": "practice"
         },
         {
-          "t": 43.38,
-          "e": 44.58,
+          "t": 44.29,
+          "e": 45.0,
           "keys": [
             "pair-8-left",
             "word-16"
@@ -439,8 +421,8 @@
           "tab": "practice"
         },
         {
-          "t": 45.44,
-          "e": 46.72,
+          "t": 46.38,
+          "e": 47.13,
           "keys": [
             "pair-8-right",
             "word-17"
@@ -448,8 +430,8 @@
           "tab": "practice"
         },
         {
-          "t": 47.48,
-          "e": 49.44,
+          "t": 48.73,
+          "e": 49.58,
           "keys": [
             "pair-9-left",
             "word-18"
@@ -476,7 +458,7 @@
         },
         {
           "t": 55.49,
-          "e": 55.84,
+          "e": 56.43,
           "keys": [
             "pair-10-right",
             "word-21"
@@ -484,8 +466,8 @@
           "tab": "practice"
         },
         {
-          "t": 55.87,
-          "e": 58.63,
+          "t": 57.92,
+          "e": 58.89,
           "keys": [
             "pair-11-left",
             "word-22"
@@ -493,8 +475,8 @@
           "tab": "practice"
         },
         {
-          "t": 64.65,
-          "e": 66.01,
+          "t": 60.58,
+          "e": 61.49,
           "keys": [
             "pair-11-right",
             "word-23"
@@ -502,11 +484,29 @@
           "tab": "practice"
         },
         {
+          "t": 63.33,
+          "e": 64.22,
+          "keys": [
+            "pair-12-left",
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.71,
+          "e": 66.49,
+          "keys": [
+            "pair-12-right",
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
           "t": 68.25,
           "e": 69.14,
           "keys": [
-            "pair-12-left",
-            "word-25"
+            "pair-13-left",
+            "word-28"
           ],
           "tab": "practice"
         },
@@ -514,35 +514,26 @@
           "t": 70.78,
           "e": 71.71,
           "keys": [
-            "pair-12-right",
-            "word-26"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 72.15,
-          "e": 74.01,
-          "keys": [
-            "pair-13-left",
-            "word-27"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 75.47,
-          "e": 76.17,
-          "keys": [
             "pair-13-right",
-            "word-28"
+            "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 76.42,
-          "e": 77.56,
+          "t": 73.33,
+          "e": 74.28,
           "keys": [
             "pair-14-left",
-            "word-29"
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 75.82,
+          "e": 76.75,
+          "keys": [
+            "pair-14-right",
+            "word-31"
           ],
           "tab": "practice"
         },
@@ -550,8 +541,7 @@
           "t": 78.26,
           "e": 79.22,
           "keys": [
-            "pair-14-right",
-            "word-30"
+            "word-24"
           ],
           "tab": "practice"
         },
@@ -559,9 +549,218 @@
           "t": 80.48,
           "e": 81.56,
           "keys": [
-            "word-24"
+            "word-25"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.21,
+          "e": 2.79,
+          "text": "vvueynimal pairs",
+          "kind": "intro"
+        },
+        {
+          "t": 10.64,
+          "e": 14.4,
+          "text": "vary",
+          "kind": "target",
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ]
+        },
+        {
+          "t": 15.34,
+          "e": 16.6,
+          "text": "veil",
+          "kind": "target",
+          "keys": [
+            "pair-2-left",
+            "word-4"
+          ]
+        },
+        {
+          "t": 18.26,
+          "e": 19.92,
+          "text": "whale",
+          "kind": "target",
+          "keys": [
+            "pair-2-right",
+            "word-5"
+          ]
+        },
+        {
+          "t": 21.16,
+          "e": 22.54,
+          "text": "vein",
+          "kind": "target",
+          "keys": [
+            "pair-3-left",
+            "word-6"
+          ]
+        },
+        {
+          "t": 23.36,
+          "e": 24.82,
+          "text": "wane",
+          "kind": "target",
+          "keys": [
+            "pair-3-right",
+            "word-7"
+          ]
+        },
+        {
+          "t": 25.52,
+          "e": 33.22,
+          "text": "vent went verse verse, worse,",
+          "kind": "coach",
+          "keys": [
+            "pair-5-left",
+            "word-10"
+          ]
+        },
+        {
+          "t": 34.18,
+          "e": 36.0,
+          "text": "versed",
+          "kind": "target",
+          "keys": [
+            "pair-6-left",
+            "word-12"
+          ]
+        },
+        {
+          "t": 36.7,
+          "e": 37.82,
+          "text": "worst",
+          "kind": "target",
+          "keys": [
+            "pair-6-right",
+            "word-13"
+          ]
+        },
+        {
+          "t": 39.2,
+          "e": 40.1,
+          "text": "vest",
+          "kind": "target",
+          "keys": [
+            "pair-7-left",
+            "word-14"
+          ]
+        },
+        {
+          "t": 41.32,
+          "e": 42.36,
+          "text": "west",
+          "kind": "target",
+          "keys": [
+            "pair-7-right",
+            "word-15"
+          ]
+        },
+        {
+          "t": 43.38,
+          "e": 44.58,
+          "text": "vet",
+          "kind": "target",
+          "keys": [
+            "pair-8-left",
+            "word-16"
+          ]
+        },
+        {
+          "t": 45.44,
+          "e": 46.72,
+          "text": "wet",
+          "kind": "target",
+          "keys": [
+            "pair-8-right",
+            "word-17"
+          ]
+        },
+        {
+          "t": 47.48,
+          "e": 49.44,
+          "text": "Vicks",
+          "kind": "target",
+          "keys": [
+            "pair-9-left",
+            "word-18"
+          ]
+        },
+        {
+          "t": 50.88,
+          "e": 51.64,
+          "text": "wicks",
+          "kind": "target",
+          "keys": [
+            "pair-9-right",
+            "word-19"
+          ]
+        },
+        {
+          "t": 55.33,
+          "e": 61.33,
+          "text": "vile",
+          "kind": "target",
+          "keys": [
+            "pair-11-left",
+            "word-22"
+          ]
+        },
+        {
+          "t": 63.55,
+          "e": 66.01,
+          "text": "volley",
+          "kind": "target",
+          "keys": [
+            "pair-12-left",
+            "word-26"
+          ]
+        },
+        {
+          "t": 68.85,
+          "e": 68.85,
+          "text": "volley,",
+          "kind": "coach"
+        },
+        {
+          "t": 71.57,
+          "e": 74.01,
+          "text": "V's",
+          "kind": "target",
+          "keys": [
+            "pair-14-left",
+            "word-30"
+          ]
+        },
+        {
+          "t": 75.47,
+          "e": 76.17,
+          "text": "wheeze",
+          "kind": "target",
+          "keys": [
+            "pair-14-right",
+            "word-31"
+          ]
+        },
+        {
+          "t": 78.74,
+          "e": 78.74,
+          "text": "these,",
+          "kind": "coach"
+        },
+        {
+          "t": 79.44,
+          "e": 80.96,
+          "text": "wine",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
         }
       ]
     },
@@ -571,21 +770,23 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-03-part-two-v-vs-w-minimal-pair-sentences.pdf",
       "audioR2Key": "american-pronunciation/m005/03-part-two-v-vs-w-minimal-pair-sentences-power-point-audio.mp3",
       "audioTitle": "PART TWO V vs W MINIMAL PAIR SENTENCES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: প্রায় একরকম শুনতে পাওয়া কয়েক জোড়া শব্দের (Minimal Pairs) সূক্ষ্ম ধ্বনি পার্থক্য। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
       "rules": [
-        "/w/ and /v/ are oftentimes confused. The /w/ is produced when the lips are in a rounded position,",
-        "compare the difference in pronunciation between these sounds in the words below. Look in the mirror",
-        "to see how the shape of your lips for /w/ is round and how your upper teeth should be visible for the /v/",
-        "She was well versed in making up the worst type of insults"
+        "/w/ and /v/ are oftentimes confused. The /w/ is produced when the lips are in a rounded position, similar to “oooo.\" The /v/, on the other hand, includes biting the lower lip. Both are voiced. Try to compare the difference in pronunciation between these sounds in the words below. Look in the mirror to see how the shape of your lips for /w/ is round and how your upper teeth should be visible for the /v/ sound."
+      ],
+      "rulesBn": [
+        "Voiced ধ্বনিতে গলায় হাত দিলে স্পষ্ট কম্পন (Vibration) অনুভব করবেন। ঠোঁট ও দাঁতের সঠিক অবস্থান লক্ষ্য করে আয়নায় দেখে বা ভিডিও অনুসরণ করে প্র্যাকটিস করুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [],
       "practiceSentences": [
         "You should be very wary of the shadows",
-        "We need a second letter “v” to spell the word savvy",
+        "We need a second letter to spell the word savvy",
         "This veil makes me look as big as a whale",
         "The blood pressure in my vein is beginning to wane",
         "I went to look at the vent on the floor",
         "That verse was worse than the first verse",
+        "She was well versed in making up the worst type of insults",
         "When I went out west, I always wore a vest",
         "The vet got wet in the rain",
         "The wicks of these candles smell like Vicks Vaporub",
@@ -604,7 +805,7 @@
         "Where is the Volkswagen now?",
         "You did very wonderful work today, Ivan"
       ],
-      "rawPreview": "V vs. W Minimal Pair Sentences\n/w/ and /v/ are oftentimes confused. The /w/ is produced when the lips are in a rounded position,\nsimilar to “oooo.\" The /v/, on the other hand, includes biting the lower lip. Both are voiced. Try to\ncompare the difference in pronunciation between these sounds in the words below. Look in the mirror\nto see how the shape of your lips for /w/ is round and how your upper teeth should be visible for the /v/\nsound.\nYou should be very wary of the shadows\nWe need a second letter “v” to spell the word savvy\nThis veil makes me look as big as a whale\nThe blood pressure in my vein is beginning to wane\nI went to look at the vent on the floor\nThat verse was worse than the first verse\nShe was well versed in making up the worst type of insults\nWhen I went out west, I always wore a vest\nThe vet got wet in the rain\nThe wicks of these candles smell like Vicks Vaporub\nI will vie for your attention, although I don’t know why\nThe smell was so vile while the window was shut\nThe grapes of the vine create the most wonderful wine\nWally was great at volleyball\nMy vows are going to wow her\nEveryone will join in singing the worst verse\nWhenever you play the violin, I smile\nWould you like to try my very wonderful vitamin water?\nWest Virginia is where I’d love to travel the most\nI wonder if this wave of violence will be over soon\nWhatever you want to do, I’ll join you\nWe will invent new software",
+      "rawPreview": "V vs. W Minimal Pair Sentences\n/w/ and /v/ are oftentimes confused. The /w/ is produced when the lips are in a rounded position, similar to “oooo.\" The /v/, on the other hand, includes biting the lower lip. Both are voiced. Try to compare the difference in pronunciation between these sounds in the words below. Look in the mirror to see how the shape of your lips for /w/ is round and how your upper teeth should be visible for the /v/ sound.\nYou should be very wary of the shadows\nWe need a second letter “v” to spell the word savvy\nThis veil makes me look as big as a whale\nThe blood pressure in my vein is beginning to wane\nI went to look at the vent on the floor\nThat verse was worse than the first verse\nShe was well versed in making up the worst type of insults\nWhen I went out west, I always wore a vest\nThe vet got wet in the rain\nThe wicks of these candles smell like Vicks Vaporub\nI will vie for your attention, although I don’t know why\nThe smell was so vile while the window was shut\nThe grapes of the vine create the most wonderful wine\nWally was great at volleyball\nMy vows are going to wow her\nEveryone will join in singing the worst verse\nWhenever you play the violin, I smile\nWould you like to try my very wonderful vitamin water?\nWest Virginia is where I’d love to travel the most\nI wonder if this wave of violence will be over soon\nWhatever you want to do, I’ll join you\nWe will invent new software\nWhere is the Volkswagen now?\nYou did very wonderful work today, Ivan",
       "audioSync": [
         {
           "t": 5.19,
@@ -640,17 +841,25 @@
         },
         {
           "t": 47.3,
-          "e": 49.83,
+          "e": 48.39,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 49.86,
-          "e": 60.42,
+          "t": 48.42,
+          "e": 54.02,
           "keys": [
             "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 56.75,
+          "e": 65.74,
+          "keys": [
+            "sent-6"
           ],
           "tab": "sentences"
         },
@@ -658,55 +867,55 @@
           "t": 80.23,
           "e": 84.37,
           "keys": [
-            "sent-6"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 84.4,
-          "e": 95.14,
-          "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 95.17,
-          "e": 105.56,
+          "t": 84.4,
+          "e": 89.3,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 105.81,
-          "e": 111.99,
+          "t": 102.96,
+          "e": 109.42,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 114.65,
-          "e": 127.45,
+          "t": 109.67,
+          "e": 111.17,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 127.48,
-          "e": 139.39,
+          "t": 114.65,
+          "e": 125.2,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 149.95,
-          "e": 152.74,
+          "t": 127.48,
+          "e": 134.48,
           "keys": [
             "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 149.95,
+          "e": 153.26,
+          "keys": [
+            "sent-13"
           ],
           "tab": "sentences"
         },
@@ -714,7 +923,7 @@
           "t": 158.11,
           "e": 160.7,
           "keys": [
-            "sent-13"
+            "sent-14"
           ],
           "tab": "sentences"
         },
@@ -722,39 +931,39 @@
           "t": 166.78,
           "e": 171.3,
           "keys": [
-            "sent-14"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 178.38,
-          "e": 181.32,
-          "keys": [
             "sent-15"
           ],
           "tab": "sentences"
         },
         {
-          "t": 181.35,
-          "e": 193.53,
+          "t": 178.38,
+          "e": 178.56,
           "keys": [
             "sent-16"
           ],
           "tab": "sentences"
         },
         {
-          "t": 201.61,
-          "e": 215.44,
+          "t": 178.59,
+          "e": 185.59,
           "keys": [
             "sent-17"
           ],
           "tab": "sentences"
         },
         {
-          "t": 215.69,
-          "e": 223.47,
+          "t": 201.61,
+          "e": 209.16,
           "keys": [
             "sent-18"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 214.13,
+          "e": 219.13,
+          "keys": [
+            "sent-19"
           ],
           "tab": "sentences"
         },
@@ -762,7 +971,7 @@
           "t": 226.74,
           "e": 229.14,
           "keys": [
-            "sent-19"
+            "sent-20"
           ],
           "tab": "sentences"
         },
@@ -770,25 +979,249 @@
           "t": 235.83,
           "e": 238.32,
           "keys": [
-            "sent-20"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 238.62,
-          "e": 246.71,
-          "keys": [
             "sent-21"
           ],
           "tab": "sentences"
         },
         {
-          "t": 246.74,
-          "e": 256.0,
+          "t": 238.62,
+          "e": 242.12,
           "keys": [
             "sent-22"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 244.74,
+          "e": 251.64,
+          "keys": [
+            "sent-23"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.1,
+          "e": 3.14,
+          "text": "V versus W sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 5.04,
+          "e": 8.18,
+          "text": "You should be very wary of the shadows",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 13.38,
+          "e": 18.04,
+          "text": "We need a second letter to spell the word savvy",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 27.02,
+          "e": 30.26,
+          "text": "This veil makes me look as big as a whale",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 37.19,
+          "e": 40.29,
+          "text": "The blood pressure in my vein is beginning to wane",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 47.58,
+          "e": 51.02,
+          "text": "That verse was worse than the first verse",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 56.94,
+          "e": 60.42,
+          "text": "She was well versed in making up the worst type of insults",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 67.23,
+          "e": 71.11,
+          "text": "She was well -versed in making up the worst type of",
+          "kind": "coach"
+        },
+        {
+          "t": 71.11,
+          "e": 71.43,
+          "text": "insults.",
+          "kind": "coach"
+        },
+        {
+          "t": 80.46,
+          "e": 84.82,
+          "text": "When I went out west, I always wore a vest",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 93.83,
+          "e": 95.61,
+          "text": "That got wet in the rain.",
+          "kind": "coach"
+        },
+        {
+          "t": 102.82,
+          "e": 107.94,
+          "text": "The wicks of these candles smell like Vicks Vaporub",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 115.4,
+          "e": 119.24,
+          "text": "The smell was so vile while the window was shut",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 125.38,
+          "e": 129.2,
+          "text": "The grapes of the vine create the most wonderful wine",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 137.41,
+          "e": 141.83,
+          "text": "The grapes of the vine create the most wonderful wine.",
+          "kind": "coach"
+        },
+        {
+          "t": 149.76,
+          "e": 152.14,
+          "text": "Wally was great at volleyball",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 158.53,
+          "e": 160.33,
+          "text": "My vows are going to wow her",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 166.9,
+          "e": 170.7,
+          "text": "Everyone will join in singing the worst verse",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 178.23,
+          "e": 182.57,
+          "text": "Would you like to try my very wonderful vitamin water?",
+          "kind": "target",
+          "keys": [
+            "sent-17"
+          ]
+        },
+        {
+          "t": 189.35,
+          "e": 193.53,
+          "text": "you like to try my very wonderful vitamin water?",
+          "kind": "coach"
+        },
+        {
+          "t": 202.16,
+          "e": 206.14,
+          "text": "West Virginia is where I’d love to travel the most",
+          "kind": "target",
+          "keys": [
+            "sent-18"
+          ]
+        },
+        {
+          "t": 215.38,
+          "e": 219.56,
+          "text": "I wonder if this wave of violence will be over soon",
+          "kind": "target",
+          "keys": [
+            "sent-19"
+          ]
+        },
+        {
+          "t": 227.18,
+          "e": 229.04,
+          "text": "Whatever you want to do, I’ll join you",
+          "kind": "target",
+          "keys": [
+            "sent-20"
+          ]
+        },
+        {
+          "t": 235.96,
+          "e": 237.76,
+          "text": "We will invent new software",
+          "kind": "target",
+          "keys": [
+            "sent-21"
+          ]
+        },
+        {
+          "t": 238.62,
+          "e": 238.78,
+          "text": "Where is the Volkswagen now?",
+          "kind": "target",
+          "keys": [
+            "sent-22"
+          ]
+        },
+        {
+          "t": 245.08,
+          "e": 247.92,
+          "text": "You did very wonderful work today, Ivan",
+          "kind": "target",
+          "keys": [
+            "sent-23"
+          ]
+        },
+        {
+          "t": 253.3,
+          "e": 256.0,
+          "text": "did very wonderful work today Ivan.",
+          "kind": "coach"
         }
       ]
     },
@@ -798,9 +1231,12 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-04-part-two-v-vs-f-minimal-pairs.pdf",
       "audioR2Key": "american-pronunciation/m005/04-part-two-v-vs-f-minimal-pairs-power-point-audio.mp3",
       "audioTitle": "PART TWO V vs F MINIMAL PAIRS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: প্রায় একরকম শুনতে পাওয়া 29 জোড়া শব্দের (Minimal Pairs) সূক্ষ্ম ধ্বনি পার্থক্য। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
       "rules": [
-        "Often, the /v/ is erroneously devoiced, so it sounds like a /f/. Let’s compare the /f/ and the /v/ sound in",
-        "the words below. Feel how the /v/ is different since you are adding your voiced “buzz.”"
+        "Often, the /v/ is erroneously devoiced, so it sounds like a /f/. Let’s compare the /f/ and the /v/ sound in"
+      ],
+      "rulesBn": [
+        "Voiced ধ্বনিতে গলায় হাত দিলে স্পষ্ট কম্পন (Vibration) অনুভব করবেন।"
       ],
       "minimalPairs": [
         {
@@ -921,6 +1357,16 @@
         }
       ],
       "practiceWords": [
+        "the",
+        "Feel",
+        "how",
+        "is",
+        "different",
+        "since",
+        "you",
+        "are",
+        "adding",
+        "your",
         "fail",
         "veil",
         "fan",
@@ -935,7 +1381,6 @@
         "veer",
         "fee",
         "V",
-        "feel",
         "veal",
         "feign",
         "vain",
@@ -962,23 +1407,35 @@
         "grief",
         "grieve",
         "half",
+        "halve",
         "leaf",
         "leave",
         "life",
         "live",
         "off",
         "of",
-        "proof"
+        "proof",
+        "prove",
+        "safe",
+        "save",
+        "skiff",
+        "skiv",
+        "strife",
+        "strive",
+        "surf",
+        "serve",
+        "waif",
+        "waive"
       ],
       "practiceSentences": [],
-      "rawPreview": "F vs. V Minimal Pairs\nOften, the /v/ is erroneously devoiced, so it sounds like a /f/. Let’s compare the /f/ and the /v/ sound in\nthe words below. Feel how the /v/ is different since you are adding your voiced “buzz.”\nfail veil\nfan van\nfast vast\nfat vat\nfault vault\nfear veer\nfee V\nfeel veal\nfeign vain\nfender vendor\nferry very\nfie vie\nfile vile\nfine vine\nfoist voiced\nfoul vowel\nbelief believe\nduff dove\ngif give\ngrief grieve\nhalf halve/have\nleaf leave\nlife live\noff of\nproof prove",
+      "rawPreview": "F vs. V Minimal Pairs\nOften, the /v/ is erroneously devoiced, so it sounds like a /f/. Let’s compare the /f/ and the /v/ sound in\nthe words below. Feel how the /v/ is different since you are adding your voiced “buzz.”\nfail veil\nfan van\nfast vast\nfat vat\nfault vault\nfear veer\nfee V\nfeel veal\nfeign vain\nfender vendor\nferry very\nfie vie\nfile vile\nfine vine\nfoist voiced\nfoul vowel\nbelief believe\nduff dove\ngif give\ngrief grieve\nhalf halve/have\nleaf leave\nlife live\noff of\nproof prove\nsafe save\nskiff skiv\nstrife strive\nsurf serve",
       "audioSync": [
         {
           "t": 5.91,
           "e": 6.67,
           "keys": [
             "pair-0-left",
-            "word-0"
+            "word-10"
           ],
           "tab": "practice"
         },
@@ -987,7 +1444,7 @@
           "e": 8.9,
           "keys": [
             "pair-0-right",
-            "word-1"
+            "word-11"
           ],
           "tab": "practice"
         },
@@ -996,7 +1453,7 @@
           "e": 11.01,
           "keys": [
             "pair-1-left",
-            "word-2"
+            "word-12"
           ],
           "tab": "practice"
         },
@@ -1005,7 +1462,7 @@
           "e": 13.12,
           "keys": [
             "pair-1-right",
-            "word-3"
+            "word-13"
           ],
           "tab": "practice"
         },
@@ -1014,7 +1471,7 @@
           "e": 15.98,
           "keys": [
             "pair-2-left",
-            "word-4"
+            "word-14"
           ],
           "tab": "practice"
         },
@@ -1023,7 +1480,7 @@
           "e": 18.22,
           "keys": [
             "pair-2-right",
-            "word-5"
+            "word-15"
           ],
           "tab": "practice"
         },
@@ -1032,7 +1489,7 @@
           "e": 20.77,
           "keys": [
             "pair-3-left",
-            "word-6"
+            "word-16"
           ],
           "tab": "practice"
         },
@@ -1041,7 +1498,7 @@
           "e": 23.18,
           "keys": [
             "pair-3-right",
-            "word-7"
+            "word-17"
           ],
           "tab": "practice"
         },
@@ -1050,7 +1507,7 @@
           "e": 25.92,
           "keys": [
             "pair-4-left",
-            "word-8"
+            "word-18"
           ],
           "tab": "practice"
         },
@@ -1059,7 +1516,7 @@
           "e": 28.24,
           "keys": [
             "pair-4-right",
-            "word-9"
+            "word-19"
           ],
           "tab": "practice"
         },
@@ -1068,7 +1525,7 @@
           "e": 31.09,
           "keys": [
             "pair-5-left",
-            "word-10"
+            "word-20"
           ],
           "tab": "practice"
         },
@@ -1077,7 +1534,7 @@
           "e": 32.6,
           "keys": [
             "pair-5-right",
-            "word-11"
+            "word-21"
           ],
           "tab": "practice"
         },
@@ -1086,7 +1543,7 @@
           "e": 34.34,
           "keys": [
             "pair-6-left",
-            "word-12"
+            "word-22"
           ],
           "tab": "practice"
         },
@@ -1095,7 +1552,7 @@
           "e": 35.91,
           "keys": [
             "pair-6-right",
-            "word-13"
+            "word-23"
           ],
           "tab": "practice"
         },
@@ -1104,7 +1561,7 @@
           "e": 40.85,
           "keys": [
             "pair-7-left",
-            "word-14"
+            "word-1"
           ],
           "tab": "practice"
         },
@@ -1113,7 +1570,7 @@
           "e": 43.21,
           "keys": [
             "pair-7-right",
-            "word-15"
+            "word-24"
           ],
           "tab": "practice"
         },
@@ -1122,7 +1579,7 @@
           "e": 45.65,
           "keys": [
             "pair-8-left",
-            "word-16"
+            "word-25"
           ],
           "tab": "practice"
         },
@@ -1131,7 +1588,7 @@
           "e": 47.97,
           "keys": [
             "pair-8-right",
-            "word-17"
+            "word-26"
           ],
           "tab": "practice"
         },
@@ -1140,7 +1597,7 @@
           "e": 50.22,
           "keys": [
             "pair-9-left",
-            "word-18"
+            "word-27"
           ],
           "tab": "practice"
         },
@@ -1149,34 +1606,34 @@
           "e": 52.57,
           "keys": [
             "pair-9-right",
-            "word-19"
+            "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 52.82,
-          "e": 55.49,
+          "t": 54.05,
+          "e": 54.95,
           "keys": [
             "pair-10-left",
-            "word-20"
+            "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 56.52,
-          "e": 59.19,
+          "t": 56.25,
+          "e": 57.24,
           "keys": [
             "pair-10-right",
-            "word-21"
+            "word-30"
           ],
           "tab": "practice"
         },
         {
-          "t": 60.23,
-          "e": 62.89,
+          "t": 58.85,
+          "e": 59.73,
           "keys": [
             "pair-11-left",
-            "word-22"
+            "word-31"
           ],
           "tab": "practice"
         },
@@ -1185,7 +1642,7 @@
           "e": 65.24,
           "keys": [
             "pair-11-right",
-            "word-23"
+            "word-32"
           ],
           "tab": "practice"
         },
@@ -1194,7 +1651,7 @@
           "e": 66.31,
           "keys": [
             "pair-12-left",
-            "word-24"
+            "word-33"
           ],
           "tab": "practice"
         },
@@ -1203,7 +1660,7 @@
           "e": 67.93,
           "keys": [
             "pair-12-right",
-            "word-25"
+            "word-34"
           ],
           "tab": "practice"
         },
@@ -1212,7 +1669,7 @@
           "e": 70.56,
           "keys": [
             "pair-13-left",
-            "word-26"
+            "word-35"
           ],
           "tab": "practice"
         },
@@ -1221,7 +1678,7 @@
           "e": 72.91,
           "keys": [
             "pair-13-right",
-            "word-27"
+            "word-36"
           ],
           "tab": "practice"
         },
@@ -1230,7 +1687,7 @@
           "e": 76.15,
           "keys": [
             "pair-14-left",
-            "word-28"
+            "word-37"
           ],
           "tab": "practice"
         },
@@ -1239,7 +1696,7 @@
           "e": 78.3,
           "keys": [
             "pair-14-right",
-            "word-29"
+            "word-38"
           ],
           "tab": "practice"
         },
@@ -1248,7 +1705,7 @@
           "e": 80.89,
           "keys": [
             "pair-15-left",
-            "word-30"
+            "word-39"
           ],
           "tab": "practice"
         },
@@ -1257,7 +1714,7 @@
           "e": 83.24,
           "keys": [
             "pair-15-right",
-            "word-31"
+            "word-40"
           ],
           "tab": "practice"
         },
@@ -1266,7 +1723,7 @@
           "e": 85.7,
           "keys": [
             "pair-16-left",
-            "word-32"
+            "word-41"
           ],
           "tab": "practice"
         },
@@ -1275,7 +1732,7 @@
           "e": 88.27,
           "keys": [
             "pair-16-right",
-            "word-33"
+            "word-42"
           ],
           "tab": "practice"
         },
@@ -1284,7 +1741,7 @@
           "e": 90.11,
           "keys": [
             "pair-17-left",
-            "word-34"
+            "word-43"
           ],
           "tab": "practice"
         },
@@ -1293,7 +1750,7 @@
           "e": 91.32,
           "keys": [
             "pair-17-right",
-            "word-35"
+            "word-44"
           ],
           "tab": "practice"
         },
@@ -1302,7 +1759,7 @@
           "e": 94.79,
           "keys": [
             "pair-18-left",
-            "word-36"
+            "word-45"
           ],
           "tab": "practice"
         },
@@ -1311,7 +1768,7 @@
           "e": 97.03,
           "keys": [
             "pair-18-right",
-            "word-37"
+            "word-46"
           ],
           "tab": "practice"
         },
@@ -1320,16 +1777,16 @@
           "e": 100.34,
           "keys": [
             "pair-19-left",
-            "word-38"
+            "word-47"
           ],
           "tab": "practice"
         },
         {
-          "t": 100.59,
-          "e": 106.54,
+          "t": 101.96,
+          "e": 103.01,
           "keys": [
             "pair-19-right",
-            "word-39"
+            "word-48"
           ],
           "tab": "practice"
         },
@@ -1338,7 +1795,7 @@
           "e": 109.73,
           "keys": [
             "pair-20-left",
-            "word-41"
+            "word-51"
           ],
           "tab": "practice"
         },
@@ -1347,7 +1804,7 @@
           "e": 111.91,
           "keys": [
             "pair-20-right",
-            "word-42"
+            "word-52"
           ],
           "tab": "practice"
         },
@@ -1356,7 +1813,7 @@
           "e": 114.51,
           "keys": [
             "pair-21-left",
-            "word-43"
+            "word-53"
           ],
           "tab": "practice"
         },
@@ -1365,7 +1822,7 @@
           "e": 116.95,
           "keys": [
             "pair-21-right",
-            "word-44"
+            "word-54"
           ],
           "tab": "practice"
         },
@@ -1374,7 +1831,7 @@
           "e": 119.29,
           "keys": [
             "pair-22-left",
-            "word-45"
+            "word-55"
           ],
           "tab": "practice"
         },
@@ -1383,7 +1840,7 @@
           "e": 122.09,
           "keys": [
             "pair-22-right",
-            "word-46"
+            "word-56"
           ],
           "tab": "practice"
         },
@@ -1392,7 +1849,7 @@
           "e": 124.33,
           "keys": [
             "pair-23-left",
-            "word-47"
+            "word-57"
           ],
           "tab": "practice"
         },
@@ -1400,7 +1857,8 @@
           "t": 124.47,
           "e": 126.15,
           "keys": [
-            "pair-23-right"
+            "pair-23-right",
+            "word-58"
           ],
           "tab": "practice"
         },
@@ -1408,7 +1866,8 @@
           "t": 128.28,
           "e": 128.99,
           "keys": [
-            "pair-24-left"
+            "pair-24-left",
+            "word-59"
           ],
           "tab": "practice"
         },
@@ -1416,7 +1875,8 @@
           "t": 130.35,
           "e": 131.47,
           "keys": [
-            "pair-24-right"
+            "pair-24-right",
+            "word-60"
           ],
           "tab": "practice"
         },
@@ -1424,7 +1884,8 @@
           "t": 137.2,
           "e": 138.01,
           "keys": [
-            "pair-25-left"
+            "pair-25-left",
+            "word-61"
           ],
           "tab": "practice"
         },
@@ -1432,7 +1893,8 @@
           "t": 138.26,
           "e": 138.41,
           "keys": [
-            "pair-25-right"
+            "pair-25-right",
+            "word-62"
           ],
           "tab": "practice"
         },
@@ -1440,7 +1902,8 @@
           "t": 138.3,
           "e": 138.56,
           "keys": [
-            "pair-26-left"
+            "pair-26-left",
+            "word-63"
           ],
           "tab": "practice"
         },
@@ -1448,15 +1911,35 @@
           "t": 138.59,
           "e": 139.55,
           "keys": [
-            "pair-26-right"
+            "pair-26-right",
+            "word-64"
           ],
           "tab": "practice"
         },
         {
           "t": 139.8,
-          "e": 143.75,
+          "e": 141.12,
           "keys": [
-            "pair-27-left"
+            "pair-27-left",
+            "word-65"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 141.63,
+          "e": 142.95,
+          "keys": [
+            "pair-27-right",
+            "word-66"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 143.46,
+          "e": 144.78,
+          "keys": [
+            "pair-28-left",
+            "word-67"
           ],
           "tab": "practice"
         },
@@ -1464,33 +1947,411 @@
           "t": 145.54,
           "e": 146.2,
           "keys": [
-            "pair-27-right"
+            "pair-28-right",
+            "word-68"
           ],
           "tab": "practice"
         },
         {
           "t": 146.45,
-          "e": 147.14,
+          "e": 146.6,
           "keys": [
-            "pair-28-left"
+            "word-0"
           ],
           "tab": "practice"
+        },
+        {
+          "t": 146.58,
+          "e": 146.73,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 146.71,
+          "e": 146.86,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 146.84,
+          "e": 146.99,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 146.97,
+          "e": 147.12,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 147.1,
+          "e": 147.25,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 147.24,
+          "e": 147.39,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 147.37,
+          "e": 147.52,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 147.5,
+          "e": 147.65,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 147.63,
+          "e": 147.98,
+          "keys": [
+            "word-49"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 148.01,
+          "e": 148.78,
+          "keys": [
+            "word-50"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.01,
+          "e": 3.47,
+          "text": "F vs. V minimal pairs",
+          "kind": "intro"
+        },
+        {
+          "t": 5.72,
+          "e": 6.42,
+          "text": "fail",
+          "kind": "target",
+          "keys": [
+            "pair-0-left",
+            "word-10"
+          ]
+        },
+        {
+          "t": 27.11,
+          "e": 27.81,
+          "text": "vault",
+          "kind": "target",
+          "keys": [
+            "pair-4-right",
+            "word-19"
+          ]
+        },
+        {
+          "t": 30.13,
+          "e": 30.83,
+          "text": "fear",
+          "kind": "target",
+          "keys": [
+            "pair-5-left",
+            "word-20"
+          ]
+        },
+        {
+          "t": 34.78,
+          "e": 35.48,
+          "text": "V",
+          "kind": "target",
+          "keys": [
+            "pair-6-right",
+            "word-23"
+          ]
+        },
+        {
+          "t": 40.0,
+          "e": 40.7,
+          "text": "feel",
+          "kind": "target",
+          "keys": [
+            "pair-7-left",
+            "word-1"
+          ]
+        },
+        {
+          "t": 42.34,
+          "e": 43.14,
+          "text": "veal",
+          "kind": "target",
+          "keys": [
+            "pair-7-right",
+            "word-24"
+          ]
+        },
+        {
+          "t": 49.03,
+          "e": 50.07,
+          "text": "fender",
+          "kind": "target",
+          "keys": [
+            "pair-9-left",
+            "word-27"
+          ]
+        },
+        {
+          "t": 51.63,
+          "e": 52.43,
+          "text": "vendor",
+          "kind": "target",
+          "keys": [
+            "pair-9-right",
+            "word-28"
+          ]
+        },
+        {
+          "t": 64.45,
+          "e": 65.15,
+          "text": "vie",
+          "kind": "target",
+          "keys": [
+            "pair-11-right",
+            "word-32"
+          ]
+        },
+        {
+          "t": 66.99,
+          "e": 67.77,
+          "text": "vile",
+          "kind": "target",
+          "keys": [
+            "pair-12-right",
+            "word-34"
+          ]
+        },
+        {
+          "t": 71.87,
+          "e": 72.85,
+          "text": "vine",
+          "kind": "target",
+          "keys": [
+            "pair-13-right",
+            "word-36"
+          ]
+        },
+        {
+          "t": 75.09,
+          "e": 76.01,
+          "text": "foist",
+          "kind": "target",
+          "keys": [
+            "pair-14-left",
+            "word-37"
+          ]
+        },
+        {
+          "t": 77.33,
+          "e": 78.21,
+          "text": "voiced",
+          "kind": "target",
+          "keys": [
+            "pair-14-right",
+            "word-38"
+          ]
+        },
+        {
+          "t": 82.02,
+          "e": 83.24,
+          "text": "vowel",
+          "kind": "target",
+          "keys": [
+            "pair-15-right",
+            "word-40"
+          ]
+        },
+        {
+          "t": 84.55,
+          "e": 85.15,
+          "text": "belief",
+          "kind": "target",
+          "keys": [
+            "pair-16-left",
+            "word-41"
+          ]
+        },
+        {
+          "t": 86.89,
+          "e": 87.59,
+          "text": "believe",
+          "kind": "target",
+          "keys": [
+            "pair-16-right",
+            "word-42"
+          ]
+        },
+        {
+          "t": 89.41,
+          "e": 92.35,
+          "text": "dove",
+          "kind": "target",
+          "keys": [
+            "pair-17-right",
+            "word-44"
+          ]
+        },
+        {
+          "t": 93.25,
+          "e": 94.79,
+          "text": "gif",
+          "kind": "target",
+          "keys": [
+            "pair-18-left",
+            "word-45"
+          ]
+        },
+        {
+          "t": 95.45,
+          "e": 97.03,
+          "text": "give",
+          "kind": "target",
+          "keys": [
+            "pair-18-right",
+            "word-46"
+          ]
+        },
+        {
+          "t": 99.44,
+          "e": 99.94,
+          "text": "grief",
+          "kind": "target",
+          "keys": [
+            "pair-19-left",
+            "word-47"
+          ]
+        },
+        {
+          "t": 109.11,
+          "e": 109.73,
+          "text": "leaf",
+          "kind": "target",
+          "keys": [
+            "pair-20-left",
+            "word-51"
+          ]
+        },
+        {
+          "t": 110.51,
+          "e": 111.91,
+          "text": "leave",
+          "kind": "target",
+          "keys": [
+            "pair-20-right",
+            "word-52"
+          ]
+        },
+        {
+          "t": 112.73,
+          "e": 116.95,
+          "text": "live",
+          "kind": "target",
+          "keys": [
+            "pair-21-right",
+            "word-54"
+          ]
+        },
+        {
+          "t": 117.77,
+          "e": 119.29,
+          "text": "off",
+          "kind": "target",
+          "keys": [
+            "pair-22-left",
+            "word-55"
+          ]
+        },
+        {
+          "t": 121.09,
+          "e": 121.25,
+          "text": "of",
+          "kind": "target",
+          "keys": [
+            "pair-22-right",
+            "word-56"
+          ]
+        },
+        {
+          "t": 123.69,
+          "e": 123.73,
+          "text": "proof,",
+          "kind": "coach"
+        },
+        {
+          "t": 124.47,
+          "e": 126.15,
+          "text": "prove",
+          "kind": "target",
+          "keys": [
+            "pair-23-right",
+            "word-58"
+          ]
+        },
+        {
+          "t": 130.51,
+          "e": 130.67,
+          "text": "save",
+          "kind": "target",
+          "keys": [
+            "pair-24-right",
+            "word-60"
+          ]
+        },
+        {
+          "t": 136.91,
+          "e": 140.71,
+          "text": "strive",
+          "kind": "target",
+          "keys": [
+            "pair-26-right",
+            "word-64"
+          ]
+        },
+        {
+          "t": 145.54,
+          "e": 146.2,
+          "text": "waive",
+          "kind": "target",
+          "keys": [
+            "pair-28-right",
+            "word-68"
+          ]
         },
         {
           "t": 147.66,
           "e": 148.32,
+          "text": "half",
+          "kind": "target",
           "keys": [
-            "pair-28-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 148.57,
-          "e": 148.92,
-          "keys": [
-            "word-40"
-          ],
-          "tab": "practice"
+            "word-49"
+          ]
         }
       ]
     },
@@ -1500,7 +2361,15 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-05-part-two-v-vs-b-minimal-pairs.pdf",
       "audioR2Key": "american-pronunciation/m005/05-part-two-v-vs-b-minimal-pairs-power-point-audio.mp3",
       "audioTitle": "PART TWO V vs B MINIMAL PAIRS POWER POINT AUDIO",
-      "rules": [],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: প্রায় একরকম শুনতে পাওয়া 25 জোড়া শব্দের (Minimal Pairs) সূক্ষ্ম ধ্বনি পার্থক্য। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
+      "rules": [
+        "The /b/ is produced with both the upper lip and lower lip making contact. The /b/ is voiced as well. The",
+        "/v/, on the other hand, is different since we must slightly “bite” of the lower lip and elongate the friction. Compare the pronunciation of the words below."
+      ],
+      "rulesBn": [
+        "Voiced ধ্বনিতে গলায় হাত দিলে স্পষ্ট কম্পন (Vibration) অনুভব করবেন। ঠোঁট ও দাঁতের সঠিক অবস্থান লক্ষ্য করে আয়নায় দেখে বা ভিডিও অনুসরণ করে প্র্যাকটিস করুন।",
+        "ঠোঁট ও দাঁতের সঠিক অবস্থান লক্ষ্য করে আয়নায় দেখে বা ভিডিও অনুসরণ করে প্র্যাকটিস করুন।"
+      ],
       "minimalPairs": [
         {
           "left": "bale",
@@ -1651,12 +2520,11 @@
         "loaves",
         "rebel",
         "revel",
-        "verb"
+        "verb",
+        "verve"
       ],
-      "practiceSentences": [
-        "friction. Compare the pronunciation of the words below."
-      ],
-      "rawPreview": "B vs. V Minimal Pairs\nThe /b/ is produced with both the upper lip and lower lip making contact. The /b/ is voiced as well. The\n/v/, on the other hand, is different since we must slightly “bite” of the lower lip and elongate the\nfriction. Compare the pronunciation of the words below.\nbale veil\nban van\nbane vein\nbat vat\nbeer veer\nbent vent\nberry very\nbest vest\nbet vet\nbile vile\nboat vote\nbolt volt\nbow vow\nbowel vowel\nbowl vole\nbroom vroom\nbury very\ncurb curve\ndribble drivel\ndub dove\nfibre fiver\ngibbon given\nlobes loaves\nrebel revel",
+      "practiceSentences": [],
+      "rawPreview": "B vs. V Minimal Pairs\nThe /b/ is produced with both the upper lip and lower lip making contact. The /b/ is voiced as well. The\n/v/, on the other hand, is different since we must slightly “bite” of the lower lip and elongate the friction. Compare the pronunciation of the words below.\nbale veil\nban van\nbane vein\nbat vat\nbeer veer\nbent vent\nberry very\nbest vest\nbet vet\nbile vile\nboat vote\nbolt volt\nbow vow\nbowel vowel\nbowl vole\nbroom vroom\nbury very\ncurb curve\ndribble drivel\ndub dove\nfibre fiver\ngibbon given\nlobes loaves\nrebel revel\nverb verve",
       "audioSync": [
         {
           "t": 5.26,
@@ -2103,9 +2971,320 @@
           "t": 120.06,
           "e": 121.08,
           "keys": [
-            "pair-24-right"
+            "pair-24-right",
+            "word-48"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.43,
+          "e": 3.61,
+          "text": "B vs. V minimal pairs",
+          "kind": "intro"
+        },
+        {
+          "t": 4.43,
+          "e": 5.95,
+          "text": "bale",
+          "kind": "target",
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ]
+        },
+        {
+          "t": 7.35,
+          "e": 10.55,
+          "text": "veil",
+          "kind": "target",
+          "keys": [
+            "pair-0-right",
+            "word-1"
+          ]
+        },
+        {
+          "t": 13.62,
+          "e": 17.44,
+          "text": "vein",
+          "kind": "target",
+          "keys": [
+            "pair-2-right",
+            "word-5"
+          ]
+        },
+        {
+          "t": 23.17,
+          "e": 24.31,
+          "text": "beer",
+          "kind": "target",
+          "keys": [
+            "pair-4-left",
+            "word-8"
+          ]
+        },
+        {
+          "t": 25.85,
+          "e": 36.81,
+          "text": "Vear Bent Vent Berry Very Vest",
+          "kind": "coach",
+          "keys": [
+            "pair-6-right",
+            "word-13"
+          ]
+        },
+        {
+          "t": 41.74,
+          "e": 42.46,
+          "text": "bet",
+          "kind": "target",
+          "keys": [
+            "pair-8-left",
+            "word-16"
+          ]
+        },
+        {
+          "t": 43.16,
+          "e": 44.56,
+          "text": "vet",
+          "kind": "target",
+          "keys": [
+            "pair-8-right",
+            "word-17"
+          ]
+        },
+        {
+          "t": 47.2,
+          "e": 49.82,
+          "text": "vile",
+          "kind": "target",
+          "keys": [
+            "pair-9-right",
+            "word-19"
+          ]
+        },
+        {
+          "t": 51.76,
+          "e": 51.82,
+          "text": "boat,",
+          "kind": "coach"
+        },
+        {
+          "t": 52.82,
+          "e": 53.68,
+          "text": "vote",
+          "kind": "target",
+          "keys": [
+            "pair-10-right",
+            "word-21"
+          ]
+        },
+        {
+          "t": 55.71,
+          "e": 56.03,
+          "text": "bolt",
+          "kind": "target",
+          "keys": [
+            "pair-11-left",
+            "word-22"
+          ]
+        },
+        {
+          "t": 57.19,
+          "e": 58.11,
+          "text": "volt",
+          "kind": "target",
+          "keys": [
+            "pair-11-right",
+            "word-23"
+          ]
+        },
+        {
+          "t": 60.52,
+          "e": 60.92,
+          "text": "bow",
+          "kind": "target",
+          "keys": [
+            "pair-12-left",
+            "word-24"
+          ]
+        },
+        {
+          "t": 61.78,
+          "e": 67.82,
+          "text": "vow",
+          "kind": "target",
+          "keys": [
+            "pair-12-right",
+            "word-25"
+          ]
+        },
+        {
+          "t": 70.18,
+          "e": 70.88,
+          "text": "bowl",
+          "kind": "target",
+          "keys": [
+            "pair-14-left",
+            "word-28"
+          ]
+        },
+        {
+          "t": 72.34,
+          "e": 73.74,
+          "text": "vole",
+          "kind": "target",
+          "keys": [
+            "pair-14-right",
+            "word-29"
+          ]
+        },
+        {
+          "t": 74.68,
+          "e": 75.38,
+          "text": "broom",
+          "kind": "target",
+          "keys": [
+            "pair-15-left",
+            "word-30"
+          ]
+        },
+        {
+          "t": 76.86,
+          "e": 77.82,
+          "text": "vroom",
+          "kind": "target",
+          "keys": [
+            "pair-15-right",
+            "word-31"
+          ]
+        },
+        {
+          "t": 79.3,
+          "e": 80.0,
+          "text": "bury",
+          "kind": "target",
+          "keys": [
+            "pair-16-left",
+            "word-32"
+          ]
+        },
+        {
+          "t": 83.86,
+          "e": 84.56,
+          "text": "curb",
+          "kind": "target",
+          "keys": [
+            "pair-17-left",
+            "word-33"
+          ]
+        },
+        {
+          "t": 86.14,
+          "e": 86.84,
+          "text": "curve",
+          "kind": "target",
+          "keys": [
+            "pair-17-right",
+            "word-34"
+          ]
+        },
+        {
+          "t": 88.5,
+          "e": 89.9,
+          "text": "dribble",
+          "kind": "target",
+          "keys": [
+            "pair-18-left",
+            "word-35"
+          ]
+        },
+        {
+          "t": 91.1,
+          "e": 94.18,
+          "text": "drivel",
+          "kind": "target",
+          "keys": [
+            "pair-18-right",
+            "word-36"
+          ]
+        },
+        {
+          "t": 95.16,
+          "e": 96.24,
+          "text": "dove",
+          "kind": "target",
+          "keys": [
+            "pair-19-right",
+            "word-38"
+          ]
+        },
+        {
+          "t": 97.1,
+          "e": 98.74,
+          "text": "fibre",
+          "kind": "target",
+          "keys": [
+            "pair-20-left",
+            "word-39"
+          ]
+        },
+        {
+          "t": 99.54,
+          "e": 103.36,
+          "text": "fiver",
+          "kind": "target",
+          "keys": [
+            "pair-20-right",
+            "word-40"
+          ]
+        },
+        {
+          "t": 104.32,
+          "e": 105.86,
+          "text": "given",
+          "kind": "target",
+          "keys": [
+            "pair-21-right",
+            "word-42"
+          ]
+        },
+        {
+          "t": 106.84,
+          "e": 111.38,
+          "text": "loaves",
+          "kind": "target",
+          "keys": [
+            "pair-22-right",
+            "word-44"
+          ]
+        },
+        {
+          "t": 113.04,
+          "e": 113.04,
+          "text": "rebel,",
+          "kind": "coach"
+        },
+        {
+          "t": 113.72,
+          "e": 118.4,
+          "text": "revel",
+          "kind": "target",
+          "keys": [
+            "pair-23-right",
+            "word-46"
+          ]
+        },
+        {
+          "t": 119.88,
+          "e": 120.86,
+          "text": "verve",
+          "kind": "target",
+          "keys": [
+            "pair-24-right",
+            "word-48"
+          ]
         }
       ]
     },
@@ -2115,7 +3294,9 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-06-part-two-v-initial-words.pdf",
       "audioR2Key": "american-pronunciation/m005/06-part-two-v-initial-words-power-point-audio.mp3",
       "audioTitle": "PART TWO V INITIAL WORDS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
         "vacation",
@@ -2148,35 +3329,35 @@
         "void"
       ],
       "practiceSentences": [],
-      "rawPreview": "V Initial Words\nvacation\nvacuum\nvague\nvain\nvalentine\nvalet\nvaliant\nvalid\nvalley\nvalue\nvalve\nvampire\nvan\nvandalism\nvanilla\nvanish\nvanity\nvapor\nvariety\nvarnish\nvase\nvault\nveal\nveer\nvegan\nvegetable\nvery",
+      "rawPreview": "V Initial Words\nvacation\nvacuum\nvague\nvain\nvalentine\nvalet\nvaliant\nvalid\nvalley\nvalue\nvalve\nvampire\nvan\nvandalism\nvanilla\nvanish\nvanity\nvapor\nvariety\nvarnish\nvase\nvault\nveal\nveer\nvegan\nvegetable\nvery\nvoid",
       "audioSync": [
         {
-          "t": 5.62,
-          "e": 6.99,
+          "t": 6.4,
+          "e": 7.29,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 7.02,
-          "e": 9.92,
+          "t": 9.23,
+          "e": 10.02,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 11.39,
-          "e": 12.49,
+          "t": 12.03,
+          "e": 12.91,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 13.83,
-          "e": 15.61,
+          "t": 15.07,
+          "e": 15.98,
           "keys": [
             "word-3"
           ],
@@ -2191,40 +3372,40 @@
           "tab": "practice"
         },
         {
-          "t": 20.32,
-          "e": 21.64,
+          "t": 20.95,
+          "e": 21.69,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 23.15,
-          "e": 24.53,
+          "t": 23.7,
+          "e": 24.52,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 26.13,
-          "e": 27.41,
+          "t": 26.45,
+          "e": 27.32,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 28.88,
-          "e": 29.92,
+          "t": 29.29,
+          "e": 30.02,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 31.38,
-          "e": 32.6,
+          "t": 31.95,
+          "e": 32.79,
           "keys": [
             "word-9"
           ],
@@ -2271,40 +3452,40 @@
           "tab": "practice"
         },
         {
-          "t": 49.05,
-          "e": 50.71,
+          "t": 49.6,
+          "e": 50.52,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 51.73,
-          "e": 53.02,
+          "t": 52.38,
+          "e": 53.29,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 53.05,
-          "e": 55.75,
+          "t": 55.03,
+          "e": 55.87,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 56.21,
-          "e": 58.41,
+          "t": 57.77,
+          "e": 58.74,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 58.99,
-          "e": 61.23,
+          "t": 60.55,
+          "e": 61.55,
           "keys": [
             "word-19"
           ],
@@ -2359,20 +3540,211 @@
           "tab": "practice"
         },
         {
-          "t": 80.05,
-          "e": 81.79,
+          "t": 81.26,
+          "e": 82.09,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 83.2,
-          "e": 84.76,
+          "t": 84.23,
+          "e": 85.26,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.78,
+          "e": 3.22,
+          "text": "V -words beginning",
+          "kind": "intro"
+        },
+        {
+          "t": 5.62,
+          "e": 9.92,
+          "text": "vacation",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 11.39,
+          "e": 12.49,
+          "text": "vague",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 13.83,
+          "e": 15.61,
+          "text": "vain",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 18.14,
+          "e": 19.0,
+          "text": "valentine",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 20.32,
+          "e": 21.64,
+          "text": "valet",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 23.15,
+          "e": 24.53,
+          "text": "valiant",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 26.13,
+          "e": 27.41,
+          "text": "valid",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 28.88,
+          "e": 29.92,
+          "text": "valley",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 31.38,
+          "e": 32.6,
+          "text": "value",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 43.54,
+          "e": 44.52,
+          "text": "vandalism",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 46.59,
+          "e": 47.29,
+          "text": "vanilla",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 49.05,
+          "e": 50.71,
+          "text": "vanish",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 51.73,
+          "e": 61.23,
+          "text": "variety",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 64.04,
+          "e": 64.28,
+          "text": "vase",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 66.7,
+          "e": 67.28,
+          "text": "vault",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 69.59,
+          "e": 70.29,
+          "text": "veal",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 72.68,
+          "e": 73.16,
+          "text": "veer",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 75.93,
+          "e": 75.93,
+          "text": "vegan,",
+          "kind": "coach"
+        },
+        {
+          "t": 78.93,
+          "e": 78.93,
+          "text": "vegetable,",
+          "kind": "coach"
+        },
+        {
+          "t": 80.05,
+          "e": 81.79,
+          "text": "very",
+          "kind": "target",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 83.2,
+          "e": 84.76,
+          "text": "void",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
         }
       ]
     },
@@ -2382,7 +3754,9 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-07-part-two-v-middle-words.pdf",
       "audioR2Key": "american-pronunciation/m005/07-part-two-v-middle-words-power-point-audio.mp3",
       "audioTitle": "PART TWO V MIDDLE WORDS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
         "avoid",
@@ -2417,8 +3791,8 @@
       "rawPreview": "avid\navoid\nbravo\ncover\ndevil\nelves\neven\nevent\never\nevery\nevil\nfever\ngiven\ngravy\nheavy\nivory\nliver\nlover\nmovie\nnavy\nnever\noval\noven\nover\npivot\nriver\nseven\nwives",
       "audioSync": [
         {
-          "t": 4.31,
-          "e": 7.28,
+          "t": 6.86,
+          "e": 7.76,
           "keys": [
             "word-0"
           ],
@@ -2465,16 +3839,16 @@
           "tab": "practice"
         },
         {
-          "t": 23.13,
-          "e": 24.85,
+          "t": 24.54,
+          "e": 25.34,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 27.48,
-          "e": 28.24,
+          "t": 27.86,
+          "e": 28.58,
           "keys": [
             "word-7"
           ],
@@ -2489,8 +3863,8 @@
           "tab": "practice"
         },
         {
-          "t": 33.12,
-          "e": 34.06,
+          "t": 33.62,
+          "e": 34.31,
           "keys": [
             "word-9"
           ],
@@ -2506,15 +3880,15 @@
         },
         {
           "t": 39.21,
-          "e": 39.59,
+          "e": 40.06,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 39.62,
-          "e": 40.94,
+          "t": 42.17,
+          "e": 43.14,
           "keys": [
             "word-12"
           ],
@@ -2522,23 +3896,23 @@
         },
         {
           "t": 45.25,
-          "e": 45.55,
+          "e": 45.92,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 45.58,
-          "e": 47.06,
+          "t": 48.11,
+          "e": 49.0,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 50.72,
-          "e": 51.58,
+          "t": 51.05,
+          "e": 51.89,
           "keys": [
             "word-15"
           ],
@@ -2553,8 +3927,8 @@
           "tab": "practice"
         },
         {
-          "t": 56.6,
-          "e": 57.34,
+          "t": 56.94,
+          "e": 57.71,
           "keys": [
             "word-17"
           ],
@@ -2570,23 +3944,23 @@
         },
         {
           "t": 62.64,
-          "e": 63.11,
+          "e": 63.49,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 63.14,
-          "e": 64.18,
+          "t": 65.3,
+          "e": 66.28,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 65.3,
-          "e": 67.23,
+          "t": 68.38,
+          "e": 69.14,
           "keys": [
             "word-21"
           ],
@@ -2594,15 +3968,15 @@
         },
         {
           "t": 71.23,
-          "e": 71.62,
+          "e": 71.99,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 71.65,
-          "e": 72.81,
+          "t": 73.98,
+          "e": 74.79,
           "keys": [
             "word-23"
           ],
@@ -2618,19 +3992,213 @@
         },
         {
           "t": 79.43,
-          "e": 79.87,
+          "e": 80.37,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 79.9,
-          "e": 82.52,
+          "t": 82.12,
+          "e": 83.26,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.55,
+          "e": 2.23,
+          "text": "middle,",
+          "kind": "intro"
+        },
+        {
+          "t": 4.1,
+          "e": 7.28,
+          "text": "avoid",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 10.04,
+          "e": 10.54,
+          "text": "bravo",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 12.63,
+          "e": 13.21,
+          "text": "cover",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 16.32,
+          "e": 16.32,
+          "text": "devil,",
+          "kind": "coach"
+        },
+        {
+          "t": 18.92,
+          "e": 19.54,
+          "text": "elves",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 22.29,
+          "e": 22.29,
+          "text": "even,",
+          "kind": "coach"
+        },
+        {
+          "t": 23.13,
+          "e": 24.85,
+          "text": "event",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 27.48,
+          "e": 28.24,
+          "text": "ever",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 30.68,
+          "e": 31.3,
+          "text": "every",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 33.12,
+          "e": 34.06,
+          "text": "evil",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 36.87,
+          "e": 38.21,
+          "text": "fever",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 39.62,
+          "e": 40.94,
+          "text": "given",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 45.18,
+          "e": 47.06,
+          "text": "heavy",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 50.72,
+          "e": 51.58,
+          "text": "liver",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 54.54,
+          "e": 54.54,
+          "text": "lover,",
+          "kind": "coach"
+        },
+        {
+          "t": 56.6,
+          "e": 57.34,
+          "text": "movie",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 60.02,
+          "e": 60.42,
+          "text": "navy",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 62.44,
+          "e": 64.18,
+          "text": "never",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 65.75,
+          "e": 67.23,
+          "text": "oval",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 71.25,
+          "e": 72.81,
+          "text": "over",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 77.11,
+          "e": 77.11,
+          "text": "river,",
+          "kind": "coach"
+        },
+        {
+          "t": 79.26,
+          "e": 82.52,
+          "text": "seven",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
         }
       ]
     },
@@ -2640,7 +4208,9 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-08-part-two-v-end-words.pdf",
       "audioR2Key": "american-pronunciation/m005/08-part-two-v-end-words-power-point-audio.mp3",
       "audioTitle": "PART TWO V END WORDS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
         "above",
@@ -2675,7 +4245,7 @@
         "wave"
       ],
       "practiceSentences": [],
-      "rawPreview": "V End Words\nabove\nbrave\ncarve\ncave\ndive\ndrive\nfive\ngive\nglove\ngrave\nhave\nhive\nleave\nlive\nlove\nmove\nnerve\nof\nolive\npave\nrave\nsave\nserve\nshave\nshove\nslave\nsolve",
+      "rawPreview": "V End Words\nabove\nbrave\ncarve\ncave\ndive\ndrive\nfive\ngive\nglove\ngrave\nhave\nhive\nleave\nlive\nlove\nmove\nnerve\nof\nolive\npave\nrave\nsave\nserve\nshave\nshove\nslave\nsolve\nstove\nvalve\nwave",
       "audioSync": [
         {
           "t": 5.44,
@@ -2917,6 +4487,200 @@
           ],
           "tab": "practice"
         }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.39,
+          "e": 3.89,
+          "text": "The at the end of words",
+          "kind": "intro"
+        },
+        {
+          "t": 5.14,
+          "e": 6.6,
+          "text": "above",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 7.64,
+          "e": 8.72,
+          "text": "brave",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 12.98,
+          "e": 15.0,
+          "text": "cave",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 16.28,
+          "e": 17.42,
+          "text": "dive",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 19.67,
+          "e": 20.45,
+          "text": "drive",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 22.79,
+          "e": 23.41,
+          "text": "five",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 25.53,
+          "e": 26.29,
+          "text": "give",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 29.24,
+          "e": 29.24,
+          "text": "glove,",
+          "kind": "coach"
+        },
+        {
+          "t": 32.18,
+          "e": 32.18,
+          "text": "grave,",
+          "kind": "coach"
+        },
+        {
+          "t": 40.23,
+          "e": 41.21,
+          "text": "leave",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 46.05,
+          "e": 46.05,
+          "text": "live,",
+          "kind": "coach"
+        },
+        {
+          "t": 49.24,
+          "e": 50.6,
+          "text": "move",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 52.58,
+          "e": 53.5,
+          "text": "nerve",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 59.82,
+          "e": 60.4,
+          "text": "olive",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 62.69,
+          "e": 63.53,
+          "text": "pave",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 64.9,
+          "e": 66.12,
+          "text": "rave",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 68.94,
+          "e": 68.94,
+          "text": "save,",
+          "kind": "coach"
+        },
+        {
+          "t": 74.21,
+          "e": 74.21,
+          "text": "shave,",
+          "kind": "coach"
+        },
+        {
+          "t": 76.0,
+          "e": 79.9,
+          "text": "slave",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 82.69,
+          "e": 82.69,
+          "text": "solve,",
+          "kind": "coach"
+        },
+        {
+          "t": 85.93,
+          "e": 85.93,
+          "text": "stove,",
+          "kind": "coach"
+        },
+        {
+          "t": 87.65,
+          "e": 88.07,
+          "text": "valve",
+          "kind": "target",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 90.17,
+          "e": 90.47,
+          "text": "wave",
+          "kind": "target",
+          "keys": [
+            "word-29"
+          ]
+        }
       ]
     },
     {
@@ -2925,98 +4689,50 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-09-part-two-v-middle-phrases.pdf",
       "audioR2Key": "american-pronunciation/m005/09-part-two-v-middle-phrases-power-point-audio.mp3",
       "audioTitle": "PART TWO V MIDDLE PHRASES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের মাঝখানে (Middle Position) জিহ্বা ও ঠোঁটের নিয়ন্ত্রণ রেখে উচ্চারণ। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "evil",
-          "right": "elves"
-        },
-        {
-          "left": "olive",
-          "right": "lover"
-        },
-        {
-          "left": "seven",
-          "right": "movies"
-        },
-        {
-          "left": "never",
-          "right": "ever"
-        },
-        {
-          "left": "movie",
-          "right": "fever"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "over",
-        "the",
-        "river",
-        "evil",
-        "elves",
-        "olive",
-        "lover",
-        "seven",
-        "movies",
-        "never",
-        "ever",
-        "movie",
-        "fever"
+        "over the river",
+        "evil elves",
+        "olive lover",
+        "seven movies",
+        "never ever",
+        "movie fever"
       ],
       "practiceSentences": [],
       "rawPreview": "V Middle Phrases\nover the river\nevil elves\nolive lover\nseven movies\nnever ever\nmovie fever",
       "audioSync": [
         {
-          "t": 10.95,
-          "e": 11.72,
+          "t": 6.87,
+          "e": 8.25,
           "keys": [
-            "pair-0-left",
-            "word-3"
+            "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 11.75,
-          "e": 12.2,
+          "t": 10.95,
+          "e": 12.11,
           "keys": [
-            "pair-0-right",
-            "word-4"
+            "word-1"
           ],
           "tab": "practice"
         },
         {
           "t": 15.93,
-          "e": 16.11,
+          "e": 17.16,
           "keys": [
-            "pair-1-left",
-            "word-5"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 16.14,
-          "e": 16.9,
-          "keys": [
-            "pair-1-right",
-            "word-6"
+            "word-2"
           ],
           "tab": "practice"
         },
         {
           "t": 20.98,
-          "e": 21.24,
+          "e": 22.52,
           "keys": [
-            "pair-2-left",
-            "word-7"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 21.27,
-          "e": 22.01,
-          "keys": [
-            "pair-2-right",
-            "word-8"
+            "word-3"
           ],
           "tab": "practice"
         },
@@ -3024,61 +4740,76 @@
           "t": 25.94,
           "e": 26.19,
           "keys": [
-            "pair-3-left",
-            "word-9"
+            "word-4"
           ],
           "tab": "practice"
         },
         {
           "t": 26.22,
-          "e": 27.21,
+          "e": 29.72,
           "keys": [
-            "pair-3-right",
-            "word-10"
+            "word-5"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.38,
+          "e": 4.1,
+          "text": "V in the middle of words,",
+          "kind": "intro"
         },
         {
-          "t": 27.24,
-          "e": 28.36,
-          "keys": [
-            "pair-4-left",
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 30.59,
-          "e": 31.94,
-          "keys": [
-            "pair-4-right",
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 32.19,
-          "e": 32.77,
+          "t": 6.71,
+          "e": 7.93,
+          "text": "over the river",
+          "kind": "target",
           "keys": [
             "word-0"
-          ],
-          "tab": "practice"
+          ]
         },
         {
-          "t": 32.99,
-          "e": 33.57,
+          "t": 10.95,
+          "e": 12.11,
+          "text": "evil elves",
+          "kind": "target",
           "keys": [
             "word-1"
-          ],
-          "tab": "practice"
+          ]
         },
         {
-          "t": 33.79,
-          "e": 34.37,
+          "t": 15.78,
+          "e": 16.9,
+          "text": "olive lover",
+          "kind": "target",
           "keys": [
             "word-2"
-          ],
-          "tab": "practice"
+          ]
+        },
+        {
+          "t": 20.79,
+          "e": 22.01,
+          "text": "seven movies",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 25.86,
+          "e": 28.36,
+          "text": "movie fever",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 30.76,
+          "e": 31.58,
+          "text": "fever.",
+          "kind": "coach"
         }
       ]
     },
@@ -3088,37 +4819,34 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-10-part-two-v-end-phrases.pdf",
       "audioR2Key": "american-pronunciation/m005/10-part-two-v-end-phrases-power-point-audio.mp3",
       "audioTitle": "PART TWO V END PHRASES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "five",
-          "right": "alive"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "leave",
-        "the",
-        "grave",
-        "above",
-        "hive",
-        "five",
-        "alive",
-        "have",
-        "stove",
-        "drive",
-        "wave",
-        "move",
-        "glove"
+        "leave the grave",
+        "above the hive",
+        "five alive",
+        "have a stove",
+        "drive the wave",
+        "move the glove"
       ],
       "practiceSentences": [],
       "rawPreview": "V End Phrases\nleave the grave\nabove the hive\nfive alive\nhave a stove\ndrive the wave\nmove the glove",
       "audioSync": [
         {
+          "t": 7.09,
+          "e": 8.63,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
           "t": 11.64,
           "e": 13.04,
           "keys": [
-            "pair-0-left",
-            "word-5"
+            "word-1"
           ],
           "tab": "practice"
         },
@@ -3126,98 +4854,95 @@
           "t": 16.45,
           "e": 17.92,
           "keys": [
-            "pair-0-right",
-            "word-6"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 18.17,
-          "e": 18.32,
-          "keys": [
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 18.21,
-          "e": 18.36,
-          "keys": [
-            "word-1"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 18.25,
-          "e": 18.4,
-          "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 18.3,
-          "e": 18.45,
+          "t": 21.43,
+          "e": 22.73,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 18.34,
-          "e": 18.74,
+          "t": 26.05,
+          "e": 27.58,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 21.43,
-          "e": 21.74,
-          "keys": [
-            "word-7"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 21.77,
-          "e": 22.23,
-          "keys": [
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 26.05,
-          "e": 26.88,
-          "keys": [
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 26.91,
-          "e": 27.36,
-          "keys": [
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
           "t": 30.72,
-          "e": 31.36,
+          "e": 32.12,
           "keys": [
-            "word-11"
+            "word-5"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.9,
+          "e": 4.78,
+          "text": "V at the ends of words.",
+          "kind": "intro"
         },
         {
-          "t": 31.39,
-          "e": 31.84,
+          "t": 6.56,
+          "e": 9.62,
+          "text": "leave the grave",
+          "kind": "target",
           "keys": [
-            "word-12"
-          ],
-          "tab": "practice"
+            "word-0"
+          ]
+        },
+        {
+          "t": 11.79,
+          "e": 12.75,
+          "text": "above the hive",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 16.62,
+          "e": 17.38,
+          "text": "five alive",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 21.55,
+          "e": 22.23,
+          "text": "have a stove",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 26.19,
+          "e": 27.15,
+          "text": "drive the wave",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 30.95,
+          "e": 31.63,
+          "text": "move the glove",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
         }
       ]
     },
@@ -3227,17 +4952,18 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-11-part-two-v-initial-sentences.pdf",
       "audioR2Key": "american-pronunciation/m005/11-part-two-v-initial-sentences-power-point-audio.mp3",
       "audioTitle": "PART TWO V INITIAL SENTENCES POWER POINT AUDIO",
-      "rules": [
-        "The vapor was leaking from the very big vat of hot water",
-        "Vegetarians don’t eat veal; they eat a variety of vegetables",
-        "The weather was very warm during my vacation in the valley"
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [],
       "practiceSentences": [
         "She took a vacation in the vacant house",
         "The vase was very valuable to the vendor",
-        "The house has a very nice view of the village"
+        "The house has a very nice view of the village",
+        "The vapor was leaking from the very big vat of hot water",
+        "Vegetarians don’t eat veal; they eat a variety of vegetables",
+        "The weather was very warm during my vacation in the valley"
       ],
       "rawPreview": "V Initial Sentences\nShe took a vacation in the vacant house\nThe vase was very valuable to the vendor\nThe house has a very nice view of the village\nThe vapor was leaking from the very big vat of hot water\nVegetarians don’t eat veal; they eat a variety of vegetables\nThe weather was very warm during my vacation in the valley",
       "audioSync": [
@@ -3251,19 +4977,111 @@
         },
         {
           "t": 10.3,
-          "e": 19.17,
+          "e": 15.9,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 19.57,
-          "e": 28.95,
+          "t": 26.24,
+          "e": 28.92,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 28.95,
+          "e": 37.35,
+          "keys": [
+            "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 48.88,
+          "e": 50.94,
+          "keys": [
+            "sent-4"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 51.44,
+          "e": 59.16,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.9,
+          "e": 3.04,
+          "text": "V sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 4.64,
+          "e": 5.44,
+          "text": "Beginning of words,",
+          "kind": "intro"
+        },
+        {
+          "t": 8.4,
+          "e": 11.18,
+          "text": "She took a vacation in the vacant house",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 17.11,
+          "e": 20.03,
+          "text": "The vase was very valuable to the vendor.",
+          "kind": "coach"
+        },
+        {
+          "t": 26.33,
+          "e": 29.53,
+          "text": "The house has a very nice view of the village",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 36.26,
+          "e": 39.98,
+          "text": "The vapor was leaking from the very big vat of hot water",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 39.98,
+          "e": 40.52,
+          "text": "water.",
+          "kind": "coach"
+        },
+        {
+          "t": 48.92,
+          "e": 54.38,
+          "text": "The weather was very warm during my vacation in the valley",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 61.33,
+          "e": 64.65,
+          "text": "was very warm during my vacation in the valley.",
+          "kind": "coach"
         }
       ]
     },
@@ -3273,10 +5091,9 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-12-part-two-v-middle-sentences.pdf",
       "audioR2Key": "american-pronunciation/m005/12-part-two-v-middle-sentences-power-point-audio.mp3",
       "audioTitle": "PART TWO V MIDDLE SENTENCES POWER POINT AUDIO",
-      "rules": [
-        "I have never been an olive lover, but olive oil is used on everything",
-        "All of the guest’s wives got a fever after eating the questionable liver dish"
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের মাঝখানে (Middle Position) জিহ্বা ও ঠোঁটের নিয়ন্ত্রণ রেখে উচ্চারণ। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [],
       "practiceSentences": [
@@ -3284,7 +5101,9 @@
         "Seven ovals covered the artist’s painting",
         "I was too heavy for the pool cover to hold me",
         "The avengers avenged the very evil villain",
-        "We need to do severe edits on our renovation videos"
+        "We need to do severe edits on our renovation videos",
+        "I have never been an olive lover, but olive oil is used on everything",
+        "All of the guest’s wives got a fever after eating the questionable liver dish"
       ],
       "rawPreview": "V Middle Sentences\nThat movie will forever be my favorite\nSeven ovals covered the artist’s painting\nI was too heavy for the pool cover to hold me\nThe avengers avenged the very evil villain\nWe need to do severe edits on our renovation videos\nI have never been an olive lover, but olive oil is used on everything\nAll of the guest’s wives got a fever after eating the questionable liver dish",
       "audioSync": [
@@ -3314,19 +5133,121 @@
         },
         {
           "t": 36.22,
-          "e": 39.73,
+          "e": 41.11,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 39.98,
-          "e": 59.4,
+          "t": 41.36,
+          "e": 42.86,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 45.12,
+          "e": 46.62,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 49.14,
+          "e": 61.94,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 4.05,
+          "e": 5.77,
+          "text": "V in the middle of words.",
+          "kind": "intro"
+        },
+        {
+          "t": 7.61,
+          "e": 10.31,
+          "text": "That movie will forever be my favorite",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 16.42,
+          "e": 19.58,
+          "text": "Seven ovals covered the artist’s painting",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 25.92,
+          "e": 29.3,
+          "text": "I was too heavy for the pool cover to hold me",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 36.21,
+          "e": 39.23,
+          "text": "The avengers avenged the very evil villain",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 46.04,
+          "e": 50.48,
+          "text": "All of the guest’s wives got a fever after eating the questionable liver dish",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 50.48,
+          "e": 51.28,
+          "text": "All of the guest’s wives got a fever after eating the questionable liver dish",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 52.14,
+          "e": 52.34,
+          "text": "All of the guest’s wives got a fever after eating the questionable liver dish",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 61.08,
+          "e": 65.46,
+          "text": "All of the guest’s wives got a fever after eating the questionable liver dish",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 65.46,
+          "e": 66.54,
+          "text": "liver dish.",
+          "kind": "coach"
         }
       ]
     },
@@ -3336,15 +5257,13 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-13-part-two-v-end-sentences.pdf",
       "audioR2Key": "american-pronunciation/m005/13-part-two-v-end-sentences-power-point-audio.mp3",
       "audioTitle": "PART TWO V END SENTENCES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
-      "practiceWords": [
-        "Don’t",
-        "move",
-        "my",
-        "glove"
-      ],
+      "practiceWords": [],
       "practiceSentences": [
+        "Don’t move my glove",
         "Five Alive is my favorite drink",
         "I have one of those to give away",
         "I gave the hive a kick to turn it over",
@@ -3357,34 +5276,42 @@
       "rawPreview": "V End Sentences\nDon’t move my glove\nFive Alive is my favorite drink\nI have one of those to give away\nI gave the hive a kick to turn it over\nMove my glove away from the stove\nYou should never shave while you drive\nThe shark dove into the underwater cave\nHe is one of five people who are still alive\nThere is a scratch on the other half of the stove",
       "audioSync": [
         {
-          "t": 13.54,
-          "e": 16.59,
+          "t": 7.26,
+          "e": 9.08,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 21.35,
-          "e": 23.8,
+          "t": 13.54,
+          "e": 17.75,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 29.17,
-          "e": 31.91,
+          "t": 21.35,
+          "e": 22.95,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 31.94,
-          "e": 40.96,
+          "t": 22.98,
+          "e": 29.98,
           "keys": [
             "sent-3"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 31.94,
+          "e": 36.84,
+          "keys": [
+            "sent-4"
           ],
           "tab": "sentences"
         },
@@ -3392,7 +5319,7 @@
           "t": 47.87,
           "e": 50.53,
           "keys": [
-            "sent-4"
+            "sent-5"
           ],
           "tab": "sentences"
         },
@@ -3400,15 +5327,15 @@
           "t": 56.79,
           "e": 58.57,
           "keys": [
-            "sent-5"
+            "sent-6"
           ],
           "tab": "sentences"
         },
         {
           "t": 58.6,
-          "e": 68.64,
+          "e": 65.6,
           "keys": [
-            "sent-6"
+            "sent-7"
           ],
           "tab": "sentences"
         },
@@ -3416,9 +5343,92 @@
           "t": 76.03,
           "e": 79.33,
           "keys": [
-            "sent-7"
+            "sent-8"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.22,
+          "e": 4.1,
+          "text": "V at the ends of words,",
+          "kind": "intro"
+        },
+        {
+          "t": 7.09,
+          "e": 8.59,
+          "text": "Don’t move my glove",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 13.55,
+          "e": 16.21,
+          "text": "Five Alive is my favorite drink",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 21.4,
+          "e": 23.56,
+          "text": "I have one of those to give away",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 29.22,
+          "e": 32.3,
+          "text": "I gave the hive a kick to turn it over",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 38.9,
+          "e": 41.32,
+          "text": "Move my glove away from the stove.",
+          "kind": "coach"
+        },
+        {
+          "t": 47.7,
+          "e": 50.08,
+          "text": "You should never shave while you drive",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 57.16,
+          "e": 61.28,
+          "text": "He is one of five people who are still alive",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 66.56,
+          "e": 69.5,
+          "text": "one of five people who are still alive.",
+          "kind": "coach"
+        },
+        {
+          "t": 75.91,
+          "e": 78.89,
+          "text": "There is a scratch on the other half of the stove",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
         }
       ]
     },
@@ -3428,7 +5438,13 @@
       "pdfR2Key": "american-pronunciation/m005/pdf-14-part-two-w-vs-v-minimal-pairs.pdf",
       "audioR2Key": "american-pronunciation/m005/14-part-two-w-vs-v-minimal-pairs.mp3",
       "audioTitle": "PART TWO W VS V MINIMAL PAIRS",
-      "rules": [],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: প্রায় একরকম শুনতে পাওয়া 9 জোড়া শব্দের (Minimal Pairs) সূক্ষ্ম ধ্বনি পার্থক্য। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
+      "rules": [
+        "/V/ vs. /W/"
+      ],
+      "rulesBn": [
+        "V vs W F B নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
+      ],
       "minimalPairs": [
         {
           "left": "veil",
@@ -3635,8 +5651,8 @@
           "tab": "practice"
         },
         {
-          "t": 69.71,
-          "e": 90.32,
+          "t": 71.69,
+          "e": 72.58,
           "keys": [
             "pair-8-left",
             "word-16"
@@ -3651,6 +5667,300 @@
             "word-17"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.52,
+          "e": 5.44,
+          "text": "Let's look at some minimal pairs comparing English words that could",
+          "kind": "intro"
+        },
+        {
+          "t": 5.44,
+          "e": 9.04,
+          "text": "be confused if you do not accurately round your lips for",
+          "kind": "intro"
+        },
+        {
+          "t": 9.04,
+          "e": 11.64,
+          "text": "the W sound. Try these and compare.",
+          "kind": "intro"
+        },
+        {
+          "t": 12.44,
+          "e": 14.2,
+          "text": "V, or you bite your lip.",
+          "kind": "intro"
+        },
+        {
+          "t": 15.0,
+          "e": 15.56,
+          "text": "Versus W,",
+          "kind": "intro"
+        },
+        {
+          "t": 16.28,
+          "e": 17.66,
+          "text": "where you round your lips.",
+          "kind": "intro"
+        },
+        {
+          "t": 18.64,
+          "e": 19.16,
+          "text": "Minimal pairs.",
+          "kind": "intro"
+        },
+        {
+          "t": 22.15,
+          "e": 22.49,
+          "text": "veil",
+          "kind": "target",
+          "keys": [
+            "pair-0-left",
+            "word-0"
+          ]
+        },
+        {
+          "t": 25.05,
+          "e": 25.13,
+          "text": "Whale.",
+          "kind": "coach"
+        },
+        {
+          "t": 28.54,
+          "e": 28.92,
+          "text": "vein",
+          "kind": "target",
+          "keys": [
+            "pair-1-left",
+            "word-2"
+          ]
+        },
+        {
+          "t": 31.54,
+          "e": 32.12,
+          "text": "wane",
+          "kind": "target",
+          "keys": [
+            "pair-1-right",
+            "word-3"
+          ]
+        },
+        {
+          "t": 35.24,
+          "e": 35.28,
+          "text": "Verse.",
+          "kind": "coach"
+        },
+        {
+          "t": 38.31,
+          "e": 38.51,
+          "text": "worse",
+          "kind": "target",
+          "keys": [
+            "pair-2-right",
+            "word-5"
+          ]
+        },
+        {
+          "t": 41.47,
+          "e": 41.87,
+          "text": "vest",
+          "kind": "target",
+          "keys": [
+            "pair-3-left",
+            "word-6"
+          ]
+        },
+        {
+          "t": 44.08,
+          "e": 44.9,
+          "text": "west",
+          "kind": "target",
+          "keys": [
+            "pair-3-right",
+            "word-7"
+          ]
+        },
+        {
+          "t": 46.99,
+          "e": 48.07,
+          "text": "vet",
+          "kind": "target",
+          "keys": [
+            "pair-4-left",
+            "word-8"
+          ]
+        },
+        {
+          "t": 50.25,
+          "e": 50.77,
+          "text": "wet",
+          "kind": "target",
+          "keys": [
+            "pair-4-right",
+            "word-9"
+          ]
+        },
+        {
+          "t": 53.33,
+          "e": 53.83,
+          "text": "vie",
+          "kind": "target",
+          "keys": [
+            "pair-5-left",
+            "word-10"
+          ]
+        },
+        {
+          "t": 56.25,
+          "e": 56.67,
+          "text": "why",
+          "kind": "target",
+          "keys": [
+            "pair-5-right",
+            "word-11"
+          ]
+        },
+        {
+          "t": 59.76,
+          "e": 59.86,
+          "text": "vine",
+          "kind": "target",
+          "keys": [
+            "pair-6-left",
+            "word-12"
+          ]
+        },
+        {
+          "t": 62.97,
+          "e": 62.97,
+          "text": "wine,",
+          "kind": "coach"
+        },
+        {
+          "t": 66.0,
+          "e": 66.0,
+          "text": "vow,",
+          "kind": "coach"
+        },
+        {
+          "t": 69.26,
+          "e": 69.26,
+          "text": "wow,",
+          "kind": "coach"
+        },
+        {
+          "t": 71.63,
+          "e": 71.95,
+          "text": "v's",
+          "kind": "target",
+          "keys": [
+            "pair-8-left",
+            "word-16"
+          ]
+        },
+        {
+          "t": 73.07,
+          "e": 75.45,
+          "text": "weaves,",
+          "kind": "coach"
+        },
+        {
+          "t": 79.65,
+          "e": 79.83,
+          "text": "spelling.",
+          "kind": "coach"
+        },
+        {
+          "t": 83.23,
+          "e": 85.63,
+          "text": "The W sound is spelled with, the W.",
+          "kind": "coach"
+        },
+        {
+          "t": 86.75,
+          "e": 90.59,
+          "text": "The W can also be spelled with W -H, but be",
+          "kind": "coach"
+        },
+        {
+          "t": 90.59,
+          "e": 94.99,
+          "text": "careful, Not all WH words are pronounced as ooh.",
+          "kind": "coach"
+        },
+        {
+          "t": 95.65,
+          "e": 96.27,
+          "text": "Thanks English.",
+          "kind": "coach"
+        },
+        {
+          "t": 98.41,
+          "e": 103.35,
+          "text": "We also pronounced the W when syllables start with an O",
+          "kind": "coach",
+          "keys": [
+            "pair-8-right",
+            "word-17"
+          ]
+        },
+        {
+          "t": 103.35,
+          "e": 106.63,
+          "text": "as in the word O -N -E, one.",
+          "kind": "coach"
+        },
+        {
+          "t": 108.69,
+          "e": 109.55,
+          "text": "Or someone.",
+          "kind": "coach"
+        },
+        {
+          "t": 111.19,
+          "e": 117.87,
+          "text": "The W sound also exists in Q -U words, pronounced as",
+          "kind": "coach"
+        },
+        {
+          "t": 117.87,
+          "e": 120.11,
+          "text": "kind of like a K -W, like in quiet.",
+          "kind": "coach"
+        },
+        {
+          "t": 120.81,
+          "e": 121.45,
+          "text": "The",
+          "kind": "coach"
+        },
+        {
+          "t": 123.02,
+          "e": 127.34,
+          "text": "words that begin with WH that we do not pronounce as",
+          "kind": "coach"
+        },
+        {
+          "t": 127.34,
+          "e": 132.9,
+          "text": "W, but rather as an H are below. WHO WHO WHO",
+          "kind": "coach"
+        },
+        {
+          "t": 132.9,
+          "e": 142.14,
+          "text": "starship w -h -o -H -o -n whose Wh whose E",
+          "kind": "coach"
+        },
+        {
+          "t": 142.14,
+          "e": 143.12,
+          "text": "-hoo!",
+          "kind": "coach"
         }
       ]
     }

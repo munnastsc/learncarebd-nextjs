@@ -16,7 +16,9 @@
       "pdfR2Key": "american-pronunciation/m083/pdf-01-part-four-when-ch-is-pronounced-k.pdf",
       "audioR2Key": "american-pronunciation/m083/01-part-four-when-ch-is-pronounced-k.mp3",
       "audioTitle": "PART FOUR WHEN CH IS PRONOUNCED K",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
         "anchor",
@@ -40,132 +42,287 @@
       "rawPreview": "When “ch” is pronounced as “K\"\nanchor\narchaeology\narchitect\narchive\nchaos\ncharacter\ncharisma\nChristmas\nchoir\nchorus\nchoreograph\nChristian\necho\nchemical\nache\nzucchini",
       "audioSync": [
         {
-          "t": 3.6,
-          "e": 7.38,
+          "t": 19.6,
+          "e": 20.27,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 8.05,
-          "e": 11.84,
+          "t": 22.39,
+          "e": 23.8,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 12.5,
-          "e": 16.29,
+          "t": 25.84,
+          "e": 26.92,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 16.96,
-          "e": 20.74,
+          "t": 30.22,
+          "e": 31.27,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 21.41,
-          "e": 25.19,
+          "t": 33.39,
+          "e": 34.35,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 25.86,
-          "e": 29.64,
+          "t": 37.21,
+          "e": 38.23,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 30.31,
-          "e": 34.1,
+          "t": 40.79,
+          "e": 41.64,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 34.76,
-          "e": 38.55,
+          "t": 44.47,
+          "e": 45.41,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 39.22,
-          "e": 43.0,
+          "t": 47.97,
+          "e": 49.01,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 43.67,
-          "e": 47.45,
+          "t": 51.57,
+          "e": 52.51,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 48.12,
-          "e": 51.9,
+          "t": 55.38,
+          "e": 56.92,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 52.57,
-          "e": 56.35,
+          "t": 59.45,
+          "e": 60.47,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 57.02,
-          "e": 60.81,
+          "t": 63.23,
+          "e": 63.92,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 61.47,
-          "e": 65.26,
+          "t": 66.68,
+          "e": 67.5,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 65.93,
-          "e": 69.71,
+          "t": 70.27,
+          "e": 70.91,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 70.38,
-          "e": 74.16,
+          "t": 73.78,
+          "e": 74.83,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.23,
+          "e": 6.11,
+          "text": "When C8 is pronounced as the K sound or",
+          "kind": "intro"
+        },
+        {
+          "t": 7.55,
+          "e": 11.75,
+          "text": "The low is a list of words spelled with a C8",
+          "kind": "intro"
+        },
+        {
+          "t": 11.75,
+          "e": 16.91,
+          "text": "But it's pronounced as a plocisop or K sound.",
+          "kind": "intro"
+        },
+        {
+          "t": 19.95,
+          "e": 20.47,
+          "text": "anchor",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 23.36,
+          "e": 24.32,
+          "text": "archaeology",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 25.64,
+          "e": 26.76,
+          "text": "architect",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 29.67,
+          "e": 31.37,
+          "text": "archive",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 32.94,
+          "e": 34.26,
+          "text": "chaos",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 36.91,
+          "e": 38.47,
+          "text": "character",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 40.3,
+          "e": 41.82,
+          "text": "charisma",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 43.99,
+          "e": 45.53,
+          "text": "Christmas",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 47.74,
+          "e": 49.32,
+          "text": "choir",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 55.37,
+          "e": 57.07,
+          "text": "choreograph",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 59.44,
+          "e": 60.56,
+          "text": "Christian",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 62.8,
+          "e": 63.92,
+          "text": "echo",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 66.28,
+          "e": 67.76,
+          "text": "chemical",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 69.78,
+          "e": 71.4,
+          "text": "ache",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 73.9,
+          "e": 74.74,
+          "text": "zucchini",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
         }
       ]
     }

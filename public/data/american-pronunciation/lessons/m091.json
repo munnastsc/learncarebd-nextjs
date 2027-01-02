@@ -16,13 +16,20 @@
       "pdfR2Key": "american-pronunciation/m091/pdf-01-part-four-syllabic-n-words.pdf",
       "audioR2Key": "american-pronunciation/m091/01-part-four-syllabic-n-words.mp3",
       "audioTitle": "PART FOUR SYLLABIC N WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
         "A syllabic consonant occurs when a consonant takes over and acts as the entire syllable itself; it takes",
         "over the vowel before it. The most common form of this is when an “L” or “N” becomes syllabic in",
         "unstressed syllables. The consonant does not sound any different than usual; it just allows you to delete"
       ],
+      "rulesBn": [
+        "গুরুত্বপূর্ণ শব্দাংশে (Stressed Syllable) কণ্ঠস্বর একটু উঁচু, স্পষ্ট ও দীর্ঘ করুন।",
+        "Syllabic N Words নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "গুরুত্বপূর্ণ শব্দাংশে (Stressed Syllable) কণ্ঠস্বর একটু উঁচু, স্পষ্ট ও দীর্ঘ করুন। আনস্ট্রেসড অংশগুলো দ্রুত ও হালকা করে বলুন যাতে মূল শব্দের ছন্দ ঠিক থাকে।"
+      ],
       "minimalPairs": [],
       "practiceWords": [
+        "Syllabic",
         "appreciation",
         "burden",
         "couldn’t",
@@ -51,180 +58,359 @@
       "rawPreview": "Syllabic N Words\nA syllabic consonant occurs when a consonant takes over and acts as the entire syllable itself; it takes\nover the vowel before it. The most common form of this is when an “L” or “N” becomes syllabic in\nunstressed syllables. The consonant does not sound any different than usual; it just allows you to delete\nthe vowel before it altogether.\nSyllabic “N”:\nappreciation “uh-pree-she-ehee-shn”\nburden “bur-dn”\ncouldn’t “could-nt”\ndefinitely “def-nit-lee”\ndidn’t “di-dnt”\neven “e-vn”\nfasten “fa-sn”\nhappen “ha-pn”\nlisten “li-sn”\nolden “ohwl-dn”\noften “ah-fn”\nreason “ree-zn”\nrecreation “reh-cree-ehee-shn”\nrelationship “ruh-lay-shn-ship”\nrisen “rih-zn”\nsadden “saa-dn”\nsecond “seh-knd”\nshouldn’t “should-nt”\nstudent “stew-dnt”\ntighten “tie-tn”\nwouldn’t “wood-nt”",
       "audioSync": [
         {
-          "t": 6.59,
-          "e": 10.79,
+          "t": 2.46,
+          "e": 3.85,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 11.53,
-          "e": 15.72,
+          "t": 20.32,
+          "e": 21.76,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 16.46,
-          "e": 20.66,
+          "t": 25.62,
+          "e": 26.47,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 21.4,
-          "e": 25.59,
+          "t": 29.56,
+          "e": 30.7,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 26.33,
-          "e": 30.53,
+          "t": 38.57,
+          "e": 39.48,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 31.27,
-          "e": 35.46,
+          "t": 39.51,
+          "e": 40.45,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 36.2,
-          "e": 40.4,
+          "t": 44.3,
+          "e": 45.24,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 41.14,
-          "e": 45.33,
+          "t": 48.79,
+          "e": 50.01,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 46.07,
-          "e": 50.27,
+          "t": 53.22,
+          "e": 54.31,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 51.01,
-          "e": 55.2,
+          "t": 57.98,
+          "e": 58.94,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 55.94,
-          "e": 60.14,
+          "t": 62.3,
+          "e": 63.16,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 60.88,
-          "e": 65.08,
+          "t": 66.99,
+          "e": 67.97,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 65.82,
-          "e": 70.01,
+          "t": 71.62,
+          "e": 72.71,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 70.75,
-          "e": 74.95,
+          "t": 76.04,
+          "e": 77.4,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 75.69,
-          "e": 79.88,
+          "t": 81.63,
+          "e": 83.1,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 80.62,
-          "e": 84.82,
+          "t": 86.92,
+          "e": 88.04,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 85.56,
-          "e": 89.75,
+          "t": 95.98,
+          "e": 96.32,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 90.49,
-          "e": 94.69,
+          "t": 96.35,
+          "e": 96.97,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 95.43,
-          "e": 99.62,
+          "t": 100.0,
+          "e": 101.47,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 100.36,
-          "e": 104.56,
+          "t": 104.68,
+          "e": 105.89,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 105.3,
-          "e": 109.49,
+          "t": 109.51,
+          "e": 110.83,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 110.23,
-          "e": 114.43,
+          "t": 114.14,
+          "e": 115.32,
           "keys": [
-            "sent-0"
+            "word-21"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.16,
+          "e": 4.14,
+          "text": "Syllabic",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 6.8,
+          "e": 9.23,
+          "text": "So, for example, in the word second,",
+          "kind": "coach"
+        },
+        {
+          "t": 10.52,
+          "e": 12.8,
+          "text": "we would not say the O in a really strong way",
+          "kind": "coach"
+        },
+        {
+          "t": 12.8,
+          "e": 14.38,
+          "text": "that vowel would drop.",
+          "kind": "coach"
+        },
+        {
+          "t": 15.56,
+          "e": 16.72,
+          "text": "Second, second.",
+          "kind": "coach"
+        },
+        {
+          "t": 20.4,
+          "e": 21.34,
+          "text": "appreciation",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 26.47,
+          "e": 26.47,
+          "text": "burden,",
+          "kind": "coach"
+        },
+        {
+          "t": 29.8,
+          "e": 30.27,
+          "text": "couldn’t",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 38.57,
+          "e": 40.45,
+          "text": "didn’t",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 44.32,
+          "e": 45.24,
+          "text": "even",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 48.91,
+          "e": 50.01,
+          "text": "fasten",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 54.31,
+          "e": 54.31,
+          "text": "happen,",
+          "kind": "coach"
+        },
+        {
+          "t": 58.33,
+          "e": 58.77,
+          "text": "listen",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 67.38,
+          "e": 67.66,
+          "text": "often",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 72.71,
+          "e": 72.71,
+          "text": "reason.",
+          "kind": "coach"
+        },
+        {
+          "t": 76.04,
+          "e": 77.4,
+          "text": "recreation",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 83.1,
+          "e": 83.1,
+          "text": "relationship,",
+          "kind": "coach"
+        },
+        {
+          "t": 87.28,
+          "e": 87.88,
+          "text": "risen",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 95.97,
+          "e": 96.97,
+          "text": "second",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 100.31,
+          "e": 101.47,
+          "text": "shouldn’t",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 105.82,
+          "e": 105.82,
+          "text": "student,",
+          "kind": "coach"
+        },
+        {
+          "t": 110.75,
+          "e": 110.75,
+          "text": "heightened,",
+          "kind": "coach"
+        },
+        {
+          "t": 114.54,
+          "e": 115.32,
+          "text": "wouldn’t",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
         }
       ]
     }

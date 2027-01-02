@@ -16,13 +16,16 @@
       "pdfR2Key": "american-pronunciation/m092/pdf-01-part-five-de-stressed-words-and-sentences.pdf",
       "audioR2Key": "american-pronunciation/m092/01-part-five-de-stressed-words-and-sentences.mp3",
       "audioTitle": "PART FIVE DE STRESSED WORDS AND SENTENCES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "These are the words to really rush through quickly, almost deleting the vowel in the word entirely.",
-        "Pronouns (he, she, me, they, we, , them, etc.) become reduced",
-        "Sentences: (Rush through the underlined destressed words)"
+        "These are the words to really rush through quickly, almost deleting the vowel in the word entirely."
+      ],
+      "rulesBn": [
+        "De Stressed Words Phr নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [
+        "a",
         "an",
         "and",
         "are",
@@ -36,28 +39,21 @@
         "or",
         "our",
         "to",
-        "followed",
-        "by",
-        "vowel",
-        "then",
-        "it",
-        "is",
         "you",
         "your",
-        "the",
-        "Where’s",
-        "What’s",
-        "She",
-        "do",
-        "I’m",
-        "going",
-        "leave",
-        "It’s",
-        "see",
-        "pronunciation"
+        "the"
       ],
       "practiceSentences": [
-        "neutralize the vowel to schwa “uh.”",
+        "Beside each word is how the term can be pronounced in its reduced form. Often, to destress a word, we",
+        "neutralize the vowel to schwa",
+        "followed by a",
+        "vowel, then it is",
+        "Pronouns (he, she, me, they, we, , them, etc.) become reduced",
+        "Sentences: (Rush through the underlined destressed words)",
+        "Where’s the remote?",
+        "What’s the time?",
+        "She can do it",
+        "I’m going to leave",
         "She has a lot to say",
         "I’m learning to speak Spanish",
         "I’m going to go to the grocery store",
@@ -73,6 +69,9 @@
         "I knew it because she told me yesterday",
         "One by one, they came into the office",
         "I can take your next order",
+        "It’s for you",
+        "I can see you",
+        "Practice your pronunciation",
         "I was going to pick you up later tonight",
         "As far as I can tell, the show is canceled",
         "There’s one for you and one for me",
@@ -86,487 +85,1068 @@
         "You left your phone at my place",
         "This is our favorite place to eat"
       ],
-      "rawPreview": "De-Stressed Words\nThese are the words to really rush through quickly, almost deleting the vowel in the word entirely.\nBeside each word is how the term can be pronounced in its reduced form. Often, to destress a word, we\nneutralize the vowel to schwa “uh.”\na “uh”\nan “uhn”\nand “uhn”\nare “er”\nas “uhz”\nat “uht”\nbecause “buhkuz”\ncan “cuhn”\nfor “fer”\nin “n”\nof “uhv and uh”\nor “er”\nour “ahr”\nto “tuh” (if\nfollowed by a\nvowel, then it is\n“too”)\nyou “yuh”\nyour “yer”\nthe “thuh”\nPronouns (he, she, me, they, we, , them, etc.) become reduced\nor unstressed.\nSentences: (Rush through the underlined destressed words)\nWhere’s the remote?",
+      "rawPreview": "De-Stressed Words\nThese are the words to really rush through quickly, almost deleting the vowel in the word entirely.\nBeside each word is how the term can be pronounced in its reduced form. Often, to destress a word, we\nneutralize the vowel to schwa “uh.”\na “uh”\nan “uhn”\nand “uhn”\nare “er”\nas “uhz”\nat “uht”\nbecause “buhkuz”\ncan “cuhn”\nfor “fer”\nin “n”\nof “uhv and uh”\nor “er”\nour “ahr”\nto “tuh” (if\nfollowed by a\nvowel, then it is\n“too”)\nyou “yuh”\nyour “yer”\nthe “thuh”\nPronouns (he, she, me, they, we, , them, etc.) become reduced\nor unstressed.\nSentences: (Rush through the underlined destressed words)\nWhere’s the remote?\nWhat’s the time?\nShe can do it\nI’m going to leave\nShe has a lot to say",
       "audioSync": [
         {
-          "t": 4.92,
-          "e": 12.95,
+          "t": 48.51,
+          "e": 48.92,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 14.37,
-          "e": 22.4,
+          "t": 50.81,
+          "e": 51.43,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 23.82,
-          "e": 31.85,
+          "t": 51.89,
+          "e": 52.61,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 33.27,
-          "e": 41.31,
+          "t": 66.47,
+          "e": 68.13,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 42.72,
-          "e": 50.76,
+          "t": 72.53,
+          "e": 74.75,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 52.17,
-          "e": 60.21,
+          "t": 76.46,
+          "e": 78.28,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 61.62,
-          "e": 69.66,
+          "t": 85.08,
+          "e": 85.59,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 71.07,
-          "e": 79.11,
+          "t": 85.62,
+          "e": 89.36,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 80.53,
-          "e": 88.56,
+          "t": 103.52,
+          "e": 104.78,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 89.98,
-          "e": 98.01,
+          "t": 104.81,
+          "e": 105.71,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 99.43,
-          "e": 107.46,
+          "t": 105.92,
+          "e": 108.39,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 108.88,
-          "e": 116.91,
+          "t": 121.9,
+          "e": 124.15,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 118.33,
-          "e": 126.36,
+          "t": 130.43,
+          "e": 133.18,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 127.78,
-          "e": 135.81,
+          "t": 147.29,
+          "e": 147.79,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 137.23,
-          "e": 145.26,
+          "t": 149.79,
+          "e": 151.45,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 146.68,
-          "e": 154.71,
+          "t": 169.5,
+          "e": 172.2,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 156.13,
-          "e": 164.16,
+          "t": 178.7,
+          "e": 179.68,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 165.58,
-          "e": 173.61,
-          "keys": [
-            "word-17"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 175.03,
-          "e": 183.07,
-          "keys": [
-            "word-18"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 184.48,
-          "e": 192.52,
-          "keys": [
-            "word-19"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 193.93,
-          "e": 201.97,
-          "keys": [
-            "word-20"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 203.38,
-          "e": 211.42,
-          "keys": [
-            "word-21"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 212.83,
-          "e": 220.87,
-          "keys": [
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 222.29,
-          "e": 230.32,
-          "keys": [
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 231.74,
-          "e": 239.77,
-          "keys": [
-            "word-24"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 241.19,
-          "e": 249.22,
-          "keys": [
-            "word-25"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 250.64,
-          "e": 258.67,
-          "keys": [
-            "word-26"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 260.09,
-          "e": 268.12,
-          "keys": [
-            "word-27"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 269.54,
-          "e": 277.57,
-          "keys": [
-            "word-28"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 278.99,
-          "e": 287.02,
-          "keys": [
-            "word-29"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 288.44,
-          "e": 296.47,
-          "keys": [
-            "word-30"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 297.89,
-          "e": 305.92,
-          "keys": [
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 307.34,
-          "e": 315.37,
+          "t": 179.93,
+          "e": 180.44,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 316.79,
-          "e": 324.83,
+          "t": 180.64,
+          "e": 181.15,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 326.24,
-          "e": 334.28,
+          "t": 181.35,
+          "e": 181.86,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 335.69,
-          "e": 343.73,
+          "t": 182.06,
+          "e": 182.57,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 345.14,
-          "e": 353.18,
+          "t": 183.02,
+          "e": 191.29,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 354.59,
-          "e": 362.63,
+          "t": 199.51,
+          "e": 205.45,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 364.05,
-          "e": 372.08,
+          "t": 215.24,
+          "e": 216.86,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 373.5,
-          "e": 381.53,
+          "t": 216.89,
+          "e": 220.5,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 382.95,
-          "e": 390.98,
+          "t": 231.23,
+          "e": 232.64,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 392.4,
-          "e": 400.43,
+          "t": 238.03,
+          "e": 239.97,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 401.85,
-          "e": 409.88,
+          "t": 245.23,
+          "e": 247.6,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 411.3,
-          "e": 419.33,
+          "t": 253.69,
+          "e": 256.05,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 420.75,
-          "e": 428.78,
+          "t": 263.45,
+          "e": 267.1,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 430.2,
-          "e": 438.23,
+          "t": 273.65,
+          "e": 276.02,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
         },
         {
-          "t": 439.65,
-          "e": 447.68,
+          "t": 283.08,
+          "e": 284.98,
           "keys": [
             "sent-14"
           ],
           "tab": "sentences"
         },
         {
-          "t": 449.1,
-          "e": 457.13,
+          "t": 290.66,
+          "e": 292.84,
           "keys": [
             "sent-15"
           ],
           "tab": "sentences"
         },
         {
-          "t": 458.55,
-          "e": 466.59,
+          "t": 298.78,
+          "e": 301.46,
           "keys": [
             "sent-16"
           ],
           "tab": "sentences"
         },
         {
-          "t": 468.0,
-          "e": 476.04,
+          "t": 309.56,
+          "e": 312.57,
           "keys": [
             "sent-17"
           ],
           "tab": "sentences"
         },
         {
-          "t": 477.45,
-          "e": 485.49,
+          "t": 321.37,
+          "e": 323.62,
           "keys": [
             "sent-18"
           ],
           "tab": "sentences"
         },
         {
-          "t": 486.9,
-          "e": 494.94,
+          "t": 331.24,
+          "e": 333.07,
           "keys": [
             "sent-19"
           ],
           "tab": "sentences"
         },
         {
-          "t": 496.35,
-          "e": 504.39,
+          "t": 342.21,
+          "e": 348.38,
           "keys": [
             "sent-20"
           ],
           "tab": "sentences"
         },
         {
-          "t": 505.81,
-          "e": 513.84,
+          "t": 354.35,
+          "e": 356.7,
           "keys": [
             "sent-21"
           ],
           "tab": "sentences"
         },
         {
-          "t": 515.26,
-          "e": 523.29,
+          "t": 366.02,
+          "e": 368.76,
           "keys": [
             "sent-22"
           ],
           "tab": "sentences"
         },
         {
-          "t": 524.71,
-          "e": 532.74,
+          "t": 378.31,
+          "e": 381.98,
           "keys": [
             "sent-23"
           ],
           "tab": "sentences"
         },
         {
-          "t": 534.16,
-          "e": 542.19,
+          "t": 391.46,
+          "e": 393.07,
           "keys": [
             "sent-24"
           ],
           "tab": "sentences"
         },
         {
-          "t": 543.61,
-          "e": 551.64,
+          "t": 401.3,
+          "e": 402.49,
           "keys": [
             "sent-25"
           ],
           "tab": "sentences"
         },
         {
-          "t": 553.06,
-          "e": 561.09,
+          "t": 406.46,
+          "e": 407.83,
           "keys": [
             "sent-26"
           ],
           "tab": "sentences"
         },
         {
-          "t": 562.51,
-          "e": 570.54,
+          "t": 407.86,
+          "e": 411.36,
           "keys": [
             "sent-27"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 421.72,
+          "e": 424.56,
+          "keys": [
+            "sent-28"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 433.82,
+          "e": 438.05,
+          "keys": [
+            "sent-29"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 448.04,
+          "e": 451.16,
+          "keys": [
+            "sent-30"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 460.48,
+          "e": 462.04,
+          "keys": [
+            "sent-31"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 470.93,
+          "e": 473.77,
+          "keys": [
+            "sent-32"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 486.24,
+          "e": 495.37,
+          "keys": [
+            "sent-33"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 502.53,
+          "e": 503.86,
+          "keys": [
+            "sent-34"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 513.71,
+          "e": 515.49,
+          "keys": [
+            "sent-35"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 524.14,
+          "e": 527.23,
+          "keys": [
+            "sent-36"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 539.76,
+          "e": 542.53,
+          "keys": [
+            "sent-37"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 542.56,
+          "e": 547.46,
+          "keys": [
+            "sent-38"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 568.46,
+          "e": 571.88,
+          "keys": [
+            "sent-39"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.3,
+          "e": 3.78,
+          "text": "D -stress words.",
+          "kind": "intro"
+        },
+        {
+          "t": 4.74,
+          "e": 7.86,
+          "text": "Now we will go over some of the most common D",
+          "kind": "intro"
+        },
+        {
+          "t": 7.86,
+          "e": 8.92,
+          "text": "-stress words in English.",
+          "kind": "intro"
+        },
+        {
+          "t": 11.26,
+          "e": 15.0,
+          "text": "Now these are the words to really rush through quickly, almost",
+          "kind": "intro"
+        },
+        {
+          "t": 15.0,
+          "e": 17.38,
+          "text": "believing vowel in the word entirely.",
+          "kind": "intro"
+        },
+        {
+          "t": 18.48,
+          "e": 20.62,
+          "text": "By de -stressing these function words,",
+          "kind": "intro"
+        },
+        {
+          "t": 21.28,
+          "e": 25.72,
+          "text": "we can create contrast with the stressed words, giving our listeners",
+          "kind": "intro"
+        },
+        {
+          "t": 25.72,
+          "e": 29.26,
+          "text": "clear information about what to pay attention to.",
+          "kind": "intro"
+        },
+        {
+          "t": 30.34,
+          "e": 33.94,
+          "text": "The side each word is how the term can be pronounced",
+          "kind": "intro"
+        },
+        {
+          "t": 33.94,
+          "e": 37.6,
+          "text": "in its reduced form, and I'll say both. Often,",
+          "kind": "intro"
+        },
+        {
+          "t": 38.42,
+          "e": 43.3,
+          "text": "to de -stress a word, we neutralize the vowel to schwa,",
+          "kind": "intro"
+        },
+        {
+          "t": 44.72,
+          "e": 48.92,
+          "text": "the word aa, or aa becomes a,",
+          "kind": "coach",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 50.53,
+          "e": 54.97,
+          "text": "and",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 57.21,
+          "e": 61.93,
+          "text": "an, an, an, an can become an,",
+          "kind": "coach"
+        },
+        {
+          "t": 64.55,
+          "e": 65.55,
+          "text": "r, a, r,",
+          "kind": "coach"
+        },
+        {
+          "t": 66.43,
+          "e": 68.13,
+          "text": "are",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 70.63,
+          "e": 74.75,
+          "text": "a, s, or a, becomes a",
+          "kind": "coach",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 76.16,
+          "e": 79.88,
+          "text": "t or at becomes a",
+          "kind": "coach",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 82.44,
+          "e": 89.36,
+          "text": "can",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 91.86,
+          "e": 94.84,
+          "text": "becomes can",
+          "kind": "coach"
+        },
+        {
+          "t": 96.53,
+          "e": 101.05,
+          "text": "4, F -O -R becomes F.",
+          "kind": "coach"
+        },
+        {
+          "t": 103.87,
+          "e": 108.39,
+          "text": "I -N or N becomes O",
+          "kind": "coach",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 110.69,
+          "e": 118.65,
+          "text": "-F or O -F becomes O -F and sometimes even without",
+          "kind": "coach"
+        },
+        {
+          "t": 118.65,
+          "e": 119.83,
+          "text": "the V sound.",
+          "kind": "coach"
+        },
+        {
+          "t": 122.25,
+          "e": 126.35,
+          "text": "O -R or becomes, oh,",
+          "kind": "coach",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 127.98,
+          "e": 133.18,
+          "text": "you are. O -R becomes our",
+          "kind": "coach",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 137.59,
+          "e": 139.97,
+          "text": "T -O, becomes t.",
+          "kind": "coach"
+        },
+        {
+          "t": 140.97,
+          "e": 145.77,
+          "text": "But this one is only if it's followed by another consonant.",
+          "kind": "coach"
+        },
+        {
+          "t": 146.03,
+          "e": 149.65,
+          "text": "If there's a vowel next to the word to T -O,",
+          "kind": "coach",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 149.65,
+          "e": 154.71,
+          "text": "then you will say two. So if you said two and",
+          "kind": "coach",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 154.71,
+          "e": 157.63,
+          "text": "go, it would be t -to -go.",
+          "kind": "coach"
+        },
+        {
+          "t": 158.31,
+          "e": 162.45,
+          "text": "But if you had two hour plays, you keep it to",
+          "kind": "coach"
+        },
+        {
+          "t": 162.45,
+          "e": 164.31,
+          "text": "two hour plays.",
+          "kind": "coach"
+        },
+        {
+          "t": 169.64,
+          "e": 173.98,
+          "text": "Your Y -O -U -R becomes your",
+          "kind": "coach",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 175.74,
+          "e": 179.68,
+          "text": "V -T -H -E becomes The,",
+          "kind": "coach",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 183.45,
+          "e": 189.11,
+          "text": "Pronouns (he, she, me, they, we, , them, etc.) become reduced",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 189.39,
+          "e": 192.75,
+          "text": "Pronouns (he, she, me, they, we, , them, etc.) become reduced",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 193.99,
+          "e": 196.97,
+          "text": "Become reduced or unstressed.",
+          "kind": "coach"
+        },
+        {
+          "t": 200.03,
+          "e": 201.93,
+          "text": "Sentences: (Rush through the underlined destressed words)",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 205.16,
+          "e": 212.38,
+          "text": "Rush through the words that are distressed and stress the other",
+          "kind": "coach",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 212.38,
+          "e": 213.02,
+          "text": "words.",
+          "kind": "coach"
+        },
+        {
+          "t": 216.2,
+          "e": 217.68,
+          "text": "What’s the time?",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 222.7,
+          "e": 223.26,
+          "text": "What?",
+          "kind": "coach"
+        },
+        {
+          "t": 231.32,
+          "e": 232.64,
+          "text": "She can do it",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 238.29,
+          "e": 239.97,
+          "text": "I’m going to leave",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 245.32,
+          "e": 247.6,
+          "text": "She has a lot to say",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 253.97,
+          "e": 255.97,
+          "text": "I’m learning to speak Spanish",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 263.72,
+          "e": 267.1,
+          "text": "I’m going to go to the grocery store",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 273.64,
+          "e": 276.02,
+          "text": "You’ll need to get there on time",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 283.24,
+          "e": 284.98,
+          "text": "He’s one of a kind",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 290.7,
+          "e": 292.84,
+          "text": "Was that for you?",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 298.76,
+          "e": 301.46,
+          "text": "He’s on his way to the store",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 310.23,
+          "e": 313.11,
+          "text": "I have to find a washroom right now",
+          "kind": "target",
+          "keys": [
+            "sent-17"
+          ]
+        },
+        {
+          "t": 321.68,
+          "e": 323.6,
+          "text": "You are kind and sweet",
+          "kind": "target",
+          "keys": [
+            "sent-18"
+          ]
+        },
+        {
+          "t": 331.36,
+          "e": 332.88,
+          "text": "It’s as big as a mountain",
+          "kind": "target",
+          "keys": [
+            "sent-19"
+          ]
+        },
+        {
+          "t": 342.08,
+          "e": 346.08,
+          "text": "You have to line up one at a time",
+          "kind": "target",
+          "keys": [
+            "sent-20"
+          ]
+        },
+        {
+          "t": 354.81,
+          "e": 356.97,
+          "text": "Leave your umbrella at home today",
+          "kind": "target",
+          "keys": [
+            "sent-21"
+          ]
+        },
+        {
+          "t": 366.36,
+          "e": 368.76,
+          "text": "I knew it because she told me yesterday",
+          "kind": "target",
+          "keys": [
+            "sent-22"
+          ]
+        },
+        {
+          "t": 378.88,
+          "e": 381.98,
+          "text": "One by one, they came into the office",
+          "kind": "target",
+          "keys": [
+            "sent-23"
+          ]
+        },
+        {
+          "t": 391.57,
+          "e": 393.07,
+          "text": "I can take your next order",
+          "kind": "target",
+          "keys": [
+            "sent-24"
+          ]
+        },
+        {
+          "t": 401.33,
+          "e": 402.49,
+          "text": "It’s for you",
+          "kind": "target",
+          "keys": [
+            "sent-25"
+          ]
+        },
+        {
+          "t": 406.46,
+          "e": 408.46,
+          "text": "I can see you",
+          "kind": "target",
+          "keys": [
+            "sent-26"
+          ]
+        },
+        {
+          "t": 414.03,
+          "e": 415.53,
+          "text": "just your pronunciation.",
+          "kind": "coach"
+        },
+        {
+          "t": 421.7,
+          "e": 424.56,
+          "text": "I was going to pick you up later tonight",
+          "kind": "target",
+          "keys": [
+            "sent-28"
+          ]
+        },
+        {
+          "t": 433.85,
+          "e": 438.05,
+          "text": "As far as I can tell, the show is canceled",
+          "kind": "target",
+          "keys": [
+            "sent-29"
+          ]
+        },
+        {
+          "t": 448.04,
+          "e": 451.16,
+          "text": "There’s one for you and one for me",
+          "kind": "target",
+          "keys": [
+            "sent-30"
+          ]
+        },
+        {
+          "t": 460.46,
+          "e": 462.04,
+          "text": "It’s one and the same",
+          "kind": "target",
+          "keys": [
+            "sent-31"
+          ]
+        },
+        {
+          "t": 470.9,
+          "e": 473.74,
+          "text": "I found the document on my computer",
+          "kind": "target",
+          "keys": [
+            "sent-32"
+          ]
+        },
+        {
+          "t": 486.27,
+          "e": 490.11,
+          "text": "You can come to my place, or I can come to your place",
+          "kind": "target",
+          "keys": [
+            "sent-33"
+          ]
+        },
+        {
+          "t": 490.11,
+          "e": 490.81,
+          "text": "You can come to my place, or I can come to your place",
+          "kind": "target",
+          "keys": [
+            "sent-33"
+          ]
+        },
+        {
+          "t": 501.88,
+          "e": 503.86,
+          "text": "He can drive you there",
+          "kind": "target",
+          "keys": [
+            "sent-34"
+          ]
+        },
+        {
+          "t": 514.08,
+          "e": 515.46,
+          "text": "How are you doing today?",
+          "kind": "target",
+          "keys": [
+            "sent-35"
+          ]
+        },
+        {
+          "t": 524.15,
+          "e": 527.23,
+          "text": "He’s been feeling pretty down and out lately",
+          "kind": "target",
+          "keys": [
+            "sent-36"
+          ]
+        },
+        {
+          "t": 539.78,
+          "e": 543.06,
+          "text": "Was this piece of cake mine or yours?",
+          "kind": "target",
+          "keys": [
+            "sent-37"
+          ]
+        },
+        {
+          "t": 553.41,
+          "e": 556.09,
+          "text": "You left your phone at my place.",
+          "kind": "coach"
+        },
+        {
+          "t": 568.66,
+          "e": 571.88,
+          "text": "This is our favorite place to eat",
+          "kind": "target",
+          "keys": [
+            "sent-39"
+          ]
         }
       ]
     },
@@ -576,415 +1156,570 @@
       "pdfR2Key": "american-pronunciation/m092/pdf-02-part-five-de-stressed-a-in-phrases.pdf",
       "audioR2Key": "american-pronunciation/m092/02-part-five-de-stressed-a-in-phrases.mp3",
       "audioTitle": "PART FIVE DE STRESSED A IN PHRASES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "The word “a” is a special function word. Because it is unstressed, English speakers tend to reduce the",
-        "pronunciation to a simple “uh” rather than “aa” or “ey” when a consonant follows it. The result is a",
-        "quicker, more natural reduction of the word. If the word “a” is followed by a vowel, however, the “a”",
-        "will be pronounced as “an.” For example, “a door” is pronounced “uh,” because there is a consonant",
-        "In the phrases below, practice reducing the word “a” to “uh,” and “an” to “uhn.”"
+        "The word “a” is a special function word. Because it is unstressed, English speakers tend to reduce the pronunciation to a simple “uh” rather than “aa” or “ey” when a consonant follows it. The result is a quicker, more natural reduction of the word. If the word “a” is followed by a vowel, however, the “a”",
+        "will be pronounced as “an.” For example, “a door” is pronounced “uh,” because there is a consonant after the word."
+      ],
+      "rulesBn": [
+        "গুরুত্বপূর্ণ শব্দাংশে (Stressed Syllable) কণ্ঠস্বর একটু উঁচু, স্পষ্ট ও দীর্ঘ করুন। আনস্ট্রেসড অংশগুলো দ্রুত ও হালকা করে বলুন যাতে মূল শব্দের ছন্দ ঠিক থাকে।",
+        "De Stressed Words Phr নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [
-        "He",
-        "had",
-        "plan",
-        "We",
-        "deal",
-        "learned",
-        "lesson",
-        "What",
-        "beautiful",
-        "place",
-        "Have",
-        "nice",
-        "day",
-        "great",
-        "evening",
-        "game",
-        "paper",
-        "got",
-        "jammed",
-        "need",
-        "pen",
-        "discussion",
-        "She",
-        "won",
-        "prize",
-        "an",
-        "ordeal",
-        "He’s",
-        "organized",
-        "guy",
-        "That’s"
-      ],
-      "practiceSentences": [
+        "In the phrases below, practice reducing the word to and to",
+        "He had a plan",
         "I grabbed a piece of paper",
+        "We had a deal",
+        "I learned a lesson",
         "I held a cup in my hand",
         "She sat in a chair",
         "We’re in a good place",
         "That was a good decision",
         "You had a great idea",
         "We did a good job",
+        "What a beautiful place",
+        "Have a nice day",
+        "Have a great evening",
+        "What a day",
+        "What a great game",
         "There’s a letter for you",
         "I had a report due today",
-        "Do you have a clock here?",
+        "A paper got jammed",
+        "I need a pen",
         "I need a washroom break",
         "I need to make a decision",
-        "I love an interesting story"
+        "We had a discussion",
+        "She won a prize",
+        "What an ordeal",
+        "He’s an organized guy",
+        "I love an interesting story",
+        "That’s a plan"
       ],
-      "rawPreview": "De-Stressed “A”\nThe word “a” is a special function word. Because it is unstressed, English speakers tend to reduce the\npronunciation to a simple “uh” rather than “aa” or “ey” when a consonant follows it. The result is a\nquicker, more natural reduction of the word. If the word “a” is followed by a vowel, however, the “a”\nwill be pronounced as “an.” For example, “a door” is pronounced “uh,” because there is a consonant\nafter the word.\nIn the phrases below, practice reducing the word “a” to “uh,” and “an” to “uhn.”\nHe had a plan\nI grabbed a piece of paper\nWe had a deal\nI learned a lesson\nI held a cup in my hand\nShe sat in a chair\nWe’re in a good place\nThat was a good decision\nYou had a great idea\nWe did a good job\nWhat a beautiful place\nHave a nice day\nHave a great evening\nWhat a day\nWhat a great game\nThere’s a letter for you\nI had a report due today\nA paper got jammed\nI need a pen\nDo you have a clock here?\nI need a washroom break",
+      "practiceSentences": [
+        "Do you have a clock here?"
+      ],
+      "rawPreview": "De-Stressed “A”\nThe word “a” is a special function word. Because it is unstressed, English speakers tend to reduce the pronunciation to a simple “uh” rather than “aa” or “ey” when a consonant follows it. The result is a quicker, more natural reduction of the word. If the word “a” is followed by a vowel, however, the “a”\nwill be pronounced as “an.” For example, “a door” is pronounced “uh,” because there is a consonant after the word.\nIn the phrases below, practice reducing the word “a” to “uh,” and “an” to “uhn.”\nHe had a plan\nI grabbed a piece of paper\nWe had a deal\nI learned a lesson\nI held a cup in my hand\nShe sat in a chair\nWe’re in a good place\nThat was a good decision\nYou had a great idea\nWe did a good job\nWhat a beautiful place\nHave a nice day\nHave a great evening\nWhat a day\nWhat a great game\nThere’s a letter for you\nI had a report due today\nA paper got jammed\nI need a pen\nDo you have a clock here?\nI need a washroom break\nI need to make a decision\nWe had a discussion\nShe won a prize\nWhat an ordeal\nHe’s an organized guy\nI love an interesting story\nThat’s a plan",
       "audioSync": [
         {
           "t": 1.7,
-          "e": 6.57,
+          "e": 9.28,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 7.43,
-          "e": 12.29,
+          "t": 19.93,
+          "e": 21.86,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 13.15,
-          "e": 18.02,
+          "t": 27.02,
+          "e": 28.93,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 18.88,
-          "e": 23.75,
+          "t": 34.48,
+          "e": 35.78,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 24.61,
-          "e": 29.47,
+          "t": 41.14,
+          "e": 42.83,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 30.33,
-          "e": 35.2,
+          "t": 49.76,
+          "e": 52.17,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 36.06,
-          "e": 40.93,
+          "t": 56.56,
+          "e": 59.14,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 41.78,
-          "e": 46.65,
+          "t": 64.37,
+          "e": 66.53,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 47.51,
-          "e": 52.38,
+          "t": 72.75,
+          "e": 75.07,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 53.24,
-          "e": 58.1,
+          "t": 82.9,
+          "e": 84.83,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 58.96,
-          "e": 63.83,
+          "t": 91.2,
+          "e": 92.94,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 64.69,
-          "e": 69.56,
+          "t": 98.67,
+          "e": 100.74,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 70.42,
-          "e": 75.28,
+          "t": 107.18,
+          "e": 110.82,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 76.14,
-          "e": 81.01,
+          "t": 132.11,
+          "e": 133.94,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 81.87,
-          "e": 86.74,
+          "t": 138.04,
+          "e": 138.53,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 87.6,
-          "e": 92.46,
+          "t": 138.56,
+          "e": 142.06,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 93.32,
-          "e": 98.19,
+          "t": 152.06,
+          "e": 153.74,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 99.05,
-          "e": 103.92,
+          "t": 159.62,
+          "e": 161.9,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 104.77,
-          "e": 109.64,
+          "t": 167.08,
+          "e": 168.45,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 110.5,
-          "e": 115.37,
+          "t": 174.07,
+          "e": 177.91,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 116.23,
-          "e": 121.09,
+          "t": 191.36,
+          "e": 193.4,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 121.95,
-          "e": 126.82,
+          "t": 200.2,
+          "e": 204.62,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 127.68,
-          "e": 132.55,
+          "t": 210.53,
+          "e": 212.2,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 133.41,
-          "e": 138.27,
+          "t": 218.91,
+          "e": 220.39,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 139.13,
-          "e": 144.0,
+          "t": 226.74,
+          "e": 227.27,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 144.86,
-          "e": 149.73,
+          "t": 227.3,
+          "e": 230.8,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 150.59,
-          "e": 155.45,
+          "t": 243.39,
+          "e": 246.14,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 156.31,
-          "e": 161.18,
+          "t": 252.41,
+          "e": 253.66,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.58,
+          "e": 10.14,
+          "text": "In the phrases below, practice reducing the word to and to",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
         },
         {
-          "t": 162.04,
-          "e": 166.91,
-          "keys": [
-            "word-28"
-          ],
-          "tab": "practice"
+          "t": 10.16,
+          "e": 14.92,
+          "text": "an an to an.",
+          "kind": "coach"
         },
         {
-          "t": 167.76,
-          "e": 172.63,
-          "keys": [
-            "word-29"
-          ],
-          "tab": "practice"
+          "t": 15.96,
+          "e": 16.78,
+          "text": "Let's practice.",
+          "kind": "coach"
         },
         {
-          "t": 173.49,
-          "e": 178.36,
+          "t": 20.3,
+          "e": 21.86,
+          "text": "He had a plan",
+          "kind": "target",
           "keys": [
-            "word-30"
-          ],
-          "tab": "practice"
+            "word-1"
+          ]
         },
         {
-          "t": 179.22,
-          "e": 184.08,
+          "t": 27.27,
+          "e": 28.93,
+          "text": "I grabbed a piece of paper",
+          "kind": "target",
           "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
+            "word-2"
+          ]
         },
         {
-          "t": 184.94,
-          "e": 189.81,
+          "t": 34.54,
+          "e": 35.64,
+          "text": "We had a deal",
+          "kind": "target",
           "keys": [
-            "sent-1"
-          ],
-          "tab": "sentences"
+            "word-3"
+          ]
         },
         {
-          "t": 190.67,
-          "e": 195.54,
+          "t": 41.15,
+          "e": 42.77,
+          "text": "I learned a lesson",
+          "kind": "target",
           "keys": [
-            "sent-2"
-          ],
-          "tab": "sentences"
+            "word-4"
+          ]
         },
         {
-          "t": 196.4,
-          "e": 201.26,
+          "t": 50.01,
+          "e": 52.17,
+          "text": "I held a cup in my hand",
+          "kind": "target",
           "keys": [
-            "sent-3"
-          ],
-          "tab": "sentences"
+            "word-5"
+          ]
         },
         {
-          "t": 202.12,
-          "e": 206.99,
+          "t": 56.56,
+          "e": 59.14,
+          "text": "She sat in a chair",
+          "kind": "target",
           "keys": [
-            "sent-4"
-          ],
-          "tab": "sentences"
+            "word-6"
+          ]
         },
         {
-          "t": 207.85,
-          "e": 212.72,
+          "t": 64.49,
+          "e": 66.53,
+          "text": "We’re in a good place",
+          "kind": "target",
           "keys": [
-            "sent-5"
-          ],
-          "tab": "sentences"
+            "word-7"
+          ]
         },
         {
-          "t": 213.58,
-          "e": 218.44,
+          "t": 72.97,
+          "e": 75.07,
+          "text": "That was a good decision",
+          "kind": "target",
           "keys": [
-            "sent-6"
-          ],
-          "tab": "sentences"
+            "word-8"
+          ]
         },
         {
-          "t": 219.3,
-          "e": 224.17,
+          "t": 82.99,
+          "e": 84.77,
+          "text": "You had a great idea",
+          "kind": "target",
           "keys": [
-            "sent-7"
-          ],
-          "tab": "sentences"
+            "word-9"
+          ]
         },
         {
-          "t": 225.03,
-          "e": 229.9,
+          "t": 91.54,
+          "e": 92.94,
+          "text": "We did a good job",
+          "kind": "target",
           "keys": [
-            "sent-8"
-          ],
-          "tab": "sentences"
+            "word-10"
+          ]
         },
         {
-          "t": 230.75,
-          "e": 235.62,
+          "t": 98.92,
+          "e": 100.74,
+          "text": "What a beautiful place",
+          "kind": "target",
           "keys": [
-            "sent-9"
-          ],
-          "tab": "sentences"
+            "word-11"
+          ]
         },
         {
-          "t": 236.48,
-          "e": 241.35,
+          "t": 107.32,
+          "e": 108.52,
+          "text": "Have a nice day",
+          "kind": "target",
           "keys": [
-            "sent-10"
-          ],
-          "tab": "sentences"
+            "word-12"
+          ]
         },
         {
-          "t": 242.21,
-          "e": 247.07,
-          "keys": [
-            "sent-11"
-          ],
-          "tab": "sentences"
+          "t": 112.59,
+          "e": 115.63,
+          "text": "No, let me compare that with have a nice day. Have",
+          "kind": "coach"
         },
         {
-          "t": 247.93,
-          "e": 252.8,
+          "t": 115.63,
+          "e": 117.09,
+          "text": "a nice day.",
+          "kind": "coach"
+        },
+        {
+          "t": 117.87,
+          "e": 118.23,
+          "text": "Or, ah,",
+          "kind": "coach"
+        },
+        {
+          "t": 119.15,
+          "e": 120.49,
+          "text": "have a nice day.",
+          "kind": "coach"
+        },
+        {
+          "t": 122.74,
+          "e": 126.34,
+          "text": "And again, with the schwa, have a nice day.",
+          "kind": "coach"
+        },
+        {
+          "t": 131.88,
+          "e": 133.94,
+          "text": "Have a great evening",
+          "kind": "target",
           "keys": [
-            "sent-12"
-          ],
-          "tab": "sentences"
+            "word-13"
+          ]
+        },
+        {
+          "t": 138.34,
+          "e": 139.46,
+          "text": "What a great game",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 145.26,
+          "e": 146.46,
+          "text": "What a great game.",
+          "kind": "coach"
+        },
+        {
+          "t": 152.16,
+          "e": 153.74,
+          "text": "There’s a letter for you",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 159.78,
+          "e": 161.9,
+          "text": "I had a report due today",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 167.25,
+          "e": 168.45,
+          "text": "A paper got jammed",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 174.41,
+          "e": 175.81,
+          "text": "I need a pen",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 182.13,
+          "e": 184.19,
+          "text": "Do you have a clock here?",
+          "kind": "coach"
+        },
+        {
+          "t": 191.82,
+          "e": 193.3,
+          "text": "I need a washroom break",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 200.42,
+          "e": 202.2,
+          "text": "I need to make a decision",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 210.97,
+          "e": 212.05,
+          "text": "We had a discussion",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 219.02,
+          "e": 220.38,
+          "text": "She won a prize",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 226.92,
+          "e": 228.16,
+          "text": "He’s an organized guy",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 234.14,
+          "e": 237.3,
+          "text": "He's an organized guy.",
+          "kind": "coach"
+        },
+        {
+          "t": 243.72,
+          "e": 246.14,
+          "text": "I love an interesting story",
+          "kind": "target",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 252.56,
+          "e": 253.62,
+          "text": "That’s a plan",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
         }
       ]
     },
@@ -994,523 +1729,19 @@
       "pdfR2Key": "american-pronunciation/m092/pdf-03-part-five-de-stressed-to-in-phrases.pdf",
       "audioR2Key": "american-pronunciation/m092/03-part-five-de-stressed-to-in-phrases.mp3",
       "audioTitle": "PART FIVE DE STRESSED TO IN PHRASES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "The word “to” is a special function word. Because it is unstressed, English speakers tend to reduce the",
-        "pronunciation to a simple “tuh” rather than “too” when a consonant follows it. If the “to” is followed by",
-        "a vowel; however, the “to” will be pronounced as “too.” For example, “going to go” is pronounced"
+        "The word “to” is a special function word. Because it is unstressed, English speakers tend to reduce the pronunciation to a simple “tuh” rather than “too” when a consonant follows it. If the “to” is followed by",
+        "a vowel; however, the “to” will be pronounced as “too.” For example, “going to go” is pronounced “tuh,” where “to our place” would be pronounced “too.” according to legend appeal to the masses back to back bound to happen cater to you come to terms with it it comes down to you cut to the chase day to day desire to love down to earth drink to that end to end eye to eye face to face fall to the ground get to go go to my place go to our place have to understand he’s dressed to the nines head to toe hold on to your hat hot to trot I’ll see to it in order to get there it boils down to this it’s up to date kept up to speed lead to win lean into it learn to speak Mandarin live up to your standard look forward to it look up to you need to get around next to me not to mention on to the next people to see places to explore put down to paper read to learn more refer to the sign resort to jokes right to privacy side to side so to speak speak to that point stand up to him stick to it straight to the point subject to reason thanks to you time to time to and fro to begin with to no avail turn to your partner up to no good used to do it want to understand way to go what to do where to go will come to pass willing to forgive year to date your right to vote"
+      ],
+      "rulesBn": [
+        "গুরুত্বপূর্ণ শব্দাংশে (Stressed Syllable) কণ্ঠস্বর একটু উঁচু, স্পষ্ট ও দীর্ঘ করুন। আনস্ট্রেসড অংশগুলো দ্রুত ও হালকা করে বলুন যাতে মূল শব্দের ছন্দ ঠিক থাকে।",
+        "De Stressed Words Phr নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
       "minimalPairs": [],
-      "practiceWords": [
-        "according",
-        "to",
-        "legend",
-        "appeal",
-        "the",
-        "masses",
-        "back",
-        "bound",
-        "happen",
-        "cater",
-        "you",
-        "cut",
-        "chase",
-        "day",
-        "desire",
-        "love",
-        "down",
-        "earth",
-        "drink",
-        "that",
-        "end",
-        "eye",
-        "face",
-        "fall",
-        "ground",
-        "get",
-        "go",
-        "my",
-        "place",
-        "our",
-        "have",
-        "understand",
-        "head",
-        "toe",
-        "hot",
-        "trot",
-        "I’ll",
-        "see",
-        "it",
-        "it’s",
-        "up",
-        "date",
-        "kept",
-        "speed",
-        "lead",
-        "win",
-        "lean",
-        "into"
-      ],
-      "practiceSentences": [
-        "“tuh,” where “to our place” would be pronounced “too.”",
-        "come to terms with it",
-        "it comes down to you",
-        "he’s dressed to the nines",
-        "hold on to your hat",
-        "in order to get there",
-        "it boils down to this",
-        "live up to your standard"
-      ],
-      "rawPreview": "De-Stressed “To”\nThe word “to” is a special function word. Because it is unstressed, English speakers tend to reduce the\npronunciation to a simple “tuh” rather than “too” when a consonant follows it. If the “to” is followed by\na vowel; however, the “to” will be pronounced as “too.” For example, “going to go” is pronounced\n“tuh,” where “to our place” would be pronounced “too.”\naccording to legend\nappeal to the masses\nback to back\nbound to happen\ncater to you\ncome to terms with it\nit comes down to you\ncut to the chase\nday to day\ndesire to love\ndown to earth\ndrink to that\nend to end\neye to eye\nface to face\nfall to the ground\nget to go\ngo to my place\ngo to our place\nhave to understand\nhe’s dressed to the nines\nhead to toe\nhold on to your hat",
-      "audioSync": [
-        {
-          "t": 2.91,
-          "e": 12.55,
-          "keys": [
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 14.25,
-          "e": 23.88,
-          "keys": [
-            "word-1"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 25.58,
-          "e": 35.22,
-          "keys": [
-            "word-2"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 36.92,
-          "e": 46.55,
-          "keys": [
-            "word-3"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 48.25,
-          "e": 57.89,
-          "keys": [
-            "word-4"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 59.59,
-          "e": 69.22,
-          "keys": [
-            "word-5"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 70.92,
-          "e": 80.56,
-          "keys": [
-            "word-6"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 82.26,
-          "e": 91.89,
-          "keys": [
-            "word-7"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 93.59,
-          "e": 103.23,
-          "keys": [
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 104.93,
-          "e": 114.56,
-          "keys": [
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 116.26,
-          "e": 125.9,
-          "keys": [
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 127.6,
-          "e": 137.23,
-          "keys": [
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 138.93,
-          "e": 148.57,
-          "keys": [
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 150.27,
-          "e": 159.9,
-          "keys": [
-            "word-13"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 161.61,
-          "e": 171.24,
-          "keys": [
-            "word-14"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 172.94,
-          "e": 182.58,
-          "keys": [
-            "word-15"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 184.28,
-          "e": 193.91,
-          "keys": [
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 195.61,
-          "e": 205.25,
-          "keys": [
-            "word-17"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 206.95,
-          "e": 216.58,
-          "keys": [
-            "word-18"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 218.28,
-          "e": 227.92,
-          "keys": [
-            "word-19"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 229.62,
-          "e": 239.25,
-          "keys": [
-            "word-20"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 240.95,
-          "e": 250.59,
-          "keys": [
-            "word-21"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 252.29,
-          "e": 261.92,
-          "keys": [
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 263.62,
-          "e": 273.26,
-          "keys": [
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 274.96,
-          "e": 284.59,
-          "keys": [
-            "word-24"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 286.29,
-          "e": 295.93,
-          "keys": [
-            "word-25"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 297.63,
-          "e": 307.26,
-          "keys": [
-            "word-26"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 308.96,
-          "e": 318.6,
-          "keys": [
-            "word-27"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 320.3,
-          "e": 329.94,
-          "keys": [
-            "word-28"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 331.64,
-          "e": 341.27,
-          "keys": [
-            "word-29"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 342.97,
-          "e": 352.61,
-          "keys": [
-            "word-30"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 354.31,
-          "e": 363.94,
-          "keys": [
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 365.64,
-          "e": 375.28,
-          "keys": [
-            "word-32"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 376.98,
-          "e": 386.61,
-          "keys": [
-            "word-33"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 388.31,
-          "e": 397.95,
-          "keys": [
-            "word-34"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 399.65,
-          "e": 409.28,
-          "keys": [
-            "word-35"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 410.98,
-          "e": 420.62,
-          "keys": [
-            "word-36"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 422.32,
-          "e": 431.95,
-          "keys": [
-            "word-37"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 433.65,
-          "e": 443.29,
-          "keys": [
-            "word-38"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 444.99,
-          "e": 454.62,
-          "keys": [
-            "word-39"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 456.32,
-          "e": 465.96,
-          "keys": [
-            "word-40"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 467.66,
-          "e": 477.29,
-          "keys": [
-            "word-41"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 479.0,
-          "e": 488.63,
-          "keys": [
-            "word-42"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 490.33,
-          "e": 499.97,
-          "keys": [
-            "word-43"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 501.67,
-          "e": 511.3,
-          "keys": [
-            "word-44"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 513.0,
-          "e": 522.64,
-          "keys": [
-            "word-45"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 524.34,
-          "e": 533.97,
-          "keys": [
-            "word-46"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 535.67,
-          "e": 545.31,
-          "keys": [
-            "word-47"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 547.01,
-          "e": 556.64,
-          "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 558.34,
-          "e": 567.98,
-          "keys": [
-            "sent-1"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 569.68,
-          "e": 579.31,
-          "keys": [
-            "sent-2"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 581.01,
-          "e": 590.65,
-          "keys": [
-            "sent-3"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 592.35,
-          "e": 601.98,
-          "keys": [
-            "sent-4"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 603.68,
-          "e": 613.32,
-          "keys": [
-            "sent-5"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 615.02,
-          "e": 624.65,
-          "keys": [
-            "sent-6"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 626.35,
-          "e": 635.99,
-          "keys": [
-            "sent-7"
-          ],
-          "tab": "sentences"
-        }
-      ]
+      "practiceWords": [],
+      "practiceSentences": [],
+      "rawPreview": "De-Stressed “To”\nThe word “to” is a special function word. Because it is unstressed, English speakers tend to reduce the pronunciation to a simple “tuh” rather than “too” when a consonant follows it. If the “to” is followed by\na vowel; however, the “to” will be pronounced as “too.” For example, “going to go” is pronounced “tuh,” where “to our place” would be pronounced “too.” according to legend appeal to the masses back to back bound to happen cater to you come to terms with it it comes down to you cut to the chase day to day desire to love down to earth drink to that end to end eye to eye face to face fall to the ground get to go go to my place go to our place have to understand he’s dressed to the nines head to toe hold on to your hat hot to trot I’ll see to it in order to get there it boils down to this it’s up to date kept up to speed lead to win lean into it learn to speak Mandarin live up to your standard look forward to it look up to you need to get around next to me not to mention on to the next people to see places to explore put down to paper read to learn more refer to the sign resort to jokes right to privacy side to side so to speak speak to that point stand up to him stick to it straight to the point subject to reason thanks to you time to time to and fro to begin with to no avail turn to your partner up to no good used to do it want to understand way to go what to do where to go will come to pass willing to forgive year to date your right to vote"
     },
     {
       "id": "m092-l4",
@@ -1518,568 +1749,17 @@
       "pdfR2Key": "american-pronunciation/m092/pdf-04-part-five-de-stressed-the-in-phrases.pdf",
       "audioR2Key": "american-pronunciation/m092/04-part-five-de-stressed-the-in-phrases.mp3",
       "audioTitle": "PART FIVE DE STRESSED THE IN PHRASES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "English speakers tend to reduce the pronunciation to a simple “thuh” when it is followed by a",
-        "consonant. If the “the” is followed by a vowel, however, it will be pronounced as “thee.” For example,",
-        "“the cat” is pronounced “thuh”, where “the end” would be pronounced “thee.”"
+        "English speakers tend to reduce the pronunciation to a simple “thuh” when it is followed by a consonant. If the “the” is followed by a vowel, however, it will be pronounced as “thee.” For example, “the cat” is pronounced “thuh”, where “the end” would be pronounced “thee.” all the way out at the end of the day begs the question but in the meantime by the way don’t pass the buck for the most part get to the point going off the grid gotta face the music have to bite the bullet he kicked the bucket he paved the way he’s all over the place he’s on the run he’s the cock of the walk he’s under the weather I call the shots I’m on the fence I’m on the job in the face of fear it’s all the time it’s in the air it’s in the making it’s off the hook it’s on the ground it’s the law of the land just toe the line let’s clear the air let’s just cut to the chase not on the spot off the beaten track on the contrary on the go on the other hand one and the same out of the way over the counter meds seize the day she let the cat out of the bag she made the cut she’s dressed to the nines shooting the breeze state of the art that’s beyond the pale that’s out of the question that’s over the top that’s so out of the blue under the hood we’re on the same page what a pain in the neck you’re on the ball"
+      ],
+      "rulesBn": [
+        "শব্দের শুরুতে P, T, K বলার সময় মুখ থেকে হালকা বাতাসের ধাক্কা (Puff of air) ছাড়ুন। আনস্ট্রেসড অংশগুলো দ্রুত ও হালকা করে বলুন যাতে মূল শব্দের ছন্দ ঠিক থাকে।"
       ],
       "minimalPairs": [],
-      "practiceWords": [
-        "all",
-        "the",
-        "way",
-        "out",
-        "begs",
-        "question",
-        "but",
-        "in",
-        "meantime",
-        "by",
-        "don’t",
-        "pass",
-        "buck",
-        "for",
-        "most",
-        "get",
-        "to",
-        "point",
-        "going",
-        "off",
-        "grid",
-        "gotta",
-        "face",
-        "music",
-        "he",
-        "kicked",
-        "bucket",
-        "paved",
-        "he’s",
-        "on",
-        "run",
-        "under",
-        "weather",
-        "call",
-        "shots",
-        "I’m",
-        "fence",
-        "job",
-        "it’s",
-        "time",
-        "air",
-        "making",
-        "hook",
-        "ground",
-        "just",
-        "toe",
-        "line",
-        "let’s"
-      ],
-      "practiceSentences": [
-        "at the end of the day",
-        "have to bite the bullet",
-        "he’s all over the place",
-        "he’s the cock of the walk",
-        "in the face of fear",
-        "it’s the law of the land",
-        "let’s just cut to the chase",
-        "she let the cat out of the bag",
-        "she’s dressed to the nines",
-        "that’s out of the question",
-        "that’s so out of the blue",
-        "we’re on the same page",
-        "what a pain in the neck"
-      ],
-      "rawPreview": "De-Stressed “The”\nEnglish speakers tend to reduce the pronunciation to a simple “thuh” when it is followed by a\nconsonant. If the “the” is followed by a vowel, however, it will be pronounced as “thee.” For example,\n“the cat” is pronounced “thuh”, where “the end” would be pronounced “thee.”\nall the way out\nat the end of the day\nbegs the question\nbut in the meantime\nby the way\ndon’t pass the buck\nfor the most part\nget to the point\ngoing off the grid\ngotta face the music\nhave to bite the bullet\nhe kicked the bucket\nhe paved the way\nhe’s all over the place\nhe’s on the run\nhe’s the cock of the walk\nhe’s under the weather\nI call the shots\nI’m on the fence\nI’m on the job\nin the face of fear\nit’s all the time\nit’s in the air\nit’s in the making",
-      "audioSync": [
-        {
-          "t": 3.39,
-          "e": 8.75,
-          "keys": [
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 9.69,
-          "e": 15.05,
-          "keys": [
-            "word-1"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 16.0,
-          "e": 21.35,
-          "keys": [
-            "word-2"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 22.3,
-          "e": 27.66,
-          "keys": [
-            "word-3"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 28.6,
-          "e": 33.96,
-          "keys": [
-            "word-4"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 34.91,
-          "e": 40.26,
-          "keys": [
-            "word-5"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 41.21,
-          "e": 46.57,
-          "keys": [
-            "word-6"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 47.51,
-          "e": 52.87,
-          "keys": [
-            "word-7"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 53.81,
-          "e": 59.17,
-          "keys": [
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 60.12,
-          "e": 65.48,
-          "keys": [
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 66.42,
-          "e": 71.78,
-          "keys": [
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 72.72,
-          "e": 78.08,
-          "keys": [
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 79.03,
-          "e": 84.39,
-          "keys": [
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 85.33,
-          "e": 90.69,
-          "keys": [
-            "word-13"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 91.63,
-          "e": 96.99,
-          "keys": [
-            "word-14"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 97.94,
-          "e": 103.29,
-          "keys": [
-            "word-15"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 104.24,
-          "e": 109.6,
-          "keys": [
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 110.54,
-          "e": 115.9,
-          "keys": [
-            "word-17"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 116.85,
-          "e": 122.2,
-          "keys": [
-            "word-18"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 123.15,
-          "e": 128.51,
-          "keys": [
-            "word-19"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 129.45,
-          "e": 134.81,
-          "keys": [
-            "word-20"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 135.76,
-          "e": 141.11,
-          "keys": [
-            "word-21"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 142.06,
-          "e": 147.42,
-          "keys": [
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 148.36,
-          "e": 153.72,
-          "keys": [
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 154.66,
-          "e": 160.02,
-          "keys": [
-            "word-24"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 160.97,
-          "e": 166.33,
-          "keys": [
-            "word-25"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 167.27,
-          "e": 172.63,
-          "keys": [
-            "word-26"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 173.57,
-          "e": 178.93,
-          "keys": [
-            "word-27"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 179.88,
-          "e": 185.23,
-          "keys": [
-            "word-28"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 186.18,
-          "e": 191.54,
-          "keys": [
-            "word-29"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 192.48,
-          "e": 197.84,
-          "keys": [
-            "word-30"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 198.79,
-          "e": 204.14,
-          "keys": [
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 205.09,
-          "e": 210.45,
-          "keys": [
-            "word-32"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 211.39,
-          "e": 216.75,
-          "keys": [
-            "word-33"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 217.7,
-          "e": 223.05,
-          "keys": [
-            "word-34"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 224.0,
-          "e": 229.36,
-          "keys": [
-            "word-35"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 230.3,
-          "e": 235.66,
-          "keys": [
-            "word-36"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 236.61,
-          "e": 241.96,
-          "keys": [
-            "word-37"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 242.91,
-          "e": 248.27,
-          "keys": [
-            "word-38"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 249.21,
-          "e": 254.57,
-          "keys": [
-            "word-39"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 255.51,
-          "e": 260.87,
-          "keys": [
-            "word-40"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 261.82,
-          "e": 267.18,
-          "keys": [
-            "word-41"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 268.12,
-          "e": 273.48,
-          "keys": [
-            "word-42"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 274.42,
-          "e": 279.78,
-          "keys": [
-            "word-43"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 280.73,
-          "e": 286.08,
-          "keys": [
-            "word-44"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 287.03,
-          "e": 292.39,
-          "keys": [
-            "word-45"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 293.33,
-          "e": 298.69,
-          "keys": [
-            "word-46"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 299.64,
-          "e": 304.99,
-          "keys": [
-            "word-47"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 305.94,
-          "e": 311.3,
-          "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 312.24,
-          "e": 317.6,
-          "keys": [
-            "sent-1"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 318.55,
-          "e": 323.9,
-          "keys": [
-            "sent-2"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 324.85,
-          "e": 330.21,
-          "keys": [
-            "sent-3"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 331.15,
-          "e": 336.51,
-          "keys": [
-            "sent-4"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 337.46,
-          "e": 342.81,
-          "keys": [
-            "sent-5"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 343.76,
-          "e": 349.12,
-          "keys": [
-            "sent-6"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 350.06,
-          "e": 355.42,
-          "keys": [
-            "sent-7"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 356.36,
-          "e": 361.72,
-          "keys": [
-            "sent-8"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 362.67,
-          "e": 368.03,
-          "keys": [
-            "sent-9"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 368.97,
-          "e": 374.33,
-          "keys": [
-            "sent-10"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 375.27,
-          "e": 380.63,
-          "keys": [
-            "sent-11"
-          ],
-          "tab": "sentences"
-        },
-        {
-          "t": 381.58,
-          "e": 386.93,
-          "keys": [
-            "sent-12"
-          ],
-          "tab": "sentences"
-        }
-      ]
+      "practiceWords": [],
+      "practiceSentences": [],
+      "rawPreview": "De-Stressed “The”\nEnglish speakers tend to reduce the pronunciation to a simple “thuh” when it is followed by a consonant. If the “the” is followed by a vowel, however, it will be pronounced as “thee.” For example, “the cat” is pronounced “thuh”, where “the end” would be pronounced “thee.” all the way out at the end of the day begs the question but in the meantime by the way don’t pass the buck for the most part get to the point going off the grid gotta face the music have to bite the bullet he kicked the bucket he paved the way he’s all over the place he’s on the run he’s the cock of the walk he’s under the weather I call the shots I’m on the fence I’m on the job in the face of fear it’s all the time it’s in the air it’s in the making it’s off the hook it’s on the ground it’s the law of the land just toe the line let’s clear the air let’s just cut to the chase not on the spot off the beaten track on the contrary on the go on the other hand one and the same out of the way over the counter meds seize the day she let the cat out of the bag she made the cut she’s dressed to the nines shooting the breeze state of the art that’s beyond the pale that’s out of the question that’s over the top that’s so out of the blue under the hood we’re on the same page what a pain in the neck you’re on the ball"
     },
     {
       "id": "m092-l5",
@@ -2087,478 +1767,491 @@
       "pdfR2Key": "american-pronunciation/m092/pdf-05-part-five-de-stressed-our-in-phrases.pdf",
       "audioR2Key": "american-pronunciation/m092/05-part-five-de-stressed-our-in-phrases.mp3",
       "audioTitle": "PART FIVE DE STRESSED OUR IN PHRASES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "reduce the pronunciation to a simple “ahr” similar to “are” rather than “ow wer.” This reduction in the",
-        "pronunciation of “our” makes the word quicker and reduces it to one short syllable."
+        "The word “our” is a special function word. Because it is generally unstressed, English speakers tend to reduce the pronunciation to a simple “ahr” similar to “are” rather than “ow wer.” This reduction in the pronunciation of “our” makes the word quicker and reduces it to one short syllable."
       ],
-      "minimalPairs": [
-        {
-          "left": "our",
-          "right": "family"
-        },
-        {
-          "left": "our",
-          "right": "house"
-        }
+      "rulesBn": [
+        "গুরুত্বপূর্ণ শব্দাংশে (Stressed Syllable) কণ্ঠস্বর একটু উঁচু, স্পষ্ট ও দীর্ঘ করুন। আনস্ট্রেসড অংশগুলো দ্রুত ও হালকা করে বলুন যাতে মূল শব্দের ছন্দ ঠিক থাকে।"
       ],
+      "minimalPairs": [],
       "practiceWords": [
-        "our",
-        "family",
-        "house",
-        "ran",
-        "to",
-        "park",
-        "dinner",
-        "at",
-        "place",
-        "apartment",
-        "last",
-        "trip",
-        "first",
-        "dog",
-        "welcome",
-        "home",
-        "eat",
-        "in",
-        "lunchroom",
-        "one",
-        "of",
-        "options",
-        "they’re",
-        "friends",
-        "he’s",
-        "boss",
-        "she’s",
-        "sister",
-        "you’re",
-        "hope",
-        "we’re",
-        "having",
-        "lunch",
-        "you",
-        "helped",
-        "cause",
-        "printer",
-        "is",
-        "broken",
-        "grass",
-        "needs",
-        "cutting",
-        "it’s",
-        "turn",
-        "right"
-      ],
-      "practiceSentences": [
+        "our family",
+        "our house",
+        "ran to our park",
         "drove to our favourite place",
         "go to our friend’s house",
+        "dinner at our place",
+        "at our apartment",
+        "our last trip",
+        "our first dog",
+        "welcome to our home",
+        "eat in our lunchroom",
+        "one of our options",
+        "they’re our friends",
+        "he’s our boss",
+        "she’s our sister",
+        "you’re our last hope",
+        "we’re having our lunch",
+        "you helped our cause",
+        "our printer is broken",
         "our garden is looking great",
+        "our grass needs cutting",
+        "it’s our turn",
+        "it’s our right",
         "our team did great today"
       ],
-      "rawPreview": "De-Stressed “Our”\nThe word “our” is a special function word. Because it is generally unstressed, English speakers tend to\nreduce the pronunciation to a simple “ahr” similar to “are” rather than “ow wer.” This reduction in the\npronunciation of “our” makes the word quicker and reduces it to one short syllable.\nour family\nour house\nran to our park\ndrove to our favourite place\ngo to our friend’s house\ndinner at our place\nat our apartment\nour last trip\nour first dog\nwelcome to our home\neat in our lunchroom\none of our options\nthey’re our friends\nhe’s our boss\nshe’s our sister\nyou’re our last hope\nwe’re having our lunch\nyou helped our cause\nour printer is broken\nour garden is looking great\nour grass needs cutting\nit’s our turn\nit’s our right\nour team did great today",
+      "practiceSentences": [],
+      "rawPreview": "De-Stressed “Our”\nThe word “our” is a special function word. Because it is generally unstressed, English speakers tend to reduce the pronunciation to a simple “ahr” similar to “are” rather than “ow wer.” This reduction in the pronunciation of “our” makes the word quicker and reduces it to one short syllable.\nour family\nour house\nran to our park\ndrove to our favourite place\ngo to our friend’s house\ndinner at our place\nat our apartment\nour last trip\nour first dog\nwelcome to our home\neat in our lunchroom\none of our options\nthey’re our friends\nhe’s our boss\nshe’s our sister\nyou’re our last hope\nwe’re having our lunch\nyou helped our cause\nour printer is broken\nour garden is looking great\nour grass needs cutting\nit’s our turn\nit’s our right\nour team did great today",
       "audioSync": [
         {
-          "t": 1.32,
-          "e": 4.76,
+          "t": 43.31,
+          "e": 47.7,
           "keys": [
-            "pair-0-left",
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 5.36,
-          "e": 8.8,
+          "t": 51.9,
+          "e": 56.14,
           "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 9.4,
-          "e": 12.84,
+          "t": 67.04,
+          "e": 71.25,
           "keys": [
-            "pair-1-left",
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 13.45,
-          "e": 16.88,
-          "keys": [
-            "pair-1-right",
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 17.49,
-          "e": 20.93,
+          "t": 73.79,
+          "e": 76.57,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 21.53,
-          "e": 24.97,
+          "t": 80.7,
+          "e": 82.63,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 25.57,
-          "e": 29.01,
+          "t": 82.88,
+          "e": 84.38,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 29.62,
-          "e": 33.05,
+          "t": 88.44,
+          "e": 92.97,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 33.66,
-          "e": 37.1,
+          "t": 95.15,
+          "e": 99.25,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 37.7,
-          "e": 41.14,
+          "t": 106.08,
+          "e": 107.48,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 41.74,
-          "e": 45.18,
+          "t": 112.34,
+          "e": 113.91,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 45.79,
-          "e": 49.22,
+          "t": 119.03,
+          "e": 120.37,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 49.83,
-          "e": 53.26,
+          "t": 124.34,
+          "e": 125.19,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 53.87,
-          "e": 57.31,
+          "t": 125.22,
+          "e": 128.72,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 57.91,
-          "e": 61.35,
+          "t": 137.16,
+          "e": 137.48,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 61.96,
-          "e": 65.39,
+          "t": 137.51,
+          "e": 141.01,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 66.0,
-          "e": 69.43,
+          "t": 142.66,
+          "e": 146.71,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 70.04,
-          "e": 73.48,
+          "t": 155.52,
+          "e": 156.89,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 74.08,
-          "e": 77.52,
+          "t": 163.17,
+          "e": 163.66,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 78.13,
-          "e": 81.56,
+          "t": 163.69,
+          "e": 167.19,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 82.17,
-          "e": 85.6,
+          "t": 176.99,
+          "e": 178.9,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 86.21,
-          "e": 89.65,
+          "t": 183.82,
+          "e": 185.49,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 90.25,
-          "e": 93.69,
+          "t": 190.89,
+          "e": 191.18,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 94.3,
-          "e": 97.73,
+          "t": 191.21,
+          "e": 194.71,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 98.34,
-          "e": 101.77,
+          "t": 195.31,
+          "e": 199.29,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.26,
+          "e": 5.28,
+          "text": "Our O -U -R.",
+          "kind": "intro"
         },
         {
-          "t": 102.38,
-          "e": 105.82,
-          "keys": [
-            "word-24"
-          ],
-          "tab": "practice"
+          "t": 7.91,
+          "e": 13.11,
+          "text": "The word our is a special function word because it is",
+          "kind": "intro"
         },
         {
-          "t": 106.42,
-          "e": 109.86,
-          "keys": [
-            "word-25"
-          ],
-          "tab": "practice"
+          "t": 13.11,
+          "e": 14.85,
+          "text": "generally unstressed.",
+          "kind": "intro"
         },
         {
-          "t": 110.46,
-          "e": 113.9,
-          "keys": [
-            "word-26"
-          ],
-          "tab": "practice"
+          "t": 15.71,
+          "e": 22.53,
+          "text": "English speakers tend to reduce the pronunciation to a simple R,",
+          "kind": "intro"
         },
         {
-          "t": 114.51,
-          "e": 117.94,
-          "keys": [
-            "word-27"
-          ],
-          "tab": "practice"
+          "t": 23.03,
+          "e": 29.27,
+          "text": "similar to A -R -E rather than our. This reduction in",
+          "kind": "intro"
         },
         {
-          "t": 118.55,
-          "e": 121.99,
-          "keys": [
-            "word-28"
-          ],
-          "tab": "practice"
+          "t": 29.27,
+          "e": 34.87,
+          "text": "the pronunciation of R, O -U -R, makes the word quicker",
+          "kind": "intro"
         },
         {
-          "t": 122.59,
-          "e": 126.03,
-          "keys": [
-            "word-29"
-          ],
-          "tab": "practice"
+          "t": 34.87,
+          "e": 37.97,
+          "text": "and reduces it to one short syllable.",
+          "kind": "intro"
         },
         {
-          "t": 126.63,
-          "e": 130.07,
-          "keys": [
-            "word-30"
-          ],
-          "tab": "practice"
+          "t": 39.77,
+          "e": 40.83,
+          "text": "Let's practice.",
+          "kind": "intro"
         },
         {
-          "t": 130.68,
-          "e": 134.11,
+          "t": 43.84,
+          "e": 49.84,
+          "text": "Our family turns to our family",
+          "kind": "coach",
           "keys": [
-            "word-31"
-          ],
-          "tab": "practice"
+            "word-0"
+          ]
         },
         {
-          "t": 134.72,
-          "e": 138.16,
+          "t": 51.44,
+          "e": 58.92,
+          "text": "and our house turns to our house.",
+          "kind": "coach",
           "keys": [
-            "word-32"
-          ],
-          "tab": "practice"
+            "word-1"
+          ]
         },
         {
-          "t": 138.76,
-          "e": 142.2,
-          "keys": [
-            "word-33"
-          ],
-          "tab": "practice"
+          "t": 62.73,
+          "e": 64.93,
+          "text": "Let's keep going.",
+          "kind": "coach"
         },
         {
-          "t": 142.8,
-          "e": 146.24,
+          "t": 67.75,
+          "e": 69.67,
+          "text": "ran to our park",
+          "kind": "target",
           "keys": [
-            "word-34"
-          ],
-          "tab": "practice"
+            "word-2"
+          ]
         },
         {
-          "t": 146.85,
-          "e": 150.28,
+          "t": 74.03,
+          "e": 76.57,
+          "text": "drove to our favourite place",
+          "kind": "target",
           "keys": [
-            "word-35"
-          ],
-          "tab": "practice"
+            "word-3"
+          ]
         },
         {
-          "t": 150.89,
-          "e": 154.32,
+          "t": 80.83,
+          "e": 82.43,
+          "text": "go to our friend’s house",
+          "kind": "target",
           "keys": [
-            "word-36"
-          ],
-          "tab": "practice"
+            "word-4"
+          ]
         },
         {
-          "t": 154.93,
-          "e": 158.37,
+          "t": 89.47,
+          "e": 90.45,
+          "text": "at our apartment",
+          "kind": "target",
           "keys": [
-            "word-37"
-          ],
-          "tab": "practice"
+            "word-6"
+          ]
         },
         {
-          "t": 158.97,
-          "e": 162.41,
+          "t": 95.45,
+          "e": 96.61,
+          "text": "our last trip",
+          "kind": "target",
           "keys": [
-            "word-38"
-          ],
-          "tab": "practice"
+            "word-7"
+          ]
         },
         {
-          "t": 163.02,
-          "e": 166.45,
-          "keys": [
-            "word-39"
-          ],
-          "tab": "practice"
+          "t": 101.98,
+          "e": 102.42,
+          "text": "Tripp.",
+          "kind": "coach"
         },
         {
-          "t": 167.06,
-          "e": 170.49,
+          "t": 106.3,
+          "e": 107.48,
+          "text": "our first dog",
+          "kind": "target",
           "keys": [
-            "word-40"
-          ],
-          "tab": "practice"
+            "word-8"
+          ]
         },
         {
-          "t": 171.1,
-          "e": 174.54,
+          "t": 112.53,
+          "e": 113.91,
+          "text": "welcome to our home",
+          "kind": "target",
           "keys": [
-            "word-41"
-          ],
-          "tab": "practice"
+            "word-9"
+          ]
         },
         {
-          "t": 175.14,
-          "e": 178.58,
+          "t": 119.09,
+          "e": 120.37,
+          "text": "eat in our lunchroom",
+          "kind": "target",
           "keys": [
-            "word-42"
-          ],
-          "tab": "practice"
+            "word-10"
+          ]
         },
         {
-          "t": 179.19,
-          "e": 182.62,
+          "t": 124.8,
+          "e": 126.1,
+          "text": "they’re our friends",
+          "kind": "target",
           "keys": [
-            "word-43"
-          ],
-          "tab": "practice"
+            "word-12"
+          ]
         },
         {
-          "t": 183.23,
-          "e": 186.66,
-          "keys": [
-            "word-44"
-          ],
-          "tab": "practice"
+          "t": 131.37,
+          "e": 132.59,
+          "text": "There are friends.",
+          "kind": "coach"
         },
         {
-          "t": 187.27,
-          "e": 190.71,
+          "t": 137.23,
+          "e": 138.23,
+          "text": "she’s our sister",
+          "kind": "target",
           "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
+            "word-14"
+          ]
         },
         {
-          "t": 191.31,
-          "e": 194.75,
+          "t": 142.85,
+          "e": 143.99,
+          "text": "you’re our last hope",
+          "kind": "target",
           "keys": [
-            "sent-1"
-          ],
-          "tab": "sentences"
+            "word-15"
+          ]
         },
         {
-          "t": 195.36,
-          "e": 198.79,
-          "keys": [
-            "sent-2"
-          ],
-          "tab": "sentences"
+          "t": 148.21,
+          "e": 151.01,
+          "text": "Your our last hope.",
+          "kind": "coach"
         },
         {
-          "t": 199.4,
-          "e": 202.83,
+          "t": 155.69,
+          "e": 156.89,
+          "text": "we’re having our lunch",
+          "kind": "target",
           "keys": [
-            "sent-3"
-          ],
-          "tab": "sentences"
+            "word-16"
+          ]
+        },
+        {
+          "t": 163.23,
+          "e": 164.61,
+          "text": "our printer is broken",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 170.72,
+          "e": 172.1,
+          "text": "Our printer is broken.",
+          "kind": "coach"
+        },
+        {
+          "t": 177.1,
+          "e": 178.9,
+          "text": "our garden is looking great",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 183.93,
+          "e": 185.49,
+          "text": "our grass needs cutting",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 191.07,
+          "e": 191.97,
+          "text": "it’s our right",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 195.37,
+          "e": 196.69,
+          "text": "our team did great today",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 201.77,
+          "e": 203.53,
+          "text": "Our team did great today.",
+          "kind": "coach"
         }
       ]
     }

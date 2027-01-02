@@ -4,8 +4,8 @@
   "totalPdfs": 374,
   "totalMp3s": 365,
   "totalMp4s": 71,
-  "totalExtractedWords": 9505,
-  "totalExtractedSents": 2704,
+  "totalExtractedWords": 12372,
+  "totalExtractedSents": 2392,
   "freeDemoCount": 3,
   "modules": [
     {
@@ -20,14 +20,14 @@
       "lessonCount": 1,
       "audioCount": 0,
       "videoCount": 0,
-      "wordCount": 6,
-      "sentenceCount": 10,
+      "wordCount": 29,
+      "sentenceCount": 0,
       "sampleWords": [
-        "sh",
-        "ch",
-        "ge",
-        "ng",
-        "oo"
+        "SOUND",
+        "IPA",
+        "SYMBOL",
+        "EXAMPLE",
+        "MOST"
       ]
     },
     {
@@ -43,7 +43,7 @@
       "audioCount": 1,
       "videoCount": 1,
       "wordCount": 47,
-      "sentenceCount": 1,
+      "sentenceCount": 0,
       "sampleWords": [
         "Dan",
         "than",
@@ -64,8 +64,8 @@
       "lessonCount": 11,
       "audioCount": 11,
       "videoCount": 1,
-      "wordCount": 165,
-      "sentenceCount": 57,
+      "wordCount": 110,
+      "sentenceCount": 58,
       "sampleWords": [
         "than",
         "that",
@@ -86,14 +86,14 @@
       "lessonCount": 12,
       "audioCount": 12,
       "videoCount": 1,
-      "wordCount": 377,
-      "sentenceCount": 80,
+      "wordCount": 417,
+      "sentenceCount": 82,
       "sampleWords": [
-        "Minimal",
-        "Pairs",
         "boat",
         "both",
-        "fate"
+        "fate",
+        "faith",
+        "fort"
       ]
     },
     {
@@ -108,14 +108,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 6,
-      "sentenceCount": 3,
+      "wordCount": 5,
+      "sentenceCount": 0,
       "sampleWords": [
         "Thomas",
         "Theresa",
-        "ree",
         "Esther",
-        "Thai"
+        "Thai",
+        "Thyme"
       ]
     },
     {
@@ -130,14 +130,14 @@
       "lessonCount": 14,
       "audioCount": 14,
       "videoCount": 1,
-      "wordCount": 274,
-      "sentenceCount": 40,
+      "wordCount": 271,
+      "sentenceCount": 46,
       "sampleWords": [
-        "vain",
-        "vampire",
-        "vapid",
-        "vapor",
-        "very"
+        "vain vampire",
+        "vapid vapor",
+        "very big vase",
+        "variety of vegetables",
+        "very warm vacation"
       ]
     },
     {
@@ -152,7 +152,7 @@
       "lessonCount": 6,
       "audioCount": 6,
       "videoCount": 1,
-      "wordCount": 116,
+      "wordCount": 70,
       "sentenceCount": 25,
       "sampleWords": [
         "package",
@@ -174,14 +174,14 @@
       "lessonCount": 9,
       "audioCount": 9,
       "videoCount": 1,
-      "wordCount": 160,
-      "sentenceCount": 59,
+      "wordCount": 118,
+      "sentenceCount": 51,
       "sampleWords": [
-        "table",
-        "taco",
-        "take",
-        "talk",
-        "tall"
+        "Release",
+        "the",
+        "air",
+        "after",
+        "each"
       ]
     },
     {
@@ -196,14 +196,14 @@
       "lessonCount": 8,
       "audioCount": 8,
       "videoCount": 1,
-      "wordCount": 140,
-      "sentenceCount": 41,
+      "wordCount": 106,
+      "sentenceCount": 44,
       "sampleWords": [
-        "cold",
-        "cabbage",
-        "cottage",
-        "cabin",
-        "cut"
+        "Release the air after each /k/ sound",
+        "cold cabbage",
+        "cottage cabin",
+        "cut the cactus",
+        "carrot cake"
       ]
     },
     {
@@ -218,8 +218,8 @@
       "lessonCount": 9,
       "audioCount": 9,
       "videoCount": 1,
-      "wordCount": 104,
-      "sentenceCount": 31,
+      "wordCount": 81,
+      "sentenceCount": 30,
       "sampleWords": [
         "knee",
         "knife",
@@ -241,7 +241,7 @@
       "audioCount": 2,
       "videoCount": 0,
       "wordCount": 19,
-      "sentenceCount": 6,
+      "sentenceCount": 7,
       "sampleWords": [
         "nylon",
         "on",
@@ -262,14 +262,14 @@
       "lessonCount": 2,
       "audioCount": 2,
       "videoCount": 2,
-      "wordCount": 48,
-      "sentenceCount": 20,
+      "wordCount": 71,
+      "sentenceCount": 24,
       "sampleWords": [
-        "ban",
-        "bang",
-        "bun",
-        "bung",
-        "chin"
+        "struggle",
+        "with",
+        "adding",
+        "the",
+        "or"
       ]
     },
     {
@@ -284,8 +284,8 @@
       "lessonCount": 5,
       "audioCount": 5,
       "videoCount": 1,
-      "wordCount": 124,
-      "sentenceCount": 19,
+      "wordCount": 172,
+      "sentenceCount": 21,
       "sampleWords": [
         "Aging",
         "Along",
@@ -306,8 +306,8 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 1,
-      "wordCount": 13,
-      "sentenceCount": 3,
+      "wordCount": 15,
+      "sentenceCount": 0,
       "sampleWords": [
         "Often",
         "Person",
@@ -328,14 +328,14 @@
       "lessonCount": 11,
       "audioCount": 11,
       "videoCount": 1,
-      "wordCount": 261,
+      "wordCount": 322,
       "sentenceCount": 20,
       "sampleWords": [
-        "ocean",
-        "parachute",
-        "chauffeur",
-        "champagne",
-        "chalet"
+        "in",
+        "English",
+        "is",
+        "relatively",
+        "straightforward"
       ]
     },
     {
@@ -350,14 +350,14 @@
       "lessonCount": 11,
       "audioCount": 11,
       "videoCount": 1,
-      "wordCount": 345,
-      "sentenceCount": 43,
+      "wordCount": 413,
+      "sentenceCount": 49,
       "sampleWords": [
-        "parachute",
-        "chauffeur",
-        "champagne",
-        "chalet",
-        "chic"
+        "When",
+        "a",
+        "sounds",
+        "like",
+        "parachute"
       ]
     },
     {
@@ -372,14 +372,14 @@
       "lessonCount": 11,
       "audioCount": 11,
       "videoCount": 1,
-      "wordCount": 379,
-      "sentenceCount": 33,
+      "wordCount": 395,
+      "sentenceCount": 41,
       "sampleWords": [
-        "GE",
-        "gel",
-        "gentle",
-        "gem",
-        "general"
+        "word",
+        "spelling",
+        "for",
+        "There",
+        "is"
       ]
     },
     {
@@ -394,8 +394,8 @@
       "lessonCount": 2,
       "audioCount": 2,
       "videoCount": 2,
-      "wordCount": 48,
-      "sentenceCount": 18,
+      "wordCount": 70,
+      "sentenceCount": 21,
       "sampleWords": [
         "rack",
         "whack",
@@ -416,8 +416,8 @@
       "lessonCount": 10,
       "audioCount": 10,
       "videoCount": 1,
-      "wordCount": 320,
-      "sentenceCount": 47,
+      "wordCount": 403,
+      "sentenceCount": 54,
       "sampleWords": [
         "rabbit",
         "race",
@@ -438,8 +438,8 @@
       "lessonCount": 3,
       "audioCount": 3,
       "videoCount": 1,
-      "wordCount": 68,
-      "sentenceCount": 26,
+      "wordCount": 144,
+      "sentenceCount": 24,
       "sampleWords": [
         "race",
         "lace",
@@ -460,8 +460,8 @@
       "lessonCount": 3,
       "audioCount": 3,
       "videoCount": 1,
-      "wordCount": 96,
-      "sentenceCount": 33,
+      "wordCount": 136,
+      "sentenceCount": 37,
       "sampleWords": [
         "after",
         "alert",
@@ -482,8 +482,8 @@
       "lessonCount": 3,
       "audioCount": 3,
       "videoCount": 1,
-      "wordCount": 96,
-      "sentenceCount": 10,
+      "wordCount": 144,
+      "sentenceCount": 14,
       "sampleWords": [
         "alarm",
         "apart",
@@ -504,8 +504,8 @@
       "lessonCount": 3,
       "audioCount": 3,
       "videoCount": 1,
-      "wordCount": 108,
-      "sentenceCount": 21,
+      "wordCount": 139,
+      "sentenceCount": 27,
       "sampleWords": [
         "abort",
         "acorn",
@@ -526,14 +526,14 @@
       "lessonCount": 2,
       "audioCount": 2,
       "videoCount": 1,
-      "wordCount": 55,
-      "sentenceCount": 12,
+      "wordCount": 56,
+      "sentenceCount": 17,
       "sampleWords": [
-        "airplane",
-        "chair",
-        "airing",
-        "it",
-        "out"
+        "airplane chair",
+        "airing it out",
+        "airy space",
+        "asparagus bunch",
+        "asparagus for dinner"
       ]
     },
     {
@@ -548,8 +548,8 @@
       "lessonCount": 3,
       "audioCount": 3,
       "videoCount": 1,
-      "wordCount": 96,
-      "sentenceCount": 13,
+      "wordCount": 120,
+      "sentenceCount": 16,
       "sampleWords": [
         "adhere",
         "beard",
@@ -570,8 +570,8 @@
       "lessonCount": 3,
       "audioCount": 3,
       "videoCount": 1,
-      "wordCount": 98,
-      "sentenceCount": 11,
+      "wordCount": 109,
+      "sentenceCount": 15,
       "sampleWords": [
         "acquire",
         "admire",
@@ -593,7 +593,7 @@
       "audioCount": 1,
       "videoCount": 0,
       "wordCount": 0,
-      "sentenceCount": 17,
+      "sentenceCount": 21,
       "sampleWords": []
     },
     {
@@ -608,14 +608,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 48,
-      "sentenceCount": 12,
+      "wordCount": 72,
+      "sentenceCount": 31,
       "sampleWords": [
+        "Words:",
         "airless",
         "airlift",
         "airline",
-        "barley",
-        "Berlin"
+        "barley"
       ]
     },
     {
@@ -630,8 +630,8 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 25,
-      "sentenceCount": 9,
+      "wordCount": 22,
+      "sentenceCount": 13,
       "sampleWords": [
         "afterward",
         "airwaves",
@@ -652,8 +652,8 @@
       "lessonCount": 2,
       "audioCount": 2,
       "videoCount": 2,
-      "wordCount": 48,
-      "sentenceCount": 16,
+      "wordCount": 72,
+      "sentenceCount": 17,
       "sampleWords": [
         "whoa",
         "low",
@@ -674,8 +674,8 @@
       "lessonCount": 2,
       "audioCount": 2,
       "videoCount": 2,
-      "wordCount": 56,
-      "sentenceCount": 20,
+      "wordCount": 72,
+      "sentenceCount": 22,
       "sampleWords": [
         "no",
         "low",
@@ -696,14 +696,14 @@
       "lessonCount": 13,
       "audioCount": 13,
       "videoCount": 1,
-      "wordCount": 328,
-      "sentenceCount": 82,
+      "wordCount": 472,
+      "sentenceCount": 87,
       "sampleWords": [
-        "lace",
-        "lack",
-        "lady",
-        "ladybug",
-        "laid"
+        "calm",
+        "The",
+        "Sea",
+        "was",
+        "balm"
       ]
     },
     {
@@ -718,14 +718,14 @@
       "lessonCount": 14,
       "audioCount": 14,
       "videoCount": 0,
-      "wordCount": 371,
-      "sentenceCount": 158,
+      "wordCount": 639,
+      "sentenceCount": 123,
       "sampleWords": [
-        "important",
-        "final",
         "ate",
         "a",
-        "bite"
+        "bite",
+        "bye",
+        "date"
       ]
     },
     {
@@ -740,7 +740,7 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 2,
-      "wordCount": 48,
+      "wordCount": 72,
       "sentenceCount": 0,
       "sampleWords": [
         "T",
@@ -762,8 +762,8 @@
       "lessonCount": 7,
       "audioCount": 7,
       "videoCount": 1,
-      "wordCount": 176,
-      "sentenceCount": 36,
+      "wordCount": 208,
+      "sentenceCount": 41,
       "sampleWords": [
         "dad",
         "dance",
@@ -784,8 +784,8 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 48,
-      "sentenceCount": 7,
+      "wordCount": 62,
+      "sentenceCount": 1,
       "sampleWords": [
         "typed",
         "hoped",
@@ -806,8 +806,8 @@
       "lessonCount": 7,
       "audioCount": 7,
       "videoCount": 1,
-      "wordCount": 216,
-      "sentenceCount": 24,
+      "wordCount": 246,
+      "sentenceCount": 20,
       "sampleWords": [
         "vehicle",
         "uh",
@@ -828,8 +828,8 @@
       "lessonCount": 7,
       "audioCount": 7,
       "videoCount": 0,
-      "wordCount": 103,
-      "sentenceCount": 45,
+      "wordCount": 90,
+      "sentenceCount": 54,
       "sampleWords": [
         "one",
         "once",
@@ -850,7 +850,7 @@
       "lessonCount": 9,
       "audioCount": 9,
       "videoCount": 1,
-      "wordCount": 308,
+      "wordCount": 331,
       "sentenceCount": 51,
       "sampleWords": [
         "Zach",
@@ -872,7 +872,7 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 2,
-      "wordCount": 48,
+      "wordCount": 72,
       "sentenceCount": 0,
       "sampleWords": [
         "sip",
@@ -894,14 +894,14 @@
       "lessonCount": 3,
       "audioCount": 3,
       "videoCount": 0,
-      "wordCount": 52,
-      "sentenceCount": 48,
+      "wordCount": 144,
+      "sentenceCount": 46,
       "sampleWords": [
-        "vs",
-        "cab",
-        "cub",
-        "lib",
-        "pub"
+        "is",
+        "ba",
+        "bay",
+        "bee",
+        "bo"
       ]
     },
     {
@@ -916,8 +916,8 @@
       "lessonCount": 3,
       "audioCount": 3,
       "videoCount": 0,
-      "wordCount": 50,
-      "sentenceCount": 11,
+      "wordCount": 78,
+      "sentenceCount": 10,
       "sampleWords": [
         "beep",
         "bee",
@@ -938,8 +938,8 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 48,
-      "sentenceCount": 37,
+      "wordCount": 72,
+      "sentenceCount": 41,
       "sampleWords": [
         "PR",
         "princess",
@@ -960,14 +960,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 1,
-      "wordCount": 48,
-      "sentenceCount": 30,
+      "wordCount": 59,
+      "sentenceCount": 37,
       "sampleWords": [
+        "BL",
         "blade",
         "blue",
         "jeans",
-        "black",
-        "sheep"
+        "black"
       ]
     },
     {
@@ -982,14 +982,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 1,
-      "wordCount": 48,
-      "sentenceCount": 20,
+      "wordCount": 50,
+      "sentenceCount": 25,
       "sampleWords": [
+        "SP",
         "spaghetti",
         "speech",
         "sports",
-        "spider",
-        "speed"
+        "spider"
       ]
     },
     {
@@ -1004,8 +1004,8 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 44,
-      "sentenceCount": 16,
+      "wordCount": 48,
+      "sentenceCount": 17,
       "sampleWords": [
         "strong",
         "strawberry",
@@ -1026,8 +1026,8 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 48,
-      "sentenceCount": 2,
+      "wordCount": 72,
+      "sentenceCount": 1,
       "sampleWords": [
         "best",
         "fast",
@@ -1070,14 +1070,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 40,
-      "sentenceCount": 2,
+      "wordCount": 51,
+      "sentenceCount": 0,
       "sampleWords": [
-        "risked",
-        "turns",
-        "to",
-        "asked",
-        "basked"
+        "Even",
+        "native",
+        "English",
+        "speakers",
+        "often"
       ]
     },
     {
@@ -1092,14 +1092,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 48,
-      "sentenceCount": 14,
+      "wordCount": 17,
+      "sentenceCount": 29,
       "sampleWords": [
-        "add",
-        "these",
-        "numbers",
-        "bald",
-        "thin"
+        "Phrases:",
+        "bird themed",
+        "bold throw",
+        "dad things",
+        "did that"
       ]
     },
     {
@@ -1114,14 +1114,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 19,
-      "sentenceCount": 8,
+      "wordCount": 21,
+      "sentenceCount": 11,
       "sampleWords": [
+        "Words:",
         "bathed",
         "betrothed",
         "breathed",
-        "clothed",
-        "loathed"
+        "clothed"
       ]
     },
     {
@@ -1136,14 +1136,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 1,
-      "wordCount": 19,
-      "sentenceCount": 5,
+      "wordCount": 42,
+      "sentenceCount": 0,
       "sampleWords": [
-        "e",
-        "pretty",
-        "ei",
-        "forfeit",
-        "counterfeit"
+        "I",
+        "than",
+        "of",
+        "the",
+        "bit"
       ]
     },
     {
@@ -1158,7 +1158,7 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 2,
-      "wordCount": 48,
+      "wordCount": 72,
       "sentenceCount": 0,
       "sampleWords": [
         "Bid",
@@ -1180,8 +1180,8 @@
       "lessonCount": 3,
       "audioCount": 3,
       "videoCount": 1,
-      "wordCount": 88,
-      "sentenceCount": 23,
+      "wordCount": 100,
+      "sentenceCount": 31,
       "sampleWords": [
         "if",
         "it",
@@ -1202,8 +1202,8 @@
       "lessonCount": 2,
       "audioCount": 2,
       "videoCount": 0,
-      "wordCount": 52,
-      "sentenceCount": 12,
+      "wordCount": 72,
+      "sentenceCount": 17,
       "sampleWords": [
         "aging",
         "begin",
@@ -1224,14 +1224,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 1,
-      "wordCount": 9,
-      "sentenceCount": 9,
+      "wordCount": 38,
+      "sentenceCount": 2,
       "sampleWords": [
+        "In",
+        "terms",
         "of",
-        "apple",
-        "faster",
-        "plaster",
-        "mat"
+        "spelling",
+        "is"
       ]
     },
     {
@@ -1247,7 +1247,7 @@
       "audioCount": 1,
       "videoCount": 2,
       "wordCount": 27,
-      "sentenceCount": 1,
+      "sentenceCount": 0,
       "sampleWords": [
         "vs",
         "cap",
@@ -1268,8 +1268,8 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 2,
-      "wordCount": 48,
-      "sentenceCount": 1,
+      "wordCount": 72,
+      "sentenceCount": 2,
       "sampleWords": [
         "any",
         "Annie",
@@ -1290,8 +1290,8 @@
       "lessonCount": 3,
       "audioCount": 3,
       "videoCount": 1,
-      "wordCount": 99,
-      "sentenceCount": 19,
+      "wordCount": 135,
+      "sentenceCount": 20,
       "sampleWords": [
         "access",
         "action",
@@ -1312,14 +1312,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 1,
-      "wordCount": 7,
-      "sentenceCount": 4,
+      "wordCount": 24,
+      "sentenceCount": 1,
       "sampleWords": [
-        "au",
-        "as",
-        "in",
-        "aw",
-        "oa"
+        "o",
+        "Most",
+        "common",
+        "spelling",
+        "as"
       ]
     },
     {
@@ -1334,14 +1334,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 2,
-      "wordCount": 36,
+      "wordCount": 34,
       "sentenceCount": 0,
       "sampleWords": [
-        "Minimal",
-        "Pairs",
         "on",
         "own",
-        "not"
+        "not",
+        "note",
+        "rob"
       ]
     },
     {
@@ -1356,8 +1356,8 @@
       "lessonCount": 3,
       "audioCount": 3,
       "videoCount": 1,
-      "wordCount": 96,
-      "sentenceCount": 23,
+      "wordCount": 144,
+      "sentenceCount": 22,
       "sampleWords": [
         "along",
         "applause",
@@ -1378,14 +1378,14 @@
       "lessonCount": 18,
       "audioCount": 17,
       "videoCount": 1,
-      "wordCount": 329,
-      "sentenceCount": 156,
+      "wordCount": 776,
+      "sentenceCount": 23,
       "sampleWords": [
-        "America",
-        "MER",
-        "the",
-        "all",
-        "way"
+        "The",
+        "spelling",
+        "of",
+        "schwa",
+        "or"
       ]
     },
     {
@@ -1401,12 +1401,12 @@
       "audioCount": 1,
       "videoCount": 1,
       "wordCount": 4,
-      "sentenceCount": 5,
+      "sentenceCount": 1,
       "sampleWords": [
-        "oe",
-        "ou",
-        "double",
-        "au"
+        "Most",
+        "Common",
+        "U",
+        "of"
       ]
     },
     {
@@ -1421,14 +1421,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 2,
-      "wordCount": 48,
-      "sentenceCount": 1,
+      "wordCount": 72,
+      "sentenceCount": 0,
       "sampleWords": [
+        "vs",
         "body",
         "buddy",
         "bon",
-        "bun",
-        "Bonnie"
+        "bun"
       ]
     },
     {
@@ -1443,8 +1443,8 @@
       "lessonCount": 3,
       "audioCount": 3,
       "videoCount": 1,
-      "wordCount": 82,
-      "sentenceCount": 41,
+      "wordCount": 105,
+      "sentenceCount": 45,
       "sampleWords": [
         "Because",
         "bug",
@@ -1465,8 +1465,8 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 1,
-      "wordCount": 38,
-      "sentenceCount": 7,
+      "wordCount": 35,
+      "sentenceCount": 0,
       "sampleWords": [
         "bosom",
         "wolf",
@@ -1487,14 +1487,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 1,
-      "wordCount": 25,
+      "wordCount": 23,
       "sentenceCount": 0,
       "sampleWords": [
-        "Minimal",
-        "Pairs",
         "vs",
         "look",
-        "Luke"
+        "Luke",
+        "pull",
+        "pool"
       ]
     },
     {
@@ -1509,14 +1509,14 @@
       "lessonCount": 3,
       "audioCount": 3,
       "videoCount": 1,
-      "wordCount": 94,
-      "sentenceCount": 24,
+      "wordCount": 74,
+      "sentenceCount": 27,
       "sampleWords": [
-        "book",
-        "bosom",
-        "brook",
-        "bull",
-        "bullet"
+        "Pronounce",
+        "with",
+        "protruded",
+        "lips",
+        "book"
       ]
     },
     {
@@ -1531,14 +1531,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 1,
-      "wordCount": 17,
-      "sentenceCount": 7,
+      "wordCount": 54,
+      "sentenceCount": 0,
       "sampleWords": [
-        "baby",
-        "many",
-        "meat",
-        "team",
-        "meet"
+        "Most",
+        "common",
+        "of",
+        "the",
+        "we"
       ]
     },
     {
@@ -1553,14 +1553,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 2,
-      "wordCount": 31,
+      "wordCount": 29,
       "sentenceCount": 0,
       "sampleWords": [
-        "Minimal",
-        "Pairs",
         "vs",
         "teen",
-        "ten"
+        "ten",
+        "heal",
+        "hell"
       ]
     },
     {
@@ -1575,8 +1575,8 @@
       "lessonCount": 5,
       "audioCount": 5,
       "videoCount": 1,
-      "wordCount": 153,
-      "sentenceCount": 26,
+      "wordCount": 200,
+      "sentenceCount": 29,
       "sampleWords": [
         "beam",
         "bean",
@@ -1597,14 +1597,14 @@
       "lessonCount": 5,
       "audioCount": 5,
       "videoCount": 1,
-      "wordCount": 154,
-      "sentenceCount": 32,
+      "wordCount": 234,
+      "sentenceCount": 25,
       "sampleWords": [
-        "bread",
-        "head",
-        "dead",
-        "friend",
-        "said"
+        "The",
+        "most",
+        "typical",
+        "spelling",
+        "for"
       ]
     },
     {
@@ -1619,14 +1619,14 @@
       "lessonCount": 6,
       "audioCount": 6,
       "videoCount": 1,
-      "wordCount": 166,
-      "sentenceCount": 36,
+      "wordCount": 179,
+      "sentenceCount": 27,
       "sampleWords": [
         "as",
         "in",
-        "you",
-        "flu",
-        "fruit"
+        "do",
+        "to",
+        "you"
       ]
     },
     {
@@ -1641,14 +1641,14 @@
       "lessonCount": 5,
       "audioCount": 5,
       "videoCount": 1,
-      "wordCount": 130,
-      "sentenceCount": 39,
+      "wordCount": 194,
+      "sentenceCount": 36,
       "sampleWords": [
         "as",
         "in",
-        "acquire",
-        "alibi",
-        "analyze"
+        "sign",
+        "I",
+        "other"
       ]
     },
     {
@@ -1663,14 +1663,14 @@
       "lessonCount": 6,
       "audioCount": 6,
       "videoCount": 1,
-      "wordCount": 172,
-      "sentenceCount": 25,
+      "wordCount": 252,
+      "sentenceCount": 16,
       "sampleWords": [
-        "vs",
-        "late",
-        "let",
-        "chase",
-        "chess"
+        "Most",
+        "common",
+        "as",
+        "in",
+        "Less"
       ]
     },
     {
@@ -1685,14 +1685,14 @@
       "lessonCount": 5,
       "audioCount": 5,
       "videoCount": 0,
-      "wordCount": 178,
-      "sentenceCount": 63,
+      "wordCount": 234,
+      "sentenceCount": 30,
       "sampleWords": [
+        "Common",
+        "of",
+        "the",
         "as",
-        "in",
-        "note",
-        "robe",
-        "bone"
+        "in"
       ]
     },
     {
@@ -1707,14 +1707,14 @@
       "lessonCount": 5,
       "audioCount": 5,
       "videoCount": 1,
-      "wordCount": 144,
-      "sentenceCount": 29,
+      "wordCount": 200,
+      "sentenceCount": 25,
       "sampleWords": [
-        "Minimal",
-        "Pairs",
-        "bound",
-        "bond",
-        "cloud"
+        "as",
+        "in",
+        "Should",
+        "would",
+        "could"
       ]
     },
     {
@@ -1729,14 +1729,14 @@
       "lessonCount": 5,
       "audioCount": 5,
       "videoCount": 1,
-      "wordCount": 101,
-      "sentenceCount": 13,
+      "wordCount": 100,
+      "sentenceCount": 11,
       "sampleWords": [
-        "vs",
-        "boil",
-        "boy",
-        "coin",
-        "coil"
+        "as",
+        "in",
+        "Take",
+        "some",
+        "time"
       ]
     },
     {
@@ -1752,7 +1752,7 @@
       "audioCount": 1,
       "videoCount": 0,
       "wordCount": 9,
-      "sentenceCount": 5,
+      "sentenceCount": 0,
       "sampleWords": [
         "are",
         "spelled",
@@ -1773,8 +1773,8 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 48,
-      "sentenceCount": 1,
+      "wordCount": 72,
+      "sentenceCount": 0,
       "sampleWords": [
         "accent",
         "address",
@@ -1795,14 +1795,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 48,
-      "sentenceCount": 18,
+      "wordCount": 72,
+      "sentenceCount": 0,
       "sampleWords": [
+        "Silent",
         "bomb",
         "climb",
         "comb",
-        "crumb",
-        "debt"
+        "crumb"
       ]
     },
     {
@@ -1817,9 +1817,15 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 0,
-      "sentenceCount": 11,
-      "sampleWords": []
+      "wordCount": 28,
+      "sentenceCount": 1,
+      "sampleWords": [
+        "In",
+        "English",
+        "there",
+        "are",
+        "a"
+      ]
     },
     {
       "id": "m083",
@@ -1877,13 +1883,9 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 3,
-      "sentenceCount": 3,
-      "sampleWords": [
-        "Pronounced",
-        "as",
-        "cough"
-      ]
+      "wordCount": 0,
+      "sentenceCount": 0,
+      "sampleWords": []
     },
     {
       "id": "m086",
@@ -1897,9 +1899,15 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 0,
-      "sentenceCount": 39,
-      "sampleWords": []
+      "wordCount": 29,
+      "sentenceCount": 6,
+      "sampleWords": [
+        "Asian",
+        "The",
+        "word",
+        "is",
+        "just"
+      ]
     },
     {
       "id": "m087",
@@ -1913,14 +1921,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 5,
-      "sentenceCount": 7,
+      "wordCount": 7,
+      "sentenceCount": 5,
       "sampleWords": [
-        "theory",
+        "laboratory",
         "Pronounced",
+        "theory",
         "favourite",
-        "Catholic",
-        "chocolate"
+        "Catholic"
       ]
     },
     {
@@ -1935,8 +1943,8 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 10,
-      "sentenceCount": 11,
+      "wordCount": 15,
+      "sentenceCount": 6,
       "sampleWords": [
         "average",
         "Pronounced",
@@ -1957,9 +1965,15 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 0,
-      "sentenceCount": 10,
-      "sampleWords": []
+      "wordCount": 7,
+      "sentenceCount": 5,
+      "sampleWords": [
+        "alphabetically",
+        "Pronounced",
+        "accidentally",
+        "actually",
+        "basically"
+      ]
     },
     {
       "id": "m090",
@@ -1973,14 +1987,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 48,
-      "sentenceCount": 37,
+      "wordCount": 72,
+      "sentenceCount": 45,
       "sampleWords": [
+        "Syllabic",
         "cattle",
         "bottle",
         "chemical",
-        "counseling",
-        "couple’s"
+        "counseling"
       ]
     },
     {
@@ -1995,14 +2009,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 21,
+      "wordCount": 22,
       "sentenceCount": 1,
       "sampleWords": [
+        "Syllabic",
         "appreciation",
         "burden",
         "couldn’t",
-        "definitely",
-        "didn’t"
+        "definitely"
       ]
     },
     {
@@ -2017,14 +2031,14 @@
       "lessonCount": 5,
       "audioCount": 5,
       "videoCount": 0,
-      "wordCount": 204,
-      "sentenceCount": 66,
+      "wordCount": 69,
+      "sentenceCount": 41,
       "sampleWords": [
+        "a",
         "an",
         "and",
         "are",
-        "as",
-        "at"
+        "as"
       ]
     },
     {
@@ -2039,14 +2053,12 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 47,
-      "sentenceCount": 34,
+      "wordCount": 3,
+      "sentenceCount": 45,
       "sampleWords": [
         "Content",
         "words",
-        "Function",
-        "Verbs",
-        "State"
+        "Function"
       ]
     },
     {
@@ -2061,14 +2073,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 43,
-      "sentenceCount": 18,
+      "wordCount": 5,
+      "sentenceCount": 31,
       "sampleWords": [
-        "Speak",
-        "of",
-        "the",
-        "devil",
-        "That’s"
+        "Excuse",
+        "Never",
+        "mind",
+        "Thank",
+        "you"
       ]
     },
     {
@@ -2099,8 +2111,8 @@
       "lessonCount": 11,
       "audioCount": 11,
       "videoCount": 0,
-      "wordCount": 272,
-      "sentenceCount": 34,
+      "wordCount": 404,
+      "sentenceCount": 12,
       "sampleWords": [
         "pen",
         "bear",
@@ -2121,14 +2133,14 @@
       "lessonCount": 6,
       "audioCount": 6,
       "videoCount": 0,
-      "wordCount": 6,
-      "sentenceCount": 63,
+      "wordCount": 146,
+      "sentenceCount": 72,
       "sampleWords": [
-        "It’s",
-        "already",
-        "Who",
-        "is",
-        "I’m"
+        "Falling",
+        "Good",
+        "Go",
+        "Rising",
+        "A"
       ]
     },
     {
@@ -2143,9 +2155,15 @@
       "lessonCount": 2,
       "audioCount": 2,
       "videoCount": 0,
-      "wordCount": 0,
-      "sentenceCount": 32,
-      "sampleWords": []
+      "wordCount": 144,
+      "sentenceCount": 9,
+      "sampleWords": [
+        "-",
+        "When",
+        "you",
+        "see",
+        "a"
+      ]
     },
     {
       "id": "m099",
@@ -2159,14 +2177,14 @@
       "lessonCount": 4,
       "audioCount": 4,
       "videoCount": 0,
-      "wordCount": 144,
-      "sentenceCount": 68,
+      "wordCount": 237,
+      "sentenceCount": 36,
       "sampleWords": [
         "Consonants",
         "to",
         "Vowels",
-        "What’s",
-        "Great"
+        "without",
+        "turning"
       ]
     },
     {
@@ -2181,15 +2199,9 @@
       "lessonCount": 2,
       "audioCount": 2,
       "videoCount": 0,
-      "wordCount": 52,
-      "sentenceCount": 36,
-      "sampleWords": [
-        "Next",
-        "year",
-        "nexyear",
-        "Boxed",
-        "wine"
-      ]
+      "wordCount": 0,
+      "sentenceCount": 60,
+      "sampleWords": []
     },
     {
       "id": "m101",
@@ -2203,14 +2215,14 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 10,
-      "sentenceCount": 40,
+      "wordCount": 7,
+      "sentenceCount": 45,
       "sampleWords": [
-        "FULL",
-        "FORM",
-        "CONTRACTION",
-        "EXAMPLES",
-        "Would"
+        "Would",
+        "Have",
+        "Will",
+        "Did",
+        "Are/is"
       ]
     },
     {
@@ -2225,13 +2237,11 @@
       "lessonCount": 1,
       "audioCount": 1,
       "videoCount": 0,
-      "wordCount": 4,
-      "sentenceCount": 27,
+      "wordCount": 2,
+      "sentenceCount": 38,
       "sampleWords": [
-        "am",
-        "definitely",
-        "going",
-        "I’m"
+        "each",
+        "Answer"
       ]
     },
     {
@@ -2246,14 +2256,14 @@
       "lessonCount": 1,
       "audioCount": 0,
       "videoCount": 0,
-      "wordCount": 11,
-      "sentenceCount": 40,
+      "wordCount": 41,
+      "sentenceCount": 33,
       "sampleWords": [
-        "SMALL",
-        "TALK",
+        "SMALL TALK",
         "RESPONDING",
-        "STATEMENTS",
-        "Prioritizing"
+        " Absolutely, I’d love to expand on that…",
+        " Good question. I firmly believe that…",
+        " That’s an important question because…"
       ]
     },
     {
@@ -2268,7 +2278,7 @@
       "lessonCount": 1,
       "audioCount": 0,
       "videoCount": 0,
-      "wordCount": 48,
+      "wordCount": 72,
       "sentenceCount": 0,
       "sampleWords": [
         "beach",
@@ -2290,8 +2300,8 @@
       "lessonCount": 1,
       "audioCount": 0,
       "videoCount": 0,
-      "wordCount": 48,
-      "sentenceCount": 28,
+      "wordCount": 72,
+      "sentenceCount": 0,
       "sampleWords": [
         "ELEVATED",
         "VOCABULARY",
@@ -2312,7 +2322,7 @@
       "lessonCount": 1,
       "audioCount": 0,
       "videoCount": 0,
-      "wordCount": 48,
+      "wordCount": 72,
       "sentenceCount": 40,
       "sampleWords": [
         "Stress",
@@ -2334,8 +2344,8 @@
       "lessonCount": 1,
       "audioCount": 0,
       "videoCount": 0,
-      "wordCount": 48,
-      "sentenceCount": 40,
+      "wordCount": 72,
+      "sentenceCount": 0,
       "sampleWords": [
         "English",
         "Words",
@@ -2356,8 +2366,8 @@
       "lessonCount": 1,
       "audioCount": 0,
       "videoCount": 0,
-      "wordCount": 48,
-      "sentenceCount": 40,
+      "wordCount": 66,
+      "sentenceCount": 45,
       "sampleWords": [
         "Beginning",
         "use",
@@ -2378,13 +2388,14 @@
       "lessonCount": 1,
       "audioCount": 0,
       "videoCount": 0,
-      "wordCount": 4,
-      "sentenceCount": 3,
+      "wordCount": 34,
+      "sentenceCount": 1,
       "sampleWords": [
-        "PRIMARY",
-        "SOUNDS",
-        "SECONDARY",
-        "unstressed"
+        "The",
+        "first",
+        "task",
+        "you",
+        "have"
       ]
     }
   ]

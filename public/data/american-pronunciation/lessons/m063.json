@@ -22,94 +22,256 @@
       "pdfR2Key": "american-pronunciation/m063/pdf-01-part-three-uh-spelling.pdf",
       "audioR2Key": "american-pronunciation/m063/01-part-three-uh-spelling-audio-file-powerpoint-only.mp3",
       "audioTitle": "PART THREE UH SPELLING AUDIO FILE POWERPOINT ONLY",
-      "rules": [],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [
+        "Less Common Spelling: (words to memorize) o “ wonder, son, brother, mother” oe “doesn’t “ ou “young, double, trouble” au “because” a “was, what”"
+      ],
+      "rulesBn": [
+        "এই তালিকার শব্দগুলো মনে রাখুন—কারণ প্রাত্যহিক কথাবার্তায় এগুলোই সবচেয়ে বেশি ব্যবহৃত হয়।"
+      ],
       "minimalPairs": [],
       "practiceWords": [
-        "oe",
-        "ou",
-        "double",
-        "au"
+        "Most",
+        "Common",
+        "U",
+        "of"
       ],
       "practiceSentences": [
-        "U “up” (>90% of spelling)",
-        "o_e “one, none, done, come, some, love, glove, dove”",
-        "Less Common Spelling: (words to memorize)",
-        "o “ wonder, son, brother, mother”",
-        "If words have an “e” at the end, these rule does not apply."
+        "If words have an at the end, these rule does not apply."
       ],
-      "rawPreview": "“UH” /^/ Spelling\nMost Common Spelling:\nU “up” (>90% of spelling)\no_e “one, none, done, come, some, love, glove, dove”\nLess Common Spelling: (words to memorize)\no “ wonder, son, brother, mother”\noe “doesn’t “\nou “young, double, trouble”\nau “because”\na “was, what”\nIf words have an “e” at the end, these rule does not apply.",
+      "rawPreview": "“UH” /^/ Spelling\nMost Common Spelling:\nU “up” (>90% of spelling)\no_e “one, none, done, come, some, love, glove, dove”\nLess Common Spelling: (words to memorize) o “ wonder, son, brother, mother” oe “doesn’t “ ou “young, double, trouble” au “because” a “was, what”\nIf words have an “e” at the end, these rule does not apply.",
       "audioSync": [
         {
-          "t": 3.02,
-          "e": 14.36,
+          "t": 15.46,
+          "e": 18.39,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 16.36,
-          "e": 27.69,
+          "t": 54.79,
+          "e": 56.15,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 29.7,
-          "e": 41.03,
+          "t": 94.28,
+          "e": 95.22,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 43.03,
-          "e": 54.37,
+          "t": 115.49,
+          "e": 117.12,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.18,
+          "e": 1.06,
+          "text": "Ah,",
+          "kind": "intro"
         },
         {
-          "t": 56.37,
-          "e": 67.71,
-          "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
+          "t": 3.26,
+          "e": 3.52,
+          "text": "spelling.",
+          "kind": "intro"
         },
         {
-          "t": 69.71,
-          "e": 81.05,
-          "keys": [
-            "sent-1"
-          ],
-          "tab": "sentences"
+          "t": 7.15,
+          "e": 11.27,
+          "text": "The ah sound is generally spelled to the u, so up",
+          "kind": "intro"
         },
         {
-          "t": 83.05,
-          "e": 94.38,
-          "keys": [
-            "sent-2"
-          ],
-          "tab": "sentences"
+          "t": 11.27,
+          "e": 14.37,
+          "text": "to 90 % of the time it's spelled to the u.",
+          "kind": "intro"
         },
         {
-          "t": 96.38,
-          "e": 107.72,
+          "t": 15.53,
+          "e": 17.85,
+          "text": "If words have an e at the end, this rule does",
+          "kind": "coach",
           "keys": [
-            "sent-3"
-          ],
-          "tab": "sentences"
+            "word-0"
+          ]
         },
         {
-          "t": 109.72,
-          "e": 121.06,
+          "t": 17.85,
+          "e": 18.63,
+          "text": "Most",
+          "kind": "target",
           "keys": [
-            "sent-4"
-          ],
-          "tab": "sentences"
+            "word-0"
+          ]
+        },
+        {
+          "t": 19.59,
+          "e": 20.77,
+          "text": "Oh, with an e event.",
+          "kind": "coach"
+        },
+        {
+          "t": 21.51,
+          "e": 25.23,
+          "text": "Words like one, o -n -e,",
+          "kind": "coach"
+        },
+        {
+          "t": 25.91,
+          "e": 26.55,
+          "text": "none,",
+          "kind": "coach"
+        },
+        {
+          "t": 27.29,
+          "e": 30.53,
+          "text": "n -o -n -e, done,",
+          "kind": "coach"
+        },
+        {
+          "t": 31.33,
+          "e": 32.93,
+          "text": "d -o -n -e,",
+          "kind": "coach"
+        },
+        {
+          "t": 33.87,
+          "e": 35.57,
+          "text": "come, some",
+          "kind": "coach"
+        },
+        {
+          "t": 37.04,
+          "e": 48.72,
+          "text": "love, the love and dove are all pronounced with the neutral",
+          "kind": "coach"
+        },
+        {
+          "t": 48.72,
+          "e": 51.92,
+          "text": "kind of closed job position rather than open.",
+          "kind": "coach"
+        },
+        {
+          "t": 54.98,
+          "e": 56.12,
+          "text": "Common",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 57.18,
+          "e": 60.48,
+          "text": "These are words you will probably have to memorize because the",
+          "kind": "coach"
+        },
+        {
+          "t": 60.48,
+          "e": 66.42,
+          "text": "spelling really doesn't help you much. So the word of any",
+          "kind": "coach"
+        },
+        {
+          "t": 66.42,
+          "e": 70.02,
+          "text": "spelling with O of O ask, this is the a a",
+          "kind": "coach"
+        },
+        {
+          "t": 70.02,
+          "e": 72.64,
+          "text": "a sound as well. Wonder,",
+          "kind": "coach"
+        },
+        {
+          "t": 75.75,
+          "e": 75.75,
+          "text": "sun,",
+          "kind": "coach"
+        },
+        {
+          "t": 77.73,
+          "e": 81.01,
+          "text": "brother and mother.",
+          "kind": "coach"
+        },
+        {
+          "t": 81.67,
+          "e": 86.67,
+          "text": "The O's in these words are the a sound. Neutral teap",
+          "kind": "coach"
+        },
+        {
+          "t": 86.67,
+          "e": 87.37,
+          "text": "together.",
+          "kind": "coach"
+        },
+        {
+          "t": 89.98,
+          "e": 97.82,
+          "text": "O E as in doesn't. O -U as in young,",
+          "kind": "coach",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 99.48,
+          "e": 102.52,
+          "text": "double and trouble.",
+          "kind": "coach"
+        },
+        {
+          "t": 103.74,
+          "e": 109.04,
+          "text": "And A -U in because really strange, but these are just",
+          "kind": "coach"
+        },
+        {
+          "t": 109.04,
+          "e": 110.36,
+          "text": "words to memorize.",
+          "kind": "coach"
+        },
+        {
+          "t": 111.66,
+          "e": 116.44,
+          "text": "We also have a couple A words like, was W -A",
+          "kind": "coach",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 116.44,
+          "e": 118.64,
+          "text": "of",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 119.74,
+          "e": 123.06,
+          "text": "They're both pronounced with the ah sound.",
+          "kind": "coach"
         }
       ]
     }

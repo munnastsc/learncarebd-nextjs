@@ -22,9 +22,17 @@
       "pdfR2Key": "american-pronunciation/m007/pdf-01-part-two-t-initial-words.pdf",
       "audioR2Key": "american-pronunciation/m007/01-part-two-t-initial-words-power-point-audio.mp3",
       "audioTitle": "PART TWO T INITIAL WORDS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
+        "Release",
+        "the",
+        "air",
+        "after",
+        "each",
+        "sound",
         "table",
         "taco",
         "take",
@@ -56,16 +64,54 @@
         "turtle",
         "two"
       ],
-      "practiceSentences": [
-        "Release the air after each /t/ sound"
-      ],
-      "rawPreview": "T Initial Words\nRelease the air after each /t/ sound\ntable\ntaco\ntake\ntalk\ntall\ntaste\nteacher\nteam\nteeth\ntennis\ntiger\ntime\ntired\ntissue\ntoad\ntoast\ntoe\ntongue\ntool\ntooth\ntoothpaste\ntornado\ntortilla\ntouch\ntowel\ntoy",
+      "practiceSentences": [],
+      "rawPreview": "T Initial Words\nRelease the air after each /t/ sound\ntable\ntaco\ntake\ntalk\ntall\ntaste\nteacher\nteam\nteeth\ntennis\ntiger\ntime\ntired\ntissue\ntoad\ntoast\ntoe\ntongue\ntool\ntooth\ntoothpaste\ntornado\ntortilla\ntouch\ntowel\ntoy\ntub\nturkey\nturtle\ntwo",
       "audioSync": [
+        {
+          "t": 3.64,
+          "e": 3.79,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
         {
           "t": 3.64,
           "e": 4.47,
           "keys": [
-            "word-0"
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 4.72,
+          "e": 5.19,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 5.37,
+          "e": 5.84,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 6.02,
+          "e": 6.49,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 6.67,
+          "e": 7.14,
+          "keys": [
+            "word-5"
           ],
           "tab": "practice"
         },
@@ -73,23 +119,23 @@
           "t": 7.57,
           "e": 8.11,
           "keys": [
-            "word-1"
+            "word-6"
           ],
           "tab": "practice"
         },
         {
           "t": 10.34,
-          "e": 10.92,
+          "e": 11.08,
           "keys": [
-            "word-2"
+            "word-7"
           ],
           "tab": "practice"
         },
         {
           "t": 12.91,
-          "e": 13.46,
+          "e": 13.51,
           "keys": [
-            "word-3"
+            "word-8"
           ],
           "tab": "practice"
         },
@@ -97,7 +143,7 @@
           "t": 15.47,
           "e": 16.07,
           "keys": [
-            "word-4"
+            "word-9"
           ],
           "tab": "practice"
         },
@@ -105,39 +151,39 @@
           "t": 17.88,
           "e": 18.41,
           "keys": [
-            "word-5"
+            "word-10"
           ],
           "tab": "practice"
         },
         {
           "t": 20.23,
-          "e": 20.9,
+          "e": 20.92,
           "keys": [
-            "word-6"
+            "word-11"
           ],
           "tab": "practice"
         },
         {
           "t": 22.83,
-          "e": 23.42,
+          "e": 23.61,
           "keys": [
-            "word-7"
+            "word-12"
           ],
           "tab": "practice"
         },
         {
           "t": 25.44,
-          "e": 26.04,
+          "e": 26.18,
           "keys": [
-            "word-8"
+            "word-13"
           ],
           "tab": "practice"
         },
         {
           "t": 28.24,
-          "e": 28.85,
+          "e": 28.9,
           "keys": [
-            "word-9"
+            "word-14"
           ],
           "tab": "practice"
         },
@@ -145,7 +191,7 @@
           "t": 30.79,
           "e": 31.51,
           "keys": [
-            "word-10"
+            "word-15"
           ],
           "tab": "practice"
         },
@@ -153,39 +199,39 @@
           "t": 33.42,
           "e": 34.11,
           "keys": [
-            "word-11"
+            "word-16"
           ],
           "tab": "practice"
         },
         {
           "t": 36.17,
-          "e": 36.85,
+          "e": 37.04,
           "keys": [
-            "word-12"
+            "word-17"
           ],
           "tab": "practice"
         },
         {
           "t": 38.91,
-          "e": 39.63,
+          "e": 39.78,
           "keys": [
-            "word-13"
+            "word-18"
           ],
           "tab": "practice"
         },
         {
           "t": 41.71,
-          "e": 42.26,
+          "e": 42.39,
           "keys": [
-            "word-14"
+            "word-19"
           ],
           "tab": "practice"
         },
         {
           "t": 44.49,
-          "e": 45.21,
+          "e": 45.52,
           "keys": [
-            "word-15"
+            "word-20"
           ],
           "tab": "practice"
         },
@@ -193,31 +239,31 @@
           "t": 47.17,
           "e": 47.93,
           "keys": [
-            "word-16"
+            "word-21"
           ],
           "tab": "practice"
         },
         {
           "t": 49.95,
-          "e": 50.44,
+          "e": 51.1,
           "keys": [
-            "word-17"
+            "word-22"
           ],
           "tab": "practice"
         },
         {
           "t": 52.8,
-          "e": 53.38,
+          "e": 53.52,
           "keys": [
-            "word-18"
+            "word-23"
           ],
           "tab": "practice"
         },
         {
           "t": 55.64,
-          "e": 56.13,
+          "e": 56.2,
           "keys": [
-            "word-19"
+            "word-24"
           ],
           "tab": "practice"
         },
@@ -225,7 +271,7 @@
           "t": 58.42,
           "e": 58.78,
           "keys": [
-            "word-20"
+            "word-25"
           ],
           "tab": "practice"
         },
@@ -233,7 +279,7 @@
           "t": 61.06,
           "e": 61.94,
           "keys": [
-            "word-21"
+            "word-26"
           ],
           "tab": "practice"
         },
@@ -241,7 +287,7 @@
           "t": 63.79,
           "e": 64.69,
           "keys": [
-            "word-22"
+            "word-27"
           ],
           "tab": "practice"
         },
@@ -249,7 +295,7 @@
           "t": 66.52,
           "e": 67.39,
           "keys": [
-            "word-23"
+            "word-28"
           ],
           "tab": "practice"
         },
@@ -257,7 +303,7 @@
           "t": 69.55,
           "e": 70.24,
           "keys": [
-            "word-24"
+            "word-29"
           ],
           "tab": "practice"
         },
@@ -265,31 +311,31 @@
           "t": 72.24,
           "e": 72.9,
           "keys": [
-            "word-25"
+            "word-30"
           ],
           "tab": "practice"
         },
         {
           "t": 75.47,
-          "e": 76.02,
+          "e": 76.1,
           "keys": [
-            "word-26"
+            "word-31"
           ],
           "tab": "practice"
         },
         {
           "t": 78.23,
-          "e": 78.75,
+          "e": 78.98,
           "keys": [
-            "word-27"
+            "word-32"
           ],
           "tab": "practice"
         },
         {
           "t": 81.09,
-          "e": 81.72,
+          "e": 81.92,
           "keys": [
-            "word-28"
+            "word-33"
           ],
           "tab": "practice"
         },
@@ -297,17 +343,217 @@
           "t": 83.94,
           "e": 84.64,
           "keys": [
-            "word-29"
+            "word-34"
           ],
           "tab": "practice"
         },
         {
           "t": 86.96,
-          "e": 87.48,
+          "e": 87.52,
           "keys": [
-            "sent-0"
+            "word-35"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.0,
+          "e": 4.86,
+          "text": "Key words at the beginning.",
+          "kind": "coach",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 7.86,
+          "e": 8.1,
+          "text": "table",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 11.08,
+          "e": 11.08,
+          "text": "taco,",
+          "kind": "coach"
+        },
+        {
+          "t": 13.51,
+          "e": 13.51,
+          "text": "cake,",
+          "kind": "coach"
+        },
+        {
+          "t": 20.68,
+          "e": 20.92,
+          "text": "taste",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 23.61,
+          "e": 23.61,
+          "text": "teacher,",
+          "kind": "coach"
+        },
+        {
+          "t": 25.62,
+          "e": 26.18,
+          "text": "team",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 28.4,
+          "e": 28.9,
+          "text": "teeth",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 33.62,
+          "e": 34.06,
+          "text": "tiger",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 37.04,
+          "e": 37.04,
+          "text": "time,",
+          "kind": "coach"
+        },
+        {
+          "t": 39.78,
+          "e": 39.78,
+          "text": "tired,",
+          "kind": "coach"
+        },
+        {
+          "t": 42.03,
+          "e": 42.39,
+          "text": "tissue",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 44.78,
+          "e": 45.52,
+          "text": "toad",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 47.42,
+          "e": 47.86,
+          "text": "toast",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 50.18,
+          "e": 51.1,
+          "text": "toe",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 53.52,
+          "e": 53.52,
+          "text": "tongue,",
+          "kind": "coach"
+        },
+        {
+          "t": 55.78,
+          "e": 56.2,
+          "text": "tool",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 64.52,
+          "e": 64.52,
+          "text": "tornado,",
+          "kind": "coach"
+        },
+        {
+          "t": 66.82,
+          "e": 67.38,
+          "text": "tortilla",
+          "kind": "target",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 72.58,
+          "e": 72.86,
+          "text": "towel",
+          "kind": "target",
+          "keys": [
+            "word-30"
+          ]
+        },
+        {
+          "t": 75.58,
+          "e": 76.1,
+          "text": "toy",
+          "kind": "target",
+          "keys": [
+            "word-31"
+          ]
+        },
+        {
+          "t": 78.98,
+          "e": 78.98,
+          "text": "cub,",
+          "kind": "coach"
+        },
+        {
+          "t": 81.92,
+          "e": 81.92,
+          "text": "turkey,",
+          "kind": "coach"
+        },
+        {
+          "t": 84.3,
+          "e": 84.52,
+          "text": "turtle",
+          "kind": "target",
+          "keys": [
+            "word-34"
+          ]
+        },
+        {
+          "t": 87.1,
+          "e": 87.52,
+          "text": "two",
+          "kind": "target",
+          "keys": [
+            "word-35"
+          ]
         }
       ]
     },
@@ -317,9 +563,17 @@
       "pdfR2Key": "american-pronunciation/m007/pdf-02-part-two-t-end-words.pdf",
       "audioR2Key": "american-pronunciation/m007/02-part-two-t-end-words-power-point-audio.mp3",
       "audioTitle": "PART TWO T END WORDS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
+        "Release",
+        "the",
+        "air",
+        "after",
+        "each",
+        "sound",
         "bat",
         "boat",
         "boot",
@@ -349,16 +603,62 @@
         "wet",
         "white"
       ],
-      "practiceSentences": [
-        "Release the air after each /t/ sound"
-      ],
-      "rawPreview": "T End Words\nRelease the air after each /t/ sound\nbat\nboat\nboot\ncat\nchocolate\ncoat\ncut\neat\nflashlight\nfoot\nfruit\nget\ngoat\nhat\nhot\nJacket\nkite\nlate\nnot\nparrot\npeanut\npit\nquiet\nright\nsit\nwait",
+      "practiceSentences": [],
+      "rawPreview": "T End Words\nRelease the air after each /t/ sound\nbat\nboat\nboot\ncat\nchocolate\ncoat\ncut\neat\nflashlight\nfoot\nfruit\nget\ngoat\nhat\nhot\nJacket\nkite\nlate\nnot\nparrot\npeanut\npit\nquiet\nright\nsit\nwait\nwet\nwhite",
       "audioSync": [
         {
           "t": 6.32,
-          "e": 6.96,
+          "e": 6.62,
           "keys": [
             "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 6.65,
+          "e": 6.94,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 6.97,
+          "e": 7.27,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 7.3,
+          "e": 7.59,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 7.62,
+          "e": 7.92,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 7.95,
+          "e": 8.24,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 8.27,
+          "e": 8.62,
+          "keys": [
+            "word-6"
           ],
           "tab": "practice"
         },
@@ -366,7 +666,7 @@
           "t": 8.85,
           "e": 9.59,
           "keys": [
-            "word-1"
+            "word-7"
           ],
           "tab": "practice"
         },
@@ -374,7 +674,7 @@
           "t": 11.15,
           "e": 11.89,
           "keys": [
-            "word-2"
+            "word-8"
           ],
           "tab": "practice"
         },
@@ -382,7 +682,7 @@
           "t": 13.67,
           "e": 14.47,
           "keys": [
-            "word-3"
+            "word-9"
           ],
           "tab": "practice"
         },
@@ -390,15 +690,15 @@
           "t": 16.15,
           "e": 17.07,
           "keys": [
-            "word-4"
+            "word-10"
           ],
           "tab": "practice"
         },
         {
           "t": 19.27,
-          "e": 20.02,
+          "e": 20.03,
           "keys": [
-            "word-5"
+            "word-11"
           ],
           "tab": "practice"
         },
@@ -406,15 +706,7 @@
           "t": 21.93,
           "e": 22.22,
           "keys": [
-            "word-6"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 22.53,
-          "e": 22.71,
-          "keys": [
-            "word-7"
+            "word-12"
           ],
           "tab": "practice"
         },
@@ -422,7 +714,7 @@
           "t": 24.57,
           "e": 25.24,
           "keys": [
-            "word-8"
+            "word-13"
           ],
           "tab": "practice"
         },
@@ -430,7 +722,7 @@
           "t": 26.99,
           "e": 28.1,
           "keys": [
-            "word-9"
+            "word-14"
           ],
           "tab": "practice"
         },
@@ -438,7 +730,7 @@
           "t": 29.56,
           "e": 30.35,
           "keys": [
-            "word-10"
+            "word-15"
           ],
           "tab": "practice"
         },
@@ -446,7 +738,15 @@
           "t": 32.01,
           "e": 32.92,
           "keys": [
-            "word-11"
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 33.17,
+          "e": 34.03,
+          "keys": [
+            "word-17"
           ],
           "tab": "practice"
         },
@@ -454,7 +754,7 @@
           "t": 34.62,
           "e": 35.35,
           "keys": [
-            "word-12"
+            "word-18"
           ],
           "tab": "practice"
         },
@@ -462,7 +762,7 @@
           "t": 37.3,
           "e": 38.0,
           "keys": [
-            "word-13"
+            "word-19"
           ],
           "tab": "practice"
         },
@@ -470,15 +770,7 @@
           "t": 39.78,
           "e": 40.54,
           "keys": [
-            "word-14"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 42.4,
-          "e": 43.21,
-          "keys": [
-            "word-15"
+            "word-20"
           ],
           "tab": "practice"
         },
@@ -486,7 +778,7 @@
           "t": 45.52,
           "e": 46.38,
           "keys": [
-            "word-16"
+            "word-21"
           ],
           "tab": "practice"
         },
@@ -494,7 +786,7 @@
           "t": 48.23,
           "e": 48.94,
           "keys": [
-            "word-17"
+            "word-22"
           ],
           "tab": "practice"
         },
@@ -502,7 +794,7 @@
           "t": 50.97,
           "e": 51.72,
           "keys": [
-            "word-18"
+            "word-23"
           ],
           "tab": "practice"
         },
@@ -510,7 +802,7 @@
           "t": 53.89,
           "e": 54.74,
           "keys": [
-            "word-19"
+            "word-24"
           ],
           "tab": "practice"
         },
@@ -518,7 +810,7 @@
           "t": 57.96,
           "e": 58.76,
           "keys": [
-            "word-20"
+            "word-25"
           ],
           "tab": "practice"
         },
@@ -526,7 +818,7 @@
           "t": 60.74,
           "e": 61.64,
           "keys": [
-            "word-21"
+            "word-26"
           ],
           "tab": "practice"
         },
@@ -534,7 +826,7 @@
           "t": 63.6,
           "e": 64.33,
           "keys": [
-            "word-22"
+            "word-27"
           ],
           "tab": "practice"
         },
@@ -542,7 +834,7 @@
           "t": 66.22,
           "e": 67.19,
           "keys": [
-            "word-23"
+            "word-28"
           ],
           "tab": "practice"
         },
@@ -550,7 +842,7 @@
           "t": 69.45,
           "e": 70.3,
           "keys": [
-            "word-24"
+            "word-29"
           ],
           "tab": "practice"
         },
@@ -558,23 +850,23 @@
           "t": 72.51,
           "e": 73.31,
           "keys": [
-            "word-25"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 75.7,
-          "e": 76.4,
-          "keys": [
-            "word-26"
+            "word-30"
           ],
           "tab": "practice"
         },
         {
           "t": 78.43,
-          "e": 79.11,
+          "e": 78.58,
           "keys": [
-            "word-27"
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 78.58,
+          "e": 79.04,
+          "keys": [
+            "word-32"
           ],
           "tab": "practice"
         },
@@ -582,9 +874,155 @@
           "t": 81.12,
           "e": 81.84,
           "keys": [
-            "sent-0"
+            "word-33"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.54,
+          "e": 5.74,
+          "text": "T at the ends of words,",
+          "kind": "intro"
+        },
+        {
+          "t": 9.03,
+          "e": 9.49,
+          "text": "boat",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 10.95,
+          "e": 11.79,
+          "text": "boot",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 16.6,
+          "e": 16.96,
+          "text": "chocolate",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 19.53,
+          "e": 20.03,
+          "text": "coat",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 24.75,
+          "e": 25.21,
+          "text": "eat",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 27.2,
+          "e": 27.74,
+          "text": "flashlight",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 29.74,
+          "e": 30.22,
+          "text": "foot",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 32.75,
+          "e": 32.81,
+          "text": "fruit,",
+          "kind": "coach"
+        },
+        {
+          "t": 34.84,
+          "e": 35.24,
+          "text": "goat",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 37.4,
+          "e": 37.96,
+          "text": "hat",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 45.95,
+          "e": 46.11,
+          "text": "Jacket",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 51.17,
+          "e": 51.69,
+          "text": "late",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 61.26,
+          "e": 61.26,
+          "text": "peanut,",
+          "kind": "coach"
+        },
+        {
+          "t": 70.07,
+          "e": 70.25,
+          "text": "right",
+          "kind": "target",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 78.24,
+          "e": 79.04,
+          "text": "wet",
+          "kind": "target",
+          "keys": [
+            "word-32"
+          ]
+        },
+        {
+          "t": 81.31,
+          "e": 81.51,
+          "text": "white",
+          "kind": "target",
+          "keys": [
+            "word-33"
+          ]
         }
       ]
     },
@@ -594,308 +1032,250 @@
       "pdfR2Key": "american-pronunciation/m007/pdf-03-part-two-t-initial-phrases.pdf",
       "audioR2Key": "american-pronunciation/m007/03-part-two-t-initial-phrases-power-point-audio.mp3",
       "audioTitle": "PART TWO T INITIAL PHRASES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "taco",
-          "right": "Tuesdays"
-        },
-        {
-          "left": "tasty",
-          "right": "toast"
-        },
-        {
-          "left": "tennis",
-          "right": "teacher"
-        },
-        {
-          "left": "tired",
-          "right": "turtle"
-        },
-        {
-          "left": "tea",
-          "right": "time"
-        },
-        {
-          "left": "toy",
-          "right": "turkey"
-        },
-        {
-          "left": "totally",
-          "right": "true"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "table",
-        "for",
-        "two",
-        "taco",
-        "Tuesdays",
-        "takes",
-        "to",
-        "talk",
-        "tasty",
-        "toast",
-        "tennis",
-        "teacher",
-        "tired",
-        "turtle",
-        "touch",
-        "my",
-        "tooth",
-        "tea",
-        "time",
-        "toy",
-        "turkey",
-        "take",
-        "the",
-        "tissue",
-        "totally",
-        "true",
-        "test"
+        "Release the air after each /t/ sound",
+        "table for two",
+        "taco Tuesdays",
+        "takes two to talk",
+        "tasty toast",
+        "tennis teacher",
+        "tired turtle",
+        "touch my tooth",
+        "tea time",
+        "toy turkey",
+        "take the tissue",
+        "totally true",
+        "take the test"
       ],
-      "practiceSentences": [
-        "Release the air after each /t/ sound"
-      ],
+      "practiceSentences": [],
       "rawPreview": "T Initial Phrases\nRelease the air after each /t/ sound\ntable for two\ntaco Tuesdays\ntakes two to talk\ntasty toast\ntennis teacher\ntired turtle\ntouch my tooth\ntea time\ntoy turkey\ntake the tissue\ntotally true\ntake the test",
       "audioSync": [
         {
-          "t": 2.16,
-          "e": 3.91,
-          "keys": [
-            "pair-0-left",
-            "word-3"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 4.21,
-          "e": 5.96,
-          "keys": [
-            "pair-0-right",
-            "word-4"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 6.27,
-          "e": 8.01,
-          "keys": [
-            "pair-1-left",
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 8.32,
-          "e": 10.06,
-          "keys": [
-            "pair-1-right",
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 10.37,
-          "e": 12.12,
-          "keys": [
-            "pair-2-left",
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 12.43,
-          "e": 14.17,
-          "keys": [
-            "pair-2-right",
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 14.48,
-          "e": 16.22,
-          "keys": [
-            "pair-3-left",
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 16.53,
-          "e": 18.28,
-          "keys": [
-            "pair-3-right",
-            "word-13"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 18.59,
-          "e": 20.33,
-          "keys": [
-            "pair-4-left",
-            "word-17"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 20.64,
-          "e": 22.38,
-          "keys": [
-            "pair-4-right",
-            "word-18"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 22.69,
-          "e": 24.44,
-          "keys": [
-            "pair-5-left",
-            "word-19"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 24.75,
-          "e": 26.49,
-          "keys": [
-            "pair-5-right",
-            "word-20"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 26.8,
-          "e": 28.54,
-          "keys": [
-            "pair-6-left",
-            "word-24"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 28.85,
-          "e": 30.6,
-          "keys": [
-            "pair-6-right",
-            "word-25"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 30.9,
-          "e": 32.65,
+          "t": 4.05,
+          "e": 5.27,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 32.96,
-          "e": 34.7,
+          "t": 7.43,
+          "e": 8.66,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 35.01,
-          "e": 36.76,
+          "t": 12.02,
+          "e": 13.7,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 37.06,
-          "e": 38.81,
+          "t": 16.74,
+          "e": 18.36,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 22.86,
+          "e": 24.08,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 27.46,
+          "e": 28.43,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 39.12,
-          "e": 40.86,
+          "t": 31.66,
+          "e": 32.8,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 41.17,
-          "e": 42.92,
+          "t": 36.08,
+          "e": 37.1,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 43.22,
-          "e": 44.97,
+          "t": 40.89,
+          "e": 41.73,
           "keys": [
-            "word-14"
+            "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 45.28,
-          "e": 47.02,
+          "t": 45.43,
+          "e": 46.41,
           "keys": [
-            "word-15"
+            "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 47.33,
-          "e": 49.08,
+          "t": 49.76,
+          "e": 50.74,
           "keys": [
-            "word-16"
+            "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 49.38,
-          "e": 51.13,
+          "t": 54.33,
+          "e": 55.43,
           "keys": [
-            "word-21"
+            "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 51.44,
-          "e": 53.18,
+          "t": 58.56,
+          "e": 59.65,
           "keys": [
-            "word-22"
+            "word-12"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.9,
+          "e": 5.47,
+          "text": "Release the air after each /t/ sound",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
         },
         {
-          "t": 53.49,
-          "e": 55.24,
+          "t": 7.78,
+          "e": 9.0,
+          "text": "table for two",
+          "kind": "target",
           "keys": [
-            "word-23"
-          ],
-          "tab": "practice"
+            "word-1"
+          ]
         },
         {
-          "t": 55.54,
-          "e": 57.29,
+          "t": 12.59,
+          "e": 13.71,
+          "text": "taco Tuesdays",
+          "kind": "target",
           "keys": [
-            "word-26"
-          ],
-          "tab": "practice"
+            "word-2"
+          ]
         },
         {
-          "t": 57.6,
-          "e": 59.34,
+          "t": 17.42,
+          "e": 18.48,
+          "text": "takes two to talk",
+          "kind": "target",
           "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
+            "word-3"
+          ]
+        },
+        {
+          "t": 23.19,
+          "e": 24.07,
+          "text": "tasty toast",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 27.67,
+          "e": 28.49,
+          "text": "tennis teacher",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 31.99,
+          "e": 32.87,
+          "text": "tired turtle",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 36.17,
+          "e": 37.17,
+          "text": "touch my tooth",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 41.23,
+          "e": 41.83,
+          "text": "tea time",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 45.62,
+          "e": 46.34,
+          "text": "toy turkey",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 50.13,
+          "e": 50.79,
+          "text": "take the tissue",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 54.9,
+          "e": 55.6,
+          "text": "totally true",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 58.88,
+          "e": 59.6,
+          "text": "take the test",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
         }
       ]
     },
@@ -905,272 +1285,226 @@
       "pdfR2Key": "american-pronunciation/m007/pdf-04-part-two-t-end-phrases.pdf",
       "audioR2Key": "american-pronunciation/m007/04-part-two-t-end-phrases-power-point-audio.mp3",
       "audioTitle": "PART TWO T END PHRASES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "late",
-          "right": "night"
-        },
-        {
-          "left": "hot",
-          "right": "chocolate"
-        },
-        {
-          "left": "wet",
-          "right": "fruit"
-        },
-        {
-          "left": "white",
-          "right": "goat"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "cat",
-        "in",
-        "the",
-        "hat",
-        "late",
-        "night",
-        "get",
-        "my",
-        "coat",
-        "eat",
-        "peanut",
-        "sit",
-        "and",
-        "wait",
-        "boot",
-        "hot",
-        "chocolate",
-        "cut",
-        "light",
-        "got",
-        "flashlight",
-        "wet",
-        "fruit",
-        "white",
-        "goat"
+        "Release the air after each /t/ sound",
+        "cat in the hat",
+        "late night",
+        "get my coat",
+        "eat the peanut",
+        "sit and wait",
+        "get the boot",
+        "hot chocolate",
+        "cut the light",
+        "got the flashlight",
+        "wet fruit",
+        "white goat"
       ],
-      "practiceSentences": [
-        "Release the air after each /t/ sound"
-      ],
+      "practiceSentences": [],
       "rawPreview": "T End Phrases\nRelease the air after each /t/ sound\ncat in the hat\nlate night\nget my coat\neat the peanut\nsit and wait\nget the boot\nhot chocolate\ncut the light\ngot the flashlight\nwet fruit\nwhite goat",
       "audioSync": [
         {
-          "t": 2.49,
-          "e": 4.1,
-          "keys": [
-            "pair-0-left",
-            "word-4"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 4.39,
-          "e": 6.0,
-          "keys": [
-            "pair-0-right",
-            "word-5"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 6.29,
-          "e": 7.9,
-          "keys": [
-            "pair-1-left",
-            "word-15"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 8.18,
-          "e": 9.8,
-          "keys": [
-            "pair-1-right",
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 10.08,
-          "e": 11.7,
-          "keys": [
-            "pair-2-left",
-            "word-21"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 11.98,
-          "e": 13.59,
-          "keys": [
-            "pair-2-right",
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 13.88,
-          "e": 15.49,
-          "keys": [
-            "pair-3-left",
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 15.78,
-          "e": 17.39,
-          "keys": [
-            "pair-3-right",
-            "word-24"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 17.67,
-          "e": 19.29,
+          "t": 6.67,
+          "e": 6.82,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 19.57,
-          "e": 21.19,
+          "t": 6.67,
+          "e": 8.35,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 21.47,
-          "e": 23.08,
+          "t": 11.22,
+          "e": 12.7,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 23.37,
-          "e": 24.98,
+          "t": 15.63,
+          "e": 18.92,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 25.27,
-          "e": 26.88,
+          "t": 20.02,
+          "e": 21.46,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 24.38,
+          "e": 25.74,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 28.62,
+          "e": 30.08,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 27.16,
-          "e": 28.78,
+          "t": 30.33,
+          "e": 30.48,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 29.06,
-          "e": 30.68,
+          "t": 30.37,
+          "e": 32.72,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 30.96,
-          "e": 32.57,
+          "t": 37.6,
+          "e": 41.71,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 32.86,
-          "e": 34.47,
+          "t": 46.62,
+          "e": 47.8,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 34.76,
-          "e": 36.37,
+          "t": 50.72,
+          "e": 51.84,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.19,
+          "e": 5.79,
+          "text": "tea at the ends of words and phrases.",
+          "kind": "intro"
         },
         {
-          "t": 36.66,
-          "e": 38.27,
+          "t": 6.87,
+          "e": 8.35,
+          "text": "cat in the hat",
+          "kind": "target",
           "keys": [
-            "word-12"
-          ],
-          "tab": "practice"
+            "word-1"
+          ]
         },
         {
-          "t": 38.55,
-          "e": 40.17,
+          "t": 11.04,
+          "e": 12.7,
+          "text": "late night",
+          "kind": "target",
           "keys": [
-            "word-13"
-          ],
-          "tab": "practice"
+            "word-2"
+          ]
         },
         {
-          "t": 40.45,
-          "e": 42.06,
+          "t": 15.42,
+          "e": 17.1,
+          "text": "get my coat",
+          "kind": "target",
           "keys": [
-            "word-14"
-          ],
-          "tab": "practice"
+            "word-3"
+          ]
         },
         {
-          "t": 42.35,
-          "e": 43.96,
+          "t": 20.61,
+          "e": 21.35,
+          "text": "eat the peanut",
+          "kind": "target",
           "keys": [
-            "word-17"
-          ],
-          "tab": "practice"
+            "word-4"
+          ]
         },
         {
-          "t": 44.25,
-          "e": 45.86,
+          "t": 24.92,
+          "e": 25.74,
+          "text": "sit and wait",
+          "kind": "target",
           "keys": [
-            "word-18"
-          ],
-          "tab": "practice"
+            "word-5"
+          ]
         },
         {
-          "t": 46.15,
-          "e": 47.76,
+          "t": 28.8,
+          "e": 30.16,
+          "text": "get the boot",
+          "kind": "target",
           "keys": [
-            "word-19"
-          ],
-          "tab": "practice"
+            "word-6"
+          ]
         },
         {
-          "t": 48.04,
-          "e": 49.66,
-          "keys": [
-            "word-20"
-          ],
-          "tab": "practice"
+          "t": 34.12,
+          "e": 34.52,
+          "text": "Chocolate.",
+          "kind": "coach"
         },
         {
-          "t": 49.94,
-          "e": 51.56,
+          "t": 38.21,
+          "e": 39.05,
+          "text": "got the flashlight",
+          "kind": "target",
           "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
+            "word-9"
+          ]
+        },
+        {
+          "t": 41.61,
+          "e": 43.53,
+          "text": "got the flashlight",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 47.24,
+          "e": 47.8,
+          "text": "wet fruit",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 51.3,
+          "e": 51.74,
+          "text": "white goat",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
         }
       ]
     },
@@ -1180,7 +1514,9 @@
       "pdfR2Key": "american-pronunciation/m007/pdf-05-part-two-t-initial-sentences.pdf",
       "audioR2Key": "american-pronunciation/m007/05-part-two-t-initial-sentences-power-point-audio.mp3",
       "audioTitle": "PART TWO T INITIAL SENTENCES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [],
       "practiceSentences": [
@@ -1207,147 +1543,305 @@
       "audioSync": [
         {
           "t": 3.96,
-          "e": 10.41,
+          "e": 5.26,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 11.54,
-          "e": 17.99,
+          "t": 9.57,
+          "e": 12.2,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 19.13,
-          "e": 25.57,
+          "t": 17.63,
+          "e": 19.9,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 26.71,
-          "e": 33.15,
+          "t": 24.88,
+          "e": 26.98,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 34.29,
-          "e": 40.74,
+          "t": 33.23,
+          "e": 35.4,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 41.87,
-          "e": 48.32,
+          "t": 39.68,
+          "e": 42.31,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 49.46,
-          "e": 55.9,
+          "t": 47.46,
+          "e": 50.08,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 57.04,
-          "e": 63.48,
+          "t": 55.56,
+          "e": 57.63,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 64.62,
-          "e": 71.07,
+          "t": 57.66,
+          "e": 58.52,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 72.2,
-          "e": 78.65,
+          "t": 63.45,
+          "e": 69.07,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 79.79,
-          "e": 86.23,
+          "t": 79.43,
+          "e": 82.27,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 87.37,
-          "e": 93.82,
+          "t": 87.96,
+          "e": 90.82,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 94.95,
-          "e": 101.4,
+          "t": 96.23,
+          "e": 98.73,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 102.54,
-          "e": 108.98,
+          "t": 103.07,
+          "e": 104.89,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
         },
         {
-          "t": 110.12,
-          "e": 116.56,
+          "t": 104.92,
+          "e": 109.82,
           "keys": [
             "sent-14"
           ],
           "tab": "sentences"
         },
         {
-          "t": 117.7,
-          "e": 124.15,
+          "t": 111.58,
+          "e": 115.08,
           "keys": [
             "sent-15"
           ],
           "tab": "sentences"
         },
         {
-          "t": 125.28,
-          "e": 131.73,
+          "t": 128.93,
+          "e": 131.88,
           "keys": [
             "sent-16"
           ],
           "tab": "sentences"
         },
         {
-          "t": 132.87,
-          "e": 139.31,
+          "t": 136.27,
+          "e": 140.45,
           "keys": [
             "sent-17"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.68,
+          "e": 5.74,
+          "text": "Release the air after each /t/ sound",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 10.47,
+          "e": 12.43,
+          "text": "It’s time to hit the tub",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 17.72,
+          "e": 19.9,
+          "text": "Her teeth are tinted yellow",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 25.18,
+          "e": 26.98,
+          "text": "Take the tennis balls away",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 33.32,
+          "e": 35.4,
+          "text": "Tony had two tacos today",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 39.85,
+          "e": 42.31,
+          "text": "The tiger hunted near the tree",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 47.92,
+          "e": 50.08,
+          "text": "Terry was seated at a tiny table",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 55.6,
+          "e": 58.52,
+          "text": "That’s the tenth teacher so far",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 63.47,
+          "e": 66.93,
+          "text": "Try to tell the tiger to stay away",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 72.02,
+          "e": 73.64,
+          "text": "the tiger to stay away.",
+          "kind": "coach"
+        },
+        {
+          "t": 79.56,
+          "e": 82.24,
+          "text": "The tree is too tall for the doorway",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 88.09,
+          "e": 90.81,
+          "text": "She took all the tissues to the trailer",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 96.67,
+          "e": 98.73,
+          "text": "Put toothpaste on your toothbrush",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 103.7,
+          "e": 106.38,
+          "text": "Ted traded ten towels for twenty dollars",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 112.24,
+          "e": 114.74,
+          "text": "Try to keep your tongue near your teeth",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 122.22,
+          "e": 124.26,
+          "text": "I keep your tongue near teeth.",
+          "kind": "coach"
+        },
+        {
+          "t": 129.0,
+          "e": 131.88,
+          "text": "My team lost the final tournament today",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 136.27,
+          "e": 140.45,
+          "text": "She worked so tirelessly that she is truly tired",
+          "kind": "target",
+          "keys": [
+            "sent-17"
+          ]
         }
       ]
     },
@@ -1357,15 +1851,14 @@
       "pdfR2Key": "american-pronunciation/m007/pdf-06-part-two-t-end-sentences.pdf",
       "audioR2Key": "american-pronunciation/m007/06-part-two-t-end-sentences-power-point-audio.mp3",
       "audioTitle": "PART TWO T END SENTENCES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
-      "practiceWords": [
-        "love",
-        "that",
-        "coat"
-      ],
+      "practiceWords": [],
       "practiceSentences": [
         "Release the air after each /t/ sound",
+        "I love that coat",
         "Why is that hat so flat?",
         "The bat ate all of the fruit",
         "He went out to sail on his boat",
@@ -1386,131 +1879,282 @@
       "audioSync": [
         {
           "t": 7.35,
-          "e": 14.39,
+          "e": 7.5,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 15.63,
-          "e": 22.68,
+          "t": 7.35,
+          "e": 9.51,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 23.92,
-          "e": 30.96,
+          "t": 13.33,
+          "e": 17.62,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 32.2,
-          "e": 39.25,
+          "t": 20.56,
+          "e": 22.23,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 40.49,
-          "e": 47.53,
+          "t": 22.26,
+          "e": 27.86,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 48.77,
-          "e": 55.82,
+          "t": 35.01,
+          "e": 37.6,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 57.06,
-          "e": 64.1,
+          "t": 42.31,
+          "e": 45.82,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 65.34,
-          "e": 72.39,
+          "t": 51.52,
+          "e": 54.97,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 73.63,
-          "e": 80.67,
+          "t": 61.35,
+          "e": 64.02,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 81.91,
-          "e": 88.96,
+          "t": 64.05,
+          "e": 68.95,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 90.2,
-          "e": 97.24,
+          "t": 79.45,
+          "e": 82.35,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 98.48,
-          "e": 105.53,
+          "t": 82.38,
+          "e": 88.68,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 106.77,
-          "e": 113.81,
+          "t": 100.5,
+          "e": 104.35,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 115.05,
-          "e": 122.1,
+          "t": 108.58,
+          "e": 111.86,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
         },
         {
-          "t": 123.34,
-          "e": 130.38,
+          "t": 111.89,
+          "e": 118.89,
           "keys": [
             "sent-14"
           ],
           "tab": "sentences"
         },
         {
-          "t": 131.62,
-          "e": 138.67,
+          "t": 125.9,
+          "e": 130.32,
           "keys": [
             "sent-15"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 135.91,
+          "e": 139.91,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 3.06,
+          "e": 5.68,
+          "text": "tea at the end of words in sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 7.4,
+          "e": 9.48,
+          "text": "I love that coat",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 13.42,
+          "e": 15.7,
+          "text": "Why is that hat so flat?",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 20.56,
+          "e": 22.76,
+          "text": "The bat ate all of the fruit",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 28.12,
+          "e": 30.48,
+          "text": "He went out to sail on his boat.",
+          "kind": "coach"
+        },
+        {
+          "t": 35.16,
+          "e": 37.58,
+          "text": "The kite flew to a new height",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 42.5,
+          "e": 45.82,
+          "text": "I put the pit in my pocket for a bit",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 51.69,
+          "e": 54.97,
+          "text": "The cat loves to sleep in that big boot",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 61.49,
+          "e": 64.57,
+          "text": "Why doesn’t the boat float in the moat?",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 69.5,
+          "e": 72.98,
+          "text": "The elephant would only eat one peanut.",
+          "kind": "coach"
+        },
+        {
+          "t": 79.9,
+          "e": 84.52,
+          "text": "I can’t believe that cute rabbit bit his foot",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 90.48,
+          "e": 94.54,
+          "text": "so dark even the flashlight won't work.",
+          "kind": "coach"
+        },
+        {
+          "t": 100.63,
+          "e": 104.35,
+          "text": "She brought a coat and a jacket on the trip",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 108.75,
+          "e": 112.57,
+          "text": "I tried with all my might to turn on the light",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 118.44,
+          "e": 121.32,
+          "text": "The parrot and the rat are afraid of the cat",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 125.9,
+          "e": 130.32,
+          "text": "I walked(t) on the mat to be as quiet as possible",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 135.98,
+          "e": 139.62,
+          "text": "When I wait, I like to sit and chat with strangers",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
         }
       ]
     },
@@ -1520,9 +2164,17 @@
       "pdfR2Key": "american-pronunciation/m007/pdf-07-part-two-t-middle-stressed-words.pdf",
       "audioR2Key": "american-pronunciation/m007/07-part-two-t-middle-stressed-words-power-point-audio.mp3",
       "audioTitle": "PART TWO T MIDDLE STRESSED WORDS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের মাঝখানে (Middle Position) জিহ্বা ও ঠোঁটের নিয়ন্ত্রণ রেখে উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
+        "Release",
+        "the",
+        "air",
+        "after",
+        "each",
+        "sound",
         "anticipate",
         "attack",
         "attain",
@@ -1538,24 +2190,62 @@
         "spectator",
         "uptight"
       ],
-      "practiceSentences": [
-        "Release the air after each /t/ sound"
-      ],
+      "practiceSentences": [],
       "rawPreview": "T Middle Stressed Words\nRelease the air after each /t/ sound\nanticipate\nattack\nattain\nattention\nbaton\nguitar\nhotel\nnineteen\npotato\npretend\nretain\nreturn\nspectator\nuptight",
       "audioSync": [
         {
           "t": 5.1,
-          "e": 7.64,
+          "e": 5.25,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 11.77,
-          "e": 12.91,
+          "t": 5.1,
+          "e": 7.64,
           "keys": [
             "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 7.89,
+          "e": 8.54,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 8.8,
+          "e": 9.45,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 9.71,
+          "e": 10.36,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 10.61,
+          "e": 11.27,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 11.77,
+          "e": 13.0,
+          "keys": [
+            "word-6"
           ],
           "tab": "practice"
         },
@@ -1563,15 +2253,23 @@
           "t": 15.58,
           "e": 16.51,
           "keys": [
-            "word-2"
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 16.76,
+          "e": 18.26,
+          "keys": [
+            "word-8"
           ],
           "tab": "practice"
         },
         {
           "t": 19.25,
-          "e": 20.3,
+          "e": 20.34,
           "keys": [
-            "word-3"
+            "word-9"
           ],
           "tab": "practice"
         },
@@ -1579,7 +2277,7 @@
           "t": 22.88,
           "e": 23.82,
           "keys": [
-            "word-4"
+            "word-10"
           ],
           "tab": "practice"
         },
@@ -1587,7 +2285,7 @@
           "t": 26.61,
           "e": 27.48,
           "keys": [
-            "word-5"
+            "word-11"
           ],
           "tab": "practice"
         },
@@ -1595,7 +2293,7 @@
           "t": 29.77,
           "e": 30.6,
           "keys": [
-            "word-6"
+            "word-12"
           ],
           "tab": "practice"
         },
@@ -1603,7 +2301,7 @@
           "t": 32.38,
           "e": 33.52,
           "keys": [
-            "word-7"
+            "word-13"
           ],
           "tab": "practice"
         },
@@ -1611,7 +2309,7 @@
           "t": 35.24,
           "e": 36.33,
           "keys": [
-            "word-8"
+            "word-14"
           ],
           "tab": "practice"
         },
@@ -1619,7 +2317,7 @@
           "t": 38.69,
           "e": 39.61,
           "keys": [
-            "word-9"
+            "word-15"
           ],
           "tab": "practice"
         },
@@ -1627,15 +2325,15 @@
           "t": 41.59,
           "e": 42.61,
           "keys": [
-            "word-10"
+            "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 44.47,
-          "e": 45.55,
+          "t": 44.01,
+          "e": 45.13,
           "keys": [
-            "word-11"
+            "word-17"
           ],
           "tab": "practice"
         },
@@ -1643,7 +2341,7 @@
           "t": 48.33,
           "e": 49.25,
           "keys": [
-            "word-12"
+            "word-18"
           ],
           "tab": "practice"
         },
@@ -1651,9 +2349,119 @@
           "t": 51.49,
           "e": 52.53,
           "keys": [
-            "word-13"
+            "word-19"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.7,
+          "e": 7.64,
+          "text": "Tea in the middle of words when the syllable is stressed,",
+          "kind": "coach",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 12.54,
+          "e": 13.0,
+          "text": "anticipate",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 15.88,
+          "e": 16.16,
+          "text": "attack",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 19.36,
+          "e": 20.34,
+          "text": "attention",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 23.2,
+          "e": 24.06,
+          "text": "baton",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 26.89,
+          "e": 27.21,
+          "text": "guitar",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 29.52,
+          "e": 30.6,
+          "text": "hotel",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 32.86,
+          "e": 33.42,
+          "text": "nineteen",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 35.96,
+          "e": 37.12,
+          "text": "potato",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 44.01,
+          "e": 45.13,
+          "text": "return",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 48.55,
+          "e": 49.21,
+          "text": "spectator",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 52.12,
+          "e": 52.36,
+          "text": "uptight",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
         }
       ]
     },
@@ -1663,20 +2471,16 @@
       "pdfR2Key": "american-pronunciation/m007/pdf-08-part-two-t-middle-stressed-sentences.pdf",
       "audioR2Key": "american-pronunciation/m007/08-part-two-t-middle-stressed-sentences-power-point-audio.mp3",
       "audioTitle": "PART TWO T MIDDLE STRESSED SENTENCES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের মাঝখানে (Middle Position) জিহ্বা ও ঠোঁটের নিয়ন্ত্রণ রেখে উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
-      "practiceWords": [
-        "Hand",
-        "over",
-        "the",
-        "baton",
-        "Hold",
-        "potatoes",
-        "please"
-      ],
+      "practiceWords": [],
       "practiceSentences": [
         "Release the air after each /t/ sound",
+        "Hand over the baton",
         "I’d love to learn guitar",
+        "Hold the potatoes, please",
         "I hope to attain that degree",
         "I’m staying at this hotel too",
         "I look uptight in this outfit",
@@ -1694,115 +2498,274 @@
       "audioSync": [
         {
           "t": 7.13,
-          "e": 14.28,
+          "e": 9.41,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 15.55,
-          "e": 22.7,
+          "t": 12.51,
+          "e": 14.34,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 23.96,
-          "e": 31.11,
+          "t": 18.16,
+          "e": 20.49,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 32.38,
-          "e": 39.53,
+          "t": 25.62,
+          "e": 29.29,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 40.79,
-          "e": 47.95,
+          "t": 32.4,
+          "e": 34.76,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 49.21,
-          "e": 56.36,
+          "t": 39.85,
+          "e": 44.39,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 57.62,
-          "e": 64.78,
+          "t": 46.78,
+          "e": 48.68,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 66.04,
-          "e": 73.19,
+          "t": 54.04,
+          "e": 56.68,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 74.46,
-          "e": 81.61,
+          "t": 62.12,
+          "e": 63.32,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 82.87,
-          "e": 90.02,
+          "t": 63.35,
+          "e": 66.85,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 91.29,
-          "e": 98.44,
+          "t": 69.31,
+          "e": 75.91,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 99.7,
-          "e": 106.86,
+          "t": 86.04,
+          "e": 89.11,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 108.12,
-          "e": 115.27,
+          "t": 94.11,
+          "e": 96.73,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 116.53,
-          "e": 123.69,
+          "t": 102.8,
+          "e": 106.14,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 111.93,
+          "e": 115.4,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 120.78,
+          "e": 124.95,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 4.62,
+          "e": 9.48,
+          "text": "Tea in the middle of words when the syllable is stressed.",
+          "kind": "coach",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 12.64,
+          "e": 14.3,
+          "text": "Hand over the baton",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 18.26,
+          "e": 20.48,
+          "text": "I’d love to learn guitar",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 25.79,
+          "e": 27.97,
+          "text": "Hold the potatoes, please",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 33.12,
+          "e": 34.9,
+          "text": "I hope to attain that degree",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 40.19,
+          "e": 42.27,
+          "text": "I’m staying at this hotel too",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 47.81,
+          "e": 48.83,
+          "text": "I look uptight in this outfit",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 54.2,
+          "e": 56.58,
+          "text": "I will pretend to be surprised",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 62.13,
+          "e": 64.33,
+          "text": "His colleague was on the attack",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 69.33,
+          "e": 72.59,
+          "text": "Can I get your attention, please?",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 77.04,
+          "e": 79.1,
+          "text": "I get your attention please?",
+          "kind": "coach"
+        },
+        {
+          "t": 86.57,
+          "e": 89.11,
+          "text": "Don’t pretend you don’t have a hat",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 94.31,
+          "e": 96.73,
+          "text": "He’ll be turning nineteen this summer",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 103.04,
+          "e": 106.02,
+          "text": "Look at all of the spectators at the stadium",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 112.3,
+          "e": 115.4,
+          "text": "I’ll need to return the pants I ordered online",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 120.93,
+          "e": 124.77,
+          "text": "I’ll practice so I can retain all of this information",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
         }
       ]
     },
@@ -1812,308 +2775,260 @@
       "pdfR2Key": "american-pronunciation/m007/pdf-09-part-two-silent-t-words.pdf",
       "audioR2Key": "american-pronunciation/m007/09-part-two-silent-t-power-point-audio.mp3",
       "audioTitle": "PART TWO SILENT T POWER POINT AUDIO",
-      "rules": [],
-      "minimalPairs": [
-        {
-          "left": "often",
-          "right": "soften"
-        }
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [
+        "Silent T Words Ending With -STLE apostle bustle castle gristle hustle nestle rustle thistle whistle wrestle",
+        "Silent T Words Ending With -STEN christen glisten listen chasten fasten hasten moisten Silent T Words With -FT often soften",
+        "French Words With a Silent T at the End ballet chalet gourmet rapport ricochet",
+        "Other Words With Silent T: No rules to explain these crazy rogues!"
       ],
+      "rulesBn": [
+        "T নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "T নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "T নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "T নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
+      ],
+      "minimalPairs": [],
       "practiceWords": [
-        "apostle",
-        "bustle",
-        "castle",
-        "gristle",
-        "hustle",
-        "nestle",
-        "rustle",
-        "thistle",
-        "whistle",
-        "wrestle",
-        "christen",
-        "glisten",
-        "listen",
-        "chasten",
-        "fasten",
-        "hasten",
-        "moisten",
-        "often",
-        "soften",
-        "ballet",
-        "chalet",
-        "gourmet",
-        "rapport",
-        "ricochet",
+        "Chestnut",
         "mortgage",
         "Christmas"
       ],
-      "practiceSentences": [
-        "Silent T Words Ending With -STLE",
-        "Silent T Words Ending With -STEN",
-        "Silent T Words With -FT",
-        "French Words With a Silent T at the End",
-        "Other Words With Silent T: No rules to explain these crazy rogues!",
-        "Chestnut (only the first t is silent)"
-      ],
-      "rawPreview": "Silent T\nSilent T Words Ending With -STLE\napostle\nbustle\ncastle\ngristle\nhustle\nnestle\nrustle\nthistle\nwhistle\nwrestle\nSilent T Words Ending With -STEN\nchristen\nglisten\nlisten\nchasten\nfasten\nhasten\nmoisten\nSilent T Words With -FT\noften soften\nFrench Words With a Silent T at the End\nballet\nchalet\ngourmet\nrapport\nricochet",
+      "practiceSentences": [],
+      "rawPreview": "Silent T\nSilent T Words Ending With -STLE apostle bustle castle gristle hustle nestle rustle thistle whistle wrestle\nSilent T Words Ending With -STEN christen glisten listen chasten fasten hasten moisten Silent T Words With -FT often soften\nFrench Words With a Silent T at the End ballet chalet gourmet rapport ricochet\nOther Words With Silent T: No rules to explain these crazy rogues!\nChestnut (only the first t is silent)\nmortgage\nChristmas",
       "audioSync": [
         {
-          "t": 4.68,
-          "e": 7.98,
-          "keys": [
-            "pair-0-left",
-            "word-17"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 8.56,
-          "e": 11.85,
-          "keys": [
-            "pair-0-right",
-            "word-18"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 12.43,
-          "e": 15.73,
+          "t": 115.55,
+          "e": 116.71,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 16.31,
-          "e": 19.61,
+          "t": 124.1,
+          "e": 125.11,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 20.19,
-          "e": 23.48,
+          "t": 127.65,
+          "e": 128.75,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.5,
+          "e": 2.88,
+          "text": "Silence T words",
+          "kind": "intro"
         },
         {
-          "t": 24.07,
-          "e": 27.36,
-          "keys": [
-            "word-3"
-          ],
-          "tab": "practice"
+          "t": 4.35,
+          "e": 9.55,
+          "text": "Silence T words ending with S T L E",
+          "kind": "intro"
         },
         {
-          "t": 27.94,
-          "e": 31.24,
-          "keys": [
-            "word-4"
-          ],
-          "tab": "practice"
+          "t": 10.89,
+          "e": 12.13,
+          "text": "Apostle",
+          "kind": "intro"
         },
         {
-          "t": 31.82,
-          "e": 35.12,
-          "keys": [
-            "word-5"
-          ],
-          "tab": "practice"
+          "t": 14.2,
+          "e": 15.62,
+          "text": "Bessel",
+          "kind": "intro"
         },
         {
-          "t": 35.7,
-          "e": 38.99,
-          "keys": [
-            "word-6"
-          ],
-          "tab": "practice"
+          "t": 17.67,
+          "e": 19.43,
+          "text": "asshole",
+          "kind": "intro"
         },
         {
-          "t": 39.57,
-          "e": 42.87,
-          "keys": [
-            "word-7"
-          ],
-          "tab": "practice"
+          "t": 20.71,
+          "e": 21.69,
+          "text": "Gristle",
+          "kind": "intro"
         },
         {
-          "t": 43.45,
-          "e": 46.75,
-          "keys": [
-            "word-8"
-          ],
-          "tab": "practice"
+          "t": 23.77,
+          "e": 25.51,
+          "text": "Hessel",
+          "kind": "intro"
         },
         {
-          "t": 47.33,
-          "e": 50.62,
-          "keys": [
-            "word-9"
-          ],
-          "tab": "practice"
+          "t": 27.33,
+          "e": 28.97,
+          "text": "Nessel",
+          "kind": "intro"
         },
         {
-          "t": 51.21,
-          "e": 54.5,
-          "keys": [
-            "word-10"
-          ],
-          "tab": "practice"
+          "t": 30.35,
+          "e": 31.61,
+          "text": "Russell",
+          "kind": "intro"
         },
         {
-          "t": 55.08,
-          "e": 58.38,
-          "keys": [
-            "word-11"
-          ],
-          "tab": "practice"
+          "t": 33.59,
+          "e": 35.23,
+          "text": "Sistle",
+          "kind": "intro"
         },
         {
-          "t": 58.96,
-          "e": 62.26,
-          "keys": [
-            "word-12"
-          ],
-          "tab": "practice"
+          "t": 37.31,
+          "e": 38.57,
+          "text": "Whistle",
+          "kind": "intro"
         },
         {
-          "t": 62.84,
-          "e": 66.13,
-          "keys": [
-            "word-13"
-          ],
-          "tab": "practice"
+          "t": 40.46,
+          "e": 41.76,
+          "text": "Russell",
+          "kind": "intro"
         },
         {
-          "t": 66.72,
-          "e": 70.01,
-          "keys": [
-            "word-14"
-          ],
-          "tab": "practice"
+          "t": 43.81,
+          "e": 48.79,
+          "text": "Island T words ending with S T E N",
+          "kind": "intro"
         },
         {
-          "t": 70.59,
-          "e": 73.89,
-          "keys": [
-            "word-15"
-          ],
-          "tab": "practice"
+          "t": 50.58,
+          "e": 52.0,
+          "text": "Chrisan",
+          "kind": "intro"
         },
         {
-          "t": 74.47,
-          "e": 77.76,
-          "keys": [
-            "word-16"
-          ],
-          "tab": "practice"
+          "t": 57.55,
+          "e": 58.25,
+          "text": "Galissan",
+          "kind": "intro"
         },
         {
-          "t": 78.35,
-          "e": 81.64,
-          "keys": [
-            "word-19"
-          ],
-          "tab": "practice"
+          "t": 61.76,
+          "e": 62.52,
+          "text": "Chason",
+          "kind": "intro"
         },
         {
-          "t": 82.22,
-          "e": 85.52,
-          "keys": [
-            "word-20"
-          ],
-          "tab": "practice"
+          "t": 67.6,
+          "e": 68.7,
+          "text": "Tason",
+          "kind": "intro"
         },
         {
-          "t": 86.1,
-          "e": 89.4,
-          "keys": [
-            "word-21"
-          ],
-          "tab": "practice"
+          "t": 70.1,
+          "e": 71.5,
+          "text": "Moison",
+          "kind": "intro"
         },
         {
-          "t": 89.98,
-          "e": 93.27,
-          "keys": [
-            "word-22"
-          ],
-          "tab": "practice"
+          "t": 73.39,
+          "e": 77.29,
+          "text": "Silent T words with S .T.",
+          "kind": "intro"
         },
         {
-          "t": 93.86,
-          "e": 97.15,
-          "keys": [
-            "word-23"
-          ],
-          "tab": "practice"
+          "t": 79.84,
+          "e": 80.64,
+          "text": "Austin",
+          "kind": "intro"
         },
         {
-          "t": 97.73,
-          "e": 101.03,
-          "keys": [
-            "word-24"
-          ],
-          "tab": "practice"
+          "t": 83.17,
+          "e": 84.13,
+          "text": "Sawson",
+          "kind": "intro"
         },
         {
-          "t": 101.61,
-          "e": 104.91,
-          "keys": [
-            "word-25"
-          ],
-          "tab": "practice"
+          "t": 86.43,
+          "e": 90.11,
+          "text": "French words with a silent T at the end",
+          "kind": "intro"
         },
         {
-          "t": 105.49,
-          "e": 108.78,
-          "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
+          "t": 91.59,
+          "e": 92.79,
+          "text": "Ballet",
+          "kind": "intro"
         },
         {
-          "t": 109.36,
-          "e": 112.66,
-          "keys": [
-            "sent-1"
-          ],
-          "tab": "sentences"
+          "t": 94.49,
+          "e": 96.45,
+          "text": "Shallay",
+          "kind": "intro"
         },
         {
-          "t": 113.24,
-          "e": 116.54,
-          "keys": [
-            "sent-2"
-          ],
-          "tab": "sentences"
+          "t": 98.46,
+          "e": 99.34,
+          "text": "Gourmet",
+          "kind": "intro"
         },
         {
-          "t": 117.12,
-          "e": 120.41,
-          "keys": [
-            "sent-3"
-          ],
-          "tab": "sentences"
+          "t": 102.46,
+          "e": 103.22,
+          "text": "Repore,",
+          "kind": "intro"
         },
         {
-          "t": 121.0,
-          "e": 124.29,
-          "keys": [
-            "sent-4"
-          ],
-          "tab": "sentences"
+          "t": 105.17,
+          "e": 105.93,
+          "text": "ricochet.",
+          "kind": "intro"
         },
         {
-          "t": 124.87,
-          "e": 128.17,
+          "t": 108.6,
+          "e": 112.94,
+          "text": "Other words with silent tea. There are no rules to explain",
+          "kind": "intro"
+        },
+        {
+          "t": 112.94,
+          "e": 113.86,
+          "text": "these crazy",
+          "kind": "intro"
+        },
+        {
+          "t": 115.18,
+          "e": 116.7,
+          "text": "Chestnut",
+          "kind": "target",
           "keys": [
-            "sent-5"
-          ],
-          "tab": "sentences"
+            "word-0"
+          ]
+        },
+        {
+          "t": 117.94,
+          "e": 122.2,
+          "text": "Only the first tea is silent. You produce the last one.",
+          "kind": "coach"
+        },
+        {
+          "t": 123.9,
+          "e": 124.74,
+          "text": "mortgage",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 127.86,
+          "e": 127.98,
+          "text": "Christmas",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
         }
       ]
     }

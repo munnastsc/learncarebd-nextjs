@@ -22,27 +22,12 @@
       "pdfR2Key": "american-pronunciation/m043/pdf-01-part-two-l-blends-words-and-sentences-review.pdf",
       "audioR2Key": "american-pronunciation/m043/01-part-two-l-blends-words-and-sentences-review.mp3",
       "audioTitle": "PART TWO L BLENDS WORDS AND SENTENCES REVIEW",
-      "rules": [
-        "I put the blocks on the blanket, but the blanket still blew away",
-        "I won the blue ribbon at the blueberry fair for my amazing blueberry pie",
-        "She played the flute in the flower garden while the florist arranged flowers",
-        "I left my flashlight in Florida by the flat-footed flamingos"
-      ],
-      "minimalPairs": [
-        {
-          "left": "blue",
-          "right": "jeans"
-        },
-        {
-          "left": "black",
-          "right": "sheep"
-        },
-        {
-          "left": "blue",
-          "right": "ribbon"
-        }
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
+        "BL",
         "blade",
         "blue",
         "jeans",
@@ -54,9 +39,7 @@
         "blackberries",
         "blouse",
         "blackbird",
-        "The",
-        "blew",
-        "away",
+        "FL",
         "flag",
         "flamingo",
         "fly",
@@ -66,6 +49,7 @@
         "flashlight",
         "flat",
         "flow",
+        "SL",
         "slide",
         "sleeping",
         "slippers",
@@ -75,6 +59,7 @@
         "slug",
         "slow",
         "slap",
+        "PL",
         "plane",
         "plant",
         "plum",
@@ -84,24 +69,39 @@
         "pluto",
         "plaster",
         "please",
+        "CL",
         "cloud",
         "clear",
         "clap",
         "claw",
         "class",
         "climb",
-        "clouds"
+        "GL",
+        "glare",
+        "glamorous",
+        "glow",
+        "glad",
+        "glass",
+        "glue",
+        "glen",
+        "globe",
+        "gloat"
       ],
       "practiceSentences": [
+        "The blanket blew away",
         "The blackbird flew in the blue sky",
         "He’s the black sheep of the family",
         "She will only wear that black blouse",
         "The knife blade was sharp and black",
         "Those are my favourite pair of blue jeans",
         "Blair loves blackberries and black sweaters",
+        "I put the blocks on the blanket, but the blanket still blew away",
+        "I won the blue ribbon at the blueberry fair for my amazing blueberry pie",
         "Be careful of flash floods",
         "The flag flew high but landed flat on the floor",
         "The floor was flooded, so the fly had nowhere to go",
+        "She played the flute in the flower garden while the florist arranged flowers",
+        "I left my flashlight in Florida by the flat-footed flamingos",
         "Your sleeve is slightly too long",
         "The boy was sleeping with his slippers on",
         "She slid down the slippery slide using a sled",
@@ -113,258 +113,1023 @@
         "She planted the plum tree two years ago",
         "I plan to use the biggest plug on the planet",
         "I used the pliers to do some plumbing around the house",
+        "The clouds were coming",
         "Clearly, the clip was broken",
         "The crowd clapped for the clown",
         "The bear claw was behind clear glass",
         "He dragged clay in the class with his dirty shoes",
         "The climbers climbed the cliff without their climbing gear",
         "Glen glared at his boss",
+        "Glamorous people are glorified",
         "The lanterns glow brightly at night",
         "Gloria was so glad she passed her exams",
         "The glassblower blew beautiful glass bowls",
         "I used clear glue to glue the globe pieces together"
       ],
-      "rawPreview": "L Blend Words & Sentences\nBL Words:\nblade\nblue jeans\nblack sheep\nblocks\nblanket\nblue ribbon\nblackberries\nblouse\nblackbird\nBL Sentences:\nThe blanket blew away\nThe blackbird flew in the blue sky\nHe’s the black sheep of the family\nShe will only wear that black blouse\nThe knife blade was sharp and black\nThose are my favourite pair of blue jeans\nBlair loves blackberries and black sweaters\nI put the blocks on the blanket, but the blanket still blew away\nI won the blue ribbon at the blueberry fair for my amazing blueberry pie\nFL Words:\nflag\nflamingo\nfly\nfloor\nflute\nflower",
+      "rawPreview": "L Blend Words & Sentences\nBL Words:\nblade\nblue jeans\nblack sheep\nblocks\nblanket\nblue ribbon\nblackberries\nblouse\nblackbird\nBL Sentences:\nThe blanket blew away\nThe blackbird flew in the blue sky\nHe’s the black sheep of the family\nShe will only wear that black blouse\nThe knife blade was sharp and black\nThose are my favourite pair of blue jeans\nBlair loves blackberries and black sweaters\nI put the blocks on the blanket, but the blanket still blew away\nI won the blue ribbon at the blueberry fair for my amazing blueberry pie\nFL Words:\nflag\nflamingo\nfly\nfloor\nflute\nflower\nflashlight\nflat\nflow\nFL Sentences:",
       "audioSync": [
         {
-          "t": 8.61,
-          "e": 25.88,
+          "t": 48.83,
+          "e": 51.22,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 28.93,
-          "e": 46.19,
+          "t": 55.41,
+          "e": 59.49,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 49.24,
-          "e": 66.51,
+          "t": 65.04,
+          "e": 67.58,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 69.56,
-          "e": 86.82,
+          "t": 72.41,
+          "e": 75.2,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 89.87,
-          "e": 107.14,
+          "t": 80.14,
+          "e": 82.68,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 110.19,
-          "e": 127.45,
+          "t": 88.93,
+          "e": 92.14,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 130.5,
-          "e": 147.77,
+          "t": 97.73,
+          "e": 101.6,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 150.82,
-          "e": 168.09,
+          "t": 108.95,
+          "e": 110.27,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 171.13,
-          "e": 188.4,
+          "t": 110.3,
+          "e": 120.1,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 191.45,
-          "e": 208.72,
+          "t": 177.95,
+          "e": 180.69,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 211.76,
-          "e": 229.03,
+          "t": 180.72,
+          "e": 187.72,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 232.08,
-          "e": 249.35,
+          "t": 188.43,
+          "e": 197.9,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 252.39,
-          "e": 269.66,
+          "t": 211.73,
+          "e": 221.12,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 272.71,
-          "e": 289.98,
+          "t": 226.61,
+          "e": 229.01,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
         },
         {
-          "t": 293.02,
-          "e": 310.29,
+          "t": 280.9,
+          "e": 283.58,
           "keys": [
             "sent-14"
           ],
           "tab": "sentences"
         },
         {
-          "t": 313.34,
-          "e": 330.61,
+          "t": 288.72,
+          "e": 292.07,
           "keys": [
             "sent-15"
           ],
           "tab": "sentences"
         },
         {
-          "t": 333.66,
-          "e": 350.92,
+          "t": 297.54,
+          "e": 302.34,
           "keys": [
             "sent-16"
           ],
           "tab": "sentences"
         },
         {
-          "t": 353.97,
-          "e": 371.24,
+          "t": 309.24,
+          "e": 310.5,
           "keys": [
             "sent-17"
           ],
           "tab": "sentences"
         },
         {
-          "t": 374.29,
-          "e": 391.55,
+          "t": 310.53,
+          "e": 317.53,
           "keys": [
             "sent-18"
           ],
           "tab": "sentences"
         },
         {
-          "t": 394.6,
-          "e": 411.87,
+          "t": 377.69,
+          "e": 380.59,
           "keys": [
             "sent-19"
           ],
           "tab": "sentences"
         },
         {
-          "t": 414.92,
-          "e": 432.18,
+          "t": 386.98,
+          "e": 389.84,
           "keys": [
             "sent-20"
           ],
           "tab": "sentences"
         },
         {
-          "t": 435.23,
-          "e": 452.5,
+          "t": 396.41,
+          "e": 399.68,
           "keys": [
             "sent-21"
           ],
           "tab": "sentences"
         },
         {
-          "t": 455.55,
-          "e": 472.82,
+          "t": 407.46,
+          "e": 410.92,
           "keys": [
             "sent-22"
           ],
           "tab": "sentences"
         },
         {
-          "t": 475.86,
-          "e": 493.13,
+          "t": 418.37,
+          "e": 419.36,
           "keys": [
             "sent-23"
           ],
           "tab": "sentences"
         },
         {
-          "t": 496.18,
-          "e": 513.45,
+          "t": 419.39,
+          "e": 427.09,
           "keys": [
             "sent-24"
           ],
           "tab": "sentences"
         },
         {
-          "t": 516.49,
-          "e": 533.76,
+          "t": 472.84,
+          "e": 475.12,
           "keys": [
             "sent-25"
           ],
           "tab": "sentences"
         },
         {
-          "t": 536.81,
-          "e": 554.08,
+          "t": 480.05,
+          "e": 482.15,
           "keys": [
             "sent-26"
           ],
           "tab": "sentences"
         },
         {
-          "t": 557.12,
-          "e": 574.39,
+          "t": 487.67,
+          "e": 489.26,
           "keys": [
             "sent-27"
           ],
           "tab": "sentences"
         },
         {
-          "t": 577.44,
-          "e": 594.71,
+          "t": 489.29,
+          "e": 489.99,
           "keys": [
             "sent-28"
           ],
           "tab": "sentences"
         },
         {
-          "t": 597.75,
-          "e": 615.02,
+          "t": 494.98,
+          "e": 502.05,
           "keys": [
             "sent-29"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 503.65,
+          "e": 511.47,
+          "keys": [
+            "sent-30"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 566.05,
+          "e": 569.17,
+          "keys": [
+            "sent-31"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 573.91,
+          "e": 576.35,
+          "keys": [
+            "sent-32"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 582.49,
+          "e": 585.3,
+          "keys": [
+            "sent-33"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 591.41,
+          "e": 595.25,
+          "keys": [
+            "sent-34"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 601.77,
+          "e": 606.01,
+          "keys": [
+            "sent-35"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 613.84,
+          "e": 617.96,
+          "keys": [
+            "sent-36"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 5.42,
+          "e": 7.0,
+          "text": "L -blends",
+          "kind": "intro"
+        },
+        {
+          "t": 8.42,
+          "e": 10.32,
+          "text": "B -L -words",
+          "kind": "intro"
+        },
+        {
+          "t": 12.2,
+          "e": 13.28,
+          "text": "Blade",
+          "kind": "intro"
+        },
+        {
+          "t": 15.52,
+          "e": 17.14,
+          "text": "Blue jeans",
+          "kind": "intro"
+        },
+        {
+          "t": 18.91,
+          "e": 20.35,
+          "text": "Black sheep",
+          "kind": "intro"
+        },
+        {
+          "t": 22.02,
+          "e": 23.2,
+          "text": "Blocks",
+          "kind": "intro"
+        },
+        {
+          "t": 25.67,
+          "e": 26.97,
+          "text": "Blanket",
+          "kind": "intro"
+        },
+        {
+          "t": 28.89,
+          "e": 30.53,
+          "text": "Blue ribbon",
+          "kind": "intro"
+        },
+        {
+          "t": 32.85,
+          "e": 34.31,
+          "text": "Blackberries",
+          "kind": "intro"
+        },
+        {
+          "t": 37.02,
+          "e": 38.34,
+          "text": "Bluffs",
+          "kind": "intro"
+        },
+        {
+          "t": 40.68,
+          "e": 42.32,
+          "text": "Blackbird",
+          "kind": "intro"
+        },
+        {
+          "t": 44.5,
+          "e": 46.6,
+          "text": "B -L -sentences",
+          "kind": "intro"
+        },
+        {
+          "t": 48.62,
+          "e": 51.22,
+          "text": "The blanket blew away",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 55.41,
+          "e": 59.49,
+          "text": "The blackbird flew in the blue sky",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 65.09,
+          "e": 67.57,
+          "text": "He’s the black sheep of the family",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 72.59,
+          "e": 75.15,
+          "text": "She will only wear that black blouse",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 80.2,
+          "e": 82.68,
+          "text": "The knife blade was sharp and black",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 89.02,
+          "e": 92.06,
+          "text": "Those are my favourite pair of blue jeans",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 98.0,
+          "e": 99.64,
+          "text": "Blair loves blackberries and black sweaters",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 100.36,
+          "e": 101.6,
+          "text": "Blair loves blackberries and black sweaters",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 109.2,
+          "e": 113.34,
+          "text": "I won the blue ribbon at the blueberry fair for my amazing blueberry pie",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 113.34,
+          "e": 114.94,
+          "text": "I won the blue ribbon at the blueberry fair for my amazing blueberry pie",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 123.29,
+          "e": 127.79,
+          "text": "won the blue ribbon at the blueberry fair for my amazing",
+          "kind": "coach"
+        },
+        {
+          "t": 127.79,
+          "e": 129.33,
+          "text": "blueberry pie.",
+          "kind": "coach"
+        },
+        {
+          "t": 139.53,
+          "e": 140.23,
+          "text": "El words,",
+          "kind": "coach"
+        },
+        {
+          "t": 142.79,
+          "e": 143.45,
+          "text": "flag,",
+          "kind": "coach"
+        },
+        {
+          "t": 146.15,
+          "e": 147.75,
+          "text": "flamingo,",
+          "kind": "coach"
+        },
+        {
+          "t": 150.44,
+          "e": 150.44,
+          "text": "fly,",
+          "kind": "coach"
+        },
+        {
+          "t": 152.88,
+          "e": 153.62,
+          "text": "floor,",
+          "kind": "coach"
+        },
+        {
+          "t": 163.32,
+          "e": 163.94,
+          "text": "flashlight,",
+          "kind": "coach"
+        },
+        {
+          "t": 166.78,
+          "e": 167.4,
+          "text": "flat,",
+          "kind": "coach"
+        },
+        {
+          "t": 170.17,
+          "e": 170.77,
+          "text": "flow,",
+          "kind": "coach"
+        },
+        {
+          "t": 174.2,
+          "e": 175.68,
+          "text": "SL sentences.",
+          "kind": "coach"
+        },
+        {
+          "t": 178.16,
+          "e": 181.6,
+          "text": "Be careful of flash floods",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 186.5,
+          "e": 190.92,
+          "text": "The floor was flooded, so the fly had nowhere to go",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 199.06,
+          "e": 203.6,
+          "text": "The floor was flooded, so the fly had nowhere to go.",
+          "kind": "coach"
+        },
+        {
+          "t": 212.02,
+          "e": 216.02,
+          "text": "She played the flute in the flower garden while the florist arranged flowers",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 216.02,
+          "e": 217.54,
+          "text": "She played the flute in the flower garden while the florist arranged flowers",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 227.24,
+          "e": 231.84,
+          "text": "I left my flashlight in Florida by the flat-footed flamingos",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 240.7,
+          "e": 242.08,
+          "text": "El words,",
+          "kind": "coach"
+        },
+        {
+          "t": 244.94,
+          "e": 245.52,
+          "text": "slide,",
+          "kind": "coach"
+        },
+        {
+          "t": 248.14,
+          "e": 248.78,
+          "text": "sleeping,",
+          "kind": "coach"
+        },
+        {
+          "t": 251.74,
+          "e": 252.52,
+          "text": "slippers,",
+          "kind": "coach"
+        },
+        {
+          "t": 255.21,
+          "e": 255.81,
+          "text": "sled,",
+          "kind": "coach"
+        },
+        {
+          "t": 258.59,
+          "e": 259.47,
+          "text": "sleeve,",
+          "kind": "coach"
+        },
+        {
+          "t": 265.51,
+          "e": 266.19,
+          "text": "slugs,",
+          "kind": "coach"
+        },
+        {
+          "t": 269.0,
+          "e": 269.54,
+          "text": "slow,",
+          "kind": "coach"
+        },
+        {
+          "t": 272.35,
+          "e": 272.97,
+          "text": "slap,",
+          "kind": "coach"
+        },
+        {
+          "t": 276.36,
+          "e": 277.76,
+          "text": "SL sentences.",
+          "kind": "coach"
+        },
+        {
+          "t": 281.0,
+          "e": 283.58,
+          "text": "Your sleeve is slightly too long",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 288.85,
+          "e": 292.07,
+          "text": "The boy was sleeping with his slippers on",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 297.54,
+          "e": 302.34,
+          "text": "She slid down the slippery slide using a sled",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 309.57,
+          "e": 312.09,
+          "text": "The sloth moved slowly as he passed the slimy slug",
+          "kind": "target",
+          "keys": [
+            "sent-18"
+          ]
+        },
+        {
+          "t": 319.85,
+          "e": 325.67,
+          "text": "The sloth moved slowly as he passed the slimy slug.",
+          "kind": "coach"
+        },
+        {
+          "t": 334.92,
+          "e": 335.48,
+          "text": "P .L.",
+          "kind": "coach"
+        },
+        {
+          "t": 338.69,
+          "e": 339.15,
+          "text": "plane.",
+          "kind": "coach"
+        },
+        {
+          "t": 341.82,
+          "e": 342.48,
+          "text": "plant.",
+          "kind": "coach"
+        },
+        {
+          "t": 345.42,
+          "e": 345.98,
+          "text": "plum.",
+          "kind": "coach"
+        },
+        {
+          "t": 348.78,
+          "e": 349.58,
+          "text": "pliers.",
+          "kind": "coach"
+        },
+        {
+          "t": 352.38,
+          "e": 353.12,
+          "text": "planet.",
+          "kind": "coach"
+        },
+        {
+          "t": 356.38,
+          "e": 356.46,
+          "text": "play.",
+          "kind": "coach"
+        },
+        {
+          "t": 359.53,
+          "e": 360.41,
+          "text": "play. play. play. Pluto.",
+          "kind": "coach"
+        },
+        {
+          "t": 363.37,
+          "e": 364.21,
+          "text": "Aster.",
+          "kind": "coach"
+        },
+        {
+          "t": 366.89,
+          "e": 367.59,
+          "text": "Please.",
+          "kind": "coach"
+        },
+        {
+          "t": 372.56,
+          "e": 373.94,
+          "text": "P .L. sentences.",
+          "kind": "coach"
+        },
+        {
+          "t": 377.86,
+          "e": 380.56,
+          "text": "Please keep playing nicely together",
+          "kind": "target",
+          "keys": [
+            "sent-19"
+          ]
+        },
+        {
+          "t": 387.29,
+          "e": 389.83,
+          "text": "The plane plummeted to the ground",
+          "kind": "target",
+          "keys": [
+            "sent-20"
+          ]
+        },
+        {
+          "t": 396.51,
+          "e": 399.31,
+          "text": "My plant is growing plenty of tomatoes",
+          "kind": "target",
+          "keys": [
+            "sent-21"
+          ]
+        },
+        {
+          "t": 407.56,
+          "e": 410.92,
+          "text": "She planted the plum tree two years ago",
+          "kind": "target",
+          "keys": [
+            "sent-22"
+          ]
+        },
+        {
+          "t": 418.47,
+          "e": 422.75,
+          "text": "I used the pliers to do some plumbing around the house",
+          "kind": "target",
+          "keys": [
+            "sent-24"
+          ]
+        },
+        {
+          "t": 430.68,
+          "e": 435.56,
+          "text": "I used the pliers to do some plumbing around the house.",
+          "kind": "coach"
+        },
+        {
+          "t": 444.78,
+          "e": 445.74,
+          "text": "The L words.",
+          "kind": "coach"
+        },
+        {
+          "t": 455.18,
+          "e": 455.82,
+          "text": "Clap.",
+          "kind": "coach"
+        },
+        {
+          "t": 458.98,
+          "e": 459.4,
+          "text": "Paa.",
+          "kind": "coach"
+        },
+        {
+          "t": 465.32,
+          "e": 466.06,
+          "text": "Climb.",
+          "kind": "coach"
+        },
+        {
+          "t": 469.03,
+          "e": 470.05,
+          "text": "C. L. sentences.",
+          "kind": "coach"
+        },
+        {
+          "t": 473.44,
+          "e": 475.12,
+          "text": "The clouds were coming",
+          "kind": "target",
+          "keys": [
+            "sent-25"
+          ]
+        },
+        {
+          "t": 480.22,
+          "e": 482.1,
+          "text": "Clearly, the clip was broken",
+          "kind": "target",
+          "keys": [
+            "sent-26"
+          ]
+        },
+        {
+          "t": 487.73,
+          "e": 489.99,
+          "text": "The crowd clapped for the clown",
+          "kind": "target",
+          "keys": [
+            "sent-27"
+          ]
+        },
+        {
+          "t": 495.05,
+          "e": 498.21,
+          "text": "He dragged clay in the class with his dirty shoes",
+          "kind": "target",
+          "keys": [
+            "sent-29"
+          ]
+        },
+        {
+          "t": 503.27,
+          "e": 507.43,
+          "text": "The climbers climbed the cliff without their climbing gear",
+          "kind": "target",
+          "keys": [
+            "sent-30"
+          ]
+        },
+        {
+          "t": 514.5,
+          "e": 518.86,
+          "text": "The climbers climbed the cliff without their climbing gear.",
+          "kind": "coach"
+        },
+        {
+          "t": 527.09,
+          "e": 527.65,
+          "text": "G .L.",
+          "kind": "coach"
+        },
+        {
+          "t": 530.74,
+          "e": 530.74,
+          "text": "words.",
+          "kind": "coach"
+        },
+        {
+          "t": 531.48,
+          "e": 532.12,
+          "text": "Glare.",
+          "kind": "coach"
+        },
+        {
+          "t": 534.48,
+          "e": 535.78,
+          "text": "Glamorous.",
+          "kind": "coach"
+        },
+        {
+          "t": 538.36,
+          "e": 539.08,
+          "text": "Glow.",
+          "kind": "coach"
+        },
+        {
+          "t": 541.83,
+          "e": 542.63,
+          "text": "Glad.",
+          "kind": "coach"
+        },
+        {
+          "t": 545.38,
+          "e": 546.06,
+          "text": "Glas.",
+          "kind": "coach"
+        },
+        {
+          "t": 548.71,
+          "e": 549.36,
+          "text": "Glue.",
+          "kind": "coach"
+        },
+        {
+          "t": 552.3,
+          "e": 553.02,
+          "text": "Glenn.",
+          "kind": "coach"
+        },
+        {
+          "t": 555.43,
+          "e": 556.27,
+          "text": "Glove.",
+          "kind": "coach"
+        },
+        {
+          "t": 558.6,
+          "e": 559.28,
+          "text": "Gloat.",
+          "kind": "coach"
+        },
+        {
+          "t": 562.84,
+          "e": 564.16,
+          "text": "Gloat. G .L. Sentences.",
+          "kind": "coach"
+        },
+        {
+          "t": 566.05,
+          "e": 569.17,
+          "text": "Glen glared at his boss",
+          "kind": "target",
+          "keys": [
+            "sent-31"
+          ]
+        },
+        {
+          "t": 574.17,
+          "e": 576.27,
+          "text": "Glamorous people are glorified",
+          "kind": "target",
+          "keys": [
+            "sent-32"
+          ]
+        },
+        {
+          "t": 582.6,
+          "e": 585.3,
+          "text": "The lanterns glow brightly at night",
+          "kind": "target",
+          "keys": [
+            "sent-33"
+          ]
+        },
+        {
+          "t": 591.63,
+          "e": 595.25,
+          "text": "Gloria was so glad she passed her exams",
+          "kind": "target",
+          "keys": [
+            "sent-34"
+          ]
+        },
+        {
+          "t": 601.85,
+          "e": 606.01,
+          "text": "The glassblower blew beautiful glass bowls",
+          "kind": "target",
+          "keys": [
+            "sent-35"
+          ]
+        },
+        {
+          "t": 613.92,
+          "e": 617.96,
+          "text": "I used clear glue to glue the globe pieces together",
+          "kind": "target",
+          "keys": [
+            "sent-36"
+          ]
         }
       ]
     }

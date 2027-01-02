@@ -16,23 +16,20 @@
       "pdfR2Key": "american-pronunciation/m102/pdf-01-part-five-contractions-and-reductions-practice-sentences.pdf",
       "audioR2Key": "american-pronunciation/m102/01-part-five-contractions-and-reductions-practice-sentences.mp3",
       "audioTitle": "PART FIVE CONTRACTIONS AND REDUCTIONS PRACTICE SENTENCES",
-      "rules": [
-        "She did not go to the party, so he should not ask about it",
-        "Carlos would have gone, but he has never been there before",
-        "She would have gone to the movies with him if he had asked her",
-        "It will be cold tonight, so it would be wise if you would bring your jacket"
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
-        "am",
-        "definitely",
-        "going",
-        "I’m"
+        "each",
+        "Answer"
       ],
       "practiceSentences": [
+        "The sentences below are in full form. Try to insert as many reductions and contractions as you can in",
         "Would you like to ride with her? I can not drive. >",
-        "Would ”yuh” like ”tuh” ride with “er”? I “can’t” drive.",
+        "Would ”yuh” like ”tuh” ride with ? I drive.",
         "Sentence Practice: (Answer key below)",
+        "I am definitely going",
         "Send her paperwork to him",
         "I do not know where you have gone!",
         "She has not RSVP’d yet because he will not go with her",
@@ -41,7 +38,15 @@
         "You could have told me you would be going to the store",
         "Who did you bring to the party and where did you go?",
         "He is going to give me his files when they are complete",
+        "She did not go to the party, so he should not ask about it",
+        "Carlos would have gone, but he has never been there before",
+        "She would have gone to the movies with him if he had asked her",
+        "It will be cold tonight, so it would be wise if you would bring your jacket",
+        "It is for her so she could go to the store and buy whatever she would want",
         "We would have finished the report if they had given us the figures we needed",
+        "I wanted you to know that the part I wanted in the play was not the part I got",
+        "I have to make lunch for my daughter, but she has not brought her lunch box home",
+        "I’m definitely going",
         "Send er paperwork to um",
         "I don’t know where you’ve gone!",
         "She hasn’t RSVP’d yet because e won’t go with er",
@@ -56,257 +61,851 @@
         "It’ll be cold tonight, so it’d be wise if you’d bring yer jacket",
         "It’s fer her so she could go tuh thuh store n buy whatever she’d want",
         "We’d have finished thuh report if they’d given us thuh figures we needed",
+        "I wanted yuh duh know that thuh part I wanted in thuh play was not thuh part I got",
         "I have tuh make lunch fer my daughter, but she hasn’t brought er lunch box home"
       ],
-      "rawPreview": "Contractions & Reductions Practice\nThe sentences below are in full form. Try to insert as many reductions and contractions as you can in\neach sentence.\nExample:\nWould you like to ride with her? I can not drive. >\nWould ”yuh” like ”tuh” ride with “er”? I “can’t” drive.\nSentence Practice: (Answer key below)\nI am definitely going\nSend her paperwork to him\nI do not know where you have gone!\nShe has not RSVP’d yet because he will not go with her\nThere is an exam this Thursday. I have got to study!\nWho will bring the tickets and who will be driving?\nYou could have told me you would be going to the store\nWho did you bring to the party and where did you go?\nHe is going to give me his files when they are complete\nShe did not go to the party, so he should not ask about it\nCarlos would have gone, but he has never been there before\nShe would have gone to the movies with him if he had asked her\nIt will be cold tonight, so it would be wise if you would bring your jacket\nIt is for her so she could go to the store and buy whatever she would want\nWe would have finished the report if they had given us the figures we needed\nI wanted you to know that the part I wanted in the play was not the part I got\nI have to make lunch for my daughter, but she has not brought her lunch box home\nAnswer key:\nI’m definitely going\nSend er paperwork to um\nI don’t know where you’ve gone!",
+      "rawPreview": "Contractions & Reductions Practice\nThe sentences below are in full form. Try to insert as many reductions and contractions as you can in\neach sentence.\nExample:\nWould you like to ride with her? I can not drive. >\nWould ”yuh” like ”tuh” ride with “er”? I “can’t” drive.\nSentence Practice: (Answer key below)\nI am definitely going\nSend her paperwork to him\nI do not know where you have gone!\nShe has not RSVP’d yet because he will not go with her\nThere is an exam this Thursday. I have got to study!\nWho will bring the tickets and who will be driving?\nYou could have told me you would be going to the store\nWho did you bring to the party and where did you go?\nHe is going to give me his files when they are complete\nShe did not go to the party, so he should not ask about it\nCarlos would have gone, but he has never been there before\nShe would have gone to the movies with him if he had asked her\nIt will be cold tonight, so it would be wise if you would bring your jacket\nIt is for her so she could go to the store and buy whatever she would want\nWe would have finished the report if they had given us the figures we needed\nI wanted you to know that the part I wanted in the play was not the part I got\nI have to make lunch for my daughter, but she has not brought her lunch box home\nAnswer key:\nI’m definitely going\nSend er paperwork to um\nI don’t know where you’ve gone!\nShe hasn’t RSVP’d yet because e won’t go with er\nThere’s uhn exam this Thursday. I’ve got tuh study!\nWho’ll bring thuh tickets n who’ll be driving?\nYuh could’ve told me you’d be going tuh thuh store",
       "audioSync": [
         {
-          "t": 9.07,
-          "e": 22.02,
+          "t": 16.43,
+          "e": 16.93,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 24.31,
-          "e": 37.26,
+          "t": 17.18,
+          "e": 17.33,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 39.55,
-          "e": 52.5,
-          "keys": [
-            "word-2"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 54.79,
-          "e": 67.75,
-          "keys": [
-            "word-3"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 70.03,
-          "e": 82.99,
+          "t": 17.22,
+          "e": 24.63,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 85.27,
-          "e": 98.23,
+          "t": 29.2,
+          "e": 35.95,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 100.51,
-          "e": 113.47,
+          "t": 37.35,
+          "e": 40.99,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 115.75,
-          "e": 128.71,
+          "t": 41.24,
+          "e": 42.74,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 130.99,
-          "e": 143.95,
+          "t": 47.43,
+          "e": 51.28,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 146.23,
-          "e": 159.19,
+          "t": 60.37,
+          "e": 64.0,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 161.47,
-          "e": 174.43,
+          "t": 69.4,
+          "e": 76.24,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 176.71,
-          "e": 189.67,
+          "t": 94.82,
+          "e": 103.45,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 191.95,
-          "e": 204.91,
+          "t": 111.94,
+          "e": 121.0,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 207.19,
-          "e": 220.15,
+          "t": 146.63,
+          "e": 154.29,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 222.43,
-          "e": 235.39,
+          "t": 167.17,
+          "e": 175.58,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 237.67,
-          "e": 250.63,
+          "t": 205.51,
+          "e": 213.94,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 252.92,
-          "e": 265.87,
+          "t": 233.59,
+          "e": 235.98,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 268.16,
-          "e": 281.11,
+          "t": 244.16,
+          "e": 247.62,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
         },
         {
-          "t": 283.4,
-          "e": 296.35,
+          "t": 247.87,
+          "e": 248.02,
           "keys": [
             "sent-14"
           ],
           "tab": "sentences"
         },
         {
-          "t": 298.64,
-          "e": 311.59,
+          "t": 247.91,
+          "e": 249.08,
           "keys": [
             "sent-15"
           ],
           "tab": "sentences"
         },
         {
-          "t": 313.88,
-          "e": 326.83,
+          "t": 249.33,
+          "e": 249.48,
           "keys": [
             "sent-16"
           ],
           "tab": "sentences"
         },
         {
-          "t": 329.12,
-          "e": 342.07,
+          "t": 249.37,
+          "e": 249.56,
           "keys": [
             "sent-17"
           ],
           "tab": "sentences"
         },
         {
-          "t": 344.36,
-          "e": 357.31,
+          "t": 249.81,
+          "e": 250.34,
           "keys": [
             "sent-18"
           ],
           "tab": "sentences"
         },
         {
-          "t": 359.6,
-          "e": 372.55,
+          "t": 250.55,
+          "e": 251.08,
           "keys": [
             "sent-19"
           ],
           "tab": "sentences"
         },
         {
-          "t": 374.84,
-          "e": 387.79,
+          "t": 251.28,
+          "e": 251.82,
           "keys": [
             "sent-20"
           ],
           "tab": "sentences"
         },
         {
-          "t": 390.08,
-          "e": 403.03,
+          "t": 252.02,
+          "e": 252.55,
           "keys": [
             "sent-21"
           ],
           "tab": "sentences"
         },
         {
-          "t": 405.32,
-          "e": 418.27,
+          "t": 252.76,
+          "e": 253.29,
           "keys": [
             "sent-22"
           ],
           "tab": "sentences"
         },
         {
-          "t": 420.56,
-          "e": 433.51,
+          "t": 253.5,
+          "e": 254.03,
           "keys": [
             "sent-23"
           ],
           "tab": "sentences"
         },
         {
-          "t": 435.8,
-          "e": 448.75,
+          "t": 254.24,
+          "e": 254.77,
           "keys": [
             "sent-24"
           ],
           "tab": "sentences"
         },
         {
-          "t": 451.04,
-          "e": 463.99,
+          "t": 254.97,
+          "e": 255.5,
           "keys": [
             "sent-25"
           ],
           "tab": "sentences"
         },
         {
-          "t": 466.28,
-          "e": 479.23,
+          "t": 255.71,
+          "e": 256.24,
           "keys": [
             "sent-26"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 256.45,
+          "e": 256.98,
+          "keys": [
+            "sent-27"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 257.19,
+          "e": 257.72,
+          "keys": [
+            "sent-28"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 257.92,
+          "e": 258.45,
+          "keys": [
+            "sent-29"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 258.91,
+          "e": 262.74,
+          "keys": [
+            "sent-30"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 270.49,
+          "e": 274.32,
+          "keys": [
+            "sent-31"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 292.45,
+          "e": 296.6,
+          "keys": [
+            "sent-32"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 320.36,
+          "e": 324.73,
+          "keys": [
+            "sent-33"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 354.78,
+          "e": 360.48,
+          "keys": [
+            "sent-34"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 388.84,
+          "e": 394.48,
+          "keys": [
+            "sent-35"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 425.92,
+          "e": 439.53,
+          "keys": [
+            "sent-36"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 448.0,
+          "e": 460.18,
+          "keys": [
+            "sent-37"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.59,
+          "e": 3.87,
+          "text": "Let's do a little more practice at the sentence level to",
+          "kind": "intro"
+        },
+        {
+          "t": 3.87,
+          "e": 7.59,
+          "text": "get yourself used to the contractions and reductions in speech.",
+          "kind": "intro"
+        },
+        {
+          "t": 9.19,
+          "e": 13.99,
+          "text": "The sentences below are in full form. Try to insert as",
+          "kind": "intro"
+        },
+        {
+          "t": 13.99,
+          "e": 17.15,
+          "text": "many reductions in contractions as you can in each sentence.",
+          "kind": "coach",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 17.91,
+          "e": 20.53,
+          "text": "The sentences below are in full form. Try to insert as many reductions and contractions as you can in",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 20.53,
+          "e": 21.93,
+          "text": "The sentences below are in full form. Try to insert as many reductions and contractions as you can in",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 23.31,
+          "e": 24.63,
+          "text": "The sentences below are in full form. Try to insert as many reductions and contractions as you can in",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 27.83,
+          "e": 28.21,
+          "text": "Example.",
+          "kind": "coach"
+        },
+        {
+          "t": 29.47,
+          "e": 34.55,
+          "text": "Would you like to ride with her? I can not drive. >",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 35.39,
+          "e": 35.95,
+          "text": "Would you like to ride with her? I can not drive. >",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 37.41,
+          "e": 39.39,
+          "text": "Would ”yuh” like ”tuh” ride with ? I drive.",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 40.49,
+          "e": 41.51,
+          "text": "Would ”yuh” like ”tuh” ride with ? I drive.",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 47.78,
+          "e": 49.58,
+          "text": "I am definitely going",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 55.18,
+          "e": 56.58,
+          "text": "I'm definitely going.",
+          "kind": "coach"
+        },
+        {
+          "t": 60.5,
+          "e": 62.98,
+          "text": "Send her paperwork to him",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 69.98,
+          "e": 71.58,
+          "text": "I do not know where you have gone!",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 79.65,
+          "e": 81.61,
+          "text": "I do not know where you have gone.",
+          "kind": "coach"
+        },
+        {
+          "t": 87.54,
+          "e": 89.08,
+          "text": "I don't know where you've gone.",
+          "kind": "coach"
+        },
+        {
+          "t": 95.05,
+          "e": 99.35,
+          "text": "She has not RSVP’d yet because he will not go with her",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 99.35,
+          "e": 99.77,
+          "text": "She has not RSVP’d yet because he will not go with her",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 109.12,
+          "e": 114.0,
+          "text": "There is an exam this Thursday. I have got to study!",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 123.1,
+          "e": 125.06,
+          "text": "There is an exam this Thursday.",
+          "kind": "coach"
+        },
+        {
+          "t": 125.78,
+          "e": 127.12,
+          "text": "I have got to study.",
+          "kind": "coach"
+        },
+        {
+          "t": 136.54,
+          "e": 138.38,
+          "text": "There's an exam this Thursday.",
+          "kind": "coach"
+        },
+        {
+          "t": 139.32,
+          "e": 140.56,
+          "text": "I've got to study.",
+          "kind": "coach"
+        },
+        {
+          "t": 147.29,
+          "e": 149.97,
+          "text": "Who will bring the tickets and who will be driving?",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 159.16,
+          "e": 161.22,
+          "text": "Who will bring the tickets and who will be driving?",
+          "kind": "coach"
+        },
+        {
+          "t": 167.18,
+          "e": 170.2,
+          "text": "You could have told me you would be going to the store",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 170.2,
+          "e": 170.7,
+          "text": "You could have told me you would be going to the store",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 180.11,
+          "e": 183.21,
+          "text": "You could have told me you'd be going to the store.",
+          "kind": "coach"
+        },
+        {
+          "t": 183.21,
+          "e": 184.01,
+          "text": "Who",
+          "kind": "coach"
+        },
+        {
+          "t": 192.07,
+          "e": 195.85,
+          "text": "did you bring to the party? And where did you go?",
+          "kind": "coach"
+        },
+        {
+          "t": 205.54,
+          "e": 208.6,
+          "text": "Who did you bring to the party and where did you go?",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 208.6,
+          "e": 209.12,
+          "text": "Who did you bring to the party and where did you go?",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 220.66,
+          "e": 224.16,
+          "text": "He is going to give me his files when they are",
+          "kind": "coach"
+        },
+        {
+          "t": 224.16,
+          "e": 224.46,
+          "text": "complete.",
+          "kind": "coach"
+        },
+        {
+          "t": 233.58,
+          "e": 235.76,
+          "text": "He is going to give me his files when they are complete",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 235.76,
+          "e": 235.98,
+          "text": "He is going to give me his files when they are complete",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 244.6,
+          "e": 246.68,
+          "text": "She did not go to the party, so he should not ask about it",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 247.36,
+          "e": 249.56,
+          "text": "She would have gone to the movies with him if he had asked her",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 258.76,
+          "e": 262.28,
+          "text": "She didn’t go duh thuh party, so he shouldn’t ask about it",
+          "kind": "target",
+          "keys": [
+            "sent-30"
+          ]
+        },
+        {
+          "t": 262.28,
+          "e": 262.74,
+          "text": "She didn’t go duh thuh party, so he shouldn’t ask about it",
+          "kind": "target",
+          "keys": [
+            "sent-30"
+          ]
+        },
+        {
+          "t": 271.04,
+          "e": 275.04,
+          "text": "Carlos would’ve gone, but ee’s never been there before",
+          "kind": "target",
+          "keys": [
+            "sent-31"
+          ]
+        },
+        {
+          "t": 282.58,
+          "e": 286.34,
+          "text": "Los would have gone, but he's never been there before.",
+          "kind": "coach"
+        },
+        {
+          "t": 292.8,
+          "e": 296.06,
+          "text": "She would’ve gone tuh thuh movies with em if he’d asked er",
+          "kind": "target",
+          "keys": [
+            "sent-32"
+          ]
+        },
+        {
+          "t": 296.06,
+          "e": 297.4,
+          "text": "She would’ve gone tuh thuh movies with em if he’d asked er",
+          "kind": "target",
+          "keys": [
+            "sent-32"
+          ]
+        },
+        {
+          "t": 306.44,
+          "e": 309.06,
+          "text": "She would have gone to the movies with him if he'd",
+          "kind": "coach"
+        },
+        {
+          "t": 309.06,
+          "e": 309.82,
+          "text": "asked her.",
+          "kind": "coach"
+        },
+        {
+          "t": 320.63,
+          "e": 321.85,
+          "text": "It’ll be cold tonight, so it’d be wise if you’d bring yer jacket",
+          "kind": "target",
+          "keys": [
+            "sent-33"
+          ]
+        },
+        {
+          "t": 322.55,
+          "e": 325.09,
+          "text": "It’ll be cold tonight, so it’d be wise if you’d bring yer jacket",
+          "kind": "target",
+          "keys": [
+            "sent-33"
+          ]
+        },
+        {
+          "t": 338.03,
+          "e": 342.69,
+          "text": "It'll be cold tonight. So it'd be wise if you'd bring",
+          "kind": "coach"
+        },
+        {
+          "t": 342.69,
+          "e": 343.37,
+          "text": "your jacket.",
+          "kind": "coach"
+        },
+        {
+          "t": 355.36,
+          "e": 358.74,
+          "text": "It’s fer her so she could go tuh thuh store n buy whatever she’d want",
+          "kind": "target",
+          "keys": [
+            "sent-34"
+          ]
+        },
+        {
+          "t": 358.74,
+          "e": 361.04,
+          "text": "It’s fer her so she could go tuh thuh store n buy whatever she’d want",
+          "kind": "target",
+          "keys": [
+            "sent-34"
+          ]
+        },
+        {
+          "t": 371.75,
+          "e": 375.29,
+          "text": "It's for her. So she could go to the store and",
+          "kind": "coach"
+        },
+        {
+          "t": 375.29,
+          "e": 376.77,
+          "text": "buy whatever she'd want.",
+          "kind": "coach"
+        },
+        {
+          "t": 389.12,
+          "e": 393.58,
+          "text": "We’d have finished thuh report if they’d given us thuh figures we needed",
+          "kind": "target",
+          "keys": [
+            "sent-35"
+          ]
+        },
+        {
+          "t": 393.58,
+          "e": 394.92,
+          "text": "We’d have finished thuh report if they’d given us thuh figures we needed",
+          "kind": "target",
+          "keys": [
+            "sent-35"
+          ]
+        },
+        {
+          "t": 410.66,
+          "e": 413.72,
+          "text": "We'd have finished the report if they'd given us the figures",
+          "kind": "coach"
+        },
+        {
+          "t": 413.72,
+          "e": 414.46,
+          "text": "we needed.",
+          "kind": "coach"
+        },
+        {
+          "t": 426.23,
+          "e": 430.13,
+          "text": "I wanted yuh duh know that thuh part I wanted in thuh play was not thuh part I got",
+          "kind": "target",
+          "keys": [
+            "sent-36"
+          ]
+        },
+        {
+          "t": 430.13,
+          "e": 432.69,
+          "text": "I wanted yuh duh know that thuh part I wanted in thuh play was not thuh part I got",
+          "kind": "target",
+          "keys": [
+            "sent-36"
+          ]
+        },
+        {
+          "t": 444.34,
+          "e": 447.12,
+          "text": "I wanted you to know that the part I wanted in",
+          "kind": "coach"
+        },
+        {
+          "t": 447.12,
+          "e": 450.34,
+          "text": "I have tuh make lunch fer my daughter, but she hasn’t brought er lunch box home",
+          "kind": "target",
+          "keys": [
+            "sent-37"
+          ]
+        },
+        {
+          "t": 460.16,
+          "e": 463.74,
+          "text": "make lunch for my daughter. But she has not brought her",
+          "kind": "coach"
+        },
+        {
+          "t": 463.74,
+          "e": 465.36,
+          "text": "lunchbox home. I",
+          "kind": "coach"
+        },
+        {
+          "t": 477.08,
+          "e": 480.44,
+          "text": "have to make lunch for my daughter. but she hasn't brought",
+          "kind": "coach"
+        },
+        {
+          "t": 480.44,
+          "e": 481.84,
+          "text": "her lunchbox on.",
+          "kind": "coach"
         }
       ]
     }

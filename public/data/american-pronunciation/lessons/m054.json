@@ -16,8 +16,12 @@
       "pdfR2Key": "american-pronunciation/m054/pdf-01-part-three-in-words.pdf",
       "audioR2Key": "american-pronunciation/m054/01-part-three-in-words.mp3",
       "audioTitle": "PART THREE IN WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "Although the words below have an “e” at the end, they are"
+        "STILL pronounced as /I/ “IH” with the tongue lowered."
+      ],
+      "rulesBn": [
+        "IN ING WORDS নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [
@@ -68,404 +72,1191 @@
         "intend",
         "intent",
         "into",
-        "intro"
+        "intro",
+        "invest",
+        "king",
+        "linen",
+        "link",
+        "linked",
+        "login",
+        "losing",
+        "loving",
+        "lying",
+        "margin",
+        "mince",
+        "mint",
+        "origin",
+        "pinch",
+        "pink",
+        "prince",
+        "print",
+        "rating",
+        "resin",
+        "ring",
+        "rink",
+        "ruin",
+        "ruling",
+        "satin"
       ],
-      "practiceSentences": [
-        "STILL pronounced as /I/ “IH” with the tongue lowered."
-      ],
-      "rawPreview": "“IN” and “ING” Words\naging\nbegin\nbeing\nberlin\nbingo\nblink\nbring\nbrink\ncabin\ncaring\nchin\ncinema\ncling\nclinic\ncoping\ncousin\ncrying\nding\ndinner\ndoing\ndrink\ndying\neating\nfiling\nfinch\nfinger\nfinish",
+      "practiceSentences": [],
+      "rawPreview": "“IN” and “ING” Words\naging\nbegin\nbeing\nberlin\nbingo\nblink\nbring\nbrink\ncabin\ncaring\nchin\ncinema\ncling\nclinic\ncoping\ncousin\ncrying\nding\ndinner\ndoing\ndrink\ndying\neating\nfiling\nfinch\nfinger\nfinish\nfling\nflint\ngoing\ngrin",
       "audioSync": [
         {
-          "t": 1.97,
-          "e": 7.73,
+          "t": 7.4,
+          "e": 8.36,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 8.74,
-          "e": 14.5,
+          "t": 11.9,
+          "e": 12.35,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 15.52,
-          "e": 21.27,
+          "t": 13.36,
+          "e": 15.8,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 22.29,
-          "e": 28.05,
+          "t": 16.3,
+          "e": 17.55,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 29.06,
-          "e": 34.82,
+          "t": 21.45,
+          "e": 21.9,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 35.84,
-          "e": 41.6,
+          "t": 22.62,
+          "e": 24.29,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 42.61,
-          "e": 48.37,
+          "t": 29.1,
+          "e": 30.51,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 49.39,
-          "e": 55.14,
+          "t": 30.76,
+          "e": 31.78,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 56.16,
-          "e": 61.92,
+          "t": 32.43,
+          "e": 33.46,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 62.93,
-          "e": 68.69,
+          "t": 35.44,
+          "e": 36.66,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 69.71,
-          "e": 75.46,
+          "t": 39.02,
+          "e": 40.16,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 76.48,
-          "e": 82.24,
+          "t": 42.09,
+          "e": 43.32,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 83.25,
-          "e": 89.01,
+          "t": 45.08,
+          "e": 46.11,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 90.03,
-          "e": 95.79,
+          "t": 48.06,
+          "e": 49.38,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 96.8,
-          "e": 102.56,
+          "t": 51.22,
+          "e": 52.4,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 103.58,
-          "e": 109.33,
+          "t": 54.45,
+          "e": 55.71,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 110.35,
-          "e": 116.11,
+          "t": 57.63,
+          "e": 58.99,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 117.12,
-          "e": 122.88,
+          "t": 62.77,
+          "e": 63.22,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 123.9,
-          "e": 129.65,
+          "t": 63.91,
+          "e": 65.27,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 130.67,
-          "e": 136.43,
+          "t": 66.89,
+          "e": 68.31,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 137.44,
-          "e": 143.2,
+          "t": 69.98,
+          "e": 71.08,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 144.22,
-          "e": 149.97,
+          "t": 73.09,
+          "e": 74.25,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 150.99,
-          "e": 156.75,
+          "t": 76.76,
+          "e": 77.7,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 157.76,
-          "e": 163.52,
+          "t": 79.57,
+          "e": 80.65,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 164.54,
-          "e": 170.3,
+          "t": 82.73,
+          "e": 83.83,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 171.31,
-          "e": 177.07,
+          "t": 85.78,
+          "e": 86.98,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 178.09,
-          "e": 183.84,
+          "t": 88.9,
+          "e": 90.18,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 184.86,
-          "e": 190.62,
+          "t": 91.76,
+          "e": 92.96,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
         },
         {
-          "t": 191.63,
-          "e": 197.39,
+          "t": 94.66,
+          "e": 95.71,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 198.41,
-          "e": 204.16,
+          "t": 99.33,
+          "e": 99.78,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 205.18,
-          "e": 210.94,
+          "t": 100.35,
+          "e": 101.53,
           "keys": [
             "word-30"
           ],
           "tab": "practice"
         },
         {
-          "t": 211.95,
-          "e": 217.71,
+          "t": 106.73,
+          "e": 107.66,
           "keys": [
             "word-31"
           ],
           "tab": "practice"
         },
         {
-          "t": 218.73,
-          "e": 224.49,
+          "t": 107.78,
+          "e": 108.23,
           "keys": [
             "word-32"
           ],
           "tab": "practice"
         },
         {
-          "t": 225.5,
-          "e": 231.26,
+          "t": 109.83,
+          "e": 110.75,
           "keys": [
             "word-33"
           ],
           "tab": "practice"
         },
         {
-          "t": 232.27,
-          "e": 238.03,
+          "t": 112.91,
+          "e": 114.28,
           "keys": [
             "word-34"
           ],
           "tab": "practice"
         },
         {
-          "t": 239.05,
-          "e": 244.81,
+          "t": 115.99,
+          "e": 117.2,
           "keys": [
             "word-35"
           ],
           "tab": "practice"
         },
         {
-          "t": 245.82,
-          "e": 251.58,
+          "t": 119.02,
+          "e": 120.11,
           "keys": [
             "word-36"
           ],
           "tab": "practice"
         },
         {
-          "t": 252.6,
-          "e": 258.35,
+          "t": 122.35,
+          "e": 123.29,
           "keys": [
             "word-37"
           ],
           "tab": "practice"
         },
         {
-          "t": 259.37,
-          "e": 265.13,
+          "t": 125.14,
+          "e": 126.34,
           "keys": [
             "word-38"
           ],
           "tab": "practice"
         },
         {
-          "t": 266.14,
-          "e": 271.9,
+          "t": 128.28,
+          "e": 129.47,
           "keys": [
             "word-39"
           ],
           "tab": "practice"
         },
         {
-          "t": 272.92,
-          "e": 278.67,
+          "t": 131.25,
+          "e": 132.37,
           "keys": [
             "word-40"
           ],
           "tab": "practice"
         },
         {
-          "t": 279.69,
-          "e": 285.45,
+          "t": 137.35,
+          "e": 137.79,
           "keys": [
             "word-41"
           ],
           "tab": "practice"
         },
         {
-          "t": 286.46,
-          "e": 292.22,
+          "t": 137.82,
+          "e": 138.32,
           "keys": [
             "word-42"
           ],
           "tab": "practice"
         },
         {
-          "t": 293.24,
-          "e": 299.0,
+          "t": 140.43,
+          "e": 141.6,
           "keys": [
             "word-43"
           ],
           "tab": "practice"
         },
         {
-          "t": 300.01,
-          "e": 305.77,
+          "t": 143.66,
+          "e": 145.06,
           "keys": [
             "word-44"
           ],
           "tab": "practice"
         },
         {
-          "t": 306.79,
-          "e": 312.54,
+          "t": 147.28,
+          "e": 148.49,
           "keys": [
             "word-45"
           ],
           "tab": "practice"
         },
         {
-          "t": 313.56,
-          "e": 319.32,
+          "t": 150.54,
+          "e": 151.56,
           "keys": [
             "word-46"
           ],
           "tab": "practice"
         },
         {
-          "t": 320.33,
-          "e": 326.09,
+          "t": 153.23,
+          "e": 155.11,
           "keys": [
             "word-47"
           ],
           "tab": "practice"
         },
         {
-          "t": 327.11,
-          "e": 332.86,
+          "t": 156.64,
+          "e": 157.83,
           "keys": [
-            "sent-0"
+            "word-48"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 159.79,
+          "e": 160.92,
+          "keys": [
+            "word-49"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 162.66,
+          "e": 163.69,
+          "keys": [
+            "word-50"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 165.48,
+          "e": 166.43,
+          "keys": [
+            "word-51"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 168.52,
+          "e": 169.65,
+          "keys": [
+            "word-52"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 171.89,
+          "e": 173.53,
+          "keys": [
+            "word-53"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 175.15,
+          "e": 176.22,
+          "keys": [
+            "word-54"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 178.29,
+          "e": 179.57,
+          "keys": [
+            "word-55"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 181.42,
+          "e": 182.85,
+          "keys": [
+            "word-56"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 186.7,
+          "e": 187.15,
+          "keys": [
+            "word-57"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 187.4,
+          "e": 187.75,
+          "keys": [
+            "word-58"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 188.07,
+          "e": 189.64,
+          "keys": [
+            "word-59"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 194.55,
+          "e": 195.63,
+          "keys": [
+            "word-60"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 201.46,
+          "e": 201.73,
+          "keys": [
+            "word-61"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 201.76,
+          "e": 202.38,
+          "keys": [
+            "word-62"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 218.75,
+          "e": 219.86,
+          "keys": [
+            "word-63"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 234.81,
+          "e": 236.11,
+          "keys": [
+            "word-64"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 236.14,
+          "e": 236.59,
+          "keys": [
+            "word-65"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 238.14,
+          "e": 239.19,
+          "keys": [
+            "word-66"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 251.64,
+          "e": 252.51,
+          "keys": [
+            "word-67"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 262.16,
+          "e": 263.24,
+          "keys": [
+            "word-68"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 272.48,
+          "e": 273.5,
+          "keys": [
+            "word-69"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 275.87,
+          "e": 276.92,
+          "keys": [
+            "word-70"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 279.33,
+          "e": 280.43,
+          "keys": [
+            "word-71"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.58,
+          "e": 3.54,
+          "text": "I, N words,",
+          "kind": "intro"
+        },
+        {
+          "t": 4.34,
+          "e": 5.08,
+          "text": "N,",
+          "kind": "intro"
+        },
+        {
+          "t": 7.5,
+          "e": 8.36,
+          "text": "aging",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 11.9,
+          "e": 11.9,
+          "text": "begin,",
+          "kind": "coach"
+        },
+        {
+          "t": 13.54,
+          "e": 15.8,
+          "text": "being",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 16.6,
+          "e": 17.44,
+          "text": "berlin",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 21.45,
+          "e": 21.45,
+          "text": "bingo,",
+          "kind": "coach"
+        },
+        {
+          "t": 22.73,
+          "e": 24.29,
+          "text": "blink",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 29.19,
+          "e": 30.51,
+          "text": "bring",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 33.19,
+          "e": 33.19,
+          "text": "cabin,",
+          "kind": "coach"
+        },
+        {
+          "t": 39.27,
+          "e": 39.97,
+          "text": "chin",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 42.46,
+          "e": 43.32,
+          "text": "cinema",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 45.06,
+          "e": 46.46,
+          "text": "cling",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 48.4,
+          "e": 49.38,
+          "text": "clinic",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 52.4,
+          "e": 52.4,
+          "text": "coping,",
+          "kind": "coach"
+        },
+        {
+          "t": 55.71,
+          "e": 55.71,
+          "text": "cousin,",
+          "kind": "coach"
+        },
+        {
+          "t": 62.77,
+          "e": 62.77,
+          "text": "dang,",
+          "kind": "coach"
+        },
+        {
+          "t": 64.65,
+          "e": 65.27,
+          "text": "dinner",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 67.31,
+          "e": 68.31,
+          "text": "doing",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 70.11,
+          "e": 70.99,
+          "text": "drink",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 73.27,
+          "e": 74.07,
+          "text": "dying",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 77.62,
+          "e": 77.62,
+          "text": "eating,",
+          "kind": "coach"
+        },
+        {
+          "t": 86.95,
+          "e": 86.95,
+          "text": "finger,",
+          "kind": "coach"
+        },
+        {
+          "t": 88.9,
+          "e": 90.22,
+          "text": "finish",
+          "kind": "target",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 92.06,
+          "e": 92.96,
+          "text": "fling",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 99.33,
+          "e": 99.33,
+          "text": "going.",
+          "kind": "coach"
+        },
+        {
+          "t": 100.47,
+          "e": 101.53,
+          "text": "grin",
+          "kind": "target",
+          "keys": [
+            "word-30"
+          ]
+        },
+        {
+          "t": 106.78,
+          "e": 106.78,
+          "text": "tent,",
+          "kind": "coach"
+        },
+        {
+          "t": 107.78,
+          "e": 107.78,
+          "text": "icing,",
+          "kind": "coach"
+        },
+        {
+          "t": 110.75,
+          "e": 110.75,
+          "text": "inch,",
+          "kind": "coach"
+        },
+        {
+          "t": 113.34,
+          "e": 114.28,
+          "text": "indie",
+          "kind": "target",
+          "keys": [
+            "word-34"
+          ]
+        },
+        {
+          "t": 116.55,
+          "e": 117.55,
+          "text": "indoor",
+          "kind": "target",
+          "keys": [
+            "word-35"
+          ]
+        },
+        {
+          "t": 119.09,
+          "e": 119.97,
+          "text": "infant",
+          "kind": "target",
+          "keys": [
+            "word-36"
+          ]
+        },
+        {
+          "t": 126.34,
+          "e": 126.34,
+          "text": "inform,",
+          "kind": "coach"
+        },
+        {
+          "t": 128.69,
+          "e": 129.47,
+          "text": "injury",
+          "kind": "target",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 131.42,
+          "e": 132.32,
+          "text": "inland",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 137.0,
+          "e": 137.0,
+          "text": "input,",
+          "kind": "coach"
+        },
+        {
+          "t": 137.82,
+          "e": 138.32,
+          "text": "insist",
+          "kind": "target",
+          "keys": [
+            "word-42"
+          ]
+        },
+        {
+          "t": 140.78,
+          "e": 141.52,
+          "text": "intact",
+          "kind": "target",
+          "keys": [
+            "word-43"
+          ]
+        },
+        {
+          "t": 143.22,
+          "e": 145.06,
+          "text": "intend",
+          "kind": "target",
+          "keys": [
+            "word-44"
+          ]
+        },
+        {
+          "t": 147.65,
+          "e": 148.49,
+          "text": "intent",
+          "kind": "target",
+          "keys": [
+            "word-45"
+          ]
+        },
+        {
+          "t": 151.56,
+          "e": 151.56,
+          "text": "into",
+          "kind": "coach"
+        },
+        {
+          "t": 153.23,
+          "e": 155.11,
+          "text": "intro",
+          "kind": "target",
+          "keys": [
+            "word-47"
+          ]
+        },
+        {
+          "t": 156.65,
+          "e": 157.83,
+          "text": "invest",
+          "kind": "target",
+          "keys": [
+            "word-48"
+          ]
+        },
+        {
+          "t": 160.04,
+          "e": 160.92,
+          "text": "king",
+          "kind": "target",
+          "keys": [
+            "word-49"
+          ]
+        },
+        {
+          "t": 172.09,
+          "e": 173.53,
+          "text": "login",
+          "kind": "target",
+          "keys": [
+            "word-53"
+          ]
+        },
+        {
+          "t": 175.62,
+          "e": 175.88,
+          "text": "losing",
+          "kind": "target",
+          "keys": [
+            "word-54"
+          ]
+        },
+        {
+          "t": 179.57,
+          "e": 179.57,
+          "text": "loving,",
+          "kind": "coach"
+        },
+        {
+          "t": 182.85,
+          "e": 182.85,
+          "text": "lying,",
+          "kind": "coach"
+        },
+        {
+          "t": 186.7,
+          "e": 186.7,
+          "text": "margin,",
+          "kind": "coach"
+        },
+        {
+          "t": 188.82,
+          "e": 189.64,
+          "text": "mint",
+          "kind": "target",
+          "keys": [
+            "word-59"
+          ]
+        },
+        {
+          "t": 194.54,
+          "e": 194.54,
+          "text": "ninth,",
+          "kind": "coach"
+        },
+        {
+          "t": 195.62,
+          "e": 195.62,
+          "text": "origin,",
+          "kind": "coach"
+        },
+        {
+          "t": 201.64,
+          "e": 202.38,
+          "text": "pink",
+          "kind": "target",
+          "keys": [
+            "word-62"
+          ]
+        },
+        {
+          "t": 215.18,
+          "e": 216.6,
+          "text": "Rezen,",
+          "kind": "coach"
+        },
+        {
+          "t": 218.92,
+          "e": 219.86,
+          "text": "prince",
+          "kind": "target",
+          "keys": [
+            "word-63"
+          ]
+        },
+        {
+          "t": 235.0,
+          "e": 235.0,
+          "text": "ring,",
+          "kind": "coach"
+        },
+        {
+          "t": 236.14,
+          "e": 236.14,
+          "text": "saving,",
+          "kind": "coach"
+        },
+        {
+          "t": 238.45,
+          "e": 239.19,
+          "text": "resin",
+          "kind": "target",
+          "keys": [
+            "word-66"
+          ]
+        },
+        {
+          "t": 241.78,
+          "e": 242.56,
+          "text": "shrink,",
+          "kind": "coach"
+        },
+        {
+          "t": 245.95,
+          "e": 245.95,
+          "text": "since,",
+          "kind": "coach"
+        },
+        {
+          "t": 251.82,
+          "e": 251.82,
+          "text": "sing,",
+          "kind": "coach"
+        },
+        {
+          "t": 255.24,
+          "e": 255.24,
+          "text": "singer,",
+          "kind": "coach"
+        },
+        {
+          "t": 262.08,
+          "e": 263.02,
+          "text": "rink",
+          "kind": "target",
+          "keys": [
+            "word-68"
+          ]
+        },
+        {
+          "t": 272.69,
+          "e": 272.69,
+          "text": "spring,",
+          "kind": "coach"
+        },
+        {
+          "t": 276.1,
+          "e": 276.24,
+          "text": "ruling",
+          "kind": "target",
+          "keys": [
+            "word-70"
+          ]
+        },
+        {
+          "t": 279.64,
+          "e": 280.32,
+          "text": "satin",
+          "kind": "target",
+          "keys": [
+            "word-71"
+          ]
+        },
+        {
+          "t": 284.06,
+          "e": 284.06,
+          "text": "string,",
+          "kind": "coach"
+        },
+        {
+          "t": 287.59,
+          "e": 287.59,
+          "text": "swing,",
+          "kind": "coach"
+        },
+        {
+          "t": 290.93,
+          "e": 290.93,
+          "text": "send,",
+          "kind": "coach"
+        },
+        {
+          "t": 296.38,
+          "e": 296.66,
+          "text": "sing,",
+          "kind": "coach"
+        },
+        {
+          "t": 299.49,
+          "e": 300.63,
+          "text": "sink, up send,",
+          "kind": "coach"
+        },
+        {
+          "t": 315.64,
+          "e": 318.12,
+          "text": "indo. Wendy",
+          "kind": "coach"
+        },
+        {
+          "t": 320.4,
+          "e": 321.8,
+          "text": "Wing",
+          "kind": "coach"
+        },
+        {
+          "t": 323.2,
+          "e": 324.64,
+          "text": "Wink",
+          "kind": "coach"
+        },
+        {
+          "t": 326.53,
+          "e": 327.99,
+          "text": "winner",
+          "kind": "coach"
+        },
+        {
+          "t": 329.43,
+          "e": 331.11,
+          "text": "Winter",
+          "kind": "coach"
+        },
+        {
+          "t": 332.97,
+          "e": 333.75,
+          "text": "Zinc",
+          "kind": "coach"
         }
       ]
     },
@@ -475,20 +1266,13 @@
       "pdfR2Key": "american-pronunciation/m054/pdf-02-part-three-in-sentences.pdf",
       "audioR2Key": "american-pronunciation/m054/02-part-three-in-sentences.mp3",
       "audioTitle": "PART THREE IN SENTENCES",
-      "rules": [
-        "She will be going there and doing a lot of fun things, I think",
-        "My finger was caught in the filing cabinet, so I went to the walk-in clinic",
-        "The singer was informed that there was a crying infant in the audience",
-        "I’m going to binge-watch that movie about the king who killed the prince in his kingdom"
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: পূর্ণ বাক্যের ভেতর এই ধ্বনিটি ব্যবহার করে স্বাভাবিক গতি ও সুরে কথা বলা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
-      "practiceWords": [
-        "It’s",
-        "written",
-        "in",
-        "English"
-      ],
+      "practiceWords": [],
       "practiceSentences": [
+        "It’s written in English",
         "I will bring lots of drinks to the cabin",
         "My skin felt cold in the frigid wind",
         "I found a thin pink ring on the rink",
@@ -499,97 +1283,353 @@
         "You can win a mint if you begin that indie album",
         "I intend to be the one eating the most at the cinema",
         "I insist that you invite your loving wife to the party",
-        "Your cousin is coping well with her shrinking wardrobe"
+        "Your cousin is coping well with her shrinking wardrobe",
+        "She will be going there and doing a lot of fun things, I think",
+        "I would have been the winner of the winter race, but I got an injury and didn’t finish",
+        "My finger was caught in the filing cabinet, so I went to the walk-in clinic",
+        "The singer was informed that there was a crying infant in the audience",
+        "I’m going to binge-watch that movie about the king who killed the prince in his kingdom"
       ],
       "rawPreview": "“IN” & “ING” Sentences\nIt’s written in English\nI will bring lots of drinks to the cabin\nMy skin felt cold in the frigid wind\nI found a thin pink ring on the rink\nSaving and investing is important\nShe will spin and sing with her twin sister\nI can feel the spring air when I open my window\nHe grinned and winked at me. Did you see that?\nYou can win a mint if you begin that indie album\nI intend to be the one eating the most at the cinema\nI insist that you invite your loving wife to the party\nYour cousin is coping well with her shrinking wardrobe\nShe will be going there and doing a lot of fun things, I think\nI would have been the winner of the winter race, but I got an injury and didn’t finish\nMy finger was caught in the filing cabinet, so I went to the walk-in clinic\nThe singer was informed that there was a crying infant in the audience\nI’m going to binge-watch that movie about the king who killed the prince in his kingdom",
       "audioSync": [
         {
           "t": 4.52,
-          "e": 19.59,
+          "e": 6.67,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 22.25,
-          "e": 37.31,
+          "t": 11.89,
+          "e": 15.18,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 39.97,
-          "e": 55.04,
+          "t": 21.01,
+          "e": 24.6,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 57.7,
-          "e": 72.77,
+          "t": 30.41,
+          "e": 33.83,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 75.43,
-          "e": 90.49,
+          "t": 38.75,
+          "e": 42.13,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 93.15,
-          "e": 108.22,
+          "t": 47.73,
+          "e": 51.32,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 110.88,
-          "e": 125.95,
+          "t": 57.65,
+          "e": 60.88,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 128.6,
-          "e": 143.67,
+          "t": 60.91,
+          "e": 67.91,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 146.33,
-          "e": 161.4,
+          "t": 79.03,
+          "e": 87.03,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 164.06,
-          "e": 179.12,
+          "t": 92.31,
+          "e": 96.38,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 181.78,
-          "e": 196.85,
+          "t": 103.84,
+          "e": 107.94,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 116.97,
+          "e": 118.49,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 118.52,
+          "e": 128.32,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 130.16,
+          "e": 146.0,
+          "keys": [
+            "sent-13"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 161.62,
+          "e": 163.13,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 163.16,
+          "e": 172.26,
+          "keys": [
+            "sent-15"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 193.75,
+          "e": 199.51,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.01,
+          "e": 1.93,
+          "text": "sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 4.79,
+          "e": 6.53,
+          "text": "It’s written in English",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 12.6,
+          "e": 15.08,
+          "text": "I will bring lots of drinks to the cabin",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 21.33,
+          "e": 24.37,
+          "text": "My skin felt cold in the frigid wind",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 30.45,
+          "e": 33.83,
+          "text": "I found a thin pink ring on the rink",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 39.18,
+          "e": 42.06,
+          "text": "Saving and investing is important",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 47.89,
+          "e": 51.25,
+          "text": "She will spin and sing with her twin sister",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 57.77,
+          "e": 60.91,
+          "text": "I can feel the spring air when I open my window",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 60.91,
+          "e": 61.83,
+          "text": "He grinned and winked at me. Did you see that?",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 69.93,
+          "e": 72.81,
+          "text": "grinned and wink at me. Did you see that?",
+          "kind": "coach"
+        },
+        {
+          "t": 79.33,
+          "e": 83.51,
+          "text": "You can win a mint if you begin that indie album",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 93.48,
+          "e": 96.32,
+          "text": "I intend to be the one eating the most at the cinema",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 104.36,
+          "e": 107.92,
+          "text": "I insist that you invite your loving wife to the party",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 117.18,
+          "e": 120.98,
+          "text": "She will be going there and doing a lot of fun things, I think",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 130.26,
+          "e": 133.4,
+          "text": "I would have been the winner of the winter race, but I got an injury and didn’t finish",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 133.4,
+          "e": 134.2,
+          "text": "I would have been the winner of the winter race, but I got an injury and didn’t finish",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 144.66,
+          "e": 147.76,
+          "text": "I would have been the winner of the winter race, but I got an injury and didn’t finish",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 147.76,
+          "e": 150.02,
+          "text": "got an injury and didn't finish.",
+          "kind": "coach"
+        },
+        {
+          "t": 161.68,
+          "e": 164.4,
+          "text": "My finger was caught in the filing cabinet, so I went to the walk-in clinic",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 165.06,
+          "e": 167.28,
+          "text": "The singer was informed that there was a crying infant in the audience",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 179.63,
+          "e": 182.79,
+          "text": "There was informed that there was a crying infant in the",
+          "kind": "coach"
+        },
+        {
+          "t": 182.79,
+          "e": 183.25,
+          "text": "audience.",
+          "kind": "coach"
+        },
+        {
+          "t": 193.94,
+          "e": 197.6,
+          "text": "I’m going to binge-watch that movie about the king who killed the prince in his kingdom",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 197.6,
+          "e": 199.32,
+          "text": "I’m going to binge-watch that movie about the king who killed the prince in his kingdom",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
         }
       ]
     }

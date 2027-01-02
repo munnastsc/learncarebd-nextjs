@@ -16,104 +16,623 @@
       "pdfR2Key": "american-pronunciation/m089/pdf-01-part-four-ally-dropped-a-words-and-sentences.pdf",
       "audioR2Key": "american-pronunciation/m089/01-part-four-ally-dropped-a-words-and-sentences.mp3",
       "audioTitle": "PART FOUR ALLY DROPPED A WORDS AND SENTENCES",
-      "rules": [
-        "She practically lost her mind when she saw the final episode of the season."
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
-      "practiceWords": [],
+      "practiceWords": [
+        "alphabetically",
+        "Pronounced",
+        "accidentally",
+        "actually",
+        "basically",
+        "generally",
+        "practically"
+      ],
       "practiceSentences": [
-        "The “a” is dropped for all",
-        "alphabetically Pronounced “al fuh bed ick lee”",
-        "accidentally Pronounced “axe uh dent lee”",
-        "actually Pronounced “ak shuh lee”",
-        "basically Pronounced “bay sick lee”",
-        "generally Pronounced “Jen ruh lee”",
-        "practically Pronounced “Prac tick lee”",
+        "The is dropped for all",
         "I accidentally told my friend the secret.",
+        "She practically lost her mind when she saw the final episode of the season.",
         "That’s basically all I can remember from that meeting.",
         "I’m actually impressed with your reports lately."
       ],
       "rawPreview": "Dropped “A” in “ALLY” Words\nThe “a” is dropped for all\nWords:\nalphabetically Pronounced “al fuh bed ick lee”\naccidentally Pronounced “axe uh dent lee”\nactually Pronounced “ak shuh lee”\nbasically Pronounced “bay sick lee”\ngenerally Pronounced “Jen ruh lee”\npractically Pronounced “Prac tick lee”\nSentences:\nI accidentally told my friend the secret.\nShe practically lost her mind when she saw the final episode of the season.\nThat’s basically all I can remember from that meeting.\nI’m actually impressed with your reports lately.",
       "audioSync": [
         {
-          "t": 3.67,
-          "e": 42.55,
+          "t": 10.82,
+          "e": 13.55,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 68.91,
+          "e": 69.46,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 80.92,
+          "e": 82.42,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 92.61,
+          "e": 93.83,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 103.54,
+          "e": 103.99,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 160.62,
+          "e": 162.03,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 182.85,
+          "e": 184.36,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 186.88,
+          "e": 188.36,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 49.41,
-          "e": 88.29,
+          "t": 255.53,
+          "e": 257.16,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 95.15,
-          "e": 134.03,
+          "t": 420.29,
+          "e": 426.26,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 140.89,
-          "e": 179.77,
+          "t": 437.38,
+          "e": 443.9,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 186.63,
-          "e": 225.5,
+          "t": 449.19,
+          "e": 451.16,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.0,
+          "e": 3.18,
+          "text": "alley words.",
+          "kind": "intro"
         },
         {
-          "t": 232.36,
-          "e": 271.24,
-          "keys": [
-            "sent-5"
-          ],
-          "tab": "sentences"
+          "t": 3.94,
+          "e": 8.62,
+          "text": "So words with a -l -l -y. The a is dropped",
+          "kind": "intro"
         },
         {
-          "t": 278.1,
-          "e": 316.98,
+          "t": 8.62,
+          "e": 17.64,
+          "text": "for all of these. So alphabetically would not be alphabeticali. Drop",
+          "kind": "coach",
           "keys": [
-            "sent-6"
-          ],
-          "tab": "sentences"
+            "word-0"
+          ]
         },
         {
-          "t": 323.84,
-          "e": 362.72,
-          "keys": [
-            "sent-7"
-          ],
-          "tab": "sentences"
+          "t": 17.64,
+          "e": 23.4,
+          "text": "that a. Elphabetic lee. Elphabetic lee.",
+          "kind": "coach"
         },
         {
-          "t": 369.58,
-          "e": 408.46,
-          "keys": [
-            "sent-8"
-          ],
-          "tab": "sentences"
+          "t": 25.29,
+          "e": 26.55,
+          "text": "accidentally.",
+          "kind": "coach"
         },
         {
-          "t": 415.32,
-          "e": 454.2,
+          "t": 27.69,
+          "e": 29.31,
+          "text": "We wouldn't say accidentally.",
+          "kind": "coach"
+        },
+        {
+          "t": 31.53,
+          "e": 34.17,
+          "text": "But accidentally.",
+          "kind": "coach"
+        },
+        {
+          "t": 35.57,
+          "e": 36.35,
+          "text": "Accidentally.",
+          "kind": "coach"
+        },
+        {
+          "t": 41.31,
+          "e": 41.31,
+          "text": "Actually.",
+          "kind": "coach"
+        },
+        {
+          "t": 42.19,
+          "e": 44.47,
+          "text": "Not, actually, welly.",
+          "kind": "coach"
+        },
+        {
+          "t": 46.25,
+          "e": 47.65,
+          "text": "Accually.",
+          "kind": "coach"
+        },
+        {
+          "t": 48.45,
+          "e": 49.07,
+          "text": "Actually,",
+          "kind": "coach"
+        },
+        {
+          "t": 54.02,
+          "e": 54.02,
+          "text": "basically.",
+          "kind": "coach"
+        },
+        {
+          "t": 54.96,
+          "e": 60.26,
+          "text": "Rather than basically. They sickly,",
+          "kind": "coach"
+        },
+        {
+          "t": 61.52,
+          "e": 61.52,
+          "text": "basically,",
+          "kind": "coach"
+        },
+        {
+          "t": 65.06,
+          "e": 65.06,
+          "text": "generally,",
+          "kind": "coach"
+        },
+        {
+          "t": 66.28,
+          "e": 67.9,
+          "text": "rather than generally,",
+          "kind": "coach"
+        },
+        {
+          "t": 69.06,
+          "e": 72.68,
+          "text": "Pronounced",
+          "kind": "target",
           "keys": [
-            "sent-9"
-          ],
-          "tab": "sentences"
+            "word-1"
+          ]
+        },
+        {
+          "t": 75.04,
+          "e": 75.78,
+          "text": "generally, Generally,",
+          "kind": "coach"
+        },
+        {
+          "t": 79.76,
+          "e": 79.76,
+          "text": "practically,",
+          "kind": "coach"
+        },
+        {
+          "t": 81.26,
+          "e": 82.42,
+          "text": "accidentally",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 83.92,
+          "e": 89.2,
+          "text": "pronounced prac -tic -lie, practically,",
+          "kind": "coach"
+        },
+        {
+          "t": 93.83,
+          "e": 93.83,
+          "text": "annually,",
+          "kind": "coach"
+        },
+        {
+          "t": 103.54,
+          "e": 103.54,
+          "text": "casually,",
+          "kind": "coach"
+        },
+        {
+          "t": 107.98,
+          "e": 107.98,
+          "text": "equally,",
+          "kind": "coach"
+        },
+        {
+          "t": 115.91,
+          "e": 116.45,
+          "text": "spatially,",
+          "kind": "coach"
+        },
+        {
+          "t": 125.16,
+          "e": 126.24,
+          "text": "scolary,",
+          "kind": "coach"
+        },
+        {
+          "t": 130.54,
+          "e": 130.54,
+          "text": "formally,",
+          "kind": "coach"
+        },
+        {
+          "t": 134.82,
+          "e": 134.82,
+          "text": "globally,",
+          "kind": "coach"
+        },
+        {
+          "t": 139.52,
+          "e": 139.52,
+          "text": "ideally,",
+          "kind": "coach"
+        },
+        {
+          "t": 143.75,
+          "e": 143.75,
+          "text": "legally,",
+          "kind": "coach"
+        },
+        {
+          "t": 144.83,
+          "e": 144.83,
+          "text": "legally,",
+          "kind": "coach"
+        },
+        {
+          "t": 146.8,
+          "e": 149.12,
+          "text": "leafly,",
+          "kind": "coach"
+        },
+        {
+          "t": 151.98,
+          "e": 153.04,
+          "text": "locally,",
+          "kind": "coach"
+        },
+        {
+          "t": 157.72,
+          "e": 157.72,
+          "text": "manually,",
+          "kind": "coach"
+        },
+        {
+          "t": 162.03,
+          "e": 162.03,
+          "text": "mentally,",
+          "kind": "coach"
+        },
+        {
+          "t": 166.34,
+          "e": 166.34,
+          "text": "morally,",
+          "kind": "coach"
+        },
+        {
+          "t": 170.24,
+          "e": 171.34,
+          "text": "mortally,",
+          "kind": "coach"
+        },
+        {
+          "t": 175.3,
+          "e": 175.3,
+          "text": "mutually,",
+          "kind": "coach"
+        },
+        {
+          "t": 182.62,
+          "e": 182.62,
+          "text": "normally,",
+          "kind": "coach"
+        },
+        {
+          "t": 184.36,
+          "e": 184.36,
+          "text": "racially,",
+          "kind": "coach"
+        },
+        {
+          "t": 186.6,
+          "e": 188.16,
+          "text": "The is dropped for all",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 191.33,
+          "e": 192.85,
+          "text": "royally,",
+          "kind": "coach"
+        },
+        {
+          "t": 195.83,
+          "e": 197.07,
+          "text": "serially,",
+          "kind": "coach"
+        },
+        {
+          "t": 202.34,
+          "e": 202.34,
+          "text": "socially,",
+          "kind": "coach"
+        },
+        {
+          "t": 206.8,
+          "e": 206.8,
+          "text": "totally,",
+          "kind": "coach"
+        },
+        {
+          "t": 211.6,
+          "e": 211.6,
+          "text": "usually,",
+          "kind": "coach"
+        },
+        {
+          "t": 216.26,
+          "e": 216.26,
+          "text": "verbally,",
+          "kind": "coach"
+        },
+        {
+          "t": 223.37,
+          "e": 223.37,
+          "text": "visually,",
+          "kind": "coach"
+        },
+        {
+          "t": 224.15,
+          "e": 225.07,
+          "text": "vitally,",
+          "kind": "coach"
+        },
+        {
+          "t": 228.17,
+          "e": 229.37,
+          "text": "vocally,",
+          "kind": "coach"
+        },
+        {
+          "t": 233.92,
+          "e": 238.16,
+          "text": "A -L -L -Y, in sentences. Again,",
+          "kind": "coach"
+        },
+        {
+          "t": 240.01,
+          "e": 242.27,
+          "text": "we will be dropping that A.",
+          "kind": "coach"
+        },
+        {
+          "t": 242.99,
+          "e": 245.41,
+          "text": "So if I have the word,",
+          "kind": "coach"
+        },
+        {
+          "t": 246.07,
+          "e": 246.67,
+          "text": "totally,",
+          "kind": "coach"
+        },
+        {
+          "t": 247.87,
+          "e": 250.83,
+          "text": "that A will not be pronounced, totally,",
+          "kind": "coach"
+        },
+        {
+          "t": 252.31,
+          "e": 255.09,
+          "text": "instead it will be a salabical,",
+          "kind": "coach"
+        },
+        {
+          "t": 256.79,
+          "e": 256.79,
+          "text": "totally,",
+          "kind": "coach"
+        },
+        {
+          "t": 261.14,
+          "e": 261.68,
+          "text": "sentences.",
+          "kind": "coach"
+        },
+        {
+          "t": 281.39,
+          "e": 283.03,
+          "text": "He casually entered Didn't",
+          "kind": "coach"
+        },
+        {
+          "t": 290.17,
+          "e": 292.47,
+          "text": "we told my friend the secret?",
+          "kind": "coach"
+        },
+        {
+          "t": 299.86,
+          "e": 301.26,
+          "text": "I'm equally surprised.",
+          "kind": "coach"
+        },
+        {
+          "t": 307.52,
+          "e": 309.1,
+          "text": "I'm finally finished.",
+          "kind": "coach"
+        },
+        {
+          "t": 314.39,
+          "e": 316.09,
+          "text": "I totally understand.",
+          "kind": "coach"
+        },
+        {
+          "t": 323.29,
+          "e": 324.95,
+          "text": "I'll be brutally honest.",
+          "kind": "coach"
+        },
+        {
+          "t": 331.45,
+          "e": 333.91,
+          "text": "I'll explain it verbally to you.",
+          "kind": "coach"
+        },
+        {
+          "t": 342.64,
+          "e": 345.26,
+          "text": "The impressed with your reports lately.",
+          "kind": "coach"
+        },
+        {
+          "t": 354.15,
+          "e": 355.59,
+          "text": "Ideally you'd come along.",
+          "kind": "coach"
+        },
+        {
+          "t": 362.54,
+          "e": 364.52,
+          "text": "Really agreed upon, mutually.",
+          "kind": "coach"
+        },
+        {
+          "t": 371.51,
+          "e": 373.03,
+          "text": "It was done manually.",
+          "kind": "coach"
+        },
+        {
+          "t": 379.08,
+          "e": 381.74,
+          "text": "It was fatally executed. It",
+          "kind": "coach"
+        },
+        {
+          "t": 388.43,
+          "e": 390.73,
+          "text": "was formally presented today.",
+          "kind": "coach"
+        },
+        {
+          "t": 398.3,
+          "e": 402.12,
+          "text": "It's a decision that was based on morally defined traits.",
+          "kind": "coach"
+        },
+        {
+          "t": 411.89,
+          "e": 413.47,
+          "text": "Not normally done that way.",
+          "kind": "coach"
+        },
+        {
+          "t": 420.42,
+          "e": 425.4,
+          "text": "She practically lost her mind when she saw the final episode of the season.",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 425.4,
+          "e": 426.26,
+          "text": "She practically lost her mind when she saw the final episode of the season.",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 437.6,
+          "e": 440.8,
+          "text": "That’s basically all I can remember from that meeting.",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 449.48,
+          "e": 451.06,
+          "text": "I’m actually impressed with your reports lately.",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 459.73,
+          "e": 460.87,
+          "text": "Usually I'm more prepared.",
+          "kind": "coach"
         }
       ]
     }

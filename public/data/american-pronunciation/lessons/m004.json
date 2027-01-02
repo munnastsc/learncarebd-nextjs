@@ -16,46 +16,148 @@
       "pdfR2Key": "american-pronunciation/m004/pdf-01-part-two-th-exception-words.pdf",
       "audioR2Key": "american-pronunciation/m004/01-part-two-th-exception-words.mp3",
       "audioTitle": "PART TWO TH EXCEPTION WORDS",
-      "rules": [],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
+      "rules": [
+        "A few English words are spelled with a “th” but pronounced as a /t/ sound. Here is the list to be aware of:",
+        "Asthma (The “th” here is pronounced as a /z/ “az muh”"
+      ],
+      "rulesBn": [
+        "TH exception নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "TH exception নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
+      ],
       "minimalPairs": [],
       "practiceWords": [
         "Thomas",
         "Theresa",
-        "ree",
         "Esther",
         "Thai",
         "Thyme"
       ],
-      "practiceSentences": [
-        "A few English words are spelled with a “th” but",
-        "pronounced as a /t/ sound. Here is the list to be aware",
-        "Asthma (The “th” here is pronounced as a /z/ “az muh”"
-      ],
-      "rawPreview": "“Th” Exception Words\nA few English words are spelled with a “th” but\npronounced as a /t/ sound. Here is the list to be aware\nof:\nThomas “tah mus”\nTheresa “tuh ree suh”\nEsther “es ter”\nThai “tie”\nThyme “time”\nAsthma (The “th” here is pronounced as a /z/ “az muh”",
+      "practiceSentences": [],
+      "rawPreview": "“Th” Exception Words\nA few English words are spelled with a “th” but pronounced as a /t/ sound. Here is the list to be aware of:\nThomas “tah mus”\nTheresa “tuh ree suh”\nEsther “es ter”\nThai “tie”\nThyme “time”\nAsthma (The “th” here is pronounced as a /z/ “az muh”",
       "audioSync": [
         {
-          "t": 4.56,
-          "e": 7.94,
+          "t": 13.46,
+          "e": 14.48,
           "keys": [
-            "sent-0"
+            "word-0"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 8.16,
-          "e": 11.86,
+          "t": 18.8,
+          "e": 19.58,
           "keys": [
-            "sent-1"
+            "word-1"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 22.02,
+          "e": 22.78,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 27.93,
+          "e": 28.75,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
         },
         {
           "t": 29.29,
-          "e": 38.56,
+          "e": 31.45,
           "keys": [
-            "sent-2"
+            "word-4"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.64,
+          "e": 3.46,
+          "text": "exceptions.",
+          "kind": "intro"
+        },
+        {
+          "t": 4.56,
+          "e": 8.16,
+          "text": "A few English words are spelled with a T -H but",
+          "kind": "intro"
+        },
+        {
+          "t": 8.16,
+          "e": 9.72,
+          "text": "pronounced as a T sound.",
+          "kind": "intro"
+        },
+        {
+          "t": 10.4,
+          "e": 12.12,
+          "text": "Here is the list to be aware of.",
+          "kind": "intro"
+        },
+        {
+          "t": 13.56,
+          "e": 16.36,
+          "text": "Thomas spelt with a T -H.",
+          "kind": "coach",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 18.61,
+          "e": 19.05,
+          "text": "Theresa",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 22.4,
+          "e": 23.56,
+          "text": "Esther",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 27.78,
+          "e": 28.34,
+          "text": "Thai",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 29.3,
+          "e": 32.06,
+          "text": "as in THYME, the spice.",
+          "kind": "coach",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 33.76,
+          "e": 34.18,
+          "text": "asthma,",
+          "kind": "coach"
+        },
+        {
+          "t": 35.2,
+          "e": 38.56,
+          "text": "spelt A -S -T -H -M -A, asthma.",
+          "kind": "coach"
         }
       ]
     }

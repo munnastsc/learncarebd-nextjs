@@ -16,48 +16,48 @@
       "pdfR2Key": "american-pronunciation/m086/pdf-01-part-four-dropped-vowels-and-syllables.pdf",
       "audioR2Key": "american-pronunciation/m086/01-part-four-dropped-vowels-and-syllables.mp3",
       "audioTitle": "PART FOUR DROPPED VOWELS AND SYLLABLES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।",
       "rules": [
-        "Asian The word is just plain different Pronounced “ay zhun”",
-        "Christian The word is just plain different Pronounced “krish chin”",
-        "comfortable The word is just plain different Pronounced “cumf ter bull”",
-        "controversial The word is just plain different Pronounced “con truh ver shuhl”"
+        "billion “ion” pronounced as “yun” Pronounced “bill yun” business The “i” is dropped Pronounced “biz nuss”",
+        "million “ion” pronounced as “yun” Pronounced “mill yun” miscellaneous The word is just plain different Pronounced “miss uh lay nee us” module The word is just plain different Pronounced “mah jewl” nausea The “e” is dropped Pronounced “naw zhuh” ocean The word is just plain different Pronounced “oh shin” official The word is just plain different Pronounced “uh fish uhl” onion “ion” pronounced as “yun” Pronounced “uhn yun” opinion “ion” pronounced as “yun” Pronounced “uh pin yun” pneumonia The word is just plain different Pronounced “nuh moan yuh” powerfully The “u” is dropped Pronounced “power flee” restaurant The “au” is dropped Pronounced “rest ront” sophomore The “o” is dropped Pronounced “sof more” tuition The word is just plain different Pronounced “too wish un” usually The word is just plain different Pronounced “uzh uh lee” vegetable The “e” is dropped Pronounced “vej tuh bull”"
+      ],
+      "rulesBn": [
+        "Dropped Vowels and Syllables নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "Dropped Vowels and Syllables নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
       "minimalPairs": [],
-      "practiceWords": [],
+      "practiceWords": [
+        "Asian",
+        "The",
+        "word",
+        "is",
+        "just",
+        "plain",
+        "Pronounced",
+        "Australia",
+        "dropped",
+        "Christian",
+        "comfortable",
+        "controversial",
+        "diamond",
+        "diaper",
+        "drawer",
+        "environment",
+        "evening",
+        "eventually",
+        "favourite",
+        "flood",
+        "gardening",
+        "genius",
+        "iron",
+        "jewel",
+        "mansion",
+        "marriage",
+        "Wednesday",
+        "silent",
+        "and"
+      ],
       "practiceSentences": [
-        "Australia The “i” is dropped Pronounced “aws trail yuh”",
-        "billion “ion” pronounced as “yun” Pronounced “bill yun”",
-        "business The “i” is dropped Pronounced “biz nuss”",
-        "diamond The “a” is dropped Pronounced “die mund”",
-        "diaper The “a” is dropped Pronounced “die per”",
-        "drawer The word is just plain different Pronounced “jrow er”",
-        "environment The “o” is dropped Pronounced “en vie ern ment”",
-        "evening The “e” is dropped Pronounced “eev ning”",
-        "eventually The “u” is dropped Pronounced “uh ven chuh lee”",
-        "favourite The “ou” is dropped Pronounced “fave ruht”",
-        "flood The “oo” is pronounced “uh” Pronounced “fluhd”",
-        "gardening The “e” is dropped Pronounced “gard ning”",
-        "genius The word is just plain different Pronounced “jean yus”",
-        "iron The “o” is dropped Pronounced “eye ern”",
-        "jewel The “e” is dropped Pronounced “jew ul”",
-        "mansion The word is just plain different Pronounced “man chin”",
-        "marriage The “i” is dropped Pronounced “mare udge”",
-        "million “ion” pronounced as “yun” Pronounced “mill yun”",
-        "miscellaneous The word is just plain different Pronounced “miss uh lay nee us”",
-        "module The word is just plain different Pronounced “mah jewl”",
-        "nausea The “e” is dropped Pronounced “naw zhuh”",
-        "ocean The word is just plain different Pronounced “oh shin”",
-        "official The word is just plain different Pronounced “uh fish uhl”",
-        "onion “ion” pronounced as “yun” Pronounced “uhn yun”",
-        "opinion “ion” pronounced as “yun” Pronounced “uh pin yun”",
-        "pneumonia The word is just plain different Pronounced “nuh moan yuh”",
-        "powerfully The “u” is dropped Pronounced “power flee”",
-        "restaurant The “au” is dropped Pronounced “rest ront”",
-        "sophomore The “o” is dropped Pronounced “sof more”",
-        "tuition The word is just plain different Pronounced “too wish un”",
-        "usually The word is just plain different Pronounced “uzh uh lee”",
-        "vegetable The “e” is dropped Pronounced “vej tuh bull”",
-        "Wednesday The /d/ is silent and “e is dropped Pronounced “wenz day”",
         "Try practicing some of these strangely pronounced words in sentences.",
         "We bought the vegetables in the evening for our restaurant business.",
         "I love to wear diamonds and jewels to business meetings.",
@@ -65,319 +65,1375 @@
         "We’re going out Wednesday evening.",
         "I never feel comfortable eating vegetables at restaurants."
       ],
-      "rawPreview": "Dropped Vowels and Syllables\nAsian The word is just plain different Pronounced “ay zhun”\nAustralia The “i” is dropped Pronounced “aws trail yuh”\nbillion “ion” pronounced as “yun” Pronounced “bill yun”\nbusiness The “i” is dropped Pronounced “biz nuss”\nChristian The word is just plain different Pronounced “krish chin”\ncomfortable The word is just plain different Pronounced “cumf ter bull”\ncontroversial The word is just plain different Pronounced “con truh ver shuhl”\ndiamond The “a” is dropped Pronounced “die mund”\ndiaper The “a” is dropped Pronounced “die per”\ndrawer The word is just plain different Pronounced “jrow er”\nenvironment The “o” is dropped Pronounced “en vie ern ment”\nevening The “e” is dropped Pronounced “eev ning”\neventually The “u” is dropped Pronounced “uh ven chuh lee”\nfavourite The “ou” is dropped Pronounced “fave ruht”\nflood The “oo” is pronounced “uh” Pronounced “fluhd”\ngardening The “e” is dropped Pronounced “gard ning”\ngenius The word is just plain different Pronounced “jean yus”\niron The “o” is dropped Pronounced “eye ern”\njewel The “e” is dropped Pronounced “jew ul”\nmansion The word is just plain different Pronounced “man chin”\nmarriage The “i” is dropped Pronounced “mare udge”\nmillion “ion” pronounced as “yun” Pronounced “mill yun”\nmiscellaneous The word is just plain different Pronounced “miss uh lay nee us”\nmodule The word is just plain different Pronounced “mah jewl”\nnausea The “e” is dropped Pronounced “naw zhuh”\nocean The word is just plain different Pronounced “oh shin”\nofficial The word is just plain different Pronounced “uh fish uhl”",
+      "rawPreview": "Dropped Vowels and Syllables\nAsian The word is just plain different Pronounced “ay zhun”\nAustralia The “i” is dropped Pronounced “aws trail yuh”\nbillion “ion” pronounced as “yun” Pronounced “bill yun” business The “i” is dropped Pronounced “biz nuss”\nChristian The word is just plain different Pronounced “krish chin”\ncomfortable The word is just plain different Pronounced “cumf ter bull”\ncontroversial The word is just plain different Pronounced “con truh ver shuhl”\ndiamond The “a” is dropped Pronounced “die mund”\ndiaper The “a” is dropped Pronounced “die per”\ndrawer The word is just plain different Pronounced “jrow er”\nenvironment The “o” is dropped Pronounced “en vie ern ment”\nevening The “e” is dropped Pronounced “eev ning”\neventually The “u” is dropped Pronounced “uh ven chuh lee”\nfavourite The “ou” is dropped Pronounced “fave ruht”\nflood The “oo” is pronounced “uh” Pronounced “fluhd”\ngardening The “e” is dropped Pronounced “gard ning”\ngenius The word is just plain different Pronounced “jean yus”\niron The “o” is dropped Pronounced “eye ern”\njewel The “e” is dropped Pronounced “jew ul”\nmansion The word is just plain different Pronounced “man chin”\nmarriage The “i” is dropped Pronounced “mare udge”\nmillion “ion” pronounced as “yun” Pronounced “mill yun” miscellaneous The word is just plain different Pronounced “miss uh lay nee us” module The word is just plain different Pronounced “mah jewl” nausea The “e” is dropped Pronounced “naw zhuh” ocean The word is just plain different Pronounced “oh shin” official The word is just plain different Pronounced “uh fish uhl” onion “ion” pronounced as “yun” Pronounced “uhn yun” opinion “ion” pronounced as “yun” Pronounced “uh pin yun” pneumonia The word is just plain different Pronounced “nuh moan yuh” powerfully The “u” is dropped Pronounced “power flee” restaurant The “au” is dropped Pronounced “rest ront” sophomore The “o” is dropped Pronounced “sof more” tuition The word is just plain different Pronounced “too wish un” usually The word is just plain different Pronounced “uzh uh lee” vegetable The “e” is dropped Pronounced “vej tuh bull”\nWednesday The /d/ is silent and “e is dropped Pronounced “wenz day”\nTry practicing some of these strangely pronounced words in sentences.\nSentences:\nWe bought the vegetables in the evening for our restaurant business.\nI love to wear diamonds and jewels to business meetings.\nI never iron diapers.\nWe’re going out Wednesday evening.\nI never feel comfortable eating vegetables at restaurants.",
       "audioSync": [
         {
           "t": 3.12,
-          "e": 20.28,
+          "e": 3.27,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 3.12,
+          "e": 5.69,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 11.36,
+          "e": 11.86,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 32.62,
+          "e": 33.36,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 35.72,
+          "e": 36.22,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 37.94,
+          "e": 38.44,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 39.06,
+          "e": 40.0,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 52.14,
+          "e": 53.67,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 89.54,
+          "e": 91.36,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 108.13,
+          "e": 109.64,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 121.22,
+          "e": 122.37,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 145.81,
+          "e": 147.05,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 166.94,
+          "e": 167.6,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 178.95,
+          "e": 179.72,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 191.42,
+          "e": 192.37,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 228.67,
+          "e": 232.43,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 237.73,
+          "e": 239.04,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 267.2,
+          "e": 270.11,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 275.28,
+          "e": 276.08,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 294.13,
+          "e": 296.09,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 307.52,
+          "e": 308.58,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 327.12,
+          "e": 328.12,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 346.52,
+          "e": 347.59,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 353.56,
+          "e": 354.84,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 380.95,
+          "e": 381.82,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 401.4,
+          "e": 402.19,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 700.89,
+          "e": 702.37,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 708.4,
+          "e": 709.6,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 709.63,
+          "e": 710.77,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 720.6,
+          "e": 727.92,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 23.3,
-          "e": 40.46,
+          "t": 731.8,
+          "e": 736.78,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 43.49,
-          "e": 60.64,
+          "t": 749.43,
+          "e": 754.37,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 63.67,
-          "e": 80.83,
+          "t": 767.04,
+          "e": 768.81,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 83.85,
-          "e": 101.01,
+          "t": 776.38,
+          "e": 778.49,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 104.04,
-          "e": 121.19,
+          "t": 785.58,
+          "e": 790.28,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.2,
+          "e": 8.68,
+          "text": "English speakers reduced the unstressed syllables so much that entire syllables",
+          "kind": "coach",
+          "keys": [
+            "word-1"
+          ]
         },
         {
-          "t": 124.22,
-          "e": 141.38,
-          "keys": [
-            "sent-6"
-          ],
-          "tab": "sentences"
+          "t": 8.68,
+          "e": 10.18,
+          "text": "are a time drop.",
+          "kind": "coach"
         },
         {
-          "t": 144.41,
-          "e": 161.56,
+          "t": 11.1,
+          "e": 14.84,
+          "text": "Some words are so commonly spoken that they're always spoken with",
+          "kind": "coach",
           "keys": [
-            "sent-7"
-          ],
-          "tab": "sentences"
+            "word-2"
+          ]
         },
         {
-          "t": 164.59,
-          "e": 181.74,
-          "keys": [
-            "sent-8"
-          ],
-          "tab": "sentences"
+          "t": 14.84,
+          "e": 17.42,
+          "text": "the drop syllable as a general rule.",
+          "kind": "coach"
         },
         {
-          "t": 184.77,
-          "e": 201.93,
-          "keys": [
-            "sent-9"
-          ],
-          "tab": "sentences"
+          "t": 18.26,
+          "e": 21.22,
+          "text": "These changes have become the norm over time.",
+          "kind": "coach"
         },
         {
-          "t": 204.96,
-          "e": 222.11,
-          "keys": [
-            "sent-10"
-          ],
-          "tab": "sentences"
+          "t": 23.8,
+          "e": 23.8,
+          "text": "Generally,",
+          "kind": "coach"
         },
         {
-          "t": 225.14,
-          "e": 242.3,
-          "keys": [
-            "sent-11"
-          ],
-          "tab": "sentences"
+          "t": 24.76,
+          "e": 29.94,
+          "text": "the syllables that are dropped are the unstressed syllables. The term",
+          "kind": "coach"
         },
         {
-          "t": 245.32,
-          "e": 262.48,
+          "t": 29.94,
+          "e": 35.6,
+          "text": "to describe this dropped syllable phenomenon is called alligian. Here is",
+          "kind": "coach",
           "keys": [
-            "sent-12"
-          ],
-          "tab": "sentences"
+            "word-3"
+          ]
         },
         {
-          "t": 265.51,
-          "e": 282.66,
+          "t": 35.6,
+          "e": 38.56,
+          "text": "a list of common words to be aware of in terms",
+          "kind": "coach",
           "keys": [
-            "sent-13"
-          ],
-          "tab": "sentences"
+            "word-4"
+          ]
         },
         {
-          "t": 285.69,
-          "e": 302.85,
+          "t": 38.56,
+          "e": 40.48,
+          "text": "Pronounced",
+          "kind": "target",
           "keys": [
-            "sent-14"
-          ],
-          "tab": "sentences"
+            "word-6"
+          ]
         },
         {
-          "t": 305.87,
-          "e": 323.03,
-          "keys": [
-            "sent-15"
-          ],
-          "tab": "sentences"
+          "t": 46.87,
+          "e": 48.71,
+          "text": "A -S -I -A -N.",
+          "kind": "coach"
         },
         {
-          "t": 326.06,
-          "e": 343.21,
+          "t": 52.62,
+          "e": 53.28,
+          "text": "Australia",
+          "kind": "target",
           "keys": [
-            "sent-16"
-          ],
-          "tab": "sentences"
+            "word-7"
+          ]
         },
         {
-          "t": 346.24,
-          "e": 363.4,
-          "keys": [
-            "sent-17"
-          ],
-          "tab": "sentences"
+          "t": 55.98,
+          "e": 57.78,
+          "text": "A -U -S -T.",
+          "kind": "coach"
         },
         {
-          "t": 366.42,
-          "e": 383.58,
-          "keys": [
-            "sent-18"
-          ],
-          "tab": "sentences"
+          "t": 58.46,
+          "e": 60.54,
+          "text": "R -A -L -I -A.",
+          "kind": "coach"
         },
         {
-          "t": 386.61,
-          "e": 403.76,
-          "keys": [
-            "sent-19"
-          ],
-          "tab": "sentences"
+          "t": 61.48,
+          "e": 61.91,
+          "text": "Australia.",
+          "kind": "coach"
         },
         {
-          "t": 406.79,
-          "e": 423.95,
-          "keys": [
-            "sent-20"
-          ],
-          "tab": "sentences"
+          "t": 65.23,
+          "e": 65.75,
+          "text": "Billion.",
+          "kind": "coach"
         },
         {
-          "t": 426.98,
-          "e": 444.13,
-          "keys": [
-            "sent-21"
-          ],
-          "tab": "sentences"
+          "t": 67.57,
+          "e": 69.45,
+          "text": "B -I -L -L -L.",
+          "kind": "coach"
         },
         {
-          "t": 447.16,
-          "e": 464.32,
-          "keys": [
-            "sent-22"
-          ],
-          "tab": "sentences"
+          "t": 71.15,
+          "e": 78.15,
+          "text": "The ION is pronounced as a young pronounced billion",
+          "kind": "coach"
         },
         {
-          "t": 467.34,
-          "e": 484.5,
-          "keys": [
-            "sent-23"
-          ],
-          "tab": "sentences"
+          "t": 81.92,
+          "e": 83.98,
+          "text": "business.",
+          "kind": "coach"
         },
         {
-          "t": 487.53,
-          "e": 504.68,
-          "keys": [
-            "sent-24"
-          ],
-          "tab": "sentences"
+          "t": 85.2,
+          "e": 88.34,
+          "text": "B -U -S -I -N -E -S.",
+          "kind": "coach"
         },
         {
-          "t": 507.71,
-          "e": 524.87,
+          "t": 89.58,
+          "e": 93.48,
+          "text": "The I is dropped pronounced business.",
+          "kind": "coach",
           "keys": [
-            "sent-25"
-          ],
-          "tab": "sentences"
+            "word-8"
+          ]
         },
         {
-          "t": 527.89,
-          "e": 545.05,
-          "keys": [
-            "sent-26"
-          ],
-          "tab": "sentences"
+          "t": 99.81,
+          "e": 105.71,
+          "text": "C -H -R -I -S -T -I -A -N. It's just",
+          "kind": "coach"
         },
         {
-          "t": 548.08,
-          "e": 565.23,
-          "keys": [
-            "sent-27"
-          ],
-          "tab": "sentences"
+          "t": 105.71,
+          "e": 108.21,
+          "text": "changed altogether. So this will be pronounced,",
+          "kind": "coach"
         },
         {
-          "t": 568.26,
-          "e": 585.42,
-          "keys": [
-            "sent-28"
-          ],
-          "tab": "sentences"
+          "t": 109.15,
+          "e": 109.19,
+          "text": "Christian,",
+          "kind": "coach"
         },
         {
-          "t": 588.44,
-          "e": 605.6,
-          "keys": [
-            "sent-29"
-          ],
-          "tab": "sentences"
+          "t": 110.13,
+          "e": 112.53,
+          "text": "as if the ST is an SH sound,",
+          "kind": "coach"
         },
         {
-          "t": 608.63,
-          "e": 625.78,
-          "keys": [
-            "sent-30"
-          ],
-          "tab": "sentences"
+          "t": 113.91,
+          "e": 115.45,
+          "text": "and then we switch to a CH.",
+          "kind": "coach"
         },
         {
-          "t": 628.81,
-          "e": 645.97,
-          "keys": [
-            "sent-31"
-          ],
-          "tab": "sentences"
+          "t": 116.57,
+          "e": 117.17,
+          "text": "Christian,",
+          "kind": "coach"
         },
         {
-          "t": 648.99,
-          "e": 666.15,
-          "keys": [
-            "sent-32"
-          ],
-          "tab": "sentences"
+          "t": 122.37,
+          "e": 122.37,
+          "text": "comfortable.",
+          "kind": "coach"
         },
         {
-          "t": 669.18,
-          "e": 686.33,
-          "keys": [
-            "sent-33"
-          ],
-          "tab": "sentences"
+          "t": 124.11,
+          "e": 129.39,
+          "text": "Spelt, C -O -M, S -O -R -T -A -B -L",
+          "kind": "coach"
         },
         {
-          "t": 689.36,
-          "e": 706.52,
-          "keys": [
-            "sent-34"
-          ],
-          "tab": "sentences"
+          "t": 129.39,
+          "e": 134.13,
+          "text": "-E. This word is just plain different. Not pronounced, come for",
+          "kind": "coach"
         },
         {
-          "t": 709.55,
-          "e": 726.7,
-          "keys": [
-            "sent-35"
-          ],
-          "tab": "sentences"
+          "t": 134.13,
+          "e": 139.97,
+          "text": "table, or come for a table. But comf ter bowl.",
+          "kind": "coach"
         },
         {
-          "t": 729.73,
-          "e": 746.89,
-          "keys": [
-            "sent-36"
-          ],
-          "tab": "sentences"
+          "t": 141.49,
+          "e": 142.53,
+          "text": "Comf ter bowl.",
+          "kind": "coach"
         },
         {
-          "t": 749.91,
-          "e": 767.07,
+          "t": 146.16,
+          "e": 146.92,
+          "text": "controversial",
+          "kind": "target",
           "keys": [
-            "sent-37"
-          ],
-          "tab": "sentences"
+            "word-11"
+          ]
         },
         {
-          "t": 770.1,
-          "e": 787.25,
+          "t": 150.03,
+          "e": 151.47,
+          "text": "C -O -N -T.",
+          "kind": "coach"
+        },
+        {
+          "t": 152.31,
+          "e": 157.47,
+          "text": "R -O -V -E. R -S -I -A -L. This one",
+          "kind": "coach"
+        },
+        {
+          "t": 157.47,
+          "e": 162.33,
+          "text": "also quite differently pronounced. The S -I -A -L is shul.",
+          "kind": "coach"
+        },
+        {
+          "t": 163.63,
+          "e": 164.43,
+          "text": "Controversial.",
+          "kind": "coach"
+        },
+        {
+          "t": 167.06,
+          "e": 167.48,
+          "text": "diamond",
+          "kind": "target",
           "keys": [
-            "sent-38"
-          ],
-          "tab": "sentences"
+            "word-12"
+          ]
+        },
+        {
+          "t": 170.16,
+          "e": 174.38,
+          "text": "D -I -A -N -O -N -D. That A is dropped,",
+          "kind": "coach"
+        },
+        {
+          "t": 174.76,
+          "e": 175.34,
+          "text": "diamond,",
+          "kind": "coach"
+        },
+        {
+          "t": 179.72,
+          "e": 179.72,
+          "text": "diaper.",
+          "kind": "coach"
+        },
+        {
+          "t": 181.3,
+          "e": 183.34,
+          "text": "D -I -A -P -E -R.",
+          "kind": "coach"
+        },
+        {
+          "t": 184.46,
+          "e": 185.9,
+          "text": "The A is dropped,",
+          "kind": "coach"
+        },
+        {
+          "t": 188.06,
+          "e": 188.28,
+          "text": "diaper,",
+          "kind": "coach"
+        },
+        {
+          "t": 191.62,
+          "e": 192.28,
+          "text": "drawer",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 194.72,
+          "e": 199.92,
+          "text": "D -R -A -W -E -R. This is just pronounced differently.",
+          "kind": "coach"
+        },
+        {
+          "t": 199.98,
+          "e": 203.54,
+          "text": "We're going to say it with a J sound almost, Dear,",
+          "kind": "coach"
+        },
+        {
+          "t": 203.84,
+          "e": 204.98,
+          "text": "Jiror,",
+          "kind": "coach"
+        },
+        {
+          "t": 205.68,
+          "e": 209.3,
+          "text": "Jiror Adon ur. Jiror.",
+          "kind": "coach"
+        },
+        {
+          "t": 219.07,
+          "e": 222.51,
+          "text": "env, irao nm?",
+          "kind": "coach"
+        },
+        {
+          "t": 223.65,
+          "e": 226.97,
+          "text": "we nt noa NASA does us. it is The oh if",
+          "kind": "coach"
+        },
+        {
+          "t": 226.97,
+          "e": 234.55,
+          "text": "gone I just dropped env pathway environment environment",
+          "kind": "coach",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 237.04,
+          "e": 244.9,
+          "text": "environment evening ec and eye ang That second e is just",
+          "kind": "coach",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 244.9,
+          "e": 249.3,
+          "text": "dropped. Pronounced eV -Nang.",
+          "kind": "coach"
+        },
+        {
+          "t": 258.49,
+          "e": 264.01,
+          "text": "EV -E -N -T -U -A -L -L -Y. That eU",
+          "kind": "coach"
+        },
+        {
+          "t": 264.01,
+          "e": 266.99,
+          "text": "is dropped. Pronounced.",
+          "kind": "coach"
+        },
+        {
+          "t": 268.77,
+          "e": 270.11,
+          "text": "eventually",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 274.97,
+          "e": 275.97,
+          "text": "favourite",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 278.18,
+          "e": 282.5,
+          "text": "SAV O -U -R -I -T -E",
+          "kind": "coach"
+        },
+        {
+          "t": 284.01,
+          "e": 286.13,
+          "text": "The O -U is dropped",
+          "kind": "coach"
+        },
+        {
+          "t": 286.91,
+          "e": 291.83,
+          "text": "pronounced fave rit favorite",
+          "kind": "coach"
+        },
+        {
+          "t": 294.13,
+          "e": 301.55,
+          "text": "flood F -L -O -O -D The W -O is pronounced",
+          "kind": "coach",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 301.55,
+          "e": 305.25,
+          "text": "as a pronounced flood",
+          "kind": "coach"
+        },
+        {
+          "t": 307.52,
+          "e": 309.92,
+          "text": "gardening",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 311.27,
+          "e": 317.01,
+          "text": "-A -R -D -E -N -I -N -G. The E is",
+          "kind": "coach"
+        },
+        {
+          "t": 317.01,
+          "e": 317.67,
+          "text": "dropped.",
+          "kind": "coach"
+        },
+        {
+          "t": 318.55,
+          "e": 321.11,
+          "text": "Pronounced, guard, nang.",
+          "kind": "coach"
+        },
+        {
+          "t": 321.95,
+          "e": 322.73,
+          "text": "Gardening.",
+          "kind": "coach"
+        },
+        {
+          "t": 327.35,
+          "e": 328.05,
+          "text": "genius",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 330.73,
+          "e": 332.97,
+          "text": "G -E -N -I -U -S.",
+          "kind": "coach"
+        },
+        {
+          "t": 335.48,
+          "e": 339.04,
+          "text": "So this sound is just pronounced differently. It's like you say,",
+          "kind": "coach"
+        },
+        {
+          "t": 339.72,
+          "e": 341.84,
+          "text": "gene, and then, yes.",
+          "kind": "coach"
+        },
+        {
+          "t": 346.07,
+          "e": 347.59,
+          "text": "iron",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 349.54,
+          "e": 351.82,
+          "text": "I R O N",
+          "kind": "coach"
+        },
+        {
+          "t": 353.2,
+          "e": 355.1,
+          "text": "It's like we dropped the O",
+          "kind": "coach",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 355.88,
+          "e": 360.74,
+          "text": "pronounced I earn iron",
+          "kind": "coach"
+        },
+        {
+          "t": 364.45,
+          "e": 365.21,
+          "text": "jule",
+          "kind": "coach"
+        },
+        {
+          "t": 367.0,
+          "e": 371.82,
+          "text": "j -e -w -e -l that second e is almost like",
+          "kind": "coach"
+        },
+        {
+          "t": 371.82,
+          "e": 374.56,
+          "text": "we're dropping it we're just moving on to the L",
+          "kind": "coach"
+        },
+        {
+          "t": 375.88,
+          "e": 376.8,
+          "text": "Juhul.",
+          "kind": "coach"
+        },
+        {
+          "t": 381.44,
+          "e": 381.72,
+          "text": "mansion",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 384.25,
+          "e": 386.91,
+          "text": "M -A -N -S -I -O -N.",
+          "kind": "coach"
+        },
+        {
+          "t": 389.69,
+          "e": 392.03,
+          "text": "The S -I -O -N is pronounced",
+          "kind": "coach"
+        },
+        {
+          "t": 393.13,
+          "e": 394.05,
+          "text": "Chin.",
+          "kind": "coach"
+        },
+        {
+          "t": 401.74,
+          "e": 402.14,
+          "text": "marriage",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 404.47,
+          "e": 409.01,
+          "text": "M -A -R -I -A -G -E. That I is dropped.",
+          "kind": "coach"
+        },
+        {
+          "t": 409.35,
+          "e": 411.87,
+          "text": "Pronounced Mayor Edge.",
+          "kind": "coach"
+        },
+        {
+          "t": 413.67,
+          "e": 414.13,
+          "text": "Marriage.",
+          "kind": "coach"
+        },
+        {
+          "t": 419.56,
+          "e": 419.96,
+          "text": "Million.",
+          "kind": "coach"
+        },
+        {
+          "t": 421.14,
+          "e": 425.86,
+          "text": "M -I -L -L -I -O -M. That I -O -N",
+          "kind": "coach"
+        },
+        {
+          "t": 425.86,
+          "e": 428.54,
+          "text": "is pronounced as yin.",
+          "kind": "coach"
+        },
+        {
+          "t": 429.96,
+          "e": 431.0,
+          "text": "Mill -yin.",
+          "kind": "coach"
+        },
+        {
+          "t": 431.7,
+          "e": 432.18,
+          "text": "Millian.",
+          "kind": "coach"
+        },
+        {
+          "t": 436.36,
+          "e": 437.24,
+          "text": "Missalanias.",
+          "kind": "coach"
+        },
+        {
+          "t": 439.44,
+          "e": 445.72,
+          "text": "M -I -S -C. E -L -L -A -N -E -O",
+          "kind": "coach"
+        },
+        {
+          "t": 445.72,
+          "e": 450.12,
+          "text": "-U -S. This word is just completely pronounced differently. So you're",
+          "kind": "coach"
+        },
+        {
+          "t": 450.12,
+          "e": 452.02,
+          "text": "gonna look at it like Nis,",
+          "kind": "coach"
+        },
+        {
+          "t": 453.52,
+          "e": 456.88,
+          "text": "a, lay, knee, us.",
+          "kind": "coach"
+        },
+        {
+          "t": 458.02,
+          "e": 459.84,
+          "text": "Nis, lain, yes.",
+          "kind": "coach"
+        },
+        {
+          "t": 460.96,
+          "e": 462.08,
+          "text": "Nis, lain, yes.",
+          "kind": "coach"
+        },
+        {
+          "t": 464.81,
+          "e": 465.33,
+          "text": "module",
+          "kind": "coach"
+        },
+        {
+          "t": 468.14,
+          "e": 472.24,
+          "text": "M -O -D -U -L -E.",
+          "kind": "coach"
+        },
+        {
+          "t": 473.93,
+          "e": 476.43,
+          "text": "This one almost sounds like we're making a j -a sound",
+          "kind": "coach"
+        },
+        {
+          "t": 476.43,
+          "e": 477.55,
+          "text": "the middle.",
+          "kind": "coach"
+        },
+        {
+          "t": 478.29,
+          "e": 480.27,
+          "text": "Ma jul.",
+          "kind": "coach"
+        },
+        {
+          "t": 480.95,
+          "e": 481.67,
+          "text": "Ma jul.",
+          "kind": "coach"
+        },
+        {
+          "t": 484.66,
+          "e": 485.18,
+          "text": "Naja.",
+          "kind": "coach"
+        },
+        {
+          "t": 487.12,
+          "e": 490.36,
+          "text": "NA u s e a.",
+          "kind": "coach"
+        },
+        {
+          "t": 492.57,
+          "e": 495.45,
+          "text": "The e is dropped, the s kind of sounds like a",
+          "kind": "coach"
+        },
+        {
+          "t": 495.45,
+          "e": 495.63,
+          "text": "ji.",
+          "kind": "coach"
+        },
+        {
+          "t": 497.29,
+          "e": 498.13,
+          "text": "Naja.",
+          "kind": "coach"
+        },
+        {
+          "t": 499.45,
+          "e": 499.99,
+          "text": "Naja.",
+          "kind": "coach"
+        },
+        {
+          "t": 502.8,
+          "e": 504.98,
+          "text": "Some people do pronounce this as nausea.",
+          "kind": "coach"
+        },
+        {
+          "t": 505.68,
+          "e": 507.28,
+          "text": "So both are acceptable.",
+          "kind": "coach"
+        },
+        {
+          "t": 510.78,
+          "e": 511.24,
+          "text": "Ocean.",
+          "kind": "coach"
+        },
+        {
+          "t": 512.2,
+          "e": 517.14,
+          "text": "O -C -E -A -N. That C is going to be",
+          "kind": "coach"
+        },
+        {
+          "t": 517.14,
+          "e": 519.7,
+          "text": "pronounced as a shh. Ocean.",
+          "kind": "coach"
+        },
+        {
+          "t": 523.85,
+          "e": 524.19,
+          "text": "Official.",
+          "kind": "coach"
+        },
+        {
+          "t": 525.93,
+          "e": 529.11,
+          "text": "O -S -S -I -C -I -A -L.",
+          "kind": "coach"
+        },
+        {
+          "t": 530.67,
+          "e": 534.87,
+          "text": "That C -I -A -L will be pronounced shhul.",
+          "kind": "coach"
+        },
+        {
+          "t": 542.62,
+          "e": 543.82,
+          "text": "official onion,",
+          "kind": "coach"
+        },
+        {
+          "t": 544.72,
+          "e": 546.4,
+          "text": "O -N -I -O -N.",
+          "kind": "coach"
+        },
+        {
+          "t": 548.31,
+          "e": 553.73,
+          "text": "The I -O -N will be pronounced as yun. onion,",
+          "kind": "coach"
+        },
+        {
+          "t": 554.51,
+          "e": 555.49,
+          "text": "onion,",
+          "kind": "coach"
+        },
+        {
+          "t": 559.09,
+          "e": 559.09,
+          "text": "opinion,",
+          "kind": "coach"
+        },
+        {
+          "t": 560.09,
+          "e": 563.43,
+          "text": "O -P -I -N -I -O -N, that I -O -N",
+          "kind": "coach"
+        },
+        {
+          "t": 563.43,
+          "e": 568.27,
+          "text": "will be young, a pin, the onion,",
+          "kind": "coach"
+        },
+        {
+          "t": 573.3,
+          "e": 573.6,
+          "text": "pneumonia,",
+          "kind": "coach"
+        },
+        {
+          "t": 576.09,
+          "e": 580.35,
+          "text": "P -N -E -U -M -O -N -I -A.",
+          "kind": "coach"
+        },
+        {
+          "t": 581.35,
+          "e": 582.71,
+          "text": "This is just different.",
+          "kind": "coach"
+        },
+        {
+          "t": 583.37,
+          "e": 585.53,
+          "text": "Na -mo -n, yah.",
+          "kind": "coach"
+        },
+        {
+          "t": 587.03,
+          "e": 587.95,
+          "text": "pneumonia.",
+          "kind": "coach"
+        },
+        {
+          "t": 589.03,
+          "e": 589.63,
+          "text": "pneumonia.",
+          "kind": "coach"
+        },
+        {
+          "t": 592.74,
+          "e": 593.66,
+          "text": "Powerfully,",
+          "kind": "coach"
+        },
+        {
+          "t": 595.74,
+          "e": 600.8,
+          "text": "P -O -W -E -R -F -U -L -L -Y. That",
+          "kind": "coach"
+        },
+        {
+          "t": 600.8,
+          "e": 603.34,
+          "text": "you is dropped. Pronounced.",
+          "kind": "coach"
+        },
+        {
+          "t": 605.46,
+          "e": 605.92,
+          "text": "Powerfully.",
+          "kind": "coach"
+        },
+        {
+          "t": 607.82,
+          "e": 608.56,
+          "text": "Powerfully.",
+          "kind": "coach"
+        },
+        {
+          "t": 613.78,
+          "e": 617.38,
+          "text": "R -E -S -T -A -U -R -A -N -T.",
+          "kind": "coach"
+        },
+        {
+          "t": 618.26,
+          "e": 622.16,
+          "text": "The A -U is dropped. pronounced rest",
+          "kind": "coach"
+        },
+        {
+          "t": 622.82,
+          "e": 624.02,
+          "text": "rod",
+          "kind": "coach"
+        },
+        {
+          "t": 624.8,
+          "e": 625.64,
+          "text": "restaurant",
+          "kind": "coach"
+        },
+        {
+          "t": 628.11,
+          "e": 629.69,
+          "text": "sophomore",
+          "kind": "coach"
+        },
+        {
+          "t": 631.15,
+          "e": 636.19,
+          "text": "S O P H O M O R E The middle",
+          "kind": "coach"
+        },
+        {
+          "t": 636.19,
+          "e": 641.59,
+          "text": "O is dropped pronounced soft more soft more",
+          "kind": "coach"
+        },
+        {
+          "t": 644.05,
+          "e": 644.75,
+          "text": "tuition",
+          "kind": "coach"
+        },
+        {
+          "t": 645.45,
+          "e": 648.65,
+          "text": "T U I T I O N",
+          "kind": "coach"
+        },
+        {
+          "t": 649.61,
+          "e": 654.63,
+          "text": "This is just pronounced differently to wish,",
+          "kind": "coach"
+        },
+        {
+          "t": 655.39,
+          "e": 656.01,
+          "text": "un,",
+          "kind": "coach"
+        },
+        {
+          "t": 657.21,
+          "e": 659.27,
+          "text": "tuition, tuition.",
+          "kind": "coach"
+        },
+        {
+          "t": 661.96,
+          "e": 662.5,
+          "text": "Usually,",
+          "kind": "coach"
+        },
+        {
+          "t": 664.04,
+          "e": 667.1,
+          "text": "U -S -U -A -L -L -Y.",
+          "kind": "coach"
+        },
+        {
+          "t": 667.76,
+          "e": 671.42,
+          "text": "This one's just, again, pronounced very differently. You're going to think",
+          "kind": "coach"
+        },
+        {
+          "t": 671.42,
+          "e": 677.08,
+          "text": "of it like, u -a, lee, usually,",
+          "kind": "coach"
+        },
+        {
+          "t": 678.68,
+          "e": 678.68,
+          "text": "usually,",
+          "kind": "coach"
+        },
+        {
+          "t": 681.88,
+          "e": 695.26,
+          "text": "vegetable VEGTA BLE that middle E is dropped pronounced veg ta",
+          "kind": "coach"
+        },
+        {
+          "t": 695.26,
+          "e": 699.32,
+          "text": "bowl vegetable vegetable",
+          "kind": "coach"
+        },
+        {
+          "t": 700.89,
+          "e": 710.77,
+          "text": "Wednesday WED NES D A Y the D is silent and",
+          "kind": "coach",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 710.77,
+          "e": 717.91,
+          "text": "that second E is kind of pronounced when's day, when's day,",
+          "kind": "coach"
+        },
+        {
+          "t": 717.91,
+          "e": 718.99,
+          "text": "when's day.",
+          "kind": "coach"
+        },
+        {
+          "t": 720.92,
+          "e": 724.9,
+          "text": "Try practicing some of these strangely pronounced words in sentences.",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 728.19,
+          "e": 729.71,
+          "text": "Exception words in sentences.",
+          "kind": "coach"
+        },
+        {
+          "t": 731.94,
+          "e": 736.78,
+          "text": "We bought the vegetables in the evening for our restaurant business.",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 750.17,
+          "e": 754.37,
+          "text": "I love to wear diamonds and jewels to business meetings.",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 767.1,
+          "e": 768.78,
+          "text": "I never iron diapers.",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 776.51,
+          "e": 778.49,
+          "text": "We’re going out Wednesday evening.",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 785.96,
+          "e": 789.9,
+          "text": "I never feel comfortable eating vegetables at restaurants.",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
         }
       ]
     }

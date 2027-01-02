@@ -16,18 +16,35 @@
       "pdfR2Key": "american-pronunciation/m048/pdf-01-01b-part-two-3-and-4-final-consonant-blends-dropped-sounds.pdf",
       "audioR2Key": "american-pronunciation/m048/01-01b-part-two-3-and-4-final-consonant-blends-dropped-sounds-continued.mp3",
       "audioTitle": "01B PART TWO 3 AND 4 FINAL CONSONANT BLENDS DROPPED SOUNDS CONTINUED",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "Even native English speakers often simplify these complex blends in running",
-        "speech by dropping one of the sounds, typically the middle consonant of the",
-        "three. Below are some common examples of when North American English",
-        "speakers reduce longer, more complex consonant blends. Again, look at the",
-        "middle consonant of 3-consonant blends and see how they have dropped"
+        "speech by dropping one of the sounds, typically the middle consonant of the three. Below are some common examples of when North American English",
+        "speakers reduce longer, more complex consonant blends. Again, look at the middle consonant of 3-consonant blends and see how they have dropped",
+        "/ndz/ turns to /nz/:",
+        "/mpt/ turns to /mt/:"
+      ],
+      "rulesBn": [
+        "Dropped Consonants নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "আনস্ট্রেসড অংশগুলো দ্রুত ও হালকা করে বলুন যাতে মূল শব্দের ছন্দ ঠিক থাকে।",
+        "Dropped Consonants নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "Dropped Consonants নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [
+        "Even",
+        "native",
+        "English",
+        "speakers",
+        "often",
+        "simplify",
+        "these",
+        "complex",
+        "blends",
+        "in",
+        "running",
+        "to",
         "risked",
         "turns",
-        "to",
         "asked",
         "basked",
         "masked",
@@ -66,347 +83,1006 @@
         "camped",
         "twelfth"
       ],
-      "practiceSentences": [
-        "/ndz/ turns to /nz/:",
-        "/mpt/ turns to /mt/:"
-      ],
-      "rawPreview": "Dropped Consonants\nEven native English speakers often simplify these complex blends in running\nspeech by dropping one of the sounds, typically the middle consonant of the\nthree. Below are some common examples of when North American English\nspeakers reduce longer, more complex consonant blends. Again, look at the\nmiddle consonant of 3-consonant blends and see how they have dropped\naltogether!\n/skt/turns to /st/:\nrisked turns to “rist”\nasked turns to “ast”\nbasked turns to “bast”\nmasked turns to “mast”\ntasked turns to “tast”\n/kts/turns to /ks/:\naspects turns to “aspecs”\nacts turns to “aks”\nducts turns to “duks”\nfacts turns to “faks”\ntracts turns to “traks”\nelects turns to “uhleks”\nevicts turns to “uhviks”\nejects turns to “uhjeks”\naffects turns to “uhfeks”\ninfects turns to “infeks”\nobjects turns to “uhbjeks”\nimpacts turns to “impaks”\ninsects turns to “inseks”\n/ndz/ turns to /nz/:",
+      "practiceSentences": [],
+      "rawPreview": "Dropped Consonants\nEven native English speakers often simplify these complex blends in running\nspeech by dropping one of the sounds, typically the middle consonant of the three. Below are some common examples of when North American English\nspeakers reduce longer, more complex consonant blends. Again, look at the middle consonant of 3-consonant blends and see how they have dropped\naltogether!\n/skt/turns to /st/:\nrisked turns to “rist”\nasked turns to “ast”\nbasked turns to “bast”\nmasked turns to “mast”\ntasked turns to “tast”\n/kts/turns to /ks/:\naspects turns to “aspecs”\nacts turns to “aks”\nducts turns to “duks”\nfacts turns to “faks”\ntracts turns to “traks”\nelects turns to “uhleks”\nevicts turns to “uhviks”\nejects turns to “uhjeks”\naffects turns to “uhfeks”\ninfects turns to “infeks”\nobjects turns to “uhbjeks”\nimpacts turns to “impaks”\ninsects turns to “inseks”\n/ndz/ turns to /nz/:\ndiamonds turns to “diamonz”\nminds turns to “minz”\nfinds turns to “finz”\nkinds turns to “kinz”\nbends turns to “benz”\nbands turns to “banz”",
       "audioSync": [
         {
           "t": 6.66,
-          "e": 14.99,
+          "e": 7.24,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 16.46,
-          "e": 24.79,
+          "t": 7.46,
+          "e": 8.04,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 26.26,
-          "e": 34.59,
+          "t": 8.26,
+          "e": 8.84,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 36.06,
-          "e": 44.39,
+          "t": 9.06,
+          "e": 9.64,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 45.86,
-          "e": 54.19,
+          "t": 9.86,
+          "e": 10.44,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 55.66,
-          "e": 63.99,
+          "t": 10.66,
+          "e": 11.24,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 65.46,
-          "e": 73.79,
+          "t": 11.46,
+          "e": 11.61,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 75.26,
-          "e": 83.59,
+          "t": 11.5,
+          "e": 11.65,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 85.06,
-          "e": 93.39,
+          "t": 11.54,
+          "e": 11.69,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 94.86,
-          "e": 103.19,
+          "t": 11.58,
+          "e": 11.98,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 104.66,
-          "e": 113.0,
+          "t": 20.12,
+          "e": 21.44,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 114.47,
-          "e": 122.8,
+          "t": 22.01,
+          "e": 23.51,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 124.27,
-          "e": 132.6,
+          "t": 27.09,
+          "e": 28.27,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 134.07,
-          "e": 142.4,
+          "t": 28.74,
+          "e": 29.52,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 143.87,
-          "e": 152.2,
+          "t": 41.01,
+          "e": 42.17,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 153.67,
-          "e": 162.0,
+          "t": 44.35,
+          "e": 45.04,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 163.47,
-          "e": 171.8,
+          "t": 61.43,
+          "e": 62.9,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 173.27,
-          "e": 181.6,
+          "t": 76.04,
+          "e": 77.32,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 183.07,
-          "e": 191.4,
+          "t": 91.95,
+          "e": 94.0,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 192.87,
-          "e": 201.2,
+          "t": 103.96,
+          "e": 105.58,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 202.67,
-          "e": 211.0,
+          "t": 110.2,
+          "e": 111.08,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 212.47,
-          "e": 220.8,
+          "t": 120.43,
+          "e": 121.95,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 222.27,
-          "e": 230.6,
+          "t": 131.23,
+          "e": 132.37,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 232.07,
-          "e": 240.4,
+          "t": 144.05,
+          "e": 144.85,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 241.87,
-          "e": 250.2,
+          "t": 164.16,
+          "e": 164.66,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 251.67,
-          "e": 260.0,
+          "t": 170.35,
+          "e": 172.26,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 261.47,
-          "e": 269.8,
+          "t": 190.85,
+          "e": 192.55,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 271.27,
-          "e": 279.6,
+          "t": 205.95,
+          "e": 207.11,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
         },
         {
-          "t": 281.07,
-          "e": 289.4,
+          "t": 209.25,
+          "e": 210.11,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 290.87,
-          "e": 299.2,
+          "t": 217.6,
+          "e": 218.74,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 300.67,
-          "e": 309.0,
+          "t": 231.45,
+          "e": 232.29,
           "keys": [
             "word-30"
           ],
           "tab": "practice"
         },
         {
-          "t": 310.47,
-          "e": 318.81,
+          "t": 247.25,
+          "e": 248.41,
           "keys": [
             "word-31"
           ],
           "tab": "practice"
         },
         {
-          "t": 320.28,
-          "e": 328.61,
+          "t": 249.32,
+          "e": 251.5,
           "keys": [
             "word-32"
           ],
           "tab": "practice"
         },
         {
-          "t": 330.08,
-          "e": 338.41,
+          "t": 253.66,
+          "e": 254.9,
           "keys": [
             "word-33"
           ],
           "tab": "practice"
         },
         {
-          "t": 339.88,
-          "e": 348.21,
+          "t": 257.21,
+          "e": 258.12,
           "keys": [
             "word-34"
           ],
           "tab": "practice"
         },
         {
-          "t": 349.68,
-          "e": 358.01,
+          "t": 278.28,
+          "e": 280.11,
           "keys": [
             "word-35"
           ],
           "tab": "practice"
         },
         {
-          "t": 359.48,
-          "e": 367.81,
+          "t": 285.55,
+          "e": 286.38,
           "keys": [
             "word-36"
           ],
           "tab": "practice"
         },
         {
-          "t": 369.28,
-          "e": 377.61,
+          "t": 292.66,
+          "e": 293.68,
           "keys": [
             "word-37"
           ],
           "tab": "practice"
         },
         {
-          "t": 379.08,
-          "e": 387.41,
+          "t": 299.51,
+          "e": 300.36,
           "keys": [
             "word-38"
           ],
           "tab": "practice"
         },
         {
-          "t": 388.88,
-          "e": 397.21,
+          "t": 306.53,
+          "e": 307.6,
           "keys": [
             "word-39"
           ],
           "tab": "practice"
         },
         {
-          "t": 398.68,
-          "e": 407.01,
+          "t": 314.16,
+          "e": 314.99,
           "keys": [
-            "sent-0"
+            "word-40"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 408.48,
-          "e": 416.81,
+          "t": 322.12,
+          "e": 322.97,
           "keys": [
-            "sent-1"
+            "word-41"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 338.54,
+          "e": 339.48,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 347.22,
+          "e": 348.14,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 359.49,
+          "e": 360.73,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 363.21,
+          "e": 364.28,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 366.22,
+          "e": 367.58,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 373.8,
+          "e": 375.19,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 381.27,
+          "e": 382.68,
+          "keys": [
+            "word-48"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 387.98,
+          "e": 389.04,
+          "keys": [
+            "word-49"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 409.31,
+          "e": 411.93,
+          "keys": [
+            "word-50"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.59,
+          "e": 5.41,
+          "text": "Below are some common examples of when North American English speakers",
+          "kind": "intro"
+        },
+        {
+          "t": 5.41,
+          "e": 9.45,
+          "text": "reduce longer more complex consonant blends.",
+          "kind": "coach",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 10.21,
+          "e": 14.79,
+          "text": "Again, look at the middle consonant of three consonant blends and",
+          "kind": "coach",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 14.79,
+          "e": 16.75,
+          "text": "see how they've dropped altogether.",
+          "kind": "coach"
+        },
+        {
+          "t": 20.59,
+          "e": 21.83,
+          "text": "running",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 22.53,
+          "e": 24.97,
+          "text": "to",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 27.24,
+          "e": 27.78,
+          "text": "risked",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 28.76,
+          "e": 30.56,
+          "text": "turns",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 34.0,
+          "e": 35.58,
+          "text": "She wrist it.",
+          "kind": "coach"
+        },
+        {
+          "t": 39.99,
+          "e": 42.17,
+          "text": "asked",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 44.51,
+          "e": 44.87,
+          "text": "basked",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 48.08,
+          "e": 48.68,
+          "text": "asked, asked,",
+          "kind": "coach"
+        },
+        {
+          "t": 50.24,
+          "e": 51.78,
+          "text": "turned to, best.",
+          "kind": "coach"
+        },
+        {
+          "t": 54.12,
+          "e": 56.36,
+          "text": "I best in the sun.",
+          "kind": "coach"
+        },
+        {
+          "t": 58.34,
+          "e": 58.4,
+          "text": "Mask",
+          "kind": "coach"
+        },
+        {
+          "t": 60.96,
+          "e": 62.84,
+          "text": "masked",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 65.59,
+          "e": 67.45,
+          "text": "Where's the masked man?",
+          "kind": "coach"
+        },
+        {
+          "t": 72.66,
+          "e": 73.82,
+          "text": "Turns to, asked.",
+          "kind": "coach"
+        },
+        {
+          "t": 76.12,
+          "e": 78.04,
+          "text": "She was tasked to do it.",
+          "kind": "coach",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 81.17,
+          "e": 84.13,
+          "text": "KTS turns to, K -S.",
+          "kind": "coach"
+        },
+        {
+          "t": 88.07,
+          "e": 89.61,
+          "text": "can turn to aspect.",
+          "kind": "coach"
+        },
+        {
+          "t": 92.12,
+          "e": 94.1,
+          "text": "There are many aspects to consider.",
+          "kind": "coach",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 99.02,
+          "e": 100.36,
+          "text": "Turns to acts.",
+          "kind": "coach"
+        },
+        {
+          "t": 104.13,
+          "e": 105.81,
+          "text": "acts",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 110.2,
+          "e": 112.24,
+          "text": "ducts",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 114.57,
+          "e": 115.27,
+          "text": "Check the ducks.",
+          "kind": "coach"
+        },
+        {
+          "t": 121.12,
+          "e": 121.82,
+          "text": "facts",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 124.86,
+          "e": 126.06,
+          "text": "I need to know the facts.",
+          "kind": "coach"
+        },
+        {
+          "t": 129.01,
+          "e": 129.05,
+          "text": "Track.",
+          "kind": "coach"
+        },
+        {
+          "t": 131.3,
+          "e": 132.3,
+          "text": "tracts",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 136.13,
+          "e": 137.87,
+          "text": "They're all on good tracks.",
+          "kind": "coach"
+        },
+        {
+          "t": 140.26,
+          "e": 140.88,
+          "text": "A leg.",
+          "kind": "coach"
+        },
+        {
+          "t": 142.77,
+          "e": 144.73,
+          "text": "elects",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 148.47,
+          "e": 151.05,
+          "text": "Everyone a legs. The best candidate.",
+          "kind": "coach"
+        },
+        {
+          "t": 153.7,
+          "e": 159.54,
+          "text": "A VIC TURN TOO A VICS.",
+          "kind": "coach"
+        },
+        {
+          "t": 164.0,
+          "e": 167.14,
+          "text": "He evicks everyone from this apartment, eventually.",
+          "kind": "coach",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 170.62,
+          "e": 174.72,
+          "text": "A JACTS. TURN TOO A JACTS.",
+          "kind": "coach",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 180.54,
+          "e": 182.82,
+          "text": "This pen adjusts way too much ink.",
+          "kind": "coach"
+        },
+        {
+          "t": 187.22,
+          "e": 188.62,
+          "text": "Turns to a fax.",
+          "kind": "coach"
+        },
+        {
+          "t": 190.96,
+          "e": 192.72,
+          "text": "affects",
+          "kind": "target",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 194.8,
+          "e": 196.48,
+          "text": "In fact,",
+          "kind": "coach"
+        },
+        {
+          "t": 197.74,
+          "e": 199.66,
+          "text": "turns you in sex.",
+          "kind": "coach"
+        },
+        {
+          "t": 200.66,
+          "e": 203.16,
+          "text": "The virus only in sex animals.",
+          "kind": "coach"
+        },
+        {
+          "t": 206.04,
+          "e": 209.9,
+          "text": "infects",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 212.6,
+          "e": 214.28,
+          "text": "I'm holding many objects.",
+          "kind": "coach"
+        },
+        {
+          "t": 218.02,
+          "e": 221.28,
+          "text": "impacts",
+          "kind": "target",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 223.41,
+          "e": 225.47,
+          "text": "That impacts everyone.",
+          "kind": "coach"
+        },
+        {
+          "t": 228.62,
+          "e": 229.46,
+          "text": "In sex,",
+          "kind": "coach"
+        },
+        {
+          "t": 230.5,
+          "e": 232.1,
+          "text": "insects",
+          "kind": "target",
+          "keys": [
+            "word-30"
+          ]
+        },
+        {
+          "t": 234.85,
+          "e": 237.41,
+          "text": "Insects are so interesting. And",
+          "kind": "coach"
+        },
+        {
+          "t": 241.57,
+          "e": 245.35,
+          "text": "DZ turns to NZ.",
+          "kind": "coach"
+        },
+        {
+          "t": 248.16,
+          "e": 251.5,
+          "text": "minds",
+          "kind": "target",
+          "keys": [
+            "word-32"
+          ]
+        },
+        {
+          "t": 253.92,
+          "e": 258.12,
+          "text": "finds",
+          "kind": "target",
+          "keys": [
+            "word-33"
+          ]
+        },
+        {
+          "t": 278.71,
+          "e": 280.11,
+          "text": "bends",
+          "kind": "target",
+          "keys": [
+            "word-35"
+          ]
+        },
+        {
+          "t": 283.02,
+          "e": 286.38,
+          "text": "bands",
+          "kind": "target",
+          "keys": [
+            "word-36"
+          ]
+        },
+        {
+          "t": 288.72,
+          "e": 293.68,
+          "text": "hands",
+          "kind": "target",
+          "keys": [
+            "word-37"
+          ]
+        },
+        {
+          "t": 295.08,
+          "e": 300.36,
+          "text": "lands",
+          "kind": "target",
+          "keys": [
+            "word-38"
+          ]
+        },
+        {
+          "t": 302.99,
+          "e": 307.51,
+          "text": "stands",
+          "kind": "target",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 312.31,
+          "e": 314.99,
+          "text": "wounds",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 317.23,
+          "e": 318.81,
+          "text": "Forrend,",
+          "kind": "coach"
+        },
+        {
+          "t": 320.27,
+          "e": 322.89,
+          "text": "friends",
+          "kind": "target",
+          "keys": [
+            "word-41"
+          ]
+        },
+        {
+          "t": 326.86,
+          "e": 328.34,
+          "text": "P .T. words,",
+          "kind": "coach"
+        },
+        {
+          "t": 329.1,
+          "e": 331.06,
+          "text": "turn to M. T.",
+          "kind": "coach"
+        },
+        {
+          "t": 334.5,
+          "e": 335.0,
+          "text": "Prop",
+          "kind": "coach"
+        },
+        {
+          "t": 336.69,
+          "e": 339.09,
+          "text": "prompt",
+          "kind": "target",
+          "keys": [
+            "word-42"
+          ]
+        },
+        {
+          "t": 345.43,
+          "e": 347.79,
+          "text": "tempt",
+          "kind": "target",
+          "keys": [
+            "word-43"
+          ]
+        },
+        {
+          "t": 352.18,
+          "e": 353.1,
+          "text": "uncamp",
+          "kind": "coach"
+        },
+        {
+          "t": 354.6,
+          "e": 357.18,
+          "text": "turns to, uncamp,",
+          "kind": "coach"
+        },
+        {
+          "t": 359.85,
+          "e": 363.85,
+          "text": "unkempt",
+          "kind": "target",
+          "keys": [
+            "word-44"
+          ]
+        },
+        {
+          "t": 366.22,
+          "e": 367.58,
+          "text": "attempt",
+          "kind": "target",
+          "keys": [
+            "word-46"
+          ]
+        },
+        {
+          "t": 368.98,
+          "e": 372.06,
+          "text": "turns you a camp",
+          "kind": "coach"
+        },
+        {
+          "t": 373.92,
+          "e": 379.08,
+          "text": "pre -empt turns you pre -empt",
+          "kind": "coach",
+          "keys": [
+            "word-47"
+          ]
+        },
+        {
+          "t": 382.62,
+          "e": 386.0,
+          "text": "contempt turns to contempt",
+          "kind": "coach"
+        },
+        {
+          "t": 387.98,
+          "e": 389.04,
+          "text": "camped",
+          "kind": "target",
+          "keys": [
+            "word-49"
+          ]
+        },
+        {
+          "t": 390.45,
+          "e": 393.05,
+          "text": "turns you camp",
+          "kind": "coach"
+        },
+        {
+          "t": 395.35,
+          "e": 402.55,
+          "text": "and finally the combination of L, S and then TH,",
+          "kind": "coach"
+        },
+        {
+          "t": 403.45,
+          "e": 408.07,
+          "text": "turns to L and TH, the S is dropped. So in",
+          "kind": "coach"
+        },
+        {
+          "t": 408.07,
+          "e": 415.97,
+          "text": "the word 12 with an L, S and 8 will sound",
+          "kind": "coach",
+          "keys": [
+            "word-50"
+          ]
+        },
+        {
+          "t": 415.97,
+          "e": 418.13,
+          "text": "more like 12.",
+          "kind": "coach"
         }
       ]
     }

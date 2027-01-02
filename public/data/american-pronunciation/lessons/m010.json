@@ -16,7 +16,9 @@
       "pdfR2Key": "american-pronunciation/m010/pdf-01-part-two-on-words.pdf",
       "audioR2Key": "american-pronunciation/m010/01-part-two-on-words-power-point-audio.mp3",
       "audioTitle": "PART TWO ON WORDS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
         "nylon",
@@ -194,6 +196,158 @@
           ],
           "tab": "practice"
         }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.42,
+          "e": 3.56,
+          "text": "O N words.",
+          "kind": "intro"
+        },
+        {
+          "t": 5.78,
+          "e": 6.36,
+          "text": "nylon",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 8.9,
+          "e": 9.4,
+          "text": "on",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 11.61,
+          "e": 12.43,
+          "text": "argon",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 14.39,
+          "e": 15.33,
+          "text": "neuron",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 17.54,
+          "e": 18.26,
+          "text": "coupon",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 23.32,
+          "e": 23.82,
+          "text": "python",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 26.39,
+          "e": 27.09,
+          "text": "blonde",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 29.73,
+          "e": 30.43,
+          "text": "consult",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 32.89,
+          "e": 33.29,
+          "text": "honest",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 35.88,
+          "e": 36.58,
+          "text": "honor",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 38.77,
+          "e": 39.65,
+          "text": "ironic",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 49.26,
+          "e": 50.06,
+          "text": "rayon",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 52.16,
+          "e": 52.76,
+          "text": "salon",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 54.44,
+          "e": 55.24,
+          "text": "tonic",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 57.06,
+          "e": 57.76,
+          "text": "wander",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 60.29,
+          "e": 60.87,
+          "text": "non",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        }
       ]
     },
     {
@@ -202,15 +356,16 @@
       "pdfR2Key": "american-pronunciation/m010/pdf-02-part-two-on-sentences.pdf",
       "audioR2Key": "american-pronunciation/m010/02-part-two-on-sentences-power-point-audio.mp3",
       "audioTitle": "PART TWO ON SENTENCES POWER POINT AUDIO",
-      "rules": [
-        "I’m honored to be considered the most honest of the bunch"
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: পূর্ণ বাক্যের ভেতর এই ধ্বনিটি ব্যবহার করে স্বাভাবিক গতি ও সুরে কথা বলা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [],
       "practiceSentences": [
         "I bought a nylon pylon online",
         "I decided to go blonde at the salon",
         "The price is on the coupon",
+        "I’m honored to be considered the most honest of the bunch",
         "She served me tonic water",
         "My favourite animal is the python",
         "This shirt is made out of nylon and rayon"
@@ -219,51 +374,136 @@
       "audioSync": [
         {
           "t": 5.77,
-          "e": 14.46,
+          "e": 9.82,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 15.99,
-          "e": 24.68,
+          "t": 16.37,
+          "e": 22.0,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 26.21,
-          "e": 34.9,
+          "t": 26.42,
+          "e": 28.8,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 36.44,
-          "e": 45.12,
+          "t": 35.39,
+          "e": 39.87,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 46.66,
-          "e": 55.35,
+          "t": 46.82,
+          "e": 49.14,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 56.88,
-          "e": 65.57,
+          "t": 53.67,
+          "e": 54.75,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 54.78,
+          "e": 61.08,
+          "keys": [
+            "sent-6"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.68,
+          "e": 3.74,
+          "text": "O -N sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 5.62,
+          "e": 8.46,
+          "text": "I bought a nylon pylon online",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 9.32,
+          "e": 10.18,
+          "text": "I bought a nylon pylon online",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 16.4,
+          "e": 20.2,
+          "text": "I decided to go blonde at the salon",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 26.5,
+          "e": 28.7,
+          "text": "The price is on the coupon",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 35.39,
+          "e": 39.87,
+          "text": "I’m honored to be considered the most honest of the bunch",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 47.02,
+          "e": 49.14,
+          "text": "She served me tonic water",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 53.76,
+          "e": 56.24,
+          "text": "This shirt is made out of nylon and rayon",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 62.2,
+          "e": 67.3,
+          "text": "This shirt is made out of nylon and rayon.",
+          "kind": "coach"
         }
       ]
     }

@@ -16,71 +16,48 @@
       "pdfR2Key": "american-pronunciation/m100/pdf-01-part-five-xt-st-and-nd-reductions-words-and-sentences.pdf",
       "audioR2Key": "american-pronunciation/m100/01-part-five-xt-st-and-nd-reductions-words-and-sentences.mp3",
       "audioTitle": "PART FIVE XT ST AND ND REDUCTIONS WORDS AND SENTENCES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "When speakers talk quickly in connected speech, some clusters are sometimes too tricky and time-",
+        "Simplifying complex clusters of consonants:",
         "consuming to produce completely. The result is that English speakers drop a consonant to get through",
-        "We tend to drop the last consonant in clusters with “xt,\" \"st,\" and “nd” when followed by yet another",
-        "The box did not last long once it fell in the pond water"
+        "We tend to drop the last consonant in clusters with “xt,\" \"st,\" and “nd” when followed by yet another"
+      ],
+      "rulesBn": [
+        "Reductions নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "Reductions নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "Reductions নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
       "minimalPairs": [],
-      "practiceWords": [
-        "Next",
-        "year",
-        "nexyear",
-        "Boxed",
-        "wine",
-        "boxwine",
-        "Textbook",
-        "texbook",
-        "Handshake",
-        "hanshake",
-        "Hind",
-        "legs",
-        "hinlegs",
-        "Kind",
-        "man",
-        "kinman",
-        "Send",
-        "you",
-        "senyou",
-        "Sandpaper",
-        "sanpaper",
-        "Pond",
-        "water",
-        "ponwader",
-        "Kindness",
-        "kiness",
-        "Sandwich",
-        "sanwich",
-        "Pound",
-        "cake",
-        "pouncake",
-        "Pest",
-        "control",
-        "pescontrol",
-        "East",
-        "coast",
-        "eascoast",
-        "Last",
-        "call",
-        "lascall",
-        "Past",
-        "lives",
-        "paslives",
-        "Lost",
-        "puppy",
-        "lospuppy",
-        "Restroom",
-        "resroom"
-      ],
+      "practiceWords": [],
       "practiceSentences": [
-        "Simplifying complex clusters of consonants:",
+        "When speakers talk quickly in connected speech, some clusters are sometimes too tricky and time-",
         "the word easier and quicker.",
+        "Next year > nexyear",
+        "Boxed wine > boxwine",
+        "Textbook > texbook",
+        "Handshake > hanshake",
+        "Hind legs > hinlegs",
+        "Kind man > kinman",
         "Go fund me > gofunme",
+        "Send you > senyou",
+        "Sandpaper > sanpaper",
+        "Pond water > ponwader",
         "Bend the rules > bentherules",
+        "Kindness > kiness",
+        "Sandwich > sanwich",
+        "Pound cake > pouncake",
+        "Pest control > pescontrol",
+        "East coast > eascoast",
+        "Last call > lascall",
         "Just do it > jusdoit",
         "Must have it > mushaveit",
+        "Past lives > paslives",
+        "Lost puppy > lospuppy",
+        "Restroom > resroom",
+        "Bestseller > Beseller",
+        "See you next year",
         "You must have had a lot of fun",
+        "I forgot my textbook",
         "I’ll send you the email tonight",
         "You just need to do it",
         "I’m not a fan of boxed wine",
@@ -93,553 +70,1104 @@
         "That kind man is most known for his kindness",
         "Last call must have passed because it's 4 am!",
         "Next year I’m going to write a best-selling book!",
-        "I love the sandwiches they make on the East coast"
+        "I love the sandwiches they make on the East coast",
+        "The box did not last long once it fell in the pond water"
       ],
-      "rawPreview": "Reductions: XT/ST/ND\nSimplifying complex clusters of consonants:\nWhen speakers talk quickly in connected speech, some clusters are sometimes too tricky and time-\nconsuming to produce completely. The result is that English speakers drop a consonant to get through\nthe word easier and quicker.\nWe tend to drop the last consonant in clusters with “xt,\" \"st,\" and “nd” when followed by yet another\nconsonant.\nNext year > nexyear\nBoxed wine > boxwine\nTextbook > texbook\nHandshake > hanshake\nHind legs > hinlegs\nKind man > kinman\nGo fund me > gofunme\nSend you > senyou\nSandpaper > sanpaper\nPond water > ponwader\nBend the rules > bentherules\nKindness > kiness\nSandwich > sanwich\nPound cake > pouncake\nPest control > pescontrol\nEast coast > eascoast\nLast call > lascall\nJust do it > jusdoit\nMust have it > mushaveit\nPast lives > paslives\nLost puppy > lospuppy",
+      "rawPreview": "Reductions: XT/ST/ND\nSimplifying complex clusters of consonants:\nWhen speakers talk quickly in connected speech, some clusters are sometimes too tricky and time-\nconsuming to produce completely. The result is that English speakers drop a consonant to get through\nthe word easier and quicker.\nWe tend to drop the last consonant in clusters with “xt,\" \"st,\" and “nd” when followed by yet another\nconsonant.\nNext year > nexyear\nBoxed wine > boxwine\nTextbook > texbook\nHandshake > hanshake\nHind legs > hinlegs\nKind man > kinman\nGo fund me > gofunme\nSend you > senyou\nSandpaper > sanpaper\nPond water > ponwader\nBend the rules > bentherules\nKindness > kiness\nSandwich > sanwich\nPound cake > pouncake\nPest control > pescontrol\nEast coast > eascoast\nLast call > lascall\nJust do it > jusdoit\nMust have it > mushaveit\nPast lives > paslives\nLost puppy > lospuppy\nRestroom > resroom\nBestseller > Beseller\nPractice Sentences:\nSee you next year",
       "audioSync": [
         {
           "t": 6.59,
-          "e": 13.3,
-          "keys": [
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 14.49,
-          "e": 21.2,
-          "keys": [
-            "word-1"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 22.39,
-          "e": 29.1,
-          "keys": [
-            "word-2"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 30.29,
-          "e": 37.0,
-          "keys": [
-            "word-3"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 38.18,
-          "e": 44.9,
-          "keys": [
-            "word-4"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 46.08,
-          "e": 52.8,
-          "keys": [
-            "word-5"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 53.98,
-          "e": 60.7,
-          "keys": [
-            "word-6"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 61.88,
-          "e": 68.59,
-          "keys": [
-            "word-7"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 69.78,
-          "e": 76.49,
-          "keys": [
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 77.68,
-          "e": 84.39,
-          "keys": [
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 85.58,
-          "e": 92.29,
-          "keys": [
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 93.48,
-          "e": 100.19,
-          "keys": [
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 101.37,
-          "e": 108.09,
-          "keys": [
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 109.27,
-          "e": 115.99,
-          "keys": [
-            "word-13"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 117.17,
-          "e": 123.89,
-          "keys": [
-            "word-14"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 125.07,
-          "e": 131.78,
-          "keys": [
-            "word-15"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 132.97,
-          "e": 139.68,
-          "keys": [
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 140.87,
-          "e": 147.58,
-          "keys": [
-            "word-17"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 148.77,
-          "e": 155.48,
-          "keys": [
-            "word-18"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 156.66,
-          "e": 163.38,
-          "keys": [
-            "word-19"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 164.56,
-          "e": 171.28,
-          "keys": [
-            "word-20"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 172.46,
-          "e": 179.18,
-          "keys": [
-            "word-21"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 180.36,
-          "e": 187.07,
-          "keys": [
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 188.26,
-          "e": 194.97,
-          "keys": [
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 196.16,
-          "e": 202.87,
-          "keys": [
-            "word-24"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 204.06,
-          "e": 210.77,
-          "keys": [
-            "word-25"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 211.96,
-          "e": 218.67,
-          "keys": [
-            "word-26"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 219.85,
-          "e": 226.57,
-          "keys": [
-            "word-27"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 227.75,
-          "e": 234.47,
-          "keys": [
-            "word-28"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 235.65,
-          "e": 242.37,
-          "keys": [
-            "word-29"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 243.55,
-          "e": 250.26,
-          "keys": [
-            "word-30"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 251.45,
-          "e": 258.16,
-          "keys": [
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 259.35,
-          "e": 266.06,
-          "keys": [
-            "word-32"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 267.25,
-          "e": 273.96,
-          "keys": [
-            "word-33"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 275.14,
-          "e": 281.86,
-          "keys": [
-            "word-34"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 283.04,
-          "e": 289.76,
-          "keys": [
-            "word-35"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 290.94,
-          "e": 297.66,
-          "keys": [
-            "word-36"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 298.84,
-          "e": 305.55,
-          "keys": [
-            "word-37"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 306.74,
-          "e": 313.45,
-          "keys": [
-            "word-38"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 314.64,
-          "e": 321.35,
-          "keys": [
-            "word-39"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 322.54,
-          "e": 329.25,
-          "keys": [
-            "word-40"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 330.44,
-          "e": 337.15,
-          "keys": [
-            "word-41"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 338.33,
-          "e": 345.05,
-          "keys": [
-            "word-42"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 346.23,
-          "e": 352.95,
-          "keys": [
-            "word-43"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 354.13,
-          "e": 360.85,
-          "keys": [
-            "word-44"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 362.03,
-          "e": 368.74,
-          "keys": [
-            "word-45"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 369.93,
-          "e": 376.64,
-          "keys": [
-            "word-46"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 377.83,
-          "e": 384.54,
-          "keys": [
-            "word-47"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 385.73,
-          "e": 392.44,
+          "e": 15.48,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 393.63,
-          "e": 400.34,
+          "t": 22.38,
+          "e": 25.86,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 401.52,
-          "e": 408.24,
+          "t": 51.12,
+          "e": 54.79,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 409.42,
-          "e": 416.14,
+          "t": 61.78,
+          "e": 65.99,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 417.32,
-          "e": 424.04,
+          "t": 69.99,
+          "e": 70.82,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 425.22,
-          "e": 431.93,
+          "t": 79.43,
+          "e": 82.53,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 433.12,
-          "e": 439.83,
+          "t": 86.74,
+          "e": 88.71,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 441.02,
-          "e": 447.73,
+          "t": 89.66,
+          "e": 93.53,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 448.92,
-          "e": 455.63,
+          "t": 100.42,
+          "e": 103.86,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 456.81,
-          "e": 463.53,
+          "t": 108.67,
+          "e": 112.48,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 464.71,
-          "e": 471.43,
+          "t": 115.44,
+          "e": 119.12,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 472.61,
-          "e": 479.33,
+          "t": 122.56,
+          "e": 126.8,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 480.51,
-          "e": 487.22,
+          "t": 132.78,
+          "e": 134.19,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 488.41,
-          "e": 495.12,
+          "t": 138.34,
+          "e": 142.36,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
         },
         {
-          "t": 496.31,
-          "e": 503.02,
+          "t": 150.16,
+          "e": 153.76,
           "keys": [
             "sent-14"
           ],
           "tab": "sentences"
         },
         {
-          "t": 504.21,
-          "e": 510.92,
+          "t": 154.28,
+          "e": 158.22,
           "keys": [
             "sent-15"
           ],
           "tab": "sentences"
         },
         {
-          "t": 512.11,
-          "e": 518.82,
+          "t": 162.49,
+          "e": 167.08,
           "keys": [
             "sent-16"
           ],
           "tab": "sentences"
         },
         {
-          "t": 520.0,
-          "e": 526.72,
+          "t": 170.26,
+          "e": 174.04,
           "keys": [
             "sent-17"
           ],
           "tab": "sentences"
         },
         {
-          "t": 527.9,
-          "e": 534.62,
+          "t": 191.95,
+          "e": 195.62,
           "keys": [
             "sent-18"
           ],
           "tab": "sentences"
         },
         {
-          "t": 535.8,
-          "e": 542.52,
+          "t": 198.14,
+          "e": 200.94,
           "keys": [
             "sent-19"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 202.5,
+          "e": 206.1,
+          "keys": [
+            "sent-20"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 214.33,
+          "e": 218.91,
+          "keys": [
+            "sent-21"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 221.1,
+          "e": 225.38,
+          "keys": [
+            "sent-22"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 228.99,
+          "e": 230.44,
+          "keys": [
+            "sent-23"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 236.9,
+          "e": 240.02,
+          "keys": [
+            "sent-24"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 246.88,
+          "e": 250.38,
+          "keys": [
+            "sent-25"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 251.44,
+          "e": 257.34,
+          "keys": [
+            "sent-26"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 275.39,
+          "e": 276.98,
+          "keys": [
+            "sent-27"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 282.14,
+          "e": 286.36,
+          "keys": [
+            "sent-28"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 295.2,
+          "e": 299.67,
+          "keys": [
+            "sent-29"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 316.4,
+          "e": 318.33,
+          "keys": [
+            "sent-30"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 324.78,
+          "e": 329.79,
+          "keys": [
+            "sent-31"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 341.45,
+          "e": 347.94,
+          "keys": [
+            "sent-32"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 365.18,
+          "e": 368.94,
+          "keys": [
+            "sent-33"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 375.04,
+          "e": 379.35,
+          "keys": [
+            "sent-34"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 395.39,
+          "e": 400.52,
+          "keys": [
+            "sent-35"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 417.13,
+          "e": 423.56,
+          "keys": [
+            "sent-36"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 433.93,
+          "e": 440.23,
+          "keys": [
+            "sent-37"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 454.93,
+          "e": 462.42,
+          "keys": [
+            "sent-38"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 476.04,
+          "e": 480.18,
+          "keys": [
+            "sent-39"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 498.03,
+          "e": 505.39,
+          "keys": [
+            "sent-40"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 508.17,
+          "e": 518.95,
+          "keys": [
+            "sent-41"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.52,
+          "e": 5.52,
+          "text": "Simplifying complex clusters of consonants.",
+          "kind": "intro"
+        },
+        {
+          "t": 6.64,
+          "e": 10.46,
+          "text": "When speakers talk quickly in connected speech, some clusters are sometimes too tricky and time-",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 11.44,
+          "e": 16.28,
+          "text": "When speakers talk quickly in connected speech, some clusters are sometimes too tricky and time-",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 16.28,
+          "e": 17.6,
+          "text": "produce completely.",
+          "kind": "coach"
+        },
+        {
+          "t": 18.42,
+          "e": 22.8,
+          "text": "The results of that English speakers drop a consonant to get",
+          "kind": "coach",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 22.8,
+          "e": 24.16,
+          "text": "the word easier and quicker.",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 25.56,
+          "e": 29.8,
+          "text": "We tend to drop the last consonant in a cluster, So",
+          "kind": "coach",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 29.8,
+          "e": 36.9,
+          "text": "a cluster like x t, s t, and n d, when",
+          "kind": "coach"
+        },
+        {
+          "t": 36.9,
+          "e": 41.34,
+          "text": "followed by yet another consonant. So you can imagine you have",
+          "kind": "coach"
+        },
+        {
+          "t": 41.34,
+          "e": 45.42,
+          "text": "three consonant sounds right next to each other.",
+          "kind": "coach"
+        },
+        {
+          "t": 49.09,
+          "e": 49.53,
+          "text": "Examples.",
+          "kind": "coach"
+        },
+        {
+          "t": 51.29,
+          "e": 51.87,
+          "text": "Next year > nexyear",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 53.4,
+          "e": 54.5,
+          "text": "Next year > nexyear",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 57.17,
+          "e": 58.15,
+          "text": "the t is dropped.",
+          "kind": "coach"
+        },
+        {
+          "t": 59.13,
+          "e": 59.83,
+          "text": "Next year,",
+          "kind": "coach"
+        },
+        {
+          "t": 62.49,
+          "e": 66.83,
+          "text": "Boxed wine > boxwine",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 70.41,
+          "e": 70.69,
+          "text": "Textbook > texbook",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 71.47,
+          "e": 71.99,
+          "text": "book,",
+          "kind": "coach"
+        },
+        {
+          "t": 78.63,
+          "e": 78.63,
+          "text": "hand,",
+          "kind": "coach"
+        },
+        {
+          "t": 80.33,
+          "e": 80.33,
+          "text": "shake,",
+          "kind": "coach"
+        },
+        {
+          "t": 81.87,
+          "e": 84.05,
+          "text": "Handshake > hanshake",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 87.07,
+          "e": 88.71,
+          "text": "Hind legs > hinlegs",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 90.03,
+          "e": 90.55,
+          "text": "Kind man > kinman",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 94.06,
+          "e": 95.3,
+          "text": "kind man,",
+          "kind": "coach"
+        },
+        {
+          "t": 96.64,
+          "e": 97.76,
+          "text": "kind man,",
+          "kind": "coach"
+        },
+        {
+          "t": 100.54,
+          "e": 102.4,
+          "text": "Go fund me > gofunme",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 103.22,
+          "e": 104.32,
+          "text": "Go fund me > gofunme",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 105.2,
+          "e": 106.32,
+          "text": "go fund me,",
+          "kind": "coach"
+        },
+        {
+          "t": 109.34,
+          "e": 112.48,
+          "text": "Send you > senyou",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 115.62,
+          "e": 117.36,
+          "text": "Sandpaper > sanpaper",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 118.76,
+          "e": 119.68,
+          "text": "Sandpaper > sanpaper",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 123.3,
+          "e": 124.44,
+          "text": "Pond water > ponwader",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 125.76,
+          "e": 126.98,
+          "text": "Pond water > ponwader",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 129.58,
+          "e": 131.06,
+          "text": "bend the rules,",
+          "kind": "coach"
+        },
+        {
+          "t": 133.13,
+          "e": 134.19,
+          "text": "Bend the rules > bentherules",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 138.86,
+          "e": 139.22,
+          "text": "Kindness > kiness",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 143.12,
+          "e": 143.12,
+          "text": "kindness,",
+          "kind": "coach"
+        },
+        {
+          "t": 150.26,
+          "e": 150.3,
+          "text": "sandwich,",
+          "kind": "coach"
+        },
+        {
+          "t": 154.49,
+          "e": 155.59,
+          "text": "Pound cake > pouncake",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 157.34,
+          "e": 158.22,
+          "text": "Pound cake > pouncake",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 163.58,
+          "e": 163.58,
+          "text": "control,",
+          "kind": "coach"
+        },
+        {
+          "t": 165.22,
+          "e": 168.14,
+          "text": "Pest control > pescontrol",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 170.72,
+          "e": 172.04,
+          "text": "East coast > eascoast",
+          "kind": "target",
+          "keys": [
+            "sent-17"
+          ]
+        },
+        {
+          "t": 173.02,
+          "e": 174.04,
+          "text": "East coast > eascoast",
+          "kind": "target",
+          "keys": [
+            "sent-17"
+          ]
+        },
+        {
+          "t": 175.4,
+          "e": 179.18,
+          "text": "The first tea is dropped because it has another consonant next.",
+          "kind": "coach"
+        },
+        {
+          "t": 179.7,
+          "e": 181.62,
+          "text": "Three in a row, it's just too much.",
+          "kind": "coach"
+        },
+        {
+          "t": 182.5,
+          "e": 186.54,
+          "text": "But the last one stays, the ST at the end, that",
+          "kind": "coach"
+        },
+        {
+          "t": 186.54,
+          "e": 190.14,
+          "text": "tea stays, there are no other consonants after it.",
+          "kind": "coach"
+        },
+        {
+          "t": 192.12,
+          "e": 193.92,
+          "text": "Last call > lascall",
+          "kind": "target",
+          "keys": [
+            "sent-18"
+          ]
+        },
+        {
+          "t": 194.64,
+          "e": 195.68,
+          "text": "Last call > lascall",
+          "kind": "target",
+          "keys": [
+            "sent-18"
+          ]
+        },
+        {
+          "t": 198.14,
+          "e": 200.94,
+          "text": "Just do it > jusdoit",
+          "kind": "target",
+          "keys": [
+            "sent-19"
+          ]
+        },
+        {
+          "t": 202.6,
+          "e": 204.0,
+          "text": "Must have it > mushaveit",
+          "kind": "target",
+          "keys": [
+            "sent-20"
+          ]
+        },
+        {
+          "t": 207.07,
+          "e": 209.07,
+          "text": "Must have it.",
+          "kind": "coach"
+        },
+        {
+          "t": 210.86,
+          "e": 211.86,
+          "text": "Must have it.",
+          "kind": "coach"
+        },
+        {
+          "t": 215.91,
+          "e": 215.91,
+          "text": "Lives.",
+          "kind": "coach"
+        },
+        {
+          "t": 217.63,
+          "e": 218.91,
+          "text": "Past lives > paslives",
+          "kind": "target",
+          "keys": [
+            "sent-21"
+          ]
+        },
+        {
+          "t": 221.88,
+          "e": 223.32,
+          "text": "Lost puppy > lospuppy",
+          "kind": "target",
+          "keys": [
+            "sent-22"
+          ]
+        },
+        {
+          "t": 224.72,
+          "e": 225.7,
+          "text": "Lost puppy > lospuppy",
+          "kind": "target",
+          "keys": [
+            "sent-22"
+          ]
+        },
+        {
+          "t": 229.39,
+          "e": 230.73,
+          "text": "Restroom > resroom",
+          "kind": "target",
+          "keys": [
+            "sent-23"
+          ]
+        },
+        {
+          "t": 233.17,
+          "e": 233.99,
+          "text": "Rest room.",
+          "kind": "coach"
+        },
+        {
+          "t": 236.94,
+          "e": 237.64,
+          "text": "Bestseller > Beseller",
+          "kind": "target",
+          "keys": [
+            "sent-24"
+          ]
+        },
+        {
+          "t": 239.1,
+          "e": 240.02,
+          "text": "Bestseller > Beseller",
+          "kind": "target",
+          "keys": [
+            "sent-24"
+          ]
+        },
+        {
+          "t": 243.75,
+          "e": 244.99,
+          "text": "Practice in sentences.",
+          "kind": "coach"
+        },
+        {
+          "t": 246.88,
+          "e": 250.26,
+          "text": "See you next year",
+          "kind": "target",
+          "keys": [
+            "sent-25"
+          ]
+        },
+        {
+          "t": 251.48,
+          "e": 252.98,
+          "text": "You must have had a lot of fun",
+          "kind": "target",
+          "keys": [
+            "sent-26"
+          ]
+        },
+        {
+          "t": 256.44,
+          "e": 259.38,
+          "text": "You must have had a lot of fun",
+          "kind": "target",
+          "keys": [
+            "sent-26"
+          ]
+        },
+        {
+          "t": 262.38,
+          "e": 264.28,
+          "text": "You must have had a lot of fun!",
+          "kind": "coach"
+        },
+        {
+          "t": 270.0,
+          "e": 272.66,
+          "text": "I forgot my text book.",
+          "kind": "coach"
+        },
+        {
+          "t": 275.76,
+          "e": 276.86,
+          "text": "I forgot my textbook",
+          "kind": "target",
+          "keys": [
+            "sent-27"
+          ]
+        },
+        {
+          "t": 282.16,
+          "e": 284.98,
+          "text": "I’ll send you the email tonight",
+          "kind": "target",
+          "keys": [
+            "sent-28"
+          ]
+        },
+        {
+          "t": 287.67,
+          "e": 289.73,
+          "text": "I'll send you the email tonight.",
+          "kind": "coach"
+        },
+        {
+          "t": 295.47,
+          "e": 298.17,
+          "text": "You just need to do it",
+          "kind": "target",
+          "keys": [
+            "sent-29"
+          ]
+        },
+        {
+          "t": 301.66,
+          "e": 303.2,
+          "text": "You just need to do it.",
+          "kind": "coach"
+        },
+        {
+          "t": 310.46,
+          "e": 312.34,
+          "text": "Fan of boxed wine.",
+          "kind": "coach"
+        },
+        {
+          "t": 316.57,
+          "e": 318.33,
+          "text": "I’m not a fan of boxed wine",
+          "kind": "target",
+          "keys": [
+            "sent-30"
+          ]
+        },
+        {
+          "t": 324.89,
+          "e": 327.85,
+          "text": "He will send you a pound cake",
+          "kind": "target",
+          "keys": [
+            "sent-31"
+          ]
+        },
+        {
+          "t": 332.42,
+          "e": 334.04,
+          "text": "He will send you a pound cake.",
+          "kind": "coach"
+        },
+        {
+          "t": 341.64,
+          "e": 344.72,
+          "text": "I don’t want to swim in the pond water",
+          "kind": "target",
+          "keys": [
+            "sent-32"
+          ]
+        },
+        {
+          "t": 349.13,
+          "e": 351.89,
+          "text": "I don't want to swim in the pond water.",
+          "kind": "coach"
+        },
+        {
+          "t": 359.55,
+          "e": 362.43,
+          "text": "Don't bend the rules in politics.",
+          "kind": "coach"
+        },
+        {
+          "t": 365.18,
+          "e": 368.94,
+          "text": "She’s known to bend the rules in politics",
+          "kind": "target",
+          "keys": [
+            "sent-33"
+          ]
+        },
+        {
+          "t": 376.07,
+          "e": 379.35,
+          "text": "I found my lost puppy in the restroom",
+          "kind": "target",
+          "keys": [
+            "sent-34"
+          ]
+        },
+        {
+          "t": 384.16,
+          "e": 388.34,
+          "text": "I found my lost puppy in the rest room.",
+          "kind": "coach"
+        },
+        {
+          "t": 395.62,
+          "e": 399.9,
+          "text": "Let’s get started on next year’s agenda",
+          "kind": "target",
+          "keys": [
+            "sent-35"
+          ]
+        },
+        {
+          "t": 407.22,
+          "e": 409.78,
+          "text": "Let's get started on next year's agenda.",
+          "kind": "coach"
+        },
+        {
+          "t": 417.26,
+          "e": 421.08,
+          "text": "We have no choice but to call pest control",
+          "kind": "target",
+          "keys": [
+            "sent-36"
+          ]
+        },
+        {
+          "t": 424.32,
+          "e": 427.02,
+          "text": "We have no choice but to call past control.",
+          "kind": "coach"
+        },
+        {
+          "t": 433.93,
+          "e": 439.01,
+          "text": "That kind man is most known for his kindness",
+          "kind": "target",
+          "keys": [
+            "sent-37"
+          ]
+        },
+        {
+          "t": 444.04,
+          "e": 448.94,
+          "text": "That kind man is most known for his kindness.",
+          "kind": "coach"
+        },
+        {
+          "t": 456.12,
+          "e": 459.98,
+          "text": "Last call must have passed because it's 4 am!",
+          "kind": "target",
+          "keys": [
+            "sent-38"
+          ]
+        },
+        {
+          "t": 464.43,
+          "e": 467.63,
+          "text": "Last call must have passed because it's 4 am.",
+          "kind": "coach"
+        },
+        {
+          "t": 476.38,
+          "e": 480.18,
+          "text": "Next year I’m going to write a best-selling book!",
+          "kind": "target",
+          "keys": [
+            "sent-39"
+          ]
+        },
+        {
+          "t": 485.26,
+          "e": 489.2,
+          "text": "Next year I'm going to write a best selling book.",
+          "kind": "coach"
+        },
+        {
+          "t": 498.39,
+          "e": 502.25,
+          "text": "I love the sandwiches they make on the East coast",
+          "kind": "target",
+          "keys": [
+            "sent-40"
+          ]
+        },
+        {
+          "t": 508.97,
+          "e": 511.55,
+          "text": "The box did not last long once it fell in the pond water",
+          "kind": "target",
+          "keys": [
+            "sent-41"
+          ]
+        },
+        {
+          "t": 525.98,
+          "e": 528.6,
+          "text": "The box did not last long.",
+          "kind": "coach"
+        },
+        {
+          "t": 529.4,
+          "e": 531.48,
+          "text": "Once it fell in the pond water,",
+          "kind": "coach"
+        },
+        {
+          "t": 538.6,
+          "e": 540.98,
+          "text": "the box did not last long.",
+          "kind": "coach"
+        },
+        {
+          "t": 542.02,
+          "e": 543.66,
+          "text": "Once it fell in the pond water.",
+          "kind": "coach"
         }
       ]
     },
@@ -649,195 +1177,553 @@
       "pdfR2Key": "american-pronunciation/m100/pdf-02-part-five-reductions-words-and-sentences.pdf",
       "audioR2Key": "american-pronunciation/m100/02-part-five-reductions-words-and-sentences.mp3",
       "audioTitle": "PART FIVE REDUCTIONS WORDS AND SENTENCES",
-      "rules": [
-        "Typically Reductions result in more neutral pronunciations, with the vowels turning to “uh.”"
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
-      "practiceWords": [
-        "FULL",
-        "FORM",
-        "REDUCTION",
-        "EXAMPLES"
-      ],
+      "practiceWords": [],
       "practiceSentences": [
-        "a “uh” What “uh” shot!",
-        "an “uhn” That’s “uhn” understatement!",
-        "and “un” shirts “un” shorts",
-        "as “uz” “uz” white “uz” snow",
-        "for “fer” It’s “fer” her",
-        "have “uhv” or “uh” Could “uh” said so! Or Could’ve",
-        "of “uhv” or “uh” Film “uh” the year",
-        "or “er” red “er” blue?",
-        "to “tuh” going “tuh” the store",
-        "he “ee” Did “ee” go?",
-        "her “er” Give “er” the prize!",
-        "him “um” or “em” Give “em” the keys",
-        "his “Iz” Use “iz” computer instead",
-        "you “yuh” I wanted “yuh” “duh” know",
-        "the “thuh” That’s “thuh” part I wanted",
-        "or “thee “thee” other day (if there is a vowel after)"
+        "Typically Reductions result in more neutral pronunciations, with the vowels turning to",
+        "FULL FORM REDUCTION EXAMPLES",
+        "a What shot!",
+        "an That’s understatement!",
+        "and shirts shorts",
+        "as white snow",
+        "for It’s her",
+        "have or Could said so! Or Could’ve",
+        "of or Film the year",
+        "or red blue?",
+        "to going the store",
+        "he Did go?",
+        "her Give the prize!",
+        "him or Give the keys",
+        "his Use computer instead",
+        "you I wanted know",
+        "the That’s part I wanted",
+        "or other day (if there is a vowel after)"
       ],
       "rawPreview": "Reductions\nTypically Reductions result in more neutral pronunciations, with the vowels turning to “uh.”\nFULL FORM REDUCTION EXAMPLES\na “uh” What “uh” shot!\nan “uhn” That’s “uhn” understatement!\nand “un” shirts “un” shorts\nas “uz” “uz” white “uz” snow\nfor “fer” It’s “fer” her\nhave “uhv” or “uh” Could “uh” said so! Or Could’ve\nof “uhv” or “uh” Film “uh” the year\nor “er” red “er” blue?\nto “tuh” going “tuh” the store\nhe “ee” Did “ee” go?\nher “er” Give “er” the prize!\nhim “um” or “em” Give “em” the keys\nhis “Iz” Use “iz” computer instead\nyou “yuh” I wanted “yuh” “duh” know\nthe “thuh” That’s “thuh” part I wanted\nor “thee “thee” other day (if there is a vowel after)",
       "audioSync": [
         {
-          "t": 4.22,
-          "e": 14.9,
-          "keys": [
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 16.78,
-          "e": 27.46,
-          "keys": [
-            "word-1"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 29.35,
-          "e": 40.03,
-          "keys": [
-            "word-2"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 41.91,
-          "e": 52.59,
-          "keys": [
-            "word-3"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 54.48,
-          "e": 65.16,
+          "t": 0.92,
+          "e": 9.15,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 67.04,
-          "e": 77.72,
+          "t": 15.47,
+          "e": 20.66,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 79.6,
-          "e": 90.28,
+          "t": 34.49,
+          "e": 38.28,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 92.17,
-          "e": 102.85,
+          "t": 47.41,
+          "e": 48.1,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 104.73,
-          "e": 115.41,
+          "t": 48.13,
+          "e": 51.63,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 117.3,
-          "e": 127.98,
+          "t": 71.53,
+          "e": 73.2,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 129.86,
-          "e": 140.54,
+          "t": 86.57,
+          "e": 87.1,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 142.42,
-          "e": 153.1,
+          "t": 87.13,
+          "e": 92.03,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 154.99,
-          "e": 165.67,
+          "t": 120.6,
+          "e": 124.82,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 167.55,
-          "e": 178.23,
+          "t": 129.81,
+          "e": 133.8,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 180.12,
-          "e": 190.8,
+          "t": 141.62,
+          "e": 145.38,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 192.68,
-          "e": 203.36,
+          "t": 154.89,
+          "e": 158.63,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 205.24,
-          "e": 215.92,
+          "t": 170.35,
+          "e": 173.63,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 217.81,
-          "e": 228.49,
+          "t": 183.04,
+          "e": 187.48,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
         },
         {
-          "t": 230.37,
-          "e": 241.05,
+          "t": 199.57,
+          "e": 203.16,
           "keys": [
             "sent-14"
           ],
           "tab": "sentences"
         },
         {
-          "t": 242.94,
-          "e": 253.62,
+          "t": 222.79,
+          "e": 225.08,
           "keys": [
             "sent-15"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 246.39,
+          "e": 250.29,
+          "keys": [
+            "sent-16"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 253.97,
+          "e": 255.5,
+          "keys": [
+            "sent-17"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.75,
+          "e": 1.97,
+          "text": "Typically Reductions result in more neutral pronunciations, with the vowels turning to",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 4.94,
+          "e": 11.56,
+          "text": "Typically Reductions result in more neutral pronunciations, with the vowels turning to",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 11.56,
+          "e": 13.08,
+          "text": "to a.",
+          "kind": "coach"
+        },
+        {
+          "t": 15.46,
+          "e": 20.82,
+          "text": "I'll give an example of the full form, the reduction form,",
+          "kind": "coach",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 21.48,
+          "e": 23.3,
+          "text": "and an example after.",
+          "kind": "coach"
+        },
+        {
+          "t": 26.59,
+          "e": 27.97,
+          "text": "The letter A.",
+          "kind": "coach"
+        },
+        {
+          "t": 29.91,
+          "e": 30.29,
+          "text": "Ah,",
+          "kind": "coach"
+        },
+        {
+          "t": 32.5,
+          "e": 32.92,
+          "text": "example.",
+          "kind": "coach"
+        },
+        {
+          "t": 34.78,
+          "e": 35.98,
+          "text": "a What shot!",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 40.84,
+          "e": 42.08,
+          "text": "A .N.",
+          "kind": "coach"
+        },
+        {
+          "t": 44.84,
+          "e": 45.42,
+          "text": "Un.",
+          "kind": "coach"
+        },
+        {
+          "t": 47.47,
+          "e": 48.87,
+          "text": "and shirts shorts",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 55.96,
+          "e": 56.74,
+          "text": "And... Un.",
+          "kind": "coach"
+        },
+        {
+          "t": 59.18,
+          "e": 59.64,
+          "text": "Short.",
+          "kind": "coach"
+        },
+        {
+          "t": 71.74,
+          "e": 73.2,
+          "text": "as white snow",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 78.67,
+          "e": 81.15,
+          "text": "Four. F .O .R.",
+          "kind": "coach"
+        },
+        {
+          "t": 83.36,
+          "e": 83.82,
+          "text": "First.",
+          "kind": "coach"
+        },
+        {
+          "t": 86.65,
+          "e": 87.97,
+          "text": "have or Could said so! Or Could’ve",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 93.17,
+          "e": 93.33,
+          "text": "Have.",
+          "kind": "coach"
+        },
+        {
+          "t": 95.78,
+          "e": 96.12,
+          "text": "A.",
+          "kind": "coach"
+        },
+        {
+          "t": 98.6,
+          "e": 100.3,
+          "text": "Could have said so.",
+          "kind": "coach"
+        },
+        {
+          "t": 110.82,
+          "e": 111.98,
+          "text": "Only the year.",
+          "kind": "coach"
+        },
+        {
+          "t": 114.52,
+          "e": 118.04,
+          "text": "Again, I didn't say film of the year.",
+          "kind": "coach"
+        },
+        {
+          "t": 118.74,
+          "e": 122.8,
+          "text": "of or Film the year",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 125.3,
+          "e": 128.96,
+          "text": "or earth.",
+          "kind": "coach"
+        },
+        {
+          "t": 130.3,
+          "e": 131.64,
+          "text": "or red blue?",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 137.42,
+          "e": 137.86,
+          "text": "T .O.",
+          "kind": "coach"
+        },
+        {
+          "t": 141.88,
+          "e": 143.98,
+          "text": "to going the store",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 148.89,
+          "e": 150.11,
+          "text": "He, H .E.",
+          "kind": "coach"
+        },
+        {
+          "t": 152.54,
+          "e": 152.86,
+          "text": "E.",
+          "kind": "coach"
+        },
+        {
+          "t": 155.13,
+          "e": 156.19,
+          "text": "he Did go?",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 158.46,
+          "e": 161.72,
+          "text": "he Did go?",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 162.96,
+          "e": 165.58,
+          "text": "I didn't say did he go?",
+          "kind": "coach"
+        },
+        {
+          "t": 166.72,
+          "e": 167.64,
+          "text": "Did he go?",
+          "kind": "coach"
+        },
+        {
+          "t": 170.13,
+          "e": 171.13,
+          "text": "her Give the prize!",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 177.48,
+          "e": 179.04,
+          "text": "Giver of the prize.",
+          "kind": "coach"
+        },
+        {
+          "t": 183.98,
+          "e": 183.98,
+          "text": "Him.",
+          "kind": "coach"
+        },
+        {
+          "t": 187.3,
+          "e": 187.3,
+          "text": "Um.",
+          "kind": "coach"
+        },
+        {
+          "t": 190.16,
+          "e": 191.34,
+          "text": "Giver the keys.",
+          "kind": "coach"
+        },
+        {
+          "t": 196.52,
+          "e": 197.0,
+          "text": "His.",
+          "kind": "coach"
+        },
+        {
+          "t": 199.66,
+          "e": 200.06,
+          "text": "his Use computer instead",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 202.77,
+          "e": 204.53,
+          "text": "his Use computer instead",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 208.4,
+          "e": 208.74,
+          "text": "You.",
+          "kind": "coach"
+        },
+        {
+          "t": 212.4,
+          "e": 212.82,
+          "text": "Yeah.",
+          "kind": "coach"
+        },
+        {
+          "t": 216.38,
+          "e": 217.42,
+          "text": "But yet a no.",
+          "kind": "coach"
+        },
+        {
+          "t": 220.94,
+          "e": 225.08,
+          "text": "Compare with the full form. I wanted you to know.",
+          "kind": "coach",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 226.58,
+          "e": 228.98,
+          "text": "I wanted yet a no.",
+          "kind": "coach"
+        },
+        {
+          "t": 229.64,
+          "e": 231.3,
+          "text": "I wanted you to know.",
+          "kind": "coach"
+        },
+        {
+          "t": 233.63,
+          "e": 238.45,
+          "text": "The T -H -E. The.",
+          "kind": "coach"
+        },
+        {
+          "t": 240.15,
+          "e": 243.27,
+          "text": "When followed by a consonant, it's the.",
+          "kind": "coach"
+        },
+        {
+          "t": 243.97,
+          "e": 248.27,
+          "text": "the That’s part I wanted",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 249.19,
+          "e": 251.11,
+          "text": "the That’s part I wanted",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 254.35,
+          "e": 255.39,
+          "text": "or other day (if there is a vowel after)",
+          "kind": "target",
+          "keys": [
+            "sent-17"
+          ]
         }
       ]
     }

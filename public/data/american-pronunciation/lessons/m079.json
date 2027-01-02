@@ -16,7 +16,13 @@
       "pdfR2Key": "american-pronunciation/m079/pdf-01-part-four-common-word-exceptions.pdf",
       "audioR2Key": "american-pronunciation/m079/01-part-four-common-word-exceptions.mp3",
       "audioTitle": "PART FOUR COMMON WORD EXCEPTIONS",
-      "rules": [],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।",
+      "rules": [
+        "is rhymes with “fizz,” the /s/ is pronounced as a /z/ his rhymes with “fizz,” the /s/ is pronounced as a /z/ was rhymes with \"fuzz,\" the /s/ is pronounced as a /z/ of rhymes with \"love,\" the \"o\" is pronounced as \"uh,\" and the \"f\" is pronounced like a /v/"
+      ],
+      "rulesBn": [
+        "Common words that don’t sound like they নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
+      ],
       "minimalPairs": [],
       "practiceWords": [
         "are",
@@ -29,126 +35,178 @@
         "shoe",
         "two"
       ],
-      "practiceSentences": [
-        "is rhymes with “fizz,” the /s/ is pronounced as a /z/",
-        "his rhymes with “fizz,” the /s/ is pronounced as a /z/",
-        "was rhymes with \"fuzz,\" the /s/ is pronounced as a /z/",
-        "of rhymes with \"love,\" the \"o\" is pronounced as \"uh,\"",
-        "and the \"f\" is pronounced like a /v/"
-      ],
-      "rawPreview": "Common words that don’t sound like they\nare spelled\none rhymes with “sun”\ndo rhymes with “boo”\nwho rhymes with “boo”\nshoe rhymes with “boo”\ntwo rhymes with \"boo\"\nis rhymes with “fizz,” the /s/ is pronounced as a /z/\nhis rhymes with “fizz,” the /s/ is pronounced as a /z/\nwas rhymes with \"fuzz,\" the /s/ is pronounced as a /z/\nof rhymes with \"love,\" the \"o\" is pronounced as \"uh,\"\nand the \"f\" is pronounced like a /v/",
+      "practiceSentences": [],
+      "rawPreview": "Common words that don’t sound like they\nare spelled\none rhymes with “sun”\ndo rhymes with “boo”\nwho rhymes with “boo”\nshoe rhymes with “boo”\ntwo rhymes with \"boo\"\nis rhymes with “fizz,” the /s/ is pronounced as a /z/ his rhymes with “fizz,” the /s/ is pronounced as a /z/ was rhymes with \"fuzz,\" the /s/ is pronounced as a /z/ of rhymes with \"love,\" the \"o\" is pronounced as \"uh,\" and the \"f\" is pronounced like a /v/",
       "audioSync": [
         {
           "t": 3.7,
-          "e": 8.25,
+          "e": 4.47,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 9.05,
-          "e": 13.6,
+          "t": 4.5,
+          "e": 5.12,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 14.4,
-          "e": 18.95,
+          "t": 10.08,
+          "e": 10.58,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 19.76,
-          "e": 24.31,
+          "t": 13.74,
+          "e": 14.24,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 25.11,
-          "e": 29.66,
+          "t": 55.96,
+          "e": 58.41,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 30.46,
-          "e": 35.01,
+          "t": 70.48,
+          "e": 71.11,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 35.81,
-          "e": 40.36,
+          "t": 72.23,
+          "e": 73.84,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 41.16,
-          "e": 45.71,
+          "t": 76.08,
+          "e": 77.76,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 46.52,
-          "e": 51.07,
+          "t": 78.1,
+          "e": 78.63,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.88,
+          "e": 5.12,
+          "text": "common words that don't sound like they are spelled.",
+          "kind": "coach",
+          "keys": [
+            "word-0"
+          ]
         },
         {
-          "t": 51.87,
-          "e": 56.42,
+          "t": 6.4,
+          "e": 10.78,
+          "text": "I wanted to start with this list because unlike some of",
+          "kind": "coach",
           "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
+            "word-2"
+          ]
         },
         {
-          "t": 57.22,
-          "e": 61.77,
+          "t": 10.78,
+          "e": 14.1,
+          "text": "the other lists in this chapter, you will surely use these",
+          "kind": "coach",
           "keys": [
-            "sent-1"
-          ],
-          "tab": "sentences"
+            "word-3"
+          ]
         },
         {
-          "t": 62.57,
-          "e": 67.12,
+          "t": 14.1,
+          "e": 16.62,
+          "text": "rhymes",
+          "kind": "target",
           "keys": [
-            "sent-2"
-          ],
-          "tab": "sentences"
+            "word-3"
+          ]
         },
         {
-          "t": 67.93,
-          "e": 72.48,
-          "keys": [
-            "sent-3"
-          ],
-          "tab": "sentences"
+          "t": 48.12,
+          "e": 49.94,
+          "text": "pronounced as a z,",
+          "kind": "coach"
         },
         {
-          "t": 73.28,
-          "e": 77.83,
+          "t": 51.5,
+          "e": 54.34,
+          "text": "h -i -f, his,",
+          "kind": "coach"
+        },
+        {
+          "t": 56.1,
+          "e": 58.58,
+          "text": "the s is pronounced as z,",
+          "kind": "coach",
           "keys": [
-            "sent-4"
-          ],
-          "tab": "sentences"
+            "word-4"
+          ]
+        },
+        {
+          "t": 60.68,
+          "e": 63.72,
+          "text": "w -a -f was,",
+          "kind": "coach"
+        },
+        {
+          "t": 65.96,
+          "e": 68.64,
+          "text": "the s is pronounced as z,",
+          "kind": "coach"
+        },
+        {
+          "t": 70.6,
+          "e": 71.48,
+          "text": "do",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 72.3,
+          "e": 77.34,
+          "text": "The o is pronounced as a, and the f is pronounced",
+          "kind": "coach",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 77.34,
+          "e": 78.8,
+          "text": "two",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
         }
       ]
     }

@@ -16,111 +16,447 @@
       "pdfR2Key": "american-pronunciation/m082/pdf-01-part-four-two-accepted-pronunciations.pdf",
       "audioR2Key": "american-pronunciation/m082/01-part-four-two-accepted-pronunciations.mp3",
       "audioTitle": "PART FOUR TWO ACCEPTED PRONUNCIATIONS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
-      "practiceWords": [],
+      "practiceWords": [
+        "In",
+        "English",
+        "there",
+        "are",
+        "a",
+        "few",
+        "that",
+        "most",
+        "people",
+        "accept",
+        "as",
+        "being",
+        "pronounced",
+        "two",
+        "Each",
+        "is",
+        "Basil",
+        "vs",
+        "Apricot",
+        "Roof",
+        "rhymes",
+        "with",
+        "Aunt",
+        "Process",
+        "Direct",
+        "Economic",
+        "Either",
+        "Envelope"
+      ],
       "practiceSentences": [
-        "pronounced slightly differently by various speakers, and each pronunciation is widely accepted.",
-        "Basil /e/ “EH EE” vs /æ/ “AA”",
-        "Apricot /e/ “EH EE” vs /æ/ “AA”",
-        "Roof /u/ “OO” vs /ʊ/ rhymes with “book”",
-        "Aunt /a/ “AH” vs /æ/ “AA”",
-        "Process /a/ “AH” vs /oʊ/ “OH WW”",
-        "Direct /a/ “AH EE” vs /ə/ “UH”",
-        "Economic /i/ “EE” vs /ε/ “EH”",
-        "Either /a/ “AH EE” vs /i/ “EE”",
-        "Envelope /a/ “AH” vs. /ε/ “EH”",
-        "With /ð/ voiced vs /θ/ voiceless"
+        "pronounced slightly differently by various speakers, and each pronunciation is widely accepted."
       ],
       "rawPreview": "Two Accepted Pronunciations\nIn English, there are a few words that most people accept as being pronounced in two ways. Each is\npronounced slightly differently by various speakers, and each pronunciation is widely accepted.\nBasil /e/ “EH EE” vs /æ/ “AA”\nApricot /e/ “EH EE” vs /æ/ “AA”\nRoof /u/ “OO” vs /ʊ/ rhymes with “book”\nAunt /a/ “AH” vs /æ/ “AA”\nProcess /a/ “AH” vs /oʊ/ “OH WW”\nDirect /a/ “AH EE” vs /ə/ “UH”\nEconomic /i/ “EE” vs /ε/ “EH”\nEither /a/ “AH EE” vs /i/ “EE”\nEnvelope /a/ “AH” vs. /ε/ “EH”\nWith /ð/ voiced vs /θ/ voiceless",
       "audioSync": [
         {
-          "t": 4.66,
-          "e": 13.96,
+          "t": 7.34,
+          "e": 7.51,
           "keys": [
-            "sent-0"
+            "word-0"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 15.6,
-          "e": 24.9,
+          "t": 7.54,
+          "e": 8.02,
           "keys": [
-            "sent-1"
+            "word-1"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 26.54,
-          "e": 35.84,
+          "t": 8.46,
+          "e": 8.61,
           "keys": [
-            "sent-2"
+            "word-2"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 37.48,
-          "e": 46.78,
+          "t": 8.64,
+          "e": 8.81,
           "keys": [
-            "sent-3"
+            "word-3"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 48.42,
-          "e": 57.72,
+          "t": 8.84,
+          "e": 8.99,
           "keys": [
-            "sent-4"
+            "word-4"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 59.36,
-          "e": 68.66,
+          "t": 8.98,
+          "e": 9.43,
           "keys": [
-            "sent-5"
+            "word-5"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 70.31,
-          "e": 79.61,
+          "t": 9.64,
+          "e": 9.91,
           "keys": [
-            "sent-6"
+            "word-6"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 81.25,
-          "e": 90.55,
+          "t": 9.94,
+          "e": 10.29,
           "keys": [
-            "sent-7"
+            "word-7"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 92.19,
-          "e": 101.49,
+          "t": 10.32,
+          "e": 10.65,
           "keys": [
-            "sent-8"
+            "word-8"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 103.13,
-          "e": 112.43,
+          "t": 10.68,
+          "e": 11.01,
           "keys": [
-            "sent-9"
+            "word-9"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 114.07,
-          "e": 123.37,
+          "t": 11.04,
+          "e": 11.25,
           "keys": [
-            "sent-10"
+            "word-10"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 11.28,
+          "e": 11.59,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 11.62,
+          "e": 12.12,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 12.26,
+          "e": 12.76,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 13.66,
+          "e": 13.91,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 13.94,
+          "e": 14.4,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 22.89,
+          "e": 23.64,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 24.91,
+          "e": 25.92,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 31.22,
+          "e": 32.23,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 38.58,
+          "e": 39.46,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 40.46,
+          "e": 41.52,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 42.75,
+          "e": 43.88,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 49.73,
+          "e": 51.41,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 57.35,
+          "e": 58.52,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 69.14,
+          "e": 70.47,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 81.82,
+          "e": 83.02,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 93.64,
+          "e": 95.45,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 106.36,
+          "e": 108.55,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.52,
+          "e": 5.88,
+          "text": "two accepted pronunciations were flexible.",
+          "kind": "intro"
+        },
+        {
+          "t": 7.46,
+          "e": 11.04,
+          "text": "In English, there are a few words that most people accept",
+          "kind": "coach",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 11.04,
+          "e": 12.98,
+          "text": "as being pronounced in two ways.",
+          "kind": "coach",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 13.66,
+          "e": 18.42,
+          "text": "Each is pronounced slightly differently by various speakers, and each pronunciation",
+          "kind": "coach",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 18.42,
+          "e": 19.86,
+          "text": "is widely accepted,",
+          "kind": "coach"
+        },
+        {
+          "t": 23.36,
+          "e": 26.12,
+          "text": "vs",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 27.1,
+          "e": 27.82,
+          "text": "An herb,",
+          "kind": "coach"
+        },
+        {
+          "t": 31.47,
+          "e": 36.45,
+          "text": "apricot versus apricot. A fruit,",
+          "kind": "coach",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 38.9,
+          "e": 41.82,
+          "text": "rhymes",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 43.0,
+          "e": 44.38,
+          "text": "The top of your house",
+          "kind": "coach",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 49.53,
+          "e": 51.41,
+          "text": "Aunt",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 52.65,
+          "e": 53.87,
+          "text": "Your mom's sister,",
+          "kind": "coach"
+        },
+        {
+          "t": 57.92,
+          "e": 61.52,
+          "text": "Process",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 63.24,
+          "e": 64.72,
+          "text": "Away to do things.",
+          "kind": "coach"
+        },
+        {
+          "t": 69.82,
+          "e": 73.0,
+          "text": "Direct",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 74.81,
+          "e": 76.99,
+          "text": "This word also has two meanings.",
+          "kind": "coach"
+        },
+        {
+          "t": 81.82,
+          "e": 89.4,
+          "text": "economic versus economic to do with finances,",
+          "kind": "coach",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 93.91,
+          "e": 100.61,
+          "text": "either versus either another option",
+          "kind": "coach",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 103.81,
+          "e": 108.55,
+          "text": "Envelope",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 109.27,
+          "e": 111.41,
+          "text": "putting your letter in it,",
+          "kind": "coach"
+        },
+        {
+          "t": 114.91,
+          "e": 118.93,
+          "text": "with verses when,",
+          "kind": "coach"
+        },
+        {
+          "t": 119.97,
+          "e": 120.63,
+          "text": "example,",
+          "kind": "coach"
+        },
+        {
+          "t": 121.33,
+          "e": 125.31,
+          "text": "I'm going with him, Or I'm going with him.",
+          "kind": "coach"
         }
       ]
     }

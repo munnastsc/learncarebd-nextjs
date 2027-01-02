@@ -27,8 +27,12 @@
       "pdfR2Key": "american-pronunciation/m011/pdf-01-01b-part-two-n-vs-ng-minimal-pair-words.pdf",
       "audioR2Key": "american-pronunciation/m011/01-01b-part-two-n-vs-ng-minimal-pair-words-power-point-audio.mp3",
       "audioTitle": "01B PART TWO N vs NG MINIMAL PAIR WORDS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: প্রায় একরকম শুনতে পাওয়া 29 জোড়া শব্দের (Minimal Pairs) সূক্ষ্ম ধ্বনি পার্থক্য। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
         "Compare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you"
+      ],
+      "rulesBn": [
+        "N vs NG sounds নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
       "minimalPairs": [
         {
@@ -149,6 +153,17 @@
         }
       ],
       "practiceWords": [
+        "struggle",
+        "with",
+        "adding",
+        "the",
+        "or",
+        "in",
+        "say",
+        "and",
+        "without",
+        "a",
+        "hard",
         "ban",
         "bang",
         "bun",
@@ -170,7 +185,6 @@
         "garden",
         "guarding",
         "go",
-        "in",
         "going",
         "gone",
         "gong",
@@ -196,28 +210,32 @@
         "sing",
         "stun",
         "stung",
-        "sun"
+        "sun",
+        "sung",
+        "taken",
+        "taking",
+        "tan",
+        "tang",
+        "thin",
+        "thing",
+        "tin",
+        "ting",
+        "ton",
+        "tongue",
+        "win",
+        "wing"
       ],
       "practiceSentences": [
         "/k/ at the end. Be sure that you can hear the difference."
       ],
-      "rawPreview": "N vs. NG Minimal Pair Words\nCompare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you\nstruggle with adding the /k/ or hard/g/ in “ing” words, say the \"ng\" words with and without a hard /g/ or\n/k/ at the end. Be sure that you can hear the difference.\nban bang\nbun bung\nchin ching\nclan clang\ncoffin coughing\ndin ding\nDon dong\ndone dung\nfan fang\ngarden guarding\ngo in going\ngone gong\nhun hung\nkin king\nlion lying\npan pang\npin ping\nraisin raising\nran rang\nrun wrung\nseason seizing\nsin sing\nstun stung\nsun sung",
+      "rawPreview": "N vs. NG Minimal Pair Words\nCompare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you\nstruggle with adding the /k/ or hard/g/ in “ing” words, say the \"ng\" words with and without a hard /g/ or\n/k/ at the end. Be sure that you can hear the difference.\nban bang\nbun bung\nchin ching\nclan clang\ncoffin coughing\ndin ding\nDon dong\ndone dung\nfan fang\ngarden guarding\ngo in going\ngone gong\nhun hung\nkin king\nlion lying\npan pang\npin ping\nraisin raising\nran rang\nrun wrung\nseason seizing\nsin sing\nstun stung\nsun sung\ntaken taking\ntan tang\nthin thing\ntin ting",
       "audioSync": [
         {
-          "t": 4.84,
-          "e": 6.74,
+          "t": 8.78,
+          "e": 9.83,
           "keys": [
             "pair-0-left",
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 8.78,
-          "e": 9.73,
-          "keys": [
-            "pair-0-right",
-            "word-1"
+            "word-11"
           ],
           "tab": "practice"
         },
@@ -225,8 +243,8 @@
           "t": 11.89,
           "e": 12.87,
           "keys": [
-            "pair-1-left",
-            "word-2"
+            "pair-0-right",
+            "word-12"
           ],
           "tab": "practice"
         },
@@ -234,26 +252,26 @@
           "t": 15.69,
           "e": 16.56,
           "keys": [
-            "pair-1-right",
-            "word-3"
+            "pair-1-left",
+            "word-13"
           ],
           "tab": "practice"
         },
         {
           "t": 19.12,
-          "e": 20.04,
+          "e": 20.17,
           "keys": [
-            "pair-2-left",
-            "word-4"
+            "pair-1-right",
+            "word-14"
           ],
           "tab": "practice"
         },
         {
           "t": 21.95,
-          "e": 22.59,
+          "e": 22.64,
           "keys": [
-            "pair-2-right",
-            "word-5"
+            "pair-2-left",
+            "word-15"
           ],
           "tab": "practice"
         },
@@ -261,44 +279,35 @@
           "t": 24.48,
           "e": 25.36,
           "keys": [
-            "pair-3-left",
-            "word-6"
+            "pair-2-right",
+            "word-16"
           ],
           "tab": "practice"
         },
         {
           "t": 27.41,
-          "e": 28.3,
+          "e": 28.86,
           "keys": [
-            "pair-3-right",
-            "word-7"
+            "pair-3-left",
+            "word-17"
           ],
           "tab": "practice"
         },
         {
           "t": 29.96,
-          "e": 31.02,
+          "e": 31.08,
           "keys": [
-            "pair-4-left",
-            "word-8"
+            "pair-3-right",
+            "word-18"
           ],
           "tab": "practice"
         },
         {
           "t": 33.24,
-          "e": 34.02,
+          "e": 34.27,
           "keys": [
-            "pair-4-right",
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 36.03,
-          "e": 37.0,
-          "keys": [
-            "pair-5-left",
-            "word-10"
+            "pair-4-left",
+            "word-19"
           ],
           "tab": "practice"
         },
@@ -306,8 +315,8 @@
           "t": 39.44,
           "e": 40.13,
           "keys": [
-            "pair-5-right",
-            "word-11"
+            "pair-4-right",
+            "word-20"
           ],
           "tab": "practice"
         },
@@ -315,26 +324,53 @@
           "t": 42.8,
           "e": 43.64,
           "keys": [
-            "pair-6-left",
-            "word-12"
+            "pair-5-left",
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.88,
+          "e": 44.33,
+          "keys": [
+            "pair-5-right",
+            "word-22"
           ],
           "tab": "practice"
         },
         {
           "t": 45.7,
-          "e": 46.58,
+          "e": 46.77,
           "keys": [
-            "pair-6-right",
-            "word-13"
+            "pair-6-left",
+            "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 48.76,
-          "e": 49.67,
+          "t": 47.02,
+          "e": 48.12,
+          "keys": [
+            "pair-6-right",
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.55,
+          "e": 49.65,
           "keys": [
             "pair-7-left",
-            "word-14"
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 50.07,
+          "e": 51.17,
+          "keys": [
+            "pair-7-right",
+            "word-26"
           ],
           "tab": "practice"
         },
@@ -342,8 +378,8 @@
           "t": 51.85,
           "e": 52.68,
           "keys": [
-            "pair-7-right",
-            "word-15"
+            "pair-8-left",
+            "word-27"
           ],
           "tab": "practice"
         },
@@ -351,8 +387,8 @@
           "t": 54.92,
           "e": 55.82,
           "keys": [
-            "pair-8-left",
-            "word-16"
+            "pair-8-right",
+            "word-28"
           ],
           "tab": "practice"
         },
@@ -360,17 +396,8 @@
           "t": 58.21,
           "e": 59.12,
           "keys": [
-            "pair-8-right",
-            "word-17"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 61.71,
-          "e": 62.75,
-          "keys": [
             "pair-9-left",
-            "word-18"
+            "word-29"
           ],
           "tab": "practice"
         },
@@ -379,16 +406,7 @@
           "e": 66.32,
           "keys": [
             "pair-9-right",
-            "word-19"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 68.49,
-          "e": 69.78,
-          "keys": [
-            "pair-10-left",
-            "word-23"
+            "word-30"
           ],
           "tab": "practice"
         },
@@ -396,17 +414,8 @@
           "t": 72.42,
           "e": 73.61,
           "keys": [
-            "pair-10-right",
-            "word-24"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 75.68,
-          "e": 76.82,
-          "keys": [
-            "pair-11-left",
-            "word-25"
+            "pair-10-left",
+            "word-33"
           ],
           "tab": "practice"
         },
@@ -414,17 +423,8 @@
           "t": 78.79,
           "e": 79.7,
           "keys": [
-            "pair-11-right",
-            "word-26"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 81.62,
-          "e": 82.67,
-          "keys": [
-            "pair-12-left",
-            "word-27"
+            "pair-10-right",
+            "word-34"
           ],
           "tab": "practice"
         },
@@ -432,17 +432,8 @@
           "t": 85.13,
           "e": 86.06,
           "keys": [
-            "pair-12-right",
-            "word-28"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 88.52,
-          "e": 89.57,
-          "keys": [
-            "pair-13-left",
-            "word-29"
+            "pair-11-left",
+            "word-35"
           ],
           "tab": "practice"
         },
@@ -450,17 +441,8 @@
           "t": 92.29,
           "e": 93.4,
           "keys": [
-            "pair-13-right",
-            "word-30"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 95.71,
-          "e": 96.67,
-          "keys": [
-            "pair-14-left",
-            "word-31"
+            "pair-11-right",
+            "word-36"
           ],
           "tab": "practice"
         },
@@ -468,17 +450,8 @@
           "t": 99.12,
           "e": 100.12,
           "keys": [
-            "pair-14-right",
-            "word-32"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 102.21,
-          "e": 103.36,
-          "keys": [
-            "pair-15-left",
-            "word-33"
+            "pair-12-left",
+            "word-37"
           ],
           "tab": "practice"
         },
@@ -486,17 +459,8 @@
           "t": 106.42,
           "e": 107.26,
           "keys": [
-            "pair-15-right",
-            "word-34"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 109.21,
-          "e": 110.03,
-          "keys": [
-            "pair-16-left",
-            "word-35"
+            "pair-12-right",
+            "word-38"
           ],
           "tab": "practice"
         },
@@ -504,17 +468,8 @@
           "t": 112.26,
           "e": 113.05,
           "keys": [
-            "pair-16-right",
-            "word-36"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 115.16,
-          "e": 116.16,
-          "keys": [
-            "pair-17-left",
-            "word-37"
+            "pair-13-left",
+            "word-39"
           ],
           "tab": "practice"
         },
@@ -522,17 +477,8 @@
           "t": 118.34,
           "e": 119.14,
           "keys": [
-            "pair-17-right",
-            "word-38"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 121.09,
-          "e": 122.33,
-          "keys": [
-            "pair-18-left",
-            "word-39"
+            "pair-13-right",
+            "word-40"
           ],
           "tab": "practice"
         },
@@ -540,17 +486,35 @@
           "t": 124.73,
           "e": 125.7,
           "keys": [
-            "pair-18-right",
-            "word-40"
+            "pair-14-left",
+            "word-41"
           ],
           "tab": "practice"
         },
         {
-          "t": 127.76,
-          "e": 128.77,
+          "t": 125.95,
+          "e": 127.16,
           "keys": [
-            "pair-19-left",
-            "word-41"
+            "pair-14-right",
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.64,
+          "e": 128.85,
+          "keys": [
+            "pair-15-left",
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 129.32,
+          "e": 130.54,
+          "keys": [
+            "pair-15-right",
+            "word-44"
           ],
           "tab": "practice"
         },
@@ -558,8 +522,26 @@
           "t": 131.26,
           "e": 132.06,
           "keys": [
-            "pair-19-right",
-            "word-42"
+            "pair-16-left",
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 132.31,
+          "e": 132.46,
+          "keys": [
+            "pair-16-right",
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 132.35,
+          "e": 132.8,
+          "keys": [
+            "pair-17-left",
+            "word-47"
           ],
           "tab": "practice"
         },
@@ -567,17 +549,35 @@
           "t": 134.37,
           "e": 135.34,
           "keys": [
-            "pair-20-left",
-            "word-43"
+            "pair-17-right",
+            "word-48"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 135.44,
+          "e": 135.89,
+          "keys": [
+            "pair-18-left",
+            "word-49"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 136.14,
+          "e": 137.17,
+          "keys": [
+            "pair-18-right",
+            "word-50"
           ],
           "tab": "practice"
         },
         {
           "t": 137.82,
-          "e": 138.53,
+          "e": 138.54,
           "keys": [
-            "pair-20-right",
-            "word-44"
+            "pair-19-left",
+            "word-51"
           ],
           "tab": "practice"
         },
@@ -585,8 +585,8 @@
           "t": 140.66,
           "e": 141.7,
           "keys": [
-            "pair-21-left",
-            "word-45"
+            "pair-19-right",
+            "word-52"
           ],
           "tab": "practice"
         },
@@ -594,8 +594,8 @@
           "t": 144.17,
           "e": 145.2,
           "keys": [
-            "pair-21-right",
-            "word-46"
+            "pair-20-left",
+            "word-53"
           ],
           "tab": "practice"
         },
@@ -603,8 +603,8 @@
           "t": 147.57,
           "e": 148.55,
           "keys": [
-            "pair-22-left",
-            "word-47"
+            "pair-20-right",
+            "word-54"
           ],
           "tab": "practice"
         },
@@ -612,7 +612,8 @@
           "t": 151.01,
           "e": 152.23,
           "keys": [
-            "pair-22-right"
+            "pair-21-left",
+            "word-55"
           ],
           "tab": "practice"
         },
@@ -620,7 +621,8 @@
           "t": 154.86,
           "e": 156.18,
           "keys": [
-            "pair-23-left"
+            "pair-21-right",
+            "word-56"
           ],
           "tab": "practice"
         },
@@ -628,7 +630,8 @@
           "t": 158.54,
           "e": 159.64,
           "keys": [
-            "pair-23-right"
+            "pair-22-left",
+            "word-57"
           ],
           "tab": "practice"
         },
@@ -636,23 +639,26 @@
           "t": 161.85,
           "e": 162.91,
           "keys": [
-            "pair-24-left"
+            "pair-22-right",
+            "word-58"
           ],
           "tab": "practice"
         },
         {
           "t": 165.24,
-          "e": 166.23,
+          "e": 166.36,
           "keys": [
-            "pair-24-right"
+            "pair-23-left",
+            "word-59"
           ],
           "tab": "practice"
         },
         {
           "t": 168.45,
-          "e": 169.48,
+          "e": 169.54,
           "keys": [
-            "pair-25-left"
+            "pair-23-right",
+            "word-60"
           ],
           "tab": "practice"
         },
@@ -660,7 +666,8 @@
           "t": 172.34,
           "e": 173.25,
           "keys": [
-            "pair-25-right"
+            "pair-24-left",
+            "word-61"
           ],
           "tab": "practice"
         },
@@ -668,7 +675,8 @@
           "t": 175.97,
           "e": 177.22,
           "keys": [
-            "pair-26-left"
+            "pair-24-right",
+            "word-62"
           ],
           "tab": "practice"
         },
@@ -676,7 +684,8 @@
           "t": 179.91,
           "e": 180.79,
           "keys": [
-            "pair-26-right"
+            "pair-25-left",
+            "word-63"
           ],
           "tab": "practice"
         },
@@ -684,23 +693,8 @@
           "t": 182.98,
           "e": 184.13,
           "keys": [
-            "pair-27-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 186.94,
-          "e": 187.88,
-          "keys": [
-            "pair-27-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 190.27,
-          "e": 191.49,
-          "keys": [
-            "pair-28-left"
+            "pair-25-right",
+            "word-64"
           ],
           "tab": "practice"
         },
@@ -708,15 +702,35 @@
           "t": 194.13,
           "e": 195.12,
           "keys": [
-            "pair-28-right"
+            "pair-26-left",
+            "word-65"
           ],
           "tab": "practice"
         },
         {
-          "t": 197.44,
-          "e": 198.43,
+          "t": 195.37,
+          "e": 196.67,
           "keys": [
-            "word-20"
+            "pair-26-right",
+            "word-66"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 197.17,
+          "e": 198.47,
+          "keys": [
+            "pair-27-left",
+            "word-67"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 198.98,
+          "e": 200.28,
+          "keys": [
+            "pair-27-right",
+            "word-68"
           ],
           "tab": "practice"
         },
@@ -724,17 +738,389 @@
           "t": 201.03,
           "e": 202.05,
           "keys": [
-            "word-21"
+            "pair-28-left",
+            "word-69"
           ],
           "tab": "practice"
         },
         {
-          "t": 204.48,
-          "e": 205.7,
+          "t": 202.3,
+          "e": 202.51,
           "keys": [
-            "word-22"
+            "pair-28-right",
+            "word-70"
           ],
           "tab": "practice"
+        },
+        {
+          "t": 202.54,
+          "e": 202.76,
+          "keys": [
+            "word-0"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 202.79,
+          "e": 203.0,
+          "keys": [
+            "word-1"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 203.03,
+          "e": 203.24,
+          "keys": [
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 203.27,
+          "e": 203.48,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 203.51,
+          "e": 203.73,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 203.76,
+          "e": 203.97,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.0,
+          "e": 204.21,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.24,
+          "e": 204.46,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.49,
+          "e": 204.7,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.73,
+          "e": 204.94,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.97,
+          "e": 205.18,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 205.21,
+          "e": 205.43,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 205.46,
+          "e": 205.81,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.39,
+          "e": 7.29,
+          "text": "N vs. NG, minimal pairs with no hard G.",
+          "kind": "intro"
+        },
+        {
+          "t": 8.99,
+          "e": 9.83,
+          "text": "ban",
+          "kind": "target",
+          "keys": [
+            "pair-0-left",
+            "word-11"
+          ]
+        },
+        {
+          "t": 12.76,
+          "e": 12.76,
+          "text": "bang,",
+          "kind": "coach"
+        },
+        {
+          "t": 15.85,
+          "e": 16.55,
+          "text": "bun",
+          "kind": "target",
+          "keys": [
+            "pair-1-left",
+            "word-13"
+          ]
+        },
+        {
+          "t": 19.29,
+          "e": 20.17,
+          "text": "bung",
+          "kind": "target",
+          "keys": [
+            "pair-1-right",
+            "word-14"
+          ]
+        },
+        {
+          "t": 22.06,
+          "e": 22.64,
+          "text": "chin",
+          "kind": "target",
+          "keys": [
+            "pair-2-left",
+            "word-15"
+          ]
+        },
+        {
+          "t": 27.64,
+          "e": 28.86,
+          "text": "clan",
+          "kind": "target",
+          "keys": [
+            "pair-3-left",
+            "word-17"
+          ]
+        },
+        {
+          "t": 30.08,
+          "e": 31.08,
+          "text": "clang",
+          "kind": "target",
+          "keys": [
+            "pair-3-right",
+            "word-18"
+          ]
+        },
+        {
+          "t": 34.27,
+          "e": 34.27,
+          "text": "coffin,",
+          "kind": "coach"
+        },
+        {
+          "t": 39.3,
+          "e": 39.3,
+          "text": "coffin,",
+          "kind": "coach"
+        },
+        {
+          "t": 42.62,
+          "e": 42.62,
+          "text": "din,",
+          "kind": "coach"
+        },
+        {
+          "t": 43.88,
+          "e": 43.88,
+          "text": "ding,",
+          "kind": "coach"
+        },
+        {
+          "t": 46.77,
+          "e": 46.77,
+          "text": "dawn,",
+          "kind": "coach"
+        },
+        {
+          "t": 51.94,
+          "e": 52.08,
+          "text": "fan",
+          "kind": "target",
+          "keys": [
+            "pair-8-left",
+            "word-27"
+          ]
+        },
+        {
+          "t": 124.74,
+          "e": 125.68,
+          "text": "pan",
+          "kind": "target",
+          "keys": [
+            "pair-14-left",
+            "word-41"
+          ]
+        },
+        {
+          "t": 131.11,
+          "e": 131.11,
+          "text": "Ran,",
+          "kind": "coach"
+        },
+        {
+          "t": 132.35,
+          "e": 132.35,
+          "text": "Ran,",
+          "kind": "coach"
+        },
+        {
+          "t": 134.88,
+          "e": 135.44,
+          "text": "rang",
+          "kind": "target",
+          "keys": [
+            "pair-17-right",
+            "word-48"
+          ]
+        },
+        {
+          "t": 137.98,
+          "e": 138.54,
+          "text": "season",
+          "kind": "target",
+          "keys": [
+            "pair-19-left",
+            "word-51"
+          ]
+        },
+        {
+          "t": 144.23,
+          "e": 145.19,
+          "text": "sin",
+          "kind": "target",
+          "keys": [
+            "pair-20-left",
+            "word-53"
+          ]
+        },
+        {
+          "t": 147.64,
+          "e": 148.02,
+          "text": "sing",
+          "kind": "target",
+          "keys": [
+            "pair-20-right",
+            "word-54"
+          ]
+        },
+        {
+          "t": 152.14,
+          "e": 152.14,
+          "text": "stun,",
+          "kind": "coach"
+        },
+        {
+          "t": 155.72,
+          "e": 155.72,
+          "text": "stun,",
+          "kind": "coach"
+        },
+        {
+          "t": 159.6,
+          "e": 159.6,
+          "text": "Sun,",
+          "kind": "coach"
+        },
+        {
+          "t": 162.04,
+          "e": 162.54,
+          "text": "sung",
+          "kind": "target",
+          "keys": [
+            "pair-22-right",
+            "word-58"
+          ]
+        },
+        {
+          "t": 165.26,
+          "e": 165.36,
+          "text": "taken",
+          "kind": "target",
+          "keys": [
+            "pair-23-left",
+            "word-59"
+          ]
+        },
+        {
+          "t": 166.36,
+          "e": 166.36,
+          "text": "Taken,",
+          "kind": "coach"
+        },
+        {
+          "t": 169.54,
+          "e": 169.54,
+          "text": "Taking,",
+          "kind": "coach"
+        },
+        {
+          "t": 172.5,
+          "e": 173.22,
+          "text": "tan",
+          "kind": "target",
+          "keys": [
+            "pair-24-left",
+            "word-61"
+          ]
+        },
+        {
+          "t": 180.13,
+          "e": 180.77,
+          "text": "thin",
+          "kind": "target",
+          "keys": [
+            "pair-25-left",
+            "word-63"
+          ]
+        },
+        {
+          "t": 194.34,
+          "e": 195.08,
+          "text": "tin",
+          "kind": "target",
+          "keys": [
+            "pair-26-left",
+            "word-65"
+          ]
+        },
+        {
+          "t": 201.18,
+          "e": 201.54,
+          "text": "win",
+          "kind": "target",
+          "keys": [
+            "pair-28-left",
+            "word-69"
+          ]
         }
       ]
     },
@@ -744,15 +1130,17 @@
       "pdfR2Key": "american-pronunciation/m011/pdf-02-02c-part-two-n-vs-ng-minimal-pairs-sentences.pdf",
       "audioR2Key": "american-pronunciation/m011/02-02c-part-two-n-vs-ng-minimal-pairs-sentences-power-point-audio.mp3",
       "audioTitle": "02C PART TWO N VS NG MINIMAL PAIRS SENTENCES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: প্রায় একরকম শুনতে পাওয়া কয়েক জোড়া শব্দের (Minimal Pairs) সূক্ষ্ম ধ্বনি পার্থক্য। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "Compare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you",
-        "The worker was done shoveling the animal dung at the zoo",
-        "He decided to run after the bully wrung the rag in anger",
-        "The community decided to ban all noises and banging sounds after 7pm"
+        "Compare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you"
+      ],
+      "rulesBn": [
+        "N vs NG sounds নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [],
       "practiceSentences": [
+        "struggle with adding the /k/ or hard/g/ in words, say the words with and without a hard /g/ or",
         "/k/ at the end. Be sure that you can hear the difference.",
         "I was going to go in",
         "It is not a sin to sing",
@@ -770,162 +1158,397 @@
         "The tin can made a ting sound",
         "She wags her tongue a ton!",
         "The bird with the broken wing didn’t win",
+        "The worker was done shoveling the animal dung at the zoo",
         "The gong was gone, and no one knew who had taken it",
+        "He decided to run after the bully wrung the rag in anger",
+        "The community decided to ban all noises and banging sounds after 7pm",
         "I was stunned when I learned that I had been stung"
       ],
       "rawPreview": "N vs. NG Minimal Pair Sentences\nCompare the words below. N uses the tip of the tongue, “ng” uses the back of the tongue. If you\nstruggle with adding the /k/ or hard/g/ in “ing” words, say the \"ng\" words with and without a hard /g/ or\n/k/ at the end. Be sure that you can hear the difference.\nI was going to go in\nIt is not a sin to sing\nShe sang about the rising sun\nThe king takes care of his kin\nThe lion was lying in the pasture\nThe pans made a pang on the floor\nI’m raising children who love raisins\nShe ran away as she rang the alarm\nI will be seizing that seasoning\nHave you hung the clothes to dry, hun?\nThe fang of the wolf hung near the fan\nThe gardener was guarding the garden\nThat is a really thin little thing\nThe tin can made a ting sound\nShe wags her tongue a ton!\nThe bird with the broken wing didn’t win\nThe worker was done shoveling the animal dung at the zoo\nThe gong was gone, and no one knew who had taken it\nHe decided to run after the bully wrung the rag in anger\nThe community decided to ban all noises and banging sounds after 7pm\nI was stunned when I learned that I had been stung",
       "audioSync": [
         {
           "t": 6.94,
-          "e": 15.72,
+          "e": 7.52,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 17.27,
-          "e": 26.05,
+          "t": 7.74,
+          "e": 7.89,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 27.6,
-          "e": 36.38,
+          "t": 7.78,
+          "e": 10.52,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 37.93,
-          "e": 46.71,
+          "t": 14.27,
+          "e": 17.12,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 48.26,
-          "e": 57.04,
+          "t": 21.92,
+          "e": 23.43,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 58.59,
-          "e": 67.37,
+          "t": 23.46,
+          "e": 28.36,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 68.92,
-          "e": 77.7,
+          "t": 37.57,
+          "e": 40.11,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 79.25,
-          "e": 88.03,
+          "t": 40.14,
+          "e": 45.74,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 89.58,
-          "e": 98.36,
+          "t": 55.72,
+          "e": 58.55,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 99.91,
-          "e": 108.69,
+          "t": 58.58,
+          "e": 64.18,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 110.23,
-          "e": 119.01,
+          "t": 75.37,
+          "e": 78.57,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 120.56,
-          "e": 129.34,
+          "t": 84.21,
+          "e": 85.21,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 130.89,
-          "e": 139.67,
+          "t": 85.24,
+          "e": 91.54,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 141.22,
-          "e": 150.0,
+          "t": 93.75,
+          "e": 100.7,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
         },
         {
-          "t": 151.55,
-          "e": 160.33,
+          "t": 115.11,
+          "e": 116.18,
           "keys": [
             "sent-14"
           ],
           "tab": "sentences"
         },
         {
-          "t": 161.88,
-          "e": 170.66,
+          "t": 116.21,
+          "e": 121.11,
           "keys": [
             "sent-15"
           ],
           "tab": "sentences"
         },
         {
-          "t": 172.21,
-          "e": 180.99,
+          "t": 133.43,
+          "e": 135.77,
           "keys": [
             "sent-16"
           ],
           "tab": "sentences"
         },
         {
-          "t": 182.54,
-          "e": 191.32,
+          "t": 135.8,
+          "e": 141.4,
           "keys": [
             "sent-17"
           ],
           "tab": "sentences"
         },
         {
-          "t": 192.87,
-          "e": 201.65,
+          "t": 141.53,
+          "e": 149.94,
           "keys": [
             "sent-18"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 150.69,
+          "e": 161.0,
+          "keys": [
+            "sent-19"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 170.98,
+          "e": 172.35,
+          "keys": [
+            "sent-20"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 172.38,
+          "e": 180.78,
+          "keys": [
+            "sent-21"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 199.35,
+          "e": 203.2,
+          "keys": [
+            "sent-22"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.42,
+          "e": 4.4,
+          "text": "minimal pair sentences,",
+          "kind": "intro"
+        },
+        {
+          "t": 7.1,
+          "e": 10.52,
+          "text": "I was going to go in",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 14.46,
+          "e": 17.12,
+          "text": "It is not a sin to sing",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 21.98,
+          "e": 25.42,
+          "text": "The king takes care of his kin",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 30.05,
+          "e": 32.65,
+          "text": "The king takes care of his kin.",
+          "kind": "coach"
+        },
+        {
+          "t": 37.6,
+          "e": 40.66,
+          "text": "The lion was lying in the pasture",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 47.44,
+          "e": 50.18,
+          "text": "The pans made a pang on the floor.",
+          "kind": "coach"
+        },
+        {
+          "t": 55.94,
+          "e": 59.56,
+          "text": "I’m raising children who love raisins",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 65.42,
+          "e": 68.58,
+          "text": "ran away as she rang the alarm.",
+          "kind": "coach"
+        },
+        {
+          "t": 75.76,
+          "e": 78.3,
+          "text": "I will be seizing that seasoning",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 84.42,
+          "e": 87.5,
+          "text": "The fang of the wolf hung near the fan",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 94.6,
+          "e": 97.4,
+          "text": "The gardener was guarding the garden",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 105.23,
+          "e": 107.67,
+          "text": "Gardner was gardening, the garden.",
+          "kind": "coach"
+        },
+        {
+          "t": 115.17,
+          "e": 117.39,
+          "text": "The tin can made a ting sound",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 125.02,
+          "e": 127.82,
+          "text": "The tin can made a tin sound.",
+          "kind": "coach"
+        },
+        {
+          "t": 133.48,
+          "e": 136.66,
+          "text": "She wags her tongue a ton!",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 141.72,
+          "e": 144.38,
+          "text": "The worker was done shoveling the animal dung at the zoo",
+          "kind": "target",
+          "keys": [
+            "sent-18"
+          ]
+        },
+        {
+          "t": 150.7,
+          "e": 154.18,
+          "text": "The gong was gone, and no one knew who had taken it",
+          "kind": "target",
+          "keys": [
+            "sent-19"
+          ]
+        },
+        {
+          "t": 160.3,
+          "e": 163.66,
+          "text": "The gong was gone, and no one knew who had taken it",
+          "kind": "target",
+          "keys": [
+            "sent-19"
+          ]
+        },
+        {
+          "t": 163.66,
+          "e": 164.26,
+          "text": "it.",
+          "kind": "coach"
+        },
+        {
+          "t": 171.0,
+          "e": 175.06,
+          "text": "The community decided to ban all noises and banging sounds after 7pm",
+          "kind": "target",
+          "keys": [
+            "sent-21"
+          ]
+        },
+        {
+          "t": 175.06,
+          "e": 175.4,
+          "text": "The community decided to ban all noises and banging sounds after 7pm",
+          "kind": "target",
+          "keys": [
+            "sent-21"
+          ]
+        },
+        {
+          "t": 184.54,
+          "e": 190.7,
+          "text": "The community decided to ban all noises and banging sounds. After",
+          "kind": "coach"
+        },
+        {
+          "t": 190.7,
+          "e": 191.74,
+          "text": "7 p .m.",
+          "kind": "coach"
+        },
+        {
+          "t": 199.26,
+          "e": 203.02,
+          "text": "I was stunned when I learned that I had been stung",
+          "kind": "target",
+          "keys": [
+            "sent-22"
+          ]
         }
       ]
     }

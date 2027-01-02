@@ -22,16 +22,18 @@
       "pdfR2Key": "american-pronunciation/m067/pdf-01-part-three-upsilon-vs-oo-minimal-pairs.pdf",
       "audioR2Key": "american-pronunciation/m067/01-part-three-upsilon-vs-oo-minimal-pairs.mp3",
       "audioTitle": "PART THREE UPSILON VS OO MINIMAL PAIRS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: প্রায় একরকম শুনতে পাওয়া 11 জোড়া শব্দের (Minimal Pairs) সূক্ষ্ম ধ্বনি পার্থক্য। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
         "As you pull your tongue up for the /u/ or \"oo” sound, you should notice your lips rounded tightly. When",
         "you compare the /ʊ/ sound, you should feel how the middle of your tongue pulls down to the neutral",
         "middle position, and your lips are more relaxed in a protruded position."
       ],
+      "rulesBn": [
+        "ঠোঁট ও দাঁতের সঠিক অবস্থান লক্ষ্য করে আয়নায় দেখে বা ভিডিও অনুসরণ করে প্র্যাকটিস করুন।",
+        "“Upsilon” ʊ Vs. “OO” নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "ঠোঁট ও দাঁতের সঠিক অবস্থান লক্ষ্য করে আয়নায় দেখে বা ভিডিও অনুসরণ করে প্র্যাকটিস করুন।"
+      ],
       "minimalPairs": [
-        {
-          "left": "Minimal",
-          "right": "Pairs"
-        },
         {
           "left": "look",
           "right": "Luke"
@@ -78,8 +80,6 @@
         }
       ],
       "practiceWords": [
-        "Minimal",
-        "Pairs",
         "vs",
         "look",
         "Luke",
@@ -109,25 +109,25 @@
       "audioSync": [
         {
           "t": 7.18,
-          "e": 10.94,
+          "e": 7.33,
           "keys": [
             "pair-0-left",
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 11.61,
-          "e": 15.37,
-          "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 16.04,
-          "e": 19.8,
+          "t": 7.29,
+          "e": 7.63,
+          "keys": [
+            "pair-0-right",
+            "word-2"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 7.64,
+          "e": 8.14,
           "keys": [
             "pair-1-left",
             "word-3"
@@ -135,8 +135,8 @@
           "tab": "practice"
         },
         {
-          "t": 20.46,
-          "e": 24.23,
+          "t": 9.1,
+          "e": 9.62,
           "keys": [
             "pair-1-right",
             "word-4"
@@ -144,8 +144,8 @@
           "tab": "practice"
         },
         {
-          "t": 24.89,
-          "e": 28.65,
+          "t": 9.87,
+          "e": 11.37,
           "keys": [
             "pair-2-left",
             "word-5"
@@ -153,8 +153,8 @@
           "tab": "practice"
         },
         {
-          "t": 29.32,
-          "e": 33.08,
+          "t": 13.44,
+          "e": 14.2,
           "keys": [
             "pair-2-right",
             "word-6"
@@ -162,8 +162,8 @@
           "tab": "practice"
         },
         {
-          "t": 33.75,
-          "e": 37.51,
+          "t": 17.54,
+          "e": 18.04,
           "keys": [
             "pair-3-left",
             "word-7"
@@ -171,8 +171,8 @@
           "tab": "practice"
         },
         {
-          "t": 38.17,
-          "e": 41.94,
+          "t": 58.21,
+          "e": 59.14,
           "keys": [
             "pair-3-right",
             "word-8"
@@ -180,8 +180,8 @@
           "tab": "practice"
         },
         {
-          "t": 42.6,
-          "e": 46.36,
+          "t": 61.95,
+          "e": 62.94,
           "keys": [
             "pair-4-left",
             "word-9"
@@ -189,8 +189,8 @@
           "tab": "practice"
         },
         {
-          "t": 47.03,
-          "e": 50.79,
+          "t": 66.04,
+          "e": 67.02,
           "keys": [
             "pair-4-right",
             "word-10"
@@ -198,8 +198,8 @@
           "tab": "practice"
         },
         {
-          "t": 51.46,
-          "e": 55.22,
+          "t": 73.84,
+          "e": 74.97,
           "keys": [
             "pair-5-left",
             "word-11"
@@ -207,8 +207,8 @@
           "tab": "practice"
         },
         {
-          "t": 55.88,
-          "e": 59.65,
+          "t": 77.7,
+          "e": 79.01,
           "keys": [
             "pair-5-right",
             "word-12"
@@ -216,8 +216,8 @@
           "tab": "practice"
         },
         {
-          "t": 60.31,
-          "e": 64.07,
+          "t": 81.75,
+          "e": 82.67,
           "keys": [
             "pair-6-left",
             "word-13"
@@ -225,8 +225,8 @@
           "tab": "practice"
         },
         {
-          "t": 64.74,
-          "e": 68.5,
+          "t": 85.83,
+          "e": 86.86,
           "keys": [
             "pair-6-right",
             "word-14"
@@ -234,8 +234,8 @@
           "tab": "practice"
         },
         {
-          "t": 69.17,
-          "e": 72.93,
+          "t": 89.76,
+          "e": 90.55,
           "keys": [
             "pair-7-left",
             "word-15"
@@ -243,8 +243,8 @@
           "tab": "practice"
         },
         {
-          "t": 73.59,
-          "e": 77.36,
+          "t": 93.39,
+          "e": 94.17,
           "keys": [
             "pair-7-right",
             "word-16"
@@ -252,8 +252,8 @@
           "tab": "practice"
         },
         {
-          "t": 78.02,
-          "e": 81.79,
+          "t": 97.85,
+          "e": 98.7,
           "keys": [
             "pair-8-left",
             "word-17"
@@ -261,8 +261,8 @@
           "tab": "practice"
         },
         {
-          "t": 82.45,
-          "e": 86.21,
+          "t": 101.81,
+          "e": 102.77,
           "keys": [
             "pair-8-right",
             "word-18"
@@ -270,8 +270,8 @@
           "tab": "practice"
         },
         {
-          "t": 86.88,
-          "e": 90.64,
+          "t": 105.72,
+          "e": 106.55,
           "keys": [
             "pair-9-left",
             "word-19"
@@ -279,8 +279,8 @@
           "tab": "practice"
         },
         {
-          "t": 91.3,
-          "e": 95.07,
+          "t": 109.21,
+          "e": 110.19,
           "keys": [
             "pair-9-right",
             "word-20"
@@ -288,8 +288,8 @@
           "tab": "practice"
         },
         {
-          "t": 95.73,
-          "e": 99.5,
+          "t": 117.04,
+          "e": 117.87,
           "keys": [
             "pair-10-left",
             "word-21"
@@ -297,8 +297,8 @@
           "tab": "practice"
         },
         {
-          "t": 100.16,
-          "e": 103.92,
+          "t": 118.12,
+          "e": 118.7,
           "keys": [
             "pair-10-right",
             "word-22"
@@ -306,30 +306,188 @@
           "tab": "practice"
         },
         {
-          "t": 104.59,
-          "e": 108.35,
+          "t": 118.92,
+          "e": 119.5,
           "keys": [
-            "pair-11-left",
-            "word-23"
+            "word-0"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.14,
+          "e": 3.84,
+          "text": "Let's start with some minimal pairs to get familiar with the",
+          "kind": "intro"
         },
         {
-          "t": 109.01,
-          "e": 112.78,
-          "keys": [
-            "pair-11-right",
-            "word-24"
-          ],
-          "tab": "practice"
+          "t": 3.84,
+          "e": 4.98,
+          "text": "difference in sound.",
+          "kind": "intro"
         },
         {
-          "t": 113.44,
-          "e": 117.21,
+          "t": 7.34,
+          "e": 10.56,
+          "text": "As you pull your tongue up for the ooh sound, you",
+          "kind": "coach",
           "keys": [
-            "word-2"
-          ],
-          "tab": "practice"
+            "pair-2-left",
+            "word-5"
+          ]
+        },
+        {
+          "t": 10.56,
+          "e": 13.06,
+          "text": "should notice your lips rounded tightly.",
+          "kind": "coach",
+          "keys": [
+            "pair-2-left",
+            "word-5"
+          ]
+        },
+        {
+          "t": 13.98,
+          "e": 14.2,
+          "text": "fool",
+          "kind": "target",
+          "keys": [
+            "pair-2-right",
+            "word-6"
+          ]
+        },
+        {
+          "t": 15.1,
+          "e": 18.52,
+          "text": "When you compare the uh sound, you should feel how the",
+          "kind": "coach",
+          "keys": [
+            "pair-3-left",
+            "word-7"
+          ]
+        },
+        {
+          "t": 18.52,
+          "e": 22.18,
+          "text": "middle of your tongue pulls down into a neutral position. And",
+          "kind": "coach"
+        },
+        {
+          "t": 22.18,
+          "e": 28.64,
+          "text": "your lips are more relaxed in a slightly protruded position. Ugh.",
+          "kind": "coach"
+        },
+        {
+          "t": 30.08,
+          "e": 31.2,
+          "text": "Minimal pairs.",
+          "kind": "coach"
+        },
+        {
+          "t": 32.36,
+          "e": 35.0,
+          "text": "Ugh, versus ooh.",
+          "kind": "coach"
+        },
+        {
+          "t": 36.54,
+          "e": 37.1,
+          "text": "Luck.",
+          "kind": "coach"
+        },
+        {
+          "t": 39.66,
+          "e": 40.18,
+          "text": "Luke.",
+          "kind": "coach"
+        },
+        {
+          "t": 58.6,
+          "e": 59.08,
+          "text": "shooed",
+          "kind": "target",
+          "keys": [
+            "pair-3-right",
+            "word-8"
+          ]
+        },
+        {
+          "t": 66.32,
+          "e": 67.02,
+          "text": "wooed",
+          "kind": "target",
+          "keys": [
+            "pair-4-right",
+            "word-10"
+          ]
+        },
+        {
+          "t": 74.34,
+          "e": 74.94,
+          "text": "stood",
+          "kind": "target",
+          "keys": [
+            "pair-5-left",
+            "word-11"
+          ]
+        },
+        {
+          "t": 78.03,
+          "e": 79.01,
+          "text": "stewed",
+          "kind": "target",
+          "keys": [
+            "pair-5-right",
+            "word-12"
+          ]
+        },
+        {
+          "t": 86.64,
+          "e": 86.86,
+          "text": "suit",
+          "kind": "target",
+          "keys": [
+            "pair-6-right",
+            "word-14"
+          ]
+        },
+        {
+          "t": 102.29,
+          "e": 102.77,
+          "text": "cooed",
+          "kind": "target",
+          "keys": [
+            "pair-8-right",
+            "word-18"
+          ]
+        },
+        {
+          "t": 105.88,
+          "e": 106.54,
+          "text": "cookie",
+          "kind": "target",
+          "keys": [
+            "pair-9-left",
+            "word-19"
+          ]
+        },
+        {
+          "t": 113.5,
+          "e": 114.22,
+          "text": "Pud.",
+          "kind": "coach"
+        },
+        {
+          "t": 117.76,
+          "e": 117.86,
+          "text": "hood",
+          "kind": "target",
+          "keys": [
+            "pair-10-left",
+            "word-21"
+          ]
         }
       ]
     }

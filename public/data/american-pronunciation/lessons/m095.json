@@ -16,9 +16,12 @@
       "pdfR2Key": "american-pronunciation/m095/pdf-01-part-five-new-information-stress.pdf",
       "audioR2Key": "american-pronunciation/m095/01-part-five-new-information-stress.mp3",
       "audioTitle": "PART FIVE NEW INFORMATION STRESS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "Generally, new information is going to have the greatest stress. When someone asks a Wh-question, the",
-        "content word that carries the meaning in the answer will hold the stressed syllable."
+        "Generally, new information is going to have the greatest stress. When someone asks a Wh-question, the content word that carries the meaning in the answer will hold the stressed syllable."
+      ],
+      "rulesBn": [
+        "গুরুত্বপূর্ণ শব্দাংশে (Stressed Syllable) কণ্ঠস্বর একটু উঁচু, স্পষ্ট ও দীর্ঘ করুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [],
@@ -28,39 +31,146 @@
         "Where do you go to school? I go to Harvard.",
         "What do you do? I’m a teacher."
       ],
-      "rawPreview": "New Information Stress\nGenerally, new information is going to have the greatest stress. When someone asks a Wh-question, the\ncontent word that carries the meaning in the answer will hold the stressed syllable.\nExamples:\nWhat’s your name? My name is Sarah.\nWhere are you from? I’m from Germany.\nWhere do you go to school? I go to Harvard.\nWhat do you do? I’m a teacher.",
+      "rawPreview": "New Information Stress\nGenerally, new information is going to have the greatest stress. When someone asks a Wh-question, the content word that carries the meaning in the answer will hold the stressed syllable.\nExamples:\nWhat’s your name? My name is Sarah.\nWhere are you from? I’m from Germany.\nWhere do you go to school? I go to Harvard.\nWhat do you do? I’m a teacher.",
       "audioSync": [
         {
-          "t": 6.31,
-          "e": 17.2,
+          "t": 27.24,
+          "e": 32.2,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 19.13,
-          "e": 30.02,
+          "t": 35.31,
+          "e": 39.6,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 31.94,
-          "e": 42.84,
+          "t": 44.23,
+          "e": 48.51,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 44.76,
-          "e": 55.66,
+          "t": 48.54,
+          "e": 53.44,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.0,
+          "e": 4.68,
+          "text": "New information stress.",
+          "kind": "intro"
+        },
+        {
+          "t": 6.8,
+          "e": 7.42,
+          "text": "Generally,",
+          "kind": "intro"
+        },
+        {
+          "t": 8.48,
+          "e": 12.46,
+          "text": "new information is going to have the greatest stress.",
+          "kind": "intro"
+        },
+        {
+          "t": 13.28,
+          "e": 16.56,
+          "text": "When someone asks a WH question,",
+          "kind": "intro"
+        },
+        {
+          "t": 17.5,
+          "e": 21.02,
+          "text": "the content word that carries the meaning of the answer will",
+          "kind": "intro"
+        },
+        {
+          "t": 21.02,
+          "e": 24.52,
+          "text": "hold the stressed syllable. Example.",
+          "kind": "intro"
+        },
+        {
+          "t": 27.49,
+          "e": 28.43,
+          "text": "What’s your name? My name is Sarah.",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 30.96,
+          "e": 32.2,
+          "text": "What’s your name? My name is Sarah.",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 35.42,
+          "e": 36.58,
+          "text": "Where are you from? I’m from Germany.",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 38.22,
+          "e": 39.6,
+          "text": "Where are you from? I’m from Germany.",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 44.6,
+          "e": 45.86,
+          "text": "Where do you go to school? I go to Harvard.",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 48.22,
+          "e": 49.26,
+          "text": "What do you do? I’m a teacher.",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 52.78,
+          "e": 53.9,
+          "text": "What do you do? I’m a teacher.",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 56.64,
+          "e": 57.3,
+          "text": "I'm a teacher.",
+          "kind": "coach"
         }
       ]
     }

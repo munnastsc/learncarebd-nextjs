@@ -22,9 +22,15 @@
       "pdfR2Key": "american-pronunciation/m068/pdf-01-part-three-upsilon-words.pdf",
       "audioR2Key": "american-pronunciation/m068/01-part-three-upsilon-words.mp3",
       "audioTitle": "PART THREE UPSILON WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
+        "Pronounce",
+        "with",
+        "protruded",
+        "lips",
         "book",
         "bosom",
         "brook",
@@ -64,322 +70,637 @@
         "wool",
         "would"
       ],
-      "practiceSentences": [
-        "Pronounce “uh” with protruded lips"
-      ],
-      "rawPreview": "“Upsilon” /ʊ/ Words\nPronounce “uh” with protruded lips\nbook\nbosom\nbrook\nbull\nbullet\nbush\nbutch\nbutcher\ncook\ncookie\ncould\ncrook\ncushion\nfoot\nfull\ngood\nhood\nhoof\nhook\nlook\nneighborhood\npudding\npull\npush\nput\nrook",
+      "practiceSentences": [],
+      "rawPreview": "“Upsilon” /ʊ/ Words\nPronounce “uh” with protruded lips\nbook\nbosom\nbrook\nbull\nbullet\nbush\nbutch\nbutcher\ncook\ncookie\ncould\ncrook\ncushion\nfoot\nfull\ngood\nhood\nhoof\nhook\nlook\nneighborhood\npudding\npull\npush\nput\nrook\nshook\nshould\nsoot\nstood",
       "audioSync": [
         {
           "t": 4.67,
-          "e": 7.08,
+          "e": 5.3,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 7.51,
-          "e": 9.92,
+          "t": 5.54,
+          "e": 6.17,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 10.35,
-          "e": 12.76,
+          "t": 6.42,
+          "e": 7.05,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 13.19,
-          "e": 15.6,
+          "t": 7.29,
+          "e": 7.92,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 16.03,
-          "e": 18.45,
+          "t": 8.16,
+          "e": 8.79,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 18.87,
-          "e": 21.29,
+          "t": 9.04,
+          "e": 9.67,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 21.71,
-          "e": 24.13,
+          "t": 10.16,
+          "e": 11.02,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 24.55,
-          "e": 26.97,
+          "t": 12.83,
+          "e": 13.75,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 27.39,
-          "e": 29.81,
+          "t": 15.57,
+          "e": 16.71,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 30.23,
-          "e": 32.65,
+          "t": 18.37,
+          "e": 19.15,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 33.07,
-          "e": 35.49,
+          "t": 23.54,
+          "e": 24.07,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 35.91,
-          "e": 38.33,
+          "t": 24.1,
+          "e": 25.12,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 38.75,
-          "e": 41.17,
+          "t": 27.13,
+          "e": 27.82,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 41.59,
-          "e": 44.01,
+          "t": 29.92,
+          "e": 30.73,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 44.43,
-          "e": 46.85,
+          "t": 32.65,
+          "e": 33.69,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 47.27,
-          "e": 49.69,
+          "t": 35.57,
+          "e": 36.38,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 50.11,
-          "e": 52.53,
+          "t": 38.2,
+          "e": 39.55,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 52.95,
-          "e": 55.37,
+          "t": 40.7,
+          "e": 41.63,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 55.79,
-          "e": 58.21,
+          "t": 43.48,
+          "e": 44.18,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 58.63,
-          "e": 61.05,
+          "t": 46.14,
+          "e": 46.91,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 61.48,
-          "e": 63.89,
+          "t": 48.86,
+          "e": 49.74,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 64.32,
-          "e": 66.73,
+          "t": 52.08,
+          "e": 52.77,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 67.16,
-          "e": 69.57,
+          "t": 55.06,
+          "e": 55.87,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 70.0,
-          "e": 72.41,
+          "t": 58.14,
+          "e": 58.99,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 72.84,
-          "e": 75.25,
+          "t": 61.15,
+          "e": 62.41,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 75.68,
-          "e": 78.09,
+          "t": 63.71,
+          "e": 65.19,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 78.52,
-          "e": 80.93,
+          "t": 66.71,
+          "e": 67.55,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 81.36,
-          "e": 83.77,
+          "t": 69.58,
+          "e": 70.46,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
         },
         {
-          "t": 84.2,
-          "e": 86.61,
+          "t": 72.67,
+          "e": 73.48,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 87.04,
-          "e": 89.45,
+          "t": 75.62,
+          "e": 76.45,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 89.88,
-          "e": 92.29,
+          "t": 78.55,
+          "e": 79.49,
           "keys": [
             "word-30"
           ],
           "tab": "practice"
         },
         {
-          "t": 92.72,
-          "e": 95.13,
+          "t": 81.57,
+          "e": 82.62,
           "keys": [
             "word-31"
           ],
           "tab": "practice"
         },
         {
-          "t": 95.56,
-          "e": 97.97,
+          "t": 84.73,
+          "e": 85.71,
           "keys": [
             "word-32"
           ],
           "tab": "practice"
         },
         {
-          "t": 98.4,
-          "e": 100.81,
+          "t": 88.07,
+          "e": 88.91,
           "keys": [
             "word-33"
           ],
           "tab": "practice"
         },
         {
-          "t": 101.24,
-          "e": 103.65,
+          "t": 90.92,
+          "e": 92.18,
           "keys": [
             "word-34"
           ],
           "tab": "practice"
         },
         {
-          "t": 104.08,
-          "e": 106.49,
+          "t": 94.44,
+          "e": 95.23,
           "keys": [
             "word-35"
           ],
           "tab": "practice"
         },
         {
-          "t": 106.92,
-          "e": 109.33,
+          "t": 97.46,
+          "e": 98.59,
           "keys": [
             "word-36"
           ],
           "tab": "practice"
         },
         {
-          "t": 109.76,
-          "e": 112.17,
+          "t": 100.54,
+          "e": 102.35,
           "keys": [
             "word-37"
           ],
           "tab": "practice"
         },
         {
-          "t": 112.6,
-          "e": 115.01,
+          "t": 103.32,
+          "e": 104.25,
           "keys": [
-            "sent-0"
+            "word-38"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 106.18,
+          "e": 107.25,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 111.65,
+          "e": 113.41,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 113.71,
+          "e": 115.44,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.14,
+          "e": 3.14,
+          "text": "A word.",
+          "kind": "intro"
+        },
+        {
+          "t": 4.96,
+          "e": 5.6,
+          "text": "Pronounce",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 8.12,
+          "e": 8.8,
+          "text": "book",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 10.52,
+          "e": 11.02,
+          "text": "brook",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 13.19,
+          "e": 13.75,
+          "text": "bull",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 15.73,
+          "e": 16.71,
+          "text": "bullet",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 18.62,
+          "e": 19.14,
+          "text": "bush",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 23.54,
+          "e": 25.12,
+          "text": "butcher",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 27.33,
+          "e": 28.13,
+          "text": "cook",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 30.08,
+          "e": 30.73,
+          "text": "cookie",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 32.93,
+          "e": 33.69,
+          "text": "could",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 35.82,
+          "e": 36.38,
+          "text": "crook",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 38.57,
+          "e": 39.55,
+          "text": "cushion",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 40.81,
+          "e": 41.63,
+          "text": "foot",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 43.6,
+          "e": 44.18,
+          "text": "full",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 46.29,
+          "e": 46.91,
+          "text": "good",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 49.16,
+          "e": 49.74,
+          "text": "hood",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 52.31,
+          "e": 52.93,
+          "text": "hoof",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 57.76,
+          "e": 58.98,
+          "text": "look",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 60.93,
+          "e": 62.41,
+          "text": "neighborhood",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 63.71,
+          "e": 65.19,
+          "text": "pudding",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 75.34,
+          "e": 76.7,
+          "text": "rook",
+          "kind": "target",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 81.78,
+          "e": 82.62,
+          "text": "should",
+          "kind": "target",
+          "keys": [
+            "word-31"
+          ]
+        },
+        {
+          "t": 84.42,
+          "e": 85.34,
+          "text": "soot",
+          "kind": "target",
+          "keys": [
+            "word-32"
+          ]
+        },
+        {
+          "t": 88.15,
+          "e": 89.03,
+          "text": "stood",
+          "kind": "target",
+          "keys": [
+            "word-33"
+          ]
+        },
+        {
+          "t": 90.92,
+          "e": 92.18,
+          "text": "sugar",
+          "kind": "target",
+          "keys": [
+            "word-34"
+          ]
+        },
+        {
+          "t": 93.91,
+          "e": 95.71,
+          "text": "took",
+          "kind": "target",
+          "keys": [
+            "word-35"
+          ]
+        },
+        {
+          "t": 97.63,
+          "e": 98.59,
+          "text": "wolf",
+          "kind": "target",
+          "keys": [
+            "word-36"
+          ]
+        },
+        {
+          "t": 100.35,
+          "e": 102.35,
+          "text": "wolves",
+          "kind": "target",
+          "keys": [
+            "word-37"
+          ]
+        },
+        {
+          "t": 103.05,
+          "e": 104.25,
+          "text": "woman",
+          "kind": "target",
+          "keys": [
+            "word-38"
+          ]
+        },
+        {
+          "t": 105.85,
+          "e": 107.25,
+          "text": "wood",
+          "kind": "target",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 108.53,
+          "e": 110.11,
+          "text": "Wall",
+          "kind": "coach"
+        },
+        {
+          "t": 111.33,
+          "e": 115.27,
+          "text": "wool",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
         }
       ]
     },
@@ -389,590 +710,597 @@
       "pdfR2Key": "american-pronunciation/m068/pdf-02-part-three-upsilon-phrases.pdf",
       "audioR2Key": "american-pronunciation/m068/02-part-three-upsilon-phrases.mp3",
       "audioTitle": "PART THREE UPSILON PHRASES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: ২–৩ শব্দের ছোট ফ্রেজ একসাথে জড়তা ছাড়া আমেরিকান ফ্লো-তে বলা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "good",
-          "right": "looking"
-        },
-        {
-          "left": "wooden",
-          "right": "hook"
-        },
-        {
-          "left": "sugar",
-          "right": "cookie"
-        },
-        {
-          "left": "fully",
-          "right": "cooked"
-        },
-        {
-          "left": "good",
-          "right": "book"
-        },
-        {
-          "left": "sofa",
-          "right": "cushions"
-        },
-        {
-          "left": "good",
-          "right": "job"
-        },
-        {
-          "left": "look",
-          "right": "away"
-        },
-        {
-          "left": "big",
-          "right": "bully"
-        },
-        {
-          "left": "chocolate",
-          "right": "pudding"
-        },
-        {
-          "left": "berry",
-          "right": "bushes"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "good",
-        "looking",
-        "wooden",
-        "hook",
-        "pull",
-        "the",
-        "wool",
-        "push",
-        "and",
-        "sugar",
-        "cookie",
-        "he",
-        "shook",
-        "his",
-        "foot",
-        "fully",
-        "cooked",
-        "took",
-        "look",
-        "book",
-        "it",
-        "couldn’t",
-        "be",
-        "so",
-        "she",
-        "shouldn’t",
-        "do",
-        "that",
-        "what",
-        "woman",
-        "sofa",
-        "cushions",
-        "job",
-        "visit",
-        "tomorrow",
-        "away",
-        "button",
-        "trigger",
-        "put",
-        "don’t",
-        "trust",
-        "crook",
-        "for",
-        "it’s",
-        "in",
-        "nook",
-        "finish",
-        "big"
+        "good looking",
+        "wooden hook",
+        "pull the wool",
+        "push and pull",
+        "sugar cookie",
+        "he shook his foot",
+        "fully cooked",
+        "took a look",
+        "good book",
+        "it couldn’t be so",
+        "she shouldn’t do that",
+        "you stood on my foot",
+        "what a woman",
+        "sofa cushions",
+        "she took the wood away",
+        "good job",
+        "book a visit tomorrow",
+        "look away",
+        "push the button",
+        "pull the trigger",
+        "put it away",
+        "don’t trust the crook",
+        "look for it",
+        "it’s in the nook",
+        "finish the book",
+        "big bully",
+        "the Brooklyn bridge",
+        "he shook the bottle",
+        "chocolate pudding",
+        "I’m putting it here",
+        "bushels of berries",
+        "berry bushes"
       ],
       "practiceSentences": [
-        "wouldn’t he have finished?",
-        "you stood on my foot",
-        "she took the wood away"
+        "wouldn’t he have finished?"
       ],
-      "rawPreview": "“Upsilon” /ʊ/ Phrases\ngood looking\nwooden hook\npull the wool\npush and pull\nsugar cookie\nhe shook his foot\nfully cooked\ntook a look\ngood book\nit couldn’t be so\nshe shouldn’t do that\nwouldn’t he have finished?\nyou stood on my foot\nwhat a woman\nsofa cushions\nshe took the wood away\ngood job\nbook a visit tomorrow\nlook away\npush the button\npull the trigger\nput it away\ndon’t trust the crook\nlook for it\nit’s in the nook\nfinish the book\nbig bully",
+      "rawPreview": "“Upsilon” /ʊ/ Phrases\ngood looking\nwooden hook\npull the wool\npush and pull\nsugar cookie\nhe shook his foot\nfully cooked\ntook a look\ngood book\nit couldn’t be so\nshe shouldn’t do that\nwouldn’t he have finished?\nyou stood on my foot\nwhat a woman\nsofa cushions\nshe took the wood away\ngood job\nbook a visit tomorrow\nlook away\npush the button\npull the trigger\nput it away\ndon’t trust the crook\nlook for it\nit’s in the nook\nfinish the book\nbig bully\nthe Brooklyn bridge\nhe shook the bottle\nchocolate pudding\nI’m putting it here",
       "audioSync": [
         {
-          "t": 1.41,
-          "e": 3.88,
+          "t": 4.31,
+          "e": 6.91,
           "keys": [
-            "pair-0-left",
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 4.32,
-          "e": 6.79,
+          "t": 9.82,
+          "e": 13.0,
           "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 7.22,
-          "e": 9.69,
+          "t": 20.01,
+          "e": 24.18,
           "keys": [
-            "pair-1-left",
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 10.13,
-          "e": 12.6,
+          "t": 24.43,
+          "e": 25.93,
           "keys": [
-            "pair-1-right",
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 13.03,
-          "e": 15.51,
-          "keys": [
-            "pair-2-left",
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 15.94,
-          "e": 18.41,
-          "keys": [
-            "pair-2-right",
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 18.85,
-          "e": 21.32,
-          "keys": [
-            "pair-3-left",
-            "word-15"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 21.75,
-          "e": 24.22,
-          "keys": [
-            "pair-3-right",
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 24.66,
-          "e": 27.13,
-          "keys": [
-            "pair-4-left",
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 27.57,
-          "e": 30.04,
-          "keys": [
-            "pair-4-right",
-            "word-19"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 30.47,
-          "e": 32.94,
-          "keys": [
-            "pair-5-left",
-            "word-30"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 33.38,
-          "e": 35.85,
-          "keys": [
-            "pair-5-right",
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 36.28,
-          "e": 38.75,
-          "keys": [
-            "pair-6-left",
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 39.19,
-          "e": 41.66,
-          "keys": [
-            "pair-6-right",
-            "word-32"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 42.1,
-          "e": 44.57,
-          "keys": [
-            "pair-7-left",
-            "word-18"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 45.0,
-          "e": 47.47,
-          "keys": [
-            "pair-7-right",
-            "word-35"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 47.91,
-          "e": 50.38,
-          "keys": [
-            "pair-8-left",
-            "word-47"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 50.82,
-          "e": 53.29,
-          "keys": [
-            "pair-8-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 53.72,
-          "e": 56.19,
-          "keys": [
-            "pair-9-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 56.63,
-          "e": 59.1,
-          "keys": [
-            "pair-9-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 59.53,
-          "e": 62.0,
-          "keys": [
-            "pair-10-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 62.44,
-          "e": 64.91,
-          "keys": [
-            "pair-10-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 65.35,
-          "e": 67.82,
+          "t": 27.05,
+          "e": 28.55,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 68.25,
-          "e": 70.72,
+          "t": 29.92,
+          "e": 33.42,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 71.16,
-          "e": 73.63,
+          "t": 36.45,
+          "e": 37.92,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 74.07,
-          "e": 76.54,
+          "t": 41.89,
+          "e": 43.31,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 76.97,
-          "e": 79.44,
+          "t": 45.97,
+          "e": 47.73,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 79.88,
-          "e": 82.35,
+          "t": 50.38,
+          "e": 52.62,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 54.86,
+          "e": 58.36,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 60.45,
+          "e": 62.03,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 82.78,
-          "e": 85.25,
+          "t": 70.86,
+          "e": 74.04,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 85.69,
-          "e": 88.16,
+          "t": 75.93,
+          "e": 77.31,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 88.6,
-          "e": 91.07,
+          "t": 80.59,
+          "e": 82.6,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 91.5,
-          "e": 93.97,
+          "t": 86.37,
+          "e": 89.91,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 90.25,
+          "e": 91.87,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 95.73,
+          "e": 96.88,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 94.41,
-          "e": 96.88,
+          "t": 100.05,
+          "e": 100.53,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 100.56,
+          "e": 104.06,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.83,
+          "e": 111.18,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 97.31,
-          "e": 99.79,
+          "t": 114.47,
+          "e": 115.67,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 100.22,
-          "e": 102.69,
+          "t": 115.7,
+          "e": 119.2,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 103.13,
-          "e": 105.6,
+          "t": 120.55,
+          "e": 125.04,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 106.03,
-          "e": 108.5,
+          "t": 125.61,
+          "e": 129.74,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 108.94,
-          "e": 111.41,
+          "t": 135.96,
+          "e": 137.12,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 111.85,
-          "e": 114.32,
+          "t": 140.72,
+          "e": 142.37,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 114.75,
-          "e": 117.22,
+          "t": 145.32,
+          "e": 148.02,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
         },
         {
-          "t": 117.66,
-          "e": 120.13,
+          "t": 151.59,
+          "e": 153.09,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 120.56,
-          "e": 123.03,
+          "t": 156.43,
+          "e": 158.22,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 123.47,
-          "e": 125.94,
+          "t": 162.4,
+          "e": 164.15,
           "keys": [
-            "word-33"
+            "word-30"
           ],
           "tab": "practice"
         },
         {
-          "t": 126.38,
-          "e": 128.85,
+          "t": 168.49,
+          "e": 169.97,
           "keys": [
-            "word-34"
+            "word-31"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.07,
+          "e": 2.07,
+          "text": "phrases",
+          "kind": "intro"
         },
         {
-          "t": 129.28,
-          "e": 131.75,
+          "t": 4.31,
+          "e": 6.91,
+          "text": "good looking",
+          "kind": "target",
           "keys": [
-            "word-36"
-          ],
-          "tab": "practice"
+            "word-0"
+          ]
         },
         {
-          "t": 132.19,
-          "e": 134.66,
+          "t": 9.5,
+          "e": 11.24,
+          "text": "wooden hook",
+          "kind": "target",
           "keys": [
-            "word-37"
-          ],
-          "tab": "practice"
+            "word-1"
+          ]
         },
         {
-          "t": 135.1,
-          "e": 137.57,
-          "keys": [
-            "word-38"
-          ],
-          "tab": "practice"
+          "t": 15.4,
+          "e": 17.08,
+          "text": "the wall",
+          "kind": "coach"
         },
         {
-          "t": 138.0,
-          "e": 140.47,
+          "t": 20.06,
+          "e": 21.76,
+          "text": "pull the wool",
+          "kind": "target",
           "keys": [
-            "word-39"
-          ],
-          "tab": "practice"
+            "word-2"
+          ]
         },
         {
-          "t": 140.91,
-          "e": 143.38,
+          "t": 24.86,
+          "e": 26.56,
+          "text": "push and pull",
+          "kind": "target",
           "keys": [
-            "word-40"
-          ],
-          "tab": "practice"
+            "word-3"
+          ]
         },
         {
-          "t": 143.81,
-          "e": 146.28,
+          "t": 29.92,
+          "e": 32.73,
+          "text": "he shook his foot",
+          "kind": "target",
           "keys": [
-            "word-41"
-          ],
-          "tab": "practice"
+            "word-5"
+          ]
         },
         {
-          "t": 146.72,
-          "e": 149.19,
+          "t": 36.56,
+          "e": 38.14,
+          "text": "fully cooked",
+          "kind": "target",
           "keys": [
-            "word-42"
-          ],
-          "tab": "practice"
+            "word-6"
+          ]
         },
         {
-          "t": 149.63,
-          "e": 152.1,
+          "t": 41.91,
+          "e": 43.31,
+          "text": "took a look",
+          "kind": "target",
           "keys": [
-            "word-43"
-          ],
-          "tab": "practice"
+            "word-7"
+          ]
         },
         {
-          "t": 152.53,
-          "e": 155.0,
+          "t": 45.97,
+          "e": 47.73,
+          "text": "good book",
+          "kind": "target",
           "keys": [
-            "word-44"
-          ],
-          "tab": "practice"
+            "word-8"
+          ]
         },
         {
-          "t": 155.44,
-          "e": 157.91,
+          "t": 50.38,
+          "e": 52.62,
+          "text": "it couldn’t be so",
+          "kind": "target",
           "keys": [
-            "word-45"
-          ],
-          "tab": "practice"
+            "word-9"
+          ]
         },
         {
-          "t": 158.35,
-          "e": 160.82,
+          "t": 54.86,
+          "e": 57.26,
+          "text": "she shouldn’t do that",
+          "kind": "target",
           "keys": [
-            "word-46"
-          ],
-          "tab": "practice"
+            "word-10"
+          ]
         },
         {
-          "t": 161.25,
-          "e": 163.72,
+          "t": 60.24,
+          "e": 62.18,
+          "text": "you stood on my foot",
+          "kind": "target",
           "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
+            "word-11"
+          ]
         },
         {
-          "t": 164.16,
-          "e": 166.63,
-          "keys": [
-            "sent-1"
-          ],
-          "tab": "sentences"
+          "t": 65.32,
+          "e": 67.34,
+          "text": "instead on my foot",
+          "kind": "coach"
         },
         {
-          "t": 167.06,
-          "e": 169.53,
+          "t": 70.54,
+          "e": 72.58,
+          "text": "what a woman",
+          "kind": "target",
           "keys": [
-            "sent-2"
-          ],
-          "tab": "sentences"
+            "word-12"
+          ]
+        },
+        {
+          "t": 75.59,
+          "e": 77.35,
+          "text": "sofa cushions",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 80.68,
+          "e": 82.6,
+          "text": "she took the wood away",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 86.41,
+          "e": 87.45,
+          "text": "good job",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 90.38,
+          "e": 91.7,
+          "text": "book a visit tomorrow",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 95.88,
+          "e": 96.88,
+          "text": "look away",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 100.16,
+          "e": 101.42,
+          "text": "pull the trigger",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 104.65,
+          "e": 106.03,
+          "text": "Pull the trigger.",
+          "kind": "coach"
+        },
+        {
+          "t": 110.08,
+          "e": 111.18,
+          "text": "put it away",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 114.52,
+          "e": 116.22,
+          "text": "don’t trust the crook",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 120.88,
+          "e": 122.0,
+          "text": "it’s in the nook",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 125.62,
+          "e": 127.04,
+          "text": "finish the book",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 131.09,
+          "e": 132.43,
+          "text": "Finish the book.",
+          "kind": "coach"
+        },
+        {
+          "t": 136.08,
+          "e": 136.92,
+          "text": "big bully",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 140.77,
+          "e": 142.35,
+          "text": "the Brooklyn bridge",
+          "kind": "target",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 145.32,
+          "e": 148.02,
+          "text": "he shook the bottle",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 151.78,
+          "e": 152.98,
+          "text": "chocolate pudding",
+          "kind": "target",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 156.5,
+          "e": 158.22,
+          "text": "I’m putting it here",
+          "kind": "target",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 162.82,
+          "e": 164.06,
+          "text": "bushels of berries",
+          "kind": "target",
+          "keys": [
+            "word-30"
+          ]
+        },
+        {
+          "t": 169.12,
+          "e": 169.6,
+          "text": "berry bushes",
+          "kind": "target",
+          "keys": [
+            "word-31"
+          ]
         }
       ]
     },
@@ -982,27 +1310,17 @@
       "pdfR2Key": "american-pronunciation/m068/pdf-03-part-three-upsilon-sentences.pdf",
       "audioR2Key": "american-pronunciation/m068/03-part-three-upsilon-sentences.mp3",
       "audioTitle": "PART THREE UPSILON SENTENCES",
-      "rules": [
-        "I stood as I pushed and pulled the bush out of the ground",
-        "I shouldn’t have looked at his rook when we played chess",
-        "I looked at the full bag of wood, and then I shook it for bugs",
-        "How much wood would a woodchuck chuck if a woodchuck could chuck wood"
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: পূর্ণ বাক্যের ভেতর এই ধ্বনিটি ব্যবহার করে স্বাভাবিক গতি ও সুরে কথা বলা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
-      "practiceWords": [
-        "Look",
-        "at",
-        "the",
-        "butcher",
-        "That’s",
-        "my",
-        "favorite",
-        "cookbook"
-      ],
+      "practiceWords": [],
       "practiceSentences": [
+        "Look at the butcher",
         "Brooke was a rookie at cooking",
         "Pull the wool from the cushion",
         "You shouldn’t look at the sun",
+        "That’s my favorite cookbook",
         "I put your hoodie on the hook",
         "You should read the good book",
         "Those sugar cookies look good",
@@ -1019,169 +1337,487 @@
         "He shook his hoof before he stomped on my foot",
         "The bull stood near the brook to look at the water",
         "Butch used to live in a good neighborhood in Brooklyn",
-        "She took the book away from the dirty wood stove"
+        "I stood as I pushed and pulled the bush out of the ground",
+        "I shouldn’t have looked at his rook when we played chess",
+        "She took the book away from the dirty wood stove",
+        "I looked at the full bag of wood, and then I shook it for bugs",
+        "How much wood would a woodchuck chuck if a woodchuck could chuck wood"
       ],
       "rawPreview": "“Upsilon” /ʊ/ in Sentences\nLook at the butcher\nBrooke was a rookie at cooking\nPull the wool from the cushion\nYou shouldn’t look at the sun\nThat’s my favorite cookbook\nI put your hoodie on the hook\nYou should read the good book\nThose sugar cookies look good\nPut the sugar in the sugar cookies\nHe’s a crook, but he’s good-looking\nI would like to know if I should do it\nHe took a look at my chocolate pudding\nThe man put the book on his wooden desk\nPut the wooden hook on the hood of my car\nHe shook the bottle near the Brooklyn Bridge\nI’m putting the bushel of bush-berries here\nWould you eat a bushel of fully cooked apples?\nI would love to read my friend’s script if I could\nHe shook his hoof before he stomped on my foot\nThe bull stood near the brook to look at the water\nButch used to live in a good neighborhood in Brooklyn\nI stood as I pushed and pulled the bush out of the ground\nI shouldn’t have looked at his rook when we played chess\nShe took the book away from the dirty wood stove\nI looked at the full bag of wood, and then I shook it for bugs\nHow much wood would a woodchuck chuck if a woodchuck could chuck wood",
       "audioSync": [
         {
           "t": 5.41,
-          "e": 16.29,
+          "e": 7.25,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 18.21,
-          "e": 29.09,
+          "t": 11.16,
+          "e": 15.36,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 31.01,
-          "e": 41.89,
+          "t": 21.25,
+          "e": 23.72,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 43.81,
-          "e": 54.69,
+          "t": 28.78,
+          "e": 31.7,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 56.61,
-          "e": 67.49,
+          "t": 35.83,
+          "e": 38.91,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 69.41,
-          "e": 80.29,
+          "t": 43.16,
+          "e": 45.72,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 82.21,
-          "e": 93.09,
+          "t": 51.71,
+          "e": 53.28,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 95.01,
-          "e": 105.89,
+          "t": 53.31,
+          "e": 56.81,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 107.81,
-          "e": 118.69,
+          "t": 69.75,
+          "e": 71.89,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 120.61,
-          "e": 131.49,
+          "t": 76.1,
+          "e": 79.74,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 133.41,
-          "e": 144.3,
+          "t": 86.46,
+          "e": 89.32,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 146.22,
-          "e": 157.1,
+          "t": 96.7,
+          "e": 98.86,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 159.02,
-          "e": 169.9,
+          "t": 104.65,
+          "e": 105.31,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 171.82,
-          "e": 182.7,
+          "t": 105.34,
+          "e": 112.34,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
         },
         {
-          "t": 184.62,
-          "e": 195.5,
+          "t": 115.02,
+          "e": 122.32,
           "keys": [
             "sent-14"
           ],
           "tab": "sentences"
         },
         {
-          "t": 197.42,
-          "e": 208.3,
+          "t": 134.88,
+          "e": 138.6,
           "keys": [
             "sent-15"
           ],
           "tab": "sentences"
         },
         {
-          "t": 210.22,
-          "e": 221.1,
+          "t": 144.36,
+          "e": 147.81,
           "keys": [
             "sent-16"
           ],
           "tab": "sentences"
         },
         {
-          "t": 223.02,
-          "e": 233.9,
+          "t": 147.84,
+          "e": 155.54,
           "keys": [
             "sent-17"
           ],
           "tab": "sentences"
         },
         {
-          "t": 235.82,
-          "e": 246.7,
+          "t": 166.84,
+          "e": 168.53,
           "keys": [
             "sent-18"
           ],
           "tab": "sentences"
         },
         {
-          "t": 248.62,
-          "e": 259.5,
+          "t": 168.56,
+          "e": 176.26,
           "keys": [
             "sent-19"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 189.83,
+          "e": 193.62,
+          "keys": [
+            "sent-20"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 202.01,
+          "e": 206.38,
+          "keys": [
+            "sent-21"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 215.81,
+          "e": 219.14,
+          "keys": [
+            "sent-22"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 227.71,
+          "e": 234.46,
+          "keys": [
+            "sent-23"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 239.49,
+          "e": 241.92,
+          "keys": [
+            "sent-24"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 254.21,
+          "e": 261.36,
+          "keys": [
+            "sent-25"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.42,
+          "e": 2.42,
+          "text": "sentences",
+          "kind": "intro"
+        },
+        {
+          "t": 5.11,
+          "e": 7.25,
+          "text": "Look at the butcher",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 11.16,
+          "e": 14.3,
+          "text": "Brooke was a rookie at cooking",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 21.3,
+          "e": 23.72,
+          "text": "Pull the wool from the cushion",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 28.78,
+          "e": 31.7,
+          "text": "You shouldn’t look at the sun",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 35.83,
+          "e": 38.91,
+          "text": "That’s my favorite cookbook",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 43.16,
+          "e": 45.72,
+          "text": "I put your hoodie on the hook",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 51.71,
+          "e": 54.39,
+          "text": "You should read the good book",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 61.87,
+          "e": 63.49,
+          "text": "This sugar cookie look good",
+          "kind": "coach"
+        },
+        {
+          "t": 69.54,
+          "e": 71.84,
+          "text": "Put the sugar in the sugar cookies",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 76.1,
+          "e": 79.74,
+          "text": "He’s a crook, but he’s good-looking",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 86.72,
+          "e": 89.32,
+          "text": "I would like to know if I should do it",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 96.76,
+          "e": 98.84,
+          "text": "He took a look at my chocolate pudding",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 104.88,
+          "e": 107.8,
+          "text": "Put the wooden hook on the hood of my car",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 115.32,
+          "e": 118.28,
+          "text": "He shook the bottle near the Brooklyn Bridge",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 125.58,
+          "e": 128.64,
+          "text": "He shook the bottle near the Brooklyn Bridge.",
+          "kind": "coach"
+        },
+        {
+          "t": 135.66,
+          "e": 138.6,
+          "text": "I’m putting the bushel of bush-berries here",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 144.48,
+          "e": 148.66,
+          "text": "Would you eat a bushel of fully cooked apples?",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 155.0,
+          "e": 158.9,
+          "text": "I would love to read my friend’s script if I could",
+          "kind": "target",
+          "keys": [
+            "sent-17"
+          ]
+        },
+        {
+          "t": 167.02,
+          "e": 170.18,
+          "text": "The bull stood near the brook to look at the water",
+          "kind": "target",
+          "keys": [
+            "sent-19"
+          ]
+        },
+        {
+          "t": 178.7,
+          "e": 182.36,
+          "text": "The bull stood near the brook to look at the water.",
+          "kind": "coach"
+        },
+        {
+          "t": 190.07,
+          "e": 193.47,
+          "text": "Butch used to live in a good neighborhood in Brooklyn",
+          "kind": "target",
+          "keys": [
+            "sent-20"
+          ]
+        },
+        {
+          "t": 202.06,
+          "e": 205.82,
+          "text": "I stood as I pushed and pulled the bush out of the ground",
+          "kind": "target",
+          "keys": [
+            "sent-21"
+          ]
+        },
+        {
+          "t": 205.82,
+          "e": 206.38,
+          "text": "I stood as I pushed and pulled the bush out of the ground",
+          "kind": "target",
+          "keys": [
+            "sent-21"
+          ]
+        },
+        {
+          "t": 215.8,
+          "e": 218.66,
+          "text": "I shouldn’t have looked at his rook when we played chess",
+          "kind": "target",
+          "keys": [
+            "sent-22"
+          ]
+        },
+        {
+          "t": 218.66,
+          "e": 219.14,
+          "text": "I shouldn’t have looked at his rook when we played chess",
+          "kind": "target",
+          "keys": [
+            "sent-22"
+          ]
+        },
+        {
+          "t": 227.46,
+          "e": 231.88,
+          "text": "She took the book away from the dirty wood stove",
+          "kind": "target",
+          "keys": [
+            "sent-23"
+          ]
+        },
+        {
+          "t": 239.83,
+          "e": 243.91,
+          "text": "I looked at the full bag of wood, and then I shook it for bugs",
+          "kind": "target",
+          "keys": [
+            "sent-24"
+          ]
+        },
+        {
+          "t": 243.91,
+          "e": 244.85,
+          "text": "it for bugs.",
+          "kind": "coach"
+        },
+        {
+          "t": 254.66,
+          "e": 259.56,
+          "text": "How much wood would a woodchuck chuck if a woodchuck could chuck wood",
+          "kind": "target",
+          "keys": [
+            "sent-25"
+          ]
+        },
+        {
+          "t": 259.56,
+          "e": 261.36,
+          "text": "How much wood would a woodchuck chuck if a woodchuck could chuck wood",
+          "kind": "target",
+          "keys": [
+            "sent-25"
+          ]
         }
       ]
     }

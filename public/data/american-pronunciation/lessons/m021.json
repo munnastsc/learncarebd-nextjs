@@ -22,7 +22,9 @@
       "pdfR2Key": "american-pronunciation/m021/pdf-01-part-two-ar-words.pdf",
       "audioR2Key": "american-pronunciation/m021/01-part-two-ar-words-power-point-audio.mp3",
       "audioTitle": "PART TWO AR WORDS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
         "alarm",
@@ -72,394 +74,1320 @@
         "embark",
         "far",
         "farce",
-        "farm"
+        "farm",
+        "farmer",
+        "farther",
+        "garbage",
+        "garden",
+        "garland",
+        "garlic",
+        "garment",
+        "garner",
+        "garth",
+        "guard",
+        "guarded",
+        "guitar",
+        "harbor",
+        "hard",
+        "hardly",
+        "hardy",
+        "harm",
+        "harness",
+        "harp",
+        "harsh",
+        "heart",
+        "hearth",
+        "hearty",
+        "jaguar"
       ],
       "practiceSentences": [],
-      "rawPreview": "AR Words\nalarm\napart\narbor\narc\narcade\narcher\narctic\nare\nargue\narm\narmor\narmy\narson\nart\nartery\nartist\nartwork\nbar\nbarber\nbark\nbarley\nbarn\nBarney\nbarred\nbizarre\ncar\ncarb",
+      "rawPreview": "AR Words\nalarm\napart\narbor\narc\narcade\narcher\narctic\nare\nargue\narm\narmor\narmy\narson\nart\nartery\nartist\nartwork\nbar\nbarber\nbark\nbarley\nbarn\nBarney\nbarred\nbizarre\ncar\ncarb\ncarbon\ncard\ncargo\nCarl",
       "audioSync": [
         {
-          "t": 3.86,
-          "e": 11.54,
+          "t": 25.08,
+          "e": 26.07,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 12.9,
-          "e": 20.58,
+          "t": 28.13,
+          "e": 29.2,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 21.93,
-          "e": 29.61,
+          "t": 31.13,
+          "e": 31.98,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 30.97,
-          "e": 38.65,
+          "t": 34.25,
+          "e": 35.04,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 40.0,
-          "e": 47.68,
+          "t": 37.21,
+          "e": 38.16,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 49.04,
-          "e": 56.72,
+          "t": 40.37,
+          "e": 41.2,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 58.07,
-          "e": 65.76,
+          "t": 43.55,
+          "e": 44.42,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 67.11,
-          "e": 74.79,
+          "t": 46.57,
+          "e": 47.26,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 76.15,
-          "e": 83.83,
+          "t": 49.62,
+          "e": 50.42,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 85.18,
-          "e": 92.86,
+          "t": 52.74,
+          "e": 53.53,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 94.22,
-          "e": 101.9,
+          "t": 54.93,
+          "e": 56.53,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 103.25,
-          "e": 110.93,
+          "t": 58.84,
+          "e": 60.5,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 112.29,
-          "e": 119.97,
+          "t": 63.18,
+          "e": 64.01,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 121.33,
-          "e": 129.01,
+          "t": 66.8,
+          "e": 67.52,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 130.36,
-          "e": 138.04,
+          "t": 69.97,
+          "e": 71.57,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 139.4,
-          "e": 147.08,
+          "t": 74.19,
+          "e": 75.17,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 148.43,
-          "e": 156.11,
+          "t": 77.89,
+          "e": 79.08,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 157.47,
-          "e": 165.15,
+          "t": 81.39,
+          "e": 82.87,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 166.5,
-          "e": 174.19,
+          "t": 85.42,
+          "e": 87.48,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 175.54,
-          "e": 183.22,
+          "t": 91.48,
+          "e": 94.05,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 184.58,
-          "e": 192.26,
+          "t": 94.08,
+          "e": 94.53,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 193.61,
-          "e": 201.29,
+          "t": 95.94,
+          "e": 97.46,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 202.65,
-          "e": 210.33,
+          "t": 99.9,
+          "e": 101.13,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 211.68,
-          "e": 219.36,
+          "t": 103.53,
+          "e": 104.38,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 220.72,
-          "e": 228.4,
+          "t": 107.08,
+          "e": 108.07,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 229.76,
-          "e": 237.44,
+          "t": 110.81,
+          "e": 111.61,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 238.79,
-          "e": 246.47,
+          "t": 114.39,
+          "e": 115.6,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 247.83,
-          "e": 255.51,
+          "t": 118.13,
+          "e": 119.16,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
         },
         {
-          "t": 256.86,
-          "e": 264.54,
+          "t": 121.78,
+          "e": 122.67,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 265.9,
-          "e": 273.58,
+          "t": 125.51,
+          "e": 126.53,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 274.94,
-          "e": 282.62,
+          "t": 126.78,
+          "e": 128.28,
           "keys": [
             "word-30"
           ],
           "tab": "practice"
         },
         {
-          "t": 283.97,
-          "e": 291.65,
+          "t": 130.0,
+          "e": 131.5,
           "keys": [
             "word-31"
           ],
           "tab": "practice"
         },
         {
-          "t": 293.01,
-          "e": 300.69,
+          "t": 133.22,
+          "e": 134.72,
           "keys": [
             "word-32"
           ],
           "tab": "practice"
         },
         {
-          "t": 302.04,
-          "e": 309.72,
+          "t": 136.69,
+          "e": 137.92,
           "keys": [
             "word-33"
           ],
           "tab": "practice"
         },
         {
-          "t": 311.08,
-          "e": 318.76,
+          "t": 143.74,
+          "e": 144.98,
           "keys": [
             "word-34"
           ],
           "tab": "practice"
         },
         {
-          "t": 320.11,
-          "e": 327.79,
+          "t": 147.37,
+          "e": 148.22,
           "keys": [
             "word-35"
           ],
           "tab": "practice"
         },
         {
-          "t": 329.15,
-          "e": 336.83,
+          "t": 150.45,
+          "e": 151.39,
           "keys": [
             "word-36"
           ],
           "tab": "practice"
         },
         {
-          "t": 338.19,
-          "e": 345.87,
+          "t": 153.67,
+          "e": 154.74,
           "keys": [
             "word-37"
           ],
           "tab": "practice"
         },
         {
-          "t": 347.22,
-          "e": 354.9,
+          "t": 157.11,
+          "e": 158.05,
           "keys": [
             "word-38"
           ],
           "tab": "practice"
         },
         {
-          "t": 356.26,
-          "e": 363.94,
+          "t": 160.43,
+          "e": 161.5,
           "keys": [
             "word-39"
           ],
           "tab": "practice"
         },
         {
-          "t": 365.29,
-          "e": 372.97,
+          "t": 163.84,
+          "e": 164.93,
           "keys": [
             "word-40"
           ],
           "tab": "practice"
         },
         {
-          "t": 374.33,
-          "e": 382.01,
+          "t": 167.07,
+          "e": 168.45,
           "keys": [
             "word-41"
           ],
           "tab": "practice"
         },
         {
-          "t": 383.37,
-          "e": 391.05,
+          "t": 170.8,
+          "e": 171.68,
           "keys": [
             "word-42"
           ],
           "tab": "practice"
         },
         {
-          "t": 392.4,
-          "e": 400.08,
+          "t": 174.46,
+          "e": 175.5,
           "keys": [
             "word-43"
           ],
           "tab": "practice"
         },
         {
-          "t": 401.44,
-          "e": 409.12,
+          "t": 178.03,
+          "e": 179.09,
           "keys": [
             "word-44"
           ],
           "tab": "practice"
         },
         {
-          "t": 410.47,
-          "e": 418.15,
+          "t": 184.5,
+          "e": 185.52,
           "keys": [
             "word-45"
           ],
           "tab": "practice"
         },
         {
-          "t": 419.51,
-          "e": 427.19,
+          "t": 185.77,
+          "e": 187.27,
           "keys": [
             "word-46"
           ],
           "tab": "practice"
         },
         {
-          "t": 428.54,
-          "e": 436.22,
+          "t": 188.31,
+          "e": 189.81,
           "keys": [
             "word-47"
           ],
           "tab": "practice"
+        },
+        {
+          "t": 191.1,
+          "e": 192.05,
+          "keys": [
+            "word-48"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 194.57,
+          "e": 195.67,
+          "keys": [
+            "word-49"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 197.62,
+          "e": 198.82,
+          "keys": [
+            "word-50"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 201.26,
+          "e": 202.46,
+          "keys": [
+            "word-51"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 212.53,
+          "e": 213.82,
+          "keys": [
+            "word-52"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 214.07,
+          "e": 214.78,
+          "keys": [
+            "word-53"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 215.06,
+          "e": 215.77,
+          "keys": [
+            "word-54"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 216.3,
+          "e": 217.51,
+          "keys": [
+            "word-55"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 223.25,
+          "e": 223.78,
+          "keys": [
+            "word-56"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 223.81,
+          "e": 224.26,
+          "keys": [
+            "word-57"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 227.03,
+          "e": 227.88,
+          "keys": [
+            "word-58"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 230.5,
+          "e": 231.6,
+          "keys": [
+            "word-59"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 233.8,
+          "e": 235.0,
+          "keys": [
+            "word-60"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 237.51,
+          "e": 238.35,
+          "keys": [
+            "word-61"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 240.26,
+          "e": 242.8,
+          "keys": [
+            "word-62"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 244.86,
+          "e": 245.74,
+          "keys": [
+            "word-63"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 248.15,
+          "e": 249.19,
+          "keys": [
+            "word-64"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 251.42,
+          "e": 252.65,
+          "keys": [
+            "word-65"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 268.73,
+          "e": 269.94,
+          "keys": [
+            "word-66"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 302.96,
+          "e": 303.93,
+          "keys": [
+            "word-67"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 320.48,
+          "e": 322.3,
+          "keys": [
+            "word-68"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 323.7,
+          "e": 325.48,
+          "keys": [
+            "word-69"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 361.02,
+          "e": 362.42,
+          "keys": [
+            "word-70"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 363.73,
+          "e": 365.71,
+          "keys": [
+            "word-71"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.03,
+          "e": 5.89,
+          "text": "A -R -R, spelling.",
+          "kind": "intro"
+        },
+        {
+          "t": 7.13,
+          "e": 10.71,
+          "text": "A -R as in car and far.",
+          "kind": "intro"
+        },
+        {
+          "t": 11.55,
+          "e": 16.29,
+          "text": "E -A -R as in heart description.",
+          "kind": "intro"
+        },
+        {
+          "t": 17.01,
+          "e": 20.63,
+          "text": "Open your jaw wide before the R",
+          "kind": "intro"
+        },
+        {
+          "t": 22.3,
+          "e": 22.98,
+          "text": "words.",
+          "kind": "intro"
+        },
+        {
+          "t": 25.37,
+          "e": 26.07,
+          "text": "alarm",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 28.42,
+          "e": 29.16,
+          "text": "apart",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 31.28,
+          "e": 31.98,
+          "text": "arbor",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 37.28,
+          "e": 38.16,
+          "text": "arcade",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 40.55,
+          "e": 41.15,
+          "text": "archer",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 43.7,
+          "e": 44.42,
+          "text": "arctic",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 49.73,
+          "e": 50.29,
+          "text": "argue",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 54.93,
+          "e": 56.53,
+          "text": "armor",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 58.84,
+          "e": 60.5,
+          "text": "army",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 69.97,
+          "e": 71.57,
+          "text": "artery",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 73.94,
+          "e": 75.14,
+          "text": "artist",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 77.82,
+          "e": 79.08,
+          "text": "artwork",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 81.39,
+          "e": 82.87,
+          "text": "bar",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 85.2,
+          "e": 87.48,
+          "text": "barber",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 91.48,
+          "e": 94.08,
+          "text": "bark",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 95.94,
+          "e": 97.46,
+          "text": "barn",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 99.35,
+          "e": 101.13,
+          "text": "Barney",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 103.84,
+          "e": 104.38,
+          "text": "barred",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 107.24,
+          "e": 108.06,
+          "text": "bizarre",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 115.6,
+          "e": 115.6,
+          "text": "Herb.",
+          "kind": "coach"
+        },
+        {
+          "t": 119.16,
+          "e": 119.16,
+          "text": "Carbon.",
+          "kind": "coach"
+        },
+        {
+          "t": 122.13,
+          "e": 122.63,
+          "text": "card",
+          "kind": "target",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 126.53,
+          "e": 126.53,
+          "text": "Pargo.",
+          "kind": "coach"
+        },
+        {
+          "t": 137.22,
+          "e": 137.92,
+          "text": "cart",
+          "kind": "target",
+          "keys": [
+            "word-33"
+          ]
+        },
+        {
+          "t": 144.1,
+          "e": 144.98,
+          "text": "cartoon",
+          "kind": "target",
+          "keys": [
+            "word-34"
+          ]
+        },
+        {
+          "t": 151.39,
+          "e": 151.39,
+          "text": "Parg.",
+          "kind": "coach"
+        },
+        {
+          "t": 153.8,
+          "e": 154.74,
+          "text": "charge",
+          "kind": "target",
+          "keys": [
+            "word-37"
+          ]
+        },
+        {
+          "t": 160.7,
+          "e": 161.48,
+          "text": "chart",
+          "kind": "target",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 164.04,
+          "e": 164.9,
+          "text": "dark",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 167.07,
+          "e": 168.45,
+          "text": "darn",
+          "kind": "target",
+          "keys": [
+            "word-41"
+          ]
+        },
+        {
+          "t": 171.06,
+          "e": 171.62,
+          "text": "dart",
+          "kind": "target",
+          "keys": [
+            "word-42"
+          ]
+        },
+        {
+          "t": 174.5,
+          "e": 175.5,
+          "text": "depart",
+          "kind": "target",
+          "keys": [
+            "word-43"
+          ]
+        },
+        {
+          "t": 178.31,
+          "e": 179.09,
+          "text": "embark",
+          "kind": "target",
+          "keys": [
+            "word-44"
+          ]
+        },
+        {
+          "t": 184.82,
+          "e": 185.52,
+          "text": "far",
+          "kind": "target",
+          "keys": [
+            "word-45"
+          ]
+        },
+        {
+          "t": 191.56,
+          "e": 192.0,
+          "text": "farmer",
+          "kind": "target",
+          "keys": [
+            "word-48"
+          ]
+        },
+        {
+          "t": 197.92,
+          "e": 198.76,
+          "text": "garbage",
+          "kind": "target",
+          "keys": [
+            "word-50"
+          ]
+        },
+        {
+          "t": 201.52,
+          "e": 202.22,
+          "text": "garden",
+          "kind": "target",
+          "keys": [
+            "word-51"
+          ]
+        },
+        {
+          "t": 212.7,
+          "e": 213.54,
+          "text": "garland",
+          "kind": "target",
+          "keys": [
+            "word-52"
+          ]
+        },
+        {
+          "t": 216.83,
+          "e": 217.51,
+          "text": "garner",
+          "kind": "target",
+          "keys": [
+            "word-55"
+          ]
+        },
+        {
+          "t": 223.39,
+          "e": 223.97,
+          "text": "garth",
+          "kind": "target",
+          "keys": [
+            "word-56"
+          ]
+        },
+        {
+          "t": 227.18,
+          "e": 227.88,
+          "text": "guarded",
+          "kind": "target",
+          "keys": [
+            "word-58"
+          ]
+        },
+        {
+          "t": 230.58,
+          "e": 231.6,
+          "text": "guitar",
+          "kind": "target",
+          "keys": [
+            "word-59"
+          ]
+        },
+        {
+          "t": 233.58,
+          "e": 235.0,
+          "text": "harbor",
+          "kind": "target",
+          "keys": [
+            "word-60"
+          ]
+        },
+        {
+          "t": 240.26,
+          "e": 242.8,
+          "text": "hardly",
+          "kind": "target",
+          "keys": [
+            "word-62"
+          ]
+        },
+        {
+          "t": 245.14,
+          "e": 245.74,
+          "text": "hardy",
+          "kind": "target",
+          "keys": [
+            "word-63"
+          ]
+        },
+        {
+          "t": 248.49,
+          "e": 249.19,
+          "text": "harm",
+          "kind": "target",
+          "keys": [
+            "word-64"
+          ]
+        },
+        {
+          "t": 251.69,
+          "e": 252.65,
+          "text": "harness",
+          "kind": "target",
+          "keys": [
+            "word-65"
+          ]
+        },
+        {
+          "t": 258.88,
+          "e": 259.48,
+          "text": "Farsh,",
+          "kind": "coach"
+        },
+        {
+          "t": 269.94,
+          "e": 269.94,
+          "text": "Hardy,",
+          "kind": "coach"
+        },
+        {
+          "t": 272.72,
+          "e": 273.74,
+          "text": "Jaguar,",
+          "kind": "coach"
+        },
+        {
+          "t": 275.98,
+          "e": 276.66,
+          "text": "JAR,",
+          "kind": "coach"
+        },
+        {
+          "t": 279.33,
+          "e": 280.61,
+          "text": "JARGIN,",
+          "kind": "coach"
+        },
+        {
+          "t": 282.8,
+          "e": 283.54,
+          "text": "Karma,",
+          "kind": "coach"
+        },
+        {
+          "t": 286.3,
+          "e": 287.38,
+          "text": "LARD,",
+          "kind": "coach"
+        },
+        {
+          "t": 289.88,
+          "e": 290.82,
+          "text": "LARD,",
+          "kind": "coach"
+        },
+        {
+          "t": 293.28,
+          "e": 293.76,
+          "text": "LARD,",
+          "kind": "coach"
+        },
+        {
+          "t": 296.42,
+          "e": 296.82,
+          "text": "LARD, LARD,",
+          "kind": "coach"
+        },
+        {
+          "t": 299.54,
+          "e": 300.34,
+          "text": "Marvel,",
+          "kind": "coach"
+        },
+        {
+          "t": 303.1,
+          "e": 303.84,
+          "text": "harsh",
+          "kind": "target",
+          "keys": [
+            "word-67"
+          ]
+        },
+        {
+          "t": 306.77,
+          "e": 307.77,
+          "text": "Margin,",
+          "kind": "coach"
+        },
+        {
+          "t": 310.42,
+          "e": 311.1,
+          "text": "Mark,",
+          "kind": "coach"
+        },
+        {
+          "t": 313.09,
+          "e": 314.31,
+          "text": "marked",
+          "kind": "coach"
+        },
+        {
+          "t": 316.29,
+          "e": 318.41,
+          "text": "marker",
+          "kind": "coach"
+        },
+        {
+          "t": 320.3,
+          "e": 322.3,
+          "text": "heart",
+          "kind": "target",
+          "keys": [
+            "word-68"
+          ]
+        },
+        {
+          "t": 323.84,
+          "e": 325.48,
+          "text": "hearth",
+          "kind": "target",
+          "keys": [
+            "word-69"
+          ]
+        },
+        {
+          "t": 327.2,
+          "e": 329.08,
+          "text": "march",
+          "kind": "coach"
+        },
+        {
+          "t": 332.06,
+          "e": 337.34,
+          "text": "marvel marvel monarch",
+          "kind": "coach"
+        },
+        {
+          "t": 339.29,
+          "e": 340.55,
+          "text": "parcel",
+          "kind": "coach"
+        },
+        {
+          "t": 342.34,
+          "e": 343.88,
+          "text": "pardon",
+          "kind": "coach"
+        },
+        {
+          "t": 351.69,
+          "e": 353.35,
+          "text": "parted",
+          "kind": "coach"
+        },
+        {
+          "t": 355.11,
+          "e": 356.05,
+          "text": "parting",
+          "kind": "coach"
+        },
+        {
+          "t": 358.2,
+          "e": 359.52,
+          "text": "partly",
+          "kind": "coach"
+        },
+        {
+          "t": 361.02,
+          "e": 362.42,
+          "text": "hearty",
+          "kind": "target",
+          "keys": [
+            "word-70"
+          ]
+        },
+        {
+          "t": 363.73,
+          "e": 368.33,
+          "text": "jaguar",
+          "kind": "target",
+          "keys": [
+            "word-71"
+          ]
+        },
+        {
+          "t": 370.74,
+          "e": 371.5,
+          "text": "remark,",
+          "kind": "coach"
+        },
+        {
+          "t": 374.1,
+          "e": 375.0,
+          "text": "scar,",
+          "kind": "coach"
+        },
+        {
+          "t": 377.84,
+          "e": 378.54,
+          "text": "scar,",
+          "kind": "coach"
+        },
+        {
+          "t": 380.91,
+          "e": 382.43,
+          "text": "scarlet,",
+          "kind": "coach"
+        },
+        {
+          "t": 384.63,
+          "e": 385.31,
+          "text": "shark,",
+          "kind": "coach"
+        },
+        {
+          "t": 387.86,
+          "e": 388.38,
+          "text": "sharp,",
+          "kind": "coach"
+        },
+        {
+          "t": 390.92,
+          "e": 391.58,
+          "text": "sharp, Harper.",
+          "kind": "coach"
+        },
+        {
+          "t": 394.47,
+          "e": 395.37,
+          "text": "Smart.",
+          "kind": "coach"
+        },
+        {
+          "t": 401.88,
+          "e": 402.76,
+          "text": "Starful.",
+          "kind": "coach"
+        },
+        {
+          "t": 406.06,
+          "e": 406.2,
+          "text": "Star.",
+          "kind": "coach"
+        },
+        {
+          "t": 409.86,
+          "e": 409.86,
+          "text": "Star.",
+          "kind": "coach"
+        },
+        {
+          "t": 424.26,
+          "e": 424.26,
+          "text": "Target.",
+          "kind": "coach"
+        },
+        {
+          "t": 426.44,
+          "e": 427.46,
+          "text": "Park,",
+          "kind": "coach"
+        },
+        {
+          "t": 433.06,
+          "e": 434.24,
+          "text": "park, yard,",
+          "kind": "coach"
+        },
+        {
+          "t": 436.9,
+          "e": 437.26,
+          "text": "yard.",
+          "kind": "coach"
         }
       ]
     },
@@ -469,906 +1397,1335 @@
       "pdfR2Key": "american-pronunciation/m021/pdf-02-part-two-ar-phrases.pdf",
       "audioR2Key": "american-pronunciation/m021/02-part-two-ar-phrases-power-point-audio.mp3",
       "audioTitle": "PART TWO AR PHRASES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: ২–৩ শব্দের ছোট ফ্রেজ একসাথে জড়তা ছাড়া আমেরিকান ফ্লো-তে বলা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "alarm",
-          "right": "clock"
-        },
-        {
-          "left": "Arcade",
-          "right": "Fire"
-        },
-        {
-          "left": "arctic",
-          "right": "star"
-        },
-        {
-          "left": "arm",
-          "right": "wrestle"
-        },
-        {
-          "left": "army",
-          "right": "battalion"
-        },
-        {
-          "left": "army",
-          "right": "marshal"
-        },
-        {
-          "left": "army",
-          "right": "squad"
-        },
-        {
-          "left": "art",
-          "right": "show"
-        },
-        {
-          "left": "artist",
-          "right": "work"
-        },
-        {
-          "left": "bar",
-          "right": "hopping"
-        },
-        {
-          "left": "barley",
-          "right": "soup"
-        },
-        {
-          "left": "big",
-          "right": "yard"
-        },
-        {
-          "left": "bizarre",
-          "right": "events"
-        },
-        {
-          "left": "car",
-          "right": "parked"
-        },
-        {
-          "left": "carbon",
-          "right": "taxes"
-        },
-        {
-          "left": "dark",
-          "right": "night"
-        },
-        {
-          "left": "don’t",
-          "right": "argue"
-        },
-        {
-          "left": "farmers",
-          "right": "market"
-        },
-        {
-          "left": "fast",
-          "right": "car"
-        },
-        {
-          "left": "fell",
-          "right": "apart"
-        },
-        {
-          "left": "flower",
-          "right": "arbor"
-        },
-        {
-          "left": "funny",
-          "right": "remark"
-        },
-        {
-          "left": "glass",
-          "right": "marble"
-        },
-        {
-          "left": "green",
-          "right": "marker"
-        },
-        {
-          "left": "large",
-          "right": "arm"
-        },
-        {
-          "left": "large",
-          "right": "parcel"
-        },
-        {
-          "left": "large",
-          "right": "scar"
-        },
-        {
-          "left": "long",
-          "right": "scarf"
-        },
-        {
-          "left": "loud",
-          "right": "alarm"
-        },
-        {
-          "left": "loud",
-          "right": "bark"
-        },
-        {
-          "left": "march",
-          "right": "on"
-        },
-        {
-          "left": "marked",
-          "right": "car"
-        },
-        {
-          "left": "martial",
-          "right": "arts"
-        },
-        {
-          "left": "metal",
-          "right": "armor"
-        },
-        {
-          "left": "museum",
-          "right": "art"
-        },
-        {
-          "left": "old",
-          "right": "farm"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "alarm",
-        "clock",
-        "Arcade",
-        "Fire",
-        "arctic",
-        "star",
-        "are",
-        "you",
-        "arm",
-        "wrestle",
-        "army",
-        "battalion",
-        "marshal",
-        "squad",
-        "art",
-        "show",
-        "artist",
-        "work",
-        "bar",
-        "hopping",
+        "alarm clock",
+        "Arcade Fire",
+        "arctic star",
+        "arm wrestle",
+        "army battalion",
+        "army marshal",
+        "army squad",
+        "art show",
+        "artist work",
+        "bar hopping",
         "barbershop",
-        "barley",
-        "soup",
+        "barley soup",
         "barnyard",
-        "Barney",
-        "and",
-        "Friends",
-        "big",
-        "yard",
-        "bizarre",
-        "events",
-        "car",
-        "parked",
-        "carbon",
-        "taxes",
-        "charged",
-        "with",
-        "arson",
-        "dark",
-        "night",
-        "don’t",
-        "argue",
-        "farmers",
-        "market",
-        "fast",
-        "fell",
-        "apart",
-        "flower"
+        "Barney and Friends",
+        "big yard",
+        "bizarre events",
+        "car parked",
+        "carbon taxes",
+        "charged with arson",
+        "dark night",
+        "don’t argue",
+        "farmers market",
+        "fast car",
+        "fell apart",
+        "flower arbor",
+        "funny remark",
+        "give my regards",
+        "glass marble",
+        "green marker",
+        "large arm",
+        "large parcel",
+        "large scar",
+        "long scarf",
+        "loud alarm",
+        "loud bark",
+        "march on",
+        "margin of error",
+        "marked car",
+        "martial arts",
+        "metal armor",
+        "museum art",
+        "old farm",
+        "old garbage",
+        "on a lark",
+        "on my radar",
+        "pardon me",
+        "park yard",
+        "part of the park",
+        "parted ways",
+        "partly to blame",
+        "party girl",
+        "play the harp",
+        "red heart",
+        "royal monarch",
+        "scarlet letter",
+        "security guard",
+        "shark bite",
+        "sharp knife",
+        "shiny star",
+        "shuffle cards",
+        "smart child",
+        "soggy marsh",
+        "spark a fire",
+        "sparkle and shine",
+        "Star Trek",
+        "start running",
+        "start the race",
+        "sweet-tart",
+        "target practice",
+        "tarred and feathered",
+        "veins and arteries",
+        "white garlic"
       ],
-      "practiceSentences": [],
-      "rawPreview": "AR Phrases\nalarm clock\nArcade Fire\narctic star\nare you there?\narm wrestle\narmy battalion\narmy marshal\narmy squad\nart show\nartist work\nbar hopping\nbarbershop\nbarley soup\nbarnyard\nBarney and Friends\nbig yard\nbizarre events\ncar parked\ncarbon taxes\ncharged with arson\ndark night\ndon’t argue\nfarmers market\nfast car\nfell apart\nflower arbor\nfunny remark",
+      "practiceSentences": [
+        "are you there?"
+      ],
+      "rawPreview": "AR Phrases\nalarm clock\nArcade Fire\narctic star\nare you there?\narm wrestle\narmy battalion\narmy marshal\narmy squad\nart show\nartist work\nbar hopping\nbarbershop\nbarley soup\nbarnyard\nBarney and Friends\nbig yard\nbizarre events\ncar parked\ncarbon taxes\ncharged with arson\ndark night\ndon’t argue\nfarmers market\nfast car\nfell apart\nflower arbor\nfunny remark\ngive my regards\nglass marble\ngreen marker\nlarge arm",
       "audioSync": [
         {
-          "t": 1.97,
-          "e": 5.24,
+          "t": 6.17,
+          "e": 7.86,
           "keys": [
-            "pair-0-left",
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 5.82,
-          "e": 9.09,
+          "t": 9.51,
+          "e": 11.35,
           "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 9.67,
-          "e": 12.94,
+          "t": 13.61,
+          "e": 16.77,
           "keys": [
-            "pair-1-left",
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 13.52,
-          "e": 16.79,
+          "t": 22.13,
+          "e": 23.42,
           "keys": [
-            "pair-1-right",
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 17.37,
-          "e": 20.64,
+          "t": 24.89,
+          "e": 27.09,
           "keys": [
-            "pair-2-left",
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 21.22,
-          "e": 24.49,
+          "t": 29.2,
+          "e": 31.22,
           "keys": [
-            "pair-2-right",
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 25.07,
-          "e": 28.34,
-          "keys": [
-            "pair-3-left",
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 28.92,
-          "e": 32.19,
-          "keys": [
-            "pair-3-right",
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 32.77,
-          "e": 36.04,
-          "keys": [
-            "pair-4-left",
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 36.62,
-          "e": 39.89,
-          "keys": [
-            "pair-4-right",
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 40.47,
-          "e": 43.74,
-          "keys": [
-            "pair-5-left",
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 44.31,
-          "e": 47.59,
-          "keys": [
-            "pair-5-right",
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 48.16,
-          "e": 51.44,
-          "keys": [
-            "pair-6-left",
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 52.01,
-          "e": 55.29,
-          "keys": [
-            "pair-6-right",
-            "word-13"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 55.86,
-          "e": 59.14,
-          "keys": [
-            "pair-7-left",
-            "word-14"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 59.71,
-          "e": 62.98,
-          "keys": [
-            "pair-7-right",
-            "word-15"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 63.56,
-          "e": 66.83,
-          "keys": [
-            "pair-8-left",
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 67.41,
-          "e": 70.68,
-          "keys": [
-            "pair-8-right",
-            "word-17"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 71.26,
-          "e": 74.53,
-          "keys": [
-            "pair-9-left",
-            "word-18"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 75.11,
-          "e": 78.38,
-          "keys": [
-            "pair-9-right",
-            "word-19"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 78.96,
-          "e": 82.23,
-          "keys": [
-            "pair-10-left",
-            "word-21"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 82.81,
-          "e": 86.08,
-          "keys": [
-            "pair-10-right",
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 86.66,
-          "e": 89.93,
-          "keys": [
-            "pair-11-left",
-            "word-27"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 90.51,
-          "e": 93.78,
-          "keys": [
-            "pair-11-right",
-            "word-28"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 94.36,
-          "e": 97.63,
-          "keys": [
-            "pair-12-left",
-            "word-29"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 98.21,
-          "e": 101.48,
-          "keys": [
-            "pair-12-right",
-            "word-30"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 102.06,
-          "e": 105.33,
-          "keys": [
-            "pair-13-left",
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 105.91,
-          "e": 109.18,
-          "keys": [
-            "pair-13-right",
-            "word-32"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 109.76,
-          "e": 113.03,
-          "keys": [
-            "pair-14-left",
-            "word-33"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 113.61,
-          "e": 116.88,
-          "keys": [
-            "pair-14-right",
-            "word-34"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 117.46,
-          "e": 120.73,
-          "keys": [
-            "pair-15-left",
-            "word-38"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 121.3,
-          "e": 124.58,
-          "keys": [
-            "pair-15-right",
-            "word-39"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 125.15,
-          "e": 128.43,
-          "keys": [
-            "pair-16-left",
-            "word-40"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 129.0,
-          "e": 132.28,
-          "keys": [
-            "pair-16-right",
-            "word-41"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 132.85,
-          "e": 136.13,
-          "keys": [
-            "pair-17-left",
-            "word-42"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 136.7,
-          "e": 139.98,
-          "keys": [
-            "pair-17-right",
-            "word-43"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 140.55,
-          "e": 143.82,
-          "keys": [
-            "pair-18-left",
-            "word-44"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 144.4,
-          "e": 147.67,
-          "keys": [
-            "pair-18-right",
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 148.25,
-          "e": 151.52,
-          "keys": [
-            "pair-19-left",
-            "word-45"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 152.1,
-          "e": 155.37,
-          "keys": [
-            "pair-19-right",
-            "word-46"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 155.95,
-          "e": 159.22,
-          "keys": [
-            "pair-20-left",
-            "word-47"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 159.8,
-          "e": 163.07,
-          "keys": [
-            "pair-20-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 163.65,
-          "e": 166.92,
-          "keys": [
-            "pair-21-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 167.5,
-          "e": 170.77,
-          "keys": [
-            "pair-21-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 171.35,
-          "e": 174.62,
-          "keys": [
-            "pair-22-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 175.2,
-          "e": 178.47,
-          "keys": [
-            "pair-22-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 179.05,
-          "e": 182.32,
-          "keys": [
-            "pair-23-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 182.9,
-          "e": 186.17,
-          "keys": [
-            "pair-23-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 186.75,
-          "e": 190.02,
-          "keys": [
-            "pair-24-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 190.6,
-          "e": 193.87,
-          "keys": [
-            "pair-24-right",
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 194.45,
-          "e": 197.72,
-          "keys": [
-            "pair-25-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 198.3,
-          "e": 201.57,
-          "keys": [
-            "pair-25-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 202.14,
-          "e": 205.42,
-          "keys": [
-            "pair-26-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 205.99,
-          "e": 209.27,
-          "keys": [
-            "pair-26-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 209.84,
-          "e": 213.12,
-          "keys": [
-            "pair-27-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 213.69,
-          "e": 216.97,
-          "keys": [
-            "pair-27-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 217.54,
-          "e": 220.81,
-          "keys": [
-            "pair-28-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 221.39,
-          "e": 224.66,
-          "keys": [
-            "pair-28-right",
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 225.24,
-          "e": 228.51,
-          "keys": [
-            "pair-29-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 229.09,
-          "e": 232.36,
-          "keys": [
-            "pair-29-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 232.94,
-          "e": 236.21,
-          "keys": [
-            "pair-30-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 236.79,
-          "e": 240.06,
-          "keys": [
-            "pair-30-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 240.64,
-          "e": 243.91,
-          "keys": [
-            "pair-31-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 244.49,
-          "e": 247.76,
-          "keys": [
-            "pair-31-right",
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 248.34,
-          "e": 251.61,
-          "keys": [
-            "pair-32-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 252.19,
-          "e": 255.46,
-          "keys": [
-            "pair-32-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 256.04,
-          "e": 259.31,
-          "keys": [
-            "pair-33-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 259.89,
-          "e": 263.16,
-          "keys": [
-            "pair-33-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 263.74,
-          "e": 267.01,
-          "keys": [
-            "pair-34-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 267.59,
-          "e": 270.86,
-          "keys": [
-            "pair-34-right",
-            "word-14"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 271.44,
-          "e": 274.71,
-          "keys": [
-            "pair-35-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 275.29,
-          "e": 278.56,
-          "keys": [
-            "pair-35-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 279.13,
-          "e": 282.41,
+          "t": 33.66,
+          "e": 34.97,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 282.98,
-          "e": 286.26,
+          "t": 37.05,
+          "e": 38.73,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 286.83,
-          "e": 290.11,
+          "t": 40.2,
+          "e": 42.42,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 44.32,
+          "e": 45.74,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.21,
+          "e": 49.18,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 51.61,
+          "e": 55.16,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 55.19,
+          "e": 56.63,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 58.3,
+          "e": 60.54,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 63.28,
+          "e": 64.75,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 66.86,
+          "e": 70.67,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 70.79,
+          "e": 72.26,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 74.65,
+          "e": 76.19,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 78.83,
+          "e": 80.44,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 83.11,
+          "e": 84.39,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 87.47,
+          "e": 88.89,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 290.68,
-          "e": 293.96,
+          "t": 92.01,
+          "e": 93.36,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 96.27,
+          "e": 97.64,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 100.42,
+          "e": 101.9,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 294.53,
-          "e": 297.81,
+          "t": 104.52,
+          "e": 106.1,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 298.38,
-          "e": 301.65,
+          "t": 108.88,
+          "e": 110.35,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 302.23,
-          "e": 305.5,
+          "t": 112.64,
+          "e": 114.7,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 306.08,
-          "e": 309.35,
+          "t": 117.61,
+          "e": 119.14,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 121.57,
+          "e": 123.01,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 126.23,
+          "e": 127.78,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 130.69,
+          "e": 132.33,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 135.03,
+          "e": 135.72,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 135.75,
+          "e": 139.25,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 142.61,
+          "e": 144.03,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 146.64,
+          "e": 148.07,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 150.73,
+          "e": 152.18,
           "keys": [
             "word-35"
           ],
           "tab": "practice"
         },
         {
-          "t": 309.93,
-          "e": 313.2,
+          "t": 154.98,
+          "e": 156.61,
           "keys": [
             "word-36"
           ],
           "tab": "practice"
         },
         {
-          "t": 313.78,
-          "e": 317.05,
+          "t": 159.08,
+          "e": 163.09,
           "keys": [
             "word-37"
           ],
           "tab": "practice"
+        },
+        {
+          "t": 163.47,
+          "e": 164.62,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 168.44,
+          "e": 170.02,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 172.6,
+          "e": 174.54,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 177.25,
+          "e": 178.74,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 181.64,
+          "e": 183.15,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 186.23,
+          "e": 187.46,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 190.27,
+          "e": 191.74,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 194.35,
+          "e": 195.72,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 198.3,
+          "e": 199.64,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 202.12,
+          "e": 206.07,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 206.26,
+          "e": 207.59,
+          "keys": [
+            "word-48"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 210.02,
+          "e": 211.57,
+          "keys": [
+            "word-49"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 214.04,
+          "e": 215.23,
+          "keys": [
+            "word-50"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 218.03,
+          "e": 219.36,
+          "keys": [
+            "word-51"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 222.28,
+          "e": 223.86,
+          "keys": [
+            "word-52"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 226.09,
+          "e": 229.44,
+          "keys": [
+            "word-53"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 230.77,
+          "e": 232.16,
+          "keys": [
+            "word-54"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 235.42,
+          "e": 237.11,
+          "keys": [
+            "word-55"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 239.74,
+          "e": 241.28,
+          "keys": [
+            "word-56"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 244.08,
+          "e": 245.97,
+          "keys": [
+            "word-57"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 248.53,
+          "e": 250.55,
+          "keys": [
+            "word-58"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 253.11,
+          "e": 254.48,
+          "keys": [
+            "word-59"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 256.76,
+          "e": 259.22,
+          "keys": [
+            "word-60"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 261.88,
+          "e": 265.03,
+          "keys": [
+            "word-61"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 266.34,
+          "e": 267.82,
+          "keys": [
+            "word-62"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 270.45,
+          "e": 271.77,
+          "keys": [
+            "word-63"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 274.86,
+          "e": 276.16,
+          "keys": [
+            "word-64"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 279.07,
+          "e": 280.62,
+          "keys": [
+            "word-65"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 283.5,
+          "e": 285.02,
+          "keys": [
+            "word-66"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 287.58,
+          "e": 289.16,
+          "keys": [
+            "word-67"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 292.13,
+          "e": 295.29,
+          "keys": [
+            "word-68"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 296.23,
+          "e": 297.54,
+          "keys": [
+            "word-69"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 300.24,
+          "e": 301.77,
+          "keys": [
+            "word-70"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 304.01,
+          "e": 307.89,
+          "keys": [
+            "word-71"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.58,
+          "e": 3.82,
+          "text": "AR phrases",
+          "kind": "intro"
+        },
+        {
+          "t": 6.22,
+          "e": 7.86,
+          "text": "alarm clock",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 9.23,
+          "e": 11.35,
+          "text": "Arcade Fire",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 13.27,
+          "e": 15.41,
+          "text": "arctic star",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 17.65,
+          "e": 19.75,
+          "text": "are you there?",
+          "kind": "coach"
+        },
+        {
+          "t": 22.7,
+          "e": 23.42,
+          "text": "arm wrestle",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 24.89,
+          "e": 27.09,
+          "text": "army battalion",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 29.2,
+          "e": 31.22,
+          "text": "army marshal",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 33.69,
+          "e": 34.97,
+          "text": "army squad",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 37.05,
+          "e": 38.73,
+          "text": "art show",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 40.2,
+          "e": 42.42,
+          "text": "artist work",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 44.5,
+          "e": 45.74,
+          "text": "bar hopping",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 47.92,
+          "e": 49.18,
+          "text": "barbershop",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 51.73,
+          "e": 53.23,
+          "text": "barley soup",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 55.31,
+          "e": 56.63,
+          "text": "barnyard",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 58.3,
+          "e": 60.54,
+          "text": "Barney and Friends",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 63.53,
+          "e": 64.75,
+          "text": "big yard",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 67.17,
+          "e": 68.37,
+          "text": "bizarre events",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 71.16,
+          "e": 72.42,
+          "text": "car parked",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 74.97,
+          "e": 76.19,
+          "text": "carbon taxes",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 79.06,
+          "e": 80.44,
+          "text": "charged with arson",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 83.29,
+          "e": 84.39,
+          "text": "dark night",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 87.48,
+          "e": 88.74,
+          "text": "don’t argue",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 92.14,
+          "e": 93.36,
+          "text": "farmers market",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 100.7,
+          "e": 101.88,
+          "text": "fell apart",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 105.31,
+          "e": 106.05,
+          "text": "flower arbor",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 109.04,
+          "e": 110.3,
+          "text": "funny remark",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 112.64,
+          "e": 114.7,
+          "text": "give my regards",
+          "kind": "target",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 118.18,
+          "e": 119.14,
+          "text": "glass marble",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 122.23,
+          "e": 123.01,
+          "text": "green marker",
+          "kind": "target",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 126.98,
+          "e": 127.78,
+          "text": "large arm",
+          "kind": "target",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 130.86,
+          "e": 132.32,
+          "text": "large parcel",
+          "kind": "target",
+          "keys": [
+            "word-30"
+          ]
+        },
+        {
+          "t": 135.69,
+          "e": 136.55,
+          "text": "long scarf",
+          "kind": "target",
+          "keys": [
+            "word-32"
+          ]
+        },
+        {
+          "t": 138.89,
+          "e": 140.07,
+          "text": "long scarf",
+          "kind": "target",
+          "keys": [
+            "word-32"
+          ]
+        },
+        {
+          "t": 142.73,
+          "e": 144.01,
+          "text": "loud alarm",
+          "kind": "target",
+          "keys": [
+            "word-33"
+          ]
+        },
+        {
+          "t": 146.75,
+          "e": 148.07,
+          "text": "loud bark",
+          "kind": "target",
+          "keys": [
+            "word-34"
+          ]
+        },
+        {
+          "t": 151.42,
+          "e": 152.18,
+          "text": "march on",
+          "kind": "target",
+          "keys": [
+            "word-35"
+          ]
+        },
+        {
+          "t": 155.15,
+          "e": 156.61,
+          "text": "margin of error",
+          "kind": "target",
+          "keys": [
+            "word-36"
+          ]
+        },
+        {
+          "t": 159.59,
+          "e": 160.77,
+          "text": "marked car",
+          "kind": "target",
+          "keys": [
+            "word-37"
+          ]
+        },
+        {
+          "t": 162.76,
+          "e": 165.22,
+          "text": "martial arts",
+          "kind": "target",
+          "keys": [
+            "word-38"
+          ]
+        },
+        {
+          "t": 168.7,
+          "e": 170.02,
+          "text": "metal armor",
+          "kind": "target",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 172.9,
+          "e": 174.54,
+          "text": "museum art",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 177.56,
+          "e": 178.74,
+          "text": "old farm",
+          "kind": "target",
+          "keys": [
+            "word-41"
+          ]
+        },
+        {
+          "t": 181.73,
+          "e": 183.13,
+          "text": "old garbage",
+          "kind": "target",
+          "keys": [
+            "word-42"
+          ]
+        },
+        {
+          "t": 186.42,
+          "e": 187.46,
+          "text": "on a lark",
+          "kind": "target",
+          "keys": [
+            "word-43"
+          ]
+        },
+        {
+          "t": 190.53,
+          "e": 191.69,
+          "text": "on my radar",
+          "kind": "target",
+          "keys": [
+            "word-44"
+          ]
+        },
+        {
+          "t": 195.02,
+          "e": 195.72,
+          "text": "pardon me",
+          "kind": "target",
+          "keys": [
+            "word-45"
+          ]
+        },
+        {
+          "t": 198.74,
+          "e": 199.64,
+          "text": "park yard",
+          "kind": "target",
+          "keys": [
+            "word-46"
+          ]
+        },
+        {
+          "t": 202.57,
+          "e": 203.67,
+          "text": "part of the park",
+          "kind": "target",
+          "keys": [
+            "word-47"
+          ]
+        },
+        {
+          "t": 206.98,
+          "e": 207.76,
+          "text": "parted ways",
+          "kind": "target",
+          "keys": [
+            "word-48"
+          ]
+        },
+        {
+          "t": 210.39,
+          "e": 211.57,
+          "text": "partly to blame",
+          "kind": "target",
+          "keys": [
+            "word-49"
+          ]
+        },
+        {
+          "t": 214.4,
+          "e": 215.22,
+          "text": "party girl",
+          "kind": "target",
+          "keys": [
+            "word-50"
+          ]
+        },
+        {
+          "t": 218.14,
+          "e": 219.36,
+          "text": "play the harp",
+          "kind": "target",
+          "keys": [
+            "word-51"
+          ]
+        },
+        {
+          "t": 222.02,
+          "e": 223.86,
+          "text": "red heart",
+          "kind": "target",
+          "keys": [
+            "word-52"
+          ]
+        },
+        {
+          "t": 225.94,
+          "e": 227.72,
+          "text": "royal monarch",
+          "kind": "target",
+          "keys": [
+            "word-53"
+          ]
+        },
+        {
+          "t": 231.14,
+          "e": 232.62,
+          "text": "scarlet letter",
+          "kind": "target",
+          "keys": [
+            "word-54"
+          ]
+        },
+        {
+          "t": 235.15,
+          "e": 237.11,
+          "text": "security guard",
+          "kind": "target",
+          "keys": [
+            "word-55"
+          ]
+        },
+        {
+          "t": 239.48,
+          "e": 241.28,
+          "text": "shark bite",
+          "kind": "target",
+          "keys": [
+            "word-56"
+          ]
+        },
+        {
+          "t": 243.87,
+          "e": 245.97,
+          "text": "sharp knife",
+          "kind": "target",
+          "keys": [
+            "word-57"
+          ]
+        },
+        {
+          "t": 248.59,
+          "e": 250.55,
+          "text": "shiny star",
+          "kind": "target",
+          "keys": [
+            "word-58"
+          ]
+        },
+        {
+          "t": 253.24,
+          "e": 254.46,
+          "text": "shuffle cards",
+          "kind": "target",
+          "keys": [
+            "word-59"
+          ]
+        },
+        {
+          "t": 256.76,
+          "e": 259.22,
+          "text": "smart child",
+          "kind": "target",
+          "keys": [
+            "word-60"
+          ]
+        },
+        {
+          "t": 261.53,
+          "e": 263.43,
+          "text": "soggy marsh",
+          "kind": "target",
+          "keys": [
+            "word-61"
+          ]
+        },
+        {
+          "t": 266.24,
+          "e": 267.96,
+          "text": "spark a fire",
+          "kind": "target",
+          "keys": [
+            "word-62"
+          ]
+        },
+        {
+          "t": 270.34,
+          "e": 272.14,
+          "text": "sparkle and shine",
+          "kind": "target",
+          "keys": [
+            "word-63"
+          ]
+        },
+        {
+          "t": 274.6,
+          "e": 276.16,
+          "text": "Star Trek",
+          "kind": "target",
+          "keys": [
+            "word-64"
+          ]
+        },
+        {
+          "t": 279.24,
+          "e": 280.62,
+          "text": "start running",
+          "kind": "target",
+          "keys": [
+            "word-65"
+          ]
+        },
+        {
+          "t": 283.46,
+          "e": 285.02,
+          "text": "start the race",
+          "kind": "target",
+          "keys": [
+            "word-66"
+          ]
+        },
+        {
+          "t": 287.58,
+          "e": 289.16,
+          "text": "sweet-tart",
+          "kind": "target",
+          "keys": [
+            "word-67"
+          ]
+        },
+        {
+          "t": 291.79,
+          "e": 293.87,
+          "text": "target practice",
+          "kind": "target",
+          "keys": [
+            "word-68"
+          ]
+        },
+        {
+          "t": 296.8,
+          "e": 297.86,
+          "text": "tarred and feathered",
+          "kind": "target",
+          "keys": [
+            "word-69"
+          ]
+        },
+        {
+          "t": 300.31,
+          "e": 301.71,
+          "text": "veins and arteries",
+          "kind": "target",
+          "keys": [
+            "word-70"
+          ]
+        },
+        {
+          "t": 304.39,
+          "e": 305.41,
+          "text": "white garlic",
+          "kind": "target",
+          "keys": [
+            "word-71"
+          ]
+        },
+        {
+          "t": 308.46,
+          "e": 309.5,
+          "text": "Woe yarn.",
+          "kind": "coach"
+        },
+        {
+          "t": 312.68,
+          "e": 313.86,
+          "text": "Yard work.",
+          "kind": "coach"
+        },
+        {
+          "t": 316.7,
+          "e": 317.54,
+          "text": "Yarn basket.",
+          "kind": "coach"
         }
       ]
     },
@@ -1378,11 +2735,9 @@
       "pdfR2Key": "american-pronunciation/m021/pdf-03-part-two-ar-sentences.pdf",
       "audioR2Key": "american-pronunciation/m021/03-part-two-ar-sentences-power-point-audio.mp3",
       "audioTitle": "PART TWO AR SENTENCES POWER POINT AUDIO",
-      "rules": [
-        "She put all of her art in her car in the dark of the night",
-        "The dog started to bark in the yard when he saw the squirrel",
-        "The security guard didn't get far running after the car on foot"
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: পূর্ণ বাক্যের ভেতর এই ধ্বনিটি ব্যবহার করে স্বাভাবিক গতি ও সুরে কথা বলা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [],
       "practiceSentences": [
@@ -1395,89 +2750,256 @@
         "Don’t throw the paper star in the garbage",
         "She made a card for Barney in the shape of a heart",
         "The army squad heard the alarm to start their drills",
-        "My grandfather stored his old harp in the farmyard barn"
+        "She put all of her art in her car in the dark of the night",
+        "My grandfather stored his old harp in the farmyard barn",
+        "The dog started to bark in the yard when he saw the squirrel",
+        "The security guard didn't get far running after the car on foot"
       ],
       "rawPreview": "AR Sentences\nIt’s starting to get dark\nI hear barking in the yard\nAre you going to park the car?\nWe parked far from the park\nLet’s have a party in our apartment\nThe sharp tool left a mark on my arm\nDon’t throw the paper star in the garbage\nShe made a card for Barney in the shape of a heart\nThe army squad heard the alarm to start their drills\nShe put all of her art in her car in the dark of the night\nMy grandfather stored his old harp in the farmyard barn\nThe dog started to bark in the yard when he saw the squirrel\nThe security guard didn't get far running after the car on foot",
       "audioSync": [
         {
           "t": 6.58,
-          "e": 15.82,
+          "e": 8.39,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 17.45,
-          "e": 26.7,
+          "t": 12.39,
+          "e": 14.44,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 28.33,
-          "e": 37.57,
+          "t": 18.41,
+          "e": 19.73,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 39.2,
-          "e": 48.45,
+          "t": 19.76,
+          "e": 23.96,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 50.08,
-          "e": 59.32,
+          "t": 24.21,
+          "e": 24.56,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 60.95,
-          "e": 70.2,
+          "t": 24.68,
+          "e": 32.5,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 71.83,
-          "e": 81.07,
+          "t": 46.25,
+          "e": 49.18,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 82.7,
-          "e": 91.95,
+          "t": 54.81,
+          "e": 56.68,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 93.58,
-          "e": 102.82,
+          "t": 56.71,
+          "e": 56.92,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 104.45,
-          "e": 113.7,
+          "t": 56.95,
+          "e": 67.45,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 86.47,
+          "e": 89.93,
+          "keys": [
+            "sent-10"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 89.96,
+          "e": 99.06,
+          "keys": [
+            "sent-11"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 99.22,
+          "e": 109.18,
+          "keys": [
+            "sent-12"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.52,
+          "e": 3.58,
+          "text": "A .R. in sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 6.79,
+          "e": 8.39,
+          "text": "It’s starting to get dark",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 12.58,
+          "e": 14.44,
+          "text": "I hear barking in the yard",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 18.64,
+          "e": 20.82,
+          "text": "Are you going to park the car?",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 24.64,
+          "e": 26.92,
+          "text": "The sharp tool left a mark on my arm",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 31.64,
+          "e": 33.66,
+          "text": "The sharp tool left a mark on my arm",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 38.62,
+          "e": 41.5,
+          "text": "The sharp tool left the mark on my arm.",
+          "kind": "coach"
+        },
+        {
+          "t": 46.27,
+          "e": 49.15,
+          "text": "Don’t throw the paper star in the garbage",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 54.89,
+          "e": 57.47,
+          "text": "She made a card for Barney in the shape of a heart",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 57.47,
+          "e": 57.81,
+          "text": "She put all of her art in her car in the dark of the night",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 63.09,
+          "e": 68.11,
+          "text": "She put all of her art in her car in the dark of the night",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 75.46,
+          "e": 77.84,
+          "text": "She put all of her art in her car in the",
+          "kind": "coach"
+        },
+        {
+          "t": 77.84,
+          "e": 78.86,
+          "text": "dark of the night.",
+          "kind": "coach"
+        },
+        {
+          "t": 86.54,
+          "e": 91.66,
+          "text": "My grandfather stored his old harp in the farmyard barn",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 99.24,
+          "e": 102.32,
+          "text": "The security guard didn't get far running after the car on foot",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 102.32,
+          "e": 103.72,
+          "text": "The security guard didn't get far running after the car on foot",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 110.53,
+          "e": 115.51,
+          "text": "security guard didn't get far running after the car on foot.",
+          "kind": "coach"
         }
       ]
     }

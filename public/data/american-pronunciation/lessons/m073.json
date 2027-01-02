@@ -22,125 +22,417 @@
       "pdfR2Key": "american-pronunciation/m073/pdf-01-part-three-oo-spelling.pdf",
       "audioR2Key": "american-pronunciation/m073/01-part-three-oo-spelling.mp3",
       "audioTitle": "PART THREE OO SPELLING",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
         "The most common way to spell the /u/ sound is with ”oo.\" As you already know, this spelling confuses",
-        "speakers trying to differentiate the /ʊ/ since they share spelling features. The best course of action for",
-        "this problem is to memorize the smaller list of /ʊ/ words spelled with \"oo.\""
+        "speakers trying to differentiate the /ʊ/ since they share spelling features. The best course of action for this problem is to memorize the smaller list of /ʊ/ words spelled with \"oo.\"",
+        "Below are the various ways to spell the /u/ ”oo”sound:"
+      ],
+      "rulesBn": [
+        "OO SOUNDS নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "এই তালিকার শব্দগুলো মনে রাখুন—কারণ প্রাত্যহিক কথাবার্তায় এগুলোই সবচেয়ে বেশি ব্যবহৃত হয়।",
+        "OO SOUNDS নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [
         "as",
         "in",
+        "do",
+        "to",
         "you",
+        "food",
+        "school",
+        "choose",
         "flu",
+        "new",
+        "view",
+        "chew",
+        "rude",
+        "flute",
         "fruit",
         "juice",
         "suit"
       ],
-      "practiceSentences": [
-        "Below are the various ways to spell the /u/ ”oo”sound:",
-        "o: as in do, to",
-        "oo: as in food, school, choose",
-        "ew: as in new, view, chew",
-        "u_e: as in rude, flute"
-      ],
-      "rawPreview": "“oo” /u/ Spelling\nThe most common way to spell the /u/ sound is with ”oo.\" As you already know, this spelling confuses\nspeakers trying to differentiate the /ʊ/ since they share spelling features. The best course of action for\nthis problem is to memorize the smaller list of /ʊ/ words spelled with \"oo.\"\nBelow are the various ways to spell the /u/ ”oo”sound:\no: as in do, to\nou: as in you\noo: as in food, school, choose\nu: as in flu\new: as in new, view, chew\nu_e: as in rude, flute\nui: fruit, juice, suit",
+      "practiceSentences": [],
+      "rawPreview": "“oo” /u/ Spelling\nThe most common way to spell the /u/ sound is with ”oo.\" As you already know, this spelling confuses\nspeakers trying to differentiate the /ʊ/ since they share spelling features. The best course of action for this problem is to memorize the smaller list of /ʊ/ words spelled with \"oo.\"\nBelow are the various ways to spell the /u/ ”oo”sound:\no: as in do, to ou: as in you\noo: as in food, school, choose\nu: as in flu\new: as in new, view, chew\nu_e: as in rude, flute\nui: fruit, juice, suit",
       "audioSync": [
         {
-          "t": 3.31,
-          "e": 13.57,
+          "t": 46.47,
+          "e": 46.76,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 15.38,
-          "e": 25.64,
+          "t": 46.79,
+          "e": 47.56,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 27.45,
-          "e": 37.7,
+          "t": 47.59,
+          "e": 48.04,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 39.52,
-          "e": 49.77,
+          "t": 49.03,
+          "e": 50.09,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 51.58,
-          "e": 61.84,
+          "t": 51.48,
+          "e": 52.85,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 63.65,
-          "e": 73.91,
+          "t": 58.68,
+          "e": 59.54,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 75.72,
-          "e": 85.98,
+          "t": 60.45,
+          "e": 61.53,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 87.79,
-          "e": 98.05,
+          "t": 63.11,
+          "e": 64.28,
           "keys": [
-            "sent-0"
+            "word-7"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 99.86,
-          "e": 110.11,
+          "t": 68.5,
+          "e": 69.62,
           "keys": [
-            "sent-1"
+            "word-8"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 111.92,
-          "e": 122.18,
+          "t": 74.55,
+          "e": 76.08,
           "keys": [
-            "sent-2"
+            "word-9"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 123.99,
-          "e": 134.25,
+          "t": 79.81,
+          "e": 80.09,
           "keys": [
-            "sent-3"
+            "word-10"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 136.06,
-          "e": 146.32,
+          "t": 80.12,
+          "e": 81.1,
           "keys": [
-            "sent-4"
+            "word-11"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 87.02,
+          "e": 89.03,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 91.52,
+          "e": 93.12,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 99.39,
+          "e": 100.58,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 101.76,
+          "e": 102.9,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 104.95,
+          "e": 106.11,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.1,
+          "e": 4.6,
+          "text": "spelling for ooh.",
+          "kind": "intro"
+        },
+        {
+          "t": 6.7,
+          "e": 10.14,
+          "text": "The most common way to spell the ooh sound is with",
+          "kind": "intro"
+        },
+        {
+          "t": 10.14,
+          "e": 11.88,
+          "text": "the double ooh.",
+          "kind": "intro"
+        },
+        {
+          "t": 12.58,
+          "e": 16.8,
+          "text": "As you already know, this spelling confuses speakers trying to differentiate",
+          "kind": "intro"
+        },
+        {
+          "t": 16.8,
+          "e": 22.78,
+          "text": "that horseshoe sound ugh and ooh since they share spelling features.",
+          "kind": "intro"
+        },
+        {
+          "t": 24.04,
+          "e": 27.94,
+          "text": "The best course of action for this problem is to memorize",
+          "kind": "intro"
+        },
+        {
+          "t": 27.94,
+          "e": 32.1,
+          "text": "the smaller list. That's the horseshoe sound of a word spelled",
+          "kind": "intro"
+        },
+        {
+          "t": 32.1,
+          "e": 33.68,
+          "text": "with double o.",
+          "kind": "intro"
+        },
+        {
+          "t": 34.42,
+          "e": 36.74,
+          "text": "And then everything else is ooh.",
+          "kind": "intro"
+        },
+        {
+          "t": 40.97,
+          "e": 44.01,
+          "text": "The low are the various ways to spell ooh.",
+          "kind": "intro"
+        },
+        {
+          "t": 45.87,
+          "e": 50.09,
+          "text": "Oh, as in do and two.",
+          "kind": "coach",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 51.49,
+          "e": 54.75,
+          "text": "Oh, you as in you,",
+          "kind": "coach",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 56.96,
+          "e": 59.54,
+          "text": "double o as in food,",
+          "kind": "coach",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 60.66,
+          "e": 61.36,
+          "text": "school",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 63.0,
+          "e": 64.2,
+          "text": "choose",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 65.76,
+          "e": 69.62,
+          "text": "flu",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 71.28,
+          "e": 72.26,
+          "text": "EW,",
+          "kind": "coach"
+        },
+        {
+          "t": 73.46,
+          "e": 76.08,
+          "text": "new",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 80.1,
+          "e": 81.1,
+          "text": "chew",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 83.34,
+          "e": 87.34,
+          "text": "you with an E at the end of the word, as",
+          "kind": "coach",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 87.34,
+          "e": 93.12,
+          "text": "rude",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 95.62,
+          "e": 100.58,
+          "text": "You I, a strange one, as in fruit,",
+          "kind": "coach",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 102.18,
+          "e": 106.0,
+          "text": "suit",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 109.32,
+          "e": 110.56,
+          "text": "Now isn't that frustrating?",
+          "kind": "coach"
+        },
+        {
+          "t": 111.82,
+          "e": 114.5,
+          "text": "There are so many ways to spell this sound in English,",
+          "kind": "coach"
+        },
+        {
+          "t": 114.86,
+          "e": 119.46,
+          "text": "and so many of these spellings overlap with other vowels. The",
+          "kind": "coach"
+        },
+        {
+          "t": 119.46,
+          "e": 122.58,
+          "text": "spelling problem is what makes the sound so difficult.",
+          "kind": "coach"
+        },
+        {
+          "t": 123.3,
+          "e": 128.34,
+          "text": "Of all the vowels, the schwa and o are the most",
+          "kind": "coach"
+        },
+        {
+          "t": 128.34,
+          "e": 130.82,
+          "text": "difficult to grasp in terms of spelling.",
+          "kind": "coach"
+        },
+        {
+          "t": 133.11,
+          "e": 136.41,
+          "text": "The advice I have here is to group the spelling words",
+          "kind": "coach"
+        },
+        {
+          "t": 136.41,
+          "e": 139.47,
+          "text": "that cause you the greatest difficulty with your pronunciation.",
+          "kind": "coach"
+        },
+        {
+          "t": 140.25,
+          "e": 143.75,
+          "text": "Focus on one spelling group at a time. Until you feel",
+          "kind": "coach"
+        },
+        {
+          "t": 143.75,
+          "e": 147.67,
+          "text": "you have a good grasp of when to use that ooh",
+          "kind": "coach"
+        },
+        {
+          "t": 147.67,
+          "e": 148.05,
+          "text": "sound.",
+          "kind": "coach"
         }
       ]
     },
@@ -150,350 +442,19 @@
       "pdfR2Key": "american-pronunciation/m073/pdf-02-part-three-oo-vs-you-words.pdf",
       "audioR2Key": "american-pronunciation/m073/02-part-three-oo-vs-you-words.mp3",
       "audioTitle": "PART THREE OO VS YOU WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "“beautiful,” it would not be pronounced “boo duh fuhl” but rather “byou duh fuhl.”"
+        "Often there can be confusion about the “oo” /u/ vs. the “you” /ju/ sounds. There are a few words that have a tiny “y” sound before the /u/.",
+        "Below are some words to be aware of that have the “you” and NOT the “oo.” So for the word “beautiful,” it would not be pronounced “boo duh fuhl” but rather “byou duh fuhl.” beautiful communicate commute computer confuse continue cube curfew few hue human January menu mule music mute nephew pew preview rebuke refuse refute review spew union unit united unicorn university use used useful value view you youth"
+      ],
+      "rulesBn": [
+        "OO SOUNDS নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "OO SOUNDS নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
       "minimalPairs": [],
-      "practiceWords": [
-        "beautiful",
-        "communicate",
-        "commute",
-        "computer",
-        "confuse",
-        "continue",
-        "cube",
-        "curfew",
-        "few",
-        "hue",
-        "human",
-        "January",
-        "menu",
-        "mule",
-        "music",
-        "mute",
-        "nephew",
-        "pew",
-        "preview",
-        "rebuke",
-        "refuse",
-        "refute",
-        "review",
-        "spew",
-        "union",
-        "unit",
-        "united",
-        "unicorn",
-        "university",
-        "use",
-        "used",
-        "useful",
-        "value",
-        "view",
-        "you",
-        "youth"
-      ],
-      "practiceSentences": [
-        "have a tiny “y” sound before the /u/."
-      ],
-      "rawPreview": "“oo” /u/ Vs. “you” /ju/\nOften there can be confusion about the “oo” /u/ vs. the “you” /ju/ sounds. There are a few words that\nhave a tiny “y” sound before the /u/.\nBelow are some words to be aware of that have the “you” and NOT the “oo.” So for the word\n“beautiful,” it would not be pronounced “boo duh fuhl” but rather “byou duh fuhl.”\nbeautiful\ncommunicate\ncommute\ncomputer\nconfuse\ncontinue\ncube\ncurfew\nfew\nhue\nhuman\nJanuary\nmenu\nmule\nmusic\nmute\nnephew\npew\npreview\nrebuke\nrefuse\nrefute\nreview",
-      "audioSync": [
-        {
-          "t": 3.31,
-          "e": 8.41,
-          "keys": [
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 9.31,
-          "e": 14.42,
-          "keys": [
-            "word-1"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 15.32,
-          "e": 20.42,
-          "keys": [
-            "word-2"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 21.32,
-          "e": 26.43,
-          "keys": [
-            "word-3"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 27.33,
-          "e": 32.43,
-          "keys": [
-            "word-4"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 33.33,
-          "e": 38.43,
-          "keys": [
-            "word-5"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 39.33,
-          "e": 44.44,
-          "keys": [
-            "word-6"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 45.34,
-          "e": 50.44,
-          "keys": [
-            "word-7"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 51.34,
-          "e": 56.45,
-          "keys": [
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 57.35,
-          "e": 62.45,
-          "keys": [
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 63.35,
-          "e": 68.45,
-          "keys": [
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 69.35,
-          "e": 74.46,
-          "keys": [
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 75.36,
-          "e": 80.46,
-          "keys": [
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 81.36,
-          "e": 86.47,
-          "keys": [
-            "word-13"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 87.37,
-          "e": 92.47,
-          "keys": [
-            "word-14"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 93.37,
-          "e": 98.47,
-          "keys": [
-            "word-15"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 99.37,
-          "e": 104.48,
-          "keys": [
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 105.38,
-          "e": 110.48,
-          "keys": [
-            "word-17"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 111.38,
-          "e": 116.49,
-          "keys": [
-            "word-18"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 117.39,
-          "e": 122.49,
-          "keys": [
-            "word-19"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 123.39,
-          "e": 128.49,
-          "keys": [
-            "word-20"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 129.4,
-          "e": 134.5,
-          "keys": [
-            "word-21"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 135.4,
-          "e": 140.5,
-          "keys": [
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 141.4,
-          "e": 146.51,
-          "keys": [
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 147.41,
-          "e": 152.51,
-          "keys": [
-            "word-24"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 153.41,
-          "e": 158.51,
-          "keys": [
-            "word-25"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 159.42,
-          "e": 164.52,
-          "keys": [
-            "word-26"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 165.42,
-          "e": 170.52,
-          "keys": [
-            "word-27"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 171.42,
-          "e": 176.53,
-          "keys": [
-            "word-28"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 177.43,
-          "e": 182.53,
-          "keys": [
-            "word-29"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 183.43,
-          "e": 188.54,
-          "keys": [
-            "word-30"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 189.44,
-          "e": 194.54,
-          "keys": [
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 195.44,
-          "e": 200.54,
-          "keys": [
-            "word-32"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 201.44,
-          "e": 206.55,
-          "keys": [
-            "word-33"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 207.45,
-          "e": 212.55,
-          "keys": [
-            "word-34"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 213.45,
-          "e": 218.56,
-          "keys": [
-            "word-35"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 219.46,
-          "e": 224.56,
-          "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
-        }
-      ]
+      "practiceWords": [],
+      "practiceSentences": [],
+      "rawPreview": "“oo” /u/ Vs. “you” /ju/\nOften there can be confusion about the “oo” /u/ vs. the “you” /ju/ sounds. There are a few words that have a tiny “y” sound before the /u/.\nBelow are some words to be aware of that have the “you” and NOT the “oo.” So for the word “beautiful,” it would not be pronounced “boo duh fuhl” but rather “byou duh fuhl.” beautiful communicate commute computer confuse continue cube curfew few hue human January menu mule music mute nephew pew preview rebuke refuse refute review spew union unit united unicorn university use used useful value view you youth"
     },
     {
       "id": "m073-l3",
@@ -501,12 +462,39 @@
       "pdfR2Key": "american-pronunciation/m073/pdf-03-part-three-oo-in-ew-spelled-words.pdf",
       "audioR2Key": "american-pronunciation/m073/03-part-three-oo-in-ew-spelled-words.mp3",
       "audioTitle": "PART THREE OO IN EW SPELLED WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
         "Many words that end in “ew” are pronounced without the “y” sound. This often requires memorization",
-        "because English spelling does not inform you of the pronunciation at all in this case. For these words,"
+        "/u/ as in “oo”:",
+        "/ju/ as in “you”:",
+        "*Sew- is an exception word pronounced as “so.”"
+      ],
+      "rulesBn": [
+        "OO SOUNDS নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "OO SOUNDS নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "OO SOUNDS নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "OO SOUNDS নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [
+        "because",
+        "English",
+        "spelling",
+        "does",
+        "not",
+        "inform",
+        "you",
+        "of",
+        "the",
+        "pronunciation",
+        "at",
+        "all",
+        "in",
+        "this",
+        "For",
+        "these",
+        "just",
+        "pronounce",
         "new",
         "dew",
         "grew",
@@ -528,205 +516,515 @@
         "nephew",
         "pew"
       ],
-      "practiceSentences": [
-        "just pronounce the /u/ ”oo.”",
-        "/u/ as in “oo”:",
-        "/ju/ as in “you”:",
-        "*Sew- is an exception word pronounced as “so.”"
-      ],
-      "rawPreview": "“oo” /u/ in “EW” Spelled Words\nMany words that end in “ew” are pronounced without the “y” sound. This often requires memorization\nbecause English spelling does not inform you of the pronunciation at all in this case. For these words,\njust pronounce the /u/ ”oo.”\n/u/ as in “oo”:\nnew\ndew\ngrew\ndrew\ncrew\nflew\nblew\nbrew\nchew\nstew\nslew\nthrew\nscrew\nrenew\ncashew\n/ju/ as in “you”:\nfew\ncurfew\nspew\nnephew\npew\n*Sew- is an exception word pronounced as “so.”",
+      "practiceSentences": [],
+      "rawPreview": "“oo” /u/ in “EW” Spelled Words\nMany words that end in “ew” are pronounced without the “y” sound. This often requires memorization\nbecause English spelling does not inform you of the pronunciation at all in this case. For these words, just pronounce the /u/ ”oo.”\n/u/ as in “oo”:\nnew\ndew\ngrew\ndrew\ncrew\nflew\nblew\nbrew\nchew\nstew\nslew\nthrew\nscrew\nrenew\ncashew\n/ju/ as in “you”:\nfew\ncurfew\nspew\nnephew\npew\n*Sew- is an exception word pronounced as “so.”",
       "audioSync": [
         {
-          "t": 3.62,
-          "e": 8.04,
+          "t": 16.69,
+          "e": 17.12,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 8.82,
-          "e": 13.23,
+          "t": 17.15,
+          "e": 17.54,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 14.01,
-          "e": 18.43,
+          "t": 17.57,
+          "e": 17.86,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 19.21,
-          "e": 23.63,
+          "t": 17.89,
+          "e": 18.2,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 24.41,
-          "e": 28.82,
+          "t": 18.23,
+          "e": 18.56,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 29.6,
-          "e": 34.02,
+          "t": 18.59,
+          "e": 18.9,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 34.8,
-          "e": 39.22,
+          "t": 18.93,
+          "e": 19.56,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 40.0,
-          "e": 44.41,
+          "t": 19.59,
+          "e": 19.76,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 45.19,
-          "e": 49.61,
+          "t": 19.79,
+          "e": 19.96,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 50.39,
-          "e": 54.81,
+          "t": 19.99,
+          "e": 20.46,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 55.59,
-          "e": 60.0,
+          "t": 20.49,
+          "e": 20.92,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 60.78,
-          "e": 65.2,
+          "t": 20.95,
+          "e": 21.2,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 65.98,
-          "e": 70.4,
+          "t": 21.23,
+          "e": 21.4,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 71.18,
-          "e": 75.59,
+          "t": 21.43,
+          "e": 21.88,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 76.37,
-          "e": 80.79,
+          "t": 22.07,
+          "e": 22.94,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 81.57,
-          "e": 85.99,
+          "t": 22.97,
+          "e": 23.42,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 86.77,
-          "e": 91.18,
+          "t": 24.03,
+          "e": 24.54,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 91.96,
-          "e": 96.38,
+          "t": 24.57,
+          "e": 25.19,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 97.16,
-          "e": 101.58,
+          "t": 25.44,
+          "e": 25.59,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 102.36,
-          "e": 106.77,
+          "t": 25.48,
+          "e": 25.91,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 107.55,
-          "e": 111.97,
+          "t": 42.05,
+          "e": 43.15,
           "keys": [
-            "sent-0"
+            "word-20"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 112.75,
-          "e": 117.17,
+          "t": 45.87,
+          "e": 46.95,
           "keys": [
-            "sent-1"
+            "word-21"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 117.95,
-          "e": 122.36,
+          "t": 49.67,
+          "e": 50.72,
           "keys": [
-            "sent-2"
+            "word-22"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 123.14,
-          "e": 127.56,
+          "t": 53.43,
+          "e": 54.46,
           "keys": [
-            "sent-3"
+            "word-23"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 56.72,
+          "e": 57.88,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 71.23,
+          "e": 72.55,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 86.09,
+          "e": 87.47,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 95.85,
+          "e": 98.27,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 111.81,
+          "e": 113.19,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 124.94,
+          "e": 127.02,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.27,
+          "e": 127.42,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.4,
+          "e": 127.55,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.54,
+          "e": 127.69,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.67,
+          "e": 127.82,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.81,
+          "e": 127.96,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.94,
+          "e": 128.09,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 128.07,
+          "e": 128.22,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 128.21,
+          "e": 128.56,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.1,
+          "e": 5.0,
+          "text": "E -w -styled final words.",
+          "kind": "intro"
+        },
+        {
+          "t": 7.75,
+          "e": 12.35,
+          "text": "Many words that end in E -w are pronounced without the",
+          "kind": "intro"
+        },
+        {
+          "t": 12.35,
+          "e": 13.13,
+          "text": "y sound.",
+          "kind": "intro"
+        },
+        {
+          "t": 14.53,
+          "e": 19.59,
+          "text": "This often requires memorization because English spelling does not inform you",
+          "kind": "coach",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 19.59,
+          "e": 23.89,
+          "text": "of the pronunciation at all in this case. For these words,",
+          "kind": "coach",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 24.31,
+          "e": 27.35,
+          "text": "pronounce",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 29.74,
+          "e": 33.18,
+          "text": "oooh, as in the lower case,",
+          "kind": "coach"
+        },
+        {
+          "t": 34.8,
+          "e": 35.96,
+          "text": "you. No,",
+          "kind": "coach"
+        },
+        {
+          "t": 39.0,
+          "e": 39.66,
+          "text": "do,",
+          "kind": "coach"
+        },
+        {
+          "t": 42.24,
+          "e": 43.06,
+          "text": "grew",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 46.03,
+          "e": 46.91,
+          "text": "drew",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 53.97,
+          "e": 54.19,
+          "text": "flew",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 56.86,
+          "e": 57.98,
+          "text": "blew",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 67.46,
+          "e": 68.8,
+          "text": "flu,",
+          "kind": "coach"
+        },
+        {
+          "t": 70.97,
+          "e": 72.17,
+          "text": "brew",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 78.76,
+          "e": 79.46,
+          "text": "flu,",
+          "kind": "coach"
+        },
+        {
+          "t": 82.69,
+          "e": 82.81,
+          "text": "flu, flu,",
+          "kind": "coach"
+        },
+        {
+          "t": 83.73,
+          "e": 83.73,
+          "text": "flu,",
+          "kind": "coach"
+        },
+        {
+          "t": 86.41,
+          "e": 87.09,
+          "text": "chew",
+          "kind": "target",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 91.24,
+          "e": 98.46,
+          "text": "E -W, pronounced as U, or J -U in IPA.",
+          "kind": "coach",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 100.54,
+          "e": 102.62,
+          "text": "for you,",
+          "kind": "coach"
+        },
+        {
+          "t": 104.48,
+          "e": 106.28,
+          "text": "for you,",
+          "kind": "coach"
+        },
+        {
+          "t": 108.2,
+          "e": 109.56,
+          "text": "for you,",
+          "kind": "coach"
+        },
+        {
+          "t": 112.35,
+          "e": 113.25,
+          "text": "slew",
+          "kind": "target",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 116.22,
+          "e": 116.22,
+          "text": "for you,",
+          "kind": "coach"
+        },
+        {
+          "t": 119.37,
+          "e": 125.13,
+          "text": "and note that S -E -W is an exception word, and",
+          "kind": "coach",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 125.13,
+          "e": 128.73,
+          "text": "it's pronounced the same as S -O. So...",
+          "kind": "coach",
+          "keys": [
+            "word-29"
+          ]
         }
       ]
     },
@@ -736,7 +1034,9 @@
       "pdfR2Key": "american-pronunciation/m073/pdf-04-part-three-oo-words.pdf",
       "audioR2Key": "american-pronunciation/m073/04-part-three-oo-words-powerpoint-audio-b.mp3",
       "audioTitle": "PART THREE OO WORDS POWERPOINT AUDIO B",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
         "approve",
@@ -786,394 +1086,870 @@
         "student",
         "sue",
         "super",
-        "swoop"
+        "swoop",
+        "through",
+        "to",
+        "too",
+        "tooth",
+        "tube",
+        "Tuesday",
+        "tulip",
+        "tuna",
+        "two",
+        "who",
+        "you",
+        "you’ll",
+        "youth",
+        "zoo"
       ],
       "practiceSentences": [],
-      "rawPreview": "“OO” /u/ Words\napprove\nballoon\nbloom\nblue\nboot\nbooze\nbroom\nchoose\nconclude\ncrew\ndo\ndoom\ndroop\ndues\nflu\nflute\nfood\nGoogle\ngoose\nhoop\nJune\nkangaroo\nloop\nloose\nlose\nLuke\nmood",
+      "rawPreview": "“OO” /u/ Words\napprove\nballoon\nbloom\nblue\nboot\nbooze\nbroom\nchoose\nconclude\ncrew\ndo\ndoom\ndroop\ndues\nflu\nflute\nfood\nGoogle\ngoose\nhoop\nJune\nkangaroo\nloop\nloose\nlose\nLuke\nmood\nmoon\nmove\nnews\nnoon",
       "audioSync": [
         {
           "t": 5.19,
-          "e": 9.11,
+          "e": 6.53,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 9.8,
-          "e": 13.72,
+          "t": 8.74,
+          "e": 10.23,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 14.41,
-          "e": 18.32,
+          "t": 26.36,
+          "e": 27.69,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 19.02,
-          "e": 22.93,
+          "t": 27.94,
+          "e": 28.93,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 23.62,
-          "e": 27.54,
+          "t": 29.31,
+          "e": 30.3,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 28.23,
-          "e": 32.15,
+          "t": 30.69,
+          "e": 31.67,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 32.84,
-          "e": 36.76,
+          "t": 32.06,
+          "e": 33.05,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 37.45,
-          "e": 41.37,
+          "t": 33.68,
+          "e": 34.01,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 42.06,
-          "e": 45.98,
+          "t": 34.04,
+          "e": 34.78,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 46.67,
-          "e": 50.58,
+          "t": 41.35,
+          "e": 41.59,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 51.28,
-          "e": 55.19,
+          "t": 41.62,
+          "e": 42.4,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 55.88,
-          "e": 59.8,
+          "t": 48.41,
+          "e": 49.6,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 60.49,
-          "e": 64.41,
+          "t": 49.85,
+          "e": 51.35,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 65.1,
-          "e": 69.02,
+          "t": 52.55,
+          "e": 54.05,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 69.71,
-          "e": 73.63,
+          "t": 55.51,
+          "e": 56.83,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 74.32,
-          "e": 78.24,
+          "t": 59.39,
+          "e": 60.83,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 78.93,
-          "e": 82.84,
+          "t": 63.63,
+          "e": 64.77,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 83.54,
-          "e": 87.45,
+          "t": 67.56,
+          "e": 69.65,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 88.14,
-          "e": 92.06,
+          "t": 70.96,
+          "e": 72.11,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 92.75,
-          "e": 96.67,
+          "t": 74.56,
+          "e": 75.54,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 97.36,
-          "e": 101.28,
+          "t": 78.06,
+          "e": 79.25,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 101.97,
-          "e": 105.89,
+          "t": 81.57,
+          "e": 83.08,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 106.58,
-          "e": 110.5,
+          "t": 92.98,
+          "e": 94.16,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 111.19,
-          "e": 115.1,
+          "t": 96.51,
+          "e": 97.55,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 115.8,
-          "e": 119.71,
+          "t": 106.75,
+          "e": 107.84,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 120.4,
-          "e": 124.32,
+          "t": 110.51,
+          "e": 111.61,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 125.01,
-          "e": 128.93,
+          "t": 117.52,
+          "e": 118.55,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 129.62,
-          "e": 133.54,
+          "t": 120.79,
+          "e": 121.89,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
         },
         {
-          "t": 134.23,
-          "e": 138.15,
+          "t": 127.89,
+          "e": 129.12,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 138.84,
-          "e": 142.75,
+          "t": 131.78,
+          "e": 132.78,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 143.45,
-          "e": 147.36,
+          "t": 138.79,
+          "e": 140.01,
           "keys": [
             "word-30"
           ],
           "tab": "practice"
         },
         {
-          "t": 148.05,
-          "e": 151.97,
+          "t": 142.42,
+          "e": 143.58,
           "keys": [
             "word-31"
           ],
           "tab": "practice"
         },
         {
-          "t": 152.66,
-          "e": 156.58,
+          "t": 143.83,
+          "e": 144.41,
           "keys": [
             "word-32"
           ],
           "tab": "practice"
         },
         {
-          "t": 157.27,
-          "e": 161.19,
+          "t": 144.63,
+          "e": 145.21,
           "keys": [
             "word-33"
           ],
           "tab": "practice"
         },
         {
-          "t": 161.88,
-          "e": 165.8,
+          "t": 145.43,
+          "e": 146.01,
           "keys": [
             "word-34"
           ],
           "tab": "practice"
         },
         {
-          "t": 166.49,
-          "e": 170.41,
+          "t": 146.23,
+          "e": 146.81,
           "keys": [
             "word-35"
           ],
           "tab": "practice"
         },
         {
-          "t": 171.1,
-          "e": 175.01,
+          "t": 147.03,
+          "e": 147.18,
           "keys": [
             "word-36"
           ],
           "tab": "practice"
         },
         {
-          "t": 175.71,
-          "e": 179.62,
+          "t": 147.07,
+          "e": 147.22,
           "keys": [
             "word-37"
           ],
           "tab": "practice"
         },
         {
-          "t": 180.31,
-          "e": 184.23,
+          "t": 147.11,
+          "e": 147.26,
           "keys": [
             "word-38"
           ],
           "tab": "practice"
         },
         {
-          "t": 184.92,
-          "e": 188.84,
+          "t": 147.15,
+          "e": 147.55,
           "keys": [
             "word-39"
           ],
           "tab": "practice"
         },
         {
-          "t": 189.53,
-          "e": 193.45,
+          "t": 149.53,
+          "e": 150.58,
           "keys": [
             "word-40"
           ],
           "tab": "practice"
         },
         {
-          "t": 194.14,
-          "e": 198.06,
+          "t": 152.99,
+          "e": 153.97,
           "keys": [
             "word-41"
           ],
           "tab": "practice"
         },
         {
-          "t": 198.75,
-          "e": 202.67,
+          "t": 154.22,
+          "e": 155.72,
           "keys": [
             "word-42"
           ],
           "tab": "practice"
         },
         {
-          "t": 203.36,
-          "e": 207.27,
+          "t": 156.64,
+          "e": 157.75,
           "keys": [
             "word-43"
           ],
           "tab": "practice"
         },
         {
-          "t": 207.97,
-          "e": 211.88,
+          "t": 157.78,
+          "e": 158.23,
           "keys": [
             "word-44"
           ],
           "tab": "practice"
         },
         {
-          "t": 212.57,
-          "e": 216.49,
+          "t": 161.14,
+          "e": 162.03,
           "keys": [
             "word-45"
           ],
           "tab": "practice"
         },
         {
-          "t": 217.18,
-          "e": 221.1,
+          "t": 172.69,
+          "e": 173.74,
           "keys": [
             "word-46"
           ],
           "tab": "practice"
         },
         {
-          "t": 221.79,
-          "e": 225.71,
+          "t": 176.38,
+          "e": 177.47,
           "keys": [
             "word-47"
           ],
           "tab": "practice"
+        },
+        {
+          "t": 179.75,
+          "e": 181.01,
+          "keys": [
+            "word-48"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 183.68,
+          "e": 184.59,
+          "keys": [
+            "word-49"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 191.24,
+          "e": 192.2,
+          "keys": [
+            "word-50"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 192.45,
+          "e": 193.09,
+          "keys": [
+            "word-51"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 193.34,
+          "e": 193.98,
+          "keys": [
+            "word-52"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 194.48,
+          "e": 195.96,
+          "keys": [
+            "word-53"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 196.21,
+          "e": 197.12,
+          "keys": [
+            "word-54"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 197.48,
+          "e": 198.39,
+          "keys": [
+            "word-55"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 198.99,
+          "e": 199.71,
+          "keys": [
+            "word-56"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 202.62,
+          "e": 203.44,
+          "keys": [
+            "word-57"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 213.73,
+          "e": 215.04,
+          "keys": [
+            "word-58"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 217.52,
+          "e": 218.79,
+          "keys": [
+            "word-59"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 221.49,
+          "e": 222.32,
+          "keys": [
+            "word-60"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 225.42,
+          "e": 226.4,
+          "keys": [
+            "word-61"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.88,
+          "e": 2.58,
+          "text": "In words,",
+          "kind": "intro"
+        },
+        {
+          "t": 5.57,
+          "e": 6.49,
+          "text": "approve",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 8.03,
+          "e": 10.23,
+          "text": "balloon",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 12.43,
+          "e": 13.69,
+          "text": "the loon,",
+          "kind": "coach"
+        },
+        {
+          "t": 16.06,
+          "e": 16.5,
+          "text": "the",
+          "kind": "coach"
+        },
+        {
+          "t": 19.22,
+          "e": 20.74,
+          "text": "loon,",
+          "kind": "coach"
+        },
+        {
+          "t": 26.44,
+          "e": 26.96,
+          "text": "the loon, the loon, the loon, the",
+          "kind": "coach",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 30.06,
+          "e": 30.4,
+          "text": "boot",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 33.52,
+          "e": 34.78,
+          "text": "conclude",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 41.58,
+          "e": 42.4,
+          "text": "do",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 48.22,
+          "e": 49.64,
+          "text": "doom",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 52.22,
+          "e": 52.86,
+          "text": "dues",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 55.68,
+          "e": 56.22,
+          "text": "flu",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 59.66,
+          "e": 60.02,
+          "text": "flute",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 64.9,
+          "e": 64.9,
+          "text": "flee,",
+          "kind": "coach"
+        },
+        {
+          "t": 67.79,
+          "e": 69.65,
+          "text": "Google",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 71.25,
+          "e": 71.81,
+          "text": "goose",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 74.82,
+          "e": 75.36,
+          "text": "hoop",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 78.65,
+          "e": 79.19,
+          "text": "June",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 93.67,
+          "e": 93.83,
+          "text": "loop",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 107.1,
+          "e": 107.26,
+          "text": "lose",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 110.71,
+          "e": 110.85,
+          "text": "Luke",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 114.15,
+          "e": 114.41,
+          "text": "Lou.",
+          "kind": "coach"
+        },
+        {
+          "t": 117.74,
+          "e": 118.22,
+          "text": "mood",
+          "kind": "target",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 120.9,
+          "e": 121.68,
+          "text": "moon",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 128.3,
+          "e": 128.56,
+          "text": "move",
+          "kind": "target",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 139.62,
+          "e": 139.64,
+          "text": "Ooh.",
+          "kind": "coach"
+        },
+        {
+          "t": 142.59,
+          "e": 143.25,
+          "text": "pool",
+          "kind": "target",
+          "keys": [
+            "word-31"
+          ]
+        },
+        {
+          "t": 146.3,
+          "e": 146.84,
+          "text": "room",
+          "kind": "target",
+          "keys": [
+            "word-35"
+          ]
+        },
+        {
+          "t": 149.88,
+          "e": 150.74,
+          "text": "shoot",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 153.47,
+          "e": 153.97,
+          "text": "soup",
+          "kind": "target",
+          "keys": [
+            "word-41"
+          ]
+        },
+        {
+          "t": 157.14,
+          "e": 157.88,
+          "text": "stoop",
+          "kind": "target",
+          "keys": [
+            "word-43"
+          ]
+        },
+        {
+          "t": 161.41,
+          "e": 162.01,
+          "text": "sue",
+          "kind": "target",
+          "keys": [
+            "word-45"
+          ]
+        },
+        {
+          "t": 173.02,
+          "e": 173.54,
+          "text": "super",
+          "kind": "target",
+          "keys": [
+            "word-46"
+          ]
+        },
+        {
+          "t": 176.62,
+          "e": 177.16,
+          "text": "swoop",
+          "kind": "target",
+          "keys": [
+            "word-47"
+          ]
+        },
+        {
+          "t": 191.6,
+          "e": 192.2,
+          "text": "too",
+          "kind": "target",
+          "keys": [
+            "word-50"
+          ]
+        },
+        {
+          "t": 194.48,
+          "e": 195.96,
+          "text": "Tuesday",
+          "kind": "target",
+          "keys": [
+            "word-53"
+          ]
+        },
+        {
+          "t": 199.26,
+          "e": 200.34,
+          "text": "two",
+          "kind": "target",
+          "keys": [
+            "word-56"
+          ]
+        },
+        {
+          "t": 214.2,
+          "e": 215.04,
+          "text": "you",
+          "kind": "target",
+          "keys": [
+            "word-58"
+          ]
+        },
+        {
+          "t": 217.82,
+          "e": 218.86,
+          "text": "you’ll",
+          "kind": "target",
+          "keys": [
+            "word-59"
+          ]
+        },
+        {
+          "t": 221.72,
+          "e": 222.22,
+          "text": "youth",
+          "kind": "target",
+          "keys": [
+            "word-60"
+          ]
         }
       ]
     },
@@ -1183,916 +1959,1101 @@
       "pdfR2Key": "american-pronunciation/m073/pdf-05-part-three-oo-phrases.pdf",
       "audioR2Key": "american-pronunciation/m073/05-part-three-oo-phrases.mp3",
       "audioTitle": "PART THREE OO PHRASES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: ২–৩ শব্দের ছোট ফ্রেজ একসাথে জড়তা ছাড়া আমেরিকান ফ্লো-তে বলা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "bamboo",
-          "right": "shoes"
-        },
-        {
-          "left": "beef",
-          "right": "stew"
-        },
-        {
-          "left": "birthday",
-          "right": "balloon"
-        },
-        {
-          "left": "blooming",
-          "right": "flowers"
-        },
-        {
-          "left": "blue",
-          "right": "moon"
-        },
-        {
-          "left": "chewing",
-          "right": "gum"
-        },
-        {
-          "left": "chicken",
-          "right": "coop"
-        },
-        {
-          "left": "choose",
-          "right": "Google"
-        },
-        {
-          "left": "cool",
-          "right": "pool"
-        },
-        {
-          "left": "crude",
-          "right": "attitude"
-        },
-        {
-          "left": "cruel",
-          "right": "duel"
-        },
-        {
-          "left": "dirty",
-          "right": "boots"
-        },
-        {
-          "left": "flower",
-          "right": "bloom"
-        },
-        {
-          "left": "fruit",
-          "right": "juice"
-        },
-        {
-          "left": "full",
-          "right": "moon"
-        },
-        {
-          "left": "good",
-          "right": "afternoon"
-        },
-        {
-          "left": "good",
-          "right": "food"
-        },
-        {
-          "left": "good",
-          "right": "mood"
-        },
-        {
-          "left": "good",
-          "right": "move"
-        },
-        {
-          "left": "growing",
-          "right": "roots"
-        },
-        {
-          "left": "hula",
-          "right": "hoop"
-        },
-        {
-          "left": "loose",
-          "right": "goose"
-        },
-        {
-          "left": "new",
-          "right": "flute"
-        },
-        {
-          "left": "new",
-          "right": "goose"
-        },
-        {
-          "left": "new",
-          "right": "room"
-        },
-        {
-          "left": "new",
-          "right": "shoes"
-        },
-        {
-          "left": "new",
-          "right": "students"
-        },
-        {
-          "left": "old",
-          "right": "news"
-        },
-        {
-          "left": "rude",
-          "right": "dude"
-        },
-        {
-          "left": "student",
-          "right": "room"
-        },
-        {
-          "left": "sugar",
-          "right": "substitute"
-        },
-        {
-          "left": "super",
-          "right": "cool"
-        },
-        {
-          "left": "super",
-          "right": "value"
-        },
-        {
-          "left": "thank",
-          "right": "you"
-        },
-        {
-          "left": "zoom",
-          "right": "lens"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "approve",
-        "your",
-        "review",
-        "bamboo",
-        "shoes",
-        "beef",
-        "stew",
-        "birthday",
-        "balloon",
-        "blooming",
-        "flowers",
-        "blue",
-        "moon",
-        "check",
-        "out",
-        "YouTube",
-        "chewing",
-        "gum",
-        "chicken",
-        "coop",
-        "choose",
-        "Google",
-        "cool",
-        "pool",
-        "crude",
-        "attitude",
-        "cruel",
-        "duel",
-        "cut",
-        "the",
-        "coupon",
-        "dirty",
-        "boots",
-        "do",
-        "homework",
-        "flower",
-        "bloom",
-        "fruit",
-        "juice",
-        "loop",
-        "cereal",
-        "full",
-        "good",
-        "afternoon",
-        "food",
-        "mood",
-        "move",
-        "growing"
+        "Round lips with the back of your tongue raised up",
+        "approve your review",
+        "bamboo shoes",
+        "beef stew",
+        "birthday balloon",
+        "blooming flowers",
+        "blue moon",
+        "check out YouTube",
+        "chewing gum",
+        "chicken coop",
+        "choose Google",
+        "cool pool",
+        "crude attitude",
+        "cruel duel",
+        "cut the coupon",
+        "dirty boots",
+        "do your homework",
+        "flower bloom",
+        "fruit juice",
+        "fruit loop cereal",
+        "full moon",
+        "good afternoon",
+        "good food",
+        "good mood",
+        "good move",
+        "growing roots",
+        "hula hoop",
+        "in June",
+        "it’s a fluke",
+        "loop de loop",
+        "loose goose",
+        "lose the group",
+        "lose your keys",
+        "Luke’s in the pool",
+        "new flute",
+        "new goose",
+        "new room",
+        "new shoes",
+        "new students",
+        "old news",
+        "prove to you",
+        "remove the tube",
+        "resume being rude",
+        "rude dude",
+        "schoolroom",
+        "scoop the soup",
+        "see you soon",
+        "soupspoon",
+        "spoon of sugar",
+        "student room",
+        "sugar substitute",
+        "super cool",
+        "super value",
+        "thank you",
+        "through the roof",
+        "through the tube",
+        "to the zoo",
+        "truth and lies",
+        "tune your music",
+        "two new rooms",
+        "two new suits",
+        "zoom lens"
       ],
       "practiceSentences": [
-        "Round lips with the back of your tongue raised up"
+        "who are you?"
       ],
-      "rawPreview": "“OO” /u/ Phrases\nRound lips with the back of your tongue raised up\napprove your review\nbamboo shoes\nbeef stew\nbirthday balloon\nblooming flowers\nblue moon\ncheck out YouTube\nchewing gum\nchicken coop\nchoose Google\ncool pool\ncrude attitude\ncruel duel\ncut the coupon\ndirty boots\ndo your homework\nflower bloom\nfruit juice\nfruit loop cereal\nfull moon\ngood afternoon\ngood food\ngood mood\ngood move\ngrowing roots\nhula hoop",
+      "rawPreview": "“OO” /u/ Phrases\nRound lips with the back of your tongue raised up\napprove your review\nbamboo shoes\nbeef stew\nbirthday balloon\nblooming flowers\nblue moon\ncheck out YouTube\nchewing gum\nchicken coop\nchoose Google\ncool pool\ncrude attitude\ncruel duel\ncut the coupon\ndirty boots\ndo your homework\nflower bloom\nfruit juice\nfruit loop cereal\nfull moon\ngood afternoon\ngood food\ngood mood\ngood move\ngrowing roots\nhula hoop\nin June\nit’s a fluke\nloop de loop\nloose goose",
       "audioSync": [
         {
-          "t": 2.3,
-          "e": 5.62,
-          "keys": [
-            "pair-0-left",
-            "word-3"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 6.21,
-          "e": 9.53,
-          "keys": [
-            "pair-0-right",
-            "word-4"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 10.11,
-          "e": 13.43,
-          "keys": [
-            "pair-1-left",
-            "word-5"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 14.02,
-          "e": 17.34,
-          "keys": [
-            "pair-1-right",
-            "word-6"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 17.93,
-          "e": 21.25,
-          "keys": [
-            "pair-2-left",
-            "word-7"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 21.83,
-          "e": 25.16,
-          "keys": [
-            "pair-2-right",
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 25.74,
-          "e": 29.06,
-          "keys": [
-            "pair-3-left",
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 29.65,
-          "e": 32.97,
-          "keys": [
-            "pair-3-right",
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 33.56,
-          "e": 36.88,
-          "keys": [
-            "pair-4-left",
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 37.46,
-          "e": 40.78,
-          "keys": [
-            "pair-4-right",
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 41.37,
-          "e": 44.69,
-          "keys": [
-            "pair-5-left",
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 45.28,
-          "e": 48.6,
-          "keys": [
-            "pair-5-right",
-            "word-17"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 49.18,
-          "e": 52.5,
-          "keys": [
-            "pair-6-left",
-            "word-18"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 53.09,
-          "e": 56.41,
-          "keys": [
-            "pair-6-right",
-            "word-19"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 57.0,
-          "e": 60.32,
-          "keys": [
-            "pair-7-left",
-            "word-20"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 60.9,
-          "e": 64.22,
-          "keys": [
-            "pair-7-right",
-            "word-21"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 64.81,
-          "e": 68.13,
-          "keys": [
-            "pair-8-left",
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 68.72,
-          "e": 72.04,
-          "keys": [
-            "pair-8-right",
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 72.62,
-          "e": 75.95,
-          "keys": [
-            "pair-9-left",
-            "word-24"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 76.53,
-          "e": 79.85,
-          "keys": [
-            "pair-9-right",
-            "word-25"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 80.44,
-          "e": 83.76,
-          "keys": [
-            "pair-10-left",
-            "word-26"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 84.34,
-          "e": 87.67,
-          "keys": [
-            "pair-10-right",
-            "word-27"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 88.25,
-          "e": 91.57,
-          "keys": [
-            "pair-11-left",
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 92.16,
-          "e": 95.48,
-          "keys": [
-            "pair-11-right",
-            "word-32"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 96.07,
-          "e": 99.39,
-          "keys": [
-            "pair-12-left",
-            "word-35"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 99.97,
-          "e": 103.29,
-          "keys": [
-            "pair-12-right",
-            "word-36"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 103.88,
-          "e": 107.2,
-          "keys": [
-            "pair-13-left",
-            "word-37"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 107.79,
-          "e": 111.11,
-          "keys": [
-            "pair-13-right",
-            "word-38"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 111.69,
-          "e": 115.01,
-          "keys": [
-            "pair-14-left",
-            "word-41"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 115.6,
-          "e": 118.92,
-          "keys": [
-            "pair-14-right",
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 119.51,
-          "e": 122.83,
-          "keys": [
-            "pair-15-left",
-            "word-42"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 123.41,
-          "e": 126.73,
-          "keys": [
-            "pair-15-right",
-            "word-43"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 127.32,
-          "e": 130.64,
-          "keys": [
-            "pair-16-left",
-            "word-42"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 131.23,
-          "e": 134.55,
-          "keys": [
-            "pair-16-right",
-            "word-44"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 135.13,
-          "e": 138.46,
-          "keys": [
-            "pair-17-left",
-            "word-42"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 139.04,
-          "e": 142.36,
-          "keys": [
-            "pair-17-right",
-            "word-45"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 142.95,
-          "e": 146.27,
-          "keys": [
-            "pair-18-left",
-            "word-42"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 146.86,
-          "e": 150.18,
-          "keys": [
-            "pair-18-right",
-            "word-46"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 150.76,
-          "e": 154.08,
-          "keys": [
-            "pair-19-left",
-            "word-47"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 154.67,
-          "e": 157.99,
-          "keys": [
-            "pair-19-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 158.58,
-          "e": 161.9,
-          "keys": [
-            "pair-20-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 162.48,
-          "e": 165.8,
-          "keys": [
-            "pair-20-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 166.39,
-          "e": 169.71,
-          "keys": [
-            "pair-21-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 170.3,
-          "e": 173.62,
-          "keys": [
-            "pair-21-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 174.2,
-          "e": 177.52,
-          "keys": [
-            "pair-22-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 178.11,
-          "e": 181.43,
-          "keys": [
-            "pair-22-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 182.02,
-          "e": 185.34,
-          "keys": [
-            "pair-23-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 185.92,
-          "e": 189.25,
-          "keys": [
-            "pair-23-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 189.83,
-          "e": 193.15,
-          "keys": [
-            "pair-24-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 193.74,
-          "e": 197.06,
-          "keys": [
-            "pair-24-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 197.65,
-          "e": 200.97,
-          "keys": [
-            "pair-25-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 201.55,
-          "e": 204.87,
-          "keys": [
-            "pair-25-right",
-            "word-4"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 205.46,
-          "e": 208.78,
-          "keys": [
-            "pair-26-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 209.37,
-          "e": 212.69,
-          "keys": [
-            "pair-26-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 213.27,
-          "e": 216.59,
-          "keys": [
-            "pair-27-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 217.18,
-          "e": 220.5,
-          "keys": [
-            "pair-27-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 221.09,
-          "e": 224.41,
-          "keys": [
-            "pair-28-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 224.99,
-          "e": 228.31,
-          "keys": [
-            "pair-28-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 228.9,
-          "e": 232.22,
-          "keys": [
-            "pair-29-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 232.81,
-          "e": 236.13,
-          "keys": [
-            "pair-29-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 236.71,
-          "e": 240.04,
-          "keys": [
-            "pair-30-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 240.62,
-          "e": 243.94,
-          "keys": [
-            "pair-30-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 244.53,
-          "e": 247.85,
-          "keys": [
-            "pair-31-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 248.44,
-          "e": 251.76,
-          "keys": [
-            "pair-31-right",
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 252.34,
-          "e": 255.66,
-          "keys": [
-            "pair-32-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 256.25,
-          "e": 259.57,
-          "keys": [
-            "pair-32-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 260.16,
-          "e": 263.48,
-          "keys": [
-            "pair-33-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 264.06,
-          "e": 267.38,
-          "keys": [
-            "pair-33-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 267.97,
-          "e": 271.29,
-          "keys": [
-            "pair-34-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 271.88,
-          "e": 275.2,
-          "keys": [
-            "pair-34-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 275.78,
-          "e": 279.1,
+          "t": 3.63,
+          "e": 4.93,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 279.69,
-          "e": 283.01,
+          "t": 9.41,
+          "e": 11.64,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 283.6,
-          "e": 286.92,
+          "t": 15.66,
+          "e": 19.71,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 287.5,
-          "e": 290.82,
+          "t": 21.44,
+          "e": 22.96,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 26.59,
+          "e": 28.16,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 32.23,
+          "e": 35.99,
+          "keys": [
+            "word-5"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 37.78,
+          "e": 39.3,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 43.47,
+          "e": 47.12,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 49.0,
+          "e": 50.17,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 54.09,
+          "e": 58.15,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 59.11,
+          "e": 60.74,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 65.01,
+          "e": 66.24,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 70.32,
+          "e": 74.04,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 76.27,
+          "e": 77.68,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 291.41,
-          "e": 294.73,
+          "t": 81.52,
+          "e": 83.0,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 295.32,
-          "e": 298.64,
+          "t": 87.13,
+          "e": 88.6,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 299.22,
-          "e": 302.55,
+          "t": 92.55,
+          "e": 93.98,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 97.61,
+          "e": 101.84,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 102.7,
+          "e": 104.03,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 107.46,
+          "e": 111.48,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 113.19,
+          "e": 114.49,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 117.98,
+          "e": 119.34,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 122.55,
+          "e": 123.29,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 123.32,
+          "e": 123.96,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.65,
+          "e": 131.32,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 132.4,
+          "e": 134.0,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 137.99,
+          "e": 139.92,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 148.75,
+          "e": 150.0,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 153.58,
+          "e": 154.96,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 303.13,
-          "e": 306.45,
+          "t": 158.52,
+          "e": 159.92,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 307.04,
-          "e": 310.36,
+          "t": 163.47,
+          "e": 164.15,
           "keys": [
             "word-30"
           ],
           "tab": "practice"
         },
         {
-          "t": 310.95,
-          "e": 314.27,
+          "t": 164.18,
+          "e": 167.68,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 173.84,
+          "e": 177.54,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 180.02,
+          "e": 181.71,
           "keys": [
             "word-33"
           ],
           "tab": "practice"
         },
         {
-          "t": 314.85,
-          "e": 318.17,
+          "t": 185.25,
+          "e": 186.92,
           "keys": [
             "word-34"
           ],
           "tab": "practice"
         },
         {
-          "t": 318.76,
-          "e": 322.08,
+          "t": 189.72,
+          "e": 191.41,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 191.66,
+          "e": 193.16,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 194.88,
+          "e": 198.65,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.96,
+          "e": 206.78,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 210.53,
+          "e": 211.97,
           "keys": [
             "word-39"
           ],
           "tab": "practice"
         },
         {
-          "t": 322.67,
-          "e": 325.99,
+          "t": 215.36,
+          "e": 217.18,
           "keys": [
             "word-40"
           ],
           "tab": "practice"
         },
         {
-          "t": 326.57,
-          "e": 329.89,
+          "t": 220.31,
+          "e": 222.4,
           "keys": [
-            "sent-0"
+            "word-41"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 225.93,
+          "e": 227.31,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 227.34,
+          "e": 230.84,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 232.18,
+          "e": 233.65,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 242.18,
+          "e": 243.66,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 247.56,
+          "e": 248.38,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 248.41,
+          "e": 249.09,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 252.48,
+          "e": 256.76,
+          "keys": [
+            "word-48"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 262.07,
+          "e": 263.68,
+          "keys": [
+            "word-49"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 266.76,
+          "e": 268.51,
+          "keys": [
+            "word-50"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 272.11,
+          "e": 273.49,
+          "keys": [
+            "word-51"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 277.18,
+          "e": 278.75,
+          "keys": [
+            "word-52"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 282.7,
+          "e": 283.88,
+          "keys": [
+            "word-53"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 286.61,
+          "e": 288.11,
+          "keys": [
+            "word-54"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 291.38,
+          "e": 293.14,
+          "keys": [
+            "word-55"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 297.09,
+          "e": 298.52,
+          "keys": [
+            "word-56"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 302.42,
+          "e": 304.3,
+          "keys": [
+            "word-57"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 308.2,
+          "e": 309.93,
+          "keys": [
+            "word-58"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 319.39,
+          "e": 319.8,
+          "keys": [
+            "word-59"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 319.83,
+          "e": 323.33,
+          "keys": [
+            "word-60"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 329.08,
+          "e": 330.48,
+          "keys": [
+            "word-61"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.94,
+          "e": 6.62,
+          "text": "Round lips with the back of your tongue raised up",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 9.8,
+          "e": 11.64,
+          "text": "approve your review",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 16.21,
+          "e": 17.61,
+          "text": "bamboo shoes",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 22.18,
+          "e": 23.02,
+          "text": "beef stew",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 26.82,
+          "e": 28.16,
+          "text": "birthday balloon",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 32.49,
+          "e": 33.97,
+          "text": "blooming flowers",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 38.19,
+          "e": 39.39,
+          "text": "blue moon",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 43.62,
+          "e": 44.98,
+          "text": "check out YouTube",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 49.38,
+          "e": 50.52,
+          "text": "chewing gum",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 54.65,
+          "e": 55.51,
+          "text": "chicken coop",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 59.3,
+          "e": 61.4,
+          "text": "choose Google",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 65.69,
+          "e": 66.21,
+          "text": "cool pool",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 70.54,
+          "e": 72.02,
+          "text": "crude attitude",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 76.77,
+          "e": 77.65,
+          "text": "cruel duel",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 81.63,
+          "e": 82.79,
+          "text": "cut the coupon",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 87.88,
+          "e": 88.56,
+          "text": "dirty boots",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 92.98,
+          "e": 93.94,
+          "text": "do your homework",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 98.34,
+          "e": 99.04,
+          "text": "flower bloom",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 103.3,
+          "e": 104.02,
+          "text": "fruit juice",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 107.98,
+          "e": 109.46,
+          "text": "fruit loop cereal",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 113.77,
+          "e": 114.39,
+          "text": "full moon",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 122.68,
+          "e": 123.96,
+          "text": "good mood",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 127.82,
+          "e": 129.2,
+          "text": "good move",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 132.58,
+          "e": 133.94,
+          "text": "growing roots",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 137.21,
+          "e": 138.81,
+          "text": "hula hoop",
+          "kind": "target",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 143.45,
+          "e": 144.95,
+          "text": "Rulahoop",
+          "kind": "coach"
+        },
+        {
+          "t": 148.5,
+          "e": 150.0,
+          "text": "in June",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 153.8,
+          "e": 154.96,
+          "text": "it’s a fluke",
+          "kind": "target",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 159.42,
+          "e": 159.92,
+          "text": "loop de loop",
+          "kind": "target",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 163.76,
+          "e": 164.92,
+          "text": "lose the group",
+          "kind": "target",
+          "keys": [
+            "word-31"
+          ]
+        },
+        {
+          "t": 168.8,
+          "e": 170.16,
+          "text": "Loose the group.",
+          "kind": "coach"
+        },
+        {
+          "t": 174.04,
+          "e": 175.7,
+          "text": "lose your keys",
+          "kind": "target",
+          "keys": [
+            "word-32"
+          ]
+        },
+        {
+          "t": 180.27,
+          "e": 181.71,
+          "text": "Luke’s in the pool",
+          "kind": "target",
+          "keys": [
+            "word-33"
+          ]
+        },
+        {
+          "t": 185.5,
+          "e": 186.92,
+          "text": "new flute",
+          "kind": "target",
+          "keys": [
+            "word-34"
+          ]
+        },
+        {
+          "t": 189.94,
+          "e": 191.36,
+          "text": "new goose",
+          "kind": "target",
+          "keys": [
+            "word-35"
+          ]
+        },
+        {
+          "t": 195.15,
+          "e": 195.83,
+          "text": "new shoes",
+          "kind": "target",
+          "keys": [
+            "word-37"
+          ]
+        },
+        {
+          "t": 199.42,
+          "e": 201.28,
+          "text": "rue. shoes.",
+          "kind": "coach"
+        },
+        {
+          "t": 205.97,
+          "e": 206.47,
+          "text": "new students",
+          "kind": "target",
+          "keys": [
+            "word-38"
+          ]
+        },
+        {
+          "t": 210.83,
+          "e": 211.95,
+          "text": "old news",
+          "kind": "target",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 215.84,
+          "e": 217.18,
+          "text": "prove to you",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 220.64,
+          "e": 222.4,
+          "text": "remove the tube",
+          "kind": "target",
+          "keys": [
+            "word-41"
+          ]
+        },
+        {
+          "t": 226.3,
+          "e": 228.04,
+          "text": "resume being rude",
+          "kind": "target",
+          "keys": [
+            "word-42"
+          ]
+        },
+        {
+          "t": 232.71,
+          "e": 233.55,
+          "text": "schoolroom",
+          "kind": "target",
+          "keys": [
+            "word-44"
+          ]
+        },
+        {
+          "t": 243.12,
+          "e": 243.66,
+          "text": "scoop the soup",
+          "kind": "target",
+          "keys": [
+            "word-45"
+          ]
+        },
+        {
+          "t": 248.41,
+          "e": 249.09,
+          "text": "soupspoon",
+          "kind": "target",
+          "keys": [
+            "word-47"
+          ]
+        },
+        {
+          "t": 253.2,
+          "e": 254.08,
+          "text": "spoon of sugar",
+          "kind": "target",
+          "keys": [
+            "word-48"
+          ]
+        },
+        {
+          "t": 258.15,
+          "e": 259.05,
+          "text": "One of sugar.",
+          "kind": "coach"
+        },
+        {
+          "t": 263.04,
+          "e": 263.68,
+          "text": "student room",
+          "kind": "target",
+          "keys": [
+            "word-49"
+          ]
+        },
+        {
+          "t": 267.29,
+          "e": 268.09,
+          "text": "sugar substitute",
+          "kind": "target",
+          "keys": [
+            "word-50"
+          ]
+        },
+        {
+          "t": 272.9,
+          "e": 273.44,
+          "text": "super cool",
+          "kind": "target",
+          "keys": [
+            "word-51"
+          ]
+        },
+        {
+          "t": 276.83,
+          "e": 278.61,
+          "text": "super value",
+          "kind": "target",
+          "keys": [
+            "word-52"
+          ]
+        },
+        {
+          "t": 282.82,
+          "e": 283.88,
+          "text": "thank you",
+          "kind": "target",
+          "keys": [
+            "word-53"
+          ]
+        },
+        {
+          "t": 287.25,
+          "e": 288.11,
+          "text": "through the roof",
+          "kind": "target",
+          "keys": [
+            "word-54"
+          ]
+        },
+        {
+          "t": 292.44,
+          "e": 293.14,
+          "text": "through the tube",
+          "kind": "target",
+          "keys": [
+            "word-55"
+          ]
+        },
+        {
+          "t": 297.24,
+          "e": 298.52,
+          "text": "to the zoo",
+          "kind": "target",
+          "keys": [
+            "word-56"
+          ]
+        },
+        {
+          "t": 302.76,
+          "e": 304.3,
+          "text": "truth and lies",
+          "kind": "target",
+          "keys": [
+            "word-57"
+          ]
+        },
+        {
+          "t": 309.05,
+          "e": 309.65,
+          "text": "tune your music",
+          "kind": "target",
+          "keys": [
+            "word-58"
+          ]
+        },
+        {
+          "t": 319.73,
+          "e": 320.77,
+          "text": "two new suits",
+          "kind": "target",
+          "keys": [
+            "word-60"
+          ]
+        },
+        {
+          "t": 325.29,
+          "e": 326.31,
+          "text": "Who are you?",
+          "kind": "coach"
+        },
+        {
+          "t": 329.77,
+          "e": 330.33,
+          "text": "zoom lens",
+          "kind": "target",
+          "keys": [
+            "word-61"
+          ]
         }
       ]
     },
@@ -2102,20 +3063,20 @@
       "pdfR2Key": "american-pronunciation/m073/pdf-06-part-three-oo-sentences.pdf",
       "audioR2Key": "american-pronunciation/m073/06-part-three-oo-sentences.mp3",
       "audioTitle": "PART THREE OO SENTENCES",
-      "rules": [],
-      "minimalPairs": [],
-      "practiceWords": [
-        "See",
-        "you",
-        "very",
-        "soon",
-        "Have",
-        "great",
-        "afternoon"
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: পূর্ণ বাক্যের ভেতর এই ধ্বনিটি ব্যবহার করে স্বাভাবিক গতি ও সুরে কথা বলা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [
+        "The soup spoon was replaced with a scoop"
       ],
+      "rulesBn": [
+        "আমরা বাংলা ভাষার প্রভাবে মূল ধ্বনির বদলে অন্য সহজ ধ্বনি (যেমন TH-এর বদলে D বা T) বলে ফেলি—এখানে সেটি সংশোধন করা হবে।"
+      ],
+      "minimalPairs": [],
+      "practiceWords": [],
       "practiceSentences": [
         "I’ll prove it to you",
         "Did you get a new flute?",
+        "See you very soon",
+        "Have a great afternoon",
         "I think I’ll choose the goose",
         "He got a brand new blue suit",
         "That song was through the roof!",
@@ -2126,7 +3087,6 @@
         "The truth will be viewed through lies",
         "I’ll prove to you that Luke’s still in the pool",
         "That’s a super value for tickets to the zoo",
-        "The soup spoon was replaced with a scoop",
         "There’s never boring news in the newsroom",
         "The kangaroo looked at the blue moon",
         "She looks crude with that ruby in her tooth",
@@ -2144,203 +3104,441 @@
       "audioSync": [
         {
           "t": 5.15,
-          "e": 14.09,
+          "e": 6.72,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 15.67,
-          "e": 24.62,
+          "t": 6.75,
+          "e": 10.95,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 26.2,
-          "e": 35.14,
+          "t": 19.24,
+          "e": 21.44,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 36.72,
-          "e": 45.66,
+          "t": 25.75,
+          "e": 29.31,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 47.24,
-          "e": 56.19,
+          "t": 29.56,
+          "e": 31.06,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 57.77,
-          "e": 66.71,
+          "t": 33.23,
+          "e": 39.28,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 68.29,
-          "e": 77.23,
+          "t": 48.69,
+          "e": 50.37,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 78.81,
-          "e": 87.76,
+          "t": 50.4,
+          "e": 54.6,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 89.34,
-          "e": 98.28,
+          "t": 66.07,
+          "e": 69.27,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 99.86,
-          "e": 108.8,
+          "t": 74.76,
+          "e": 77.46,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 110.38,
-          "e": 119.33,
+          "t": 82.94,
+          "e": 85.57,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 120.91,
-          "e": 129.85,
+          "t": 92.59,
+          "e": 93.57,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 131.43,
-          "e": 140.37,
+          "t": 93.6,
+          "e": 100.6,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 141.95,
-          "e": 150.9,
+          "t": 114.3,
+          "e": 120.67,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
         },
         {
-          "t": 152.47,
-          "e": 161.42,
+          "t": 133.39,
+          "e": 135.58,
           "keys": [
             "sent-14"
           ],
           "tab": "sentences"
         },
         {
-          "t": 163.0,
-          "e": 171.94,
+          "t": 135.61,
+          "e": 140.51,
           "keys": [
             "sent-15"
           ],
           "tab": "sentences"
         },
         {
-          "t": 173.52,
-          "e": 182.47,
+          "t": 143.86,
+          "e": 147.3,
           "keys": [
             "sent-16"
           ],
           "tab": "sentences"
         },
         {
-          "t": 184.04,
-          "e": 192.99,
+          "t": 164.77,
+          "e": 169.23,
           "keys": [
             "sent-17"
           ],
           "tab": "sentences"
         },
         {
-          "t": 194.57,
-          "e": 203.51,
+          "t": 178.23,
+          "e": 182.56,
           "keys": [
             "sent-18"
           ],
           "tab": "sentences"
         },
         {
-          "t": 205.09,
-          "e": 214.04,
+          "t": 190.59,
+          "e": 194.12,
           "keys": [
             "sent-19"
           ],
           "tab": "sentences"
         },
         {
-          "t": 215.61,
-          "e": 224.56,
+          "t": 203.09,
+          "e": 206.12,
           "keys": [
             "sent-20"
           ],
           "tab": "sentences"
         },
         {
-          "t": 226.14,
-          "e": 235.08,
+          "t": 206.15,
+          "e": 213.85,
           "keys": [
             "sent-21"
           ],
           "tab": "sentences"
         },
         {
-          "t": 236.66,
-          "e": 245.61,
+          "t": 213.88,
+          "e": 221.56,
           "keys": [
             "sent-22"
           ],
           "tab": "sentences"
         },
         {
-          "t": 247.18,
-          "e": 256.13,
+          "t": 239.2,
+          "e": 244.12,
           "keys": [
             "sent-23"
           ],
           "tab": "sentences"
         },
         {
-          "t": 257.71,
-          "e": 266.65,
+          "t": 250.82,
+          "e": 254.23,
           "keys": [
             "sent-24"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 264.18,
+          "e": 268.23,
+          "keys": [
+            "sent-25"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.04,
+          "e": 2.76,
+          "text": "Ooh, in sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 5.51,
+          "e": 7.67,
+          "text": "I’ll prove it to you",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 12.12,
+          "e": 14.22,
+          "text": "Did you get a new flute?",
+          "kind": "coach"
+        },
+        {
+          "t": 19.48,
+          "e": 21.4,
+          "text": "See you very soon",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 25.81,
+          "e": 27.61,
+          "text": "Have a great afternoon",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 33.64,
+          "e": 35.24,
+          "text": "He got a brand new blue suit",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 40.1,
+          "e": 42.66,
+          "text": "He got a brand new blue suit.",
+          "kind": "coach"
+        },
+        {
+          "t": 48.8,
+          "e": 51.06,
+          "text": "That song was through the roof!",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 57.66,
+          "e": 59.88,
+          "text": "The flowers are blooming in June.",
+          "kind": "coach"
+        },
+        {
+          "t": 66.27,
+          "e": 69.27,
+          "text": "Luke, your right boot is chewed up",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 75.14,
+          "e": 77.46,
+          "text": "Remove the students from the room",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 82.97,
+          "e": 85.57,
+          "text": "Thank you and see you again soon!",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 92.7,
+          "e": 95.96,
+          "text": "I’ll prove to you that Luke’s still in the pool",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 103.2,
+          "e": 107.04,
+          "text": "I'll prove to you that Luke is still in the pool.",
+          "kind": "coach"
+        },
+        {
+          "t": 114.37,
+          "e": 118.19,
+          "text": "That’s a super value for tickets to the zoo",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 123.81,
+          "e": 126.61,
+          "text": "The soup spoon was replaced with a scoop.",
+          "kind": "coach"
+        },
+        {
+          "t": 133.67,
+          "e": 136.87,
+          "text": "There’s never boring news in the newsroom",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 144.11,
+          "e": 147.45,
+          "text": "She looks crude with that ruby in her tooth",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 154.64,
+          "e": 157.66,
+          "text": "Screwd with that ruby in her tooth,",
+          "kind": "coach"
+        },
+        {
+          "t": 165.05,
+          "e": 169.23,
+          "text": "Lou’s new blue shoes were covered in glue",
+          "kind": "target",
+          "keys": [
+            "sent-17"
+          ]
+        },
+        {
+          "t": 178.8,
+          "e": 182.56,
+          "text": "I refuse to listen to music played on a flute",
+          "kind": "target",
+          "keys": [
+            "sent-18"
+          ]
+        },
+        {
+          "t": 190.9,
+          "e": 193.96,
+          "text": "You can produce the new tune in my studio",
+          "kind": "target",
+          "keys": [
+            "sent-19"
+          ]
+        },
+        {
+          "t": 203.19,
+          "e": 206.55,
+          "text": "The scoop and broom are useful at the zoo",
+          "kind": "target",
+          "keys": [
+            "sent-20"
+          ]
+        },
+        {
+          "t": 213.18,
+          "e": 216.9,
+          "text": "Why do they use gloomy colors in this room?",
+          "kind": "target",
+          "keys": [
+            "sent-22"
+          ]
+        },
+        {
+          "t": 225.53,
+          "e": 229.33,
+          "text": "Why do they use gloomy colors in this room?",
+          "kind": "coach"
+        },
+        {
+          "t": 239.22,
+          "e": 242.66,
+          "text": "The students watched YouTube with their tutor",
+          "kind": "target",
+          "keys": [
+            "sent-23"
+          ]
+        },
+        {
+          "t": 250.92,
+          "e": 254.28,
+          "text": "I don’t need proof that you’re telling me the truth",
+          "kind": "target",
+          "keys": [
+            "sent-24"
+          ]
+        },
+        {
+          "t": 264.64,
+          "e": 268.0,
+          "text": "Who was that rude guy who made the crude comments?",
+          "kind": "target",
+          "keys": [
+            "sent-25"
+          ]
         }
       ]
     }

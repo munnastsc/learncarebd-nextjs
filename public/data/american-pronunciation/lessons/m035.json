@@ -16,7 +16,17 @@
       "pdfR2Key": "american-pronunciation/m035/pdf-01-part-two-ed-in-past-tense-lesson.pdf",
       "audioR2Key": "american-pronunciation/m035/01-part-two-ed-in-past-tense-lesson-power-point-audio.mp3",
       "audioTitle": "PART TWO ED IN PAST TENSE LESSON POWER POINT AUDIO",
-      "rules": [],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [
+        "Pronunciation of –ED pronounced as /t/ When? After VOICELESS sounds.",
+        "Pronunciation of –ED pronounced as /d/ When? After VOICED sounds.",
+        "Pronunciation of –ED pronounced as /Id/"
+      ],
+      "rulesBn": [
+        "Voiceless ধ্বনিতে গলার ভোকাল কর্ড কাঁপবে না—শুধু মুখ দিয়ে বাতাস বের হবে।",
+        "Voiced ধ্বনিতে গলায় হাত দিলে স্পষ্ট কম্পন (Vibration) অনুভব করবেন।",
+        "ED WORDS নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
+      ],
       "minimalPairs": [],
       "practiceWords": [
         "typed",
@@ -66,458 +76,1298 @@
         "posed",
         "grabbed",
         "bobbed",
-        "robbed"
+        "robbed",
+        "banged",
+        "belonged",
+        "wronged",
+        "All",
+        "vowels",
+        "obeyed",
+        "shooed",
+        "agreed",
+        "voted",
+        "waited",
+        "wanted",
+        "minded",
+        "sounded",
+        "demanded"
       ],
       "practiceSentences": [
-        "Pronunciation of –ED pronounced as /t/",
-        "When? After VOICELESS sounds.",
-        "Pronunciation of –ED pronounced as /d/",
-        "When? After VOICED sounds.",
-        "All vowels obeyed shooed agreed",
-        "Pronunciation of –ED pronounced as /Id/",
         "When? After /t/ and /d/ sounds."
       ],
-      "rawPreview": "“ED” in Past Tense\nPronunciation of –ED pronounced as /t/\nWhen? After VOICELESS sounds.\n/p/ typed hoped helped\n/f/ stuffed sniffed laughed\n/s/ passed missed harassed\n“sh” punished washed fished\n“ch” watched switched snatched\n/k/ baked snacked raked\nPronunciation of –ED pronounced as /d/\nWhen? After VOICED sounds.\n/v/ lived waved arrived\n/m/ harmed confirmed rammed\n/n/ phoned signed cleaned\n/L/ called failed strolled\n/r/ preferred discovered entered\n“j” changed judged aged\n/g/ begged egged plugged\n“th” bathed clothed teethed\n/z/ advised realized posed\n/b/ grabbed bobbed robbed\n“ng” banged belonged wronged\nAll vowels obeyed shooed agreed\nPronunciation of –ED pronounced as /Id/\nWhen? After /t/ and /d/ sounds.\n/t/ voted waited wanted\n/d/ minded sounded demanded",
+      "rawPreview": "“ED” in Past Tense\nPronunciation of –ED pronounced as /t/ When? After VOICELESS sounds.\n/p/ typed hoped helped\n/f/ stuffed sniffed laughed\n/s/ passed missed harassed\n“sh” punished washed fished\n“ch” watched switched snatched\n/k/ baked snacked raked\nPronunciation of –ED pronounced as /d/ When? After VOICED sounds.\n/v/ lived waved arrived\n/m/ harmed confirmed rammed\n/n/ phoned signed cleaned\n/L/ called failed strolled\n/r/ preferred discovered entered\n“j” changed judged aged\n/g/ begged egged plugged\n“th” bathed clothed teethed\n/z/ advised realized posed\n/b/ grabbed bobbed robbed\n“ng” banged belonged wronged\nAll vowels obeyed shooed agreed\nPronunciation of –ED pronounced as /Id/\nWhen? After /t/ and /d/ sounds.\n/t/ voted waited wanted\n/d/ minded sounded demanded",
       "audioSync": [
         {
-          "t": 4.55,
-          "e": 12.64,
+          "t": 21.53,
+          "e": 22.27,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 14.07,
-          "e": 22.17,
+          "t": 23.84,
+          "e": 25.61,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 23.59,
-          "e": 31.69,
+          "t": 30.44,
+          "e": 31.58,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 33.12,
-          "e": 41.21,
+          "t": 39.67,
+          "e": 41.57,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 42.64,
-          "e": 50.73,
+          "t": 45.37,
+          "e": 47.41,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 52.16,
-          "e": 60.25,
+          "t": 47.44,
+          "e": 49.6,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 61.68,
-          "e": 69.78,
+          "t": 59.63,
+          "e": 61.32,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 71.21,
-          "e": 79.3,
+          "t": 61.35,
+          "e": 63.43,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 80.73,
-          "e": 88.82,
+          "t": 69.49,
+          "e": 71.72,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 90.25,
-          "e": 98.34,
+          "t": 80.26,
+          "e": 82.18,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 99.77,
-          "e": 107.87,
+          "t": 84.56,
+          "e": 86.5,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 109.29,
-          "e": 117.39,
+          "t": 87.92,
+          "e": 89.1,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 118.82,
-          "e": 126.91,
+          "t": 99.87,
+          "e": 101.96,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 128.34,
-          "e": 136.43,
+          "t": 103.1,
+          "e": 104.53,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 137.86,
-          "e": 145.95,
+          "t": 105.06,
+          "e": 106.84,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 147.38,
-          "e": 155.48,
+          "t": 114.39,
+          "e": 122.94,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 156.9,
-          "e": 165.0,
+          "t": 123.78,
+          "e": 125.84,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 166.43,
-          "e": 174.52,
+          "t": 128.86,
+          "e": 130.86,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 175.95,
-          "e": 184.04,
+          "t": 162.29,
+          "e": 164.98,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 185.47,
-          "e": 193.57,
+          "t": 168.94,
+          "e": 170.76,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 194.99,
-          "e": 203.09,
+          "t": 173.88,
+          "e": 175.58,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 204.52,
-          "e": 212.61,
+          "t": 180.54,
+          "e": 183.7,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 214.04,
-          "e": 222.13,
+          "t": 186.53,
+          "e": 188.76,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 223.56,
-          "e": 231.65,
+          "t": 192.44,
+          "e": 193.7,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 233.08,
-          "e": 241.18,
+          "t": 201.78,
+          "e": 202.7,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 242.6,
-          "e": 250.7,
+          "t": 203.8,
+          "e": 206.86,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 252.13,
-          "e": 260.22,
+          "t": 208.07,
+          "e": 211.26,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 261.65,
-          "e": 269.74,
+          "t": 219.98,
+          "e": 222.0,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
         },
         {
-          "t": 271.17,
-          "e": 279.26,
+          "t": 223.03,
+          "e": 226.24,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 280.69,
-          "e": 288.79,
+          "t": 230.38,
+          "e": 231.36,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 290.22,
-          "e": 298.31,
+          "t": 241.2,
+          "e": 242.32,
           "keys": [
             "word-30"
           ],
           "tab": "practice"
         },
         {
-          "t": 299.74,
-          "e": 307.83,
+          "t": 246.2,
+          "e": 247.2,
           "keys": [
             "word-31"
           ],
           "tab": "practice"
         },
         {
-          "t": 309.26,
-          "e": 317.35,
+          "t": 249.86,
+          "e": 252.24,
           "keys": [
             "word-32"
           ],
           "tab": "practice"
         },
         {
-          "t": 318.78,
-          "e": 326.88,
+          "t": 261.7,
+          "e": 263.82,
           "keys": [
             "word-33"
           ],
           "tab": "practice"
         },
         {
-          "t": 328.3,
-          "e": 336.4,
+          "t": 266.81,
+          "e": 268.73,
           "keys": [
             "word-34"
           ],
           "tab": "practice"
         },
         {
-          "t": 337.83,
-          "e": 345.92,
+          "t": 269.56,
+          "e": 271.82,
           "keys": [
             "word-35"
           ],
           "tab": "practice"
         },
         {
-          "t": 347.35,
-          "e": 355.44,
+          "t": 281.32,
+          "e": 284.34,
           "keys": [
             "word-36"
           ],
           "tab": "practice"
         },
         {
-          "t": 356.87,
-          "e": 364.96,
+          "t": 285.84,
+          "e": 289.33,
           "keys": [
             "word-37"
           ],
           "tab": "practice"
         },
         {
-          "t": 366.39,
-          "e": 374.49,
+          "t": 289.36,
+          "e": 290.13,
           "keys": [
             "word-38"
           ],
           "tab": "practice"
         },
         {
-          "t": 375.92,
-          "e": 384.01,
+          "t": 290.61,
+          "e": 292.75,
           "keys": [
             "word-39"
           ],
           "tab": "practice"
         },
         {
-          "t": 385.44,
-          "e": 393.53,
+          "t": 306.62,
+          "e": 307.5,
           "keys": [
             "word-40"
           ],
           "tab": "practice"
         },
         {
-          "t": 394.96,
-          "e": 403.05,
+          "t": 308.44,
+          "e": 308.94,
           "keys": [
             "word-41"
           ],
           "tab": "practice"
         },
         {
-          "t": 404.48,
-          "e": 412.58,
+          "t": 340.67,
+          "e": 343.28,
           "keys": [
             "word-42"
           ],
           "tab": "practice"
         },
         {
-          "t": 414.0,
-          "e": 422.1,
+          "t": 346.67,
+          "e": 349.78,
           "keys": [
             "word-43"
           ],
           "tab": "practice"
         },
         {
-          "t": 423.53,
-          "e": 431.62,
+          "t": 350.77,
+          "e": 351.92,
           "keys": [
             "word-44"
           ],
           "tab": "practice"
         },
         {
-          "t": 433.05,
-          "e": 441.14,
+          "t": 381.52,
+          "e": 383.56,
           "keys": [
             "word-45"
           ],
           "tab": "practice"
         },
         {
-          "t": 442.57,
-          "e": 450.66,
+          "t": 384.54,
+          "e": 388.2,
           "keys": [
             "word-46"
           ],
           "tab": "practice"
         },
         {
-          "t": 452.09,
-          "e": 460.19,
+          "t": 388.69,
+          "e": 391.88,
           "keys": [
             "word-47"
           ],
           "tab": "practice"
         },
         {
-          "t": 461.61,
-          "e": 469.71,
+          "t": 400.83,
+          "e": 402.77,
           "keys": [
-            "sent-0"
+            "word-48"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 471.14,
-          "e": 479.23,
+          "t": 403.84,
+          "e": 404.82,
           "keys": [
-            "sent-1"
+            "word-49"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 480.66,
-          "e": 488.75,
+          "t": 408.18,
+          "e": 409.38,
           "keys": [
-            "sent-2"
+            "word-50"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 490.18,
-          "e": 498.28,
+          "t": 413.19,
+          "e": 414.21,
           "keys": [
-            "sent-3"
+            "word-51"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 499.7,
-          "e": 507.8,
+          "t": 414.24,
+          "e": 414.84,
           "keys": [
-            "sent-4"
+            "word-52"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 509.23,
-          "e": 517.32,
+          "t": 416.98,
+          "e": 418.44,
           "keys": [
-            "sent-5"
+            "word-53"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 518.75,
-          "e": 526.84,
+          "t": 418.89,
+          "e": 419.68,
           "keys": [
-            "sent-6"
+            "word-54"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 429.33,
+          "e": 431.65,
+          "keys": [
+            "word-55"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 460.39,
+          "e": 462.06,
+          "keys": [
+            "word-56"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 465.6,
+          "e": 466.2,
+          "keys": [
+            "word-57"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 467.05,
+          "e": 469.44,
+          "keys": [
+            "word-58"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 482.28,
+          "e": 483.31,
+          "keys": [
+            "word-59"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 487.81,
+          "e": 488.77,
+          "keys": [
+            "word-60"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 493.1,
+          "e": 494.14,
+          "keys": [
+            "word-61"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.39,
+          "e": 4.15,
+          "text": "pronunciation of E .D.",
+          "kind": "intro"
+        },
+        {
+          "t": 4.83,
+          "e": 7.99,
+          "text": "pronounced as a T or voiceless.",
+          "kind": "intro"
+        },
+        {
+          "t": 9.01,
+          "e": 13.79,
+          "text": "When do we do this? After voiceless sounds.",
+          "kind": "intro"
+        },
+        {
+          "t": 14.81,
+          "e": 16.13,
+          "text": "P, for example,",
+          "kind": "intro"
+        },
+        {
+          "t": 17.27,
+          "e": 18.01,
+          "text": "is voiceless.",
+          "kind": "intro"
+        },
+        {
+          "t": 18.97,
+          "e": 22.27,
+          "text": "So type with E .D. is type.",
+          "kind": "coach",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 24.34,
+          "e": 26.7,
+          "text": "Hope with E .D. is hope.",
+          "kind": "coach",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 28.76,
+          "e": 31.58,
+          "text": "Hope with E .D. is help.",
+          "kind": "coach",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 35.51,
+          "e": 41.57,
+          "text": "is voiceless. So stuff with ED is stuffed.",
+          "kind": "coach",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 42.87,
+          "e": 51.05,
+          "text": "Sniff with ED is sniffed. Laugh with ED is last",
+          "kind": "coach",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 55.31,
+          "e": 57.21,
+          "text": "is voiceless.",
+          "kind": "coach"
+        },
+        {
+          "t": 58.09,
+          "e": 66.37,
+          "text": "So pass with ED is passed. Mists with ED is Mists",
+          "kind": "coach",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 69.28,
+          "e": 71.58,
+          "text": "harassed",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 74.06,
+          "e": 74.94,
+          "text": "S -H",
+          "kind": "coach"
+        },
+        {
+          "t": 76.22,
+          "e": 77.36,
+          "text": "is voiceless.",
+          "kind": "coach"
+        },
+        {
+          "t": 78.46,
+          "e": 82.18,
+          "text": "So punish with ED is punished.",
+          "kind": "coach",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 83.72,
+          "e": 86.32,
+          "text": "Wash with ED is washed",
+          "kind": "coach",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 87.92,
+          "e": 91.5,
+          "text": "fish with ED is fish.",
+          "kind": "coach",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 93.69,
+          "e": 94.79,
+          "text": "C -H",
+          "kind": "coach"
+        },
+        {
+          "t": 96.1,
+          "e": 101.96,
+          "text": "is voiceless. Watch with ED is watched.",
+          "kind": "coach",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 103.42,
+          "e": 106.84,
+          "text": "Switch with ED is switched.",
+          "kind": "coach",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 108.56,
+          "e": 110.24,
+          "text": "Snack with",
+          "kind": "coach"
+        },
+        {
+          "t": 114.3,
+          "e": 122.94,
+          "text": "baked",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 124.38,
+          "e": 125.84,
+          "text": "snacked",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 127.62,
+          "e": 130.68,
+          "text": "Rake with ed is raked.",
+          "kind": "coach",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 132.97,
+          "e": 138.81,
+          "text": "Remember, it's the sound before the ed, not necessarily the spelling.",
+          "kind": "coach"
+        },
+        {
+          "t": 139.19,
+          "e": 142.47,
+          "text": "So if there's a silent ed and we're not counting that.",
+          "kind": "coach"
+        },
+        {
+          "t": 145.24,
+          "e": 150.14,
+          "text": "Pronunciation of ed pronounced as a D or voiced did this",
+          "kind": "coach"
+        },
+        {
+          "t": 150.14,
+          "e": 151.02,
+          "text": "sound.",
+          "kind": "coach"
+        },
+        {
+          "t": 152.14,
+          "e": 158.76,
+          "text": "When? After voiced sounds. V is voiced.",
+          "kind": "coach"
+        },
+        {
+          "t": 160.86,
+          "e": 164.98,
+          "text": "So live with ED is lived.",
+          "kind": "coach",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 167.22,
+          "e": 170.76,
+          "text": "Wave with ED is waived.",
+          "kind": "coach",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 171.74,
+          "e": 175.58,
+          "text": "Arrive with ED is arrived.",
+          "kind": "coach",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 177.3,
+          "e": 179.52,
+          "text": "M is voiced.",
+          "kind": "coach"
+        },
+        {
+          "t": 180.64,
+          "e": 183.7,
+          "text": "So harm with ED is harmed.",
+          "kind": "coach",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 184.96,
+          "e": 188.7,
+          "text": "Confirm with Edie is confirmed.",
+          "kind": "coach",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 190.32,
+          "e": 193.7,
+          "text": "Ram with Edie is a rammed.",
+          "kind": "coach",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 195.74,
+          "e": 198.28,
+          "text": "And... Mmm... is voiced.",
+          "kind": "coach"
+        },
+        {
+          "t": 199.32,
+          "e": 202.7,
+          "text": "So phone with Edie is phoneed.",
+          "kind": "coach",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 203.88,
+          "e": 206.86,
+          "text": "Sign with Edie is signed.",
+          "kind": "coach",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 208.22,
+          "e": 211.16,
+          "text": "Clean with Edie is cleaned.",
+          "kind": "coach",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 213.08,
+          "e": 217.52,
+          "text": "L is voiced.",
+          "kind": "coach"
+        },
+        {
+          "t": 218.22,
+          "e": 222.0,
+          "text": "So call with ed is called.",
+          "kind": "coach",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 223.82,
+          "e": 226.24,
+          "text": "Fail with ed is failed.",
+          "kind": "coach",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 227.76,
+          "e": 231.36,
+          "text": "Stroll with ed is rolled.",
+          "kind": "coach",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 233.36,
+          "e": 233.84,
+          "text": "R.",
+          "kind": "coach"
+        },
+        {
+          "t": 234.74,
+          "e": 236.6,
+          "text": "R. is voiced.",
+          "kind": "coach"
+        },
+        {
+          "t": 238.72,
+          "e": 242.32,
+          "text": "So prefer with ed is preferred.",
+          "kind": "coach",
+          "keys": [
+            "word-30"
+          ]
+        },
+        {
+          "t": 243.88,
+          "e": 252.24,
+          "text": "Discover with ed is discovered. Enter with ed is entered.",
+          "kind": "coach",
+          "keys": [
+            "word-32"
+          ]
+        },
+        {
+          "t": 254.68,
+          "e": 258.76,
+          "text": "G or the J sound is voiced.",
+          "kind": "coach"
+        },
+        {
+          "t": 260.06,
+          "e": 263.7,
+          "text": "Change with ed is changed.",
+          "kind": "coach",
+          "keys": [
+            "word-33"
+          ]
+        },
+        {
+          "t": 265.46,
+          "e": 273.36,
+          "text": "Jajj with ed is Jajj with ed is a good. G",
+          "kind": "coach",
+          "keys": [
+            "word-35"
+          ]
+        },
+        {
+          "t": 275.06,
+          "e": 278.58,
+          "text": "or G is voiced.",
+          "kind": "coach"
+        },
+        {
+          "t": 279.48,
+          "e": 289.42,
+          "text": "So bag with ED is bagged. Ag with ED is agged.",
+          "kind": "coach",
+          "keys": [
+            "word-37"
+          ]
+        },
+        {
+          "t": 289.42,
+          "e": 292.6,
+          "text": "Plung with ED is plung.",
+          "kind": "coach",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 295.3,
+          "e": 295.92,
+          "text": "TH",
+          "kind": "coach"
+        },
+        {
+          "t": 298.58,
+          "e": 305.1,
+          "text": "is voiced. So, bays with ed is bays,",
+          "kind": "coach"
+        },
+        {
+          "t": 306.62,
+          "e": 315.02,
+          "text": "clothes with ed is clothes and tees with ed is tees.",
+          "kind": "coach",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 317.14,
+          "e": 320.98,
+          "text": "Now, I know about t -h, there is a voiceless t",
+          "kind": "coach"
+        },
+        {
+          "t": 320.98,
+          "e": 325.68,
+          "text": "-h. So if a word ends with a voiceless heat,",
+          "kind": "coach"
+        },
+        {
+          "t": 326.48,
+          "e": 329.2,
+          "text": "and you add an ed, it will be a t -some.",
+          "kind": "coach"
+        },
+        {
+          "t": 333.66,
+          "e": 334.06,
+          "text": "Z,",
+          "kind": "coach"
+        },
+        {
+          "t": 334.98,
+          "e": 336.48,
+          "text": "as Z is voiced.",
+          "kind": "coach"
+        },
+        {
+          "t": 338.26,
+          "e": 338.54,
+          "text": "So,",
+          "kind": "coach"
+        },
+        {
+          "t": 339.42,
+          "e": 343.28,
+          "text": "advise with ed is advised.",
+          "kind": "coach",
+          "keys": [
+            "word-42"
+          ]
+        },
+        {
+          "t": 345.68,
+          "e": 349.78,
+          "text": "Realize with E .D. is realized,",
+          "kind": "coach",
+          "keys": [
+            "word-43"
+          ]
+        },
+        {
+          "t": 351.62,
+          "e": 354.9,
+          "text": "posed with E .D. is posed.",
+          "kind": "coach",
+          "keys": [
+            "word-44"
+          ]
+        },
+        {
+          "t": 358.08,
+          "e": 362.58,
+          "text": "I know about these words. Many of these words are spelled",
+          "kind": "coach"
+        },
+        {
+          "t": 362.58,
+          "e": 365.62,
+          "text": "with an S at the end, but we actually produce them",
+          "kind": "coach"
+        },
+        {
+          "t": 365.62,
+          "e": 367.58,
+          "text": "as a Z when we speak.",
+          "kind": "coach"
+        },
+        {
+          "t": 368.32,
+          "e": 371.72,
+          "text": "So again, pay attention to how you say the word, not",
+          "kind": "coach"
+        },
+        {
+          "t": 371.72,
+          "e": 373.08,
+          "text": "how it's spelled.",
+          "kind": "coach"
+        },
+        {
+          "t": 375.2,
+          "e": 379.04,
+          "text": "be the is voice.",
+          "kind": "coach"
+        },
+        {
+          "t": 379.82,
+          "e": 383.56,
+          "text": "So grab with ed is grabbed.",
+          "kind": "coach",
+          "keys": [
+            "word-45"
+          ]
+        },
+        {
+          "t": 384.86,
+          "e": 388.2,
+          "text": "Bob with ed is bobbed.",
+          "kind": "coach",
+          "keys": [
+            "word-46"
+          ]
+        },
+        {
+          "t": 388.88,
+          "e": 391.78,
+          "text": "Rob with ed is robbed.",
+          "kind": "coach",
+          "keys": [
+            "word-47"
+          ]
+        },
+        {
+          "t": 394.94,
+          "e": 398.32,
+          "text": "Eng is voiced.",
+          "kind": "coach"
+        },
+        {
+          "t": 399.34,
+          "e": 406.1,
+          "text": "So bang with ed is banged. The long with ED is",
+          "kind": "coach",
+          "keys": [
+            "word-48"
+          ]
+        },
+        {
+          "t": 406.1,
+          "e": 414.84,
+          "text": "the long and wrong with ED is wrong and all vowels",
+          "kind": "coach",
+          "keys": [
+            "word-50"
+          ]
+        },
+        {
+          "t": 414.84,
+          "e": 416.08,
+          "text": "are voiced.",
+          "kind": "coach"
+        },
+        {
+          "t": 417.06,
+          "e": 421.66,
+          "text": "So obey with ED is obeyed.",
+          "kind": "coach",
+          "keys": [
+            "word-53"
+          ]
+        },
+        {
+          "t": 423.1,
+          "e": 426.94,
+          "text": "Chu with E .D. is Chu'd.",
+          "kind": "coach"
+        },
+        {
+          "t": 428.02,
+          "e": 431.54,
+          "text": "Agree with E .D. is agreed.",
+          "kind": "coach",
+          "keys": [
+            "word-55"
+          ]
+        },
+        {
+          "t": 434.46,
+          "e": 439.18,
+          "text": "Pronunciation of E .D. pronounced as id.",
+          "kind": "coach"
+        },
+        {
+          "t": 441.16,
+          "e": 445.1,
+          "text": "This is done afterwards that end in T and D. These",
+          "kind": "coach"
+        },
+        {
+          "t": 445.1,
+          "e": 449.9,
+          "text": "are very specific towards the end These sounds to help listeners",
+          "kind": "coach"
+        },
+        {
+          "t": 449.9,
+          "e": 452.78,
+          "text": "know that there is an ED sound.",
+          "kind": "coach"
+        },
+        {
+          "t": 457.54,
+          "e": 461.9,
+          "text": "Vote with ED is voted.",
+          "kind": "coach",
+          "keys": [
+            "word-56"
+          ]
+        },
+        {
+          "t": 463.02,
+          "e": 464.86,
+          "text": "Notice the ed.",
+          "kind": "coach"
+        },
+        {
+          "t": 466.02,
+          "e": 466.16,
+          "text": "waited",
+          "kind": "target",
+          "keys": [
+            "word-57"
+          ]
+        },
+        {
+          "t": 467.16,
+          "e": 476.52,
+          "text": "Plus ED is weighted. 1 plus ed is 1, td,",
+          "kind": "coach",
+          "keys": [
+            "word-58"
+          ]
+        },
+        {
+          "t": 478.7,
+          "e": 479.64,
+          "text": "d,",
+          "kind": "coach"
+        },
+        {
+          "t": 481.4,
+          "e": 485.7,
+          "text": "d, mind plus ed is mind,",
+          "kind": "coach",
+          "keys": [
+            "word-59"
+          ]
+        },
+        {
+          "t": 487.1,
+          "e": 487.1,
+          "text": "d,",
+          "kind": "coach"
+        },
+        {
+          "t": 487.98,
+          "e": 491.0,
+          "text": "sound plus ed is sound,",
+          "kind": "coach",
+          "keys": [
+            "word-60"
+          ]
+        },
+        {
+          "t": 492.04,
+          "e": 492.04,
+          "text": "d,",
+          "kind": "coach"
+        },
+        {
+          "t": 494.0,
+          "e": 507.88,
+          "text": "demand plus ed is If I said vote and added a",
+          "kind": "coach",
+          "keys": [
+            "word-61"
+          ]
+        },
+        {
+          "t": 507.88,
+          "e": 511.3,
+          "text": "voiceless T sound at the end, it would sound like vote,",
+          "kind": "coach"
+        },
+        {
+          "t": 511.32,
+          "e": 511.94,
+          "text": "vote.",
+          "kind": "coach"
+        },
+        {
+          "t": 513.16,
+          "e": 517.06,
+          "text": "Or if I added a D to mind, it would sound",
+          "kind": "coach"
+        },
+        {
+          "t": 517.06,
+          "e": 517.98,
+          "text": "like mind.",
+          "kind": "coach"
+        },
+        {
+          "t": 518.76,
+          "e": 522.08,
+          "text": "It's kind of a weird sound. So we add the vowel",
+          "kind": "coach"
+        },
+        {
+          "t": 522.08,
+          "e": 527.76,
+          "text": "and to help separate that. So a listener knows its past",
+          "kind": "coach"
+        },
+        {
+          "t": 527.76,
+          "e": 528.32,
+          "text": "tense.",
+          "kind": "coach"
         }
       ]
     }

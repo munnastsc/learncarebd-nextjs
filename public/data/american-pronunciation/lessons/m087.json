@@ -16,19 +16,21 @@
       "pdfR2Key": "american-pronunciation/m087/pdf-01-part-four-or-and-ol-dropped-words-and-sentences.pdf",
       "audioR2Key": "american-pronunciation/m087/01-part-four-or-and-ol-dropped-words-and-sentences.mp3",
       "audioTitle": "PART FOUR OR AND OL DROPPED WORDS AND SENTENCES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
-        "theory",
+        "laboratory",
         "Pronounced",
+        "theory",
         "favourite",
         "Catholic",
-        "chocolate"
+        "chocolate",
+        "memorable"
       ],
       "practiceSentences": [
-        "The “o” is dropped for all",
-        "laboratory Pronounced “lab ruh tow ree”",
-        "memorable Pronounced “mem ruh bull”",
+        "The is dropped for all",
         "The sophomore is learning science theory.",
         "This is my favourite laboratory.",
         "The Catholic priest learned religious theory during his education.",
@@ -38,99 +40,192 @@
       "audioSync": [
         {
           "t": 4.95,
-          "e": 14.33,
-          "keys": [
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 15.98,
-          "e": 25.36,
-          "keys": [
-            "word-1"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 27.02,
-          "e": 36.4,
-          "keys": [
-            "word-2"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 38.06,
-          "e": 47.43,
-          "keys": [
-            "word-3"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 49.09,
-          "e": 58.47,
-          "keys": [
-            "word-4"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 60.13,
-          "e": 69.5,
+          "e": 7.63,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 71.16,
-          "e": 80.54,
+          "t": 93.44,
+          "e": 97.74,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 82.2,
-          "e": 91.57,
+          "t": 105.27,
+          "e": 108.21,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 93.23,
-          "e": 102.61,
+          "t": 116.85,
+          "e": 121.84,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 104.27,
-          "e": 113.64,
+          "t": 134.16,
+          "e": 137.32,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.1,
+          "e": 4.62,
+          "text": "O -R -N -O -L words,",
+          "kind": "intro"
         },
         {
-          "t": 115.3,
-          "e": 124.68,
+          "t": 5.28,
+          "e": 8.62,
+          "text": "the O is dropped for all of these words.",
+          "kind": "coach",
           "keys": [
-            "sent-5"
-          ],
-          "tab": "sentences"
+            "sent-0"
+          ]
         },
         {
-          "t": 126.34,
-          "e": 135.71,
+          "t": 10.62,
+          "e": 10.62,
+          "text": "Laboratory,",
+          "kind": "coach"
+        },
+        {
+          "t": 12.16,
+          "e": 17.12,
+          "text": "pronounced lab -ra, toll -ree,",
+          "kind": "coach"
+        },
+        {
+          "t": 19.12,
+          "e": 19.12,
+          "text": "laboratory,",
+          "kind": "coach"
+        },
+        {
+          "t": 20.64,
+          "e": 22.7,
+          "text": "laboratory, theory",
+          "kind": "coach"
+        },
+        {
+          "t": 26.82,
+          "e": 32.32,
+          "text": "pronounced be re theory",
+          "kind": "coach"
+        },
+        {
+          "t": 36.07,
+          "e": 37.15,
+          "text": "favorite",
+          "kind": "coach"
+        },
+        {
+          "t": 39.29,
+          "e": 45.17,
+          "text": "pronounced fave root favorite",
+          "kind": "coach"
+        },
+        {
+          "t": 49.68,
+          "e": 50.64,
+          "text": "Catholic",
+          "kind": "coach"
+        },
+        {
+          "t": 52.66,
+          "e": 56.36,
+          "text": "pronounced cast lick",
+          "kind": "coach"
+        },
+        {
+          "t": 57.06,
+          "e": 57.82,
+          "text": "Catholic",
+          "kind": "coach"
+        },
+        {
+          "t": 60.7,
+          "e": 62.1,
+          "text": "chocolate",
+          "kind": "coach"
+        },
+        {
+          "t": 63.73,
+          "e": 69.27,
+          "text": "pronounced chalk lit chocolate",
+          "kind": "coach"
+        },
+        {
+          "t": 73.02,
+          "e": 75.0,
+          "text": "Memrubble",
+          "kind": "coach"
+        },
+        {
+          "t": 76.95,
+          "e": 80.87,
+          "text": "pronounced mem -ra -ble.",
+          "kind": "coach"
+        },
+        {
+          "t": 82.13,
+          "e": 83.41,
+          "text": "Memrubble.",
+          "kind": "coach"
+        },
+        {
+          "t": 86.62,
+          "e": 89.94,
+          "text": "Words with the dropped ode in sentences.",
+          "kind": "coach"
+        },
+        {
+          "t": 93.54,
+          "e": 96.62,
+          "text": "The sophomore is learning science theory.",
+          "kind": "target",
           "keys": [
-            "sent-6"
-          ],
-          "tab": "sentences"
+            "sent-1"
+          ]
+        },
+        {
+          "t": 105.42,
+          "e": 108.04,
+          "text": "This is my favourite laboratory.",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 117.02,
+          "e": 121.84,
+          "text": "The Catholic priest learned religious theory during his education.",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 134.16,
+          "e": 137.32,
+          "text": "That’s my favourite kind of chocolate.",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
         }
       ]
     }

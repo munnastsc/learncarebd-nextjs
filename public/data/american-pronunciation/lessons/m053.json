@@ -22,7 +22,9 @@
       "pdfR2Key": "american-pronunciation/m053/pdf-01-part-three-ih-words.pdf",
       "audioR2Key": "american-pronunciation/m053/01-part-three-ih-words.mp3",
       "audioTitle": "PART THREE IH WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
         "if",
@@ -58,255 +60,422 @@
         "zipper"
       ],
       "practiceSentences": [],
-      "rawPreview": "“IH” Words\nif\nit\nis\nin\nbig\nbridge\nchicken\ncliff\ndid\nditch\ndriven\nfinger\nfish\nhim\nhis\nhit\nkiss\nlittle\npig\nrib\nribbon\nring\nrip\nriver\nscissors\nsick\nspin",
+      "rawPreview": "“IH” Words\nif\nit\nis\nin\nbig\nbridge\nchicken\ncliff\ndid\nditch\ndriven\nfinger\nfish\nhim\nhis\nhit\nkiss\nlittle\npig\nrib\nribbon\nring\nrip\nriver\nscissors\nsick\nspin\nthis\nwish\nwith\nzipper",
       "audioSync": [
         {
           "t": 2.16,
-          "e": 5.0,
+          "e": 3.41,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 5.5,
-          "e": 8.35,
+          "t": 6.55,
+          "e": 7.19,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 8.85,
-          "e": 11.69,
+          "t": 9.46,
+          "e": 10.17,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 12.19,
-          "e": 15.03,
+          "t": 12.64,
+          "e": 13.51,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 15.54,
-          "e": 18.38,
+          "t": 19.35,
+          "e": 20.42,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 18.88,
-          "e": 21.72,
+          "t": 22.82,
+          "e": 23.84,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 22.22,
-          "e": 25.07,
+          "t": 25.91,
+          "e": 27.23,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 25.57,
-          "e": 28.41,
+          "t": 32.93,
+          "e": 33.87,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 28.91,
-          "e": 31.75,
+          "t": 34.02,
+          "e": 34.47,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 32.25,
-          "e": 35.1,
+          "t": 36.11,
+          "e": 37.24,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 35.6,
-          "e": 38.44,
+          "t": 39.47,
+          "e": 41.13,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 38.94,
-          "e": 41.78,
+          "t": 43.09,
+          "e": 43.96,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 42.29,
-          "e": 45.13,
+          "t": 46.2,
+          "e": 47.22,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 45.63,
-          "e": 48.47,
+          "t": 49.59,
+          "e": 50.53,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 48.97,
-          "e": 51.82,
+          "t": 52.85,
+          "e": 53.76,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 52.32,
-          "e": 55.16,
+          "t": 56.15,
+          "e": 57.01,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 55.66,
-          "e": 58.5,
+          "t": 59.37,
+          "e": 60.3,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 59.01,
-          "e": 61.85,
+          "t": 62.54,
+          "e": 63.65,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 62.35,
-          "e": 65.19,
+          "t": 65.68,
+          "e": 66.63,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 65.69,
-          "e": 68.54,
+          "t": 68.87,
+          "e": 69.79,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 69.04,
-          "e": 71.88,
+          "t": 71.96,
+          "e": 72.99,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 72.38,
-          "e": 75.22,
+          "t": 75.1,
+          "e": 75.92,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 75.73,
-          "e": 78.57,
+          "t": 78.29,
+          "e": 78.99,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 79.07,
-          "e": 81.91,
+          "t": 81.31,
+          "e": 82.38,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 82.41,
-          "e": 85.26,
+          "t": 84.45,
+          "e": 85.71,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 85.76,
-          "e": 88.6,
+          "t": 87.8,
+          "e": 88.69,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 89.1,
-          "e": 91.94,
+          "t": 90.92,
+          "e": 92.04,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 92.44,
-          "e": 95.29,
+          "t": 94.2,
+          "e": 95.19,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
         },
         {
-          "t": 95.79,
-          "e": 98.63,
+          "t": 97.66,
+          "e": 98.6,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 99.13,
-          "e": 101.97,
+          "t": 101.22,
+          "e": 102.05,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 102.48,
-          "e": 105.32,
+          "t": 104.73,
+          "e": 105.82,
           "keys": [
             "word-30"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.56,
+          "e": 3.52,
+          "text": "if",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 19.68,
+          "e": 20.42,
+          "text": "big",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 23.84,
+          "e": 23.84,
+          "text": "Bridge,",
+          "kind": "coach"
+        },
+        {
+          "t": 26.27,
+          "e": 27.23,
+          "text": "chicken",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 32.76,
+          "e": 32.76,
+          "text": "Cliff,",
+          "kind": "coach"
+        },
+        {
+          "t": 34.02,
+          "e": 34.02,
+          "text": "Dead,",
+          "kind": "coach"
+        },
+        {
+          "t": 36.92,
+          "e": 37.1,
+          "text": "ditch",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 39.59,
+          "e": 41.13,
+          "text": "driven",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 43.46,
+          "e": 43.86,
+          "text": "finger",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 46.59,
+          "e": 47.13,
+          "text": "fish",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 50.53,
+          "e": 50.53,
+          "text": "Hem,",
+          "kind": "coach"
+        },
+        {
+          "t": 62.84,
+          "e": 63.52,
+          "text": "little",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 66.18,
+          "e": 66.74,
+          "text": "pig",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 68.94,
+          "e": 69.9,
+          "text": "rib",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 72.96,
+          "e": 72.96,
+          "text": "Brandon,",
+          "kind": "coach"
+        },
+        {
+          "t": 88.17,
+          "e": 88.57,
+          "text": "sick",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 94.52,
+          "e": 95.18,
+          "text": "this",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 97.92,
+          "e": 98.54,
+          "text": "wish",
+          "kind": "target",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 101.46,
+          "e": 101.98,
+          "text": "with",
+          "kind": "target",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 105.12,
+          "e": 105.48,
+          "text": "zipper",
+          "kind": "target",
+          "keys": [
+            "word-30"
+          ]
         }
       ]
     },
@@ -316,986 +485,1227 @@
       "pdfR2Key": "american-pronunciation/m053/pdf-02-part-three-ih-phrases.pdf",
       "audioR2Key": "american-pronunciation/m053/02-part-three-ih-phrases.mp3",
       "audioTitle": "PART THREE IH PHRASES",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: ২–৩ শব্দের ছোট ফ্রেজ একসাথে জড়তা ছাড়া আমেরিকান ফ্লো-তে বলা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "pink",
-          "right": "ribbon"
-        },
-        {
-          "left": "big",
-          "right": "hit"
-        },
-        {
-          "left": "chicken",
-          "right": "wing"
-        },
-        {
-          "left": "his",
-          "right": "issues"
-        },
-        {
-          "left": "this",
-          "right": "wish"
-        },
-        {
-          "left": "big",
-          "right": "city"
-        },
-        {
-          "left": "children’s",
-          "right": "film"
-        },
-        {
-          "left": "drink",
-          "right": "milk"
-        },
-        {
-          "left": "spilled",
-          "right": "milk"
-        },
-        {
-          "left": "innocent",
-          "right": "victim"
-        },
-        {
-          "left": "simple",
-          "right": "interests"
-        },
-        {
-          "left": "spring",
-          "right": "picnic"
-        },
-        {
-          "left": "winter",
-          "right": "wind"
-        },
-        {
-          "left": "critical",
-          "right": "thinking"
-        },
-        {
-          "left": "this",
-          "right": "internship"
-        },
-        {
-          "left": "six",
-          "right": "sisters"
-        },
-        {
-          "left": "I",
-          "right": "insist"
-        },
-        {
-          "left": "his",
-          "right": "wish"
-        },
-        {
-          "left": "filthy",
-          "right": "rich"
-        },
-        {
-          "left": "sitting",
-          "right": "children"
-        },
-        {
-          "left": "risky",
-          "right": "babysitter"
-        },
-        {
-          "left": "his",
-          "right": "crib"
-        },
-        {
-          "left": "interesting",
-          "right": "situation"
-        },
-        {
-          "left": "innovative",
-          "right": "window"
-        },
-        {
-          "left": "missing",
-          "right": "stick"
-        },
-        {
-          "left": "winter",
-          "right": "mitten"
-        },
-        {
-          "left": "big",
-          "right": "interview"
-        },
-        {
-          "left": "miserable",
-          "right": "complaints"
-        },
-        {
-          "left": "thick",
-          "right": "lipstick"
-        },
-        {
-          "left": "this",
-          "right": "system"
-        },
-        {
-          "left": "big",
-          "right": "polyp"
-        },
-        {
-          "left": "pretty",
-          "right": "women"
-        },
-        {
-          "left": "liquid",
-          "right": "pill"
-        },
-        {
-          "left": "busy",
-          "right": "penguin"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "pink",
-        "ribbon",
-        "big",
-        "hit",
-        "chicken",
-        "wing",
-        "he",
-        "did",
-        "it",
-        "in",
-        "the",
-        "ditch",
-        "driven",
-        "van",
-        "middle",
-        "finger",
-        "his",
-        "issues",
-        "kiss",
-        "pig",
-        "little",
-        "ring",
-        "this",
-        "wish",
-        "jacket",
-        "with",
-        "zipper",
-        "city",
-        "children’s",
-        "film",
-        "drink",
-        "milk",
-        "spilled",
-        "fish",
-        "and",
-        "chips",
-        "innocent",
-        "victim",
-        "simple",
-        "interests",
-        "spring",
-        "picnic",
-        "is",
-        "trip",
-        "to",
-        "Italy",
-        "winter",
-        "wind"
+        "pink ribbon",
+        "big hit",
+        "chicken wing",
+        "he did it",
+        "in the ditch",
+        "driven in the van",
+        "big middle finger",
+        "his issues",
+        "kiss the pig",
+        "little ring finger",
+        "this wish",
+        "jacket with a zipper",
+        "big city",
+        "children’s film",
+        "drink milk",
+        "spilled milk",
+        "fish and chips",
+        "innocent victim",
+        "it is in his Instagram pics",
+        "simple interests",
+        "spring picnic",
+        "this is it",
+        "trip to Italy",
+        "winter wind",
+        "it is what it is",
+        "it’s a sin",
+        "critical thinking",
+        "this internship",
+        "As if!",
+        "listen to this",
+        "I insist on it",
+        "six sisters",
+        "in a minute",
+        "I insist",
+        "his wish",
+        "fish and chicken",
+        "a quick minute",
+        "filthy rich",
+        "sitting children",
+        "sip your drink",
+        "risky babysitter",
+        "sitting in it",
+        "his crib",
+        "interesting situation",
+        "innovative window",
+        "pick your shift",
+        "missing stick",
+        "winter mitten",
+        "exit the clinic",
+        "finish the fiction novel",
+        "big interview",
+        "miserable complaints",
+        "give me the sprinkles",
+        "twist the picture",
+        "rid of it",
+        "profit from the rich",
+        "since that tricky situation",
+        "quick chick flick",
+        "thick lipstick",
+        "this system",
+        "go to the gym",
+        "sing a hymn",
+        "big polyp",
+        "pretty women",
+        "guilty of counterfeiting",
+        "liquid pill",
+        "busy penguin",
+        "build a circuit",
+        "dip a biscuit"
       ],
       "practiceSentences": [
-        "it is in his Instagram pics",
-        "it is what it is"
+        "which one’s pink?"
       ],
-      "rawPreview": "“IH” Phrases\npink ribbon\nbig hit\nchicken wing\nhe did it\nin the ditch\ndriven in the van\nbig middle finger\nhis issues\nkiss the pig\nlittle ring finger\nthis wish\njacket with a zipper\nbig city\nchildren’s film\ndrink milk\nspilled milk\nfish and chips\ninnocent victim\nit is in his Instagram pics\nsimple interests\nspring picnic\nthis is it\ntrip to Italy\nwinter wind\nit is what it is\nit’s a sin\ncritical thinking",
+      "rawPreview": "“IH” Phrases\npink ribbon\nbig hit\nchicken wing\nhe did it\nin the ditch\ndriven in the van\nbig middle finger\nhis issues\nkiss the pig\nlittle ring finger\nthis wish\njacket with a zipper\nbig city\nchildren’s film\ndrink milk\nspilled milk\nfish and chips\ninnocent victim\nit is in his Instagram pics\nsimple interests\nspring picnic\nthis is it\ntrip to Italy\nwinter wind\nit is what it is\nit’s a sin\ncritical thinking\nthis internship\nAs if!\nlisten to this\nI insist on it",
       "audioSync": [
         {
-          "t": 1.99,
-          "e": 5.15,
+          "t": 5.43,
+          "e": 7.26,
           "keys": [
-            "pair-0-left",
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 5.71,
-          "e": 8.86,
+          "t": 9.94,
+          "e": 11.53,
           "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 9.42,
-          "e": 12.58,
+          "t": 14.35,
+          "e": 15.62,
           "keys": [
-            "pair-1-left",
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 13.14,
-          "e": 16.3,
+          "t": 18.31,
+          "e": 21.89,
           "keys": [
-            "pair-1-right",
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 16.85,
-          "e": 20.01,
+          "t": 22.68,
+          "e": 24.04,
           "keys": [
-            "pair-2-left",
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 20.57,
-          "e": 23.73,
+          "t": 26.79,
+          "e": 28.76,
           "keys": [
-            "pair-2-right",
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 24.29,
-          "e": 27.45,
-          "keys": [
-            "pair-3-left",
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 28.0,
-          "e": 31.16,
-          "keys": [
-            "pair-3-right",
-            "word-17"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 31.72,
-          "e": 34.88,
-          "keys": [
-            "pair-4-left",
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 35.44,
-          "e": 38.59,
-          "keys": [
-            "pair-4-right",
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 39.15,
-          "e": 42.31,
-          "keys": [
-            "pair-5-left",
-            "word-2"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 42.87,
-          "e": 46.03,
-          "keys": [
-            "pair-5-right",
-            "word-27"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 46.58,
-          "e": 49.74,
-          "keys": [
-            "pair-6-left",
-            "word-28"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 50.3,
-          "e": 53.46,
-          "keys": [
-            "pair-6-right",
-            "word-29"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 54.02,
-          "e": 57.18,
-          "keys": [
-            "pair-7-left",
-            "word-30"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 57.73,
-          "e": 60.89,
-          "keys": [
-            "pair-7-right",
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 61.45,
-          "e": 64.61,
-          "keys": [
-            "pair-8-left",
-            "word-32"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 65.16,
-          "e": 68.32,
-          "keys": [
-            "pair-8-right",
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 68.88,
-          "e": 72.04,
-          "keys": [
-            "pair-9-left",
-            "word-36"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 72.6,
-          "e": 75.76,
-          "keys": [
-            "pair-9-right",
-            "word-37"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 76.31,
-          "e": 79.47,
-          "keys": [
-            "pair-10-left",
-            "word-38"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 80.03,
-          "e": 83.19,
-          "keys": [
-            "pair-10-right",
-            "word-39"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 83.75,
-          "e": 86.9,
-          "keys": [
-            "pair-11-left",
-            "word-40"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 87.46,
-          "e": 90.62,
-          "keys": [
-            "pair-11-right",
-            "word-41"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 91.18,
-          "e": 94.34,
-          "keys": [
-            "pair-12-left",
-            "word-46"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 94.89,
-          "e": 98.05,
-          "keys": [
-            "pair-12-right",
-            "word-47"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 98.61,
-          "e": 101.77,
-          "keys": [
-            "pair-13-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 102.33,
-          "e": 105.49,
-          "keys": [
-            "pair-13-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 106.04,
-          "e": 109.2,
-          "keys": [
-            "pair-14-left",
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 109.76,
-          "e": 112.92,
-          "keys": [
-            "pair-14-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 113.48,
-          "e": 116.63,
-          "keys": [
-            "pair-15-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 117.19,
-          "e": 120.35,
-          "keys": [
-            "pair-15-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 120.91,
-          "e": 124.07,
-          "keys": [
-            "pair-16-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 124.62,
-          "e": 127.78,
-          "keys": [
-            "pair-16-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 128.34,
-          "e": 131.5,
-          "keys": [
-            "pair-17-left",
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 132.06,
-          "e": 135.21,
-          "keys": [
-            "pair-17-right",
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 135.77,
-          "e": 138.93,
-          "keys": [
-            "pair-18-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 139.49,
-          "e": 142.65,
-          "keys": [
-            "pair-18-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 143.2,
-          "e": 146.36,
-          "keys": [
-            "pair-19-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 146.92,
-          "e": 150.08,
-          "keys": [
-            "pair-19-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 150.64,
-          "e": 153.8,
-          "keys": [
-            "pair-20-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 154.35,
-          "e": 157.51,
-          "keys": [
-            "pair-20-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 158.07,
-          "e": 161.23,
-          "keys": [
-            "pair-21-left",
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 161.79,
-          "e": 164.94,
-          "keys": [
-            "pair-21-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 165.5,
-          "e": 168.66,
-          "keys": [
-            "pair-22-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 169.22,
-          "e": 172.38,
-          "keys": [
-            "pair-22-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 172.93,
-          "e": 176.09,
-          "keys": [
-            "pair-23-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 176.65,
-          "e": 179.81,
-          "keys": [
-            "pair-23-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 180.37,
-          "e": 183.52,
-          "keys": [
-            "pair-24-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 184.08,
-          "e": 187.24,
-          "keys": [
-            "pair-24-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 187.8,
-          "e": 190.96,
-          "keys": [
-            "pair-25-left",
-            "word-46"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 191.51,
-          "e": 194.67,
-          "keys": [
-            "pair-25-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 195.23,
-          "e": 198.39,
-          "keys": [
-            "pair-26-left",
-            "word-2"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 198.95,
-          "e": 202.11,
-          "keys": [
-            "pair-26-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 202.66,
-          "e": 205.82,
-          "keys": [
-            "pair-27-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 206.38,
-          "e": 209.54,
-          "keys": [
-            "pair-27-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 210.1,
-          "e": 213.25,
-          "keys": [
-            "pair-28-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 213.81,
-          "e": 216.97,
-          "keys": [
-            "pair-28-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 217.53,
-          "e": 220.69,
-          "keys": [
-            "pair-29-left",
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 221.24,
-          "e": 224.4,
-          "keys": [
-            "pair-29-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 224.96,
-          "e": 228.12,
-          "keys": [
-            "pair-30-left",
-            "word-2"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 228.68,
-          "e": 231.84,
-          "keys": [
-            "pair-30-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 232.39,
-          "e": 235.55,
-          "keys": [
-            "pair-31-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 236.11,
-          "e": 239.27,
-          "keys": [
-            "pair-31-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 239.82,
-          "e": 242.98,
-          "keys": [
-            "pair-32-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 243.54,
-          "e": 246.7,
-          "keys": [
-            "pair-32-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 247.26,
-          "e": 250.42,
-          "keys": [
-            "pair-33-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 250.97,
-          "e": 254.13,
-          "keys": [
-            "pair-33-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 254.69,
-          "e": 257.85,
+          "t": 32.02,
+          "e": 35.87,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 258.41,
-          "e": 261.56,
+          "t": 37.71,
+          "e": 39.19,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 262.12,
-          "e": 265.28,
+          "t": 41.98,
+          "e": 43.22,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 265.84,
-          "e": 269.0,
+          "t": 46.39,
+          "e": 50.47,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 269.55,
-          "e": 272.71,
+          "t": 51.41,
+          "e": 52.7,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 273.27,
-          "e": 276.43,
+          "t": 55.94,
+          "e": 60.24,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 276.99,
-          "e": 280.15,
+          "t": 61.25,
+          "e": 62.73,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 280.7,
-          "e": 283.86,
+          "t": 65.12,
+          "e": 67.64,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 284.42,
-          "e": 287.58,
+          "t": 70.17,
+          "e": 74.18,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 288.14,
-          "e": 291.29,
+          "t": 74.59,
+          "e": 76.36,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 291.85,
-          "e": 295.01,
+          "t": 79.51,
+          "e": 80.96,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 84.42,
+          "e": 85.97,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 89.18,
+          "e": 94.01,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 295.57,
-          "e": 298.73,
+          "t": 97.12,
+          "e": 98.91,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 299.28,
-          "e": 302.44,
+          "t": 102.07,
+          "e": 103.83,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 303.0,
-          "e": 306.16,
+          "t": 105.88,
+          "e": 109.38,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 306.72,
-          "e": 309.87,
+          "t": 111.6,
+          "e": 113.15,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 117.18,
+          "e": 118.52,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 122.51,
+          "e": 123.53,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 310.43,
-          "e": 313.59,
+          "t": 123.56,
+          "e": 127.06,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 314.15,
-          "e": 317.31,
+          "t": 131.74,
+          "e": 133.26,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 317.86,
-          "e": 321.02,
+          "t": 135.54,
+          "e": 137.8,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 141.28,
+          "e": 145.04,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 145.14,
+          "e": 146.56,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 149.47,
+          "e": 153.37,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 154.08,
+          "e": 155.65,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 159.03,
+          "e": 159.96,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 162.97,
+          "e": 164.55,
           "keys": [
             "word-33"
           ],
           "tab": "practice"
         },
         {
-          "t": 321.58,
-          "e": 324.74,
+          "t": 167.99,
+          "e": 168.55,
           "keys": [
             "word-34"
           ],
           "tab": "practice"
         },
         {
-          "t": 325.3,
-          "e": 328.46,
+          "t": 168.58,
+          "e": 172.08,
           "keys": [
             "word-35"
           ],
           "tab": "practice"
         },
         {
-          "t": 329.01,
-          "e": 332.17,
+          "t": 177.73,
+          "e": 181.46,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 182.85,
+          "e": 184.0,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 187.99,
+          "e": 189.66,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 193.5,
+          "e": 197.21,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 198.97,
+          "e": 201.01,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 204.91,
+          "e": 208.88,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 210.07,
+          "e": 211.27,
           "keys": [
             "word-42"
           ],
           "tab": "practice"
         },
         {
-          "t": 332.73,
-          "e": 335.89,
+          "t": 214.94,
+          "e": 217.66,
           "keys": [
             "word-43"
           ],
           "tab": "practice"
         },
         {
-          "t": 336.45,
-          "e": 339.6,
+          "t": 221.77,
+          "e": 223.97,
           "keys": [
             "word-44"
           ],
           "tab": "practice"
         },
         {
-          "t": 340.16,
-          "e": 343.32,
+          "t": 228.08,
+          "e": 229.45,
           "keys": [
             "word-45"
           ],
           "tab": "practice"
         },
         {
-          "t": 343.88,
-          "e": 347.04,
+          "t": 233.87,
+          "e": 235.46,
           "keys": [
-            "sent-0"
+            "word-46"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 347.59,
-          "e": 350.75,
+          "t": 239.18,
+          "e": 241.06,
           "keys": [
-            "sent-1"
+            "word-47"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 244.11,
+          "e": 244.57,
+          "keys": [
+            "word-48"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 244.6,
+          "e": 248.1,
+          "keys": [
+            "word-49"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 254.34,
+          "e": 255.97,
+          "keys": [
+            "word-50"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 258.84,
+          "e": 260.67,
+          "keys": [
+            "word-51"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 264.56,
+          "e": 265.41,
+          "keys": [
+            "word-52"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 265.44,
+          "e": 268.94,
+          "keys": [
+            "word-53"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 275.44,
+          "e": 279.44,
+          "keys": [
+            "word-54"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 284.24,
+          "e": 286.27,
+          "keys": [
+            "word-55"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 289.67,
+          "e": 293.58,
+          "keys": [
+            "word-56"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 293.83,
+          "e": 295.33,
+          "keys": [
+            "word-57"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 296.96,
+          "e": 301.07,
+          "keys": [
+            "word-58"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 306.64,
+          "e": 308.01,
+          "keys": [
+            "word-59"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 311.63,
+          "e": 313.02,
+          "keys": [
+            "word-60"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 316.36,
+          "e": 317.54,
+          "keys": [
+            "word-61"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 320.52,
+          "e": 322.02,
+          "keys": [
+            "word-62"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 324.83,
+          "e": 326.19,
+          "keys": [
+            "word-63"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 329.98,
+          "e": 332.17,
+          "keys": [
+            "word-64"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 335.22,
+          "e": 336.74,
+          "keys": [
+            "word-65"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 340.03,
+          "e": 341.66,
+          "keys": [
+            "word-66"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 344.92,
+          "e": 345.43,
+          "keys": [
+            "word-67"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 345.46,
+          "e": 348.96,
+          "keys": [
+            "word-68"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.65,
+          "e": 3.43,
+          "text": "Eh, freezes.",
+          "kind": "intro"
+        },
+        {
+          "t": 6.53,
+          "e": 7.47,
+          "text": "pink ribbon",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 10.86,
+          "e": 11.46,
+          "text": "big hit",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 14.55,
+          "e": 15.61,
+          "text": "chicken wing",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 18.39,
+          "e": 19.99,
+          "text": "he did it",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 22.79,
+          "e": 24.03,
+          "text": "in the ditch",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 27.24,
+          "e": 28.76,
+          "text": "driven in the van",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 32.37,
+          "e": 34.45,
+          "text": "big middle finger",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 37.97,
+          "e": 39.15,
+          "text": "his issues",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 42.21,
+          "e": 43.29,
+          "text": "kiss the pig",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 46.97,
+          "e": 47.91,
+          "text": "little ring finger",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 51.6,
+          "e": 52.7,
+          "text": "this wish",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 56.14,
+          "e": 57.66,
+          "text": "jacket with a zipper",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 61.37,
+          "e": 62.59,
+          "text": "big city",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 65.12,
+          "e": 67.64,
+          "text": "children’s film",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 70.68,
+          "e": 71.8,
+          "text": "drink milk",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 75.65,
+          "e": 76.49,
+          "text": "spilled milk",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 80.07,
+          "e": 80.77,
+          "text": "fish and chips",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 84.79,
+          "e": 85.97,
+          "text": "innocent victim",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 89.81,
+          "e": 92.53,
+          "text": "it is in his Instagram pics",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 98.07,
+          "e": 98.97,
+          "text": "simple interests",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 105.88,
+          "e": 108.32,
+          "text": "this is it",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 111.79,
+          "e": 113.15,
+          "text": "trip to Italy",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 117.64,
+          "e": 118.52,
+          "text": "winter wind",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 122.64,
+          "e": 124.36,
+          "text": "it is what it is",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 127.71,
+          "e": 128.73,
+          "text": "It's a sin,",
+          "kind": "coach"
+        },
+        {
+          "t": 132.44,
+          "e": 133.18,
+          "text": "critical thinking",
+          "kind": "target",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 135.54,
+          "e": 137.8,
+          "text": "this internship",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 141.54,
+          "e": 142.62,
+          "text": "As if!",
+          "kind": "target",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 145.46,
+          "e": 146.64,
+          "text": "listen to this",
+          "kind": "target",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 149.87,
+          "e": 151.31,
+          "text": "I insist on it",
+          "kind": "target",
+          "keys": [
+            "word-30"
+          ]
+        },
+        {
+          "t": 155.3,
+          "e": 155.72,
+          "text": "six sisters",
+          "kind": "target",
+          "keys": [
+            "word-31"
+          ]
+        },
+        {
+          "t": 163.5,
+          "e": 164.34,
+          "text": "I insist",
+          "kind": "target",
+          "keys": [
+            "word-33"
+          ]
+        },
+        {
+          "t": 168.22,
+          "e": 169.2,
+          "text": "fish and chicken",
+          "kind": "target",
+          "keys": [
+            "word-35"
+          ]
+        },
+        {
+          "t": 173.6,
+          "e": 174.22,
+          "text": "session chicken.",
+          "kind": "coach"
+        },
+        {
+          "t": 177.96,
+          "e": 179.2,
+          "text": "a quick minute",
+          "kind": "target",
+          "keys": [
+            "word-36"
+          ]
+        },
+        {
+          "t": 183.16,
+          "e": 183.88,
+          "text": "filthy rich",
+          "kind": "target",
+          "keys": [
+            "word-37"
+          ]
+        },
+        {
+          "t": 188.46,
+          "e": 189.66,
+          "text": "sitting children",
+          "kind": "target",
+          "keys": [
+            "word-38"
+          ]
+        },
+        {
+          "t": 193.71,
+          "e": 194.69,
+          "text": "sip your drink",
+          "kind": "target",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 199.85,
+          "e": 200.89,
+          "text": "risky babysitter",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 205.38,
+          "e": 206.74,
+          "text": "sitting in it",
+          "kind": "target",
+          "keys": [
+            "word-41"
+          ]
+        },
+        {
+          "t": 210.16,
+          "e": 211.56,
+          "text": "his crib",
+          "kind": "target",
+          "keys": [
+            "word-42"
+          ]
+        },
+        {
+          "t": 215.1,
+          "e": 217.66,
+          "text": "interesting situation",
+          "kind": "target",
+          "keys": [
+            "word-43"
+          ]
+        },
+        {
+          "t": 222.05,
+          "e": 223.87,
+          "text": "innovative window",
+          "kind": "target",
+          "keys": [
+            "word-44"
+          ]
+        },
+        {
+          "t": 228.5,
+          "e": 229.4,
+          "text": "pick your shift",
+          "kind": "target",
+          "keys": [
+            "word-45"
+          ]
+        },
+        {
+          "t": 234.63,
+          "e": 235.41,
+          "text": "missing stick",
+          "kind": "target",
+          "keys": [
+            "word-46"
+          ]
+        },
+        {
+          "t": 239.6,
+          "e": 241.06,
+          "text": "winter mitten",
+          "kind": "target",
+          "keys": [
+            "word-47"
+          ]
+        },
+        {
+          "t": 244.36,
+          "e": 245.5,
+          "text": "finish the fiction novel",
+          "kind": "target",
+          "keys": [
+            "word-49"
+          ]
+        },
+        {
+          "t": 249.56,
+          "e": 250.92,
+          "text": "finish the section novel,",
+          "kind": "coach"
+        },
+        {
+          "t": 254.38,
+          "e": 255.88,
+          "text": "big interview",
+          "kind": "target",
+          "keys": [
+            "word-50"
+          ]
+        },
+        {
+          "t": 259.33,
+          "e": 260.61,
+          "text": "miserable complaints",
+          "kind": "target",
+          "keys": [
+            "word-51"
+          ]
+        },
+        {
+          "t": 264.78,
+          "e": 266.7,
+          "text": "twist the picture",
+          "kind": "target",
+          "keys": [
+            "word-53"
+          ]
+        },
+        {
+          "t": 270.71,
+          "e": 272.21,
+          "text": "twist the picture,",
+          "kind": "coach"
+        },
+        {
+          "t": 274.64,
+          "e": 277.0,
+          "text": "rid of it",
+          "kind": "target",
+          "keys": [
+            "word-54"
+          ]
+        },
+        {
+          "t": 280.12,
+          "e": 281.26,
+          "text": "which one's pink?",
+          "kind": "coach"
+        },
+        {
+          "t": 284.61,
+          "e": 286.27,
+          "text": "profit from the rich",
+          "kind": "target",
+          "keys": [
+            "word-55"
+          ]
+        },
+        {
+          "t": 290.08,
+          "e": 292.28,
+          "text": "since that tricky situation",
+          "kind": "target",
+          "keys": [
+            "word-56"
+          ]
+        },
+        {
+          "t": 297.49,
+          "e": 298.21,
+          "text": "thick lipstick",
+          "kind": "target",
+          "keys": [
+            "word-58"
+          ]
+        },
+        {
+          "t": 302.23,
+          "e": 303.15,
+          "text": "Pick lipstick.",
+          "kind": "coach"
+        },
+        {
+          "t": 306.81,
+          "e": 308.01,
+          "text": "this system",
+          "kind": "target",
+          "keys": [
+            "word-59"
+          ]
+        },
+        {
+          "t": 311.78,
+          "e": 313.02,
+          "text": "go to the gym",
+          "kind": "target",
+          "keys": [
+            "word-60"
+          ]
+        },
+        {
+          "t": 321.22,
+          "e": 322.02,
+          "text": "big polyp",
+          "kind": "target",
+          "keys": [
+            "word-62"
+          ]
+        },
+        {
+          "t": 324.98,
+          "e": 326.18,
+          "text": "pretty women",
+          "kind": "target",
+          "keys": [
+            "word-63"
+          ]
+        },
+        {
+          "t": 330.41,
+          "e": 332.09,
+          "text": "guilty of counterfeiting",
+          "kind": "target",
+          "keys": [
+            "word-64"
+          ]
+        },
+        {
+          "t": 336.0,
+          "e": 336.74,
+          "text": "liquid pill",
+          "kind": "target",
+          "keys": [
+            "word-65"
+          ]
+        },
+        {
+          "t": 340.3,
+          "e": 341.66,
+          "text": "busy penguin",
+          "kind": "target",
+          "keys": [
+            "word-66"
+          ]
+        },
+        {
+          "t": 345.08,
+          "e": 346.24,
+          "text": "dip a biscuit",
+          "kind": "target",
+          "keys": [
+            "word-68"
+          ]
+        },
+        {
+          "t": 349.5,
+          "e": 351.4,
+          "text": "Get the best get!",
+          "kind": "coach"
         }
       ]
     },
@@ -1305,26 +1715,17 @@
       "pdfR2Key": "american-pronunciation/m053/pdf-03-part-three-ih-sentences.pdf",
       "audioR2Key": "american-pronunciation/m053/03-part-three-ih-sentences.mp3",
       "audioTitle": "PART THREE IH SENTENCES",
-      "rules": [
-        "Chris fell from the cliff into the ditch when he lived in the big city",
-        "I have driven a million imports to Switzerland in the winter wind",
-        "The innocent victim survived only because the pink string was too thin",
-        "In the beginning, it was difficult for Tim to quit drinking on his trip to Italy"
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: পূর্ণ বাক্যের ভেতর এই ধ্বনিটি ব্যবহার করে স্বাভাবিক গতি ও সুরে কথা বলা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
-      "practiceWords": [
-        "It",
-        "is",
-        "his",
-        "was",
-        "wish",
-        "didn’t",
-        "This",
-        "really",
-        "tricky"
-      ],
+      "practiceWords": [],
       "practiceSentences": [
+        "It is his",
+        "It was his",
+        "I wish it didn’t",
         "I live in a big city",
+        "This is really tricky",
         "It’s a pity that Rick is sick",
         "It was in his Instagram",
         "It is in one of his instant pots",
@@ -1341,180 +1742,673 @@
         "How did the pig dig his way out in that children’s film?",
         "This chicken soup is too thick",
         "It is worse than this instant soup!",
+        "Chris fell from the cliff into the ditch when he lived in the big city",
+        "I have driven a million imports to Switzerland in the winter wind",
+        "The innocent victim survived only because the pink string was too thin",
         "If I invite him to an informal dinner, will he have a drink with it?",
+        "In the beginning, it was difficult for Tim to quit drinking on his trip to Italy",
         "Joe hurt his hip on the trip because he was drinking milk on that big hill",
+        "Tim will visit his little sister Kim in Virginia and do a little skit with his fiddle",
         "The symbol on this ring has an interesting history. It will bring you good luck.",
         "It was interesting how difficult it was to get into the cities in the Caribbean"
       ],
-      "rawPreview": "“IH” Sentences\nIt is his\nIt was his\nI wish it didn’t\nI live in a big city\nThis is really tricky\nIt’s a pity that Rick is sick\nIt was in his Instagram\nIt is in one of his instant pots\nHe is always with his friends\nThis is the ditch that the dishes fell into\nWho knows if he was in his house\nIs that what the little kid did to my things?\nI have issues going indoors instead of outdoors\nWill it be in the store with the price on it?\nDid you rip your zipper during the spring picnic?\nI feel ill about how much that bill for the liver was!\nI am hoping this position is still available in a month\nDon’t you wish you could have fish and chips for dinner?\nHow did the pig dig his way out in that children’s film?\nThis chicken soup is too thick\nIt is worse than this instant soup!\nChris fell from the cliff into the ditch when he lived in the big city\nI have driven a million imports to Switzerland in the winter wind\nThe innocent victim survived only because the pink string was too thin\nIf I invite him to an informal dinner, will he have a drink with it?\nIn the beginning, it was difficult for Tim to quit drinking on his trip to Italy\nJoe hurt his hip on the trip because he was drinking milk on that big hill",
+      "rawPreview": "“IH” Sentences\nIt is his\nIt was his\nI wish it didn’t\nI live in a big city\nThis is really tricky\nIt’s a pity that Rick is sick\nIt was in his Instagram\nIt is in one of his instant pots\nHe is always with his friends\nThis is the ditch that the dishes fell into\nWho knows if he was in his house\nIs that what the little kid did to my things?\nI have issues going indoors instead of outdoors\nWill it be in the store with the price on it?\nDid you rip your zipper during the spring picnic?\nI feel ill about how much that bill for the liver was!\nI am hoping this position is still available in a month\nDon’t you wish you could have fish and chips for dinner?\nHow did the pig dig his way out in that children’s film?\nThis chicken soup is too thick\nIt is worse than this instant soup!\nChris fell from the cliff into the ditch when he lived in the big city\nI have driven a million imports to Switzerland in the winter wind\nThe innocent victim survived only because the pink string was too thin\nIf I invite him to an informal dinner, will he have a drink with it?\nIn the beginning, it was difficult for Tim to quit drinking on his trip to Italy\nJoe hurt his hip on the trip because he was drinking milk on that big hill\nTim will visit his little sister Kim in Virginia and do a little skit with his fiddle\nThe symbol on this ring has an interesting history. It will bring you good luck.\nIt was interesting how difficult it was to get into the cities in the Caribbean",
       "audioSync": [
         {
-          "t": 1.98,
-          "e": 16.93,
+          "t": 41.32,
+          "e": 43.16,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 19.56,
-          "e": 34.51,
+          "t": 46.2,
+          "e": 47.57,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 37.15,
-          "e": 52.09,
+          "t": 50.44,
+          "e": 52.23,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 54.73,
-          "e": 69.67,
+          "t": 55.45,
+          "e": 57.58,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 72.31,
-          "e": 87.26,
+          "t": 61.68,
+          "e": 62.19,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 89.89,
-          "e": 104.84,
+          "t": 62.22,
+          "e": 67.12,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 107.48,
-          "e": 122.42,
+          "t": 75.77,
+          "e": 76.69,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 125.06,
-          "e": 140.01,
+          "t": 76.72,
+          "e": 82.32,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 142.64,
-          "e": 157.59,
+          "t": 91.55,
+          "e": 94.61,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 160.23,
-          "e": 175.17,
+          "t": 99.23,
+          "e": 103.13,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 177.81,
-          "e": 192.75,
+          "t": 109.57,
+          "e": 112.21,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 195.39,
-          "e": 210.34,
+          "t": 112.24,
+          "e": 119.24,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 212.97,
-          "e": 227.92,
+          "t": 119.72,
+          "e": 123.13,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 230.56,
-          "e": 245.5,
+          "t": 143.27,
+          "e": 147.39,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
         },
         {
-          "t": 248.14,
-          "e": 263.09,
+          "t": 154.17,
+          "e": 158.05,
           "keys": [
             "sent-14"
           ],
           "tab": "sentences"
         },
         {
-          "t": 265.72,
-          "e": 280.67,
+          "t": 165.6,
+          "e": 174.26,
           "keys": [
             "sent-15"
           ],
           "tab": "sentences"
         },
         {
-          "t": 283.31,
-          "e": 298.25,
+          "t": 179.68,
+          "e": 184.22,
           "keys": [
             "sent-16"
           ],
           "tab": "sentences"
         },
         {
-          "t": 300.89,
-          "e": 315.83,
+          "t": 191.67,
+          "e": 199.65,
           "keys": [
             "sent-17"
           ],
           "tab": "sentences"
         },
         {
-          "t": 318.47,
-          "e": 333.42,
+          "t": 202.41,
+          "e": 206.78,
           "keys": [
             "sent-18"
           ],
           "tab": "sentences"
         },
         {
-          "t": 336.05,
-          "e": 351.0,
+          "t": 215.04,
+          "e": 216.32,
           "keys": [
             "sent-19"
           ],
           "tab": "sentences"
         },
         {
-          "t": 353.64,
-          "e": 368.58,
+          "t": 216.35,
+          "e": 221.25,
           "keys": [
             "sent-20"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 223.65,
+          "e": 226.43,
+          "keys": [
+            "sent-21"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 247.13,
+          "e": 251.15,
+          "keys": [
+            "sent-22"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 251.18,
+          "e": 259.58,
+          "keys": [
+            "sent-23"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 260.57,
+          "e": 262.52,
+          "keys": [
+            "sent-24"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 277.85,
+          "e": 289.3,
+          "keys": [
+            "sent-25"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 308.87,
+          "e": 314.61,
+          "keys": [
+            "sent-26"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 314.64,
+          "e": 326.54,
+          "keys": [
+            "sent-27"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 347.42,
+          "e": 351.47,
+          "keys": [
+            "sent-28"
+          ],
+          "tab": "sentences"
+        },
+        {
+          "t": 352.04,
+          "e": 362.56,
+          "keys": [
+            "sent-29"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.05,
+          "e": 5.65,
+          "text": "Remember, look for those eyes in words. The word I, however,",
+          "kind": "intro"
+        },
+        {
+          "t": 6.23,
+          "e": 7.45,
+          "text": "is an exception.",
+          "kind": "intro"
+        },
+        {
+          "t": 8.17,
+          "e": 10.41,
+          "text": "So do not adjust this word.",
+          "kind": "intro"
+        },
+        {
+          "t": 11.19,
+          "e": 13.97,
+          "text": "I is a jit song and it's pronounced A and E",
+          "kind": "intro"
+        },
+        {
+          "t": 13.97,
+          "e": 15.53,
+          "text": "together, I.",
+          "kind": "intro"
+        },
+        {
+          "t": 17.53,
+          "e": 22.07,
+          "text": "Another tip if you're having difficulty identifying if you're doing that",
+          "kind": "intro"
+        },
+        {
+          "t": 22.07,
+          "e": 24.65,
+          "text": "E or A sound is to say a word in both",
+          "kind": "intro"
+        },
+        {
+          "t": 24.65,
+          "e": 25.13,
+          "text": "ways.",
+          "kind": "intro"
+        },
+        {
+          "t": 25.99,
+          "e": 31.13,
+          "text": "So you might say, we enter, winter. We enter, winter, and",
+          "kind": "intro"
+        },
+        {
+          "t": 31.13,
+          "e": 34.55,
+          "text": "feel how low your tongue goes and go with winter to",
+          "kind": "intro"
+        },
+        {
+          "t": 34.55,
+          "e": 35.45,
+          "text": "practice.",
+          "kind": "intro"
+        },
+        {
+          "t": 39.18,
+          "e": 39.98,
+          "text": "Sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 41.82,
+          "e": 43.16,
+          "text": "It is his",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 46.57,
+          "e": 47.57,
+          "text": "It was his",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 50.93,
+          "e": 52.23,
+          "text": "I wish it didn’t",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 55.94,
+          "e": 57.58,
+          "text": "I live in a big city",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 61.78,
+          "e": 64.08,
+          "text": "It’s a pity that Rick is sick",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 68.81,
+          "e": 71.35,
+          "text": "It's a pity that Rick is sick.",
+          "kind": "coach"
+        },
+        {
+          "t": 75.84,
+          "e": 79.14,
+          "text": "It is in one of his instant pots",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 83.3,
+          "e": 86.08,
+          "text": "is in one of his instant pots.",
+          "kind": "coach"
+        },
+        {
+          "t": 91.73,
+          "e": 94.61,
+          "text": "He is always with his friends",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 99.35,
+          "e": 103.09,
+          "text": "This is the ditch that the dishes fell into",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 109.76,
+          "e": 113.1,
+          "text": "Who knows if he was in his house",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 120.18,
+          "e": 123.18,
+          "text": "I have issues going indoors instead of outdoors",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 130.57,
+          "e": 134.43,
+          "text": "The issues going indoors instead of outdoors.",
+          "kind": "coach"
+        },
+        {
+          "t": 143.43,
+          "e": 147.39,
+          "text": "Will it be in the store with the price on it?",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 154.24,
+          "e": 157.98,
+          "text": "Did you rip your zipper during the spring picnic?",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 165.86,
+          "e": 169.74,
+          "text": "I feel ill about how much that bill for the liver was!",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 169.74,
+          "e": 170.44,
+          "text": "I feel ill about how much that bill for the liver was!",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 179.95,
+          "e": 184.23,
+          "text": "I am hoping this position is still available in a month",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 191.95,
+          "e": 195.19,
+          "text": "Don’t you wish you could have fish and chips for dinner?",
+          "kind": "target",
+          "keys": [
+            "sent-17"
+          ]
+        },
+        {
+          "t": 202.5,
+          "e": 206.4,
+          "text": "How did the pig dig his way out in that children’s film?",
+          "kind": "target",
+          "keys": [
+            "sent-18"
+          ]
+        },
+        {
+          "t": 206.4,
+          "e": 206.78,
+          "text": "How did the pig dig his way out in that children’s film?",
+          "kind": "target",
+          "keys": [
+            "sent-18"
+          ]
+        },
+        {
+          "t": 215.27,
+          "e": 217.59,
+          "text": "It is worse than this instant soup!",
+          "kind": "target",
+          "keys": [
+            "sent-20"
+          ]
+        },
+        {
+          "t": 223.97,
+          "e": 226.85,
+          "text": "Chris fell from the cliff into the ditch when he lived in the big city",
+          "kind": "target",
+          "keys": [
+            "sent-21"
+          ]
+        },
+        {
+          "t": 234.28,
+          "e": 238.0,
+          "text": "the cliffs into the ditch when he lived in the bag",
+          "kind": "coach"
+        },
+        {
+          "t": 238.0,
+          "e": 238.56,
+          "text": "city.",
+          "kind": "coach"
+        },
+        {
+          "t": 247.64,
+          "e": 251.72,
+          "text": "I have driven a million imports to Switzerland in the winter wind",
+          "kind": "target",
+          "keys": [
+            "sent-22"
+          ]
+        },
+        {
+          "t": 251.72,
+          "e": 252.3,
+          "text": "The innocent victim survived only because the pink string was too thin",
+          "kind": "target",
+          "keys": [
+            "sent-23"
+          ]
+        },
+        {
+          "t": 260.66,
+          "e": 266.34,
+          "text": "If I invite him to an informal dinner, will he have a drink with it?",
+          "kind": "target",
+          "keys": [
+            "sent-24"
+          ]
+        },
+        {
+          "t": 266.34,
+          "e": 266.78,
+          "text": "thin",
+          "kind": "coach"
+        },
+        {
+          "t": 275.0,
+          "e": 277.24,
+          "text": "and to an informal dinner.",
+          "kind": "coach"
+        },
+        {
+          "t": 277.92,
+          "e": 279.56,
+          "text": "In the beginning, it was difficult for Tim to quit drinking on his trip to Italy",
+          "kind": "target",
+          "keys": [
+            "sent-25"
+          ]
+        },
+        {
+          "t": 291.41,
+          "e": 292.07,
+          "text": "In the beginning.",
+          "kind": "coach"
+        },
+        {
+          "t": 292.87,
+          "e": 296.17,
+          "text": "It was difficult for Tim to quit drinking on his trip",
+          "kind": "coach"
+        },
+        {
+          "t": 296.17,
+          "e": 296.95,
+          "text": "to Italy.",
+          "kind": "coach"
+        },
+        {
+          "t": 309.46,
+          "e": 313.36,
+          "text": "Joe hurt his hip on the trip because he was drinking milk on that big hill",
+          "kind": "target",
+          "keys": [
+            "sent-26"
+          ]
+        },
+        {
+          "t": 313.36,
+          "e": 315.26,
+          "text": "Joe hurt his hip on the trip because he was drinking milk on that big hill",
+          "kind": "target",
+          "keys": [
+            "sent-26"
+          ]
+        },
+        {
+          "t": 327.5,
+          "e": 330.96,
+          "text": "Will visit his little sister, Ken, in Virginia,",
+          "kind": "coach"
+        },
+        {
+          "t": 331.98,
+          "e": 333.84,
+          "text": "and do a little get with his fiddle.",
+          "kind": "coach"
+        },
+        {
+          "t": 348.0,
+          "e": 352.46,
+          "text": "The symbol on this ring has an interesting history. It will bring you good luck.",
+          "kind": "target",
+          "keys": [
+            "sent-28"
+          ]
+        },
+        {
+          "t": 352.46,
+          "e": 353.42,
+          "text": "It was interesting how difficult it was to get into the cities in the Caribbean",
+          "kind": "target",
+          "keys": [
+            "sent-29"
+          ]
+        },
+        {
+          "t": 365.56,
+          "e": 366.32,
+          "text": "The interesting,",
+          "kind": "coach"
+        },
+        {
+          "t": 367.0,
+          "e": 370.62,
+          "text": "how difficult it was to get into the cities in the",
+          "kind": "coach"
+        },
+        {
+          "t": 370.62,
+          "e": 371.0,
+          "text": "Caribbean.",
+          "kind": "coach"
         }
       ]
     }

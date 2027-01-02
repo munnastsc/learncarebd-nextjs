@@ -22,20 +22,27 @@
       "pdfR2Key": "american-pronunciation/m069/pdf-01-part-three-ee-spelling.pdf",
       "audioR2Key": "american-pronunciation/m069/01-part-three-ee-spelling.mp3",
       "audioTitle": "PART THREE EE SPELLING",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
-        "The /i/ or \"ee\" sound is generally spelled with an \"e.\" Below are a few spelling variations that make the",
-        "Less common Spellings: These are best dealt with by memorizing the few",
-        "iu/ia/io – after another vowel at the end of syllables: radio, audio",
-        "With a silent “e” at the end in multisyllabic words police prestige tangerine",
-        "At the end of syllables followed by another vowel stadium piano radio"
+        "The /i/ or \"ee\" sound is generally spelled with an \"e.\" Below are a few spelling variations that make the same sound, /i/ or \"ee.\"",
+        "exception words",
+        "The “i” only says /i/ in three instances:"
       ],
-      "minimalPairs": [
-        {
-          "left": "exception",
-          "right": "words"
-        }
+      "rulesBn": [
+        "“EE” i Spelling নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "“EE” i Spelling নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "“EE” i Spelling নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
+      "minimalPairs": [],
       "practiceWords": [
+        "Most",
+        "common",
+        "of",
+        "the",
+        "we",
+        "me",
+        "these",
+        "meme",
         "baby",
         "many",
         "meat",
@@ -43,8 +50,14 @@
         "meet",
         "feed",
         "sushi",
-        "exception",
-        "words",
+        "Less",
+        "are",
+        "best",
+        "dealt",
+        "with",
+        "by",
+        "memorizing",
+        "few",
         "algae",
         "quay",
         "seize",
@@ -52,212 +65,917 @@
         "brief",
         "piece",
         "people",
-        "phoenix"
+        "phoenix",
+        "in",
+        "multisyllabic",
+        "regime",
+        "after",
+        "another",
+        "vowel",
+        "at",
+        "end",
+        "radio",
+        "audio",
+        "ends",
+        "foreign",
+        "spaghetti",
+        "Helsinki",
+        "a",
+        "silent",
+        "police",
+        "prestige",
+        "tangerine",
+        "syllables",
+        "followed",
+        "stadium",
+        "piano"
       ],
-      "practiceSentences": [
-        "same sound, /i/ or \"ee.\"",
-        "Most common Spellings: (98% of the time)",
-        "e: we, me, these, meme (44%)",
-        "i_e in multisyllabic words: regime",
-        "The ends of foreign words: spaghetti, sushi, Helsinki",
-        "The “i” only says /i/ in three instances:",
-        "At the ends of foreign words spaghetti sushi Helsinki"
-      ],
-      "rawPreview": "“EE” /i/ Spelling\nThe /i/ or \"ee\" sound is generally spelled with an \"e.\" Below are a few spelling variations that make the\nsame sound, /i/ or \"ee.\"\nMost common Spellings: (98% of the time)\ne: we, me, these, meme (44%)\ny: baby, many (40%)\nea: meat, team\nee: meet, feed\ni: sushi\nLess common Spellings: These are best dealt with by memorizing the few\nexception words\nae: algae\nay: quay\nei: seize, protein\nie: brief, piece\neo/oe: people, phoenix\ni_e in multisyllabic words: regime\niu/ia/io – after another vowel at the end of syllables: radio, audio\nThe ends of foreign words: spaghetti, sushi, Helsinki\nThe “i” only says /i/ in three instances:\nWith a silent “e” at the end in multisyllabic words police prestige tangerine\nAt the end of syllables followed by another vowel stadium piano radio\nAt the ends of foreign words spaghetti sushi Helsinki",
+      "practiceSentences": [],
+      "rawPreview": "“EE” /i/ Spelling\nThe /i/ or \"ee\" sound is generally spelled with an \"e.\" Below are a few spelling variations that make the same sound, /i/ or \"ee.\"\nMost common Spellings: (98% of the time)\ne: we, me, these, meme (44%)\ny: baby, many (40%)\nea: meat, team\nee: meet, feed\ni: sushi\nLess common Spellings: These are best dealt with by memorizing the few\nexception words\nae: algae\nay: quay\nei: seize, protein\nie: brief, piece\neo/oe: people, phoenix\ni_e in multisyllabic words: regime\niu/ia/io – after another vowel at the end of syllables: radio, audio\nThe ends of foreign words: spaghetti, sushi, Helsinki\nThe “i” only says /i/ in three instances:\nWith a silent “e” at the end in multisyllabic words police prestige tangerine\nAt the end of syllables followed by another vowel stadium piano radio\nAt the ends of foreign words spaghetti sushi Helsinki",
       "audioSync": [
         {
-          "t": 3.02,
-          "e": 10.56,
-          "keys": [
-            "pair-0-left",
-            "word-7"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 11.89,
-          "e": 19.43,
-          "keys": [
-            "pair-0-right",
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 20.76,
-          "e": 28.3,
+          "t": 35.15,
+          "e": 35.73,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 29.63,
-          "e": 37.17,
+          "t": 35.76,
+          "e": 36.21,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 38.5,
-          "e": 46.04,
+          "t": 37.23,
+          "e": 38.87,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 47.37,
-          "e": 54.9,
+          "t": 38.9,
+          "e": 39.35,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 56.23,
-          "e": 63.77,
+          "t": 42.24,
+          "e": 43.06,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 65.1,
-          "e": 72.64,
+          "t": 44.33,
+          "e": 45.18,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 73.97,
-          "e": 81.51,
+          "t": 46.45,
+          "e": 47.35,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 82.84,
-          "e": 90.38,
+          "t": 47.38,
+          "e": 49.38,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 53.74,
+          "e": 55.88,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 56.96,
+          "e": 58.1,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 91.71,
-          "e": 99.25,
+          "t": 61.92,
+          "e": 63.28,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 100.58,
-          "e": 108.12,
+          "t": 65.09,
+          "e": 66.01,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 109.45,
-          "e": 116.99,
+          "t": 69.56,
+          "e": 70.76,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 118.32,
-          "e": 125.86,
+          "t": 72.04,
+          "e": 73.16,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 127.19,
-          "e": 134.73,
+          "t": 77.57,
+          "e": 78.52,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 136.06,
-          "e": 143.6,
+          "t": 79.92,
+          "e": 81.47,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 144.93,
-          "e": 152.47,
+          "t": 82.68,
+          "e": 82.93,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 153.8,
-          "e": 161.33,
+          "t": 82.96,
+          "e": 83.33,
           "keys": [
-            "sent-0"
+            "word-17"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 162.66,
-          "e": 170.2,
+          "t": 83.36,
+          "e": 83.63,
           "keys": [
-            "sent-1"
+            "word-18"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 171.53,
-          "e": 179.07,
+          "t": 83.66,
+          "e": 83.91,
           "keys": [
-            "sent-2"
+            "word-19"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 180.4,
-          "e": 187.94,
+          "t": 83.94,
+          "e": 84.19,
           "keys": [
-            "sent-3"
+            "word-20"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 189.27,
-          "e": 196.81,
+          "t": 84.22,
+          "e": 84.9,
           "keys": [
-            "sent-4"
+            "word-21"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 198.14,
-          "e": 205.68,
+          "t": 85.24,
+          "e": 85.74,
           "keys": [
-            "sent-5"
+            "word-22"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 207.01,
-          "e": 214.55,
+          "t": 88.73,
+          "e": 90.2,
           "keys": [
-            "sent-6"
+            "word-23"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 91.36,
+          "e": 92.09,
+          "keys": [
+            "word-24"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 98.2,
+          "e": 98.82,
+          "keys": [
+            "word-25"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 100.84,
+          "e": 102.47,
+          "keys": [
+            "word-26"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 107.39,
+          "e": 108.94,
+          "keys": [
+            "word-27"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 109.82,
+          "e": 110.96,
+          "keys": [
+            "word-28"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 117.34,
+          "e": 117.79,
+          "keys": [
+            "word-29"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 117.81,
+          "e": 118.71,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 124.67,
+          "e": 125.64,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 125.67,
+          "e": 126.53,
+          "keys": [
+            "word-32"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 127.51,
+          "e": 128.67,
+          "keys": [
+            "word-33"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 132.16,
+          "e": 134.09,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 138.44,
+          "e": 138.9,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 138.93,
+          "e": 139.38,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 140.02,
+          "e": 141.4,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 141.73,
+          "e": 142.82,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 144.61,
+          "e": 145.63,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 147.1,
+          "e": 148.35,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 157.41,
+          "e": 157.91,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 158.16,
+          "e": 158.64,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 158.83,
+          "e": 159.31,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 159.49,
+          "e": 159.97,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 160.41,
+          "e": 161.87,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 168.8,
+          "e": 169.75,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 173.36,
+          "e": 174.45,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 178.16,
+          "e": 179.32,
+          "keys": [
+            "word-48"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 183.73,
+          "e": 185.35,
+          "keys": [
+            "word-49"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 190.38,
+          "e": 192.32,
+          "keys": [
+            "word-50"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 192.35,
+          "e": 192.93,
+          "keys": [
+            "word-51"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 194.88,
+          "e": 195.98,
+          "keys": [
+            "word-52"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 199.03,
+          "e": 200.04,
+          "keys": [
+            "word-53"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.37,
+          "e": 1.17,
+          "text": "spelling.",
+          "kind": "intro"
+        },
+        {
+          "t": 3.19,
+          "e": 6.39,
+          "text": "There are many different spellings for the e sound.",
+          "kind": "intro"
+        },
+        {
+          "t": 7.33,
+          "e": 8.41,
+          "text": "Generally though,",
+          "kind": "intro"
+        },
+        {
+          "t": 9.35,
+          "e": 10.55,
+          "text": "it's no you'd expect.",
+          "kind": "intro"
+        },
+        {
+          "t": 11.45,
+          "e": 15.05,
+          "text": "Typically my clients will have learned either via a function due",
+          "kind": "intro"
+        },
+        {
+          "t": 15.05,
+          "e": 18.53,
+          "text": "to the spelling or by direct instruction from their non -native",
+          "kind": "intro"
+        },
+        {
+          "t": 18.53,
+          "e": 23.25,
+          "text": "English speaking teachers that words spelled with an i are pronounced",
+          "kind": "intro"
+        },
+        {
+          "t": 23.25,
+          "e": 29.11,
+          "text": "e. This assumption of course is incorrect, that little i or",
+          "kind": "intro"
+        },
+        {
+          "t": 29.11,
+          "e": 32.61,
+          "text": "e sound is generally spelled with an e.",
+          "kind": "intro"
+        },
+        {
+          "t": 35.34,
+          "e": 36.78,
+          "text": "common",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 37.44,
+          "e": 39.78,
+          "text": "this is 98 % of the time.",
+          "kind": "coach",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 40.5,
+          "e": 41.8,
+          "text": "An e.",
+          "kind": "coach"
+        },
+        {
+          "t": 42.46,
+          "e": 43.06,
+          "text": "we",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 44.48,
+          "e": 45.18,
+          "text": "me",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 46.62,
+          "e": 50.78,
+          "text": "meme",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 52.06,
+          "e": 55.88,
+          "text": "baby",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 58.5,
+          "e": 63.28,
+          "text": "meat",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 67.86,
+          "e": 70.76,
+          "text": "meet",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 72.14,
+          "e": 73.16,
+          "text": "feed",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 74.36,
+          "e": 78.52,
+          "text": "the i in foreign words sushi",
+          "kind": "coach",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 79.78,
+          "e": 85.24,
+          "text": "less common stallings These are best dealt with by memorizing the",
+          "kind": "coach",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 85.24,
+          "e": 88.38,
+          "text": "few exception words. A. E.",
+          "kind": "coach",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 89.72,
+          "e": 90.2,
+          "text": "algae",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 91.62,
+          "e": 91.74,
+          "text": "quay",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 92.54,
+          "e": 95.84,
+          "text": "Y. Key as in Q. U. A.",
+          "kind": "coach"
+        },
+        {
+          "t": 98.12,
+          "e": 102.46,
+          "text": "Y. E. I. Cs and Protein.",
+          "kind": "coach",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 103.96,
+          "e": 105.42,
+          "text": "i .e.",
+          "kind": "coach"
+        },
+        {
+          "t": 106.46,
+          "e": 110.96,
+          "text": "as in brief and peace,",
+          "kind": "coach",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 113.52,
+          "e": 115.08,
+          "text": "e .o. and o .e.",
+          "kind": "coach"
+        },
+        {
+          "t": 117.34,
+          "e": 118.48,
+          "text": "phoenix",
+          "kind": "target",
+          "keys": [
+            "word-30"
+          ]
+        },
+        {
+          "t": 122.23,
+          "e": 124.19,
+          "text": "I was an eat at the end of the word,",
+          "kind": "coach"
+        },
+        {
+          "t": 124.97,
+          "e": 128.47,
+          "text": "especially in multisyllabic words. regime.",
+          "kind": "coach",
+          "keys": [
+            "word-33"
+          ]
+        },
+        {
+          "t": 132.23,
+          "e": 134.01,
+          "text": "after",
+          "kind": "target",
+          "keys": [
+            "word-34"
+          ]
+        },
+        {
+          "t": 134.95,
+          "e": 140.51,
+          "text": "I -U -I -A -I -O. When the vowels are one",
+          "kind": "coach",
+          "keys": [
+            "word-37"
+          ]
+        },
+        {
+          "t": 140.51,
+          "e": 142.97,
+          "text": "after the other, as it ends as syllables.",
+          "kind": "coach",
+          "keys": [
+            "word-38"
+          ]
+        },
+        {
+          "t": 143.81,
+          "e": 144.11,
+          "text": "Example,",
+          "kind": "coach"
+        },
+        {
+          "t": 144.97,
+          "e": 145.39,
+          "text": "radio",
+          "kind": "target",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 147.73,
+          "e": 148.35,
+          "text": "audio",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 151.55,
+          "e": 151.93,
+          "text": "exceptions.",
+          "kind": "coach"
+        },
+        {
+          "t": 153.27,
+          "e": 155.79,
+          "text": "Let's take a look at the few exceptions to the rules",
+          "kind": "coach"
+        },
+        {
+          "t": 155.79,
+          "e": 159.67,
+          "text": "because as you know, English is full of exceptions to keep",
+          "kind": "coach",
+          "keys": [
+            "word-41"
+          ]
+        },
+        {
+          "t": 159.67,
+          "e": 164.83,
+          "text": "us on our toes. A little I only says E in",
+          "kind": "coach",
+          "keys": [
+            "word-45"
+          ]
+        },
+        {
+          "t": 164.83,
+          "e": 166.43,
+          "text": "three instances.",
+          "kind": "coach"
+        },
+        {
+          "t": 167.69,
+          "e": 171.91,
+          "text": "Number one, with a silent E at the end of multisyllabic",
+          "kind": "coach",
+          "keys": [
+            "word-46"
+          ]
+        },
+        {
+          "t": 171.91,
+          "e": 172.87,
+          "text": "words,",
+          "kind": "coach"
+        },
+        {
+          "t": 173.65,
+          "e": 177.39,
+          "text": "police that I see, then,",
+          "kind": "coach",
+          "keys": [
+            "word-47"
+          ]
+        },
+        {
+          "t": 178.45,
+          "e": 182.11,
+          "text": "prestige",
+          "kind": "target",
+          "keys": [
+            "word-48"
+          ]
+        },
+        {
+          "t": 183.41,
+          "e": 187.71,
+          "text": "then, Tangerine, I -N -E -N.",
+          "kind": "coach",
+          "keys": [
+            "word-49"
+          ]
+        },
+        {
+          "t": 188.71,
+          "e": 189.83,
+          "text": "Number two,",
+          "kind": "coach"
+        },
+        {
+          "t": 190.49,
+          "e": 194.07,
+          "text": "at the end syllables followed by another vowel.",
+          "kind": "coach",
+          "keys": [
+            "word-50"
+          ]
+        },
+        {
+          "t": 195.13,
+          "e": 195.71,
+          "text": "stadium",
+          "kind": "target",
+          "keys": [
+            "word-52"
+          ]
+        },
+        {
+          "t": 196.95,
+          "e": 198.01,
+          "text": "I -U,",
+          "kind": "coach"
+        },
+        {
+          "t": 199.75,
+          "e": 199.83,
+          "text": "piano",
+          "kind": "target",
+          "keys": [
+            "word-53"
+          ]
+        },
+        {
+          "t": 200.99,
+          "e": 202.09,
+          "text": "I -A,",
+          "kind": "coach"
+        },
+        {
+          "t": 202.79,
+          "e": 203.59,
+          "text": "radio,",
+          "kind": "coach"
+        },
+        {
+          "t": 204.51,
+          "e": 208.99,
+          "text": "I -O. At the ends of foreign words,",
+          "kind": "coach"
+        },
+        {
+          "t": 209.65,
+          "e": 210.19,
+          "text": "spaghetti,",
+          "kind": "coach"
+        },
+        {
+          "t": 213.32,
+          "e": 213.32,
+          "text": "sushi,",
+          "kind": "coach"
+        },
+        {
+          "t": 215.2,
+          "e": 217.02,
+          "text": "how thinky.",
+          "kind": "coach"
         }
       ]
     }

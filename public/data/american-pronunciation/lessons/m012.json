@@ -22,7 +22,9 @@
       "pdfR2Key": "american-pronunciation/m012/pdf-01-part-two-ng-words.pdf",
       "audioR2Key": "american-pronunciation/m012/01-part-two-ng-words-power-point-audio.mp3",
       "audioTitle": "PART TWO NG WORDS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
         "Aging",
@@ -72,394 +74,1287 @@
         "Grouping",
         "Grueling",
         "Haunting",
-        "Hiking"
+        "Hiking",
+        "Hoping",
+        "Icing",
+        "Imposing",
+        "Incoming",
+        "Informing",
+        "Insisting",
+        "Investing",
+        "Inviting",
+        "King",
+        "Knitting",
+        "Linking",
+        "Losing",
+        "Loving",
+        "Lying",
+        "Meeting",
+        "Morning",
+        "Nothing",
+        "Outgoing",
+        "Playing",
+        "Pleading",
+        "Printing",
+        "Rating",
+        "Retiring",
+        "Ring"
       ],
       "practiceSentences": [],
-      "rawPreview": "“NG” Words\nAging\nAlong\nAnnoying\nBeing\nBleeding\nBlessing\nBlinking\nBlooming\nBouncing\nBreeding\nBriefing\nBring\nCaring\nCling\nColoring\nCoping\nCoupling\nCracking\nCrashing\nCreeping\nCrying\nDangling\nDiagnosing\nDoing\nDrafting\nDrinking\nDripping",
+      "rawPreview": "“NG” Words\nAging\nAlong\nAnnoying\nBeing\nBleeding\nBlessing\nBlinking\nBlooming\nBouncing\nBreeding\nBriefing\nBring\nCaring\nCling\nColoring\nCoping\nCoupling\nCracking\nCrashing\nCreeping\nCrying\nDangling\nDiagnosing\nDoing\nDrafting\nDrinking\nDripping\nDuring\nDwelling\nDying\nEating",
       "audioSync": [
         {
-          "t": 5.16,
-          "e": 11.57,
+          "t": 13.87,
+          "e": 15.09,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 12.7,
-          "e": 19.11,
+          "t": 15.12,
+          "e": 17.67,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 20.24,
-          "e": 26.65,
+          "t": 17.7,
+          "e": 19.85,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 27.78,
-          "e": 34.19,
+          "t": 19.88,
+          "e": 22.81,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 35.32,
-          "e": 41.73,
+          "t": 22.84,
+          "e": 25.07,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 42.86,
-          "e": 49.27,
+          "t": 25.1,
+          "e": 27.83,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 50.4,
-          "e": 56.81,
+          "t": 27.86,
+          "e": 30.55,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 57.94,
-          "e": 64.35,
+          "t": 30.58,
+          "e": 33.37,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 65.48,
-          "e": 71.89,
+          "t": 33.4,
+          "e": 35.87,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 73.02,
-          "e": 79.43,
+          "t": 35.9,
+          "e": 38.93,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 80.56,
-          "e": 86.97,
+          "t": 38.96,
+          "e": 41.68,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 88.1,
-          "e": 94.51,
+          "t": 42.82,
+          "e": 43.84,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 95.64,
-          "e": 102.05,
+          "t": 45.64,
+          "e": 47.12,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 103.18,
-          "e": 109.59,
+          "t": 48.23,
+          "e": 49.58,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 110.72,
-          "e": 117.13,
+          "t": 51.12,
+          "e": 52.08,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 118.26,
-          "e": 124.67,
+          "t": 53.56,
+          "e": 55.16,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 125.8,
-          "e": 132.21,
+          "t": 56.71,
+          "e": 58.63,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 133.34,
-          "e": 139.75,
+          "t": 58.66,
+          "e": 60.56,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 140.88,
-          "e": 147.29,
+          "t": 62.38,
+          "e": 63.71,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 148.42,
-          "e": 154.82,
+          "t": 65.24,
+          "e": 66.26,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 155.96,
-          "e": 162.36,
+          "t": 68.12,
+          "e": 69.47,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 163.5,
-          "e": 169.9,
+          "t": 71.15,
+          "e": 72.52,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 171.04,
-          "e": 177.44,
+          "t": 73.72,
+          "e": 75.82,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 178.58,
-          "e": 184.98,
+          "t": 76.7,
+          "e": 77.96,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 186.11,
-          "e": 192.52,
+          "t": 81.04,
+          "e": 81.49,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 193.65,
-          "e": 200.06,
+          "t": 83.64,
+          "e": 84.09,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 201.19,
-          "e": 207.6,
+          "t": 85.02,
+          "e": 86.08,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 208.73,
-          "e": 215.14,
+          "t": 91.16,
+          "e": 92.12,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
         },
         {
-          "t": 216.27,
-          "e": 222.68,
+          "t": 92.73,
+          "e": 93.18,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 223.81,
-          "e": 230.22,
+          "t": 94.11,
+          "e": 95.12,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 231.35,
-          "e": 237.76,
+          "t": 97.23,
+          "e": 98.19,
           "keys": [
             "word-30"
           ],
           "tab": "practice"
         },
         {
-          "t": 238.89,
-          "e": 245.3,
+          "t": 99.92,
+          "e": 100.85,
           "keys": [
             "word-31"
           ],
           "tab": "practice"
         },
         {
-          "t": 246.43,
-          "e": 252.84,
+          "t": 103.21,
+          "e": 104.04,
           "keys": [
             "word-32"
           ],
           "tab": "practice"
         },
         {
-          "t": 253.97,
-          "e": 260.38,
+          "t": 105.92,
+          "e": 107.03,
           "keys": [
             "word-33"
           ],
           "tab": "practice"
         },
         {
-          "t": 261.51,
-          "e": 267.92,
+          "t": 109.2,
+          "e": 110.08,
           "keys": [
             "word-34"
           ],
           "tab": "practice"
         },
         {
-          "t": 269.05,
-          "e": 275.46,
+          "t": 112.37,
+          "e": 113.28,
           "keys": [
             "word-35"
           ],
           "tab": "practice"
         },
         {
-          "t": 276.59,
-          "e": 283.0,
+          "t": 115.29,
+          "e": 116.32,
           "keys": [
             "word-36"
           ],
           "tab": "practice"
         },
         {
-          "t": 284.13,
-          "e": 290.54,
+          "t": 117.63,
+          "e": 119.05,
           "keys": [
             "word-37"
           ],
           "tab": "practice"
         },
         {
-          "t": 291.67,
-          "e": 298.08,
+          "t": 120.56,
+          "e": 122.5,
           "keys": [
             "word-38"
           ],
           "tab": "practice"
         },
         {
-          "t": 299.21,
-          "e": 305.62,
+          "t": 124.16,
+          "e": 125.24,
           "keys": [
             "word-39"
           ],
           "tab": "practice"
         },
         {
-          "t": 306.75,
-          "e": 313.16,
+          "t": 127.42,
+          "e": 128.53,
           "keys": [
             "word-40"
           ],
           "tab": "practice"
         },
         {
-          "t": 314.29,
-          "e": 320.7,
+          "t": 130.06,
+          "e": 132.65,
           "keys": [
             "word-41"
           ],
           "tab": "practice"
         },
         {
-          "t": 321.83,
-          "e": 328.24,
+          "t": 132.68,
+          "e": 134.82,
           "keys": [
             "word-42"
           ],
           "tab": "practice"
         },
         {
-          "t": 329.37,
-          "e": 335.78,
+          "t": 136.32,
+          "e": 138.46,
           "keys": [
             "word-43"
           ],
           "tab": "practice"
         },
         {
-          "t": 336.91,
-          "e": 343.32,
+          "t": 140.1,
+          "e": 141.54,
           "keys": [
             "word-44"
           ],
           "tab": "practice"
         },
         {
-          "t": 344.45,
-          "e": 350.86,
+          "t": 143.25,
+          "e": 144.77,
           "keys": [
             "word-45"
           ],
           "tab": "practice"
         },
         {
-          "t": 351.99,
-          "e": 358.4,
+          "t": 146.47,
+          "e": 147.75,
           "keys": [
             "word-46"
           ],
           "tab": "practice"
         },
         {
-          "t": 359.53,
-          "e": 365.94,
+          "t": 149.74,
+          "e": 150.96,
           "keys": [
             "word-47"
           ],
           "tab": "practice"
+        },
+        {
+          "t": 152.92,
+          "e": 153.92,
+          "keys": [
+            "word-48"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 155.52,
+          "e": 157.81,
+          "keys": [
+            "word-49"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 157.84,
+          "e": 159.56,
+          "keys": [
+            "word-50"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 164.1,
+          "e": 164.55,
+          "keys": [
+            "word-51"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 164.68,
+          "e": 165.84,
+          "keys": [
+            "word-52"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 170.6,
+          "e": 171.68,
+          "keys": [
+            "word-53"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 172.16,
+          "e": 172.61,
+          "keys": [
+            "word-54"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 173.43,
+          "e": 174.55,
+          "keys": [
+            "word-55"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 176.87,
+          "e": 177.77,
+          "keys": [
+            "word-56"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 179.7,
+          "e": 180.75,
+          "keys": [
+            "word-57"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 186.2,
+          "e": 186.35,
+          "keys": [
+            "word-58"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 186.24,
+          "e": 187.02,
+          "keys": [
+            "word-59"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 188.56,
+          "e": 190.42,
+          "keys": [
+            "word-60"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 192.18,
+          "e": 193.84,
+          "keys": [
+            "word-61"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 195.57,
+          "e": 197.25,
+          "keys": [
+            "word-62"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 199.12,
+          "e": 200.15,
+          "keys": [
+            "word-63"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 202.1,
+          "e": 203.78,
+          "keys": [
+            "word-64"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 205.35,
+          "e": 206.83,
+          "keys": [
+            "word-65"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 208.56,
+          "e": 210.34,
+          "keys": [
+            "word-66"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 211.97,
+          "e": 213.79,
+          "keys": [
+            "word-67"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 215.81,
+          "e": 217.12,
+          "keys": [
+            "word-68"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 218.65,
+          "e": 220.71,
+          "keys": [
+            "word-69"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 222.27,
+          "e": 223.39,
+          "keys": [
+            "word-70"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 228.94,
+          "e": 229.77,
+          "keys": [
+            "word-71"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.03,
+          "e": 3.15,
+          "text": "words",
+          "kind": "intro"
+        },
+        {
+          "t": 4.43,
+          "e": 11.43,
+          "text": "pronounce the Á sound without a hard G in these words",
+          "kind": "intro"
+        },
+        {
+          "t": 13.7,
+          "e": 41.68,
+          "text": "aging along annoying being bleeding blessing blinking blooming bouncing breeding briefing",
+          "kind": "coach",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 42.68,
+          "e": 43.84,
+          "text": "Bring",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 45.48,
+          "e": 47.12,
+          "text": "Caring",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 48.04,
+          "e": 49.58,
+          "text": "Cling",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 51.14,
+          "e": 52.08,
+          "text": "Coloring",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 53.56,
+          "e": 55.16,
+          "text": "Coping",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 56.56,
+          "e": 60.56,
+          "text": "Coupling",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 62.13,
+          "e": 63.71,
+          "text": "Crashing",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 65.06,
+          "e": 66.26,
+          "text": "Creeping",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 67.79,
+          "e": 69.47,
+          "text": "Crying",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 70.98,
+          "e": 72.52,
+          "text": "Dangling",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 74.42,
+          "e": 75.82,
+          "text": "Diagnosing",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 76.58,
+          "e": 77.96,
+          "text": "Doing",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 81.04,
+          "e": 81.04,
+          "text": "drafting,",
+          "kind": "coach"
+        },
+        {
+          "t": 83.64,
+          "e": 83.64,
+          "text": "drinking,",
+          "kind": "coach"
+        },
+        {
+          "t": 86.08,
+          "e": 86.08,
+          "text": "dripping,",
+          "kind": "coach"
+        },
+        {
+          "t": 90.87,
+          "e": 90.87,
+          "text": "during,",
+          "kind": "coach"
+        },
+        {
+          "t": 92.73,
+          "e": 92.73,
+          "text": "dwelling,",
+          "kind": "coach"
+        },
+        {
+          "t": 94.95,
+          "e": 94.95,
+          "text": "dying,",
+          "kind": "coach"
+        },
+        {
+          "t": 98.19,
+          "e": 98.19,
+          "text": "eating,",
+          "kind": "coach"
+        },
+        {
+          "t": 109.26,
+          "e": 111.46,
+          "text": "Feeling",
+          "kind": "target",
+          "keys": [
+            "word-34"
+          ]
+        },
+        {
+          "t": 117.63,
+          "e": 119.05,
+          "text": "Fleeting",
+          "kind": "target",
+          "keys": [
+            "word-37"
+          ]
+        },
+        {
+          "t": 120.56,
+          "e": 122.5,
+          "text": "Fling",
+          "kind": "target",
+          "keys": [
+            "word-38"
+          ]
+        },
+        {
+          "t": 124.22,
+          "e": 125.24,
+          "text": "Flooring",
+          "kind": "target",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 127.39,
+          "e": 128.49,
+          "text": "Glancing",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 130.06,
+          "e": 134.82,
+          "text": "Going",
+          "kind": "target",
+          "keys": [
+            "word-41"
+          ]
+        },
+        {
+          "t": 136.32,
+          "e": 138.46,
+          "text": "Grinning",
+          "kind": "target",
+          "keys": [
+            "word-43"
+          ]
+        },
+        {
+          "t": 140.16,
+          "e": 141.54,
+          "text": "Grouping",
+          "kind": "target",
+          "keys": [
+            "word-44"
+          ]
+        },
+        {
+          "t": 143.01,
+          "e": 144.77,
+          "text": "Grueling",
+          "kind": "target",
+          "keys": [
+            "word-45"
+          ]
+        },
+        {
+          "t": 146.59,
+          "e": 147.75,
+          "text": "Haunting",
+          "kind": "target",
+          "keys": [
+            "word-46"
+          ]
+        },
+        {
+          "t": 149.48,
+          "e": 150.96,
+          "text": "Hiking",
+          "kind": "target",
+          "keys": [
+            "word-47"
+          ]
+        },
+        {
+          "t": 152.94,
+          "e": 153.92,
+          "text": "Hoping",
+          "kind": "target",
+          "keys": [
+            "word-48"
+          ]
+        },
+        {
+          "t": 155.52,
+          "e": 159.56,
+          "text": "Icing",
+          "kind": "target",
+          "keys": [
+            "word-49"
+          ]
+        },
+        {
+          "t": 164.1,
+          "e": 164.1,
+          "text": "incoming,",
+          "kind": "coach"
+        },
+        {
+          "t": 165.84,
+          "e": 165.84,
+          "text": "informing,",
+          "kind": "coach"
+        },
+        {
+          "t": 170.3,
+          "e": 170.3,
+          "text": "insisting,",
+          "kind": "coach"
+        },
+        {
+          "t": 172.16,
+          "e": 172.16,
+          "text": "investing,",
+          "kind": "coach"
+        },
+        {
+          "t": 174.24,
+          "e": 174.24,
+          "text": "inviting,",
+          "kind": "coach"
+        },
+        {
+          "t": 177.72,
+          "e": 177.72,
+          "text": "king,",
+          "kind": "coach"
+        },
+        {
+          "t": 180.75,
+          "e": 180.75,
+          "text": "knitting,",
+          "kind": "coach"
+        },
+        {
+          "t": 185.9,
+          "e": 187.02,
+          "text": "Losing",
+          "kind": "target",
+          "keys": [
+            "word-59"
+          ]
+        },
+        {
+          "t": 188.56,
+          "e": 190.42,
+          "text": "Loving",
+          "kind": "target",
+          "keys": [
+            "word-60"
+          ]
+        },
+        {
+          "t": 192.18,
+          "e": 193.84,
+          "text": "Lying",
+          "kind": "target",
+          "keys": [
+            "word-61"
+          ]
+        },
+        {
+          "t": 195.57,
+          "e": 197.25,
+          "text": "Meeting",
+          "kind": "target",
+          "keys": [
+            "word-62"
+          ]
+        },
+        {
+          "t": 198.85,
+          "e": 200.15,
+          "text": "Morning",
+          "kind": "target",
+          "keys": [
+            "word-63"
+          ]
+        },
+        {
+          "t": 202.1,
+          "e": 203.78,
+          "text": "Nothing",
+          "kind": "target",
+          "keys": [
+            "word-64"
+          ]
+        },
+        {
+          "t": 205.35,
+          "e": 206.83,
+          "text": "Outgoing",
+          "kind": "target",
+          "keys": [
+            "word-65"
+          ]
+        },
+        {
+          "t": 208.56,
+          "e": 210.34,
+          "text": "Playing",
+          "kind": "target",
+          "keys": [
+            "word-66"
+          ]
+        },
+        {
+          "t": 211.97,
+          "e": 213.79,
+          "text": "Pleading",
+          "kind": "target",
+          "keys": [
+            "word-67"
+          ]
+        },
+        {
+          "t": 215.52,
+          "e": 217.12,
+          "text": "Printing",
+          "kind": "target",
+          "keys": [
+            "word-68"
+          ]
+        },
+        {
+          "t": 218.65,
+          "e": 220.71,
+          "text": "Rating",
+          "kind": "target",
+          "keys": [
+            "word-69"
+          ]
+        },
+        {
+          "t": 222.39,
+          "e": 223.23,
+          "text": "Retiring",
+          "kind": "target",
+          "keys": [
+            "word-70"
+          ]
+        },
+        {
+          "t": 228.7,
+          "e": 230.38,
+          "text": "Ring",
+          "kind": "target",
+          "keys": [
+            "word-71"
+          ]
+        },
+        {
+          "t": 233.0,
+          "e": 233.0,
+          "text": "ruling,",
+          "kind": "coach"
+        },
+        {
+          "t": 240.09,
+          "e": 240.09,
+          "text": "saving,",
+          "kind": "coach"
+        },
+        {
+          "t": 243.16,
+          "e": 243.16,
+          "text": "shocking,",
+          "kind": "coach"
+        },
+        {
+          "t": 246.45,
+          "e": 246.45,
+          "text": "sin,",
+          "kind": "coach"
+        },
+        {
+          "t": 254.93,
+          "e": 254.93,
+          "text": "sinking,",
+          "kind": "coach"
+        },
+        {
+          "t": 257.95,
+          "e": 257.95,
+          "text": "sling,",
+          "kind": "coach"
+        },
+        {
+          "t": 260.98,
+          "e": 261.34,
+          "text": "mashing,",
+          "kind": "coach"
+        },
+        {
+          "t": 263.2,
+          "e": 264.46,
+          "text": "something,",
+          "kind": "coach"
+        },
+        {
+          "t": 267.45,
+          "e": 268.47,
+          "text": "sounding,",
+          "kind": "coach"
+        },
+        {
+          "t": 270.94,
+          "e": 271.56,
+          "text": "speeding,",
+          "kind": "coach"
+        },
+        {
+          "t": 275.2,
+          "e": 275.2,
+          "text": "spelling,",
+          "kind": "coach"
+        },
+        {
+          "t": 278.32,
+          "e": 278.32,
+          "text": "spinning,",
+          "kind": "coach"
+        },
+        {
+          "t": 281.76,
+          "e": 281.76,
+          "text": "brain,",
+          "kind": "coach"
+        },
+        {
+          "t": 291.0,
+          "e": 291.08,
+          "text": "sting,",
+          "kind": "coach"
+        },
+        {
+          "t": 292.08,
+          "e": 292.08,
+          "text": "stalking,",
+          "kind": "coach"
+        },
+        {
+          "t": 294.77,
+          "e": 295.21,
+          "text": "string,",
+          "kind": "coach"
+        },
+        {
+          "t": 300.18,
+          "e": 300.18,
+          "text": "stuffing,",
+          "kind": "coach"
+        },
+        {
+          "t": 301.46,
+          "e": 301.46,
+          "text": "swelling,",
+          "kind": "coach"
+        },
+        {
+          "t": 304.72,
+          "e": 304.72,
+          "text": "swing,",
+          "kind": "coach"
+        },
+        {
+          "t": 308.25,
+          "e": 308.25,
+          "text": "tackling,",
+          "kind": "coach"
+        },
+        {
+          "t": 311.72,
+          "e": 311.72,
+          "text": "tempting,",
+          "kind": "coach"
+        },
+        {
+          "t": 313.51,
+          "e": 314.59,
+          "text": "Sing,",
+          "kind": "coach"
+        },
+        {
+          "t": 318.16,
+          "e": 318.16,
+          "text": "thinking,",
+          "kind": "coach"
+        },
+        {
+          "t": 321.42,
+          "e": 321.42,
+          "text": "towering,",
+          "kind": "coach"
+        },
+        {
+          "t": 323.82,
+          "e": 325.2,
+          "text": "trimming,",
+          "kind": "coach"
+        },
+        {
+          "t": 328.03,
+          "e": 328.03,
+          "text": "tumbling,",
+          "kind": "coach"
+        },
+        {
+          "t": 330.54,
+          "e": 331.44,
+          "text": "tiling,",
+          "kind": "coach"
+        },
+        {
+          "t": 334.59,
+          "e": 334.59,
+          "text": "understanding,",
+          "kind": "coach"
+        },
+        {
+          "t": 338.12,
+          "e": 338.12,
+          "text": "coming,",
+          "kind": "coach"
+        },
+        {
+          "t": 341.08,
+          "e": 341.08,
+          "text": "uprising,",
+          "kind": "coach"
+        },
+        {
+          "t": 344.12,
+          "e": 344.52,
+          "text": "wearing,",
+          "kind": "coach"
+        },
+        {
+          "t": 346.41,
+          "e": 348.03,
+          "text": "wing,",
+          "kind": "coach"
+        },
+        {
+          "t": 350.53,
+          "e": 351.41,
+          "text": "winking,",
+          "kind": "coach"
+        },
+        {
+          "t": 354.54,
+          "e": 354.54,
+          "text": "wrapping,",
+          "kind": "coach"
+        },
+        {
+          "t": 357.56,
+          "e": 357.56,
+          "text": "writing,",
+          "kind": "coach"
+        },
+        {
+          "t": 360.06,
+          "e": 361.42,
+          "text": "yearning,",
+          "kind": "coach"
+        },
+        {
+          "t": 364.24,
+          "e": 364.24,
+          "text": "yielding,",
+          "kind": "coach"
+        },
+        {
+          "t": 366.76,
+          "e": 366.76,
+          "text": "young.",
+          "kind": "coach"
         }
       ]
     },
@@ -469,991 +1364,1459 @@
       "pdfR2Key": "american-pronunciation/m012/pdf-02-part-two-ng-phrases.pdf",
       "audioR2Key": "american-pronunciation/m012/02-part-two-ng-phrases-power-point-audio.mp3",
       "audioTitle": "PART TWO NG PHRASES POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: ২–৩ শব্দের ছোট ফ্রেজ একসাথে জড়তা ছাড়া আমেরিকান ফ্লো-তে বলা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "acting",
-          "right": "out"
-        },
-        {
-          "left": "aging",
-          "right": "man"
-        },
-        {
-          "left": "bee",
-          "right": "sting"
-        },
-        {
-          "left": "being",
-          "right": "strong"
-        },
-        {
-          "left": "boring",
-          "right": "lesson"
-        },
-        {
-          "left": "bowling",
-          "right": "ball"
-        },
-        {
-          "left": "broken",
-          "right": "wiring"
-        },
-        {
-          "left": "casting",
-          "right": "call"
-        },
-        {
-          "left": "cling",
-          "right": "clang"
-        },
-        {
-          "left": "coming",
-          "right": "along"
-        },
-        {
-          "left": "crown",
-          "right": "molding"
-        },
-        {
-          "left": "ding",
-          "right": "dong"
-        },
-        {
-          "left": "doing",
-          "right": "nothing"
-        },
-        {
-          "left": "doing",
-          "right": "something"
-        },
-        {
-          "left": "dying",
-          "right": "wish"
-        },
-        {
-          "left": "feeling",
-          "right": "young"
-        },
-        {
-          "left": "filing",
-          "right": "cabinet"
-        },
-        {
-          "left": "fitting",
-          "right": "in"
-        },
-        {
-          "left": "flying",
-          "right": "birds"
-        },
-        {
-          "left": "going",
-          "right": "along"
-        },
-        {
-          "left": "going",
-          "right": "nowhere"
-        },
-        {
-          "left": "going",
-          "right": "tubing"
-        },
-        {
-          "left": "golden",
-          "right": "ring"
-        },
-        {
-          "left": "good",
-          "right": "rating"
-        },
-        {
-          "left": "good",
-          "right": "timing"
-        },
-        {
-          "left": "honorable",
-          "right": "king"
-        },
-        {
-          "left": "lasting",
-          "right": "impressions"
-        },
-        {
-          "left": "laying",
-          "right": "around"
-        },
-        {
-          "left": "leasing",
-          "right": "agreement"
-        },
-        {
-          "left": "long",
-          "right": "ending"
-        },
-        {
-          "left": "long",
-          "right": "swing"
-        },
-        {
-          "left": "losing",
-          "right": "battle"
-        },
-        {
-          "left": "lovely",
-          "right": "outing"
-        },
-        {
-          "left": "mixing",
-          "right": "drinks"
-        },
-        {
-          "left": "moving",
-          "right": "things"
-        },
-        {
-          "left": "my",
-          "right": "darling"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "acting",
-        "out",
-        "aging",
-        "man",
-        "airing",
-        "it",
-        "bee",
-        "sting",
-        "being",
-        "strong",
-        "billing",
-        "your",
-        "invoice",
-        "biting",
-        "my",
-        "nails",
-        "boing",
-        "booking",
-        "the",
-        "gig",
-        "boring",
-        "lesson",
-        "bowling",
-        "ball",
-        "boxing",
-        "and",
-        "fighting",
-        "bring",
-        "that",
-        "thing",
-        "broken",
-        "wiring",
-        "caring",
-        "sharing",
-        "casting",
-        "call",
-        "cling",
-        "clang",
-        "coming",
-        "along",
-        "crown",
-        "molding",
-        "crying",
-        "loud",
-        "cutting",
-        "edging",
-        "ding",
-        "dong"
+        "acting out",
+        "aging man",
+        "airing it out",
+        "bee sting",
+        "being strong",
+        "billing your invoice",
+        "biting my nails",
+        "boing boing",
+        "booking the gig",
+        "boring lesson",
+        "bowling ball",
+        "boxing and fighting",
+        "bring that thing",
+        "broken wiring",
+        "caring and sharing",
+        "casting call",
+        "cling clang",
+        "coming along",
+        "crown molding",
+        "crying out loud",
+        "cutting the edging",
+        "ding dong",
+        "doing nothing",
+        "doing something",
+        "during the evening",
+        "dying wish",
+        "facing the music",
+        "fading to grey",
+        "feeling young",
+        "filing cabinet",
+        "fitting in",
+        "fling the sling",
+        "flying birds",
+        "going along",
+        "going nowhere",
+        "going tubing",
+        "golden ring",
+        "good rating",
+        "good timing",
+        "honorable king",
+        "hoping and wishing",
+        "lasting impressions",
+        "laying around",
+        "leasing agreement",
+        "lining the pockets",
+        "living for today",
+        "loading the song",
+        "long ending",
+        "long swing",
+        "losing battle",
+        "lovely outing",
+        "loving every minute",
+        "lying through your teeth",
+        "mailing the letter",
+        "making it better",
+        "mapping it out",
+        "marking your work",
+        "mining for gold",
+        "mixing drinks",
+        "morning and evening",
+        "moving things",
+        "my darling",
+        "new earring",
+        "packing and moving",
+        "paving the way",
+        "paying attention",
+        "piling the chores",
+        "Ping Pong",
+        "piping the icing",
+        "prying eyes",
+        "raging mad",
+        "resting place"
       ],
       "practiceSentences": [],
-      "rawPreview": "“NG” Phrases\nacting out\naging man\nairing it out\nbee sting\nbeing strong\nbilling your invoice\nbiting my nails\nboing boing\nbooking the gig\nboring lesson\nbowling ball\nboxing and fighting\nbring that thing\nbroken wiring\ncaring and sharing\ncasting call\ncling clang\ncoming along\ncrown molding\ncrying out loud\ncutting the edging\nding dong\ndoing nothing\ndoing something\nduring the evening\ndying wish\nfacing the music",
+      "rawPreview": "“NG” Phrases\nacting out\naging man\nairing it out\nbee sting\nbeing strong\nbilling your invoice\nbiting my nails\nboing boing\nbooking the gig\nboring lesson\nbowling ball\nboxing and fighting\nbring that thing\nbroken wiring\ncaring and sharing\ncasting call\ncling clang\ncoming along\ncrown molding\ncrying out loud\ncutting the edging\nding dong\ndoing nothing\ndoing something\nduring the evening\ndying wish\nfacing the music\nfading to grey\nfeeling young\nfiling cabinet\nfitting in",
       "audioSync": [
         {
-          "t": 3.64,
-          "e": 7.91,
+          "t": 9.09,
+          "e": 10.67,
           "keys": [
-            "pair-0-left",
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 8.66,
-          "e": 12.93,
+          "t": 13.21,
+          "e": 14.57,
           "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 13.68,
-          "e": 17.95,
+          "t": 17.33,
+          "e": 19.63,
           "keys": [
-            "pair-1-left",
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 18.71,
-          "e": 22.97,
+          "t": 19.88,
+          "e": 21.17,
           "keys": [
-            "pair-1-right",
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 23.73,
-          "e": 28.0,
-          "keys": [
-            "pair-2-left",
-            "word-6"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 28.75,
-          "e": 33.02,
-          "keys": [
-            "pair-2-right",
-            "word-7"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 33.77,
-          "e": 38.04,
-          "keys": [
-            "pair-3-left",
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 38.79,
-          "e": 43.06,
-          "keys": [
-            "pair-3-right",
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 43.82,
-          "e": 48.08,
-          "keys": [
-            "pair-4-left",
-            "word-20"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 48.84,
-          "e": 53.11,
-          "keys": [
-            "pair-4-right",
-            "word-21"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 53.86,
-          "e": 58.13,
-          "keys": [
-            "pair-5-left",
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 58.88,
-          "e": 63.15,
-          "keys": [
-            "pair-5-right",
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 63.9,
-          "e": 68.17,
-          "keys": [
-            "pair-6-left",
-            "word-30"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 68.92,
-          "e": 73.19,
-          "keys": [
-            "pair-6-right",
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 73.95,
-          "e": 78.22,
-          "keys": [
-            "pair-7-left",
-            "word-34"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 78.97,
-          "e": 83.24,
-          "keys": [
-            "pair-7-right",
-            "word-35"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 83.99,
-          "e": 88.26,
-          "keys": [
-            "pair-8-left",
-            "word-36"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 89.01,
-          "e": 93.28,
-          "keys": [
-            "pair-8-right",
-            "word-37"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 94.03,
-          "e": 98.3,
-          "keys": [
-            "pair-9-left",
-            "word-38"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 99.06,
-          "e": 103.32,
-          "keys": [
-            "pair-9-right",
-            "word-39"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 104.08,
-          "e": 108.35,
-          "keys": [
-            "pair-10-left",
-            "word-40"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 109.1,
-          "e": 113.37,
-          "keys": [
-            "pair-10-right",
-            "word-41"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 114.12,
-          "e": 118.39,
-          "keys": [
-            "pair-11-left",
-            "word-46"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 119.14,
-          "e": 123.41,
-          "keys": [
-            "pair-11-right",
-            "word-47"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 124.17,
-          "e": 128.43,
-          "keys": [
-            "pair-12-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 129.19,
-          "e": 133.46,
-          "keys": [
-            "pair-12-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 134.21,
-          "e": 138.48,
-          "keys": [
-            "pair-13-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 139.23,
-          "e": 143.5,
-          "keys": [
-            "pair-13-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 144.25,
-          "e": 148.52,
-          "keys": [
-            "pair-14-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 149.27,
-          "e": 153.54,
-          "keys": [
-            "pair-14-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 154.3,
-          "e": 158.57,
-          "keys": [
-            "pair-15-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 159.32,
-          "e": 163.59,
-          "keys": [
-            "pair-15-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 164.34,
-          "e": 168.61,
-          "keys": [
-            "pair-16-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 169.36,
-          "e": 173.63,
-          "keys": [
-            "pair-16-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 174.38,
-          "e": 178.65,
-          "keys": [
-            "pair-17-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 179.41,
-          "e": 183.67,
-          "keys": [
-            "pair-17-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 184.43,
-          "e": 188.7,
-          "keys": [
-            "pair-18-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 189.45,
-          "e": 193.72,
-          "keys": [
-            "pair-18-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 194.47,
-          "e": 198.74,
-          "keys": [
-            "pair-19-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 199.49,
-          "e": 203.76,
-          "keys": [
-            "pair-19-right",
-            "word-39"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 204.52,
-          "e": 208.78,
-          "keys": [
-            "pair-20-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 209.54,
-          "e": 213.81,
-          "keys": [
-            "pair-20-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 214.56,
-          "e": 218.83,
-          "keys": [
-            "pair-21-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 219.58,
-          "e": 223.85,
-          "keys": [
-            "pair-21-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 224.6,
-          "e": 228.87,
-          "keys": [
-            "pair-22-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 229.63,
-          "e": 233.89,
-          "keys": [
-            "pair-22-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 234.65,
-          "e": 238.92,
-          "keys": [
-            "pair-23-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 239.67,
-          "e": 243.94,
-          "keys": [
-            "pair-23-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 244.69,
-          "e": 248.96,
-          "keys": [
-            "pair-24-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 249.71,
-          "e": 253.98,
-          "keys": [
-            "pair-24-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 254.73,
-          "e": 259.0,
-          "keys": [
-            "pair-25-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 259.76,
-          "e": 264.03,
-          "keys": [
-            "pair-25-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 264.78,
-          "e": 269.05,
-          "keys": [
-            "pair-26-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 269.8,
-          "e": 274.07,
-          "keys": [
-            "pair-26-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 274.82,
-          "e": 279.09,
-          "keys": [
-            "pair-27-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 279.84,
-          "e": 284.11,
-          "keys": [
-            "pair-27-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 284.87,
-          "e": 289.13,
-          "keys": [
-            "pair-28-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 289.89,
-          "e": 294.16,
-          "keys": [
-            "pair-28-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 294.91,
-          "e": 299.18,
-          "keys": [
-            "pair-29-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 299.93,
-          "e": 304.2,
-          "keys": [
-            "pair-29-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 304.95,
-          "e": 309.22,
-          "keys": [
-            "pair-30-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 309.98,
-          "e": 314.24,
-          "keys": [
-            "pair-30-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 315.0,
-          "e": 319.27,
-          "keys": [
-            "pair-31-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 320.02,
-          "e": 324.29,
-          "keys": [
-            "pair-31-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 325.04,
-          "e": 329.31,
-          "keys": [
-            "pair-32-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 330.06,
-          "e": 334.33,
-          "keys": [
-            "pair-32-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 335.09,
-          "e": 339.35,
-          "keys": [
-            "pair-33-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 340.11,
-          "e": 344.38,
-          "keys": [
-            "pair-33-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 345.13,
-          "e": 349.4,
-          "keys": [
-            "pair-34-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 350.15,
-          "e": 354.42,
-          "keys": [
-            "pair-34-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 355.17,
-          "e": 359.44,
-          "keys": [
-            "pair-35-left",
-            "word-14"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 360.19,
-          "e": 364.46,
-          "keys": [
-            "pair-35-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 365.22,
-          "e": 369.49,
+          "t": 21.92,
+          "e": 23.28,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 370.24,
-          "e": 374.51,
+          "t": 25.59,
+          "e": 28.86,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 375.26,
-          "e": 379.53,
+          "t": 35.61,
+          "e": 37.7,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 39.92,
+          "e": 40.97,
+          "keys": [
+            "word-7"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 41.0,
+          "e": 44.5,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 48.45,
+          "e": 50.19,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 52.01,
+          "e": 54.27,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 380.28,
-          "e": 384.55,
+          "t": 56.7,
+          "e": 58.78,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 385.3,
-          "e": 389.57,
+          "t": 61.15,
+          "e": 63.87,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 390.33,
-          "e": 394.59,
+          "t": 67.19,
+          "e": 67.77,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 395.35,
-          "e": 399.62,
+          "t": 67.8,
+          "e": 71.3,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 77.48,
+          "e": 79.19,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 400.37,
-          "e": 404.64,
+          "t": 82.36,
+          "e": 83.36,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 405.39,
-          "e": 409.66,
+          "t": 83.39,
+          "e": 86.89,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 410.41,
-          "e": 414.68,
+          "t": 87.4,
+          "e": 88.86,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 415.44,
-          "e": 419.7,
+          "t": 92.15,
+          "e": 93.88,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 420.46,
-          "e": 424.73,
+          "t": 102.38,
+          "e": 103.41,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 103.44,
+          "e": 104.26,
+          "keys": [
+            "word-21"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 107.49,
+          "e": 108.09,
+          "keys": [
+            "word-22"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 108.12,
+          "e": 111.62,
+          "keys": [
+            "word-23"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.82,
+          "e": 119.61,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 425.48,
-          "e": 429.75,
+          "t": 124.77,
+          "e": 128.53,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 430.5,
-          "e": 434.77,
+          "t": 129.27,
+          "e": 130.98,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 435.52,
-          "e": 439.79,
+          "t": 134.17,
+          "e": 136.01,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
         },
         {
-          "t": 440.54,
-          "e": 444.81,
+          "t": 138.83,
+          "e": 140.29,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 445.57,
-          "e": 449.84,
+          "t": 142.99,
+          "e": 144.59,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 450.59,
-          "e": 454.86,
+          "t": 147.27,
+          "e": 148.59,
+          "keys": [
+            "word-30"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 151.25,
+          "e": 152.32,
+          "keys": [
+            "word-31"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 152.35,
+          "e": 155.85,
           "keys": [
             "word-32"
           ],
           "tab": "practice"
         },
         {
-          "t": 455.61,
-          "e": 459.88,
+          "t": 160.08,
+          "e": 161.6,
           "keys": [
             "word-33"
           ],
           "tab": "practice"
         },
         {
-          "t": 460.63,
-          "e": 464.9,
+          "t": 164.44,
+          "e": 166.04,
+          "keys": [
+            "word-34"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 167.8,
+          "e": 170.08,
+          "keys": [
+            "word-35"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 172.93,
+          "e": 173.53,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 173.56,
+          "e": 174.5,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 177.33,
+          "e": 181.1,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 185.18,
+          "e": 186.85,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 189.69,
+          "e": 191.41,
+          "keys": [
+            "word-40"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 194.2,
+          "e": 196.07,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 198.83,
+          "e": 200.69,
           "keys": [
             "word-42"
           ],
           "tab": "practice"
         },
         {
-          "t": 465.65,
-          "e": 469.92,
+          "t": 203.67,
+          "e": 205.17,
           "keys": [
             "word-43"
           ],
           "tab": "practice"
         },
         {
-          "t": 470.68,
-          "e": 474.94,
+          "t": 208.0,
+          "e": 209.73,
           "keys": [
             "word-44"
           ],
           "tab": "practice"
         },
         {
-          "t": 475.7,
-          "e": 479.97,
+          "t": 212.59,
+          "e": 214.2,
           "keys": [
             "word-45"
           ],
           "tab": "practice"
+        },
+        {
+          "t": 217.49,
+          "e": 218.55,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 218.58,
+          "e": 219.2,
+          "keys": [
+            "word-47"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 221.89,
+          "e": 223.3,
+          "keys": [
+            "word-48"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 226.3,
+          "e": 230.39,
+          "keys": [
+            "word-49"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 234.27,
+          "e": 234.95,
+          "keys": [
+            "word-50"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 234.98,
+          "e": 238.48,
+          "keys": [
+            "word-51"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 243.41,
+          "e": 245.2,
+          "keys": [
+            "word-52"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 248.87,
+          "e": 250.41,
+          "keys": [
+            "word-53"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 253.45,
+          "e": 255.07,
+          "keys": [
+            "word-54"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 257.62,
+          "e": 259.5,
+          "keys": [
+            "word-55"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 261.73,
+          "e": 263.76,
+          "keys": [
+            "word-56"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 266.09,
+          "e": 268.23,
+          "keys": [
+            "word-57"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 270.54,
+          "e": 272.02,
+          "keys": [
+            "word-58"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 274.56,
+          "e": 276.07,
+          "keys": [
+            "word-59"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 278.9,
+          "e": 280.43,
+          "keys": [
+            "word-60"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 283.66,
+          "e": 285.03,
+          "keys": [
+            "word-61"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 288.65,
+          "e": 290.24,
+          "keys": [
+            "word-62"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 293.9,
+          "e": 294.76,
+          "keys": [
+            "word-63"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 294.79,
+          "e": 298.29,
+          "keys": [
+            "word-64"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 304.11,
+          "e": 305.55,
+          "keys": [
+            "word-65"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 308.68,
+          "e": 312.74,
+          "keys": [
+            "word-66"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 313.52,
+          "e": 314.85,
+          "keys": [
+            "word-67"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 317.31,
+          "e": 319.2,
+          "keys": [
+            "word-68"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 322.75,
+          "e": 324.41,
+          "keys": [
+            "word-69"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 327.8,
+          "e": 329.41,
+          "keys": [
+            "word-70"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 332.88,
+          "e": 336.78,
+          "keys": [
+            "word-71"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.97,
+          "e": 5.83,
+          "text": "phrases with no hard G",
+          "kind": "intro"
+        },
+        {
+          "t": 8.87,
+          "e": 10.67,
+          "text": "acting out",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 12.97,
+          "e": 14.57,
+          "text": "aging man",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 17.33,
+          "e": 19.63,
+          "text": "airing it out",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 22.0,
+          "e": 23.28,
+          "text": "being strong",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 25.36,
+          "e": 27.98,
+          "text": "billing your invoice",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 30.54,
+          "e": 32.64,
+          "text": "billing your invoice",
+          "kind": "coach"
+        },
+        {
+          "t": 35.38,
+          "e": 37.7,
+          "text": "biting my nails",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 39.62,
+          "e": 42.08,
+          "text": "booking the gig",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 44.44,
+          "e": 46.46,
+          "text": "booking the gig",
+          "kind": "coach"
+        },
+        {
+          "t": 48.29,
+          "e": 50.19,
+          "text": "boring lesson",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 52.01,
+          "e": 54.27,
+          "text": "bowling ball",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 56.7,
+          "e": 58.78,
+          "text": "boxing and fighting",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 61.15,
+          "e": 63.87,
+          "text": "bring that thing",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 67.38,
+          "e": 68.86,
+          "text": "caring and sharing",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 72.56,
+          "e": 74.5,
+          "text": "caring and sharing,",
+          "kind": "coach"
+        },
+        {
+          "t": 77.85,
+          "e": 79.19,
+          "text": "casting call",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 83.23,
+          "e": 84.27,
+          "text": "coming along",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 87.97,
+          "e": 88.93,
+          "text": "crown molding",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 93.18,
+          "e": 94.2,
+          "text": "crying out loud",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 98.0,
+          "e": 98.76,
+          "text": "no loud,",
+          "kind": "coach"
+        },
+        {
+          "t": 102.98,
+          "e": 104.26,
+          "text": "ding dong",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 107.76,
+          "e": 108.8,
+          "text": "doing something",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 112.07,
+          "e": 113.21,
+          "text": "doing nothing,",
+          "kind": "coach"
+        },
+        {
+          "t": 116.11,
+          "e": 117.43,
+          "text": "during the evening",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 119.67,
+          "e": 122.25,
+          "text": "During the evening,",
+          "kind": "coach"
+        },
+        {
+          "t": 125.03,
+          "e": 126.31,
+          "text": "dying wish",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 129.54,
+          "e": 130.98,
+          "text": "facing the music",
+          "kind": "target",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 133.83,
+          "e": 136.01,
+          "text": "fading to grey",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 139.07,
+          "e": 140.29,
+          "text": "feeling young",
+          "kind": "target",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 143.31,
+          "e": 144.59,
+          "text": "filing cabinet",
+          "kind": "target",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 147.9,
+          "e": 148.59,
+          "text": "fitting in",
+          "kind": "target",
+          "keys": [
+            "word-30"
+          ]
+        },
+        {
+          "t": 151.79,
+          "e": 153.09,
+          "text": "flying birds",
+          "kind": "target",
+          "keys": [
+            "word-32"
+          ]
+        },
+        {
+          "t": 156.62,
+          "e": 157.26,
+          "text": "flying birds,",
+          "kind": "coach"
+        },
+        {
+          "t": 160.42,
+          "e": 161.6,
+          "text": "going along",
+          "kind": "target",
+          "keys": [
+            "word-33"
+          ]
+        },
+        {
+          "t": 164.66,
+          "e": 166.04,
+          "text": "going nowhere",
+          "kind": "target",
+          "keys": [
+            "word-34"
+          ]
+        },
+        {
+          "t": 167.8,
+          "e": 168.98,
+          "text": "going tubing",
+          "kind": "target",
+          "keys": [
+            "word-35"
+          ]
+        },
+        {
+          "t": 170.08,
+          "e": 170.08,
+          "text": "tubing,",
+          "kind": "coach"
+        },
+        {
+          "t": 173.3,
+          "e": 174.5,
+          "text": "good rating",
+          "kind": "target",
+          "keys": [
+            "word-37"
+          ]
+        },
+        {
+          "t": 177.6,
+          "e": 178.56,
+          "text": "good timing",
+          "kind": "target",
+          "keys": [
+            "word-38"
+          ]
+        },
+        {
+          "t": 181.67,
+          "e": 182.57,
+          "text": "good timing,",
+          "kind": "coach"
+        },
+        {
+          "t": 185.47,
+          "e": 186.85,
+          "text": "honorable king",
+          "kind": "target",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 189.99,
+          "e": 191.41,
+          "text": "hoping and wishing",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 194.61,
+          "e": 196.07,
+          "text": "lasting impressions",
+          "kind": "target",
+          "keys": [
+            "word-41"
+          ]
+        },
+        {
+          "t": 199.29,
+          "e": 200.69,
+          "text": "laying around",
+          "kind": "target",
+          "keys": [
+            "word-42"
+          ]
+        },
+        {
+          "t": 204.27,
+          "e": 205.17,
+          "text": "leasing agreement",
+          "kind": "target",
+          "keys": [
+            "word-43"
+          ]
+        },
+        {
+          "t": 208.45,
+          "e": 209.61,
+          "text": "lining the pockets",
+          "kind": "target",
+          "keys": [
+            "word-44"
+          ]
+        },
+        {
+          "t": 212.92,
+          "e": 214.16,
+          "text": "living for today",
+          "kind": "target",
+          "keys": [
+            "word-45"
+          ]
+        },
+        {
+          "t": 217.64,
+          "e": 219.2,
+          "text": "loading the song",
+          "kind": "target",
+          "keys": [
+            "word-46"
+          ]
+        },
+        {
+          "t": 222.58,
+          "e": 223.3,
+          "text": "long swing",
+          "kind": "target",
+          "keys": [
+            "word-48"
+          ]
+        },
+        {
+          "t": 226.89,
+          "e": 227.87,
+          "text": "losing battle",
+          "kind": "target",
+          "keys": [
+            "word-49"
+          ]
+        },
+        {
+          "t": 230.79,
+          "e": 231.63,
+          "text": "losing battle,",
+          "kind": "coach"
+        },
+        {
+          "t": 234.98,
+          "e": 235.58,
+          "text": "loving every minute",
+          "kind": "target",
+          "keys": [
+            "word-51"
+          ]
+        },
+        {
+          "t": 239.22,
+          "e": 240.22,
+          "text": "loving every minute,",
+          "kind": "coach"
+        },
+        {
+          "t": 244.04,
+          "e": 245.2,
+          "text": "lying through your teeth",
+          "kind": "target",
+          "keys": [
+            "word-52"
+          ]
+        },
+        {
+          "t": 249.41,
+          "e": 250.41,
+          "text": "mailing the letter",
+          "kind": "target",
+          "keys": [
+            "word-53"
+          ]
+        },
+        {
+          "t": 254.11,
+          "e": 255.07,
+          "text": "making it better",
+          "kind": "target",
+          "keys": [
+            "word-54"
+          ]
+        },
+        {
+          "t": 258.2,
+          "e": 259.5,
+          "text": "mapping it out",
+          "kind": "target",
+          "keys": [
+            "word-55"
+          ]
+        },
+        {
+          "t": 262.14,
+          "e": 263.76,
+          "text": "marking your work",
+          "kind": "target",
+          "keys": [
+            "word-56"
+          ]
+        },
+        {
+          "t": 266.33,
+          "e": 268.23,
+          "text": "mining for gold",
+          "kind": "target",
+          "keys": [
+            "word-57"
+          ]
+        },
+        {
+          "t": 270.84,
+          "e": 272.02,
+          "text": "mixing drinks",
+          "kind": "target",
+          "keys": [
+            "word-58"
+          ]
+        },
+        {
+          "t": 274.9,
+          "e": 276.02,
+          "text": "morning and evening",
+          "kind": "target",
+          "keys": [
+            "word-59"
+          ]
+        },
+        {
+          "t": 279.45,
+          "e": 280.43,
+          "text": "moving things",
+          "kind": "target",
+          "keys": [
+            "word-60"
+          ]
+        },
+        {
+          "t": 284.21,
+          "e": 284.97,
+          "text": "my darling",
+          "kind": "target",
+          "keys": [
+            "word-61"
+          ]
+        },
+        {
+          "t": 288.88,
+          "e": 290.24,
+          "text": "new earring",
+          "kind": "target",
+          "keys": [
+            "word-62"
+          ]
+        },
+        {
+          "t": 294.75,
+          "e": 295.51,
+          "text": "paving the way",
+          "kind": "target",
+          "keys": [
+            "word-64"
+          ]
+        },
+        {
+          "t": 299.17,
+          "e": 300.55,
+          "text": "paving the way,",
+          "kind": "coach"
+        },
+        {
+          "t": 304.7,
+          "e": 305.5,
+          "text": "paying attention",
+          "kind": "target",
+          "keys": [
+            "word-65"
+          ]
+        },
+        {
+          "t": 309.24,
+          "e": 310.6,
+          "text": "piling the chores",
+          "kind": "target",
+          "keys": [
+            "word-66"
+          ]
+        },
+        {
+          "t": 313.99,
+          "e": 314.85,
+          "text": "Ping Pong",
+          "kind": "target",
+          "keys": [
+            "word-67"
+          ]
+        },
+        {
+          "t": 317.6,
+          "e": 319.2,
+          "text": "piping the icing",
+          "kind": "target",
+          "keys": [
+            "word-68"
+          ]
+        },
+        {
+          "t": 323.21,
+          "e": 324.41,
+          "text": "prying eyes",
+          "kind": "target",
+          "keys": [
+            "word-69"
+          ]
+        },
+        {
+          "t": 328.25,
+          "e": 329.41,
+          "text": "raging mad",
+          "kind": "target",
+          "keys": [
+            "word-70"
+          ]
+        },
+        {
+          "t": 333.28,
+          "e": 334.42,
+          "text": "resting place",
+          "kind": "target",
+          "keys": [
+            "word-71"
+          ]
+        },
+        {
+          "t": 338.4,
+          "e": 339.62,
+          "text": "rising sun,",
+          "kind": "coach"
+        },
+        {
+          "t": 343.53,
+          "e": 344.77,
+          "text": "sailing along,",
+          "kind": "coach"
+        },
+        {
+          "t": 349.26,
+          "e": 349.86,
+          "text": "seeing something,",
+          "kind": "coach"
+        },
+        {
+          "t": 353.7,
+          "e": 354.9,
+          "text": "seeding plan,",
+          "kind": "coach"
+        },
+        {
+          "t": 357.99,
+          "e": 359.41,
+          "text": "seeing is believing,",
+          "kind": "coach"
+        },
+        {
+          "t": 363.31,
+          "e": 364.51,
+          "text": "sewing machine,",
+          "kind": "coach"
+        },
+        {
+          "t": 373.85,
+          "e": 374.91,
+          "text": "Singer",
+          "kind": "coach"
+        },
+        {
+          "t": 377.98,
+          "e": 380.62,
+          "text": "soaring high",
+          "kind": "coach"
+        },
+        {
+          "t": 383.86,
+          "e": 385.82,
+          "text": "spring fling",
+          "kind": "coach"
+        },
+        {
+          "t": 388.38,
+          "e": 390.2,
+          "text": "staging the play",
+          "kind": "coach"
+        },
+        {
+          "t": 394.32,
+          "e": 395.58,
+          "text": "in theory",
+          "kind": "coach"
+        },
+        {
+          "t": 398.52,
+          "e": 401.08,
+          "text": "strong oning",
+          "kind": "coach"
+        },
+        {
+          "t": 404.18,
+          "e": 405.78,
+          "text": "strong ranking",
+          "kind": "coach"
+        },
+        {
+          "t": 409.02,
+          "e": 411.28,
+          "text": "strong swing",
+          "kind": "coach"
+        },
+        {
+          "t": 414.71,
+          "e": 416.11,
+          "text": "strong",
+          "kind": "coach"
+        },
+        {
+          "t": 420.24,
+          "e": 422.04,
+          "text": "taking care",
+          "kind": "coach"
+        },
+        {
+          "t": 425.66,
+          "e": 427.36,
+          "text": "into the song",
+          "kind": "coach"
+        },
+        {
+          "t": 431.04,
+          "e": 433.56,
+          "text": "the king ring",
+          "kind": "coach"
+        },
+        {
+          "t": 436.95,
+          "e": 438.69,
+          "text": "touring Egypt",
+          "kind": "coach"
+        },
+        {
+          "t": 442.46,
+          "e": 444.2,
+          "text": "trying anything",
+          "kind": "coach"
+        },
+        {
+          "t": 447.05,
+          "e": 449.31,
+          "text": "tying the knot",
+          "kind": "coach"
+        },
+        {
+          "t": 451.58,
+          "e": 453.6,
+          "text": "using it",
+          "kind": "coach"
+        },
+        {
+          "t": 456.29,
+          "e": 457.89,
+          "text": "very amusing",
+          "kind": "coach"
+        },
+        {
+          "t": 460.16,
+          "e": 462.66,
+          "text": "wasting no time",
+          "kind": "coach"
+        },
+        {
+          "t": 465.38,
+          "e": 467.68,
+          "text": "white siding",
+          "kind": "coach"
+        },
+        {
+          "t": 470.02,
+          "e": 472.14,
+          "text": "ring the rag",
+          "kind": "coach"
+        },
+        {
+          "t": 474.32,
+          "e": 476.16,
+          "text": "wrong song",
+          "kind": "coach"
+        },
+        {
+          "t": 478.72,
+          "e": 480.78,
+          "text": "young thing",
+          "kind": "coach"
         }
       ]
     },
@@ -1463,15 +2826,16 @@
       "pdfR2Key": "american-pronunciation/m012/pdf-03-part-two-ng-sentences.pdf",
       "audioR2Key": "american-pronunciation/m012/03-part-two-ng-sentences-power-point-audio.mp3",
       "audioTitle": "PART TWO NG SENTENCES POWER POINT AUDIO",
-      "rules": [
-        "I was going to hang the hanger with the dress, but it was too long"
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: পূর্ণ বাক্যের ভেতর এই ধ্বনিটি ব্যবহার করে স্বাভাবিক গতি ও সুরে কথা বলা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [],
       "practiceSentences": [
         "Be careful. Some words have the hard /g/ (middle of words) while others will not (ends of words).",
         "Sing a song about the jungle",
         "The bell goes cling clang ding dong",
+        "I was going to hang the hanger with the dress, but it was too long",
         "I lost my ring playing ping pong",
         "I swung on the swing wrong and tangled the ropes",
         "I’m going to mingle a bit longer and linger over here",
@@ -1488,115 +2852,281 @@
       "audioSync": [
         {
           "t": 6.02,
-          "e": 14.05,
+          "e": 12.86,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 15.46,
-          "e": 23.49,
+          "t": 15.5,
+          "e": 17.8,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 24.9,
-          "e": 32.93,
+          "t": 23.32,
+          "e": 26.23,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 34.34,
-          "e": 42.37,
+          "t": 31.32,
+          "e": 35.67,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 43.79,
-          "e": 51.81,
+          "t": 43.64,
+          "e": 46.34,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 53.23,
-          "e": 61.25,
+          "t": 52.07,
+          "e": 59.08,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 62.67,
-          "e": 70.69,
+          "t": 63.06,
+          "e": 65.27,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 72.11,
-          "e": 80.14,
+          "t": 76.88,
+          "e": 80.59,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 81.55,
-          "e": 89.58,
+          "t": 90.46,
+          "e": 91.69,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 90.99,
-          "e": 99.02,
+          "t": 95.23,
+          "e": 96.38,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 100.43,
-          "e": 108.46,
+          "t": 100.83,
+          "e": 102.48,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 109.88,
-          "e": 117.9,
+          "t": 108.28,
+          "e": 108.52,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 119.32,
-          "e": 127.34,
+          "t": 108.55,
+          "e": 115.55,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 128.76,
-          "e": 136.78,
+          "t": 127.55,
+          "e": 129.2,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 135.9,
+          "e": 138.37,
+          "keys": [
+            "sent-14"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.06,
+          "e": 3.04,
+          "text": "sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 6.08,
+          "e": 10.12,
+          "text": "Be careful. Some words have the hard /g/ (middle of words) while others will not (ends of words).",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 10.12,
+          "e": 13.64,
+          "text": "Be careful. Some words have the hard /g/ (middle of words) while others will not (ends of words).",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 15.69,
+          "e": 17.75,
+          "text": "Sing a song about the jungle",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 23.38,
+          "e": 26.18,
+          "text": "The bell goes cling clang ding dong",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 31.49,
+          "e": 34.69,
+          "text": "I was going to hang the hanger with the dress, but it was too long",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 34.69,
+          "e": 35.67,
+          "text": "I was going to hang the hanger with the dress, but it was too long",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 43.7,
+          "e": 46.34,
+          "text": "I lost my ring playing ping pong",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 52.08,
+          "e": 56.28,
+          "text": "I swung on the swing wrong and tangled the ropes",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 63.75,
+          "e": 67.59,
+          "text": "I’m going to mingle a bit longer and linger over here",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 77.05,
+          "e": 80.57,
+          "text": "The kangaroo and the flamingo were playing together",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 90.53,
+          "e": 91.69,
+          "text": "Are you leaving now?",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 95.27,
+          "e": 96.31,
+          "text": "What time are you going?",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 100.88,
+          "e": 102.48,
+          "text": "When will you be coming back?",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 108.27,
+          "e": 110.15,
+          "text": "I’m going to be doing a lot of work today",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 116.62,
+          "e": 119.34,
+          "text": "I'm going to be doing a lot of work today.",
+          "kind": "coach"
+        },
+        {
+          "t": 127.59,
+          "e": 129.15,
+          "text": "What are you going to do in the morning?",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 135.65,
+          "e": 138.37,
+          "text": "Will you bring me something back when you get home?",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
         }
       ]
     },
@@ -1606,7 +3136,9 @@
       "pdfR2Key": "american-pronunciation/m012/pdf-04-part-two-ong-words.pdf",
       "audioR2Key": "american-pronunciation/m012/04-part-two-ong-words-power-point-audio.mp3",
       "audioTitle": "PART TWO ONG WORDS POWER POINT AUDIO",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
         "along",
@@ -1639,231 +3171,431 @@
         "yearlong"
       ],
       "practiceSentences": [],
-      "rawPreview": "“ONG” Words\nalong\nbelong\nbillabong\nbong\ndingdong\ndiphthong\ndong\nfolksong\ngong\nheadstrong\nlifelong\nlivelong\nlong\nmonophthong\noblong\npong\nprolong\nprong\nsarong\nsingalong\nsong\nstrong\ntagalong\nthrong\ntong\nweeklong\nwrong",
+      "rawPreview": "“ONG” Words\nalong\nbelong\nbillabong\nbong\ndingdong\ndiphthong\ndong\nfolksong\ngong\nheadstrong\nlifelong\nlivelong\nlong\nmonophthong\noblong\npong\nprolong\nprong\nsarong\nsingalong\nsong\nstrong\ntagalong\nthrong\ntong\nweeklong\nwrong\nyearlong",
       "audioSync": [
         {
           "t": 4.72,
-          "e": 7.78,
+          "e": 5.73,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 8.32,
-          "e": 11.39,
+          "t": 7.38,
+          "e": 8.3,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 11.93,
-          "e": 14.99,
+          "t": 10.89,
+          "e": 11.84,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 15.53,
-          "e": 18.59,
+          "t": 14.42,
+          "e": 15.12,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 19.13,
-          "e": 22.2,
+          "t": 17.71,
+          "e": 18.49,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 22.74,
-          "e": 25.8,
+          "t": 21.3,
+          "e": 22.12,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 26.34,
-          "e": 29.4,
+          "t": 24.89,
+          "e": 25.63,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 29.94,
-          "e": 33.01,
+          "t": 28.11,
+          "e": 29.02,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 33.55,
-          "e": 36.61,
+          "t": 31.58,
+          "e": 32.31,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 37.15,
-          "e": 40.21,
+          "t": 35.18,
+          "e": 36.1,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 40.75,
-          "e": 43.81,
+          "t": 38.75,
+          "e": 39.85,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 44.36,
-          "e": 47.42,
+          "t": 42.56,
+          "e": 43.54,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 47.96,
-          "e": 51.02,
+          "t": 47.0,
+          "e": 47.69,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 51.56,
-          "e": 54.62,
+          "t": 50.48,
+          "e": 51.54,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 55.16,
-          "e": 58.23,
+          "t": 54.5,
+          "e": 55.26,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 58.77,
-          "e": 61.83,
+          "t": 58.39,
+          "e": 59.15,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 62.37,
-          "e": 65.43,
+          "t": 61.98,
+          "e": 62.96,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 65.97,
-          "e": 69.04,
+          "t": 66.68,
+          "e": 67.48,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 69.58,
-          "e": 72.64,
+          "t": 70.86,
+          "e": 71.9,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 73.18,
-          "e": 76.24,
+          "t": 74.89,
+          "e": 75.87,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 76.78,
-          "e": 79.85,
+          "t": 79.18,
+          "e": 79.89,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 80.39,
-          "e": 83.45,
+          "t": 82.64,
+          "e": 83.58,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 83.99,
-          "e": 87.05,
+          "t": 85.97,
+          "e": 86.97,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 87.59,
-          "e": 90.66,
+          "t": 89.57,
+          "e": 90.45,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 91.2,
-          "e": 94.26,
+          "t": 93.3,
+          "e": 94.25,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 94.8,
-          "e": 97.86,
+          "t": 96.73,
+          "e": 97.85,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 98.4,
-          "e": 101.47,
+          "t": 100.58,
+          "e": 101.52,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 102.01,
-          "e": 105.07,
+          "t": 104.5,
+          "e": 105.61,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.01,
+          "e": 2.49,
+          "text": "onwards",
+          "kind": "intro"
+        },
+        {
+          "t": 3.77,
+          "e": 8.43,
+          "text": "along",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 10.48,
+          "e": 12.7,
+          "text": "billabong",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 14.52,
+          "e": 15.82,
+          "text": "bong",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 17.71,
+          "e": 18.89,
+          "text": "dingdong",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 21.26,
+          "e": 22.94,
+          "text": "diphthong",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 25.02,
+          "e": 26.32,
+          "text": "dong",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 28.11,
+          "e": 29.65,
+          "text": "folksong",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 31.34,
+          "e": 32.46,
+          "text": "gong",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 34.77,
+          "e": 36.49,
+          "text": "headstrong",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 38.38,
+          "e": 40.84,
+          "text": "lifelong",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 42.72,
+          "e": 44.5,
+          "text": "livelong",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 47.13,
+          "e": 48.27,
+          "text": "long",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 50.25,
+          "e": 51.67,
+          "text": "monophthong",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 53.98,
+          "e": 55.6,
+          "text": "oblong",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 58.35,
+          "e": 59.55,
+          "text": "pong",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 62.31,
+          "e": 63.07,
+          "text": "prolong",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 70.98,
+          "e": 71.0,
+          "text": "prolonged,",
+          "kind": "coach"
+        },
+        {
+          "t": 72.1,
+          "e": 72.1,
+          "text": "strong,",
+          "kind": "coach"
+        },
+        {
+          "t": 85.97,
+          "e": 86.99,
+          "text": "tagalong",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 89.68,
+          "e": 90.44,
+          "text": "throng",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 97.14,
+          "e": 98.04,
+          "text": "weeklong",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 104.52,
+          "e": 105.56,
+          "text": "yearlong",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
         }
       ]
     },
@@ -1873,13 +3605,14 @@
       "pdfR2Key": "american-pronunciation/m012/pdf-05-part-two-ong-sentences.pdf",
       "audioR2Key": "american-pronunciation/m012/05-part-two-ong-sentences-power-point-audio.mp3",
       "audioTitle": "PART TWO ONG SENTENCES POWER POINT AUDIO",
-      "rules": [
-        "Playing professional ping pong is a lifelong goal of mine"
-      ],
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: পূর্ণ বাক্যের ভেতর এই ধ্বনিটি ব্যবহার করে স্বাভাবিক গতি ও সুরে কথা বলা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
+      "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [],
       "practiceSentences": [
         "The headstrong man didn’t go along with the plan",
+        "Playing professional ping pong is a lifelong goal of mine",
         "I only use a long tong for my salads",
         "I wear a sarong and thong sandals at the beach",
         "I sing songs all the livelong day",
@@ -1889,43 +3622,107 @@
       "audioSync": [
         {
           "t": 7.73,
-          "e": 17.68,
+          "e": 11.51,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 19.43,
-          "e": 29.38,
+          "t": 11.54,
+          "e": 18.54,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 31.14,
-          "e": 41.09,
+          "t": 31.0,
+          "e": 34.61,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 42.84,
-          "e": 52.79,
+          "t": 41.52,
+          "e": 43.12,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 54.55,
-          "e": 64.49,
+          "t": 43.15,
+          "e": 48.05,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
+        },
+        {
+          "t": 62.31,
+          "e": 66.22,
+          "keys": [
+            "sent-5"
+          ],
+          "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.32,
+          "e": 4.46,
+          "text": "ONG sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 7.8,
+          "e": 12.14,
+          "text": "The headstrong man didn’t go along with the plan",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 19.64,
+          "e": 24.32,
+          "text": "Thing professional ping pong is a life long goal of mine.",
+          "kind": "coach"
+        },
+        {
+          "t": 31.05,
+          "e": 34.61,
+          "text": "I only use a long tong for my salads",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 41.59,
+          "e": 44.77,
+          "text": "I sing songs all the livelong day",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 52.0,
+          "e": 55.14,
+          "text": "I sing songs all the live long day.",
+          "kind": "coach"
+        },
+        {
+          "t": 62.34,
+          "e": 66.22,
+          "text": "My muscles get strong when I prolong my exercises",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
         }
       ]
     }

@@ -22,13 +22,10 @@
       "pdfR2Key": "american-pronunciation/m009/pdf-01-part-two-n-initial-words.pdf",
       "audioR2Key": "american-pronunciation/m009/01-part-two-n-initial-words.mp3",
       "audioTitle": "PART TWO N INITIAL WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "nail",
-          "right": "polish"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
         "knee",
         "knife",
@@ -57,173 +54,278 @@
       "audioSync": [
         {
           "t": 2.66,
-          "e": 4.77,
-          "keys": [
-            "pair-0-left",
-            "word-3"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 5.14,
-          "e": 7.25,
-          "keys": [
-            "pair-0-right",
-            "word-4"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 7.62,
-          "e": 9.73,
+          "e": 3.17,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 10.11,
-          "e": 12.22,
+          "t": 5.08,
+          "e": 5.77,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 12.59,
-          "e": 14.7,
+          "t": 9.69,
+          "e": 11.36,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 15.07,
-          "e": 17.18,
+          "t": 12.14,
+          "e": 13.36,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 14.41,
+          "e": 16.75,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 16.78,
+          "e": 18.68,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 17.55,
-          "e": 19.66,
+          "t": 19.79,
+          "e": 21.54,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 20.04,
-          "e": 22.15,
+          "t": 22.19,
+          "e": 24.35,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 22.52,
-          "e": 24.63,
+          "t": 24.38,
+          "e": 25.67,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 25.0,
-          "e": 27.11,
+          "t": 25.7,
+          "e": 27.81,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 27.48,
-          "e": 29.59,
+          "t": 27.84,
+          "e": 30.34,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 29.97,
-          "e": 32.08,
+          "t": 30.9,
+          "e": 32.45,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 32.45,
-          "e": 34.56,
+          "t": 32.48,
+          "e": 34.82,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 34.93,
-          "e": 37.04,
+          "t": 35.6,
+          "e": 36.38,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 37.41,
-          "e": 39.52,
+          "t": 38.24,
+          "e": 39.46,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 39.9,
-          "e": 42.01,
+          "t": 40.83,
+          "e": 43.04,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 42.38,
-          "e": 44.49,
+          "t": 43.46,
+          "e": 45.82,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 44.86,
-          "e": 46.97,
+          "t": 46.13,
+          "e": 47.64,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 47.34,
-          "e": 49.45,
+          "t": 48.83,
+          "e": 50.06,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 49.83,
-          "e": 51.94,
+          "t": 51.37,
+          "e": 52.2,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 52.31,
-          "e": 54.42,
+          "t": 53.89,
+          "e": 54.79,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.56,
+          "e": 3.18,
+          "text": "knee",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 6.48,
+          "e": 8.26,
+          "text": "night",
+          "kind": "coach"
+        },
+        {
+          "t": 9.76,
+          "e": 18.68,
+          "text": "not shows nail nail polish napkin",
+          "kind": "coach",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 20.22,
+          "e": 21.54,
+          "text": "necklace",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 22.98,
+          "e": 36.56,
+          "text": "nectarine needle neighbor new newspaper night 9.",
+          "kind": "coach",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 38.6,
+          "e": 39.46,
+          "text": "no",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 41.64,
+          "e": 43.04,
+          "text": "noodles",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 44.42,
+          "e": 45.82,
+          "text": "nose",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 46.48,
+          "e": 47.64,
+          "text": "notebook",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 49.08,
+          "e": 50.06,
+          "text": "now",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 51.66,
+          "e": 52.2,
+          "text": "nurse",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 54.16,
+          "e": 54.54,
+          "text": "nuts",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
         }
       ]
     },
@@ -233,7 +335,9 @@
       "pdfR2Key": "american-pronunciation/m009/pdf-02-part-two-n-initial-words.pdf",
       "audioR2Key": "american-pronunciation/m009/02-part-two-n-initial-words.mp3",
       "audioTitle": "PART TWO N INITIAL WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের মাঝখানে (Middle Position) জিহ্বা ও ঠোঁটের নিয়ন্ত্রণ রেখে উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
         "animals",
@@ -263,171 +367,356 @@
       "audioSync": [
         {
           "t": 4.1,
-          "e": 6.55,
+          "e": 5.08,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 6.99,
-          "e": 9.44,
+          "t": 7.43,
+          "e": 8.21,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 9.87,
-          "e": 12.33,
+          "t": 10.34,
+          "e": 11.38,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 12.76,
-          "e": 15.21,
+          "t": 15.1,
+          "e": 15.8,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 15.64,
-          "e": 18.1,
+          "t": 16.37,
+          "e": 17.24,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 18.53,
-          "e": 20.98,
+          "t": 18.81,
+          "e": 20.17,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 21.42,
-          "e": 23.87,
+          "t": 22.18,
+          "e": 23.92,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 24.3,
-          "e": 26.76,
+          "t": 25.25,
+          "e": 26.23,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 27.19,
-          "e": 29.64,
+          "t": 27.96,
+          "e": 28.8,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 30.08,
-          "e": 32.53,
+          "t": 30.9,
+          "e": 31.81,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 32.96,
-          "e": 35.42,
+          "t": 33.25,
+          "e": 34.11,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 35.85,
-          "e": 38.3,
+          "t": 36.6,
+          "e": 38.25,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 38.73,
-          "e": 41.19,
+          "t": 39.94,
+          "e": 40.93,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 41.62,
-          "e": 44.07,
+          "t": 42.53,
+          "e": 44.01,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 44.51,
-          "e": 46.96,
+          "t": 46.03,
+          "e": 47.48,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 47.39,
-          "e": 49.85,
+          "t": 49.17,
+          "e": 50.04,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 50.28,
-          "e": 52.73,
+          "t": 52.1,
+          "e": 53.01,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 53.17,
-          "e": 55.62,
+          "t": 55.12,
+          "e": 56.11,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 56.05,
-          "e": 58.5,
+          "t": 57.64,
+          "e": 58.42,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 58.94,
-          "e": 61.39,
+          "t": 60.51,
+          "e": 61.46,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 61.82,
-          "e": 64.28,
+          "t": 63.57,
+          "e": 64.71,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.94,
+          "e": 3.08,
+          "text": "Middle of words",
+          "kind": "intro"
+        },
+        {
+          "t": 4.14,
+          "e": 5.02,
+          "text": "animals",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 7.47,
+          "e": 8.17,
+          "text": "banana",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 10.02,
+          "e": 11.38,
+          "text": "blonde",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 15.1,
+          "e": 15.8,
+          "text": "brownie",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 16.5,
+          "e": 17.24,
+          "text": "bunny",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 18.81,
+          "e": 20.17,
+          "text": "dinner",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 22.1,
+          "e": 23.92,
+          "text": "dinosaur",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 24.9,
+          "e": 26.64,
+          "text": "doughnuts",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 27.96,
+          "e": 28.8,
+          "text": "enough",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 30.65,
+          "e": 31.81,
+          "text": "funny",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 33.25,
+          "e": 34.11,
+          "text": "honey",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 36.27,
+          "e": 38.25,
+          "text": "lemonade",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 39.79,
+          "e": 40.93,
+          "text": "onions",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 42.53,
+          "e": 44.01,
+          "text": "peanuts",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 45.74,
+          "e": 47.48,
+          "text": "pepperoni",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 48.98,
+          "e": 50.04,
+          "text": "piano",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 52.41,
+          "e": 52.97,
+          "text": "sunny",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 56.04,
+          "e": 56.04,
+          "text": "tennis,",
+          "kind": "coach"
+        },
+        {
+          "t": 60.86,
+          "e": 61.46,
+          "text": "vanilla",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 63.94,
+          "e": 64.66,
+          "text": "zucchini",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
         }
       ]
     },
@@ -437,7 +726,9 @@
       "pdfR2Key": "american-pronunciation/m009/pdf-03-part-two-n-initial-words.pdf",
       "audioR2Key": "american-pronunciation/m009/03-part-two-n-initial-words.mp3",
       "audioTitle": "PART TWO N INITIAL WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [
         "afternoon",
@@ -633,6 +924,185 @@
           ],
           "tab": "practice"
         }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.55,
+          "e": 4.43,
+          "text": "end at the end of words.",
+          "kind": "intro"
+        },
+        {
+          "t": 6.47,
+          "e": 7.27,
+          "text": "afternoon",
+          "kind": "target",
+          "keys": [
+            "word-0"
+          ]
+        },
+        {
+          "t": 9.57,
+          "e": 10.19,
+          "text": "again",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 13.47,
+          "e": 16.33,
+          "text": "alone",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 18.87,
+          "e": 19.55,
+          "text": "attention",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 22.39,
+          "e": 22.39,
+          "text": "bacon,",
+          "kind": "coach"
+        },
+        {
+          "t": 25.06,
+          "e": 26.06,
+          "text": "in",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 28.02,
+          "e": 28.94,
+          "text": "on",
+          "kind": "target",
+          "keys": [
+            "word-7"
+          ]
+        },
+        {
+          "t": 31.15,
+          "e": 31.89,
+          "text": "an",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 33.72,
+          "e": 35.06,
+          "text": "begin",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 38.51,
+          "e": 38.51,
+          "text": "between",
+          "kind": "coach"
+        },
+        {
+          "t": 40.17,
+          "e": 41.65,
+          "text": "chicken",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 44.18,
+          "e": 44.68,
+          "text": "emotion",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 47.11,
+          "e": 48.01,
+          "text": "fireman",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 50.38,
+          "e": 50.7,
+          "text": "garden",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 52.33,
+          "e": 53.83,
+          "text": "man",
+          "kind": "target",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 57.16,
+          "e": 57.16,
+          "text": "lion,",
+          "kind": "coach"
+        },
+        {
+          "t": 59.22,
+          "e": 59.64,
+          "text": "magazine",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 62.7,
+          "e": 63.5,
+          "text": "then",
+          "kind": "target",
+          "keys": [
+            "word-18"
+          ]
+        },
+        {
+          "t": 65.91,
+          "e": 67.01,
+          "text": "raccoon",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 69.39,
+          "e": 69.71,
+          "text": "telephone",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        }
       ]
     },
     {
@@ -641,149 +1111,130 @@
       "pdfR2Key": "american-pronunciation/m009/pdf-04-part-two-n-initial-words.pdf",
       "audioR2Key": "american-pronunciation/m009/04-part-two-n-initial-words.mp3",
       "audioTitle": "PART TWO N INITIAL WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "nosey",
-          "right": "nurse"
-        },
-        {
-          "left": "ninety-nine",
-          "right": "noodles"
-        },
-        {
-          "left": "new",
-          "right": "neighbors"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "nosey",
-        "nurse",
-        "new",
-        "nail",
-        "polish",
-        "napkin",
-        "on",
-        "your",
-        "knee",
-        "ninety-nine",
-        "noodles",
-        "neighbors"
+        "nosey nurse",
+        "new nail polish",
+        "napkin on your knee",
+        "no nuts in the nachos",
+        "ninety-nine noodles",
+        "new neighbors"
       ],
-      "practiceSentences": [
-        "no nuts in the nachos"
-      ],
+      "practiceSentences": [],
       "rawPreview": "N Initial Phrases\nnosey nurse\nnew nail polish\nnapkin on your knee\nno nuts in the nachos\nninety-nine noodles\nnew neighbors",
       "audioSync": [
         {
-          "t": 2.06,
-          "e": 4.22,
+          "t": 6.97,
+          "e": 8.42,
           "keys": [
-            "pair-0-left",
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 4.61,
-          "e": 6.77,
+          "t": 11.07,
+          "e": 12.97,
           "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 7.15,
-          "e": 9.32,
+          "t": 16.0,
+          "e": 18.02,
           "keys": [
-            "pair-1-left",
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 9.7,
-          "e": 11.86,
-          "keys": [
-            "pair-1-right",
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 12.24,
-          "e": 14.41,
-          "keys": [
-            "pair-2-left",
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 14.79,
-          "e": 16.95,
-          "keys": [
-            "pair-2-right",
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 17.34,
-          "e": 19.5,
+          "t": 21.95,
+          "e": 24.48,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 19.88,
-          "e": 22.05,
+          "t": 27.67,
+          "e": 30.02,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 22.43,
-          "e": 24.59,
+          "t": 33.43,
+          "e": 35.16,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.78,
+          "e": 5.62,
+          "text": "End phrases in the beginning of words",
+          "kind": "intro"
         },
         {
-          "t": 24.98,
-          "e": 27.14,
+          "t": 7.02,
+          "e": 8.68,
+          "text": "nosey nurse",
+          "kind": "target",
           "keys": [
-            "word-6"
-          ],
-          "tab": "practice"
+            "word-0"
+          ]
         },
         {
-          "t": 27.52,
-          "e": 29.69,
+          "t": 10.64,
+          "e": 13.22,
+          "text": "new nail polish",
+          "kind": "target",
           "keys": [
-            "word-7"
-          ],
-          "tab": "practice"
+            "word-1"
+          ]
         },
         {
-          "t": 30.07,
-          "e": 32.23,
+          "t": 15.46,
+          "e": 18.58,
+          "text": "napkin on your knee",
+          "kind": "target",
           "keys": [
-            "word-8"
-          ],
-          "tab": "practice"
+            "word-2"
+          ]
         },
         {
-          "t": 32.61,
-          "e": 34.78,
+          "t": 21.68,
+          "e": 25.06,
+          "text": "no nuts in the nachos",
+          "kind": "target",
           "keys": [
-            "sent-0"
-          ],
-          "tab": "sentences"
+            "word-3"
+          ]
+        },
+        {
+          "t": 27.4,
+          "e": 29.74,
+          "text": "ninety-nine noodles",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 33.28,
+          "e": 34.8,
+          "text": "new neighbors",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
         }
       ]
     },
@@ -793,163 +1244,130 @@
       "pdfR2Key": "american-pronunciation/m009/pdf-05-part-two-n-initial-words.pdf",
       "audioR2Key": "american-pronunciation/m009/05-part-two-n-initial-words.mp3",
       "audioTitle": "PART TWO N INITIAL WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের মাঝখানে (Middle Position) জিহ্বা ও ঠোঁটের নিয়ন্ত্রণ রেখে উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "honey",
-          "right": "brownies"
-        },
-        {
-          "left": "funny",
-          "right": "bunny"
-        },
-        {
-          "left": "piano",
-          "right": "symphony"
-        },
-        {
-          "left": "earning",
-          "right": "money"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "tuna",
-        "for",
-        "dinner",
-        "honey",
-        "brownies",
-        "onions",
-        "and",
-        "zucchinis",
-        "funny",
-        "bunny",
-        "piano",
-        "symphony",
-        "earning",
-        "money"
+        "tuna for dinner",
+        "honey brownies",
+        "onions and zucchinis",
+        "funny bunny",
+        "piano symphony",
+        "earning money"
       ],
       "practiceSentences": [],
       "rawPreview": "N Middle Phrases\ntuna for dinner\nhoney brownies\nonions and zucchinis\nfunny bunny\npiano symphony\nearning money",
       "audioSync": [
         {
-          "t": 3.34,
-          "e": 5.15,
-          "keys": [
-            "pair-0-left",
-            "word-3"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 5.47,
-          "e": 7.28,
-          "keys": [
-            "pair-0-right",
-            "word-4"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 7.6,
-          "e": 9.41,
-          "keys": [
-            "pair-1-left",
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 9.73,
-          "e": 11.54,
-          "keys": [
-            "pair-1-right",
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 11.86,
-          "e": 13.67,
-          "keys": [
-            "pair-2-left",
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 13.99,
-          "e": 15.8,
-          "keys": [
-            "pair-2-right",
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 16.12,
-          "e": 17.94,
-          "keys": [
-            "pair-3-left",
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 18.26,
-          "e": 20.07,
-          "keys": [
-            "pair-3-right",
-            "word-13"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 20.39,
-          "e": 22.2,
+          "t": 7.02,
+          "e": 8.46,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 22.52,
-          "e": 24.33,
+          "t": 11.4,
+          "e": 13.14,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 24.65,
-          "e": 26.46,
+          "t": 15.95,
+          "e": 17.9,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 26.78,
-          "e": 28.59,
+          "t": 21.55,
+          "e": 22.6,
+          "keys": [
+            "word-3"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 26.2,
+          "e": 28.18,
+          "keys": [
+            "word-4"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 31.87,
+          "e": 33.17,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.96,
+          "e": 4.68,
+          "text": "Middle of words.",
+          "kind": "intro"
         },
         {
-          "t": 28.91,
-          "e": 30.72,
+          "t": 7.22,
+          "e": 8.46,
+          "text": "tuna for dinner",
+          "kind": "target",
           "keys": [
-            "word-6"
-          ],
-          "tab": "practice"
+            "word-0"
+          ]
         },
         {
-          "t": 31.04,
-          "e": 32.85,
+          "t": 11.88,
+          "e": 13.14,
+          "text": "honey brownies",
+          "kind": "target",
           "keys": [
-            "word-7"
-          ],
-          "tab": "practice"
+            "word-1"
+          ]
+        },
+        {
+          "t": 16.14,
+          "e": 17.88,
+          "text": "onions and zucchinis",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 21.89,
+          "e": 22.55,
+          "text": "funny bunny",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 26.46,
+          "e": 28.18,
+          "text": "piano symphony",
+          "kind": "target",
+          "keys": [
+            "word-4"
+          ]
+        },
+        {
+          "t": 32.17,
+          "e": 33.03,
+          "text": "earning money",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
         }
       ]
     },
@@ -959,166 +1377,130 @@
       "pdfR2Key": "american-pronunciation/m009/pdf-06-part-two-n-initial-words.pdf",
       "audioR2Key": "american-pronunciation/m009/06-part-two-n-initial-words.mp3",
       "audioTitle": "PART TWO N INITIAL WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
-      "minimalPairs": [
-        {
-          "left": "brown",
-          "right": "crayon"
-        },
-        {
-          "left": "chicken",
-          "right": "pen"
-        },
-        {
-          "left": "mountain",
-          "right": "rain"
-        }
-      ],
+      "rulesBn": [],
+      "minimalPairs": [],
       "practiceWords": [
-        "brown",
-        "crayon",
-        "chicken",
-        "pen",
-        "man",
-        "on",
-        "the",
-        "moon",
-        "fun",
-        "in",
-        "sun",
-        "run",
-        "to",
-        "mountain",
-        "rain"
+        "brown crayon",
+        "chicken pen",
+        "man on the moon",
+        "fun in the sun",
+        "run to the man",
+        "mountain rain"
       ],
       "practiceSentences": [],
       "rawPreview": "N End Phrases\nbrown crayon\nchicken pen\nman on the moon\nfun in the sun\nrun to the man\nmountain rain",
       "audioSync": [
         {
-          "t": 2.65,
-          "e": 4.55,
+          "t": 7.88,
+          "e": 9.86,
           "keys": [
-            "pair-0-left",
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 4.89,
-          "e": 6.79,
+          "t": 12.53,
+          "e": 14.09,
           "keys": [
-            "pair-0-right",
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 7.12,
-          "e": 9.02,
+          "t": 17.59,
+          "e": 19.59,
           "keys": [
-            "pair-1-left",
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 9.36,
-          "e": 11.26,
+          "t": 23.04,
+          "e": 25.21,
           "keys": [
-            "pair-1-right",
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 11.6,
-          "e": 13.5,
-          "keys": [
-            "pair-2-left",
-            "word-13"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 13.83,
-          "e": 15.73,
-          "keys": [
-            "pair-2-right",
-            "word-14"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 16.07,
-          "e": 17.97,
+          "t": 28.7,
+          "e": 30.72,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 18.31,
-          "e": 20.21,
+          "t": 34.21,
+          "e": 36.2,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.42,
+          "e": 5.86,
+          "text": "N phrases at the end of words.",
+          "kind": "intro"
         },
         {
-          "t": 20.54,
-          "e": 22.44,
+          "t": 8.21,
+          "e": 10.25,
+          "text": "brown crayon",
+          "kind": "target",
           "keys": [
-            "word-6"
-          ],
-          "tab": "practice"
+            "word-0"
+          ]
         },
         {
-          "t": 22.78,
-          "e": 24.68,
+          "t": 12.8,
+          "e": 14.32,
+          "text": "chicken pen",
+          "kind": "target",
           "keys": [
-            "word-7"
-          ],
-          "tab": "practice"
+            "word-1"
+          ]
         },
         {
-          "t": 25.02,
-          "e": 26.92,
+          "t": 17.84,
+          "e": 19.56,
+          "text": "man on the moon",
+          "kind": "target",
           "keys": [
-            "word-8"
-          ],
-          "tab": "practice"
+            "word-2"
+          ]
         },
         {
-          "t": 27.25,
-          "e": 29.15,
+          "t": 23.26,
+          "e": 25.32,
+          "text": "fun in the sun",
+          "kind": "target",
           "keys": [
-            "word-9"
-          ],
-          "tab": "practice"
+            "word-3"
+          ]
         },
         {
-          "t": 29.49,
-          "e": 31.39,
+          "t": 29.36,
+          "e": 30.96,
+          "text": "run to the man",
+          "kind": "target",
           "keys": [
-            "word-10"
-          ],
-          "tab": "practice"
+            "word-4"
+          ]
         },
         {
-          "t": 31.73,
-          "e": 33.63,
+          "t": 34.65,
+          "e": 35.89,
+          "text": "mountain rain",
+          "kind": "target",
           "keys": [
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 33.96,
-          "e": 35.86,
-          "keys": [
-            "word-12"
-          ],
-          "tab": "practice"
+            "word-5"
+          ]
         }
       ]
     },
@@ -1128,7 +1510,9 @@
       "pdfR2Key": "american-pronunciation/m009/pdf-07-part-two-n-initial-words.pdf",
       "audioR2Key": "american-pronunciation/m009/07-part-two-n-initial-words.mp3",
       "audioTitle": "PART TWO N INITIAL WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [],
       "practiceSentences": [
@@ -1147,83 +1531,178 @@
       "audioSync": [
         {
           "t": 7.94,
-          "e": 14.13,
+          "e": 11.73,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 15.22,
-          "e": 21.42,
+          "t": 11.98,
+          "e": 13.25,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 22.51,
-          "e": 28.7,
+          "t": 13.99,
+          "e": 19.56,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 29.79,
-          "e": 35.98,
+          "t": 28.54,
+          "e": 30.78,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 37.08,
-          "e": 43.27,
+          "t": 35.67,
+          "e": 38.1,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 44.36,
-          "e": 50.55,
+          "t": 42.89,
+          "e": 45.36,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 51.64,
-          "e": 57.84,
+          "t": 50.87,
+          "e": 53.85,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 58.93,
-          "e": 65.12,
+          "t": 59.12,
+          "e": 62.98,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 66.21,
-          "e": 72.4,
+          "t": 68.41,
+          "e": 71.52,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 73.5,
-          "e": 79.69,
+          "t": 77.58,
+          "e": 80.78,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.77,
+          "e": 6.05,
+          "text": "And at the beginning of words, in sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 8.23,
+          "e": 9.95,
+          "text": "Nelly knelt on her knees.",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 14.5,
+          "e": 16.54,
+          "text": "He was napping on his napkin.",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 22.0,
+          "e": 24.06,
+          "text": "He was napping on his napkin.",
+          "kind": "coach"
+        },
+        {
+          "t": 28.54,
+          "e": 30.76,
+          "text": "I never knew you had a new nickel.",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 35.66,
+          "e": 38.04,
+          "text": "I’ll be there around nine at night.",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 42.77,
+          "e": 45.33,
+          "text": "I never learned how to knit napkins.",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 50.98,
+          "e": 53.84,
+          "text": "The nice little necklace fell off of her neck.",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 59.12,
+          "e": 62.98,
+          "text": "I knocked nine nails in a new piece of wood.",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 68.44,
+          "e": 71.52,
+          "text": "The bird made a new nest in the neighbor’s tree.",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 77.61,
+          "e": 80.47,
+          "text": "I never know where I put all my notes and notebooks.",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
         }
       ]
     },
@@ -1233,7 +1712,9 @@
       "pdfR2Key": "american-pronunciation/m009/pdf-08-part-two-n-initial-words.pdf",
       "audioR2Key": "american-pronunciation/m009/08-part-two-n-initial-words.mp3",
       "audioTitle": "PART TWO N INITIAL WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের মাঝখানে (Middle Position) জিহ্বা ও ঠোঁটের নিয়ন্ত্রণ রেখে উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [],
       "practiceSentences": [
@@ -1252,83 +1733,181 @@
       "audioSync": [
         {
           "t": 9.96,
-          "e": 16.25,
+          "e": 11.94,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 17.36,
-          "e": 23.65,
+          "t": 15.81,
+          "e": 18.18,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 24.76,
-          "e": 31.05,
+          "t": 22.92,
+          "e": 25.63,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 32.16,
-          "e": 38.45,
+          "t": 30.28,
+          "e": 32.73,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 39.56,
-          "e": 45.85,
+          "t": 38.29,
+          "e": 41.0,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 46.96,
-          "e": 53.26,
+          "t": 45.24,
+          "e": 47.94,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 54.37,
-          "e": 60.66,
+          "t": 52.78,
+          "e": 55.82,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 61.77,
-          "e": 68.06,
+          "t": 60.88,
+          "e": 63.77,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 69.17,
-          "e": 75.46,
+          "t": 68.83,
+          "e": 73.19,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 76.57,
-          "e": 82.86,
+          "t": 79.43,
+          "e": 83.97,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 4.18,
+          "e": 6.94,
+          "text": "and in the middle of words, in sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 10.31,
+          "e": 11.91,
+          "text": "Lightning hit the ground.",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 15.84,
+          "e": 18.02,
+          "text": "I couldn’t find the blender.",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 23.01,
+          "e": 25.63,
+          "text": "He loves to drink lemonade.",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 30.39,
+          "e": 32.73,
+          "text": "Annie’s bunny was running away.",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 38.38,
+          "e": 41.0,
+          "text": "Is she naturally blonde or brunette?",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 45.42,
+          "e": 47.94,
+          "text": "He enjoys running in the morning.",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 53.07,
+          "e": 55.67,
+          "text": "Bennie canoed on a windy morning.",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 61.05,
+          "e": 63.77,
+          "text": "Money can be like sand in your hand.",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 68.83,
+          "e": 73.19,
+          "text": "I eat vanilla ice cream when it's sunny outside.",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 79.72,
+          "e": 83.88,
+          "text": "I want brownies, bananas, and doughnuts for dinner.",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
         }
       ]
     },
@@ -1338,7 +1917,9 @@
       "pdfR2Key": "american-pronunciation/m009/pdf-09-part-two-n-initial-words.pdf",
       "audioR2Key": "american-pronunciation/m009/09-part-two-n-initial-words.mp3",
       "audioTitle": "PART TWO N INITIAL WORDS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [],
+      "rulesBn": [],
       "minimalPairs": [],
       "practiceWords": [],
       "practiceSentences": [
@@ -1357,83 +1938,178 @@
       "audioSync": [
         {
           "t": 9.48,
-          "e": 17.13,
+          "e": 11.85,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 18.48,
-          "e": 26.13,
+          "t": 11.88,
+          "e": 17.48,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 27.48,
-          "e": 35.12,
+          "t": 26.03,
+          "e": 29.05,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 36.47,
-          "e": 44.12,
+          "t": 34.11,
+          "e": 37.06,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 45.47,
-          "e": 53.12,
+          "t": 42.52,
+          "e": 46.27,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 54.47,
-          "e": 62.12,
+          "t": 53.59,
+          "e": 57.36,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 63.47,
-          "e": 71.12,
+          "t": 62.74,
+          "e": 67.12,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 72.47,
-          "e": 80.11,
+          "t": 73.25,
+          "e": 76.95,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 81.46,
-          "e": 89.11,
+          "t": 83.32,
+          "e": 87.78,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 90.46,
-          "e": 98.11,
+          "t": 94.95,
+          "e": 99.37,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 5.84,
+          "e": 8.44,
+          "text": "and at the end of words in sentences.",
+          "kind": "intro"
+        },
+        {
+          "t": 9.7,
+          "e": 12.68,
+          "text": "The moon looked golden in the sky.",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 17.89,
+          "e": 20.79,
+          "text": "The lion was hungry for a fine meal.",
+          "kind": "coach"
+        },
+        {
+          "t": 26.07,
+          "e": 29.05,
+          "text": "She likes her bacon thin and crunchy.",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 34.3,
+          "e": 36.96,
+          "text": "Give me a phone call in nine minutes.",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 42.66,
+          "e": 46.18,
+          "text": "I ran the whole marathon in eleven hours.",
+          "kind": "target",
+          "keys": [
+            "sent-4"
+          ]
+        },
+        {
+          "t": 53.56,
+          "e": 57.36,
+          "text": "I need to sew a brown button onto my shirt.",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 62.74,
+          "e": 67.12,
+          "text": "The chicken coop had a strong chain link fence.",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 73.44,
+          "e": 76.92,
+          "text": "The fireman climbed the mountain ten times.",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 83.36,
+          "e": 87.78,
+          "text": "We flew in an airplane, not in a hot air balloon.",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 95.05,
+          "e": 99.37,
+          "text": "She scratched a thin line on her phone by accident.",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
         }
       ]
     }

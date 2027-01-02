@@ -74,7 +74,7 @@ function generateBanglaModuleTip(title, phaseId) {
   if (t.includes('r vs l') || t.includes('r sounds') || t.includes('r vs w')) {
     return 'আমেরিকান R-এ জিহ্বা মুখের ছাদে লাগবে না—হালকা পেছনে গুটিয়ে রাখুন; L-এ জিহ্বার ডগা ওপরের মাড়িতে ছোঁবে।';
   }
-  if (t.includes('t deletion') || t === 't' || t.includes('d vs t')) {
+  if (t.includes('t deletion') || t === 't' || t.includes('d vs t') || t.includes('flap')) {
     return 'আমেরিকান স্পিচে দুই ভাওয়েলের মাঝে T-এর উচ্চারণ প্রায়ই নরম D/Flap-T (যেমন water → wader) হয়ে যায় বা n-এর পরে T বাদ পড়ে।';
   }
   if (t.includes('ed words')) {
@@ -104,18 +104,141 @@ function generateBanglaModuleTip(title, phaseId) {
   return 'ধাপে ধাপে রুলস, শব্দ ও বাক্যের সাথে অডিও শুনে আমেরিকান অ্যাকসেন্ট নিখুঁত করার প্র্যাকটিস মডিউল।';
 }
 
-function parsePdfContent(rawText) {
+function generateBanglaLessonGoal(moduleTitle, lessonTitle, stats) {
+  const lt = (lessonTitle || '').toLowerCase();
+  const mt = (moduleTitle || '').toLowerCase();
+
+  let scopeBn = 'নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ';
+  if (lt.includes('minimal pair') || stats.pairs > 0) {
+    scopeBn = `প্রায় একরকম শুনতে পাওয়া ${stats.pairs || 'কয়েক'} জোড়া শব্দের (Minimal Pairs) সূক্ষ্ম ধ্বনি পার্থক্য`;
+  } else if (lt.includes('initial')) {
+    scopeBn = 'শব্দের একদম শুরুতে (Initial Position) এই ধ্বনির সঠিক আমেরিকান উচ্চারণ';
+  } else if (lt.includes('middle') || lt.includes('medial')) {
+    scopeBn = 'শব্দের মাঝখানে (Middle Position) জিহ্বা ও ঠোঁটের নিয়ন্ত্রণ রেখে উচ্চারণ';
+  } else if (lt.includes('end') || lt.includes('final')) {
+    scopeBn = 'শব্দের একদম শেষে (Final Position) অক্ষরটি না গিলে পরিষ্কারভাবে শেষ করা';
+  } else if (lt.includes('phrase')) {
+    scopeBn = '২–৩ শব্দের ছোট ফ্রেজ একসাথে জড়তা ছাড়া আমেরিকান ফ্লো-তে বলা';
+  } else if (lt.includes('sentence')) {
+    scopeBn = 'পূর্ণ বাক্যের ভেতর এই ধ্বনিটি ব্যবহার করে স্বাভাবিক গতি ও সুরে কথা বলা';
+  } else if (mt.includes('cheat sheet')) {
+    scopeBn = 'সমস্ত ইংরেজি ধ্বনির IPA চিহ্ন ও উচ্চারণের স্থান একসাথে চিনে নেওয়া';
+  }
+
+  let howToBn = 'আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।';
+  if (mt.includes('th')) {
+    howToBn = 'TH উচ্চারণে জিহ্বার ডগা দুই দাঁতের মাঝে আলতো করে রেখে বাতাস ছাড়ুন (Voiced-এ গলায় কম্পন থাকবে, Voiceless-এ শুধু বাতাস)।';
+  } else if (mt.includes('v') && mt.includes('w')) {
+    howToBn = 'V-তে ওপরের দাঁত নিচের ঠোঁট ছোঁবে; W-তে ঠোঁট গোল হবে (দাঁত লাগবে না)।';
+  } else if (mt.includes('t') && (mt.includes('flap') || mt.includes('deletion') || mt.includes('d vs t'))) {
+    howToBn = 'আমেরিকান ইংরেজিতে দুই ভাওয়েলের মাঝের T নরম /d/-এর মতো শোনায় এবং N-এর পর T প্রায়ই সাইলেন্ট থাকে।';
+  } else if (mt.includes('schwa')) {
+    howToBn = 'যে সিলেবলে চাপ (Stress) নেই, সেখানে জিহ্বা ও চোয়াল শিথিল করে খুব ছোট ও হালকা “আ” (/ə/) ধ্বনি দিন।';
+  }
+
+  return `এই লেসনে আপনি শিখবেন: ${scopeBn}। ${howToBn}`;
+}
+
+function translateRuleToBangla(ruleText, moduleTitle) {
+  const r = (ruleText || '').trim();
+  const rl = r.toLowerCase();
+  const parts = [];
+
+  if (rl.includes('minimal pair')) {
+    parts.push('Minimal Pair মানে এমন দুটি শব্দ যাদের মাত্র একটি ধ্বনি আলাদা—আর তাতেই পুরো শব্দের অর্থ বদলে যায়।');
+  }
+  if (rl.includes('substitut') || rl.includes('replaced with')) {
+    parts.push('আমরা বাংলা ভাষার প্রভাবে মূল ধ্বনির বদলে অন্য সহজ ধ্বনি (যেমন TH-এর বদলে D বা T) বলে ফেলি—এখানে সেটি সংশোধন করা হবে।');
+  }
+  if (rl.includes('tongue tip between') || rl.includes('between your teeth') || rl.includes('tongue between')) {
+    parts.push('জিহ্বার ডগা ওপরের ও নিচের সামনের দাঁতের মাঝখানে হালকা ছুঁয়ে বাতাস বের হতে দিন।');
+  }
+  if (rl.includes('voiceless')) {
+    parts.push('Voiceless ধ্বনিতে গলার ভোকাল কর্ড কাঁপবে না—শুধু মুখ দিয়ে বাতাস বের হবে।');
+  }
+  if (rl.includes('voiced') || rl.includes('vibrat')) {
+    parts.push('Voiced ধ্বনিতে গলায় হাত দিলে স্পষ্ট কম্পন (Vibration) অনুভব করবেন।');
+  }
+  if (rl.includes('memorize') || rl.includes('all other')) {
+    parts.push('এই তালিকার শব্দগুলো মনে রাখুন—কারণ প্রাত্যহিক কথাবার্তায় এগুলোই সবচেয়ে বেশি ব্যবহৃত হয়।');
+  }
+  if (rl.includes('puff of air') || rl.includes('aspiration') || rl.includes('air')) {
+    parts.push('শব্দের শুরুতে P, T, K বলার সময় মুখ থেকে হালকা বাতাসের ধাক্কা (Puff of air) ছাড়ুন।');
+  }
+  if (rl.includes('lip') || rl.includes('teeth')) {
+    parts.push('ঠোঁট ও দাঁতের সঠিক অবস্থান লক্ষ্য করে আয়নায় দেখে বা ভিডিও অনুসরণ করে প্র্যাকটিস করুন।');
+  }
+  if (rl.includes('stress') || rl.includes('syllable')) {
+    parts.push('গুরুত্বপূর্ণ শব্দাংশে (Stressed Syllable) কণ্ঠস্বর একটু উঁচু, স্পষ্ট ও দীর্ঘ করুন।');
+  }
+  if (rl.includes('link') || rl.includes('connect')) {
+    parts.push('শব্দগুলো আলাদা আলাদা না থামিয়ে এক শব্দের শেষ ধ্বনির সাথে পরের শব্দের শুরু জুড়ে বলুন।');
+  }
+  if (rl.includes('reduce') || rl.includes('schwa') || rl.includes('unstressed')) {
+    parts.push('আনস্ট্রেসড অংশগুলো দ্রুত ও হালকা করে বলুন যাতে মূল শব্দের ছন্দ ঠিক থাকে।');
+  }
+
+  if (parts.length === 0) {
+    return `${moduleTitle} নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।`;
+  }
+  return parts.join(' ');
+}
+
+function isRuleProseLine(line) {
+  const words = line.split(/\s+/);
+  if (/^\/[^/]+\/\s*(vs\.?|or)\s*\/[^/]+\/$/i.test(line)) return true;
+  if (words.length >= 4 && /:$/.test(line)) return true;
+  if (/^(silent\s+t\s+words|french\s+words|other\s+words|exception\s+words|notice\s+that|words\s+(ending|starting|beginning|with)\b)/i.test(line)) {
+    return true;
+  }
+  if (words.length >= 6 && /\b(below is a|memorize|all other|refers to|substituted with|replaced with|as you say|put your tongue|feel vibration|minimal pair|vocal cords|notice how|remember to|see the list|in the list|at the beginning of words|in the middle of words|at the end of words|will be voiceless|will be voiced|is often|are often|pronounce it|pronounced as|spelled with|tongue tip|upper teeth|lower lip|releasing air|focus on|here is the list|be aware of|no rules to explain)\b/i.test(line)) {
+    return true;
+  }
+  return false;
+}
+
+function parsePdfContent(rawText, fileName = '', moduleTitle = '') {
   const cleaned = String(rawText || '')
     .replace(/\r/g, '')
     .replace(/--\s*\d+\s*of\s*\d+\s*--/gi, '')
     .replace(/\u00a0/g, ' ');
 
-  const lines = cleaned
+  const rawLines = cleaned
     .split('\n')
     .map(l => l.replace(/\s+/g, ' ').trim())
     .filter(l => l && !/^page\s+\d+$/i.test(l) && !/^\d+$/.test(l) && !/copyright|all rights reserved|pronunciationpro|annie rudden/i.test(l));
 
+  // Merge wrapped prose lines when a rule or long sentence clearly continues onto the next line
+  const lines = [];
+  for (let i = 0; i < rawLines.length; i++) {
+    let cur = rawLines[i];
+    if (i === 0) {
+      lines.push(cur);
+      continue;
+    }
+    const prev = lines[lines.length - 1];
+    const prevWords = prev.split(/\s+/).length;
+    const curStartsLower = /^[a-z“"'(]/.test(cur);
+    const prevLooksIncompleteSentence =
+      lines.length > 1 &&
+      prevWords >= 5 &&
+      !/[.?!:]$/.test(prev) &&
+      (curStartsLower || cur.split(/\s+/).length <= 5) &&
+      (isRuleProseLine(prev) || /[,;]$/.test(prev) || /\b(and|or|to|with|the|a|of|for|because|that|which)$/i.test(prev));
+
+    if (prevLooksIncompleteSentence) {
+      lines[lines.length - 1] = `${prev} ${cur}`.replace(/\s+/g, ' ').trim();
+    } else {
+      lines.push(cur);
+    }
+  }
+
   const heading = lines[0] || '';
+  const combinedHint = `${heading} ${fileName} ${moduleTitle}`.toLowerCase();
+  const isPhraseLesson = /\bphrases?\b/.test(combinedHint);
+  const isSentenceLesson = /\bsentences?\b/.test(combinedHint);
+  const isPairLesson = /\bminimal\s*pairs?\b|\bvs\.?\b/.test(`${heading} ${fileName}`.toLowerCase());
+
   const rules = [];
   const minimalPairs = [];
   const practiceWords = [];
@@ -126,51 +249,60 @@ function parsePdfContent(rawText) {
   const seenPairs = new Set();
 
   for (let i = 1; i < lines.length; i++) {
-    const line = lines[i];
+    let line = lines[i];
     if (line.length < 2) continue;
 
-    // Detect "word1 vs word2" or paired columns like "day they" or "1. word — word"
-    const tabOrMulti = line.split(/\t|\s{2,}|\s+\/\s+|\s+-\s+|\s+vs\.?\s+/i).map(s => s.trim()).filter(Boolean);
-    const wordTokens = line.split(/\s+/);
-
-    // Check if looks like a complete sentence (has sentence punctuation or >= 5 words starting lowercase/caps sentence)
-    const isSentence = /[.?!]$/.test(line) && wordTokens.length >= 4;
-    const isRuleLine =
-      line.length > 65 &&
-      (/\b(sound|tongue|lips|teeth|voice|air|syllable|vowel|consonant|stress|pronounc|reduce|link|spelling|pattern|when|notice|remember|practice|rule)\b/i.test(line) || /:$/.test(line));
-
-    if (isRuleLine) {
-      if (rules.length < 10) rules.push(line);
+    // Skip section labels
+    if (/^(part\s*(one|two|three|four|five)|practice\s*(words|phrases|sentences)|minimal\s*pairs?):?$/i.test(line)) {
       continue;
     }
 
-    if (isSentence) {
-      const cleanSent = line.replace(/^\d+[.)]\s*/, '').trim();
-      if (cleanSent.length >= 10 && !seenSentences.has(cleanSent.toLowerCase()) && practiceSentences.length < 40) {
-        seenSentences.add(cleanSent.toLowerCase());
-        practiceSentences.push(cleanSent);
+    // Remove inline phonetic respellings like Thomas “tah mus” or Asthma (The “th” here...) while keeping the target word
+    const phoneticStrip = line
+      .replace(/\s*[“"][^”"]+[”"]\s*/g, ' ')
+      .replace(/\s*\([^)]*(?:silent|pronounced|sound|as a \/)[^)]*\)\s*$/i, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+
+    const strippedNum = (phoneticStrip || line).replace(/^\d+[.)]\s*/, '').trim();
+    const wordTokens = strippedNum.split(/\s+/).filter(Boolean);
+
+    // 1. Rules prose detection FIRST (never leak PDF instructions into practiceSentences!)
+    if (isRuleProseLine(line) || (line.length > 70 && !/[?]$/.test(line) && /\b(vowel|consonant|syllable|sound|pronunci|tongue|teeth|lips|stress|reduction|linking)\b/i.test(line))) {
+      if (rules.length < 14) rules.push(line);
+      continue;
+    }
+
+    // 2. Sentences: either explicitly ends in .?! (>= 3 words) OR inside a Sentences lesson (>= 3 words)
+    const endsPunct = /[.?!]$/.test(strippedNum);
+    if ((endsPunct && wordTokens.length >= 3) || (isSentenceLesson && wordTokens.length >= 3)) {
+      if (strippedNum.length >= 7 && !seenSentences.has(strippedNum.toLowerCase()) && practiceSentences.length < 45) {
+        seenSentences.add(strippedNum.toLowerCase());
+        practiceSentences.push(strippedNum);
       }
       continue;
     }
 
-    // Minimal pair heuristic: 2 short words separated cleanly (e.g. "den then", "day they", "1. bit beat")
-    const strippedNum = line.replace(/^\d+[.)]\s*/, '').trim();
-    const pairParts = strippedNum.split(/\s+/);
+    // 3. Minimal pairs ONLY when the lesson actually compares pairs! (Never turn "bus stop" or "often soften" into fake minimal pairs)
+    const slashOrVsParts = strippedNum.split(/\s+\/\s+|\s+vs\.?\s+/i).map(s => s.trim()).filter(Boolean);
+    const pairCandidates = slashOrVsParts.length === 2 ? slashOrVsParts : (wordTokens.length === 2 ? wordTokens : []);
     if (
-      pairParts.length === 2 &&
-      /^[a-zA-Z'’-]{1,18}$/.test(pairParts[0]) &&
-      /^[a-zA-Z'’-]{1,18}$/.test(pairParts[1]) &&
-      pairParts[0].toLowerCase() !== pairParts[1].toLowerCase() &&
-      !/^(the|a|an|in|on|at|to|for|of|is|are|was|were|and|or|but|see|for|part)$/i.test(pairParts[0])
+      isPairLesson &&
+      !isPhraseLesson &&
+      !isSentenceLesson &&
+      pairCandidates.length === 2 &&
+      /^[a-zA-Z'’-]{1,20}$/.test(pairCandidates[0]) &&
+      /^[a-zA-Z'’-]{1,20}$/.test(pairCandidates[1]) &&
+      pairCandidates[0].toLowerCase() !== pairCandidates[1].toLowerCase()
     ) {
-      const key = `${pairParts[0].toLowerCase()}|${pairParts[1].toLowerCase()}`;
-      if (!seenPairs.has(key) && minimalPairs.length < 36) {
+      const key = `${pairCandidates[0].toLowerCase()}|${pairCandidates[1].toLowerCase()}`;
+      if (!seenPairs.has(key) && minimalPairs.length < 45) {
         seenPairs.add(key);
-        minimalPairs.push({ left: pairParts[0], right: pairParts[1] });
+        minimalPairs.push({ left: pairCandidates[0], right: pairCandidates[1] });
       }
-      for (const w of pairParts) {
+      for (const w of pairCandidates) {
         const lw = w.toLowerCase();
-        if (!seenWords.has(lw) && practiceWords.length < 48) {
+        if (!seenWords.has(lw) && practiceWords.length < 72) {
           seenWords.add(lw);
           practiceWords.push(w);
         }
@@ -178,24 +310,44 @@ function parsePdfContent(rawText) {
       continue;
     }
 
-    // Multi-word word list on a single line (e.g. "father, mother, brother" or "bat cat hat" or single word)
-    if (wordTokens.length <= 4 && !/[.:;]$/.test(line)) {
-      const candidates = line.replace(/[,;•·]/g, ' ').split(/\s+/).map(s => s.replace(/^\d+[.)]$/, '').trim()).filter(Boolean);
-      for (const w of candidates) {
-        if (/^[a-zA-Z'’-]{2,24}$/.test(w) && !/^(voiced|voiceless|minimal|pairs|words|sentences|practice|part)$/i.test(w)) {
-          const lw = w.toLowerCase();
-          if (!seenWords.has(lw) && practiceWords.length < 48) {
-            seenWords.add(lw);
-            practiceWords.push(w);
-          }
+    // 4. Phrases (keep intact instead of splitting into disconnected words!)
+    if (isPhraseLesson || (wordTokens.length >= 2 && wordTokens.length <= 6 && !/[.:;]$/.test(strippedNum) && /^(bus stop|flip flop|doorstop|ice cream|cell phone|high school|living room)/i.test(strippedNum))) {
+      const phraseClean = strippedNum.replace(/([a-zA-Z]+)\/[a-zA-Z]+/g, '$1').trim();
+      const lp = phraseClean.toLowerCase();
+      if (phraseClean.length >= 2 && !seenWords.has(lp) && practiceWords.length < 72) {
+        seenWords.add(lp);
+        practiceWords.push(phraseClean);
+      }
+      continue;
+    }
+
+    // 5. Multi-word lines inside non-pair Word lessons (like "often soften" or "bus stop")
+    if (wordTokens.length === 2 && /^[a-zA-Z'’-]{2,20}$/.test(wordTokens[0]) && /^[a-zA-Z'’-]{2,20}$/.test(wordTokens[1])) {
+      // Treat spaced columns ("often soften") as two individual words unless phrase lesson
+      for (const w of wordTokens) {
+        const lw = w.toLowerCase();
+        if (!seenWords.has(lw) && practiceWords.length < 72) {
+          seenWords.add(lw);
+          practiceWords.push(w);
         }
       }
-    } else if (wordTokens.length >= 4 && wordTokens.length <= 16 && !seenSentences.has(line.toLowerCase()) && practiceSentences.length < 40) {
-      if (rules.length < 4 && line.length > 55) {
-        rules.push(line);
-      } else {
-        seenSentences.add(line.toLowerCase());
-        practiceSentences.push(line);
+      continue;
+    }
+
+    // 6. Single words or comma/tab separated list
+    const candidates = strippedNum
+      .replace(/[,;•·]/g, ' ')
+      .split(/\s+/)
+      .map(s => s.replace(/([a-zA-Z]+)\/[a-zA-Z]+/g, '$1').replace(/^\d+[.)]$/, '').trim())
+      .filter(Boolean);
+
+    for (const w of candidates) {
+      if (/^[a-zA-Z'’-]{1,28}$/.test(w) && !/^(voiced|voiceless|minimal|pairs|words|sentences|phrases|practice|part)$/i.test(w)) {
+        const lw = w.toLowerCase();
+        if (!seenWords.has(lw) && practiceWords.length < 72) {
+          seenWords.add(lw);
+          practiceWords.push(w);
+        }
       }
     }
   }
@@ -206,7 +358,7 @@ function parsePdfContent(rawText) {
     minimalPairs,
     practiceWords,
     practiceSentences,
-    rawPreview: lines.slice(0, 28).join('\n').slice(0, 2400),
+    rawPreview: lines.slice(0, 32).join('\n').slice(0, 2600),
   };
 }
 
@@ -227,19 +379,12 @@ async function main() {
     .filter(d => d.isDirectory())
     .map(d => d.name)
     .sort((a, b) => {
+      if (a.startsWith('001 ')) return -1;
+      if (b.startsWith('001 ')) return 1;
       const na = parseInt(a.match(/^\d+/)?.[0] || '999', 10);
       const nb = parseInt(b.match(/^\d+/)?.[0] || '999', 10);
-      return na - nb || a.localeCompare(b) || (a.startsWith('001') ? -1 : 1);
+      return na - nb || a.localeCompare(b);
     });
-
-  // Put "001 English Sound Cheat Sheet" explicitly first
-  dirs.sort((a, b) => {
-    if (a.startsWith('001 ')) return -1;
-    if (b.startsWith('001 ')) return 1;
-    const na = parseInt(a.match(/^\d+/)?.[0] || '999', 10);
-    const nb = parseInt(b.match(/^\d+/)?.[0] || '999', 10);
-    return na - nb || a.localeCompare(b);
-  });
 
   const indexList = [];
   const manifest = [];
@@ -257,7 +402,7 @@ async function main() {
     const modNum = numMatch ? parseInt(numMatch[1], 10) : idx;
     const displayTitle = cleanDisplayTitle(dirName);
     const phase = assignPhase(idx === 0 ? 0 : modNum, dirName);
-    const isFreeDemo = idx < 3; // First 3 modules free interactive preview
+    const isFreeDemo = idx < 3;
 
     const entries = fs.readdirSync(dirPath, { withFileTypes: true }).filter(e => e.isFile());
     const pdfs = entries.filter(e => /\.pdf$/i.test(e.name)).sort((a, b) => a.name.localeCompare(b.name));
@@ -304,7 +449,6 @@ async function main() {
         sizeBytes: fs.statSync(pdfLocalPath).size,
       });
 
-      // Match MP3 cleanly by normalized stem or exact prefix number
       let matchedMp3 = mp3Items.find(m => !usedMp3.has(m.r2Key) && m.norm === pdfNorm);
       if (!matchedMp3) {
         matchedMp3 = mp3Items.find(m => !usedMp3.has(m.r2Key) && (m.norm.includes(pdfNorm.slice(0, 18)) || pdfNorm.includes(m.norm.slice(0, 18))));
@@ -320,21 +464,31 @@ async function main() {
         const parser = new PDFParse({ data: buf });
         const textRes = await parser.getText();
         await parser.destroy();
-        parsed = parsePdfContent(textRes.text);
+        parsed = parsePdfContent(textRes.text, f.name, displayTitle);
       } catch (err) {
         console.warn(`PDF parse fallback for ${f.name}:`, err.message);
       }
+
+      const lessonTitle = parsed.heading && parsed.heading.length < 75 ? parsed.heading : (cleanDisplayTitle(f.name) || `Lesson ${pIdx + 1}`);
+      const lessonGoalBn = generateBanglaLessonGoal(displayTitle, lessonTitle, {
+        pairs: parsed.minimalPairs.length,
+        words: parsed.practiceWords.length,
+        sentences: parsed.practiceSentences.length,
+      });
+      const rulesBn = parsed.rules.map(r => translateRuleToBangla(r, displayTitle));
 
       totalExtractedWords += parsed.practiceWords.length;
       totalExtractedSents += parsed.practiceSentences.length;
 
       lessons.push({
         id: `${modCode}-l${pIdx + 1}`,
-        title: parsed.heading && parsed.heading.length < 75 ? parsed.heading : (cleanDisplayTitle(f.name) || `Lesson ${pIdx + 1}`),
+        title: lessonTitle,
         pdfR2Key,
         audioR2Key: matchedMp3 ? matchedMp3.r2Key : null,
         audioTitle: matchedMp3 ? cleanDisplayTitle(matchedMp3.origName) : null,
+        lessonGoalBn,
         rules: parsed.rules,
+        rulesBn,
         minimalPairs: parsed.minimalPairs,
         practiceWords: parsed.practiceWords,
         practiceSentences: parsed.practiceSentences,
@@ -342,7 +496,6 @@ async function main() {
       });
     }
 
-    // Add all MP3s to upload manifest + standalone audio tracks if any MP3 didn't match a PDF
     const extraAudio = [];
     for (const m of mp3Items) {
       manifest.push({
@@ -419,7 +572,6 @@ async function main() {
     files: manifest,
   }, null, 2));
 
-  // Measure JSON size under public/data/american-pronunciation
   let jsonBytes = 0;
   for (const f of fs.readdirSync(LESSONS_DIR)) {
     jsonBytes += fs.statSync(path.join(LESSONS_DIR, f)).size;

@@ -16,25 +16,66 @@
       "pdfR2Key": "american-pronunciation/m099/pdf-01-part-five-linking-consonants-to-vowels.pdf",
       "audioR2Key": "american-pronunciation/m099/01-part-five-linking-consonants-to-vowels.mp3",
       "audioTitle": "PART FIVE LINKING CONSONANTS TO VOWELS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
         "Linking is like squishing words together. Ultimately what you are doing is keeping your voice going",
-        "without turning it off as you move from one word to another. If you think of your voice like a motor, just",
-        "You should feel your voice vibrate on your throat. Linking means that this vibration should stay on for",
+        "You should feel your voice vibrate on your throat. Linking means that this vibration should stay on for the whole phrase.",
         "Keep your voice motor running for these phrases without any pause or gap between the words:",
-        "You can look at linking as pushing the consonants at the ends of words forward to the next vowel in a"
+        "You can look at linking as pushing the consonants at the ends of words forward to the next vowel in a word:"
+      ],
+      "rulesBn": [
+        "শব্দগুলো আলাদা আলাদা না থামিয়ে এক শব্দের শেষ ধ্বনির সাথে পরের শব্দের শুরু জুড়ে বলুন।",
+        "Voiced ধ্বনিতে গলায় হাত দিলে স্পষ্ট কম্পন (Vibration) অনুভব করবেন। শব্দগুলো আলাদা আলাদা না থামিয়ে এক শব্দের শেষ ধ্বনির সাথে পরের শব্দের শুরু জুড়ে বলুন।",
+        "Linking নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "শব্দগুলো আলাদা আলাদা না থামিয়ে এক শব্দের শেষ ধ্বনির সাথে পরের শব্দের শুরু জুড়ে বলুন।"
       ],
       "minimalPairs": [],
       "practiceWords": [
         "Consonants",
         "to",
         "Vowels",
-        "What’s",
-        "Great",
-        "weather",
+        "without",
+        "turning",
+        "it",
+        "off",
+        "as",
+        "you",
+        "move",
+        "from",
+        "one",
+        "word",
+        "If",
+        "think",
+        "of",
+        "your",
+        "voice",
+        "like",
+        "a",
+        "motor",
+        "just",
+        "keep",
+        "going",
+        "and",
+        "never",
+        "turn",
+        "within",
         "the",
+        "Put",
+        "hand",
+        "on",
+        "throat",
+        "say",
+        "What’s",
+        "Good",
+        "Thank",
         "I’m",
-        "doing",
-        "What",
+        "I",
+        "hope",
+        "had",
+        "nice",
+        "Add",
+        "subtract",
+        "dand",
         "All",
         "alone",
         "lalone",
@@ -42,785 +83,1688 @@
         "apple",
         "Ba",
         "dapple",
+        "Bid",
+        "large",
+        "amount",
+        "Bi",
+        "da",
+        "lar",
+        "jamount",
+        "Calm",
+        "peaceful",
+        "Cah",
+        "mand",
+        "Cob",
+        "corn",
+        "bof",
         "Come",
-        "on",
         "co",
         "mon",
         "Crawl",
         "away",
-        "Craw",
-        "laway",
-        "Farm",
-        "animal",
-        "Far",
-        "manimal",
-        "Good",
-        "afternoon",
-        "Goo",
-        "dafternoon",
-        "evening",
-        "devening",
-        "Grab",
-        "it",
-        "Gra",
-        "bit",
-        "Hard",
-        "answers",
-        "Har",
-        "danswers",
-        "Hazel",
-        "eyes",
-        "Haze",
-        "leyes",
-        "Hid"
+        "Craw"
       ],
       "practiceSentences": [
         "How are you doing?",
+        "Great weather today!",
         "Nice to meet you!",
         "How do you do?",
         "It’s a pleasure to meet you.",
         "It was great to meet you.",
         "Have a good day!",
+        "What’s the time?",
         "What a lovely day today!",
         "Talk to you soon.",
         "I hope you’re doing well.",
         "Great talking to you.",
         "Thank you very much.",
-        "I hope you had a nice",
+        "I’m doing well.",
+        "I’m doing great!",
+        "What a day!",
         "Have a great week.",
         "Have a great weekend.",
         "Have a great afternoon.",
         "Have a great evening.",
         "Talk to you later.",
+        "See you later.",
         "Talk to you soon!",
-        "Add and subtract A dand subtract",
-        "Bid a large amount Bi da lar jamount",
-        "Calm and peaceful Cah mand peaceful",
-        "Cob of corn Cah bof corn",
-        "Curl a string Cur la string",
         "Do we have it? do we ha vit?",
-        "First in line firs tin line",
-        "From a friend Fro ma friend",
-        "Germs are everywhere Germ za reverywhere",
-        "Give it away Gi vi daway",
-        "Grab a bag Gra ba bag",
-        "Have a great day Ha va great day",
-        "Have a try Ha va try",
         "How are you? Ho ware you?",
-        "Hug a friend Hu ga friend",
-        "I’m over it I’ moverit",
-        "It’s over there It’ sover there",
-        "Just a minute Jus ta minute",
-        "Kept it up kep ti dup",
-        "Last one standing las twun standing",
-        "Love is beautiful Lo vis beautiful",
-        "Mad about you Ma dabout you"
+        "Where are you? Whe rare you?",
+        "Either way you look at it, the point is to avoid any real pauses or breaks between the words."
       ],
-      "rawPreview": "Linking:\nConsonants to Vowels\nLinking is like squishing words together. Ultimately what you are doing is keeping your voice going\nwithout turning it off as you move from one word to another. If you think of your voice like a motor, just\nkeep it going and never turn it off within the phrase. Put your hand on your throat and say, “ahhhhh.”\nYou should feel your voice vibrate on your throat. Linking means that this vibration should stay on for\nthe whole phrase.\nKeep your voice motor running for these phrases without any pause or gap between the words:\nHow are you doing?\nWhat’s up?\nGreat weather today!\nNice to meet you!\nHow do you do?\nIt’s a pleasure to meet you.\nIt was great to meet you.\nHave a good day!\nWhat’s the time?\nWhat a lovely day today!\nGood evening.\nTalk to you soon.\nI hope you’re doing well.\nGreat talking to you.\nGood afternoon.\nThank you.\nThank you very much.\nI’m doing well.\nI’m good.\nI’m doing great!",
+      "rawPreview": "Linking:\nConsonants to Vowels\nLinking is like squishing words together. Ultimately what you are doing is keeping your voice going\nwithout turning it off as you move from one word to another. If you think of your voice like a motor, just\nkeep it going and never turn it off within the phrase. Put your hand on your throat and say, “ahhhhh.”\nYou should feel your voice vibrate on your throat. Linking means that this vibration should stay on for the whole phrase.\nKeep your voice motor running for these phrases without any pause or gap between the words:\nHow are you doing?\nWhat’s up?\nGreat weather today!\nNice to meet you!\nHow do you do?\nIt’s a pleasure to meet you.\nIt was great to meet you.\nHave a good day!\nWhat’s the time?\nWhat a lovely day today!\nGood evening.\nTalk to you soon.\nI hope you’re doing well.\nGreat talking to you.\nGood afternoon.\nThank you.\nThank you very much.\nI’m doing well.\nI’m good.\nI’m doing great!\nWhat a day!\nI hope you had a nice\nweekend.\nHave a great week.\nHave a great weekend.",
       "audioSync": [
         {
-          "t": 5.19,
-          "e": 14.13,
-          "keys": [
-            "word-0"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 15.7,
-          "e": 24.64,
-          "keys": [
-            "word-1"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 26.21,
-          "e": 35.15,
-          "keys": [
-            "word-2"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 36.73,
-          "e": 45.66,
-          "keys": [
-            "word-3"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 47.24,
-          "e": 56.17,
-          "keys": [
-            "word-4"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 57.75,
-          "e": 66.68,
-          "keys": [
-            "word-5"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 68.26,
-          "e": 77.2,
-          "keys": [
-            "word-6"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 78.77,
-          "e": 87.71,
-          "keys": [
-            "word-7"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 89.28,
-          "e": 98.22,
-          "keys": [
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 99.8,
-          "e": 108.73,
-          "keys": [
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 110.31,
-          "e": 119.24,
-          "keys": [
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 120.82,
-          "e": 129.76,
-          "keys": [
-            "word-11"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 131.33,
-          "e": 140.27,
-          "keys": [
-            "word-12"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 141.84,
-          "e": 150.78,
-          "keys": [
-            "word-13"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 152.36,
-          "e": 161.29,
-          "keys": [
-            "word-14"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 162.87,
-          "e": 171.8,
-          "keys": [
-            "word-15"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 173.38,
-          "e": 182.31,
-          "keys": [
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 183.89,
-          "e": 192.83,
-          "keys": [
-            "word-17"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 194.4,
-          "e": 203.34,
-          "keys": [
-            "word-18"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 204.91,
-          "e": 213.85,
-          "keys": [
-            "word-19"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 215.43,
-          "e": 224.36,
-          "keys": [
-            "word-20"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 225.94,
-          "e": 234.87,
-          "keys": [
-            "word-21"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 236.45,
-          "e": 245.39,
-          "keys": [
-            "word-22"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 246.96,
-          "e": 255.9,
-          "keys": [
-            "word-23"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 257.47,
-          "e": 266.41,
-          "keys": [
-            "word-24"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 267.99,
-          "e": 276.92,
-          "keys": [
-            "word-25"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 278.5,
-          "e": 287.43,
-          "keys": [
-            "word-26"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 289.01,
-          "e": 297.94,
-          "keys": [
-            "word-27"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 299.52,
-          "e": 308.46,
-          "keys": [
-            "word-28"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 310.03,
-          "e": 318.97,
-          "keys": [
-            "word-29"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 320.54,
-          "e": 329.48,
-          "keys": [
-            "word-30"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 331.06,
-          "e": 339.99,
-          "keys": [
-            "word-31"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 341.57,
-          "e": 350.5,
-          "keys": [
-            "word-32"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 352.08,
-          "e": 361.02,
-          "keys": [
-            "word-33"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 362.59,
-          "e": 371.53,
-          "keys": [
-            "word-34"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 373.1,
-          "e": 382.04,
-          "keys": [
-            "word-35"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 383.62,
-          "e": 392.55,
-          "keys": [
-            "word-36"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 394.13,
-          "e": 403.06,
-          "keys": [
-            "word-37"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 404.64,
-          "e": 413.57,
-          "keys": [
-            "word-38"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 415.15,
-          "e": 424.09,
-          "keys": [
-            "word-39"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 425.66,
-          "e": 434.6,
-          "keys": [
-            "word-40"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 436.17,
-          "e": 445.11,
-          "keys": [
-            "word-41"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 446.69,
-          "e": 455.62,
-          "keys": [
-            "word-42"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 457.2,
-          "e": 466.13,
-          "keys": [
-            "word-43"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 467.71,
-          "e": 476.65,
-          "keys": [
-            "word-44"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 478.22,
-          "e": 487.16,
-          "keys": [
-            "word-45"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 488.73,
-          "e": 497.67,
-          "keys": [
-            "word-46"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 499.25,
-          "e": 508.18,
-          "keys": [
-            "word-47"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 509.76,
-          "e": 518.69,
+          "t": 31.07,
+          "e": 34.22,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 520.27,
-          "e": 529.2,
+          "t": 43.81,
+          "e": 45.54,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 530.78,
-          "e": 539.72,
+          "t": 50.79,
+          "e": 51.16,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 541.29,
-          "e": 550.23,
+          "t": 51.19,
+          "e": 54.69,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 551.8,
-          "e": 560.74,
+          "t": 64.62,
+          "e": 66.32,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 562.32,
-          "e": 571.25,
+          "t": 71.88,
+          "e": 73.62,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 572.83,
-          "e": 581.76,
+          "t": 78.14,
+          "e": 79.24,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 583.34,
-          "e": 592.28,
+          "t": 83.59,
+          "e": 84.98,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
         },
         {
-          "t": 593.85,
-          "e": 602.79,
+          "t": 89.78,
+          "e": 93.46,
           "keys": [
             "sent-8"
           ],
           "tab": "sentences"
         },
         {
-          "t": 604.36,
-          "e": 613.3,
+          "t": 101.66,
+          "e": 102.64,
           "keys": [
             "sent-9"
           ],
           "tab": "sentences"
         },
         {
-          "t": 614.88,
-          "e": 623.81,
+          "t": 107.96,
+          "e": 111.73,
           "keys": [
             "sent-10"
           ],
           "tab": "sentences"
         },
         {
-          "t": 625.39,
-          "e": 634.32,
+          "t": 115.6,
+          "e": 117.01,
           "keys": [
             "sent-11"
           ],
           "tab": "sentences"
         },
         {
-          "t": 635.9,
-          "e": 644.83,
+          "t": 129.65,
+          "e": 133.16,
           "keys": [
             "sent-12"
           ],
           "tab": "sentences"
         },
         {
-          "t": 646.41,
-          "e": 655.35,
+          "t": 140.66,
+          "e": 142.42,
           "keys": [
             "sent-13"
           ],
           "tab": "sentences"
         },
         {
-          "t": 656.92,
-          "e": 665.86,
+          "t": 147.18,
+          "e": 150.7,
           "keys": [
             "sent-14"
           ],
           "tab": "sentences"
         },
         {
-          "t": 667.43,
-          "e": 676.37,
+          "t": 158.49,
+          "e": 162.15,
           "keys": [
             "sent-15"
           ],
           "tab": "sentences"
         },
         {
-          "t": 677.95,
-          "e": 686.88,
+          "t": 164.54,
+          "e": 166.3,
           "keys": [
             "sent-16"
           ],
           "tab": "sentences"
         },
         {
-          "t": 688.46,
-          "e": 697.39,
+          "t": 171.57,
+          "e": 175.28,
           "keys": [
             "sent-17"
           ],
           "tab": "sentences"
         },
         {
-          "t": 698.97,
-          "e": 707.91,
+          "t": 183.35,
+          "e": 184.59,
           "keys": [
             "sent-18"
           ],
           "tab": "sentences"
         },
         {
-          "t": 709.48,
-          "e": 718.42,
+          "t": 189.75,
+          "e": 191.06,
           "keys": [
             "sent-19"
           ],
           "tab": "sentences"
         },
         {
-          "t": 719.99,
-          "e": 728.93,
+          "t": 196.24,
+          "e": 196.92,
           "keys": [
             "sent-20"
           ],
           "tab": "sentences"
         },
         {
-          "t": 730.51,
-          "e": 739.44,
+          "t": 196.95,
+          "e": 200.45,
           "keys": [
             "sent-21"
           ],
           "tab": "sentences"
         },
         {
-          "t": 741.02,
-          "e": 749.95,
+          "t": 208.34,
+          "e": 212.33,
           "keys": [
             "sent-22"
           ],
           "tab": "sentences"
         },
         {
-          "t": 751.53,
-          "e": 760.46,
+          "t": 397.84,
+          "e": 403.89,
           "keys": [
             "sent-23"
           ],
           "tab": "sentences"
         },
         {
-          "t": 762.04,
-          "e": 770.98,
+          "t": 619.45,
+          "e": 624.1,
           "keys": [
             "sent-24"
           ],
           "tab": "sentences"
         },
         {
-          "t": 772.55,
-          "e": 781.49,
+          "t": 917.69,
+          "e": 921.96,
           "keys": [
             "sent-25"
           ],
           "tab": "sentences"
         },
         {
-          "t": 783.06,
-          "e": 792.0,
+          "t": 923.28,
+          "e": 930.2,
           "keys": [
             "sent-26"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 2.0,
+          "e": 6.4,
+          "text": "Try to keep your voice motor running for these phrases without",
+          "kind": "intro"
         },
         {
-          "t": 793.58,
-          "e": 802.51,
-          "keys": [
-            "sent-27"
-          ],
-          "tab": "sentences"
+          "t": 6.4,
+          "e": 9.74,
+          "text": "any pauses or gaps between the words.",
+          "kind": "intro"
         },
         {
-          "t": 804.09,
-          "e": 813.02,
-          "keys": [
-            "sent-28"
-          ],
-          "tab": "sentences"
+          "t": 11.36,
+          "e": 15.92,
+          "text": "So an example I wouldn't want you to say, how are",
+          "kind": "intro"
         },
         {
-          "t": 814.6,
-          "e": 823.54,
-          "keys": [
-            "sent-29"
-          ],
-          "tab": "sentences"
+          "t": 15.92,
+          "e": 16.92,
+          "text": "you doing?",
+          "kind": "intro"
         },
         {
-          "t": 825.11,
-          "e": 834.05,
-          "keys": [
-            "sent-30"
-          ],
-          "tab": "sentences"
+          "t": 17.76,
+          "e": 20.84,
+          "text": "Feel you throughout how your vibration starts and stops.",
+          "kind": "intro"
         },
         {
-          "t": 835.62,
-          "e": 844.56,
-          "keys": [
-            "sent-31"
-          ],
-          "tab": "sentences"
+          "t": 21.6,
+          "e": 23.8,
+          "text": "How are you doing?",
+          "kind": "intro"
         },
         {
-          "t": 846.14,
-          "e": 855.07,
-          "keys": [
-            "sent-32"
-          ],
-          "tab": "sentences"
+          "t": 25.38,
+          "e": 29.0,
+          "text": "Try it with blending all the words together and keeping your",
+          "kind": "intro"
         },
         {
-          "t": 856.65,
-          "e": 865.58,
-          "keys": [
-            "sent-33"
-          ],
-          "tab": "sentences"
+          "t": 29.0,
+          "e": 29.94,
+          "text": "voice motor running.",
+          "kind": "intro"
         },
         {
-          "t": 867.16,
-          "e": 876.09,
+          "t": 30.72,
+          "e": 32.3,
+          "text": "How are you doing?",
+          "kind": "target",
           "keys": [
-            "sent-34"
-          ],
-          "tab": "sentences"
+            "sent-0"
+          ]
         },
         {
-          "t": 877.67,
-          "e": 886.61,
-          "keys": [
-            "sent-35"
-          ],
-          "tab": "sentences"
+          "t": 37.68,
+          "e": 38.48,
+          "text": "What's that?",
+          "kind": "coach"
         },
         {
-          "t": 888.18,
-          "e": 897.12,
+          "t": 44.04,
+          "e": 45.54,
+          "text": "Great weather today!",
+          "kind": "target",
           "keys": [
-            "sent-36"
-          ],
-          "tab": "sentences"
+            "sent-1"
+          ]
         },
         {
-          "t": 898.69,
-          "e": 907.63,
+          "t": 50.87,
+          "e": 52.11,
+          "text": "How do you do?",
+          "kind": "target",
           "keys": [
-            "sent-37"
-          ],
-          "tab": "sentences"
+            "sent-3"
+          ]
         },
         {
-          "t": 909.21,
-          "e": 918.14,
-          "keys": [
-            "sent-38"
-          ],
-          "tab": "sentences"
+          "t": 57.9,
+          "e": 58.84,
+          "text": "How do you do?",
+          "kind": "coach"
         },
         {
-          "t": 919.72,
-          "e": 928.65,
+          "t": 64.62,
+          "e": 66.32,
+          "text": "It’s a pleasure to meet you.",
+          "kind": "target",
           "keys": [
-            "sent-39"
-          ],
-          "tab": "sentences"
+            "sent-4"
+          ]
+        },
+        {
+          "t": 71.98,
+          "e": 73.62,
+          "text": "It was great to meet you.",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 78.18,
+          "e": 79.24,
+          "text": "Have a good day!",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 83.9,
+          "e": 84.98,
+          "text": "What’s the time?",
+          "kind": "target",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 89.96,
+          "e": 91.52,
+          "text": "What a lovely day today!",
+          "kind": "target",
+          "keys": [
+            "sent-8"
+          ]
+        },
+        {
+          "t": 96.44,
+          "e": 97.22,
+          "text": "Good evening.",
+          "kind": "coach"
+        },
+        {
+          "t": 101.72,
+          "e": 102.62,
+          "text": "Talk to you soon.",
+          "kind": "target",
+          "keys": [
+            "sent-9"
+          ]
+        },
+        {
+          "t": 108.23,
+          "e": 109.53,
+          "text": "I hope you’re doing well.",
+          "kind": "target",
+          "keys": [
+            "sent-10"
+          ]
+        },
+        {
+          "t": 115.81,
+          "e": 117.01,
+          "text": "Great talking to you.",
+          "kind": "target",
+          "keys": [
+            "sent-11"
+          ]
+        },
+        {
+          "t": 129.66,
+          "e": 130.64,
+          "text": "Thank you very much.",
+          "kind": "target",
+          "keys": [
+            "sent-12"
+          ]
+        },
+        {
+          "t": 135.09,
+          "e": 136.37,
+          "text": "Thank you very much.",
+          "kind": "coach"
+        },
+        {
+          "t": 140.66,
+          "e": 142.42,
+          "text": "I’m doing well.",
+          "kind": "target",
+          "keys": [
+            "sent-13"
+          ]
+        },
+        {
+          "t": 147.2,
+          "e": 147.96,
+          "text": "I’m doing great!",
+          "kind": "target",
+          "keys": [
+            "sent-14"
+          ]
+        },
+        {
+          "t": 152.76,
+          "e": 153.7,
+          "text": "I'm doing great.",
+          "kind": "coach"
+        },
+        {
+          "t": 158.65,
+          "e": 159.69,
+          "text": "What a day!",
+          "kind": "target",
+          "keys": [
+            "sent-15"
+          ]
+        },
+        {
+          "t": 164.74,
+          "e": 166.3,
+          "text": "Have a great week.",
+          "kind": "target",
+          "keys": [
+            "sent-16"
+          ]
+        },
+        {
+          "t": 171.78,
+          "e": 172.74,
+          "text": "Have a great weekend.",
+          "kind": "target",
+          "keys": [
+            "sent-17"
+          ]
+        },
+        {
+          "t": 177.36,
+          "e": 178.56,
+          "text": "Have a great weekend.",
+          "kind": "coach"
+        },
+        {
+          "t": 183.39,
+          "e": 184.55,
+          "text": "Have a great afternoon.",
+          "kind": "target",
+          "keys": [
+            "sent-18"
+          ]
+        },
+        {
+          "t": 189.8,
+          "e": 191.06,
+          "text": "Have a great evening.",
+          "kind": "target",
+          "keys": [
+            "sent-19"
+          ]
+        },
+        {
+          "t": 196.47,
+          "e": 197.53,
+          "text": "See you later.",
+          "kind": "target",
+          "keys": [
+            "sent-21"
+          ]
+        },
+        {
+          "t": 202.36,
+          "e": 203.04,
+          "text": "See you later.",
+          "kind": "coach"
+        },
+        {
+          "t": 208.83,
+          "e": 209.67,
+          "text": "Talk to you soon!",
+          "kind": "target",
+          "keys": [
+            "sent-22"
+          ]
+        },
+        {
+          "t": 215.71,
+          "e": 217.17,
+          "text": "Constinance to vowels.",
+          "kind": "coach"
+        },
+        {
+          "t": 218.37,
+          "e": 222.47,
+          "text": "You can look at linking. I've pushed the consonants at the",
+          "kind": "coach"
+        },
+        {
+          "t": 222.47,
+          "e": 227.07,
+          "text": "end of words forward to the next vowel in a word.",
+          "kind": "coach"
+        },
+        {
+          "t": 229.67,
+          "e": 229.97,
+          "text": "Examples",
+          "kind": "coach"
+        },
+        {
+          "t": 233.1,
+          "e": 235.66,
+          "text": "and subtract.",
+          "kind": "coach"
+        },
+        {
+          "t": 237.22,
+          "e": 242.18,
+          "text": "The D and add will slide over to the end and",
+          "kind": "coach"
+        },
+        {
+          "t": 242.18,
+          "e": 244.78,
+          "text": "will sound like add,",
+          "kind": "coach"
+        },
+        {
+          "t": 245.68,
+          "e": 246.58,
+          "text": "dance, subtract.",
+          "kind": "coach"
+        },
+        {
+          "t": 247.62,
+          "e": 250.2,
+          "text": "So it's kind of like you're saying, dand.",
+          "kind": "coach"
+        },
+        {
+          "t": 251.52,
+          "e": 252.18,
+          "text": "Add, then,",
+          "kind": "coach"
+        },
+        {
+          "t": 252.84,
+          "e": 252.84,
+          "text": "subtract.",
+          "kind": "coach"
+        },
+        {
+          "t": 257.93,
+          "e": 259.17,
+          "text": "alone.",
+          "kind": "coach"
+        },
+        {
+          "t": 260.77,
+          "e": 265.73,
+          "text": "The L in all slides over to the vowel next to",
+          "kind": "coach"
+        },
+        {
+          "t": 265.73,
+          "e": 267.15,
+          "text": "it in alone.",
+          "kind": "coach"
+        },
+        {
+          "t": 267.95,
+          "e": 271.13,
+          "text": "And it will sound more like, La -lone.",
+          "kind": "coach"
+        },
+        {
+          "t": 272.53,
+          "e": 274.07,
+          "text": "All alone.",
+          "kind": "coach"
+        },
+        {
+          "t": 278.44,
+          "e": 279.12,
+          "text": "Bad apple.",
+          "kind": "coach"
+        },
+        {
+          "t": 280.66,
+          "e": 284.54,
+          "text": "The D will slide over to apple. will sound more like",
+          "kind": "coach"
+        },
+        {
+          "t": 284.54,
+          "e": 285.66,
+          "text": "dapple.",
+          "kind": "coach"
+        },
+        {
+          "t": 286.92,
+          "e": 288.3,
+          "text": "Bad dapple.",
+          "kind": "coach"
+        },
+        {
+          "t": 289.5,
+          "e": 291.02,
+          "text": "He's a bad dapple.",
+          "kind": "coach"
+        },
+        {
+          "t": 295.86,
+          "e": 298.08,
+          "text": "Bid a large amount.",
+          "kind": "coach"
+        },
+        {
+          "t": 299.26,
+          "e": 302.44,
+          "text": "The d -in -bid will go over to the -a. We'll",
+          "kind": "coach"
+        },
+        {
+          "t": 302.44,
+          "e": 304.0,
+          "text": "sound more like da.",
+          "kind": "coach"
+        },
+        {
+          "t": 305.56,
+          "e": 306.0,
+          "text": "Bid da.",
+          "kind": "coach"
+        },
+        {
+          "t": 306.76,
+          "e": 308.44,
+          "text": "Bid the large amount.",
+          "kind": "coach"
+        },
+        {
+          "t": 310.43,
+          "e": 314.05,
+          "text": "The g -in large g -also slides over to amount. It",
+          "kind": "coach"
+        },
+        {
+          "t": 314.05,
+          "e": 316.05,
+          "text": "will sound more like jam -out.",
+          "kind": "coach"
+        },
+        {
+          "t": 316.91,
+          "e": 319.19,
+          "text": "bid a large amount.",
+          "kind": "coach"
+        },
+        {
+          "t": 325.5,
+          "e": 326.38,
+          "text": "and peaceful.",
+          "kind": "coach"
+        },
+        {
+          "t": 327.64,
+          "e": 331.1,
+          "text": "The m in come will slide over to end. It will",
+          "kind": "coach"
+        },
+        {
+          "t": 331.1,
+          "e": 332.8,
+          "text": "sound like man.",
+          "kind": "coach"
+        },
+        {
+          "t": 334.42,
+          "e": 336.0,
+          "text": "Come in peaceful.",
+          "kind": "coach"
+        },
+        {
+          "t": 339.54,
+          "e": 341.88,
+          "text": "Cobb of corn.",
+          "kind": "coach"
+        },
+        {
+          "t": 343.36,
+          "e": 345.24,
+          "text": "The b will slide over to of.",
+          "kind": "coach"
+        },
+        {
+          "t": 346.48,
+          "e": 348.42,
+          "text": "It will sound more like bov.",
+          "kind": "coach"
+        },
+        {
+          "t": 350.42,
+          "e": 351.8,
+          "text": "Cobb of corn.",
+          "kind": "coach"
+        },
+        {
+          "t": 354.9,
+          "e": 356.9,
+          "text": "Come on.",
+          "kind": "coach"
+        },
+        {
+          "t": 358.82,
+          "e": 359.8,
+          "text": "The M",
+          "kind": "coach"
+        },
+        {
+          "t": 360.6,
+          "e": 363.8,
+          "text": "In come will slide over to on. It will sound like",
+          "kind": "coach"
+        },
+        {
+          "t": 363.8,
+          "e": 364.74,
+          "text": "a man.",
+          "kind": "coach"
+        },
+        {
+          "t": 366.26,
+          "e": 366.9,
+          "text": "Come on.",
+          "kind": "coach"
+        },
+        {
+          "t": 374.13,
+          "e": 378.17,
+          "text": "L will move over to A. It will sound like low",
+          "kind": "coach"
+        },
+        {
+          "t": 378.17,
+          "e": 378.87,
+          "text": "-way.",
+          "kind": "coach"
+        },
+        {
+          "t": 380.71,
+          "e": 381.49,
+          "text": "All away.",
+          "kind": "coach"
+        },
+        {
+          "t": 386.28,
+          "e": 387.42,
+          "text": "La -a. String.",
+          "kind": "coach"
+        },
+        {
+          "t": 388.26,
+          "e": 391.28,
+          "text": "The L moves over to the A. It will sound like",
+          "kind": "coach"
+        },
+        {
+          "t": 391.28,
+          "e": 391.88,
+          "text": "La.",
+          "kind": "coach"
+        },
+        {
+          "t": 393.36,
+          "e": 394.88,
+          "text": "curl -lustering.",
+          "kind": "coach"
+        },
+        {
+          "t": 398.29,
+          "e": 400.23,
+          "text": "Do we have it? do we ha vit?",
+          "kind": "target",
+          "keys": [
+            "sent-23"
+          ]
+        },
+        {
+          "t": 402.08,
+          "e": 406.06,
+          "text": "Do we have it? do we ha vit?",
+          "kind": "target",
+          "keys": [
+            "sent-23"
+          ]
+        },
+        {
+          "t": 406.06,
+          "e": 407.98,
+          "text": "will sound like vit.",
+          "kind": "coach"
+        },
+        {
+          "t": 408.84,
+          "e": 410.26,
+          "text": "Do we have it?",
+          "kind": "coach"
+        },
+        {
+          "t": 414.41,
+          "e": 415.17,
+          "text": "Farm animal.",
+          "kind": "coach"
+        },
+        {
+          "t": 416.37,
+          "e": 420.97,
+          "text": "The M slides over to animal. It will sound like Manimal.",
+          "kind": "coach"
+        },
+        {
+          "t": 422.29,
+          "e": 423.39,
+          "text": "Far minimal.",
+          "kind": "coach"
+        },
+        {
+          "t": 427.18,
+          "e": 429.08,
+          "text": "First in line.",
+          "kind": "coach"
+        },
+        {
+          "t": 430.46,
+          "e": 433.72,
+          "text": "The T in first moves over to the N. It will",
+          "kind": "coach"
+        },
+        {
+          "t": 433.72,
+          "e": 435.04,
+          "text": "sound like ten.",
+          "kind": "coach"
+        },
+        {
+          "t": 437.1,
+          "e": 438.08,
+          "text": "First in line.",
+          "kind": "coach"
+        },
+        {
+          "t": 441.53,
+          "e": 443.33,
+          "text": "From a friend.",
+          "kind": "coach"
+        },
+        {
+          "t": 444.57,
+          "e": 448.15,
+          "text": "The M will slide over to the A. It will sound",
+          "kind": "coach"
+        },
+        {
+          "t": 448.15,
+          "e": 449.15,
+          "text": "like ma.",
+          "kind": "coach"
+        },
+        {
+          "t": 450.59,
+          "e": 451.95,
+          "text": "From my friend.",
+          "kind": "coach"
+        },
+        {
+          "t": 454.06,
+          "e": 457.4,
+          "text": "German are everywhere.",
+          "kind": "coach"
+        },
+        {
+          "t": 458.74,
+          "e": 463.0,
+          "text": "The z -sound in German will slide over to R. It",
+          "kind": "coach"
+        },
+        {
+          "t": 463.0,
+          "e": 465.18,
+          "text": "will sound like ZAR.",
+          "kind": "coach"
+        },
+        {
+          "t": 466.8,
+          "e": 470.84,
+          "text": "And the R in R will slide over to everywhere. It",
+          "kind": "coach"
+        },
+        {
+          "t": 470.84,
+          "e": 479.4,
+          "text": "will sound like REVEREVERY where? THE REVEREVERY WHERE? JURMS ARE REVEREVERY",
+          "kind": "coach"
+        },
+        {
+          "t": 482.57,
+          "e": 485.57,
+          "text": "WHERE? GERS IT AWAY!",
+          "kind": "coach"
+        },
+        {
+          "t": 486.49,
+          "e": 489.83,
+          "text": "The MMMM and GIVE will slide over to it. It will",
+          "kind": "coach"
+        },
+        {
+          "t": 489.83,
+          "e": 491.09,
+          "text": "sound like THAT.",
+          "kind": "coach"
+        },
+        {
+          "t": 494.03,
+          "e": 497.49,
+          "text": "THE TEE will slide over to AWAY!",
+          "kind": "coach"
+        },
+        {
+          "t": 498.53,
+          "e": 501.21,
+          "text": "The TEE turns to a flat D. It will sound like",
+          "kind": "coach"
+        },
+        {
+          "t": 501.21,
+          "e": 503.01,
+          "text": "a D now! DO AWAY!",
+          "kind": "coach"
+        },
+        {
+          "t": 503.95,
+          "e": 509.45,
+          "text": "VEE. DO AWAY. Give it away. Give it away.",
+          "kind": "coach"
+        },
+        {
+          "t": 512.17,
+          "e": 513.77,
+          "text": "Good afternoon.",
+          "kind": "coach"
+        },
+        {
+          "t": 514.77,
+          "e": 518.51,
+          "text": "The dip slides over to the afternoon. It will sound like",
+          "kind": "coach"
+        },
+        {
+          "t": 518.51,
+          "e": 519.61,
+          "text": "DAFTER NUN.",
+          "kind": "coach"
+        },
+        {
+          "t": 520.59,
+          "e": 521.87,
+          "text": "Good afternoon.",
+          "kind": "coach"
+        },
+        {
+          "t": 524.98,
+          "e": 525.98,
+          "text": "Good evening.",
+          "kind": "coach"
+        },
+        {
+          "t": 526.76,
+          "e": 528.3,
+          "text": "D slides over to evening.",
+          "kind": "coach"
+        },
+        {
+          "t": 530.52,
+          "e": 531.5,
+          "text": "Good evening.",
+          "kind": "coach"
+        },
+        {
+          "t": 533.8,
+          "e": 537.84,
+          "text": "grab a bag.",
+          "kind": "coach"
+        },
+        {
+          "t": 538.56,
+          "e": 541.56,
+          "text": "The b - and grab slides over to the - it",
+          "kind": "coach"
+        },
+        {
+          "t": 541.56,
+          "e": 543.42,
+          "text": "will sound like b.",
+          "kind": "coach"
+        },
+        {
+          "t": 544.32,
+          "e": 545.84,
+          "text": "grab a bag.",
+          "kind": "coach"
+        },
+        {
+          "t": 548.11,
+          "e": 549.97,
+          "text": "grab it.",
+          "kind": "coach"
+        },
+        {
+          "t": 550.75,
+          "e": 553.91,
+          "text": "B slides over to it. It will sound like bit.",
+          "kind": "coach"
+        },
+        {
+          "t": 554.79,
+          "e": 556.11,
+          "text": "grab it.",
+          "kind": "coach"
+        },
+        {
+          "t": 558.82,
+          "e": 560.28,
+          "text": "Hard answers.",
+          "kind": "coach"
+        },
+        {
+          "t": 561.84,
+          "e": 566.58,
+          "text": "D slides over to answers. It will sound like dancers.",
+          "kind": "coach"
+        },
+        {
+          "t": 567.52,
+          "e": 568.62,
+          "text": "Hard dancers.",
+          "kind": "coach"
+        },
+        {
+          "t": 571.57,
+          "e": 572.95,
+          "text": "Those are some hard answers.",
+          "kind": "coach"
+        },
+        {
+          "t": 575.43,
+          "e": 580.97,
+          "text": "Have a great day. The mmm, slides over to us. It",
+          "kind": "coach"
+        },
+        {
+          "t": 580.97,
+          "e": 582.41,
+          "text": "will sound like maa.",
+          "kind": "coach"
+        },
+        {
+          "t": 583.35,
+          "e": 585.47,
+          "text": "Have a great day.",
+          "kind": "coach"
+        },
+        {
+          "t": 586.87,
+          "e": 591.57,
+          "text": "Have a try. Mmm, slides over to us. It will sound",
+          "kind": "coach"
+        },
+        {
+          "t": 591.57,
+          "e": 595.25,
+          "text": "like maa. the try.",
+          "kind": "coach"
+        },
+        {
+          "t": 597.02,
+          "e": 598.64,
+          "text": "Hazel eyes.",
+          "kind": "coach"
+        },
+        {
+          "t": 599.62,
+          "e": 603.32,
+          "text": "The L slides over to eyes. It will sound like lies.",
+          "kind": "coach"
+        },
+        {
+          "t": 604.88,
+          "e": 606.34,
+          "text": "Hazel lies.",
+          "kind": "coach"
+        },
+        {
+          "t": 609.5,
+          "e": 610.64,
+          "text": "Head away.",
+          "kind": "coach"
+        },
+        {
+          "t": 611.34,
+          "e": 614.78,
+          "text": "The D slides over to a way. It will sound like",
+          "kind": "coach"
+        },
+        {
+          "t": 614.78,
+          "e": 617.08,
+          "text": "the way. Head away.",
+          "kind": "coach"
+        },
+        {
+          "t": 619.9,
+          "e": 621.94,
+          "text": "How are you? Ho ware you?",
+          "kind": "target",
+          "keys": [
+            "sent-24"
+          ]
+        },
+        {
+          "t": 623.2,
+          "e": 627.26,
+          "text": "The W, ooh, slides over to R, it will sound like",
+          "kind": "coach",
+          "keys": [
+            "sent-24"
+          ]
+        },
+        {
+          "t": 627.26,
+          "e": 628.08,
+          "text": "war.",
+          "kind": "coach"
+        },
+        {
+          "t": 628.94,
+          "e": 630.52,
+          "text": "How are you?",
+          "kind": "coach"
+        },
+        {
+          "t": 633.82,
+          "e": 635.7,
+          "text": "Hug, uh, friend.",
+          "kind": "coach"
+        },
+        {
+          "t": 637.06,
+          "e": 640.18,
+          "text": "The good slides over to R, it will sound like ga.",
+          "kind": "coach"
+        },
+        {
+          "t": 641.24,
+          "e": 642.46,
+          "text": "Hug, uh, friend.",
+          "kind": "coach"
+        },
+        {
+          "t": 645.98,
+          "e": 647.48,
+          "text": "I'm all right.",
+          "kind": "coach"
+        },
+        {
+          "t": 648.88,
+          "e": 652.42,
+          "text": "The mmm, slides over to all right. It will sound like",
+          "kind": "coach"
+        },
+        {
+          "t": 652.42,
+          "e": 653.34,
+          "text": "mall right.",
+          "kind": "coach"
+        },
+        {
+          "t": 654.46,
+          "e": 655.74,
+          "text": "I'm alright.",
+          "kind": "coach"
+        },
+        {
+          "t": 659.23,
+          "e": 661.25,
+          "text": "I'm over it.",
+          "kind": "coach"
+        },
+        {
+          "t": 663.49,
+          "e": 666.83,
+          "text": "The mmm slides over to the over. It will sound like",
+          "kind": "coach"
+        },
+        {
+          "t": 666.83,
+          "e": 667.45,
+          "text": "mover.",
+          "kind": "coach"
+        },
+        {
+          "t": 668.53,
+          "e": 670.17,
+          "text": "I'm over it.",
+          "kind": "coach"
+        },
+        {
+          "t": 673.52,
+          "e": 678.54,
+          "text": "Over there. The s will slide over to over. It will",
+          "kind": "coach"
+        },
+        {
+          "t": 678.54,
+          "e": 680.54,
+          "text": "sound like sover.",
+          "kind": "coach"
+        },
+        {
+          "t": 690.79,
+          "e": 694.63,
+          "text": "It's top, just a minute,",
+          "kind": "coach"
+        },
+        {
+          "t": 700.84,
+          "e": 704.2,
+          "text": "the top and kept slides over to it.",
+          "kind": "coach"
+        },
+        {
+          "t": 705.7,
+          "e": 706.6,
+          "text": "kept, kept,",
+          "kind": "coach"
+        },
+        {
+          "t": 708.32,
+          "e": 712.24,
+          "text": "and the cut and it will slide over to up, and",
+          "kind": "coach"
+        },
+        {
+          "t": 712.24,
+          "e": 713.42,
+          "text": "it will turn to a flap.",
+          "kind": "coach"
+        },
+        {
+          "t": 715.67,
+          "e": 717.69,
+          "text": "It will sound like a dub.",
+          "kind": "coach"
+        },
+        {
+          "t": 718.39,
+          "e": 719.67,
+          "text": "T, dub.",
+          "kind": "coach"
+        },
+        {
+          "t": 720.63,
+          "e": 722.07,
+          "text": "kept, did up.",
+          "kind": "coach"
+        },
+        {
+          "t": 724.54,
+          "e": 726.84,
+          "text": "Last one standing,",
+          "kind": "coach"
+        },
+        {
+          "t": 727.56,
+          "e": 732.3,
+          "text": "the took slides over to one, It will sound like TWIN",
+          "kind": "coach"
+        },
+        {
+          "t": 732.3,
+          "e": 735.64,
+          "text": "last one standing.",
+          "kind": "coach"
+        },
+        {
+          "t": 736.64,
+          "e": 739.08,
+          "text": "Love is beautiful.",
+          "kind": "coach"
+        },
+        {
+          "t": 740.32,
+          "e": 742.62,
+          "text": "The room slides over to IS.",
+          "kind": "coach"
+        },
+        {
+          "t": 743.42,
+          "e": 745.4,
+          "text": "It will sound like VIZ.",
+          "kind": "coach"
+        },
+        {
+          "t": 746.16,
+          "e": 748.24,
+          "text": "Love is beautiful.",
+          "kind": "coach"
+        },
+        {
+          "t": 750.22,
+          "e": 753.22,
+          "text": "Mad about you.",
+          "kind": "coach"
+        },
+        {
+          "t": 754.46,
+          "e": 759.02,
+          "text": "The D. will slide over to about. It will sound like...",
+          "kind": "coach"
+        },
+        {
+          "t": 759.02,
+          "e": 759.72,
+          "text": "Duh -bout.",
+          "kind": "coach"
+        },
+        {
+          "t": 760.56,
+          "e": 762.48,
+          "text": "Mad about you.",
+          "kind": "coach"
+        },
+        {
+          "t": 764.27,
+          "e": 766.61,
+          "text": "Movies are amazing.",
+          "kind": "coach"
+        },
+        {
+          "t": 767.51,
+          "e": 771.53,
+          "text": "The zzzzzzz, will slide over to R. It will sound like...",
+          "kind": "coach"
+        },
+        {
+          "t": 771.53,
+          "e": 772.39,
+          "text": "ZAR.",
+          "kind": "coach"
+        },
+        {
+          "t": 773.43,
+          "e": 777.63,
+          "text": "And the UR in R, will slide over to amazing. It",
+          "kind": "coach"
+        },
+        {
+          "t": 777.63,
+          "e": 778.49,
+          "text": "will sound like...",
+          "kind": "coach"
+        },
+        {
+          "t": 780.67,
+          "e": 782.07,
+          "text": "ZAR. Amazing.",
+          "kind": "coach"
+        },
+        {
+          "t": 783.51,
+          "e": 785.33,
+          "text": "Movies are... Amazing.",
+          "kind": "coach"
+        },
+        {
+          "t": 788.72,
+          "e": 791.22,
+          "text": "My job is... awesome.",
+          "kind": "coach"
+        },
+        {
+          "t": 792.54,
+          "e": 796.8,
+          "text": "The bh, slides over to is it will sound like bh,",
+          "kind": "coach"
+        },
+        {
+          "t": 797.66,
+          "e": 802.4,
+          "text": "actually bh, because the zh, from is, will slide over to",
+          "kind": "coach"
+        },
+        {
+          "t": 802.4,
+          "e": 808.58,
+          "text": "awesome. That will sound like zh awesome. Bh, zh awesome. My",
+          "kind": "coach"
+        },
+        {
+          "t": 808.58,
+          "e": 810.04,
+          "text": "job is awesome.",
+          "kind": "coach"
+        },
+        {
+          "t": 812.76,
+          "e": 814.8,
+          "text": "Pay a fee.",
+          "kind": "coach"
+        },
+        {
+          "t": 816.04,
+          "e": 819.66,
+          "text": "The yh will slide over to ah, it will sound like",
+          "kind": "coach"
+        },
+        {
+          "t": 819.66,
+          "e": 820.24,
+          "text": "yh.",
+          "kind": "coach"
+        },
+        {
+          "t": 821.02,
+          "e": 822.24,
+          "text": "Pay a fee.",
+          "kind": "coach"
+        },
+        {
+          "t": 824.39,
+          "e": 826.79,
+          "text": "Red apple.",
+          "kind": "coach"
+        },
+        {
+          "t": 827.99,
+          "e": 829.99,
+          "text": "The disc slides over to apple.",
+          "kind": "coach"
+        },
+        {
+          "t": 830.83,
+          "e": 832.69,
+          "text": "It will sound like dapple.",
+          "kind": "coach"
+        },
+        {
+          "t": 833.87,
+          "e": 834.55,
+          "text": "Red apple.",
+          "kind": "coach"
+        },
+        {
+          "t": 837.18,
+          "e": 838.04,
+          "text": "Sad emotion.",
+          "kind": "coach"
+        },
+        {
+          "t": 839.1,
+          "e": 841.16,
+          "text": "The disc slides over to emotion.",
+          "kind": "coach"
+        },
+        {
+          "t": 842.26,
+          "e": 844.2,
+          "text": "It will sound like dumotion.",
+          "kind": "coach"
+        },
+        {
+          "t": 845.18,
+          "e": 846.56,
+          "text": "Sad emotion.",
+          "kind": "coach"
+        },
+        {
+          "t": 848.92,
+          "e": 854.44,
+          "text": "Skip a beat. The tuss sound will slide over to ah",
+          "kind": "coach"
+        },
+        {
+          "t": 854.44,
+          "e": 859.04,
+          "text": "and it will sound like tah. Skip to beat.",
+          "kind": "coach"
+        },
+        {
+          "t": 860.99,
+          "e": 862.33,
+          "text": "Cake it away.",
+          "kind": "coach"
+        },
+        {
+          "t": 863.43,
+          "e": 867.73,
+          "text": "The cuss slides over to it. It will sound like kit,",
+          "kind": "coach"
+        },
+        {
+          "t": 868.35,
+          "e": 871.93,
+          "text": "but the key in kit will slide over to away. And",
+          "kind": "coach"
+        },
+        {
+          "t": 871.93,
+          "e": 876.33,
+          "text": "that will sound like the way. Kid,",
+          "kind": "coach"
+        },
+        {
+          "t": 877.11,
+          "e": 878.13,
+          "text": "the way.",
+          "kind": "coach"
+        },
+        {
+          "t": 879.15,
+          "e": 882.17,
+          "text": "Cake it away. Take it away.",
+          "kind": "coach"
+        },
+        {
+          "t": 885.6,
+          "e": 886.68,
+          "text": "Team Approach.",
+          "kind": "coach"
+        },
+        {
+          "t": 887.42,
+          "e": 889.82,
+          "text": "The M slides over to Approach.",
+          "kind": "coach"
+        },
+        {
+          "t": 890.66,
+          "e": 893.24,
+          "text": "Which will sound like M approach.",
+          "kind": "coach"
+        },
+        {
+          "t": 894.04,
+          "e": 895.38,
+          "text": "Team Approach.",
+          "kind": "coach"
+        },
+        {
+          "t": 897.22,
+          "e": 899.04,
+          "text": "That's amazing.",
+          "kind": "coach"
+        },
+        {
+          "t": 899.88,
+          "e": 901.76,
+          "text": "The S slides over to amazing.",
+          "kind": "coach"
+        },
+        {
+          "t": 908.36,
+          "e": 916.18,
+          "text": "It will will slide over to R. It will sound like",
+          "kind": "coach"
+        },
+        {
+          "t": 916.18,
+          "e": 916.86,
+          "text": "R.",
+          "kind": "coach"
+        },
+        {
+          "t": 917.76,
+          "e": 920.06,
+          "text": "Where are you? Whe rare you?",
+          "kind": "target",
+          "keys": [
+            "sent-25"
+          ]
+        },
+        {
+          "t": 920.92,
+          "e": 922.4,
+          "text": "Where are you? Whe rare you?",
+          "kind": "target",
+          "keys": [
+            "sent-25"
+          ]
+        },
+        {
+          "t": 923.28,
+          "e": 927.48,
+          "text": "Either way you look at it, the point is to avoid any real pauses or breaks between the words.",
+          "kind": "target",
+          "keys": [
+            "sent-26"
+          ]
+        },
+        {
+          "t": 927.48,
+          "e": 930.2,
+          "text": "Either way you look at it, the point is to avoid any real pauses or breaks between the words.",
+          "kind": "target",
+          "keys": [
+            "sent-26"
+          ]
         }
       ]
     },
@@ -830,16 +1774,19 @@
       "pdfR2Key": "american-pronunciation/m099/pdf-02-part-five-linking-identical-consonants.pdf",
       "audioR2Key": "american-pronunciation/m099/02-part-five-linking-identical-consonants.mp3",
       "audioTitle": "PART FIVE LINKING IDENTICAL CONSONANTS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
         "When two words start and end with the same sound, you don't say it twice, only once!"
       ],
-      "minimalPairs": [
-        {
-          "left": "mid-decision",
-          "right": "midecision"
-        }
+      "rulesBn": [
+        "Linking নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
+      "minimalPairs": [],
       "practiceWords": [
+        "a",
+        "sad",
+        "driver",
+        "asadriver",
         "add",
         "doughnuts",
         "adoughnuts",
@@ -887,447 +1834,1478 @@
         "life",
         "filmylife",
         "frail",
-        "limbs"
+        "limbs",
+        "fralimbs",
+        "from",
+        "me",
+        "frome",
+        "germ",
+        "mite",
+        "germite",
+        "grab",
+        "bag",
+        "grabag",
+        "grim",
+        "grimoment",
+        "had",
+        "dark",
+        "hadarkhair",
+        "harm",
+        "harme",
+        "hazel",
+        "likes",
+        "him"
       ],
-      "practiceSentences": [
-        "a sad driver > asadriver",
-        "the kid did it thekididit",
-        "will let you know wiletyouknow",
-        "with three of them withreeofthem"
-      ],
-      "rawPreview": "Linking: Identical Consonants\nWhen two words start and end with the same sound, you don't say it twice, only once!\na sad driver > asadriver\nadd doughnuts adoughnuts\nall lonely alonely\nbad direction badirection\nbad dog badog\nbasal leaf basaleaf\nbed duvet beduvet\nblack car blacar\ncab broke cabroke\ncalm moment calmoment\ncob bite cobite\ncrawl low crawlow\ncurl long hair curlonghair\ndrum master drumaster\nfarm mammal farmammal\nfilm my life filmylife\nfrail limbs fralimbs\nfrom me frome\ngerm mite germite\ngrab bag grabag\ngrim moment grimoment\nhad dark hair hadarkhair\nharm me harme\nhazel likes him hazelikeshim\nhid down below hidownbelow\nhug Gus huGus",
+      "practiceSentences": [],
+      "rawPreview": "Linking: Identical Consonants\nWhen two words start and end with the same sound, you don't say it twice, only once!\na sad driver > asadriver\nadd doughnuts adoughnuts\nall lonely alonely\nbad direction badirection\nbad dog badog\nbasal leaf basaleaf\nbed duvet beduvet\nblack car blacar\ncab broke cabroke\ncalm moment calmoment\ncob bite cobite\ncrawl low crawlow\ncurl long hair curlonghair\ndrum master drumaster\nfarm mammal farmammal\nfilm my life filmylife\nfrail limbs fralimbs\nfrom me frome\ngerm mite germite\ngrab bag grabag\ngrim moment grimoment\nhad dark hair hadarkhair\nharm me harme\nhazel likes him hazelikeshim\nhid down below hidownbelow\nhug Gus huGus\nice skating iskating\njob bank jobank\njust too tricky justootricky\nlibel lawsuit libelawsuit",
       "audioSync": [
         {
-          "t": 5.34,
-          "e": 13.14,
-          "keys": [
-            "pair-0-left"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 14.52,
-          "e": 22.32,
-          "keys": [
-            "pair-0-right"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 23.7,
-          "e": 31.5,
+          "t": 22.37,
+          "e": 22.73,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 32.88,
-          "e": 40.68,
+          "t": 22.76,
+          "e": 23.37,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 42.06,
-          "e": 49.86,
+          "t": 23.4,
+          "e": 24.8,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 51.24,
-          "e": 59.04,
+          "t": 25.91,
+          "e": 27.42,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 60.42,
-          "e": 68.22,
+          "t": 29.58,
+          "e": 30.21,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 69.6,
-          "e": 77.4,
+          "t": 30.24,
+          "e": 31.24,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 78.78,
-          "e": 86.58,
+          "t": 33.24,
+          "e": 34.24,
           "keys": [
             "word-6"
           ],
           "tab": "practice"
         },
         {
-          "t": 87.95,
-          "e": 95.76,
+          "t": 36.98,
+          "e": 37.65,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 97.13,
-          "e": 104.94,
+          "t": 37.68,
+          "e": 40.16,
           "keys": [
             "word-8"
           ],
           "tab": "practice"
         },
         {
-          "t": 106.31,
-          "e": 114.12,
+          "t": 40.46,
+          "e": 41.48,
           "keys": [
             "word-9"
           ],
           "tab": "practice"
         },
         {
-          "t": 115.49,
-          "e": 123.3,
+          "t": 44.99,
+          "e": 45.69,
           "keys": [
             "word-10"
           ],
           "tab": "practice"
         },
         {
-          "t": 124.67,
-          "e": 132.48,
+          "t": 48.4,
+          "e": 49.42,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 133.85,
-          "e": 141.65,
+          "t": 51.87,
+          "e": 52.52,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 143.03,
-          "e": 150.83,
+          "t": 53.25,
+          "e": 54.17,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 152.21,
-          "e": 160.01,
+          "t": 55.4,
+          "e": 56.21,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 161.39,
-          "e": 169.19,
+          "t": 59.24,
+          "e": 59.89,
           "keys": [
             "word-15"
           ],
           "tab": "practice"
         },
         {
-          "t": 170.57,
-          "e": 178.37,
+          "t": 59.92,
+          "e": 61.34,
           "keys": [
             "word-16"
           ],
           "tab": "practice"
         },
         {
-          "t": 179.75,
-          "e": 187.55,
+          "t": 62.57,
+          "e": 63.94,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 188.93,
-          "e": 196.73,
+          "t": 65.94,
+          "e": 66.49,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 198.11,
-          "e": 205.91,
+          "t": 66.52,
+          "e": 67.58,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 207.29,
-          "e": 215.09,
+          "t": 69.41,
+          "e": 70.57,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 216.47,
-          "e": 224.27,
+          "t": 73.24,
+          "e": 73.81,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 225.65,
-          "e": 233.45,
+          "t": 73.84,
+          "e": 75.04,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 234.83,
-          "e": 242.63,
+          "t": 76.3,
+          "e": 77.11,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 244.01,
-          "e": 251.81,
+          "t": 81.53,
+          "e": 82.15,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 253.19,
-          "e": 260.99,
+          "t": 82.7,
+          "e": 83.44,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 262.36,
-          "e": 270.17,
+          "t": 89.21,
+          "e": 89.36,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 271.54,
-          "e": 279.35,
+          "t": 89.25,
+          "e": 90.05,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
         },
         {
-          "t": 280.72,
-          "e": 288.53,
+          "t": 92.11,
+          "e": 92.56,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 289.9,
-          "e": 297.71,
+          "t": 92.99,
+          "e": 94.35,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 299.08,
-          "e": 306.88,
+          "t": 97.19,
+          "e": 98.62,
           "keys": [
             "word-30"
           ],
           "tab": "practice"
         },
         {
-          "t": 308.26,
-          "e": 316.06,
+          "t": 100.1,
+          "e": 100.71,
           "keys": [
             "word-31"
           ],
           "tab": "practice"
         },
         {
-          "t": 317.44,
-          "e": 325.24,
+          "t": 100.74,
+          "e": 101.44,
           "keys": [
             "word-32"
           ],
           "tab": "practice"
         },
         {
-          "t": 326.62,
-          "e": 334.42,
+          "t": 101.98,
+          "e": 103.56,
           "keys": [
             "word-33"
           ],
           "tab": "practice"
         },
         {
-          "t": 335.8,
-          "e": 343.6,
+          "t": 103.6,
+          "e": 104.82,
           "keys": [
             "word-34"
           ],
           "tab": "practice"
         },
         {
-          "t": 344.98,
-          "e": 352.78,
+          "t": 105.87,
+          "e": 106.81,
           "keys": [
             "word-35"
           ],
           "tab": "practice"
         },
         {
-          "t": 354.16,
-          "e": 361.96,
+          "t": 109.44,
+          "e": 110.49,
           "keys": [
             "word-36"
           ],
           "tab": "practice"
         },
         {
-          "t": 363.34,
-          "e": 371.14,
+          "t": 110.52,
+          "e": 110.93,
           "keys": [
             "word-37"
           ],
           "tab": "practice"
         },
         {
-          "t": 372.52,
-          "e": 380.32,
+          "t": 110.96,
+          "e": 111.8,
           "keys": [
             "word-38"
           ],
           "tab": "practice"
         },
         {
-          "t": 381.7,
-          "e": 389.5,
+          "t": 113.58,
+          "e": 115.15,
           "keys": [
             "word-39"
           ],
           "tab": "practice"
         },
         {
-          "t": 390.88,
-          "e": 398.68,
+          "t": 118.13,
+          "e": 119.08,
           "keys": [
             "word-40"
           ],
           "tab": "practice"
         },
         {
-          "t": 400.06,
-          "e": 407.86,
+          "t": 119.11,
+          "e": 119.67,
           "keys": [
             "word-41"
           ],
           "tab": "practice"
         },
         {
-          "t": 409.24,
-          "e": 417.04,
+          "t": 121.84,
+          "e": 122.96,
           "keys": [
             "word-42"
           ],
           "tab": "practice"
         },
         {
-          "t": 418.41,
-          "e": 426.22,
+          "t": 126.89,
+          "e": 127.96,
           "keys": [
             "word-43"
           ],
           "tab": "practice"
         },
         {
-          "t": 427.59,
-          "e": 435.4,
+          "t": 127.99,
+          "e": 129.17,
           "keys": [
             "word-44"
           ],
           "tab": "practice"
         },
         {
-          "t": 436.77,
-          "e": 444.58,
+          "t": 130.77,
+          "e": 131.97,
           "keys": [
             "word-45"
           ],
           "tab": "practice"
         },
         {
-          "t": 445.95,
-          "e": 453.76,
+          "t": 136.49,
+          "e": 136.99,
           "keys": [
             "word-46"
           ],
           "tab": "practice"
         },
         {
-          "t": 455.13,
-          "e": 462.94,
+          "t": 137.02,
+          "e": 137.47,
           "keys": [
             "word-47"
           ],
           "tab": "practice"
         },
         {
-          "t": 464.31,
-          "e": 472.11,
+          "t": 137.5,
+          "e": 138.36,
           "keys": [
-            "sent-0"
+            "word-48"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 473.49,
-          "e": 481.29,
+          "t": 140.13,
+          "e": 141.78,
           "keys": [
-            "sent-1"
+            "word-49"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 482.67,
-          "e": 490.47,
+          "t": 146.4,
+          "e": 147.35,
           "keys": [
-            "sent-2"
+            "word-50"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 491.85,
-          "e": 499.65,
+          "t": 147.38,
+          "e": 148.4,
           "keys": [
-            "sent-3"
+            "word-51"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 149.94,
+          "e": 150.9,
+          "keys": [
+            "word-52"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 154.23,
+          "e": 154.99,
+          "keys": [
+            "word-53"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 155.02,
+          "e": 156.18,
+          "keys": [
+            "word-54"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 156.96,
+          "e": 157.69,
+          "keys": [
+            "word-55"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 161.4,
+          "e": 161.97,
+          "keys": [
+            "word-56"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 162.0,
+          "e": 163.26,
+          "keys": [
+            "word-57"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 164.53,
+          "e": 165.28,
+          "keys": [
+            "word-58"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 168.74,
+          "e": 169.33,
+          "keys": [
+            "word-59"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 169.36,
+          "e": 170.46,
+          "keys": [
+            "word-60"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 171.69,
+          "e": 172.65,
+          "keys": [
+            "word-61"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 176.87,
+          "e": 177.38,
+          "keys": [
+            "word-62"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 177.41,
+          "e": 178.41,
+          "keys": [
+            "word-63"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 185.24,
+          "e": 185.65,
+          "keys": [
+            "word-64"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 185.68,
+          "e": 186.17,
+          "keys": [
+            "word-65"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 186.2,
+          "e": 186.74,
+          "keys": [
+            "word-66"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 193.86,
+          "e": 195.19,
+          "keys": [
+            "word-67"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 197.07,
+          "e": 197.9,
+          "keys": [
+            "word-68"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 202.07,
+          "e": 202.83,
+          "keys": [
+            "word-69"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 202.86,
+          "e": 203.73,
+          "keys": [
+            "word-70"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 203.76,
+          "e": 204.46,
+          "keys": [
+            "word-71"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 0.88,
+          "e": 5.04,
+          "text": "linking identical consonants together.",
+          "kind": "intro"
+        },
+        {
+          "t": 5.76,
+          "e": 9.0,
+          "text": "When two words start and end with the same sound,",
+          "kind": "intro"
+        },
+        {
+          "t": 9.86,
+          "e": 12.08,
+          "text": "you don't say it twice, only once.",
+          "kind": "intro"
+        },
+        {
+          "t": 13.24,
+          "e": 17.14,
+          "text": "This saves time and definitely keeps it from feeling really awkward",
+          "kind": "intro"
+        },
+        {
+          "t": 17.14,
+          "e": 18.28,
+          "text": "in the mouth.",
+          "kind": "intro"
+        },
+        {
+          "t": 22.6,
+          "e": 24.8,
+          "text": "driver",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 25.96,
+          "e": 27.42,
+          "text": "asadriver",
+          "kind": "target",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 29.7,
+          "e": 31.24,
+          "text": "doughnuts",
+          "kind": "target",
+          "keys": [
+            "word-5"
+          ]
+        },
+        {
+          "t": 33.33,
+          "e": 34.15,
+          "text": "adoughnuts",
+          "kind": "target",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 36.68,
+          "e": 41.48,
+          "text": "lonely",
+          "kind": "target",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 45.16,
+          "e": 45.6,
+          "text": "bad",
+          "kind": "target",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 48.76,
+          "e": 49.42,
+          "text": "direction",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 52.05,
+          "e": 52.51,
+          "text": "badirection",
+          "kind": "target",
+          "keys": [
+            "word-12"
+          ]
+        },
+        {
+          "t": 53.51,
+          "e": 54.17,
+          "text": "dog",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 55.51,
+          "e": 56.53,
+          "text": "badog",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 59.92,
+          "e": 61.34,
+          "text": "leaf",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 62.72,
+          "e": 63.94,
+          "text": "basaleaf",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 66.36,
+          "e": 67.58,
+          "text": "duvet",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 69.67,
+          "e": 70.57,
+          "text": "beduvet",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 73.38,
+          "e": 75.04,
+          "text": "car",
+          "kind": "target",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 76.34,
+          "e": 77.26,
+          "text": "blacar",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 81.3,
+          "e": 82.06,
+          "text": "cab",
+          "kind": "target",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 82.84,
+          "e": 83.44,
+          "text": "broke",
+          "kind": "target",
+          "keys": [
+            "word-25"
+          ]
+        },
+        {
+          "t": 84.68,
+          "e": 85.54,
+          "text": "Cab,",
+          "kind": "coach"
+        },
+        {
+          "t": 89.07,
+          "e": 90.05,
+          "text": "calm",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 92.11,
+          "e": 92.11,
+          "text": "moment",
+          "kind": "coach"
+        },
+        {
+          "t": 92.77,
+          "e": 93.59,
+          "text": "calmoment",
+          "kind": "target",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 94.35,
+          "e": 94.35,
+          "text": "moment",
+          "kind": "coach"
+        },
+        {
+          "t": 96.84,
+          "e": 97.76,
+          "text": "cob",
+          "kind": "target",
+          "keys": [
+            "word-30"
+          ]
+        },
+        {
+          "t": 99.88,
+          "e": 104.82,
+          "text": "bite Cobb, bite Crawl, low",
+          "kind": "coach",
+          "keys": [
+            "word-33"
+          ]
+        },
+        {
+          "t": 105.56,
+          "e": 106.96,
+          "text": "crawlow",
+          "kind": "target",
+          "keys": [
+            "word-35"
+          ]
+        },
+        {
+          "t": 109.2,
+          "e": 111.8,
+          "text": "curl",
+          "kind": "target",
+          "keys": [
+            "word-36"
+          ]
+        },
+        {
+          "t": 113.37,
+          "e": 115.15,
+          "text": "curlonghair",
+          "kind": "target",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 117.87,
+          "e": 119.67,
+          "text": "drum",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 120.95,
+          "e": 122.89,
+          "text": "drumaster",
+          "kind": "target",
+          "keys": [
+            "word-42"
+          ]
+        },
+        {
+          "t": 126.89,
+          "e": 129.17,
+          "text": "mammal",
+          "kind": "target",
+          "keys": [
+            "word-44"
+          ]
+        },
+        {
+          "t": 130.63,
+          "e": 131.97,
+          "text": "farmammal",
+          "kind": "target",
+          "keys": [
+            "word-45"
+          ]
+        },
+        {
+          "t": 137.02,
+          "e": 138.36,
+          "text": "life",
+          "kind": "target",
+          "keys": [
+            "word-48"
+          ]
+        },
+        {
+          "t": 140.28,
+          "e": 141.78,
+          "text": "filmylife",
+          "kind": "target",
+          "keys": [
+            "word-49"
+          ]
+        },
+        {
+          "t": 147.26,
+          "e": 148.4,
+          "text": "limbs",
+          "kind": "target",
+          "keys": [
+            "word-51"
+          ]
+        },
+        {
+          "t": 150.26,
+          "e": 150.9,
+          "text": "fralimbs",
+          "kind": "target",
+          "keys": [
+            "word-52"
+          ]
+        },
+        {
+          "t": 155.02,
+          "e": 156.18,
+          "text": "me",
+          "kind": "target",
+          "keys": [
+            "word-54"
+          ]
+        },
+        {
+          "t": 157.28,
+          "e": 158.54,
+          "text": "frome",
+          "kind": "target",
+          "keys": [
+            "word-55"
+          ]
+        },
+        {
+          "t": 161.6,
+          "e": 163.26,
+          "text": "mite",
+          "kind": "target",
+          "keys": [
+            "word-57"
+          ]
+        },
+        {
+          "t": 164.64,
+          "e": 165.3,
+          "text": "germite",
+          "kind": "target",
+          "keys": [
+            "word-58"
+          ]
+        },
+        {
+          "t": 169.36,
+          "e": 170.46,
+          "text": "bag",
+          "kind": "target",
+          "keys": [
+            "word-60"
+          ]
+        },
+        {
+          "t": 171.82,
+          "e": 173.1,
+          "text": "grabag",
+          "kind": "target",
+          "keys": [
+            "word-61"
+          ]
+        },
+        {
+          "t": 176.99,
+          "e": 178.41,
+          "text": "grimoment",
+          "kind": "target",
+          "keys": [
+            "word-63"
+          ]
+        },
+        {
+          "t": 179.75,
+          "e": 180.69,
+          "text": "grim moment.",
+          "kind": "coach"
+        },
+        {
+          "t": 185.42,
+          "e": 186.74,
+          "text": "hadarkhair",
+          "kind": "target",
+          "keys": [
+            "word-66"
+          ]
+        },
+        {
+          "t": 189.24,
+          "e": 190.36,
+          "text": "Had dark hair.",
+          "kind": "coach"
+        },
+        {
+          "t": 194.56,
+          "e": 196.06,
+          "text": "harm",
+          "kind": "target",
+          "keys": [
+            "word-67"
+          ]
+        },
+        {
+          "t": 197.58,
+          "e": 198.18,
+          "text": "harme",
+          "kind": "target",
+          "keys": [
+            "word-68"
+          ]
+        },
+        {
+          "t": 202.64,
+          "e": 204.46,
+          "text": "likes",
+          "kind": "target",
+          "keys": [
+            "word-70"
+          ]
+        },
+        {
+          "t": 208.21,
+          "e": 209.61,
+          "text": "Hazel likes him.",
+          "kind": "coach"
+        },
+        {
+          "t": 214.06,
+          "e": 215.84,
+          "text": "Head down below.",
+          "kind": "coach"
+        },
+        {
+          "t": 218.22,
+          "e": 219.64,
+          "text": "Head down below.",
+          "kind": "coach"
+        },
+        {
+          "t": 223.67,
+          "e": 224.57,
+          "text": "Hug gas.",
+          "kind": "coach"
+        },
+        {
+          "t": 226.98,
+          "e": 227.7,
+          "text": "Hug gas.",
+          "kind": "coach"
+        },
+        {
+          "t": 232.89,
+          "e": 233.75,
+          "text": "Ice skating.",
+          "kind": "coach"
+        },
+        {
+          "t": 235.49,
+          "e": 236.37,
+          "text": "Ice skating.",
+          "kind": "coach"
+        },
+        {
+          "t": 239.09,
+          "e": 241.57,
+          "text": "job bank,",
+          "kind": "coach"
+        },
+        {
+          "t": 243.4,
+          "e": 244.48,
+          "text": "job bank,",
+          "kind": "coach"
+        },
+        {
+          "t": 248.88,
+          "e": 250.22,
+          "text": "just too tricky,",
+          "kind": "coach"
+        },
+        {
+          "t": 252.63,
+          "e": 253.71,
+          "text": "just too tricky,",
+          "kind": "coach"
+        },
+        {
+          "t": 258.24,
+          "e": 260.62,
+          "text": "libel lawsuit,",
+          "kind": "coach"
+        },
+        {
+          "t": 261.86,
+          "e": 263.48,
+          "text": "libel lawsuit,",
+          "kind": "coach"
+        },
+        {
+          "t": 265.75,
+          "e": 267.75,
+          "text": "nad dad",
+          "kind": "coach"
+        },
+        {
+          "t": 268.87,
+          "e": 271.01,
+          "text": "nad dad",
+          "kind": "coach"
+        },
+        {
+          "t": 274.05,
+          "e": 276.27,
+          "text": "mid -decision",
+          "kind": "coach"
+        },
+        {
+          "t": 277.21,
+          "e": 279.09,
+          "text": "mid -decision",
+          "kind": "coach"
+        },
+        {
+          "t": 282.71,
+          "e": 284.85,
+          "text": "mod design",
+          "kind": "coach"
+        },
+        {
+          "t": 285.77,
+          "e": 287.83,
+          "text": "mod design",
+          "kind": "coach"
+        },
+        {
+          "t": 290.87,
+          "e": 293.09,
+          "text": "motel light",
+          "kind": "coach"
+        },
+        {
+          "t": 294.91,
+          "e": 296.43,
+          "text": "motel light",
+          "kind": "coach"
+        },
+        {
+          "t": 300.32,
+          "e": 301.86,
+          "text": "mud dive",
+          "kind": "coach"
+        },
+        {
+          "t": 302.76,
+          "e": 303.98,
+          "text": "mud dive",
+          "kind": "coach"
+        },
+        {
+          "t": 306.41,
+          "e": 308.97,
+          "text": "my friends zipper",
+          "kind": "coach"
+        },
+        {
+          "t": 310.27,
+          "e": 311.77,
+          "text": "my friends zipper",
+          "kind": "coach"
+        },
+        {
+          "t": 314.86,
+          "e": 316.86,
+          "text": "odd decision",
+          "kind": "coach"
+        },
+        {
+          "t": 318.78,
+          "e": 319.9,
+          "text": "odd decision",
+          "kind": "coach"
+        },
+        {
+          "t": 323.26,
+          "e": 325.1,
+          "text": "off field",
+          "kind": "coach"
+        },
+        {
+          "t": 326.51,
+          "e": 327.91,
+          "text": "off field",
+          "kind": "coach"
+        },
+        {
+          "t": 331.14,
+          "e": 332.74,
+          "text": "oleke",
+          "kind": "coach"
+        },
+        {
+          "t": 334.15,
+          "e": 335.35,
+          "text": "oilke",
+          "kind": "coach"
+        },
+        {
+          "t": 339.51,
+          "e": 342.75,
+          "text": "pay yourself first",
+          "kind": "coach"
+        },
+        {
+          "t": 345.31,
+          "e": 347.03,
+          "text": "pay yourself first",
+          "kind": "coach"
+        },
+        {
+          "t": 350.65,
+          "e": 355.89,
+          "text": "rag gone rag gone",
+          "kind": "coach"
+        },
+        {
+          "t": 358.19,
+          "e": 362.39,
+          "text": "red devil red devil",
+          "kind": "coach"
+        },
+        {
+          "t": 366.2,
+          "e": 367.86,
+          "text": "melon colleague",
+          "kind": "coach"
+        },
+        {
+          "t": 369.88,
+          "e": 371.34,
+          "text": "melon colleague",
+          "kind": "coach"
+        },
+        {
+          "t": 373.7,
+          "e": 376.04,
+          "text": "Slam my door,",
+          "kind": "coach"
+        },
+        {
+          "t": 378.57,
+          "e": 379.93,
+          "text": "slam my door,",
+          "kind": "coach"
+        },
+        {
+          "t": 383.8,
+          "e": 385.04,
+          "text": "sod dried,",
+          "kind": "coach"
+        },
+        {
+          "t": 387.61,
+          "e": 388.37,
+          "text": "sod dried,",
+          "kind": "coach"
+        },
+        {
+          "t": 392.38,
+          "e": 393.92,
+          "text": "swell large,",
+          "kind": "coach"
+        },
+        {
+          "t": 394.84,
+          "e": 397.0,
+          "text": "swell large, swell large,",
+          "kind": "coach"
+        },
+        {
+          "t": 402.58,
+          "e": 402.58,
+          "text": "remember,",
+          "kind": "coach"
+        },
+        {
+          "t": 403.28,
+          "e": 404.18,
+          "text": "team member,",
+          "kind": "coach"
+        },
+        {
+          "t": 407.3,
+          "e": 408.38,
+          "text": "that tornado,",
+          "kind": "coach"
+        },
+        {
+          "t": 409.9,
+          "e": 411.2,
+          "text": "that tornado,",
+          "kind": "coach"
+        },
+        {
+          "t": 415.64,
+          "e": 418.04,
+          "text": "the kid did it,",
+          "kind": "coach"
+        },
+        {
+          "t": 420.75,
+          "e": 422.15,
+          "text": "the kid did it,",
+          "kind": "coach"
+        },
+        {
+          "t": 426.26,
+          "e": 428.42,
+          "text": "their raincoats.",
+          "kind": "coach"
+        },
+        {
+          "t": 430.27,
+          "e": 431.45,
+          "text": "Their raincoats.",
+          "kind": "coach"
+        },
+        {
+          "t": 436.04,
+          "e": 436.04,
+          "text": "Top.",
+          "kind": "coach"
+        },
+        {
+          "t": 437.18,
+          "e": 437.18,
+          "text": "Professional.",
+          "kind": "coach"
+        },
+        {
+          "t": 440.32,
+          "e": 440.32,
+          "text": "Professional.",
+          "kind": "coach"
+        },
+        {
+          "t": 443.29,
+          "e": 445.01,
+          "text": "Trim my hair.",
+          "kind": "coach"
+        },
+        {
+          "t": 447.36,
+          "e": 448.52,
+          "text": "Trim my hair.",
+          "kind": "coach"
+        },
+        {
+          "t": 451.09,
+          "e": 452.91,
+          "text": "Vocal leader.",
+          "kind": "coach"
+        },
+        {
+          "t": 455.3,
+          "e": 456.24,
+          "text": "Vocal leader.",
+          "kind": "coach"
+        },
+        {
+          "t": 460.03,
+          "e": 460.95,
+          "text": "Warm mist.",
+          "kind": "coach"
+        },
+        {
+          "t": 462.55,
+          "e": 463.57,
+          "text": "Warm mist.",
+          "kind": "coach"
+        },
+        {
+          "t": 466.97,
+          "e": 469.03,
+          "text": "Will let you know.",
+          "kind": "coach"
+        },
+        {
+          "t": 470.92,
+          "e": 472.28,
+          "text": "Will let you know.",
+          "kind": "coach"
+        },
+        {
+          "t": 475.42,
+          "e": 480.56,
+          "text": "With three of them. With three of them,",
+          "kind": "coach"
+        },
+        {
+          "t": 484.19,
+          "e": 485.31,
+          "text": "worm movement.",
+          "kind": "coach"
+        },
+        {
+          "t": 487.01,
+          "e": 487.79,
+          "text": "Worm movement.",
+          "kind": "coach"
+        },
+        {
+          "t": 490.31,
+          "e": 491.83,
+          "text": "Yell loudly.",
+          "kind": "coach"
+        },
+        {
+          "t": 493.59,
+          "e": 494.67,
+          "text": "Yell loudly.",
+          "kind": "coach"
+        },
+        {
+          "t": 496.04,
+          "e": 498.22,
+          "text": "Zoom meeting",
+          "kind": "coach"
+        },
+        {
+          "t": 499.82,
+          "e": 500.86,
+          "text": "Zoom meeting",
+          "kind": "coach"
         }
       ]
     },
@@ -1337,97 +3315,445 @@
       "pdfR2Key": "american-pronunciation/m099/pdf-03-part-five-linking-similar-consonants.pdf",
       "audioR2Key": "american-pronunciation/m099/03-part-five-linking-similar-consonants.mp3",
       "audioTitle": "PART FIVE LINKING SIMILAR CONSONANTS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
         "In English, there are “sister sounds,” or nearly identical sounds; only one sound has the voice on, and the other",
+        "does not. Below are examples of sister sound pairs:",
         "If a word ends and another starts with these pairs, you would pronounce the sound once. Generally, the voiceless",
         "sound prevails. In some cases you transition from voiced to voiceless, but essentially you make the sound once, not"
       ],
+      "rulesBn": [
+        "Linking নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "শব্দের শুরুতে P, T, K বলার সময় মুখ থেকে হালকা বাতাসের ধাক্কা (Puff of air) ছাড়ুন।",
+        "Voiceless ধ্বনিতে গলার ভোকাল কর্ড কাঁপবে না—শুধু মুখ দিয়ে বাতাস বের হবে। শব্দের শুরুতে P, T, K বলার সময় মুখ থেকে হালকা বাতাসের ধাক্কা (Puff of air) ছাড়ুন।",
+        "Voiceless ধ্বনিতে গলার ভোকাল কর্ড কাঁপবে না—শুধু মুখ দিয়ে বাতাস বের হবে। Voiced ধ্বনিতে গলায় হাত দিলে স্পষ্ট কম্পন (Vibration) অনুভব করবেন।"
+      ],
       "minimalPairs": [],
-      "practiceWords": [],
+      "practiceWords": [
+        "Step",
+        "brother",
+        "steprother",
+        "six",
+        "zippers",
+        "sixippers",
+        "had",
+        "to",
+        "hato",
+        "big",
+        "canoe",
+        "bicanoe",
+        "catch",
+        "shrimp",
+        "catchripm",
+        "have",
+        "four",
+        "hafour",
+        "with",
+        "them",
+        "withem"
+      ],
       "practiceSentences": [
-        "does not. Below are examples of sister sound pairs:",
-        "placing a pause between the sounds.",
-        "p/b: Step brother > steprother",
-        "s/z: six zippers > sixippers",
-        "t/d: had to > hato",
-        "k/g: big canoe > bicanoe",
-        "sh/ch: catch shrimp > catchripm",
-        "f/v: have four > hafour",
-        "θ/ð: with them > withem"
+        "placing a pause between the sounds."
       ],
       "rawPreview": "Linking: Similar Consonants\nIn English, there are “sister sounds,” or nearly identical sounds; only one sound has the voice on, and the other\ndoes not. Below are examples of sister sound pairs:\nIf a word ends and another starts with these pairs, you would pronounce the sound once. Generally, the voiceless\nsound prevails. In some cases you transition from voiced to voiceless, but essentially you make the sound once, not\nplacing a pause between the sounds.\nExamples:\np/b: Step brother > steprother\ns/z: six zippers > sixippers\nt/d: had to > hato\nk/g: big canoe > bicanoe\nsh/ch: catch shrimp > catchripm\nf/v: have four > hafour\nθ/ð: with them > withem",
       "audioSync": [
         {
-          "t": 4.72,
-          "e": 18.68,
+          "t": 58.11,
+          "e": 58.73,
           "keys": [
-            "sent-0"
+            "word-0"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 21.14,
-          "e": 35.1,
+          "t": 58.76,
+          "e": 60.56,
           "keys": [
-            "sent-1"
+            "word-1"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 37.56,
-          "e": 51.52,
+          "t": 61.39,
+          "e": 62.54,
           "keys": [
-            "sent-2"
+            "word-2"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 53.98,
-          "e": 67.94,
+          "t": 69.36,
+          "e": 71.73,
           "keys": [
-            "sent-3"
+            "word-3"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 70.4,
-          "e": 84.36,
+          "t": 71.76,
+          "e": 73.4,
           "keys": [
-            "sent-4"
+            "word-4"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 86.83,
-          "e": 100.78,
+          "t": 76.1,
+          "e": 77.94,
           "keys": [
-            "sent-5"
+            "word-5"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 103.25,
-          "e": 117.2,
+          "t": 85.29,
+          "e": 86.18,
           "keys": [
-            "sent-6"
+            "word-6"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 119.67,
-          "e": 133.63,
+          "t": 86.21,
+          "e": 87.45,
           "keys": [
-            "sent-7"
+            "word-7"
           ],
-          "tab": "sentences"
+          "tab": "practice"
         },
         {
-          "t": 136.09,
-          "e": 150.05,
+          "t": 88.01,
+          "e": 89.39,
           "keys": [
-            "sent-8"
+            "word-8"
           ],
-          "tab": "sentences"
+          "tab": "practice"
+        },
+        {
+          "t": 96.79,
+          "e": 97.34,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 97.37,
+          "e": 98.77,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 101.62,
+          "e": 102.61,
+          "keys": [
+            "word-11"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 110.46,
+          "e": 111.41,
+          "keys": [
+            "word-12"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 111.44,
+          "e": 113.0,
+          "keys": [
+            "word-13"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.01,
+          "e": 116.05,
+          "keys": [
+            "word-14"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 122.93,
+          "e": 123.82,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 123.85,
+          "e": 125.49,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 128.3,
+          "e": 129.95,
+          "keys": [
+            "word-17"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 148.3,
+          "e": 148.84,
+          "keys": [
+            "word-18"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 148.87,
+          "e": 149.69,
+          "keys": [
+            "word-19"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 151.42,
+          "e": 152.51,
+          "keys": [
+            "word-20"
+          ],
+          "tab": "practice"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.1,
+          "e": 3.58,
+          "text": "linking similar sounds.",
+          "kind": "intro"
+        },
+        {
+          "t": 4.98,
+          "e": 9.02,
+          "text": "Even sounds that are really similar to each other will follow",
+          "kind": "intro"
+        },
+        {
+          "t": 9.02,
+          "e": 10.08,
+          "text": "this rule above.",
+          "kind": "intro"
+        },
+        {
+          "t": 10.9,
+          "e": 16.58,
+          "text": "In English there are sister sounds or nearly identical sounds. Only",
+          "kind": "intro"
+        },
+        {
+          "t": 16.58,
+          "e": 21.28,
+          "text": "one sound has the voice on and the other does not.",
+          "kind": "intro"
+        },
+        {
+          "t": 21.68,
+          "e": 25.0,
+          "text": "Below are examples of sister sound pairs.",
+          "kind": "intro"
+        },
+        {
+          "t": 25.84,
+          "e": 30.12,
+          "text": "If a word ends and another word starts with these pairs,",
+          "kind": "intro"
+        },
+        {
+          "t": 31.12,
+          "e": 36.02,
+          "text": "you would pronounce the sound once. Generally the voiceless sound prevails.",
+          "kind": "intro"
+        },
+        {
+          "t": 36.6,
+          "e": 40.1,
+          "text": "In some cases you kind of transition from voice to voiceless,",
+          "kind": "intro"
+        },
+        {
+          "t": 40.6,
+          "e": 44.26,
+          "text": "but essentially you're making it once, you're not putting a pause",
+          "kind": "intro"
+        },
+        {
+          "t": 44.26,
+          "e": 45.78,
+          "text": "between the sound.",
+          "kind": "intro"
+        },
+        {
+          "t": 48.58,
+          "e": 50.26,
+          "text": "P and B are sister pairs.",
+          "kind": "intro"
+        },
+        {
+          "t": 50.94,
+          "e": 53.1,
+          "text": "So if a word ends and starts with a P and",
+          "kind": "intro"
+        },
+        {
+          "t": 53.1,
+          "e": 53.7,
+          "text": "B,",
+          "kind": "intro"
+        },
+        {
+          "t": 54.56,
+          "e": 57.32,
+          "text": "then you're going to kind of put it together as one.",
+          "kind": "intro"
+        },
+        {
+          "t": 57.92,
+          "e": 60.56,
+          "text": "brother",
+          "kind": "target",
+          "keys": [
+            "word-1"
+          ]
+        },
+        {
+          "t": 61.56,
+          "e": 62.54,
+          "text": "steprother",
+          "kind": "target",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 66.06,
+          "e": 68.3,
+          "text": "S and Z are sister pairs.",
+          "kind": "coach"
+        },
+        {
+          "t": 69.46,
+          "e": 77.94,
+          "text": "So if I had six zippers, I would say six zippers.",
+          "kind": "coach",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 83.09,
+          "e": 84.57,
+          "text": "T and D are sister pairs.",
+          "kind": "coach"
+        },
+        {
+          "t": 85.35,
+          "e": 91.07,
+          "text": "So had to turns to had to.",
+          "kind": "coach",
+          "keys": [
+            "word-8"
+          ]
+        },
+        {
+          "t": 94.21,
+          "e": 98.77,
+          "text": "KNG are sister pairs, big canoe,",
+          "kind": "coach",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 101.69,
+          "e": 102.61,
+          "text": "bicanoe",
+          "kind": "target",
+          "keys": [
+            "word-11"
+          ]
+        },
+        {
+          "t": 107.12,
+          "e": 109.76,
+          "text": "SH and CH are sister pairs.",
+          "kind": "coach"
+        },
+        {
+          "t": 110.74,
+          "e": 116.3,
+          "text": "So catch shrimp will sound like, catch shrimp.",
+          "kind": "coach",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 119.87,
+          "e": 122.19,
+          "text": "F and V are sister pairs.",
+          "kind": "coach"
+        },
+        {
+          "t": 123.13,
+          "e": 129.95,
+          "text": "So have four would sound like, have four,",
+          "kind": "coach",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 130.65,
+          "e": 134.81,
+          "text": "have four. The voicing kind of transitions to an F. They're",
+          "kind": "coach"
+        },
+        {
+          "t": 134.81,
+          "e": 137.01,
+          "text": "kind of a combo of a V and an F sound.",
+          "kind": "coach"
+        },
+        {
+          "t": 137.87,
+          "e": 141.91,
+          "text": "The point though is you're not putting a pause between them.",
+          "kind": "coach"
+        },
+        {
+          "t": 143.67,
+          "e": 147.79,
+          "text": "And the voice and voiceless TH sounds are also sister pairs.",
+          "kind": "coach"
+        },
+        {
+          "t": 148.53,
+          "e": 150.99,
+          "text": "With them will sound more like.",
+          "kind": "coach",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 151.65,
+          "e": 152.65,
+          "text": "withem",
+          "kind": "target",
+          "keys": [
+            "word-20"
+          ]
         }
       ]
     },
@@ -1437,60 +3763,43 @@
       "pdfR2Key": "american-pronunciation/m099/pdf-04-part-five-linking-with-y-and-w-shadows.pdf",
       "audioR2Key": "american-pronunciation/m099/04-part-five-linking-with-y-and-w-shadows.mp3",
       "audioTitle": "PART FIVE LINKING WITH Y AND W SHADOWS",
+      "lessonGoalBn": "এই লেসনে আপনি শিখবেন: নির্বাচিত শব্দ ও বাক্যের আমেরিকান উচ্চারণ। আগে অডিও শুনে ট্রেইনারের দেওয়া ২ সেকেন্ড বিরতিতে একইভাবে জোরে বলুন।",
       "rules": [
         "Words that end in an “eee/aheee” ( like /i/ “eee”, /ai/ “AH EE”, /ei/ “EH EE, /oi/ “OH EE”) vowel: add a “y” sound",
-        "Words that end in an “ow/oo” ( like /o/ “oh”, /au/”ow” /u/”oo”) vowel: add a “w” sound",
-        "Remember, you must link the words together to successfully add the “y” and “w” shadows."
+        "Words that end in an “ow/oo” ( like /o/ “oh”, /au/”ow” /u/”oo”) vowel: add a “w” sound"
       ],
-      "minimalPairs": [
-        {
-          "left": "How",
-          "right": "woften"
-        },
-        {
-          "left": "Go",
-          "right": "waway"
-        },
-        {
-          "left": "Do",
-          "right": "wover"
-        },
-        {
-          "left": "Grow",
-          "right": "wup"
-        },
-        {
-          "left": "Two",
-          "right": "wapples"
-        },
-        {
-          "left": "Caribou",
-          "right": "wantlers"
-        },
-        {
-          "left": "He",
-          "right": "yis"
-        },
-        {
-          "left": "My",
-          "right": "yapartment"
-        }
+      "rulesBn": [
+        "Linking নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।",
+        "Linking নিয়ম: অডিওতে ট্রেইনার যেভাবে প্রতিটি ধ্বনি দীর্ঘ ও স্পষ্ট করে উচ্চারণ করছেন, ঠিক সেভাবেই জিহ্বা ও ঠোঁট রেখে সাথে সাথে অনুশীলন করুন।"
       ],
+      "minimalPairs": [],
       "practiceWords": [
         "see",
         "it",
         "yit",
+        "pie",
+        "over",
+        "there",
+        "yover",
+        "say",
+        "a",
+        "word",
+        "ya",
+        "boy",
+        "at",
+        "home",
+        "yat",
         "no",
         "one",
         "wone",
+        "how",
+        "is",
+        "wis",
         "go",
-        "over",
         "wover",
-        "How",
         "woften",
-        "Who",
-        "ware",
         "You",
+        "ware",
         "awesome",
         "waway",
         "Do",
@@ -1500,11 +3809,16 @@
         "apples",
         "to",
         "woranges",
+        "If",
+        "comes",
+        "wit",
         "Add",
         "insult",
         "winjury",
-        "weveryone",
+        "takes",
         "know",
+        "weveryone",
+        "I",
         "really",
         "knows",
         "wall",
@@ -1512,7 +3826,6 @@
         "the",
         "best",
         "Just",
-        "wit",
         "Grow",
         "wup",
         "Two",
@@ -1524,546 +3837,1704 @@
         "yis",
         "My",
         "yapartment",
-        "We’ll"
+        "We’ll",
+        "yabout",
+        "that",
+        "Free",
+        "last",
+        "yother",
+        "half",
+        "yend",
+        "of"
       ],
       "practiceSentences": [
-        "pie over there pie yover there",
-        "say a word say ya word",
-        "boy at home boy yat home",
-        "how is it how wis it",
-        "If it comes to wit",
+        "Remember, you must link the words together to successfully add the and shadows.",
+        "Who ware you?",
         "Do wI have your number?",
         "So wI decided to do wit!",
-        "It takes one to know wone",
         "How wabout another drink?",
-        "The yend of the road",
-        "Judge a book by yits cover",
-        "I yonly have eyes for you",
         "Say yit aint so!",
-        "Me yand my friends are going",
+        "See yeveryone tonight!",
         "Only yyou would know!"
       ],
-      "rawPreview": "Linking Vowels: Y and W Shadows\nWords that end in an “eee/aheee” ( like /i/ “eee”, /ai/ “AH EE”, /ei/ “EH EE, /oi/ “OH EE”) vowel: add a “y” sound\ne.g.\nsee it see yit\npie over there pie yover there\nsay a word say ya word\nboy at home boy yat home\nWords that end in an “ow/oo” ( like /o/ “oh”, /au/”ow” /u/”oo”) vowel: add a “w” sound\ne.g.\nno one no wone\nhow is it how wis it\ngo over go wover\nRemember, you must link the words together to successfully add the “y” and “w” shadows.\nHow woften\nWho ware you?\nYou ware awesome\nGo waway\nDo wover\nDo wunto wothers\nCompare apples to woranges\nIf it comes to wit\nAdd insult to winjury\nDo wI have your number?\nSo wI decided to do wit!\nIt takes one to know wone\nTo weveryone I know\nHow wabout another drink?\nNo wone really knows",
+      "rawPreview": "Linking Vowels: Y and W Shadows\nWords that end in an “eee/aheee” ( like /i/ “eee”, /ai/ “AH EE”, /ei/ “EH EE, /oi/ “OH EE”) vowel: add a “y” sound\ne.g.\nsee it see yit\npie over there pie yover there\nsay a word say ya word\nboy at home boy yat home\nWords that end in an “ow/oo” ( like /o/ “oh”, /au/”ow” /u/”oo”) vowel: add a “w” sound\ne.g.\nno one no wone\nhow is it how wis it\ngo over go wover\nRemember, you must link the words together to successfully add the “y” and “w” shadows.\nHow woften\nWho ware you?\nYou ware awesome\nGo waway\nDo wover\nDo wunto wothers\nCompare apples to woranges\nIf it comes to wit\nAdd insult to winjury\nDo wI have your number?\nSo wI decided to do wit!\nIt takes one to know wone\nTo weveryone I know\nHow wabout another drink?\nNo wone really knows\nKnow wall about it\nYou ware the best\nJust do wit\nGrow wup",
       "audioSync": [
         {
-          "t": 5.5,
-          "e": 14.67,
-          "keys": [
-            "pair-0-left",
-            "word-9"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 16.29,
-          "e": 25.47,
-          "keys": [
-            "pair-0-right",
-            "word-10"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 27.08,
-          "e": 36.26,
-          "keys": [
-            "pair-1-left",
-            "word-6"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 37.88,
-          "e": 47.05,
-          "keys": [
-            "pair-1-right",
-            "word-15"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 48.67,
-          "e": 57.84,
-          "keys": [
-            "pair-2-left",
-            "word-16"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 59.46,
-          "e": 68.63,
-          "keys": [
-            "pair-2-right",
-            "word-8"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 70.25,
-          "e": 79.43,
-          "keys": [
-            "pair-3-left",
-            "word-36"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 81.04,
-          "e": 90.22,
-          "keys": [
-            "pair-3-right",
-            "word-37"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 91.84,
-          "e": 101.01,
-          "keys": [
-            "pair-4-left",
-            "word-38"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 102.63,
-          "e": 111.8,
-          "keys": [
-            "pair-4-right",
-            "word-39"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 113.42,
-          "e": 122.59,
-          "keys": [
-            "pair-5-left",
-            "word-41"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 124.21,
-          "e": 133.39,
-          "keys": [
-            "pair-5-right",
-            "word-42"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 135.0,
-          "e": 144.18,
-          "keys": [
-            "pair-6-left",
-            "word-43"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 145.8,
-          "e": 154.97,
-          "keys": [
-            "pair-6-right",
-            "word-44"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 156.59,
-          "e": 165.76,
-          "keys": [
-            "pair-7-left",
-            "word-45"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 167.38,
-          "e": 176.55,
-          "keys": [
-            "pair-7-right",
-            "word-46"
-          ],
-          "tab": "practice"
-        },
-        {
-          "t": 178.17,
-          "e": 187.35,
+          "t": 38.9,
+          "e": 39.6,
           "keys": [
             "word-0"
           ],
           "tab": "practice"
         },
         {
-          "t": 188.97,
-          "e": 198.14,
+          "t": 39.63,
+          "e": 40.19,
           "keys": [
             "word-1"
           ],
           "tab": "practice"
         },
         {
-          "t": 199.76,
-          "e": 208.93,
+          "t": 43.42,
+          "e": 44.67,
           "keys": [
             "word-2"
           ],
           "tab": "practice"
         },
         {
-          "t": 210.55,
-          "e": 219.72,
+          "t": 60.29,
+          "e": 61.6,
           "keys": [
             "word-3"
           ],
           "tab": "practice"
         },
         {
-          "t": 221.34,
-          "e": 230.51,
+          "t": 61.63,
+          "e": 62.4,
           "keys": [
             "word-4"
           ],
           "tab": "practice"
         },
         {
-          "t": 232.13,
-          "e": 241.31,
+          "t": 62.43,
+          "e": 64.59,
           "keys": [
             "word-5"
           ],
           "tab": "practice"
         },
         {
-          "t": 242.93,
-          "e": 252.1,
+          "t": 65.03,
+          "e": 67.47,
+          "keys": [
+            "word-6"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 72.36,
+          "e": 73.11,
           "keys": [
             "word-7"
           ],
           "tab": "practice"
         },
         {
-          "t": 253.72,
-          "e": 262.89,
+          "t": 73.14,
+          "e": 73.43,
+          "keys": [
+            "word-8"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 73.46,
+          "e": 74.18,
+          "keys": [
+            "word-9"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 79.55,
+          "e": 80.96,
+          "keys": [
+            "word-10"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 84.07,
+          "e": 84.92,
           "keys": [
             "word-11"
           ],
           "tab": "practice"
         },
         {
-          "t": 264.51,
-          "e": 273.68,
+          "t": 84.95,
+          "e": 85.74,
           "keys": [
             "word-12"
           ],
           "tab": "practice"
         },
         {
-          "t": 275.3,
-          "e": 284.47,
+          "t": 85.77,
+          "e": 86.67,
           "keys": [
             "word-13"
           ],
           "tab": "practice"
         },
         {
-          "t": 286.09,
-          "e": 295.27,
+          "t": 87.67,
+          "e": 89.45,
           "keys": [
             "word-14"
           ],
           "tab": "practice"
         },
         {
-          "t": 296.89,
-          "e": 306.06,
+          "t": 112.6,
+          "e": 115.62,
+          "keys": [
+            "word-15"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 115.8,
+          "e": 117.22,
+          "keys": [
+            "word-16"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 121.52,
+          "e": 123.08,
           "keys": [
             "word-17"
           ],
           "tab": "practice"
         },
         {
-          "t": 307.68,
-          "e": 316.85,
+          "t": 125.33,
+          "e": 126.24,
           "keys": [
             "word-18"
           ],
           "tab": "practice"
         },
         {
-          "t": 318.47,
-          "e": 327.64,
+          "t": 126.27,
+          "e": 126.95,
           "keys": [
             "word-19"
           ],
           "tab": "practice"
         },
         {
-          "t": 329.26,
-          "e": 338.44,
+          "t": 128.83,
+          "e": 131.8,
           "keys": [
             "word-20"
           ],
           "tab": "practice"
         },
         {
-          "t": 340.05,
-          "e": 349.23,
+          "t": 136.46,
+          "e": 137.24,
           "keys": [
             "word-21"
           ],
           "tab": "practice"
         },
         {
-          "t": 350.85,
-          "e": 360.02,
+          "t": 139.48,
+          "e": 142.43,
           "keys": [
             "word-22"
           ],
           "tab": "practice"
         },
         {
-          "t": 361.64,
-          "e": 370.81,
+          "t": 159.51,
+          "e": 162.2,
           "keys": [
             "word-23"
           ],
           "tab": "practice"
         },
         {
-          "t": 372.43,
-          "e": 381.6,
+          "t": 166.26,
+          "e": 169.08,
           "keys": [
             "word-24"
           ],
           "tab": "practice"
         },
         {
-          "t": 383.22,
-          "e": 392.4,
+          "t": 169.66,
+          "e": 170.79,
           "keys": [
             "word-25"
           ],
           "tab": "practice"
         },
         {
-          "t": 394.01,
-          "e": 403.19,
+          "t": 173.9,
+          "e": 176.13,
           "keys": [
             "word-26"
           ],
           "tab": "practice"
         },
         {
-          "t": 404.81,
-          "e": 413.98,
+          "t": 182.76,
+          "e": 185.07,
           "keys": [
             "word-27"
           ],
           "tab": "practice"
         },
         {
-          "t": 415.6,
-          "e": 424.77,
+          "t": 190.12,
+          "e": 190.97,
           "keys": [
             "word-28"
           ],
           "tab": "practice"
         },
         {
-          "t": 426.39,
-          "e": 435.56,
+          "t": 198.49,
+          "e": 200.09,
           "keys": [
             "word-29"
           ],
           "tab": "practice"
         },
         {
-          "t": 437.18,
-          "e": 446.36,
+          "t": 200.12,
+          "e": 201.06,
           "keys": [
             "word-30"
           ],
           "tab": "practice"
         },
         {
-          "t": 447.97,
-          "e": 457.15,
+          "t": 202.37,
+          "e": 203.8,
           "keys": [
             "word-31"
           ],
           "tab": "practice"
         },
         {
-          "t": 458.77,
-          "e": 467.94,
+          "t": 208.45,
+          "e": 210.2,
           "keys": [
             "word-32"
           ],
           "tab": "practice"
         },
         {
-          "t": 469.56,
-          "e": 478.73,
+          "t": 218.98,
+          "e": 220.33,
           "keys": [
             "word-33"
           ],
           "tab": "practice"
         },
         {
-          "t": 480.35,
-          "e": 489.52,
+          "t": 220.36,
+          "e": 221.06,
           "keys": [
             "word-34"
           ],
           "tab": "practice"
         },
         {
-          "t": 491.14,
-          "e": 500.32,
+          "t": 225.02,
+          "e": 225.99,
           "keys": [
             "word-35"
           ],
           "tab": "practice"
         },
         {
-          "t": 501.93,
-          "e": 511.11,
+          "t": 226.02,
+          "e": 226.9,
+          "keys": [
+            "word-36"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 231.33,
+          "e": 234.1,
+          "keys": [
+            "word-37"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 240.95,
+          "e": 241.35,
+          "keys": [
+            "word-38"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 241.38,
+          "e": 241.92,
+          "keys": [
+            "word-39"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 244.48,
+          "e": 246.62,
           "keys": [
             "word-40"
           ],
           "tab": "practice"
         },
         {
-          "t": 512.73,
-          "e": 521.9,
+          "t": 286.89,
+          "e": 290.01,
+          "keys": [
+            "word-41"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 303.86,
+          "e": 306.22,
+          "keys": [
+            "word-42"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 306.95,
+          "e": 308.51,
+          "keys": [
+            "word-43"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 311.88,
+          "e": 313.56,
+          "keys": [
+            "word-44"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 333.94,
+          "e": 336.21,
+          "keys": [
+            "word-45"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 336.24,
+          "e": 336.86,
+          "keys": [
+            "word-46"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 350.26,
+          "e": 352.91,
           "keys": [
             "word-47"
           ],
           "tab": "practice"
         },
         {
-          "t": 523.52,
-          "e": 532.69,
+          "t": 353.8,
+          "e": 355.44,
+          "keys": [
+            "word-48"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 359.7,
+          "e": 361.34,
+          "keys": [
+            "word-49"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 361.37,
+          "e": 361.93,
+          "keys": [
+            "word-50"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 373.48,
+          "e": 375.25,
+          "keys": [
+            "word-51"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 382.78,
+          "e": 383.85,
+          "keys": [
+            "word-52"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 383.88,
+          "e": 385.48,
+          "keys": [
+            "word-53"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 393.51,
+          "e": 394.28,
+          "keys": [
+            "word-54"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 394.31,
+          "e": 395.07,
+          "keys": [
+            "word-55"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 404.81,
+          "e": 406.88,
+          "keys": [
+            "word-56"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 417.79,
+          "e": 419.3,
+          "keys": [
+            "word-57"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 421.15,
+          "e": 423.9,
+          "keys": [
+            "word-58"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 433.18,
+          "e": 434.01,
+          "keys": [
+            "word-59"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 434.04,
+          "e": 435.36,
+          "keys": [
+            "word-60"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 443.42,
+          "e": 444.47,
+          "keys": [
+            "word-61"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 444.5,
+          "e": 445.92,
+          "keys": [
+            "word-62"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 456.2,
+          "e": 457.26,
+          "keys": [
+            "word-63"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 457.29,
+          "e": 457.78,
+          "keys": [
+            "word-64"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 457.81,
+          "e": 458.57,
+          "keys": [
+            "word-65"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 470.84,
+          "e": 472.11,
+          "keys": [
+            "word-66"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 472.14,
+          "e": 473.92,
+          "keys": [
+            "word-67"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 482.55,
+          "e": 484.09,
+          "keys": [
+            "word-68"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 484.12,
+          "e": 484.72,
+          "keys": [
+            "word-69"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 497.49,
+          "e": 500.11,
+          "keys": [
+            "word-70"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 500.97,
+          "e": 503.09,
+          "keys": [
+            "word-71"
+          ],
+          "tab": "practice"
+        },
+        {
+          "t": 508.48,
+          "e": 511.69,
           "keys": [
             "sent-0"
           ],
           "tab": "sentences"
         },
         {
-          "t": 534.31,
-          "e": 543.48,
+          "t": 537.78,
+          "e": 541.32,
           "keys": [
             "sent-1"
           ],
           "tab": "sentences"
         },
         {
-          "t": 545.1,
-          "e": 554.28,
+          "t": 564.13,
+          "e": 565.93,
           "keys": [
             "sent-2"
           ],
           "tab": "sentences"
         },
         {
-          "t": 555.9,
-          "e": 565.07,
+          "t": 590.45,
+          "e": 593.93,
           "keys": [
             "sent-3"
           ],
           "tab": "sentences"
         },
         {
-          "t": 566.69,
-          "e": 575.86,
+          "t": 594.18,
+          "e": 595.68,
           "keys": [
             "sent-4"
           ],
           "tab": "sentences"
         },
         {
-          "t": 577.48,
-          "e": 586.65,
+          "t": 597.52,
+          "e": 601.02,
           "keys": [
             "sent-5"
           ],
           "tab": "sentences"
         },
         {
-          "t": 588.27,
-          "e": 597.44,
+          "t": 638.31,
+          "e": 641.71,
           "keys": [
             "sent-6"
           ],
           "tab": "sentences"
         },
         {
-          "t": 599.06,
-          "e": 608.24,
+          "t": 651.34,
+          "e": 655.32,
           "keys": [
             "sent-7"
           ],
           "tab": "sentences"
+        }
+      ],
+      "audioCaptions": [
+        {
+          "t": 1.23,
+          "e": 4.17,
+          "text": "Y and W shadows.",
+          "kind": "intro"
         },
         {
-          "t": 609.86,
-          "e": 619.03,
-          "keys": [
-            "sent-8"
-          ],
-          "tab": "sentences"
+          "t": 5.89,
+          "e": 7.95,
+          "text": "Linking two vowel sounds.",
+          "kind": "intro"
         },
         {
-          "t": 620.65,
-          "e": 629.82,
-          "keys": [
-            "sent-9"
-          ],
-          "tab": "sentences"
+          "t": 8.87,
+          "e": 11.17,
+          "text": "Words that end in an E sound.",
+          "kind": "intro"
         },
         {
-          "t": 631.44,
-          "e": 640.61,
-          "keys": [
-            "sent-10"
-          ],
-          "tab": "sentences"
+          "t": 13.32,
+          "e": 15.26,
+          "text": "This can also involve a JIST song.",
+          "kind": "intro"
         },
         {
-          "t": 642.23,
-          "e": 651.4,
-          "keys": [
-            "sent-11"
-          ],
-          "tab": "sentences"
+          "t": 16.44,
+          "e": 18.98,
+          "text": "I or OI.",
+          "kind": "intro"
         },
         {
-          "t": 653.02,
-          "e": 662.2,
-          "keys": [
-            "sent-12"
-          ],
-          "tab": "sentences"
+          "t": 20.7,
+          "e": 24.02,
+          "text": "We kind of add a Y sound, that E sound to",
+          "kind": "intro"
         },
         {
-          "t": 663.82,
-          "e": 672.99,
-          "keys": [
-            "sent-13"
-          ],
-          "tab": "sentences"
+          "t": 24.02,
+          "e": 24.98,
+          "text": "the end of it.",
+          "kind": "intro"
         },
         {
-          "t": 674.61,
-          "e": 683.78,
+          "t": 26.61,
+          "e": 29.51,
+          "text": "So if we have a word that ends in E and",
+          "kind": "intro"
+        },
+        {
+          "t": 29.51,
+          "e": 33.23,
+          "text": "the next word has a vowel, You want to think of",
+          "kind": "intro"
+        },
+        {
+          "t": 33.23,
+          "e": 36.03,
+          "text": "it like you're adding a Y so that you can blend",
+          "kind": "intro"
+        },
+        {
+          "t": 36.03,
+          "e": 40.19,
+          "text": "them together. So it wouldn't be see it.",
+          "kind": "coach",
           "keys": [
-            "sent-14"
-          ],
-          "tab": "sentences"
+            "word-0"
+          ]
+        },
+        {
+          "t": 41.01,
+          "e": 45.55,
+          "text": "You kind of add a y to the it, yit, see",
+          "kind": "coach",
+          "keys": [
+            "word-2"
+          ]
+        },
+        {
+          "t": 45.55,
+          "e": 46.31,
+          "text": "it.",
+          "kind": "coach"
+        },
+        {
+          "t": 47.59,
+          "e": 49.65,
+          "text": "Notice there is no pause.",
+          "kind": "coach"
+        },
+        {
+          "t": 50.97,
+          "e": 53.81,
+          "text": "See it, see it.",
+          "kind": "coach"
+        },
+        {
+          "t": 56.15,
+          "e": 61.63,
+          "text": "There is a slight little yit sound inserted in there. Pi",
+          "kind": "coach",
+          "keys": [
+            "word-3"
+          ]
+        },
+        {
+          "t": 61.63,
+          "e": 70.07,
+          "text": "over there. The yover sound will change it. Pi over there.",
+          "kind": "coach",
+          "keys": [
+            "word-6"
+          ]
+        },
+        {
+          "t": 72.68,
+          "e": 74.18,
+          "text": "word",
+          "kind": "target",
+          "keys": [
+            "word-9"
+          ]
+        },
+        {
+          "t": 75.68,
+          "e": 81.12,
+          "text": "We're going to say yuh instead of a say a word.",
+          "kind": "coach",
+          "keys": [
+            "word-10"
+          ]
+        },
+        {
+          "t": 84.41,
+          "e": 86.67,
+          "text": "home",
+          "kind": "target",
+          "keys": [
+            "word-13"
+          ]
+        },
+        {
+          "t": 87.71,
+          "e": 89.35,
+          "text": "yat",
+          "kind": "target",
+          "keys": [
+            "word-14"
+          ]
+        },
+        {
+          "t": 90.41,
+          "e": 92.05,
+          "text": "Boy at home.",
+          "kind": "coach"
+        },
+        {
+          "t": 95.22,
+          "e": 100.0,
+          "text": "Words with W sound at the end. So words that end",
+          "kind": "coach"
+        },
+        {
+          "t": 100.0,
+          "e": 104.68,
+          "text": "in the Ooh, Ooh, and Ooh, sounds.",
+          "kind": "coach"
+        },
+        {
+          "t": 105.46,
+          "e": 109.08,
+          "text": "We're going to add a little W sound. This is called",
+          "kind": "coach"
+        },
+        {
+          "t": 109.08,
+          "e": 110.58,
+          "text": "the W shadow.",
+          "kind": "coach"
+        },
+        {
+          "t": 112.6,
+          "e": 114.56,
+          "text": "So if I had two words,",
+          "kind": "coach",
+          "keys": [
+            "word-15"
+          ]
+        },
+        {
+          "t": 115.46,
+          "e": 117.22,
+          "text": "one",
+          "kind": "target",
+          "keys": [
+            "word-16"
+          ]
+        },
+        {
+          "t": 117.98,
+          "e": 120.4,
+          "text": "I'm going to add a little more W there and blend",
+          "kind": "coach"
+        },
+        {
+          "t": 120.4,
+          "e": 123.08,
+          "text": "wone",
+          "kind": "target",
+          "keys": [
+            "word-17"
+          ]
+        },
+        {
+          "t": 126.27,
+          "e": 127.63,
+          "text": "is",
+          "kind": "target",
+          "keys": [
+            "word-19"
+          ]
+        },
+        {
+          "t": 128.59,
+          "e": 132.01,
+          "text": "That is, it's going to turn to whiz.",
+          "kind": "coach",
+          "keys": [
+            "word-20"
+          ]
+        },
+        {
+          "t": 133.25,
+          "e": 134.35,
+          "text": "How is it?",
+          "kind": "coach"
+        },
+        {
+          "t": 136.56,
+          "e": 138.64,
+          "text": "go",
+          "kind": "target",
+          "keys": [
+            "word-21"
+          ]
+        },
+        {
+          "t": 139.32,
+          "e": 142.34,
+          "text": "Over will turn with a little W. Wover.",
+          "kind": "coach",
+          "keys": [
+            "word-22"
+          ]
+        },
+        {
+          "t": 143.28,
+          "e": 144.42,
+          "text": "Go over.",
+          "kind": "coach"
+        },
+        {
+          "t": 147.58,
+          "e": 152.16,
+          "text": "Remember, you must link the words to successfully add the and",
+          "kind": "coach"
+        },
+        {
+          "t": 152.16,
+          "e": 153.18,
+          "text": "W shadows.",
+          "kind": "coach"
+        },
+        {
+          "t": 158.28,
+          "e": 158.28,
+          "text": "Example.",
+          "kind": "coach"
+        },
+        {
+          "t": 160.2,
+          "e": 163.46,
+          "text": "woften",
+          "kind": "target",
+          "keys": [
+            "word-23"
+          ]
+        },
+        {
+          "t": 166.3,
+          "e": 171.4,
+          "text": "Who are you? Who are you?",
+          "kind": "coach",
+          "keys": [
+            "word-24"
+          ]
+        },
+        {
+          "t": 173.85,
+          "e": 176.13,
+          "text": "awesome",
+          "kind": "target",
+          "keys": [
+            "word-26"
+          ]
+        },
+        {
+          "t": 177.7,
+          "e": 180.18,
+          "text": "You are awesome.",
+          "kind": "coach"
+        },
+        {
+          "t": 183.21,
+          "e": 185.07,
+          "text": "waway",
+          "kind": "target",
+          "keys": [
+            "word-27"
+          ]
+        },
+        {
+          "t": 186.05,
+          "e": 187.35,
+          "text": "Go away.",
+          "kind": "coach"
+        },
+        {
+          "t": 190.31,
+          "e": 192.35,
+          "text": "Do",
+          "kind": "target",
+          "keys": [
+            "word-28"
+          ]
+        },
+        {
+          "t": 194.78,
+          "e": 195.92,
+          "text": "Do over.",
+          "kind": "coach"
+        },
+        {
+          "t": 198.62,
+          "e": 201.06,
+          "text": "wunto",
+          "kind": "target",
+          "keys": [
+            "word-29"
+          ]
+        },
+        {
+          "t": 218.16,
+          "e": 221.06,
+          "text": "We're going to add two oranges.",
+          "kind": "coach",
+          "keys": [
+            "word-33"
+          ]
+        },
+        {
+          "t": 225.6,
+          "e": 228.3,
+          "text": "If it comes to it,",
+          "kind": "coach",
+          "keys": [
+            "word-36"
+          ]
+        },
+        {
+          "t": 229.06,
+          "e": 232.54,
+          "text": "you've got your oo and two and the vowel and it,",
+          "kind": "coach",
+          "keys": [
+            "word-37"
+          ]
+        },
+        {
+          "t": 232.56,
+          "e": 234.1,
+          "text": "that will turn to wit.",
+          "kind": "coach",
+          "keys": [
+            "word-37"
+          ]
+        },
+        {
+          "t": 235.56,
+          "e": 237.52,
+          "text": "If it comes to it,",
+          "kind": "coach"
+        },
+        {
+          "t": 241.34,
+          "e": 243.76,
+          "text": "insult",
+          "kind": "target",
+          "keys": [
+            "word-39"
+          ]
+        },
+        {
+          "t": 244.54,
+          "e": 246.62,
+          "text": "winjury",
+          "kind": "target",
+          "keys": [
+            "word-40"
+          ]
+        },
+        {
+          "t": 247.68,
+          "e": 250.86,
+          "text": "Add insult do I",
+          "kind": "coach"
+        },
+        {
+          "t": 256.27,
+          "e": 257.71,
+          "text": "have your number?",
+          "kind": "coach"
+        },
+        {
+          "t": 259.46,
+          "e": 262.94,
+          "text": "Turns to do I have your number?",
+          "kind": "coach"
+        },
+        {
+          "t": 268.96,
+          "e": 271.96,
+          "text": "So I decided to do it.",
+          "kind": "coach"
+        },
+        {
+          "t": 274.48,
+          "e": 279.08,
+          "text": "I will turn to Y and it will turn to WIT.",
+          "kind": "coach"
+        },
+        {
+          "t": 280.0,
+          "e": 282.32,
+          "text": "So I decided to do it.",
+          "kind": "coach"
+        },
+        {
+          "t": 287.46,
+          "e": 290.16,
+          "text": "It takes one to no one.",
+          "kind": "coach",
+          "keys": [
+            "word-41"
+          ]
+        },
+        {
+          "t": 292.4,
+          "e": 296.76,
+          "text": "The final one will have a really good W. It takes",
+          "kind": "coach"
+        },
+        {
+          "t": 296.76,
+          "e": 298.6,
+          "text": "one to no one",
+          "kind": "coach"
+        },
+        {
+          "t": 303.56,
+          "e": 306.22,
+          "text": "know",
+          "kind": "target",
+          "keys": [
+            "word-42"
+          ]
+        },
+        {
+          "t": 307.38,
+          "e": 309.98,
+          "text": "Everyone will turn to everyone.",
+          "kind": "coach",
+          "keys": [
+            "word-43"
+          ]
+        },
+        {
+          "t": 311.74,
+          "e": 313.92,
+          "text": "I",
+          "kind": "target",
+          "keys": [
+            "word-44"
+          ]
+        },
+        {
+          "t": 318.64,
+          "e": 321.44,
+          "text": "How about another drink?",
+          "kind": "coach"
+        },
+        {
+          "t": 322.46,
+          "e": 325.36,
+          "text": "About will turn to what about?",
+          "kind": "coach"
+        },
+        {
+          "t": 326.56,
+          "e": 328.58,
+          "text": "How about another drink?",
+          "kind": "coach"
+        },
+        {
+          "t": 334.38,
+          "e": 336.86,
+          "text": "really",
+          "kind": "target",
+          "keys": [
+            "word-45"
+          ]
+        },
+        {
+          "t": 339.55,
+          "e": 342.73,
+          "text": "One will have a nice W in there. No one really",
+          "kind": "coach"
+        },
+        {
+          "t": 342.73,
+          "e": 343.53,
+          "text": "knows.",
+          "kind": "coach"
+        },
+        {
+          "t": 347.44,
+          "e": 353.48,
+          "text": "No, all about it. All will have the wall sound.",
+          "kind": "coach",
+          "keys": [
+            "word-47"
+          ]
+        },
+        {
+          "t": 354.22,
+          "e": 355.66,
+          "text": "about",
+          "kind": "target",
+          "keys": [
+            "word-48"
+          ]
+        },
+        {
+          "t": 360.31,
+          "e": 361.93,
+          "text": "the",
+          "kind": "target",
+          "keys": [
+            "word-49"
+          ]
+        },
+        {
+          "t": 363.29,
+          "e": 364.83,
+          "text": "Our turns to...",
+          "kind": "coach"
+        },
+        {
+          "t": 367.47,
+          "e": 369.07,
+          "text": "You are the best.",
+          "kind": "coach"
+        },
+        {
+          "t": 373.58,
+          "e": 375.34,
+          "text": "Just",
+          "kind": "target",
+          "keys": [
+            "word-51"
+          ]
+        },
+        {
+          "t": 376.08,
+          "e": 377.64,
+          "text": "It will turn to wit.",
+          "kind": "coach"
+        },
+        {
+          "t": 378.86,
+          "e": 380.22,
+          "text": "Just do it.",
+          "kind": "coach"
+        },
+        {
+          "t": 382.78,
+          "e": 389.72,
+          "text": "grow up, up, up, will turn to warp. Grow up,",
+          "kind": "coach",
+          "keys": [
+            "word-53"
+          ]
+        },
+        {
+          "t": 393.69,
+          "e": 395.05,
+          "text": "wapples",
+          "kind": "target",
+          "keys": [
+            "word-55"
+          ]
+        },
+        {
+          "t": 396.35,
+          "e": 399.19,
+          "text": "Apple will turn to waffles.",
+          "kind": "coach"
+        },
+        {
+          "t": 400.25,
+          "e": 401.29,
+          "text": "Two apples.",
+          "kind": "coach"
+        },
+        {
+          "t": 405.16,
+          "e": 407.08,
+          "text": "Argue",
+          "kind": "target",
+          "keys": [
+            "word-56"
+          ]
+        },
+        {
+          "t": 410.11,
+          "e": 411.89,
+          "text": "Over will turn to over.",
+          "kind": "coach"
+        },
+        {
+          "t": 413.15,
+          "e": 414.99,
+          "text": "Are you over it?",
+          "kind": "coach"
+        },
+        {
+          "t": 418.38,
+          "e": 419.96,
+          "text": "Caribou",
+          "kind": "target",
+          "keys": [
+            "word-57"
+          ]
+        },
+        {
+          "t": 420.9,
+          "e": 426.4,
+          "text": "Antlers turn to wantlers. Caraboo antlers",
+          "kind": "coach",
+          "keys": [
+            "word-58"
+          ]
+        },
+        {
+          "t": 430.76,
+          "e": 432.6,
+          "text": "for Y shadow.",
+          "kind": "coach"
+        },
+        {
+          "t": 433.48,
+          "e": 435.36,
+          "text": "yis",
+          "kind": "target",
+          "keys": [
+            "word-60"
+          ]
+        },
+        {
+          "t": 436.26,
+          "e": 437.86,
+          "text": "In turn to...",
+          "kind": "coach"
+        },
+        {
+          "t": 438.84,
+          "e": 438.84,
+          "text": "Yes.",
+          "kind": "coach"
+        },
+        {
+          "t": 439.96,
+          "e": 440.88,
+          "text": "He is.",
+          "kind": "coach"
+        },
+        {
+          "t": 443.86,
+          "e": 445.92,
+          "text": "yapartment",
+          "kind": "target",
+          "keys": [
+            "word-62"
+          ]
+        },
+        {
+          "t": 446.6,
+          "e": 448.98,
+          "text": "Apartment turns to your apartment.",
+          "kind": "coach"
+        },
+        {
+          "t": 450.2,
+          "e": 451.12,
+          "text": "My apartment.",
+          "kind": "coach"
+        },
+        {
+          "t": 456.45,
+          "e": 458.57,
+          "text": "We’ll",
+          "kind": "target",
+          "keys": [
+            "word-63"
+          ]
+        },
+        {
+          "t": 461.06,
+          "e": 467.66,
+          "text": "About turns to... Y about. We'll see about that",
+          "kind": "coach"
+        },
+        {
+          "t": 471.28,
+          "e": 479.28,
+          "text": "three at last. At turns a yet. Three at last.",
+          "kind": "coach",
+          "keys": [
+            "word-67"
+          ]
+        },
+        {
+          "t": 482.74,
+          "e": 484.72,
+          "text": "yother",
+          "kind": "target",
+          "keys": [
+            "word-68"
+          ]
+        },
+        {
+          "t": 485.48,
+          "e": 486.86,
+          "text": "Other turns a yet.",
+          "kind": "coach"
+        },
+        {
+          "t": 488.32,
+          "e": 490.14,
+          "text": "My other half.",
+          "kind": "coach"
+        },
+        {
+          "t": 494.77,
+          "e": 496.85,
+          "text": "The end of the road.",
+          "kind": "coach"
+        },
+        {
+          "t": 497.75,
+          "e": 500.11,
+          "text": "yend",
+          "kind": "target",
+          "keys": [
+            "word-70"
+          ]
+        },
+        {
+          "t": 501.17,
+          "e": 503.05,
+          "text": "The end of the road.",
+          "kind": "coach",
+          "keys": [
+            "word-71"
+          ]
+        },
+        {
+          "t": 507.6,
+          "e": 512.0,
+          "text": "Remember, you must link the words together to successfully add the and shadows.",
+          "kind": "target",
+          "keys": [
+            "sent-0"
+          ]
+        },
+        {
+          "t": 513.04,
+          "e": 514.84,
+          "text": "It turns to E. Yes.",
+          "kind": "coach"
+        },
+        {
+          "t": 515.92,
+          "e": 518.38,
+          "text": "Judge a book by its cover.",
+          "kind": "coach"
+        },
+        {
+          "t": 524.97,
+          "e": 527.21,
+          "text": "Be open to possibilities.",
+          "kind": "coach"
+        },
+        {
+          "t": 528.51,
+          "e": 530.35,
+          "text": "Open turns to the open.",
+          "kind": "coach"
+        },
+        {
+          "t": 531.17,
+          "e": 533.17,
+          "text": "Be open to possibilities.",
+          "kind": "coach"
+        },
+        {
+          "t": 538.8,
+          "e": 541.44,
+          "text": "Who ware you?",
+          "kind": "target",
+          "keys": [
+            "sent-1"
+          ]
+        },
+        {
+          "t": 543.88,
+          "e": 549.84,
+          "text": "Only turns to yonely. I only have eyes for you.",
+          "kind": "coach"
+        },
+        {
+          "t": 553.24,
+          "e": 555.38,
+          "text": "He isn't that bad.",
+          "kind": "coach"
+        },
+        {
+          "t": 556.14,
+          "e": 558.56,
+          "text": "Isn't turn to you, isn't.",
+          "kind": "coach"
+        },
+        {
+          "t": 559.34,
+          "e": 560.92,
+          "text": "He isn't that bad.",
+          "kind": "coach"
+        },
+        {
+          "t": 564.5,
+          "e": 566.06,
+          "text": "Do wI have your number?",
+          "kind": "target",
+          "keys": [
+            "sent-2"
+          ]
+        },
+        {
+          "t": 566.92,
+          "e": 568.86,
+          "text": "Everyone turns to everyone.",
+          "kind": "coach"
+        },
+        {
+          "t": 570.34,
+          "e": 571.34,
+          "text": "Bye everyone.",
+          "kind": "coach"
+        },
+        {
+          "t": 575.78,
+          "e": 577.4,
+          "text": "They are here.",
+          "kind": "coach"
+        },
+        {
+          "t": 578.14,
+          "e": 579.56,
+          "text": "Our turn to",
+          "kind": "coach"
+        },
+        {
+          "t": 581.02,
+          "e": 583.2,
+          "text": "They are here.",
+          "kind": "coach"
+        },
+        {
+          "t": 587.45,
+          "e": 588.75,
+          "text": "We aren't going.",
+          "kind": "coach"
+        },
+        {
+          "t": 589.57,
+          "e": 591.45,
+          "text": "So wI decided to do wit!",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 592.31,
+          "e": 593.93,
+          "text": "So wI decided to do wit!",
+          "kind": "target",
+          "keys": [
+            "sent-3"
+          ]
+        },
+        {
+          "t": 597.52,
+          "e": 599.36,
+          "text": "Say yit aint so!",
+          "kind": "target",
+          "keys": [
+            "sent-5"
+          ]
+        },
+        {
+          "t": 601.72,
+          "e": 606.7,
+          "text": "It turns to yet, and the t -become slap, yet, daint.",
+          "kind": "coach"
+        },
+        {
+          "t": 608.1,
+          "e": 609.74,
+          "text": "Say it ain't so.",
+          "kind": "coach"
+        },
+        {
+          "t": 612.95,
+          "e": 617.85,
+          "text": "My only choice. Only turns to Yomly.",
+          "kind": "coach"
+        },
+        {
+          "t": 618.89,
+          "e": 620.73,
+          "text": "My only choice.",
+          "kind": "coach"
+        },
+        {
+          "t": 624.18,
+          "e": 626.88,
+          "text": "Me and my friends are going.",
+          "kind": "coach"
+        },
+        {
+          "t": 627.92,
+          "e": 630.22,
+          "text": "And turns to Yand.",
+          "kind": "coach"
+        },
+        {
+          "t": 631.64,
+          "e": 634.08,
+          "text": "Me and my friends are going.",
+          "kind": "coach"
+        },
+        {
+          "t": 638.27,
+          "e": 640.23,
+          "text": "See yeveryone tonight!",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 641.31,
+          "e": 643.75,
+          "text": "See yeveryone tonight!",
+          "kind": "target",
+          "keys": [
+            "sent-6"
+          ]
+        },
+        {
+          "t": 644.77,
+          "e": 646.51,
+          "text": "See everyone tonight.",
+          "kind": "coach"
+        },
+        {
+          "t": 651.82,
+          "e": 656.68,
+          "text": "Only you would know. You already have the yeah but it",
+          "kind": "coach",
+          "keys": [
+            "sent-7"
+          ]
+        },
+        {
+          "t": 656.68,
+          "e": 660.0,
+          "text": "will be you only you and now",
+          "kind": "coach"
+        },
+        {
+          "t": 664.16,
+          "e": 667.2,
+          "text": "way over there.",
+          "kind": "coach"
+        },
+        {
+          "t": 668.54,
+          "e": 670.84,
+          "text": "Over turns to you over.",
+          "kind": "coach"
+        },
+        {
+          "t": 672.06,
+          "e": 673.8,
+          "text": "Way over there",
+          "kind": "coach"
+        },
+        {
+          "t": 677.03,
+          "e": 685.45,
+          "text": "day after day after turn to yaster day after day",
+          "kind": "coach"
         }
       ]
     }
